@@ -146,10 +146,11 @@ async function copia() {
 }
 
 .ubicacio {
-  margin: 0.75rem 0 0;
+  margin: 0.6rem 0 0;
   color: var(--ink-soft);
-  font-family: var(--serif);
-  font-size: 1.15rem;
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 500;
 }
 
 .bloc {

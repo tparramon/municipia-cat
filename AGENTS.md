@@ -17,6 +17,39 @@ Tres regles que no es trenquen mai:
    projecte de Supabase. No comparteix taules, claus ni esquemes amb res.
 3. **Els documents originals no són nostres.** No es relicencien. S'enllacen.
 
+## Identitat
+
+La marca té una sola font de veritat: `identitat/README.md` per a les normes i
+`scripts/genera-identitat.mjs` per a la geometria i l'exportació. Els SVG i els
+PNG de `identitat/` són generats: no s'editen a mà.
+
+### Regles que no es negocien
+
+1. **Paleta tancada.** Només `#14120F` negre, `#FFCD00` groc, `#DA121A` vermell,
+   `#F7F3EA` crema i `#FFFFFF` blanc. **Cap blau.** Blau fosc amb vermell llegeix
+   com a blaugrana, no com a Catalunya. Si cal un to intermedi, es deriva del
+   negre.
+2. **La senyera és camp groc amb quatre barres vermelles.** Sempre quatre. El
+   camp no pot ser blanc.
+3. **Tipografia: Archivo, per a tot.** El wordmark va en 800 i els titols en 700.
+   No s'introdueixen serif ni altres families.
+4. **El nom:** `MUNICIPIA` en majuscules al logotip, `MunicipIA` en prosa.
+5. **Els fitxers generats no es retoquen.** Si cal un canvi, es canvia el
+   generador i es torna a executar `npm run identitat`.
+
+### On s'aplica
+
+| Lloc | Fitxer |
+|---|---|
+| Favicon, manifest i Open Graph | `web/index.html` |
+| Tokens de color i tipografia | `web/src/styles.css` |
+| Marca de la capçalera | `web/src/components/Simbol.vue` |
+| Icones i peces socials | `identitat/icones/`, `identitat/social/` |
+| Portada del repositori | `README.md` |
+
+Qualsevol superficie nova (una pagina, un correu, una captura) ha de sortir
+d'aquests actius i d'aquesta paleta.
+
 ## Estructura
 
 ```

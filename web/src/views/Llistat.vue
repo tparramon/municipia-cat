@@ -208,9 +208,11 @@ select {
 }
 
 .nom {
-  font-family: var(--serif);
-  font-size: 1.12rem;
-  line-height: 1.25;
+  font-family: var(--display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
 }
 
 .comarca {

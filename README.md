@@ -1,4 +1,7 @@
-# MunicipIA
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="identitat/logotip/logotip-horitzontal-monocrom-blanc.svg">
+  <img src="identitat/logotip/logotip-horitzontal.svg" alt="MunicipIA" width="360">
+</picture>
 
 Els 947 municipis de Catalunya i, quan estigui ingerida, la documentació dels
 seus portals de transparència, en un format que una persona pot llegir i un

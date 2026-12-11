@@ -8,6 +8,7 @@ const meta = directori.meta
 </script>
 
 <template>
+  <div class="franja" aria-hidden="true"></div>
   <header class="capcalera">
     <div class="marc">
       <RouterLink to="/" class="marca">

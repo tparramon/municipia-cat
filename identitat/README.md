@@ -30,9 +30,12 @@ accent, no un color de marca genèric.
 
 ## Tipografia
 
-- **Wordmark**: Archivo 800, amb Inter Tight o Helvetica Neue com a alternatives.
+- **Wordmark**: Archivo 800.
+- **Títols**: Archivo 700.
 - **Text**: Archivo 400.
-- **Interfície de la web**: pila del sistema, per no carregar tipografies.
+
+La web carrega Archivo Variable autoallotjat amb `@fontsource-variable/archivo`, així
+que no depèn de cap CDN ni fa peticions a tercers.
 
 Als fitxers SVG el wordmark és text viu. **Pendent: convertir-lo a corbes** amb
 Archivo 800 abans de fer-lo servir en llocs on la tipografia no estigui
