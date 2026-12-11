@@ -88,26 +88,31 @@ h3 {
 }
 
 .marca {
-  font-family: var(--serif);
-  font-size: 1.6rem;
-  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   text-decoration: none;
   color: var(--ink);
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.15rem;
 }
 
 .marca:hover {
   color: var(--ink);
 }
 
-.marca .ia {
-  font-family: var(--mono);
-  font-size: 0.72em;
-  letter-spacing: 0.02em;
-  color: var(--accent);
-  transform: translateY(-0.1em);
+.marca-simbol {
+  height: 1.75rem;
+  width: auto;
+  color: var(--ink);
+  --marca-vermell: #c8102e;
+}
+
+.marca-nom {
+  font-family: var(--sans);
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+  line-height: 1;
+  color: var(--ink);
 }
 
 .navegacio {

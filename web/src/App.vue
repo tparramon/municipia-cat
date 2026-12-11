@@ -1,6 +1,7 @@
 <script setup>
 import { RouterLink, RouterView, useRoute } from 'vue-router'
 import directori from '@dades/municipis.json'
+import Simbol from './components/Simbol.vue'
 
 const route = useRoute()
 const meta = directori.meta
@@ -9,7 +10,10 @@ const meta = directori.meta
 <template>
   <header class="capcalera">
     <div class="marc">
-      <RouterLink to="/" class="marca">Municip<span class="ia">IA</span></RouterLink>
+      <RouterLink to="/" class="marca">
+        <Simbol class="marca-simbol" />
+        <span class="marca-nom">MUNICIPIA</span>
+      </RouterLink>
       <nav class="navegacio" aria-label="Principal">
         <RouterLink to="/" :aria-current="route.name === 'llistat' ? 'page' : null">
           Municipis

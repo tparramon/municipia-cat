@@ -20,8 +20,9 @@ web/        Aplicació Vue 3 + Vite (directori públic, sense autenticació)
 mcp/        Servidor MCP en stdio (@municipia/mcp)
 ingest/     Canonada d'ingesta en Python (scraping + PDF a markdown)
 dades/      Dades generades i versionades (municipis.json)
+identitat/  Logotips, icones, imatge social i normes de marca
 supabase/   Esquema de la base de dades
-scripts/    Generadors de dades
+scripts/    Generadors de dades i d'identitat
 docs/       Arquitectura i notes
 ```
 
@@ -33,6 +34,7 @@ npm run dev                 # http://localhost:5173
 npm run build               # build estàtic a web/dist
 npm test                    # tests de dades i del MCP
 npm run dades               # regenera dades/municipis.json des de la Generalitat
+npm run identitat           # regenera logotips, icones i imatge social
 ```
 
 ## Desplegar la web
