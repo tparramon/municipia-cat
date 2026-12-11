@@ -35,6 +35,16 @@ npm test                    # tests de dades i del MCP
 npm run dades               # regenera dades/municipis.json des de la Generalitat
 ```
 
+## Desplegar la web
+
+```bash
+npx wrangler login          # només el primer cop
+npm run deploy
+```
+
+Projecte de Cloudflare Pages: `municipia`, publicat a
+https://municipia-14b.pages.dev
+
 ## MCP
 
 ```bash
