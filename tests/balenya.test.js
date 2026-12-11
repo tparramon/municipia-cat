@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { reflueix } from '../lib/text.mjs'
 
-const arrel = new URL('../dades/balenya/', import.meta.url)
+const arrel = new URL('../dades/ordenances-fiscals/balenya/', import.meta.url)
 const index = JSON.parse(readFileSync(new URL('_index.json', arrel), 'utf8'))
 
 const llegeix = (fitxer) => readFileSync(new URL(fitxer, arrel), 'utf8')
@@ -107,6 +108,38 @@ test('el resum de l index quadra amb les dades', () => {
     index.resum.slots
   )
   assert.equal(index.municipi.ine, '08017')
+})
+
+test('el planejament urbanistic esta transcrit i datat', () => {
+  const carpeta = new URL('../dades/planejament-urbanistic/balenya/', import.meta.url)
+  const index = JSON.parse(readFileSync(new URL('_index.json', carpeta), 'utf8'))
+  assert.equal(index.tipus, 'planejament-urbanistic')
+  assert.equal(index.resum.documents, 2)
+  assert.ok(index.resum.pagines > 400, `pagines ${index.resum.pagines}`)
+  for (const doc of index.documents) {
+    assert.match(doc.id, /^NNSS-\d{4}$/)
+    assert.ok(doc.pagines > 100, `${doc.id}: poques pagines`)
+    assert.match(doc.url ?? '', /^https:\/\/seu-e\.cat\//, `${doc.id}: url`)
+    const text = readFileSync(new URL(doc.fitxer, carpeta), 'utf8')
+    assert.ok(text.length > 100000, `${doc.id}: text massa curt`)
+    assert.match(text, /^# /m, `${doc.id}: ha de tenir titol`)
+  }
+})
+
+test('el reflow converteix els punts suspensius en taula', () => {
+  const text = reflueix(
+    'Servei Adults ................ 58,50 euros\nInfantil ................ 31,00 euros\n'
+  )
+  assert.match(text, /^\| Concepte \| Import \|/m)
+  assert.match(text, /\| Servei Adults \| 58,50 euros \|/)
+  assert.match(text, /\| Infantil \| 31,00 euros \|/)
+})
+
+test('el reflow uneix linies tallades pero no toca les llistes', () => {
+  const u = reflueix('Aquesta frase queda\ntallada pel PDF.')
+  assert.equal(u, 'Aquesta frase queda tallada pel PDF.')
+  const l = reflueix('1. Primer punt\n2. Segon punt')
+  assert.equal(l, '1. Primer punt\n2. Segon punt')
 })
 
 test('no hi ha cap patro de DNI al text', () => {

@@ -57,12 +57,19 @@ repositori perquè cada canvi de transcripció sigui revisable en un diff. La ba
 de dades i la web són índexs derivats que es poden reconstruir sempre.
 
 ```
-dades/balenya/
-  _municipi.yaml        metadades del municipi i del portal
-  ooff/OF-01..OF-37.md  una posicio per ordenanca, sempre 37
-  anuncis/A1..A8.md     anuncis de modificacio
-  _index.json           generat; si canvia, es revisa
+dades/
+  municipis.json              directori dels 947 municipis
+  <tipus>/<municipi>/         un tipus de document, un municipi
+    _municipi.yaml            ine, nom, comarca, portal
+    _index.json               generat; si canvia, es revisa
+    documents/                documents generics
+    ooff/ i anuncis/          en el cas de les ordenances fiscals
+    exercicis/                resums anuals, quan el portal en publica
 ```
+
+Tipus actuals: `ordenances-fiscals` i `planejament-urbanistic`. Afegir-ne un de
+nou vol dir crear la carpeta, importar-hi documents i registrar el nom a
+`NOMS_TIPUS` de `scripts/indexa-web.mjs`.
 
 Regles:
 
@@ -102,6 +109,18 @@ npm run exercicis
 Cada fitxer guarda la data de publicacio, si el portal el marca com a vigent i
 l'enllac a la fitxa oficial del CIDO. Aixo es el que fa que l'estructura accepti
 el pas del temps.
+
+### Llegibilitat
+
+El text desat és la transcripció fidel, sense retocar. Però el que es publica es
+passa per `lib/text.mjs`, que fa dues coses i només dues:
+
+1. Uneix salts de línia tous, quan la línia següent comença en minúscula i
+   l'anterior no tanca frase.
+2. Reconstrueix les taules que l'extracció va deixar amb punts suspensius.
+
+No canvia cap paraula. Si una taula surt malament, es corregeix al fitxer font,
+no al reflow.
 
 Per tornar a derivar els fitxers a partir del recull editorial original:
 

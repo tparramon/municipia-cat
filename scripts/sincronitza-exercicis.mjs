@@ -73,11 +73,18 @@ for (const registre of registres) {
   perIne.get(ine).push(registre)
 }
 
-const carpetes = (await readdir(DADES, { withFileTypes: true })).filter((e) => e.isDirectory())
+const carpetes = []
+for (const tipus of await readdir(DADES, { withFileTypes: true })) {
+  if (!tipus.isDirectory() || tipus.name !== 'ordenances-fiscals') continue
+  for (const municipi of await readdir(resolve(DADES, tipus.name), { withFileTypes: true })) {
+    if (!municipi.isDirectory()) continue
+    carpetes.push({ tipus: tipus.name, nom: municipi.name })
+  }
+}
 let escrits = 0
 
 for (const carpeta of carpetes) {
-  const camiMunicipi = resolve(DADES, carpeta.name, '_municipi.yaml')
+  const camiMunicipi = resolve(DADES, carpeta.tipus, carpeta.nom, '_municipi.yaml')
   let ine
   try {
     const text = await readFile(camiMunicipi, 'utf8')
@@ -90,7 +97,7 @@ for (const carpeta of carpetes) {
 
   const propis = perIne.get(ine) ?? []
   if (propis.length === 0) {
-    console.log(`${carpeta.name} (${ine}): cap registre al dataset`)
+    console.log(`${carpeta.nom} (${ine}): cap registre al dataset`)
     continue
   }
 
@@ -102,7 +109,7 @@ for (const carpeta of carpetes) {
   }
 
   for (const [exercici, registre] of anys) {
-    const desti = resolve(DADES, carpeta.name, 'exercicis', `${exercici}.md`)
+    const desti = resolve(DADES, carpeta.tipus, carpeta.nom, 'exercicis', `${exercici}.md`)
     const dades = {
       exercici,
       data_publicacio: dataDe(registre.DATA_PUB),
@@ -130,7 +137,7 @@ for (const carpeta of carpetes) {
   }
 
   console.log(
-    `${carpeta.name} (${ine}): ${anys.size} exercicis (${[...anys.keys()].sort().join(', ')})`
+    `${carpeta.nom} (${ine}): ${anys.size} exercicis (${[...anys.keys()].sort().join(', ')})`
   )
 }
 

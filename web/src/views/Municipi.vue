@@ -21,6 +21,16 @@ onMounted(async () => {
   carregat.value = true
 })
 
+function resumDe(tipus) {
+  const r = tipus.resum ?? {}
+  if (r.slots) {
+    return `${r.publicades} de ${r.slots} publicades · ${r.anuncis ?? 0} anuncis · ${formataNombre(
+      r.pagines ?? 0
+    )} pàgines`
+  }
+  return `${formataNombre(r.documents ?? 0)} documents · ${formataNombre(r.pagines ?? 0)} pàgines`
+}
+
 const json = computed(() =>
   municipi.value ? JSON.stringify(municipi.value, null, 2) : ''
 )
@@ -107,71 +117,59 @@ async function copia() {
       </section>
 
       <section v-if="ooff" class="bloc">
-        <h2>Ordenances fiscals</h2>
-        <p class="resum">
-          {{ ooff.resum.publicades }} de {{ ooff.resum.slots }} publicades ·
-          {{ ooff.resum.anuncis }} anuncis de modificació ·
-          {{ formataNombre(ooff.resum.pagines) }} pàgines transcrites.
-          <span class="mono">revisat {{ ooff.revisat }}</span>
-        </p>
+        <h2>Documents transcrits</h2>
 
-        <ul class="llista-ooff">
-          <li v-for="d in ooff.ooff" :key="d.id">
-            <RouterLink
-              v-if="d.estat === 'publicada'"
-              class="fila-ooff"
-              :to="`/municipi/${ine}/document/${d.id}`"
-            >
-              <span class="codi mono">{{ d.id }}</span>
-              <span class="nom-ooff">{{ d.titol }}</span>
-              <span class="detall mono">{{ d.pagines }} p.</span>
-            </RouterLink>
+        <div v-for="tipus in ooff.tipus" :key="tipus.id" class="tipus">
+          <h3 class="tipus-nom">{{ tipus.nom }}</h3>
+          <p class="resum">{{ resumDe(tipus) }}</p>
 
-            <RouterLink
-              v-else-if="d.estat === 'dins-anunci' || d.estat === 'modificada'"
-              class="fila-ooff parcial"
-              :to="`/municipi/${ine}/document/${d.dins_de}`"
-            >
-              <span class="codi mono">{{ d.id }}</span>
-              <span class="nom-ooff">Dins de l'anunci {{ d.dins_de }}</span>
-              <span class="detall mono">
-                {{ d.estat === 'modificada' ? 'només modificació' : 'text complet' }}
-              </span>
-            </RouterLink>
+          <template v-for="grup in tipus.grups" :key="grup.nom">
+            <h4 class="subtitol">{{ grup.nom }}</h4>
+            <ul class="llista-ooff">
+              <li v-for="d in grup.documents" :key="d.id">
+                <a
+                  v-if="d.extern"
+                  class="fila-ooff"
+                  :href="d.url"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <span class="codi mono">{{ d.id }}</span>
+                  <span class="nom-ooff">{{ d.titol }}</span>
+                  <span class="detall mono">{{ d.any }}</span>
+                </a>
 
-            <div v-else class="fila-ooff manca">
-              <span class="codi mono">{{ d.id }}</span>
-              <span class="nom-ooff">No publicada al portal</span>
-              <span class="detall mono">absent</span>
-            </div>
-          </li>
-        </ul>
+                <RouterLink
+                  v-else-if="d.estat === 'publicada'"
+                  class="fila-ooff"
+                  :to="`/municipi/${ine}/document/${d.id}`"
+                >
+                  <span class="codi mono">{{ d.id }}</span>
+                  <span class="nom-ooff">{{ d.titol }}</span>
+                  <span class="detall mono">{{ d.pagines ? `${d.pagines} p.` : '' }}</span>
+                </RouterLink>
 
-        <template v-if="ooff.exercicis?.length">
-          <h3 class="subtitol">Resums per exercici</h3>
-          <ul class="llista-ooff">
-            <li v-for="e in ooff.exercicis" :key="e.exercici">
-              <a class="fila-ooff" :href="e.cido" target="_blank" rel="noopener">
-                <span class="codi mono">{{ e.exercici }}</span>
-                <span class="nom-ooff">
-                  {{ e.resum ?? `Ordenances fiscals per a l'any ${e.exercici}` }}
-                </span>
-                <span class="detall mono">{{ e.data_publicacio }}</span>
-              </a>
-            </li>
-          </ul>
-        </template>
+                <RouterLink
+                  v-else-if="d.estat === 'dins-anunci' || d.estat === 'modificada'"
+                  class="fila-ooff parcial"
+                  :to="`/municipi/${ine}/document/${d.dins_de}`"
+                >
+                  <span class="codi mono">{{ d.id }}</span>
+                  <span class="nom-ooff">Dins de l'anunci {{ d.dins_de }}</span>
+                  <span class="detall mono">
+                    {{ d.estat === 'modificada' ? 'només modificació' : 'text complet' }}
+                  </span>
+                </RouterLink>
 
-        <h3 class="subtitol">Anuncis de modificació</h3>
-        <ul class="llista-ooff">
-          <li v-for="a in ooff.anuncis" :key="a.id">
-            <RouterLink class="fila-ooff" :to="`/municipi/${ine}/document/${a.id}`">
-              <span class="codi mono">{{ a.id }}</span>
-              <span class="nom-ooff">{{ a.titol }}</span>
-              <span class="detall mono">{{ a.pagines }} p.</span>
-            </RouterLink>
-          </li>
-        </ul>
+                <div v-else class="fila-ooff manca">
+                  <span class="codi mono">{{ d.id }}</span>
+                  <span class="nom-ooff">No publicada al portal</span>
+                  <span class="detall mono">absent</span>
+                </div>
+              </li>
+            </ul>
+          </template>
+        </div>
       </section>
 
       <section v-else-if="carregat" class="bloc">
@@ -333,8 +331,23 @@ pre {
   line-height: 1.5;
 }
 
+.tipus {
+  padding-top: 1.5rem;
+  border-top: var(--vora);
+}
+
+.tipus:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.tipus-nom {
+  font-size: 1.2rem;
+  margin: 0 0 0.4rem;
+}
+
 .resum {
-  margin: 0 0 1.5rem;
+  margin: 0 0 1.25rem;
   color: var(--ink-soft);
   font-size: 0.9rem;
   max-width: 62ch;

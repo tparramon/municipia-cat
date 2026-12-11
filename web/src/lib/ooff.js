@@ -18,7 +18,13 @@ export async function documentsDe(ine) {
 
 export function documentPerId(dades, id) {
   if (!dades) return null
-  return [...dades.ooff, ...dades.anuncis].find((d) => d.id === id) ?? null
+  for (const tipus of dades.tipus ?? []) {
+    for (const grup of tipus.grups ?? []) {
+      const trobat = grup.documents.find((d) => d.id === id)
+      if (trobat) return { ...trobat, tipus: tipus.nom }
+    }
+  }
+  return null
 }
 
 export async function htmlDe(slug, id) {
@@ -34,4 +40,5 @@ export const ESTATS = {
   modificada: 'Només la modificació',
   'no-publicada': 'No publicada',
 }
+
 

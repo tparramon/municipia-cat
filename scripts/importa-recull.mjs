@@ -11,7 +11,7 @@ import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const DESTI = resolve(ARREL, 'dades/balenya')
+const DESTI = resolve(ARREL, 'dades/ordenances-fiscals/balenya')
 const FONT_PORTAL =
   'https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals'
 const REVISAT = '2026-12-11'

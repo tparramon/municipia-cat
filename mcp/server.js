@@ -25,44 +25,61 @@ const META = DADES.meta
 const CARPETA_DADES = new URL('../dades/', import.meta.url)
 const INDEXOS = (() => {
   const mapa = new Map()
-  let entrades = []
+  let tipusEntrades = []
   try {
-    entrades = readdirSync(CARPETA_DADES, { withFileTypes: true })
+    tipusEntrades = readdirSync(CARPETA_DADES, { withFileTypes: true })
   } catch {
     return mapa
   }
-  for (const entrada of entrades) {
-    if (!entrada.isDirectory()) continue
+  for (const tipusEntrada of tipusEntrades) {
+    if (!tipusEntrada.isDirectory()) continue
+    let municipis = []
     try {
-      const index = JSON.parse(
-        readFileSync(new URL(`${entrada.name}/_index.json`, CARPETA_DADES), 'utf8')
-      )
-      mapa.set(index.municipi.ine, { ...index, carpeta: entrada.name })
+      municipis = readdirSync(new URL(`${tipusEntrada.name}/`, CARPETA_DADES), {
+        withFileTypes: true,
+      })
     } catch {
-      // carpeta sense index, s'ignora
+      continue
+    }
+    for (const municipiEntrada of municipis) {
+      if (!municipiEntrada.isDirectory()) continue
+      try {
+        const carpeta = `${tipusEntrada.name}/${municipiEntrada.name}`
+        const index = JSON.parse(readFileSync(new URL(`${carpeta}/_index.json`, CARPETA_DADES), 'utf8'))
+        const ine = index.municipi.ine
+        if (!mapa.has(ine)) mapa.set(ine, { municipi: index.municipi, tipus: {} })
+        mapa.get(ine).tipus[tipusEntrada.name] = { ...index, carpeta }
+      } catch {
+        // carpeta sense index, s'ignora
+      }
     }
   }
   return mapa
 })()
 
 function indexMunicipi(ine) {
-  const index = INDEXOS.get(String(ine).trim())
-  if (!index) {
+  const entrada = INDEXOS.get(String(ine).trim())
+  if (!entrada) {
     const amb = [...INDEXOS.keys()].join(', ')
     throw new Error(
       `El municipi ${ine} no te documents transcrits. Municipis disponibles: ${amb || 'cap'}.`
     )
   }
-  return index
+  return entrada
 }
 
-function textDocument(index, id) {
-  const doc = [...index.ooff, ...index.anuncis].find((d) => d.id === id)
-  if (!doc) {
-    throw new Error(`No existeix el document ${id} a ${index.municipi.nom}.`)
+function documentsDeTipus(index) {
+  return [...(index.ooff ?? []), ...(index.anuncis ?? []), ...(index.documents ?? [])]
+}
+
+function textDocument(entrada, id) {
+  for (const [tipus, index] of Object.entries(entrada.tipus)) {
+    const doc = documentsDeTipus(index).find((d) => d.id === id)
+    if (!doc) continue
+    const cru = readFileSync(new URL(`${index.carpeta}/${doc.fitxer}`, CARPETA_DADES), 'utf8')
+    return { doc, tipus, cos: cru.replace(/^---\n[\s\S]*?\n---\n/, '').trim() }
   }
-  const cru = readFileSync(new URL(`${index.carpeta}/${doc.fitxer}`, CARPETA_DADES), 'utf8')
-  return { doc, cos: cru.replace(/^---\n[\s\S]*?\n---\n/, '').trim() }
+  throw new Error(`No existeix el document ${id} a ${entrada.municipi.nom}.`)
 }
 
 function exercicisDe(index) {
@@ -382,52 +399,51 @@ server.registerTool(
     annotations: READ_ONLY,
   },
   toolHandler(async (args) => {
-    const index = indexMunicipi(args.ine)
-    const output = {
-      municipi: index.municipi,
-      revisat: index.revisat,
-      resum: index.resum,
-      font: index.font,
-      exercicis: exercicisDe(index),
-      ooff: index.ooff.map((d) => ({
+    const entrada = indexMunicipi(args.ine)
+    const tipus = Object.entries(entrada.tipus).map(([id, index]) => ({
+      id,
+      resum: index.resum ?? {},
+      documents: documentsDeTipus(index).map((d) => ({
         id: d.id,
-        titol: d.titol,
-        estat: d.estat,
-        exercici: d.exercici,
-        pagines: d.pagines,
+        titol: d.titol ?? null,
+        estat: d.estat ?? null,
+        any: d.any ?? d.exercici ?? null,
+        pagines: d.pagines ?? null,
+        url: d.url ?? null,
         dins_de: d.dins_de ?? null,
       })),
-      anuncis: index.anuncis.map((d) => ({
-        id: d.id,
-        titol: d.titol,
-        exercici: d.exercici,
-        pagines: d.pagines,
-      })),
-    }
+      exercicis: exercicisDe(index),
+    }))
+    const output = { municipi: entrada.municipi, tipus }
+
     if (args.response_format === 'json') {
       return textResult(JSON.stringify(output, null, 2))
     }
-    const linies = [
-      `# ${index.municipi.nom} · ordenances fiscals`,
-      '',
-      `${output.resum.publicades} de ${output.resum.slots} publicades · ${output.resum.dins_anunci} dins d un anunci · ${output.resum.modificades ?? 0} nomes modificacio · ${output.resum.no_publicades} no publicades · revisat ${index.revisat}`,
-      '',
-      '| Id | Titol | Estat | Pagines |',
-      '|---|---|---|---|',
-    ]
-    for (const d of output.ooff) {
-      const estat = d.dins_de ? `${d.estat} (${d.dins_de})` : d.estat
-      linies.push(`| ${d.id} | ${d.titol ?? '—'} | ${estat} | ${d.pagines ?? '—'} |`)
-    }
-    linies.push('', '## Anuncis de modificacio', '', '| Id | Titol | Pagines |', '|---|---|---|')
-    for (const a of output.anuncis) {
-      linies.push(`| ${a.id} | ${a.titol} | ${a.pagines ?? '—'} |`)
-    }
-    if (output.exercicis.length > 0) {
-      linies.push('', '## Resums per exercici', '', '| Exercici | Publicat | Fitxa oficial |', '|---|---|---|')
-      for (const e of output.exercicis) {
-        linies.push(`| ${e.exercici} | ${e.data_publicacio ?? '—'} | ${e.cido ?? '—'} |`)
+
+    const linies = [`# ${entrada.municipi.nom}`, '']
+    for (const t of tipus) {
+      linies.push(`## ${t.id}`, '')
+      const r = t.resum
+      if (r.slots) {
+        linies.push(
+          `${r.publicades ?? 0} de ${r.slots} publicades · ${r.dins_anunci ?? 0} dins d un anunci · ${r.modificades ?? 0} nomes modificacio · ${r.no_publicades ?? 0} no publicades`,
+          ''
+        )
+      } else if (r.documents) {
+        linies.push(`${r.documents} documents · ${r.pagines ?? 0} pagines`, '')
       }
+      linies.push('| Id | Titol | Estat | Pagines |', '|---|---|---|---|')
+      for (const d of t.documents) {
+        const estat = d.dins_de ? `${d.estat} (${d.dins_de})` : d.estat
+        linies.push(`| ${d.id} | ${d.titol ?? '—'} | ${estat ?? '—'} | ${d.pagines ?? '—'} |`)
+      }
+      if (t.exercicis.length > 0) {
+        linies.push('', '| Exercici | Publicat | Fitxa oficial |', '|---|---|---|')
+        for (const e of t.exercicis) {
+          linies.push(`| ${e.exercici} | ${e.data_publicacio ?? '—'} | ${e.cido ?? '—'} |`)
+        }
+      }
+      linies.push('')
     }
     return textResult(linies.join('\n'))
   })
@@ -447,18 +463,19 @@ server.registerTool(
     annotations: READ_ONLY,
   },
   toolHandler(async (args) => {
-    const index = indexMunicipi(args.ine)
-    const { doc, cos } = textDocument(index, args.id)
+    const entrada = indexMunicipi(args.ine)
+    const { doc, tipus, cos } = textDocument(entrada, args.id)
     if (args.response_format === 'json') {
       return textResult(
         JSON.stringify(
           {
-            municipi: index.municipi,
+            municipi: entrada.municipi,
             document: {
               id: doc.id,
+              tipus,
               titol: doc.titol,
               estat: doc.estat,
-              exercici: doc.exercici,
+              exercici: doc.exercici ?? doc.any ?? null,
               pagines: doc.pagines,
               url: doc.url ?? null,
               motiu: doc.motiu ?? null,
@@ -473,7 +490,7 @@ server.registerTool(
     const capcalera =
       doc.estat === 'no-publicada'
         ? `# ${doc.id} — no publicada\n\n**Avis:** ${doc.motiu}\n\n`
-        : `# ${doc.id} — ${doc.titol}\n\n> ${index.municipi.nom} · ${doc.exercici ?? 'any desconegut'} · ${doc.pagines ?? '?'} pagines${
+        : `# ${doc.id} — ${doc.titol}\n\n> ${entrada.municipi.nom} · ${doc.exercici ?? doc.any ?? 'any desconegut'} · ${doc.pagines ?? '?'} pagines${
             doc.url ? ` · original: ${doc.url}` : ''
           }\n\n`
     return textResult(`${capcalera}${cos}`)
@@ -495,29 +512,31 @@ server.registerTool(
     annotations: READ_ONLY,
   },
   toolHandler(async (args) => {
-    const indexos = args.ine ? [indexMunicipi(args.ine)] : [...INDEXOS.values()]
-    if (indexos.length === 0) throw new Error('Encara no hi ha cap document transcrit.')
+    const entrades = args.ine ? [indexMunicipi(args.ine)] : [...INDEXOS.values()]
+    if (entrades.length === 0) throw new Error('Encara no hi ha cap document transcrit.')
     const agulles = normalitza(args.consulta).split(/\s+/).filter(Boolean)
     if (agulles.length === 0) throw new Error('La consulta es buida.')
     const trobats = []
-    for (const index of indexos) {
-      for (const meta of [...index.ooff, ...index.anuncis]) {
-        if (meta.estat === 'no-publicada') continue
-        const { cos } = textDocument(index, meta.id)
-        for (const bloc of cos.split(/\n{2,}/)) {
-          const net = normalitza(bloc)
-          if (bloc.trim().length < 40) continue
-          let encerts = 0
-          for (const agulla of agulles) if (net.includes(agulla)) encerts += 1
-          if (encerts === 0) continue
-          trobats.push({
-            ine: index.municipi.ine,
-            municipi: index.municipi.nom,
-            id: meta.id,
-            titol: meta.titol,
-            encerts,
-            text: bloc.trim(),
-          })
+    for (const entrada of entrades) {
+      for (const index of Object.values(entrada.tipus)) {
+        for (const meta of documentsDeTipus(index)) {
+          if (meta.estat === 'no-publicada') continue
+          const { cos } = textDocument(entrada, meta.id)
+          for (const bloc of cos.split(/\n{2,}/)) {
+            const net = normalitza(bloc)
+            if (bloc.trim().length < 40) continue
+            let encerts = 0
+            for (const agulla of agulles) if (net.includes(agulla)) encerts += 1
+            if (encerts === 0) continue
+            trobats.push({
+              ine: entrada.municipi.ine,
+              municipi: entrada.municipi.nom,
+              id: meta.id,
+              titol: meta.titol,
+              encerts,
+              text: bloc.trim(),
+            })
+          }
         }
       }
     }

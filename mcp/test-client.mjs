@@ -98,12 +98,16 @@ try {
       })
     )
   )
-  assert.equal(docs.resum.slots, 37)
-  assert.equal(docs.resum.publicades, 30)
-  assert.equal(docs.resum.modificades, 1)
-  assert.equal(docs.resum.no_publicades, 5)
-  assert.equal(docs.exercicis.length, 3)
-  console.log('documents', docs.resum)
+  assert.equal(docs.tipus.length, 2)
+  const ooff = docs.tipus.find((t) => t.id === 'ordenances-fiscals')
+  assert.equal(ooff.resum.slots, 37)
+  assert.equal(ooff.resum.publicades, 30)
+  assert.equal(ooff.resum.modificades, 1)
+  assert.equal(ooff.resum.no_publicades, 5)
+  assert.equal(ooff.exercicis.length, 3)
+  const urbanisme = docs.tipus.find((t) => t.id === 'planejament-urbanistic')
+  assert.equal(urbanisme.documents.length, 2)
+  console.log('documents', ooff.resum, 'urbanisme', urbanisme.resum)
 
   const of01 = firstText(
     await client.callTool({
