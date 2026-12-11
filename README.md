@@ -22,10 +22,10 @@ encara sense executar. Res del que hi ha aquí toca altres projectes.
 web/        Aplicació Vue 3 + Vite (directori públic, sense autenticació)
 mcp/        Servidor MCP en stdio (@municipia/mcp)
 ingest/     Canonada d'ingesta en Python (scraping + PDF a markdown)
-dades/      Dades generades i versionades (municipis.json)
+dades/      Directori de municipis i documents transcrits, versionats
 identitat/  Logotips, icones, imatge social i normes de marca
 supabase/   Esquema de la base de dades
-scripts/    Generadors de dades i d'identitat
+scripts/    Generadors de dades, d'identitat i de l'índex web
 docs/       Arquitectura i notes
 ```
 

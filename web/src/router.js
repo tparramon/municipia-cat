@@ -6,6 +6,12 @@ export const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: '/', name: 'llistat', component: Llistat },
+    {
+      path: '/municipi/:ine/document/:id',
+      name: 'document',
+      component: () => import('./views/Document.vue'),
+      props: true,
+    },
     { path: '/municipi/:ine', name: 'municipi', component: Municipi, props: true },
     {
       path: '/mcp',

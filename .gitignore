@@ -19,6 +19,13 @@ __pycache__/
 .uv/
 .pytest_cache/
 
+# Generat: surt de dades/balenya a cada build
+web/src/dades/
+
+# Corpus d'origen: mai al repositori
+dades/locals/
+*.pdf
+
 # Sistema
 .DS_Store
 *.log

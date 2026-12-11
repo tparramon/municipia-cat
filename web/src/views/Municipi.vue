@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
 import { formataNombre } from '@/lib/dades.js'
+import { documentsDe } from '@/lib/ooff.js'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -11,6 +12,8 @@ const props = defineProps({
 const municipi = computed(() =>
   directori.municipis.find((m) => m.ine === props.ine)
 )
+
+const ooff = computed(() => documentsDe(props.ine))
 
 const json = computed(() =>
   municipi.value ? JSON.stringify(municipi.value, null, 2) : ''
@@ -97,7 +100,53 @@ async function copia() {
         </ul>
       </section>
 
-      <section class="bloc">
+      <section v-if="ooff" class="bloc">
+        <h2>Ordenances fiscals</h2>
+        <p class="resum">
+          {{ ooff.resum.publicades }} de {{ ooff.resum.slots }} publicades ·
+          {{ ooff.resum.anuncis }} anuncis de modificació ·
+          {{ formataNombre(ooff.resum.pagines) }} pàgines transcrites.
+          <span class="mono">revisat {{ ooff.revisat }}</span>
+        </p>
+
+        <ul class="llista-ooff">
+          <li v-for="d in ooff.ooff" :key="d.id">
+            <RouterLink
+              v-if="d.estat !== 'no-publicada'"
+              class="fila-ooff"
+              :to="`/municipi/${ine}/document/${d.id}`"
+            >
+              <span class="codi mono">{{ d.id }}</span>
+              <span class="nom-ooff">
+                {{ d.titol ?? `Dins de l'anunci ${d.dins_de}` }}
+              </span>
+              <span class="detall mono">
+                <template v-if="d.estat === 'dins-anunci'">anunci {{ d.dins_de }}</template>
+                <template v-else>{{ d.pagines }} p.</template>
+              </span>
+            </RouterLink>
+
+            <div v-else class="fila-ooff manca">
+              <span class="codi mono">{{ d.id }}</span>
+              <span class="nom-ooff">No publicada al portal</span>
+              <span class="detall mono">absent</span>
+            </div>
+          </li>
+        </ul>
+
+        <h3 class="subtitol">Anuncis de modificació</h3>
+        <ul class="llista-ooff">
+          <li v-for="a in ooff.anuncis" :key="a.id">
+            <RouterLink class="fila-ooff" :to="`/municipi/${ine}/document/${a.id}`">
+              <span class="codi mono">{{ a.id }}</span>
+              <span class="nom-ooff">{{ a.titol }}</span>
+              <span class="detall mono">{{ a.pagines }} p.</span>
+            </RouterLink>
+          </li>
+        </ul>
+      </section>
+
+      <section v-else class="bloc">
         <h2>Documents</h2>
         <div class="targeta buit">
           <p>
@@ -254,6 +303,75 @@ pre {
   overflow-x: auto;
   font-size: 0.78rem;
   line-height: 1.5;
+}
+
+.resum {
+  margin: 0 0 1.5rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  max-width: 62ch;
+}
+
+.resum .mono {
+  color: var(--ink-faint);
+  font-size: 0.75rem;
+}
+
+.subtitol {
+  margin: 2.5rem 0 0.75rem;
+  font-size: 1.05rem;
+}
+
+.llista-ooff {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: var(--vora);
+}
+
+.fila-ooff {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) 6rem;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.6rem 0.25rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+a.fila-ooff:hover {
+  background: var(--paper-alt);
+  color: var(--ink);
+}
+
+a.fila-ooff:hover .codi {
+  color: var(--accent);
+}
+
+.fila-ooff .codi {
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+}
+
+.nom-ooff {
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+.detall {
+  text-align: right;
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+
+.manca {
+  color: var(--ink-faint);
+}
+
+.manca .nom-ooff {
+  text-decoration: line-through;
+  text-decoration-color: var(--rule-strong);
 }
 
 .buit {

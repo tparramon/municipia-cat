@@ -21,8 +21,11 @@ try {
   const eines = await client.listTools()
   const noms = eines.tools.map((eina) => eina.name).sort()
   assert.deepEqual(noms, [
+    'municipia_cerca_documents',
     'municipia_cercar',
     'municipia_comarques',
+    'municipia_document',
+    'municipia_documents',
     'municipia_font',
     'municipia_municipi',
   ])
@@ -86,6 +89,48 @@ try {
   )
   assert.equal(buit.total, 0)
   console.log('cerca buida', buit.total)
+
+  const docs = JSON.parse(
+    firstText(
+      await client.callTool({
+        name: 'municipia_documents',
+        arguments: { ine: '08017', response_format: 'json' },
+      })
+    )
+  )
+  assert.equal(docs.resum.slots, 37)
+  assert.equal(docs.resum.publicades, 30)
+  assert.equal(docs.resum.no_publicades, 6)
+  console.log('documents', docs.resum)
+
+  const of01 = firstText(
+    await client.callTool({
+      name: 'municipia_document',
+      arguments: { ine: '08017', id: 'OF-01' },
+    })
+  )
+  assert.match(of01, /Article 1/)
+  assert.match(of01, /\[OF-01 · p\. 1\]/)
+
+  const manca = firstText(
+    await client.callTool({
+      name: 'municipia_document',
+      arguments: { ine: '08017', id: 'OF-09' },
+    })
+  )
+  assert.match(manca, /no publicada/)
+  console.log('document OF-01 i OF-09 ok')
+
+  const cercaDocs = JSON.parse(
+    firstText(
+      await client.callTool({
+        name: 'municipia_cerca_documents',
+        arguments: { consulta: 'fotovoltaica', ine: '08017', response_format: 'json' },
+      })
+    )
+  )
+  assert.ok(cercaDocs.total > 0, 'la cerca hauria de trobar fragments')
+  console.log('cerca documents', cercaDocs.total, 'fragments')
 
   console.log('MCP OK')
 } finally {

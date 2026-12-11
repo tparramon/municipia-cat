@@ -6,7 +6,7 @@
  * - Nomes lectura: exposa dades publiques, no escriu res.
  * - La font i la llicencia viatgen amb cada resposta perque l'agent pugui citar.
  */
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
@@ -20,6 +20,50 @@ const DADES = JSON.parse(
 )
 const MUNICIPIS = DADES.municipis
 const META = DADES.meta
+
+// Indexos dels municipis amb documents transcrits a dades/<municipi>/_index.json
+const CARPETA_DADES = new URL('../dades/', import.meta.url)
+const INDEXOS = (() => {
+  const mapa = new Map()
+  let entrades = []
+  try {
+    entrades = readdirSync(CARPETA_DADES, { withFileTypes: true })
+  } catch {
+    return mapa
+  }
+  for (const entrada of entrades) {
+    if (!entrada.isDirectory()) continue
+    try {
+      const index = JSON.parse(
+        readFileSync(new URL(`${entrada.name}/_index.json`, CARPETA_DADES), 'utf8')
+      )
+      mapa.set(index.municipi.ine, { ...index, carpeta: entrada.name })
+    } catch {
+      // carpeta sense index, s'ignora
+    }
+  }
+  return mapa
+})()
+
+function indexMunicipi(ine) {
+  const index = INDEXOS.get(String(ine).trim())
+  if (!index) {
+    const amb = [...INDEXOS.keys()].join(', ')
+    throw new Error(
+      `El municipi ${ine} no te documents transcrits. Municipis disponibles: ${amb || 'cap'}.`
+    )
+  }
+  return index
+}
+
+function textDocument(index, id) {
+  const doc = [...index.ooff, ...index.anuncis].find((d) => d.id === id)
+  if (!doc) {
+    throw new Error(`No existeix el document ${id} a ${index.municipi.nom}.`)
+  }
+  const cru = readFileSync(new URL(`${index.carpeta}/${doc.fitxer}`, CARPETA_DADES), 'utf8')
+  return { doc, cos: cru.replace(/^---\n[\s\S]*?\n---\n/, '').trim() }
+}
 
 const server = new McpServer({ name: SERVER_NAME, version: SERVER_VERSION })
 
@@ -293,6 +337,168 @@ server.registerTool(
       '',
       `Documents indexats: ${output.documents_indexats}.`,
     ]
+    return textResult(linies.join('\n'))
+  })
+)
+
+server.registerTool(
+  'municipia_documents',
+  {
+    title: 'Documents transcrits d un municipi',
+    description:
+      'Llista les ordenances fiscals d un municipi amb el seu estat: publicada, dins dun anunci o no publicada. Les absencies tambe son registres datats. Nomes lectura.',
+    inputSchema: {
+      ine: z.string().min(1).describe('Codi INE de 5 digits, per exemple 08017.'),
+      response_format: responseFormatSchema,
+    },
+    annotations: READ_ONLY,
+  },
+  toolHandler(async (args) => {
+    const index = indexMunicipi(args.ine)
+    const output = {
+      municipi: index.municipi,
+      revisat: index.revisat,
+      resum: index.resum,
+      font: index.font,
+      ooff: index.ooff.map((d) => ({
+        id: d.id,
+        titol: d.titol,
+        estat: d.estat,
+        exercici: d.exercici,
+        pagines: d.pagines,
+        dins_de: d.dins_de ?? null,
+      })),
+      anuncis: index.anuncis.map((d) => ({
+        id: d.id,
+        titol: d.titol,
+        exercici: d.exercici,
+        pagines: d.pagines,
+      })),
+    }
+    if (args.response_format === 'json') {
+      return textResult(JSON.stringify(output, null, 2))
+    }
+    const linies = [
+      `# ${index.municipi.nom} · ordenances fiscals`,
+      '',
+      `${output.resum.publicades} de ${output.resum.slots} publicades · ${output.resum.dins_anunci} dins d un anunci · ${output.resum.no_publicades} no publicades · revisat ${index.revisat}`,
+      '',
+      '| Id | Titol | Estat | Pagines |',
+      '|---|---|---|---|',
+    ]
+    for (const d of output.ooff) {
+      const estat = d.dins_de ? `${d.estat} (${d.dins_de})` : d.estat
+      linies.push(`| ${d.id} | ${d.titol ?? '—'} | ${estat} | ${d.pagines ?? '—'} |`)
+    }
+    linies.push('', '## Anuncis de modificacio', '', '| Id | Titol | Pagines |', '|---|---|---|')
+    for (const a of output.anuncis) {
+      linies.push(`| ${a.id} | ${a.titol} | ${a.pagines ?? '—'} |`)
+    }
+    return textResult(linies.join('\n'))
+  })
+)
+
+server.registerTool(
+  'municipia_document',
+  {
+    title: 'Text d una ordenanca o anunci',
+    description:
+      'Retorna el text complet transcrit dun document, amb les marques de pagina de l original. Nomes lectura.',
+    inputSchema: {
+      ine: z.string().min(1).describe('Codi INE del municipi.'),
+      id: z.string().min(1).describe('Identificador, per exemple OF-01 o A7.'),
+      response_format: responseFormatSchema,
+    },
+    annotations: READ_ONLY,
+  },
+  toolHandler(async (args) => {
+    const index = indexMunicipi(args.ine)
+    const { doc, cos } = textDocument(index, args.id)
+    if (args.response_format === 'json') {
+      return textResult(
+        JSON.stringify(
+          {
+            municipi: index.municipi,
+            document: {
+              id: doc.id,
+              titol: doc.titol,
+              estat: doc.estat,
+              exercici: doc.exercici,
+              pagines: doc.pagines,
+              url: doc.url ?? null,
+              motiu: doc.motiu ?? null,
+            },
+            markdown: cos,
+          },
+          null,
+          2
+        )
+      )
+    }
+    const capcalera =
+      doc.estat === 'no-publicada'
+        ? `# ${doc.id} — no publicada\n\n**Avis:** ${doc.motiu}\n\n`
+        : `# ${doc.id} — ${doc.titol}\n\n> ${index.municipi.nom} · ${doc.exercici ?? 'any desconegut'} · ${doc.pagines ?? '?'} pagines${
+            doc.url ? ` · original: ${doc.url}` : ''
+          }\n\n`
+    return textResult(`${capcalera}${cos}`)
+  })
+)
+
+server.registerTool(
+  'municipia_cerca_documents',
+  {
+    title: 'Cercar dins dels documents transcrits',
+    description:
+      'Cerca text dins de les ordenances i anuncis ja transcrits i retorna els fragments que hi coincideixen, amb el document i la pagina. Nomes lectura.',
+    inputSchema: {
+      consulta: z.string().min(2).max(200).describe('Text a buscar, per exemple "bonificacio fotovoltaica".'),
+      ine: z.string().optional().describe('Limita la cerca a un municipi.'),
+      limit: z.number().int().min(1).max(20).default(5).describe('Maxim de fragments.'),
+      response_format: responseFormatSchema,
+    },
+    annotations: READ_ONLY,
+  },
+  toolHandler(async (args) => {
+    const indexos = args.ine ? [indexMunicipi(args.ine)] : [...INDEXOS.values()]
+    if (indexos.length === 0) throw new Error('Encara no hi ha cap document transcrit.')
+    const agulles = normalitza(args.consulta).split(/\s+/).filter(Boolean)
+    if (agulles.length === 0) throw new Error('La consulta es buida.')
+    const trobats = []
+    for (const index of indexos) {
+      for (const meta of [...index.ooff, ...index.anuncis]) {
+        if (meta.estat === 'no-publicada') continue
+        const { cos } = textDocument(index, meta.id)
+        for (const bloc of cos.split(/\n{2,}/)) {
+          const net = normalitza(bloc)
+          if (bloc.trim().length < 40) continue
+          let encerts = 0
+          for (const agulla of agulles) if (net.includes(agulla)) encerts += 1
+          if (encerts === 0) continue
+          trobats.push({
+            ine: index.municipi.ine,
+            municipi: index.municipi.nom,
+            id: meta.id,
+            titol: meta.titol,
+            encerts,
+            text: bloc.trim(),
+          })
+        }
+      }
+    }
+    trobats.sort((a, b) => b.encerts - a.encerts || a.text.length - b.text.length)
+    const resultats = trobats.slice(0, args.limit)
+    const output = { consulta: args.consulta, total: trobats.length, count: resultats.length, resultats }
+    if (args.response_format === 'json') {
+      return textResult(JSON.stringify(output, null, 2))
+    }
+    if (resultats.length === 0) {
+      return textResult(`Cap fragment coincideix amb "${args.consulta}".`)
+    }
+    const linies = [`# ${output.count} de ${output.total} fragments`, '']
+    for (const r of resultats) {
+      linies.push(`## ${r.id} · ${r.titol ?? 'sense titol'}`, '', `> ${r.municipi}`, '', r.text, '')
+    }
     return textResult(linies.join('\n'))
   })
 )

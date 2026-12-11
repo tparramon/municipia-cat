@@ -50,6 +50,38 @@ PNG de `identitat/` són generats: no s'editen a mà.
 Qualsevol superficie nova (una pagina, un correu, una captura) ha de sortir
 d'aquests actius i d'aquesta paleta.
 
+## Documents transcrits
+
+`dades/<municipi>/` és la font de veritat dels documents. Es versiona al
+repositori perquè cada canvi de transcripció sigui revisable en un diff. La base
+de dades i la web són índexs derivats que es poden reconstruir sempre.
+
+```
+dades/balenya/
+  _municipi.yaml        metadades del municipi i del portal
+  ooff/OF-01..OF-37.md  una posicio per ordenanca, sempre 37
+  anuncis/A1..A8.md     anuncis de modificacio
+  _index.json           generat; si canvia, es revisa
+```
+
+Regles:
+
+1. **Les 37 posicions existeixen sempre.** Una ordenanca que no es troba no és un
+   forat: és un fitxer amb `estat: no-publicada`, el motiu i on s'ha buscat.
+2. **Cada document porta la seva font**: url del portal, fitxer, pagines i hash
+   quan n'hi hagi.
+3. **Cap PDF al repositori.** Nomes text i metadades.
+4. **`_index.json` no s'edita a mà.** Es regenera i es comiteja perque la CI
+   pugui detectar que no ha quedat desfasat.
+5. **Canvis de text = canvi de transcripcio.** Si es corregeix una paraula, va en
+   un commit propi que es pugui revisar.
+
+Per tornar a derivar els fitxers a partir del recull editorial original:
+
+```bash
+npm run importa -- "/ruta/al/recull.md"
+```
+
 ## Estructura
 
 ```
