@@ -3,8 +3,9 @@
 ## Concepte
 
 L'arc de mig punt és el **portal**. És el que separa el carrer de la casa de la
-vila, i és literalment el que dona nom als portals de transparència. Les quatre
-barres són la senyera: el lloc és Catalunya i no calen més paraules per dir-ho.
+vila, i és literalment el que dona nom als portals de transparència. A dins hi va
+la senyera, amb el camp groc i les quatre barres vermelles: el lloc és Catalunya
+i no calen més paraules per dir-ho.
 
 El símbol és geometria pura, sense imatges ni efectes, perquè ha de funcionar
 igual a 16 píxels que a tres metres.
@@ -13,12 +14,18 @@ igual a 16 píxels que a tres metres.
 
 | Nom | Hex | Ús |
 |---|---|---|
-| Blau MunicipIA | `#152A4C` | Color principal. Fons de l'App i text del logotip |
-| Vermell senyera | `#C8102E` | Només les barres de l'arc i accents |
-| Blanc | `#FFFFFF` | Arc sobre fons fosc |
+| Negre MunicipIA | `#14120F` | Arc, text del logotip i fons de l'App |
+| Groc senyera | `#FFCD00` | El camp de l'arc |
+| Vermell senyera | `#DA121A` | Les quatre barres |
 | Crema | `#F7F3EA` | Fons de la web i de les peces socials |
+| Blanc | `#FFFFFF` | Versions sobre fons fosc |
 
-El vermell no s'ha de fer servir per a text corregut ni per a botons. És un
+El groc i el vermell són els de la senyera. **No s'hi afegeix cap blau**: blau
+fosc amb vermell llegeix com a blaugrana, no com a Catalunya. Un arc amb barres
+vermelles sobre blanc també es confon amb un escut d'equip. El camp ha de ser
+groc i prou.
+
+El vermell no s'ha de fer servir per a text corregut ni per a botons grans. És un
 accent, no un color de marca genèric.
 
 ## Tipografia
@@ -43,7 +50,7 @@ instal·lada, com ara impressió o factures.
 |---|---|
 | `simbol/simbol.svg` | Símbol principal, amb dovelles i capitells |
 | `simbol/simbol-simplificat.svg` | Sense detall, per a mides molt petites |
-| `simbol/simbol-monocrom-blau.svg` | Una sola tinta, per a fons clars |
+| `simbol/simbol-monocrom-negre.svg` | Una sola tinta, per a fons clars |
 | `simbol/simbol-monocrom-blanc.svg` | Una sola tinta, per a fons foscos |
 | `logotip/logotip-principal.svg` | Símbol + CATALUNYA + MUNICIPIA + lema |
 | `logotip/logotip-horitzontal.svg` | Símbol + MUNICIPIA, sense lema |

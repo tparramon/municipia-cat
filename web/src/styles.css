@@ -6,8 +6,8 @@
   --ink-faint: #8a8375;
   --rule: #dcd4c4;
   --rule-strong: #b9af9a;
-  --accent: #8e2b1c;
-  --accent-soft: #f2e4de;
+  --accent: #da121a;
+  --accent-soft: #fbeae8;
   --green: #2e4a3a;
 
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
@@ -103,7 +103,6 @@ h3 {
   height: 1.75rem;
   width: auto;
   color: var(--ink);
-  --marca-vermell: #c8102e;
 }
 
 .marca-nom {

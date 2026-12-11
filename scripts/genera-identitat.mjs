@@ -10,8 +10,9 @@ import { fileURLToPath } from 'node:url'
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
 export const PALETA = {
-  blau: '#152A4C',
-  vermell: '#C8102E',
+  negre: '#14120F',
+  groc: '#FFCD00',
+  vermell: '#DA121A',
   blanc: '#FFFFFF',
   crema: '#F7F3EA',
 }
@@ -26,9 +27,9 @@ const G = {
   fonsY: 138,
   vbAmple: 120,
   vbAlt: 146,
-  barra: 9,
-  separacio: 7,
-  marge: 4.5,
+  barra: 8,
+  separacio: 8,
+  marge: 5,
   segments: 9,
   escletxa: 1.8,
 }
@@ -101,21 +102,30 @@ function barres(color) {
   return rects.join('')
 }
 
-function clipObertura() {
-  const { springY, rI, baseY } = G
+function oberturaPath() {
+  const { cx, springY, rI, baseY } = G
   return [
-    `<clipPath id="obertura">`,
-    `<path d="M${G.cx - rI},${baseY} L${G.cx - rI},${springY}`,
-    `A${rI},${rI} 0 0 1 ${G.cx + rI},${springY}`,
-    `L${G.cx + rI},${baseY} Z"/>`,
-    `</clipPath>`,
+    `M${cx - rI},${baseY}`,
+    `L${cx - rI},${springY}`,
+    `A${rI},${rI} 0 0 1 ${cx + rI},${springY}`,
+    `L${cx + rI},${baseY}`,
+    'Z',
   ].join(' ')
+}
+
+function clipObertura() {
+  return `<clipPath id="obertura"><path d="${oberturaPath()}"/></clipPath>`
 }
 
 const TIPUS =
   "'Archivo','Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif"
 
-function simbolMarkup({ principal = PALETA.blau, barra = PALETA.vermell, detall = true } = {}) {
+function simbolMarkup({
+  principal = PALETA.negre,
+  barra = PALETA.vermell,
+  camp = PALETA.groc,
+  detall = true,
+} = {}) {
   const trossos = []
   if (detall) {
     trossos.push(dovelles(principal))
@@ -132,6 +142,7 @@ function simbolMarkup({ principal = PALETA.blau, barra = PALETA.vermell, detall 
   } else {
     trossos.push(anellSencer(principal))
   }
+  if (camp) trossos.push(`<path d="${oberturaPath()}" fill="${camp}"/>`)
   trossos.push(clipObertura())
   trossos.push(`<g clip-path="url(#obertura)">${barres(barra)}</g>`)
   return trossos.join('')
@@ -145,7 +156,7 @@ function svgSimbol(opcions = {}) {
   ].join('')
 }
 
-function svgIcona({ mida = 512, fons = PALETA.blau, escala = 0.62, radi = 0.225 } = {}) {
+function svgIcona({ mida = 512, fons = PALETA.negre, escala = 0.62, radi = 0.225 } = {}) {
   const alcada = mida * escala
   const s = alcada / 130
   const ample = 120 * s
@@ -155,7 +166,7 @@ function svgIcona({ mida = 512, fons = PALETA.blau, escala = 0.62, radi = 0.225 
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${mida} ${mida}" role="img" aria-label="MunicipIA">`,
     `<rect width="${mida}" height="${mida}" rx="${f(mida * radi)}" fill="${fons}"/>`,
     `<g transform="translate(${f(x)},${f(y)}) scale(${Number(s.toFixed(4))})">`,
-    simbolMarkup({ principal: PALETA.blanc, barra: PALETA.vermell }),
+    simbolMarkup({ principal: PALETA.crema, barra: PALETA.vermell, camp: PALETA.groc }),
     '</g></svg>',
   ].join('')
 }
@@ -180,8 +191,13 @@ const ETIQUETA = {
   vertical: 'La informació municipal, més accessible que mai.',
 }
 
-function svgLogotip({ variant = 'principal', principal = PALETA.blau, barra = PALETA.vermell } = {}) {
-  const simbol = simbolMarkup({ principal, barra })
+function svgLogotip({
+  variant = 'principal',
+  principal = PALETA.negre,
+  barra = PALETA.vermell,
+  camp = PALETA.groc,
+} = {}) {
+  const simbol = simbolMarkup({ principal, barra, camp })
 
   if (variant === 'horitzontal') {
     const col = colocaSimbol({ alcada: 88, centreY: 73, x: 8 })
@@ -222,8 +238,8 @@ function svgOg() {
   const xText = 80 + ample + 66
   return [
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="MunicipIA">',
-    `<rect width="1200" height="630" fill="${PALETA.blau}"/>`,
-    `<g transform="${transform}">${simbolMarkup({ principal: PALETA.crema, barra: PALETA.vermell })}</g>`,
+    `<rect width="1200" height="630" fill="${PALETA.negre}"/>`,
+    `<g transform="${transform}">${simbolMarkup({ principal: PALETA.crema, barra: PALETA.vermell, camp: PALETA.groc })}</g>`,
     text({ x: xText, y: 250, mida: 18, pes: 700, espaiat: 4, farciment: PALETA.crema, text: 'CATALUNYA', opacitat: 0.65 }),
     text({ x: xText - 2, y: 370, mida: 110, pes: 800, espaiat: -3.2, farciment: PALETA.crema, text: 'MUNICIPIA' }),
     text({ x: xText, y: 420, mida: 26, pes: 400, farciment: PALETA.crema, text: ETIQUETA.principal, opacitat: 0.75 }),
@@ -266,7 +282,7 @@ const component = () =>
   [
     '<template>',
     '  <svg class="simbol" viewBox="0 0 120 146" aria-hidden="true" focusable="false">',
-    `    ${simbolMarkup({ principal: 'currentColor', barra: 'var(--marca-vermell)', detall: false })}`,
+    `    ${simbolMarkup({ principal: 'currentColor', barra: PALETA.vermell, camp: PALETA.groc, detall: false })}`,
     '  </svg>',
     '</template>',
   ].join('\n')
@@ -274,20 +290,30 @@ const component = () =>
 const fitxers = {
   'identitat/simbol/simbol.svg': svgSimbol(),
   'identitat/simbol/simbol-simplificat.svg': svgSimbol({ detall: false }),
-  'identitat/simbol/simbol-monocrom-blau.svg': svgSimbol({ principal: PALETA.blau, barra: PALETA.blau }),
-  'identitat/simbol/simbol-monocrom-blanc.svg': svgSimbol({ principal: PALETA.blanc, barra: PALETA.blanc }),
+  'identitat/simbol/simbol-monocrom-negre.svg': svgSimbol({
+    principal: PALETA.negre,
+    barra: PALETA.negre,
+    camp: null,
+  }),
+  'identitat/simbol/simbol-monocrom-blanc.svg': svgSimbol({
+    principal: PALETA.blanc,
+    barra: PALETA.blanc,
+    camp: null,
+  }),
   'identitat/logotip/logotip-principal.svg': svgLogotip({ variant: 'principal' }),
   'identitat/logotip/logotip-horitzontal.svg': svgLogotip({ variant: 'horitzontal' }),
   'identitat/logotip/logotip-vertical.svg': svgLogotip({ variant: 'vertical' }),
-  'identitat/logotip/logotip-horitzontal-monocrom-blau.svg': svgLogotip({
+  'identitat/logotip/logotip-horitzontal-monocrom-negre.svg': svgLogotip({
     variant: 'horitzontal',
-    principal: PALETA.blau,
-    barra: PALETA.blau,
+    principal: PALETA.negre,
+    barra: PALETA.negre,
+    camp: null,
   }),
   'identitat/logotip/logotip-horitzontal-monocrom-blanc.svg': svgLogotip({
     variant: 'horitzontal',
     principal: PALETA.blanc,
     barra: PALETA.blanc,
+    camp: null,
   }),
   'identitat/icones/app-icon.svg': svgIcona({ mida: 512 }),
   'identitat/icones/favicon.svg': svgIcona({ mida: 64, radi: 0.18 }),
