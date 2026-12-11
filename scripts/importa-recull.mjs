@@ -335,41 +335,56 @@ for (let n = 1; n <= MAX_OF; n += 1) {
   if (indexOoff.some((o) => o.id === id)) continue
   const manca = manques.get(n)
   if (!manca) throw new Error(`Falta la posicio ${id} i el recull no en diu res.`)
-  const referencia = manca.observacio.match(/\((A\d+),\s*pàg\.\s*([\d-]+)\)/)
-  const dinsAnunci = /text disponible/i.test(manca.estat) && referencia
-  const dades = dinsAnunci
-    ? {
-        id,
-        tipus: 'ordenanca-fiscal',
-        municipi: MUNICIPI.ine,
-        estat: 'dins-anunci',
-        dins_de: referencia[1],
-        pagines: referencia[2],
-        motiu: manca.observacio,
-        nota: { estat_vigencia: manca.estat },
-        revisat: REVISAT,
-      }
-    : {
-        id,
-        tipus: 'ordenanca-fiscal',
-        municipi: MUNICIPI.ine,
-        estat: 'no-publicada',
-        motiu: manca.observacio,
-        cerques: [
-          { on: FONT_PORTAL, data: REVISAT, resultat: 'absent' },
-          { on: `recull de ${totes.length} documents`, data: REVISAT, resultat: 'absent' },
-        ],
-        proper_pas: "Demanar-la a l'Ajuntament de Balenyà",
-        nota: { estat_vigencia: manca.estat },
-        revisat: REVISAT,
-      }
+  const referencia = manca.observacio.match(/\((A\d+)(?:,\s*pàg\.\s*([\d-]+))?\)/)
+  const teText = /text disponible/i.test(manca.estat)
+  const estat = teText ? 'dins-anunci' : referencia ? 'modificada' : 'no-publicada'
+  const dades =
+    estat === 'dins-anunci'
+      ? {
+          id,
+          tipus: 'ordenanca-fiscal',
+          municipi: MUNICIPI.ine,
+          estat,
+          dins_de: referencia[1],
+          pagines: referencia[2] ?? null,
+          motiu: manca.observacio,
+          nota: { estat_vigencia: manca.estat },
+          revisat: REVISAT,
+        }
+      : estat === 'modificada'
+        ? {
+            id,
+            tipus: 'ordenanca-fiscal',
+            municipi: MUNICIPI.ine,
+            estat,
+            dins_de: referencia[1],
+            motiu: manca.observacio,
+            nota: { estat_vigencia: manca.estat },
+            revisat: REVISAT,
+          }
+        : {
+            id,
+            tipus: 'ordenanca-fiscal',
+            municipi: MUNICIPI.ine,
+            estat,
+            motiu: manca.observacio,
+            cerques: [
+              { on: FONT_PORTAL, data: REVISAT, resultat: 'absent' },
+              { on: `recull de ${totes.length} documents`, data: REVISAT, resultat: 'absent' },
+            ],
+            proper_pas: "Demanar-la a l'Ajuntament de Balenyà",
+            nota: { estat_vigencia: manca.estat },
+            revisat: REVISAT,
+          }
+  const titol =
+    estat === 'dins-anunci'
+      ? `# ${id} — dins de l'anunci ${referencia[1]}${referencia[2] ? ` (pàg. ${referencia[2]})` : ''}`
+      : estat === 'modificada'
+        ? `# ${id} — només la modificació de l'anunci ${referencia[1]}`
+        : `# ${id} — no publicada`
   fitxers.push({
     ruta: `ooff/${id}.md`,
-    contingut: `${frontmatter(dades)}${
-      dinsAnunci
-        ? `# ${id} — dins de l'anunci ${referencia[1]} (pàg. ${referencia[2]})\n\n${manca.observacio}\n`
-        : `# ${id} — no publicada\n\n${manca.observacio}\n`
-    }`,
+    contingut: `${frontmatter(dades)}${titol}\n\n${manca.observacio}\n`,
   })
   indexOoff.push({
     id,
@@ -391,6 +406,7 @@ const resum = {
   slots: indexOoff.length,
   publicades: indexOoff.filter((o) => o.estat === 'publicada').length,
   dins_anunci: indexOoff.filter((o) => o.estat === 'dins-anunci').length,
+  modificades: indexOoff.filter((o) => o.estat === 'modificada').length,
   no_publicades: indexOoff.filter((o) => o.estat === 'no-publicada').length,
   anuncis: indexAnuncis.length,
   pagines: [...indexOoff, ...indexAnuncis].reduce((s, d) => s + (d.pagines ?? 0), 0),

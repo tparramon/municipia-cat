@@ -65,6 +65,34 @@ function textDocument(index, id) {
   return { doc, cos: cru.replace(/^---\n[\s\S]*?\n---\n/, '').trim() }
 }
 
+function exercicisDe(index) {
+  const carpeta = new URL(`${index.carpeta}/exercicis/`, CARPETA_DADES)
+  let fitxers = []
+  try {
+    fitxers = readdirSync(carpeta)
+  } catch {
+    return []
+  }
+  const llista = []
+  for (const fitxer of fitxers.filter((f) => f.endsWith('.md'))) {
+    const text = readFileSync(new URL(fitxer, carpeta), 'utf8')
+    const bloc = text.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? ''
+    const dades = {}
+    for (const linia of bloc.split('\n')) {
+      const parell = linia.match(/^([a-z_]+):\s*(.*)$/)
+      if (parell) dades[parell[1]] = parell[2].replace(/^"|"$/g, '')
+    }
+    llista.push({
+      exercici: Number(dades.exercici),
+      data_publicacio: dades.data_publicacio || null,
+      vigent: dades.vigent === 'true',
+      resum: dades.resum || null,
+      cido: dades.cido || null,
+    })
+  }
+  return llista.sort((a, b) => b.exercici - a.exercici)
+}
+
 const server = new McpServer({ name: SERVER_NAME, version: SERVER_VERSION })
 
 const responseFormatSchema = z.enum(['markdown', 'json']).default('markdown')
@@ -360,6 +388,7 @@ server.registerTool(
       revisat: index.revisat,
       resum: index.resum,
       font: index.font,
+      exercicis: exercicisDe(index),
       ooff: index.ooff.map((d) => ({
         id: d.id,
         titol: d.titol,
@@ -381,7 +410,7 @@ server.registerTool(
     const linies = [
       `# ${index.municipi.nom} · ordenances fiscals`,
       '',
-      `${output.resum.publicades} de ${output.resum.slots} publicades · ${output.resum.dins_anunci} dins d un anunci · ${output.resum.no_publicades} no publicades · revisat ${index.revisat}`,
+      `${output.resum.publicades} de ${output.resum.slots} publicades · ${output.resum.dins_anunci} dins d un anunci · ${output.resum.modificades ?? 0} nomes modificacio · ${output.resum.no_publicades} no publicades · revisat ${index.revisat}`,
       '',
       '| Id | Titol | Estat | Pagines |',
       '|---|---|---|---|',
@@ -393,6 +422,12 @@ server.registerTool(
     linies.push('', '## Anuncis de modificacio', '', '| Id | Titol | Pagines |', '|---|---|---|')
     for (const a of output.anuncis) {
       linies.push(`| ${a.id} | ${a.titol} | ${a.pagines ?? '—'} |`)
+    }
+    if (output.exercicis.length > 0) {
+      linies.push('', '## Resums per exercici', '', '| Exercici | Publicat | Fitxa oficial |', '|---|---|---|')
+      for (const e of output.exercicis) {
+        linies.push(`| ${e.exercici} | ${e.data_publicacio ?? '—'} | ${e.cido ?? '—'} |`)
+      }
     }
     return textResult(linies.join('\n'))
   })

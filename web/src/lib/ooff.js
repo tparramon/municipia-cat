@@ -1,29 +1,37 @@
-import balenya from '@/dades/balenya/index.json'
+import mapa from '@/dades/balenya/index.json'
 
-// Municipis amb documents transcrits. S'anira ampliant.
-const AMB_DOCUMENTS = { '08017': balenya }
+const carregadorsIndex = import.meta.glob('../dades/balenya/*/index.json')
+const carregadorsDocs = import.meta.glob('../dades/balenya/*/docs/*.json')
 
-export function documentsDe(ine) {
-  return AMB_DOCUMENTS[String(ine)] ?? null
+export function teDocuments(ine) {
+  return Boolean(mapa[String(ine)])
 }
 
-export function documentPerId(ine, id) {
-  const dades = documentsDe(ine)
+export async function documentsDe(ine) {
+  const slug = mapa[String(ine)]
+  if (!slug) return null
+  const carregador = carregadorsIndex[`../dades/balenya/${slug}/index.json`]
+  if (!carregador) return null
+  const modul = await carregador()
+  return modul.default ?? null
+}
+
+export function documentPerId(dades, id) {
   if (!dades) return null
   return [...dades.ooff, ...dades.anuncis].find((d) => d.id === id) ?? null
 }
 
-const carregadors = import.meta.glob('../dades/balenya/docs/*.json')
-
-export async function htmlDe(id) {
-  const carregador = carregadors[`../dades/balenya/docs/${id}.json`]
+export async function htmlDe(slug, id) {
+  const carregador = carregadorsDocs[`../dades/balenya/${slug}/docs/${id}.json`]
   if (!carregador) return null
   const modul = await carregador()
   return modul.default?.html ?? null
 }
 
 export const ESTATS = {
-  publicada: { etiqueta: 'Publicada', to: 'publicada' },
-  'dins-anunci': { etiqueta: "Dins d'un anunci", to: 'anunci' },
-  'no-publicada': { etiqueta: 'No publicada', to: 'manca' },
+  publicada: 'Publicada',
+  'dins-anunci': "Dins d'un anunci",
+  modificada: 'Només la modificació',
+  'no-publicada': 'No publicada',
 }
+

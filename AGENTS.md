@@ -67,7 +67,7 @@ dades/balenya/
 Regles:
 
 1. **Les 37 posicions existeixen sempre.** Una ordenanca que no es troba no és un
-   forat: és un fitxer amb `estat: no-publicada`, el motiu i on s'ha buscat.
+   forat: és un fitxer amb el motiu i on s'ha buscat.
 2. **Cada document porta la seva font**: url del portal, fitxer, pagines i hash
    quan n'hi hagi.
 3. **Cap PDF al repositori.** Nomes text i metadades.
@@ -75,6 +75,33 @@ Regles:
    pugui detectar que no ha quedat desfasat.
 5. **Canvis de text = canvi de transcripcio.** Si es corregeix una paraula, va en
    un commit propi que es pugui revisar.
+
+### Estats d'una posicio
+
+| Estat | Significat |
+|---|---|
+| `publicada` | el text complet és un document propi |
+| `dins-anunci` | el text complet és dins d'un anunci de modificacio |
+| `modificada` | només consta la modificacio; el text base no apareix enlloc |
+| `no-publicada` | no hi ha cap rastre; consta on s'ha buscat i quan |
+
+Confondre `modificada` amb `no-publicada` és un error de fons: son coses
+diferents i la segona només es pot afirmar després de buscar.
+
+### Resums per exercici
+
+`exercicis/<any>.md` recull el resum anual que publica el portal. Surt del
+dataset obert de l'AOC `agn-n-ordenances-fiscals`, filtrat pel codi d'ens, que és
+el codi INE amb un sufix. Per tant el mateix sincronitzador val per a qualsevol
+municipi de Catalunya:
+
+```bash
+npm run exercicis
+```
+
+Cada fitxer guarda la data de publicacio, si el portal el marca com a vigent i
+l'enllac a la fitxa oficial del CIDO. Aixo es el que fa que l'estructura accepti
+el pas del temps.
 
 Per tornar a derivar els fitxers a partir del recull editorial original:
 

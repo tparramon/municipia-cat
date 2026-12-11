@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
 import { formataNombre } from '@/lib/dades.js'
@@ -13,7 +13,13 @@ const municipi = computed(() =>
   directori.municipis.find((m) => m.ine === props.ine)
 )
 
-const ooff = computed(() => documentsDe(props.ine))
+const ooff = ref(null)
+const carregat = ref(false)
+
+onMounted(async () => {
+  ooff.value = await documentsDe(props.ine)
+  carregat.value = true
+})
 
 const json = computed(() =>
   municipi.value ? JSON.stringify(municipi.value, null, 2) : ''
@@ -112,17 +118,24 @@ async function copia() {
         <ul class="llista-ooff">
           <li v-for="d in ooff.ooff" :key="d.id">
             <RouterLink
-              v-if="d.estat !== 'no-publicada'"
+              v-if="d.estat === 'publicada'"
               class="fila-ooff"
               :to="`/municipi/${ine}/document/${d.id}`"
             >
               <span class="codi mono">{{ d.id }}</span>
-              <span class="nom-ooff">
-                {{ d.titol ?? `Dins de l'anunci ${d.dins_de}` }}
-              </span>
+              <span class="nom-ooff">{{ d.titol }}</span>
+              <span class="detall mono">{{ d.pagines }} p.</span>
+            </RouterLink>
+
+            <RouterLink
+              v-else-if="d.estat === 'dins-anunci' || d.estat === 'modificada'"
+              class="fila-ooff parcial"
+              :to="`/municipi/${ine}/document/${d.dins_de}`"
+            >
+              <span class="codi mono">{{ d.id }}</span>
+              <span class="nom-ooff">Dins de l'anunci {{ d.dins_de }}</span>
               <span class="detall mono">
-                <template v-if="d.estat === 'dins-anunci'">anunci {{ d.dins_de }}</template>
-                <template v-else>{{ d.pagines }} p.</template>
+                {{ d.estat === 'modificada' ? 'només modificació' : 'text complet' }}
               </span>
             </RouterLink>
 
@@ -133,6 +146,21 @@ async function copia() {
             </div>
           </li>
         </ul>
+
+        <template v-if="ooff.exercicis?.length">
+          <h3 class="subtitol">Resums per exercici</h3>
+          <ul class="llista-ooff">
+            <li v-for="e in ooff.exercicis" :key="e.exercici">
+              <a class="fila-ooff" :href="e.cido" target="_blank" rel="noopener">
+                <span class="codi mono">{{ e.exercici }}</span>
+                <span class="nom-ooff">
+                  {{ e.resum ?? `Ordenances fiscals per a l'any ${e.exercici}` }}
+                </span>
+                <span class="detall mono">{{ e.data_publicacio }}</span>
+              </a>
+            </li>
+          </ul>
+        </template>
 
         <h3 class="subtitol">Anuncis de modificació</h3>
         <ul class="llista-ooff">
@@ -146,7 +174,7 @@ async function copia() {
         </ul>
       </section>
 
-      <section v-else class="bloc">
+      <section v-else-if="carregat" class="bloc">
         <h2>Documents</h2>
         <div class="targeta buit">
           <p>

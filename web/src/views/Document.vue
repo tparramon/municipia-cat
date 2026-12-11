@@ -1,7 +1,7 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
-import { documentPerId, htmlDe } from '@/lib/ooff.js'
+import { documentPerId, documentsDe, htmlDe } from '@/lib/ooff.js'
 import directori from '@dades/municipis.json'
 import { formataNombre } from '@/lib/dades.js'
 
@@ -10,7 +10,8 @@ const props = defineProps({
   id: { type: String, required: true },
 })
 
-const doc = computed(() => documentPerId(props.ine, props.id))
+const dades = ref(null)
+const doc = computed(() => documentPerId(dades.value, props.id))
 const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
 const contingut = ref('')
 const carregant = ref(true)
@@ -20,7 +21,8 @@ const contenidor = ref(null)
 let observador = null
 
 onMounted(async () => {
-  contingut.value = (await htmlDe(props.id)) ?? ''
+  dades.value = await documentsDe(props.ine)
+  contingut.value = (await htmlDe(dades.value?.slug, props.id)) ?? ''
   carregant.value = false
   await nextTick()
   const marques = [...(contenidor.value?.querySelectorAll('.marca-pagina') ?? [])]
@@ -63,7 +65,9 @@ const estatText = computed(() => {
       </RouterLink>
     </p>
 
-    <template v-if="doc">
+    <div v-if="carregant" class="carregant">Carregant…</div>
+
+    <template v-else-if="doc">
       <header class="cap">
         <p class="eyebrow">
           {{ municipi?.nom }} · {{ doc.id }}
@@ -89,8 +93,7 @@ const estatText = computed(() => {
         que no té un enllaç directe al portal.
       </p>
 
-      <div v-if="carregant" class="carregant">Carregant la transcripció…</div>
-      <article v-else ref="contenidor" class="text" v-html="contingut" />
+      <article ref="contenidor" class="text" v-html="contingut" />
 
       <div v-if="doc.url && totalPagines > 0" class="verificador">
         <div class="marc verificador-interior">

@@ -16,7 +16,8 @@
     "slots": 37,
     "publicades": 30,
     "dins_anunci": 1,
-    "no_publicades": 6,
+    "modificades": 1,
+    "no_publicades": 5,
     "anuncis": 8,
     "pagines": 257
   },
@@ -179,12 +180,12 @@
       "id": "OF-14",
       "titol": null,
       "naturalesa": null,
-      "estat": "no-publicada",
+      "estat": "modificada",
       "exercici": null,
       "pagines": null,
       "url": null,
       "fitxer": "ooff/OF-14.md",
-      "dins_de": null,
+      "dins_de": "A3",
       "motiu": "No hi ha PDF. Només es coneix la modificació de 2025 (A3) de l'art. 6.1.A. No es pot reconstruir el text complet."
     },
     {

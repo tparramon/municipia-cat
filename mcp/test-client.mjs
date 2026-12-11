@@ -100,7 +100,9 @@ try {
   )
   assert.equal(docs.resum.slots, 37)
   assert.equal(docs.resum.publicades, 30)
-  assert.equal(docs.resum.no_publicades, 6)
+  assert.equal(docs.resum.modificades, 1)
+  assert.equal(docs.resum.no_publicades, 5)
+  assert.equal(docs.exercicis.length, 3)
   console.log('documents', docs.resum)
 
   const of01 = firstText(

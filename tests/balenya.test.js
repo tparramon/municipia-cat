@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
 
 const arrel = new URL('../dades/balenya/', import.meta.url)
@@ -48,12 +48,36 @@ test('les publicades tenen url, pagines i cos', () => {
 
 test('les no publicades documenten on s ha buscat i quan', () => {
   const mancants = index.ooff.filter((d) => d.estat === 'no-publicada')
-  assert.equal(mancants.length, 6)
+  assert.equal(mancants.length, 5)
   for (const doc of mancants) {
     const text = llegeix(doc.fitxer)
     assert.match(text, /^cerques:/m, `${doc.id}: ha de tenir cerques`)
     assert.match(text, /resultat: absent/, `${doc.id}: ha de dir el resultat`)
     assert.match(text, /proper_pas:/, `${doc.id}: ha de dir el proper pas`)
+  }
+})
+
+test('les que nomes tenen modificacio apunten a un anunci existent', () => {
+  const parcials = index.ooff.filter((d) => d.estat === 'modificada')
+  assert.equal(parcials.length, 1)
+  assert.equal(parcials[0].id, 'OF-14')
+  assert.ok(
+    index.anuncis.some((a) => a.id === parcials[0].dins_de),
+    `hauria d existir l anunci ${parcials[0].dins_de}`
+  )
+})
+
+test('els resums per exercici son complets i datats', () => {
+  const carpeta = new URL('exercicis/', arrel)
+  const fitxers = readdirSync(carpeta)
+    .filter((f) => f.endsWith('.md'))
+    .sort()
+  assert.deepEqual(fitxers, ['2025.md', '2026.md', '2027.md'])
+  for (const fitxer of fitxers) {
+    const meta = frontmatter(readFileSync(new URL(fitxer, carpeta), 'utf8'))
+    assert.match(meta.cido ?? '', /^https:\/\/cido\.diba\.cat\/normativa_local\/\d+$/, fitxer)
+    assert.match(meta.data_publicacio ?? '', /^\d{4}-\d{2}-\d{2}$/, fitxer)
+    assert.equal(meta.dataset, 'agn-n-ordenances-fiscals', fitxer)
   }
 })
 
@@ -76,7 +100,10 @@ test('el resum de l index quadra amb les dades', () => {
   assert.equal(index.resum.slots, index.ooff.length)
   assert.equal(index.resum.anuncis, index.anuncis.length)
   assert.equal(
-    index.resum.publicades + index.resum.dins_anunci + index.resum.no_publicades,
+    index.resum.publicades +
+      index.resum.dins_anunci +
+      (index.resum.modificades ?? 0) +
+      index.resum.no_publicades,
     index.resum.slots
   )
   assert.equal(index.municipi.ine, '08017')
