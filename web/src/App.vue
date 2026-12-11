@@ -1,0 +1,45 @@
+<script setup>
+import { RouterLink, RouterView, useRoute } from 'vue-router'
+import directori from '@dades/municipis.json'
+
+const route = useRoute()
+const meta = directori.meta
+</script>
+
+<template>
+  <header class="capcalera">
+    <div class="marc">
+      <RouterLink to="/" class="marca">Municip<span class="ia">IA</span></RouterLink>
+      <nav class="navegacio" aria-label="Principal">
+        <RouterLink to="/" :aria-current="route.name === 'llistat' ? 'page' : null">
+          Municipis
+        </RouterLink>
+        <RouterLink to="/mcp" :aria-current="route.name === 'mcp' ? 'page' : null">
+          MCP
+        </RouterLink>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <RouterView />
+  </main>
+
+  <footer class="peu">
+    <div class="marc">
+      <p>
+        Directori generat a partir de
+        <a :href="meta.url" target="_blank" rel="noopener">{{ meta.nom }}</a>,
+        {{ meta.organisme }}. Llicència {{ meta.llicencia }}.
+      </p>
+      <p>
+        Els documents originals els publica cada ajuntament i conserven la
+        llicència del seu portal.
+      </p>
+      <p class="mono">
+        descarregat {{ meta.descarregat }} · {{ meta.total_municipis }} municipis ·
+        {{ meta.total_comarques }} comarques
+      </p>
+    </div>
+  </footer>
+</template>

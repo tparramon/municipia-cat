@@ -1,0 +1,20 @@
+import { createRouter, createWebHistory } from 'vue-router'
+import Llistat from './views/Llistat.vue'
+import Municipi from './views/Municipi.vue'
+
+export const router = createRouter({
+  history: createWebHistory(),
+  routes: [
+    { path: '/', name: 'llistat', component: Llistat },
+    { path: '/municipi/:ine', name: 'municipi', component: Municipi, props: true },
+    {
+      path: '/mcp',
+      name: 'mcp',
+      component: () => import('./views/Mcp.vue'),
+    },
+    { path: '/:pathMatch(.*)*', redirect: '/' },
+  ],
+  scrollBehavior(to, from, saved) {
+    return saved ?? { top: 0 }
+  },
+})

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# Entorn
+.env
+.env.*
+!.env.example
+*.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.uv/
+.pytest_cache/
+
+# Sistema
+.DS_Store
+*.log

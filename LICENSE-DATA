@@ -1,0 +1,27 @@
+# Llicències de les dades
+
+Aquestes condicions només cobreixen el que és nostre: el codi i les metadades
+que generem. No cobreixen els documents originals.
+
+## Metadades i extraccions
+
+Les metadades del directori i el text extret dels documents es publiquen sota
+**CC-BY 4.0**. En pots fer servir sempre que citis la font.
+
+## Documents originals
+
+Els documents els publiquen els ajuntaments i la Generalitat. **No són nostres i
+no els relicenciem.** MunicipIA només els enllaça i n'indexa el contingut, i cada
+document conserva la llicència i les condicions del portal d'origen.
+
+Si ets una administració i vols que traguem un document de l'índex, obre una
+incidència al repositori i el traurem.
+
+## Font del directori de municipis
+
+`dades/municipis.json` es genera a partir de:
+
+- **Dades generals dels ens locals de Catalunya** (`6nei-4b44`)
+- Generalitat de Catalunya, dades obertes
+- https://analisi.transparenciacatalunya.cat/d/6nei-4b44
+- Llicència CC-BY 4.0

@@ -1,0 +1,22 @@
+{
+  "name": "municipia-cat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Directori i cercador de la documentacio dels ajuntaments de Catalunya",
+  "workspaces": [
+    "web",
+    "mcp"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "preview": "npm run preview -w web",
+    "dades": "node scripts/fetch-municipis.mjs",
+    "mcp": "node mcp/server.js",
+    "test": "node --test tests/*.test.js && npm test -w mcp"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

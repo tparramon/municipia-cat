@@ -1,0 +1,161 @@
+<script setup>
+import directori from '@dades/municipis.json'
+
+const configuracio = JSON.stringify(
+  {
+    mcpServers: {
+      municipia: {
+        command: 'node',
+        args: ['/ruta/a/municipia-cat/mcp/server.js'],
+      },
+    },
+  },
+  null,
+  2
+)
+
+const eines = [
+  {
+    nom: 'municipia_cercar',
+    descripcio:
+      'Cerca municipis pel nom, la comarca, la provincia o el codi INE. Retorna una llista amb el codi i la comarca.',
+  },
+  {
+    nom: 'municipia_municipi',
+    descripcio:
+      'Fitxa completa d’un municipi: població, comarca, provincia, web, correu i partit judicial.',
+  },
+  {
+    nom: 'municipia_comarques',
+    descripcio: 'Llista les comarques amb el nombre de municipis de cadascuna.',
+  },
+  {
+    nom: 'municipia_font',
+    descripcio:
+      'Metadades de la font oficial i de la llicencia, per citar l’origen de les dades.',
+  },
+]
+</script>
+
+<template>
+  <div class="marc">
+    <section class="presentacio">
+      <p class="eyebrow">Servidor MCP · stdio</p>
+      <h1 class="titular">Les dades dels ajuntaments, dins del teu agent</h1>
+      <p class="entradeta">
+        MunicipIA exposa el directori per MCP, de manera que un agent pot
+        consultar-lo sense navegar per cap portal. Aviat s'hi afegiran les eines
+        de cerca sobre els documents.
+      </p>
+    </section>
+
+    <section class="bloc">
+      <h2>Eines disponibles</h2>
+      <ul class="eines">
+        <li v-for="eina in eines" :key="eina.nom">
+          <code class="nom-eina mono">{{ eina.nom }}</code>
+          <p>{{ eina.descripcio }}</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="bloc">
+      <h2>Com connectar-lo</h2>
+      <p class="text">
+        Al repositori, executa <code class="mono">npm install</code> i després
+        afegeix aquest bloc a la configuració del teu client MCP. Canvia el camí
+        pel lloc on tinguis el repositori.
+      </p>
+      <pre class="mono"><code>{{ configuracio }}</code></pre>
+    </section>
+
+    <section class="bloc">
+      <h2>Estat</h2>
+      <div class="targeta">
+        <p>
+          El directori té {{ directori.meta.total_municipis }} municipis i
+          {{ directori.meta.total_comarques }} comarques, amb dades de
+          {{ directori.meta.organisme }}.
+        </p>
+        <p class="mono estat">
+          documents indexats: 0 · font: {{ directori.meta.id }} · actualitzat
+          {{ directori.meta.descarregat }}
+        </p>
+      </div>
+    </section>
+  </div>
+</template>
+
+<style scoped>
+.presentacio {
+  padding: 3.5rem 0 2.5rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.bloc {
+  padding: 2.5rem 0;
+  border-bottom: var(--vora);
+}
+
+.bloc h2 {
+  font-size: 1.35rem;
+  margin-bottom: 1.25rem;
+}
+
+.eines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.eines li {
+  border-left: 2px solid var(--rule);
+  padding-left: 1rem;
+}
+
+.nom-eina {
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+.eines p {
+  margin: 0.3rem 0 0;
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+
+.text {
+  max-width: 62ch;
+  color: var(--ink-soft);
+}
+
+.text code {
+  background: var(--paper-alt);
+  border: 1px solid var(--rule);
+  padding: 0.1rem 0.3rem;
+  font-size: 0.85em;
+}
+
+pre {
+  margin: 1.25rem 0 0;
+  padding: 1.25rem;
+  background: var(--paper-alt);
+  border: var(--vora);
+  overflow-x: auto;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.targeta p {
+  margin: 0 0 0.75rem;
+  max-width: 62ch;
+}
+
+.estat {
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+  margin: 0;
+}
+</style>
