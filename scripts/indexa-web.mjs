@@ -20,7 +20,8 @@ const NOMS_TIPUS = {
   'planejament-urbanistic': 'Planejament urbanístic',
 }
 
-const MARCAPAGINA = /\*\*\[[A-Z0-9-]+ · p\. (\d+)\]\*\*/g
+const MARCAPAGINA =
+  /\*\*\[[A-Z0-9-]+ · p\. (\d+)\]\*\*|<!--\s*pàgina de l'escaneig (\d+)\s*-->/g
 
 const frontmatter = (text) => {
   const bloc = text.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? ''
@@ -35,7 +36,7 @@ const frontmatter = (text) => {
 async function htmlDe(cami) {
   const text = await readFile(cami, 'utf8')
   const cos = text.replace(/^---\n[\s\S]*?\n---\n/, '')
-  const ambMarques = cos.replace(MARCAPAGINA, '§§PAGINA:$1§§')
+  const ambMarques = cos.replace(MARCAPAGINA, (_, a, b) => `§§PAGINA:${a ?? b}§§`)
   return marked
     .parse(reflueix(ambMarques))
     .replace(
@@ -153,6 +154,7 @@ for (const [ine, dadesMunicipi] of municipis) {
           url: doc.url ?? null,
           dins_de: doc.dins_de ?? null,
           extern: Boolean(doc.extern),
+          verificable: /^https:\/\/seu-e\.cat\/documents\//.test(doc.url ?? ''),
         })
       }
       grups.push({ nom: grup.nom, documents })

@@ -95,7 +95,7 @@ const estatText = computed(() => {
 
       <article ref="contenidor" class="text" v-html="contingut" />
 
-      <div v-if="doc.url && totalPagines > 0" class="verificador">
+      <div v-if="doc.verificable && totalPagines > 0" class="verificador">
         <div class="marc verificador-interior">
           <p class="paginacio mono">
             pàgina {{ formataNombre(pagina) }} de {{ formataNombre(totalPagines) }}
