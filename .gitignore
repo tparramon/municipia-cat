@@ -7,6 +7,11 @@ dist/
 !.env.example
 *.local.json
 
+# Cloudflare
+.wrangler/
+.dev.vars
+.dev.vars.*
+
 # Python
 __pycache__/
 *.pyc
