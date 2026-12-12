@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "43158",
+  "nom": "Vallclara",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.vallclara.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 1,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-7ec34f",
+   "titol": "1 plaça d'Operari de serveis mútiples",
+   "data": "2025-07-01",
+   "url": "https://cido.diba.cat/oposicions/19401554",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/19401554 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014006&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-649814",
+   "titol": "1 plaça d'Administratiu de gestió",
+   "data": "2023-05-09",
+   "url": "https://cido.diba.cat/oposicions/12370149",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/13/pdfs/BOE-A-2022-21054.pdf",
+   "fitxer": "documents/RP-2023-649814.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "dcc01ed407b2dd8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "43158",
+  "nom": "Vallclara",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.vallclara.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 33,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-eb7ea2",
+   "titol": "Conveni entre el Consell Comarcal de la Conca de Barberà i l'Ajuntament de Vallclara per a la prestació dels serveis tècnics municipals, Quadrienni 2023 - 2026.",
+   "data": "2023-04-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2961/2023_11_2961_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2961/2023_11_2961_0.pdf",
+   "fitxer": "documents/CVL-2023-eb7ea2.md",
+   "pagines": 8,
+   "paraules": 3239,
+   "sha256": "120acc2ed7c45316",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2023-f88fa5",
+   "titol": "Conveni entre el Consell Comarcal de la Conca de Barberà i l'Ajuntament de Vallclara en matèria de Benestar Social per 2023-2026.",
+   "data": "2023-04-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2960/2023_11_2960_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2960/2023_11_2960_0.pdf",
+   "fitxer": "documents/CVL-2023-f88fa5.md",
+   "pagines": 7,
+   "paraules": 3722,
+   "sha256": "233d4565cc995f42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-da7eec",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Vallclara.",
+   "data": "2022-01-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3958/2022_11_3958_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3958/2022_11_3958_0.pdf",
+   "fitxer": "documents/CVL-2022-da7eec.md",
+   "pagines": 11,
+   "paraules": 4983,
+   "sha256": "d37f80898a90839a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-0aca14",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vallclara i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Les Forques).",
+   "data": "2021-11-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1540/2021_5_1540_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1540/2021_5_1540_0.pdf",
+   "fitxer": "documents/CVL-2021-0aca14.md",
+   "pagines": 7,
+   "paraules": 2856,
+   "sha256": "f968a0070081ade2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}
