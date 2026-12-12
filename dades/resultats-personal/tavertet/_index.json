@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "08280",
+  "nom": "Tavertet",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.tavertet.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/tavertet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-03abd3",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2026-02-19",
+   "url": "https://cido.diba.cat/oposicions/13599661",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3247667",
+   "fitxer": "documents/RP-2026-03abd3.md",
+   "pagines": 1,
+   "paraules": 379,
+   "sha256": "dcb7512422c0e79a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-994bd3",
+   "titol": "1 plaça d'Agutzil - subaltern",
+   "data": "2025-12-16",
+   "url": "https://cido.diba.cat/oposicions/19226863",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3750815",
+   "fitxer": "documents/RP-2025-994bd3.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "84db9af421f495da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-cc9082",
+   "titol": "1 plaça de Peó de la brigada d'obres i serveis",
+   "data": "2025-10-23",
+   "url": "https://cido.diba.cat/oposicions/19428342",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3768819",
+   "fitxer": "documents/RP-2025-cc9082.md",
+   "pagines": 14,
+   "paraules": 6760,
+   "sha256": "621fdb32426c1ae4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-a90ba4",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-09-02",
+   "url": "https://cido.diba.cat/oposicions/17048254",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3599313",
+   "fitxer": "documents/RP-2025-a90ba4.md",
+   "pagines": 1,
+   "paraules": 258,
+   "sha256": "5426068145fe1f36",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
