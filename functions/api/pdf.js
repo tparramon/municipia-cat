@@ -1,0 +1,51 @@
+import { permes } from '../../lib/pdf-hosts.mjs'
+
+// Proxy de PDF oficials.
+//
+// Per que cal: els PDFs dels portals `seu-e.cat` i del CIDO arriben amb
+// `X-Frame-Options: SAMEORIGIN`, aixi que no es poden incrustar en una pagina
+// d'un altre domini. Aquest endpoint els serveix des del nostre origen perque
+// el visor pugui mostrar text i PDF al costat.
+//
+// No es desa res: es fa streaming i es deixa a la cache d'edge un dia. El
+// document original continua sent l'unic oficial i sempre s'enllaca.
+
+export async function onRequestGet({ request }) {
+  const url = new URL(request.url).searchParams.get('url')
+  if (!url) {
+    return new Response('Falta el parametre url', { status: 400 })
+  }
+  if (!permes(url)) {
+    return new Response('Aquest origen no esta permès', { status: 403 })
+  }
+
+  const resposta = await fetch(url, {
+    headers: {
+      'user-agent': 'MunicipIA/0.1 (+https://github.com/tparramon/municipia-cat)',
+      accept: 'application/pdf,*/*',
+    },
+    redirect: 'follow',
+    cf: { cacheTtl: 86400, cacheEverything: true },
+  })
+
+  if (!resposta.ok) {
+    return new Response(`El document no respon (${resposta.status})`, { status: 502 })
+  }
+  if (!permes(resposta.url)) {
+    return new Response('Redirecció a un origen no permès', { status: 502 })
+  }
+
+  const tipus = resposta.headers.get('content-type') ?? ''
+  if (!tipus.includes('pdf')) {
+    return new Response('El document no és un PDF', { status: 415 })
+  }
+
+  return new Response(resposta.body, {
+    headers: {
+      'content-type': 'application/pdf',
+      'content-disposition': 'inline',
+      'cache-control': 'public, max-age=86400',
+      'x-content-type-options': 'nosniff',
+    },
+  })
+}

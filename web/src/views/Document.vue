@@ -13,18 +13,57 @@ const props = defineProps({
 const dades = ref(null)
 const doc = computed(() => documentPerId(dades.value, props.id))
 const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
+
 const contingut = ref('')
 const carregant = ref(true)
 const pagina = ref(1)
 const totalPagines = ref(0)
 const contenidor = ref(null)
+const index = ref([])
+const panellPdf = ref(false)
+const iframePdf = ref(null)
+
 let observador = null
+
+const slug = (text, i) =>
+  `${String(text)
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 50)}-${i}`
 
 onMounted(async () => {
   dades.value = await documentsDe(props.ine)
   contingut.value = (await htmlDe(dades.value?.slug, props.id)) ?? ''
   carregant.value = false
   await nextTick()
+  preparaIndex()
+  preparaPagines()
+})
+
+onBeforeUnmount(() => observador?.disconnect())
+
+function preparaIndex() {
+  const nodes = [...(contenidor.value?.querySelectorAll('h1, h2, h3, h4') ?? [])]
+  const vistos = new Set()
+  const llista = []
+  nodes.forEach((node, i) => {
+    const text = node.textContent.trim().replace(/\s+/g, ' ')
+    if (!text || text.length > 120) return
+    const clau = text.toLowerCase()
+    if (vistos.has(clau)) return
+    vistos.add(clau)
+    const id = slug(text, i)
+    node.id = id
+    llista.push({ id, text, nivell: Number(node.tagName.slice(1)) })
+  })
+  // El primer encapçalament sol repetir el títol del document.
+  index.value = llista.length > 1 ? llista.slice(1) : llista
+}
+
+function preparaPagines() {
   const marques = [...(contenidor.value?.querySelectorAll('.marca-pagina') ?? [])]
   totalPagines.value = marques.length
   if (marques.length === 0) return
@@ -40,69 +79,180 @@ onMounted(async () => {
     { rootMargin: '-45% 0px -45% 0px' }
   )
   marques.forEach((marca) => observador.observe(marca))
-})
+}
 
-onBeforeUnmount(() => observador?.disconnect())
+function vesAPagina(numero) {
+  const desti = contenidor.value?.querySelector(`.marca-pagina[data-pagina="${numero}"]`)
+  desti?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
+const potNavegar = computed(() => totalPagines.value > 0)
 
 function obrePdf() {
-  if (!doc.value?.url) return
-  window.open(`${doc.value.url}#page=${pagina.value}`, '_blank', 'noopener')
+  const url = doc.value?.pdf ?? doc.value?.url
+  if (!url) return
+  window.open(`${url}#page=${pagina.value}`, '_blank', 'noopener')
 }
+
+const esPdf = computed(() => !doc.value || (doc.value.format ?? 'pdf') === 'pdf')
+
+const urlPdf = computed(() => {
+  if (!esPdf.value) return null
+  const url = doc.value?.pdf ?? doc.value?.url
+  if (!url) return null
+  return `/api/pdf?url=${encodeURIComponent(url)}#page=${pagina.value}`
+})
+
+const FORMATS = { docx: 'Word', doc: 'Word antic', rtf: 'RTF', odt: 'OpenDocument' }
+const nomFormat = computed(() => FORMATS[doc.value?.format] ?? 'PDF')
 
 const estatText = computed(() => {
   if (!doc.value) return ''
   if (doc.value.estat === 'publicada') return 'Publicada'
+  if (doc.value.estat === 'extret') return 'Text complet'
   if (doc.value.estat === 'dins-anunci') return `Dins de l'anunci ${doc.value.dins_de}`
+  if (doc.value.estat === 'sense-text') return 'Sense text llegible'
   return 'No publicada'
+})
+
+const metode = computed(() => {
+  const m = String(doc.value?.extraccio ?? '')
+  if (!m) return null
+  if (m === 'ocr') return 'OCR'
+  if (m === 'mixt') return 'text del PDF + OCR'
+  if (m === 'text-natiu') return 'text del PDF'
+  if (m.startsWith('doc')) return `text del ${FORMATS.doc.toLowerCase()}`
+  if (m === 'docx') return 'text del Word'
+  if (m === 'rtf') return 'text del RTF'
+  if (m === 'odt') return 'text de l\'OpenDocument'
+  return m
 })
 </script>
 
 <template>
-  <div class="marc">
+  <div class="marc" :class="{ 'amb-panell': panellPdf }">
     <p class="tornar">
-      <RouterLink :to="`/municipi/${ine}`">
-        Torna a {{ municipi?.nom ?? 'la fitxa' }}
+      <RouterLink :to="`/municipi/${ine}/seccio/${doc?.seccio?.slug ?? ''}`">
+        Torna a {{ doc?.seccio?.nom ?? municipi?.nom ?? 'la fitxa' }}
       </RouterLink>
     </p>
 
     <div v-if="carregant" class="carregant">Carregant…</div>
 
     <template v-else-if="doc">
-      <header class="cap">
-        <p class="eyebrow">
-          {{ municipi?.nom }} · {{ doc.id }}
-          <template v-if="doc.exercici"> · text de {{ doc.exercici }}</template>
-        </p>
-        <h1 class="titol">{{ doc.titol ?? `${doc.id} — no publicada` }}</h1>
-        <p class="meta">
-          <span class="estat" :class="doc.estat">{{ estatText }}</span>
-          <span v-if="doc.pagines" class="mono">
-            {{ doc.pagines }} pàgines
-          </span>
-        </p>
-      </header>
+      <div class="disposicio">
+        <div class="columna-text">
+          <header class="cap">
+            <p class="eyebrow">
+              {{ municipi?.nom }} · {{ doc.id }}
+              <template v-if="doc.data"> · {{ doc.data }}</template>
+            </p>
+            <h1 class="titol">{{ doc.titol ?? `${doc.id} — no publicada` }}</h1>
+            <p class="meta">
+              <span class="estat" :class="doc.estat">{{ estatText }}</span>
+              <span v-if="doc.pagines" class="mono">{{ doc.pagines }} pàgines</span>
+              <span v-if="metode" class="mono">{{ metode }}</span>
+              <span v-if="!esPdf" class="mono">{{ nomFormat }}</span>
+            </p>
+          </header>
 
-      <p v-if="doc.estat === 'no-publicada'" class="avis">
-        Aquesta ordenança no consta al portal de transparència ni dins de cap dels
-        documents revisats. El text de sota recull què s'ha comprovat i quan, perquè
-        no es confongui una absència amb un error de lectura.
-      </p>
-
-      <p v-else-if="doc.estat === 'dins-anunci' && !doc.url" class="avis">
-        El text vigent d'aquesta ordenança és dins de l'anunci {{ doc.dins_de }},
-        que no té un enllaç directe al portal.
-      </p>
-
-      <article ref="contenidor" class="text" v-html="contingut" />
-
-      <div v-if="doc.verificable && totalPagines > 0" class="verificador">
-        <div class="marc verificador-interior">
-          <p class="paginacio mono">
-            pàgina {{ formataNombre(pagina) }} de {{ formataNombre(totalPagines) }}
+          <p v-if="doc.estat === 'no-publicada'" class="avis">
+            Aquesta ordenança no consta al portal de transparència ni dins de cap dels
+            documents revisats. El text de sota recull què s'ha comprovat i quan, perquè
+            no es confongui una absència amb un error de lectura.
           </p>
-          <button type="button" class="boto-pdf" @click="obrePdf">
-            Obre el PDF original en aquesta pàgina
-          </button>
+
+          <p v-else-if="doc.estat === 'dins-anunci' && !doc.url" class="avis">
+            El text vigent d'aquesta ordenança és dins de l'anunci {{ doc.dins_de }},
+            que no té un enllaç directe al portal.
+          </p>
+
+          <details v-if="index.length >= 3" class="index-doc">
+            <summary class="mono">Índex del document ({{ index.length }})</summary>
+            <ol>
+              <li
+                v-for="entrada in index"
+                :key="entrada.id"
+                :class="`nivell-${entrada.nivell}`"
+              >
+                <a :href="`#${entrada.id}`">{{ entrada.text }}</a>
+              </li>
+            </ol>
+          </details>
+
+          <article ref="contenidor" class="text" v-html="contingut" />
+
+          <footer class="procedencia">
+            <h2>D'on surt aquest text</h2>
+            <dl>
+              <div v-if="doc.url">
+                <dt>Font oficial</dt>
+                <dd>
+                  <a :href="doc.url" target="_blank" rel="noopener">{{ doc.url }}</a>
+                </dd>
+              </div>
+              <div v-if="doc.pdf && doc.pdf !== doc.url">
+                <dt>{{ nomFormat }}</dt>
+                <dd><a :href="doc.pdf" target="_blank" rel="noopener">{{ doc.pdf }}</a></dd>
+              </div>
+              <div v-if="doc.estat !== 'publicada'">
+                <dt>Transcripció</dt>
+                <dd>
+                  Automàtica{{ metode ? ` (${metode})` : '' }}. El document
+                  oficial és el {{ nomFormat.toLowerCase() }}; el text serveix per cercar i
+                  llegir, no substitueix la font.
+                </dd>
+              </div>
+            </dl>
+          </footer>
+        </div>
+
+        <aside v-if="panellPdf" class="panell-pdf" aria-label="PDF original">
+          <div class="panell-cap">
+            <span class="mono">PDF oficial · pàg. {{ pagina }}</span>
+            <button type="button" class="tanca" @click="panellPdf = false">Tanca</button>
+          </div>
+          <iframe
+            v-if="urlPdf"
+            ref="iframePdf"
+            :src="urlPdf"
+            title="Document PDF original"
+          ></iframe>
+        </aside>
+      </div>
+
+      <div class="verificador">
+        <div class="marc verificador-interior">
+          <p v-if="potNavegar" class="paginacio mono">
+            <button type="button" class="fletxa" :disabled="pagina <= 1" @click="vesAPagina(pagina - 1)">
+              ←
+            </button>
+            pàgina {{ formataNombre(pagina) }} de {{ formataNombre(totalPagines) }}
+            <button
+              type="button"
+              class="fletxa"
+              :disabled="pagina >= totalPagines"
+              @click="vesAPagina(pagina + 1)"
+            >
+              →
+            </button>
+          </p>
+          <p v-else class="paginacio mono">Text transcrit</p>
+
+          <div class="accions">
+            <button
+              v-if="esPdf"
+              type="button"
+              class="boto-pdf pla"
+              :aria-pressed="panellPdf"
+              @click="panellPdf = !panellPdf"
+            >
+              {{ panellPdf ? 'Amaga el PDF' : 'PDF al costat' }}
+            </button>
+            <button type="button" class="boto-pdf" @click="obrePdf">
+              Obre el {{ nomFormat.toLowerCase() }} original
+            </button>
+          </div>
         </div>
       </div>
     </template>
@@ -122,6 +272,17 @@ const estatText = computed(() => {
   font-size: 0.85rem;
 }
 
+.disposicio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+.amb-panell .disposicio {
+  grid-template-columns: minmax(0, 1fr) minmax(22rem, 45%);
+  gap: 2rem;
+}
+
 .cap {
   padding: 1.5rem 0 1.75rem;
   border-bottom: 2px solid var(--ink);
@@ -130,7 +291,7 @@ const estatText = computed(() => {
 .titol {
   font-size: clamp(1.6rem, 3.2vw, 2.3rem);
   line-height: 1.15;
-  max-width: 30ch;
+  max-width: 32ch;
 }
 
 .meta {
@@ -151,6 +312,7 @@ const estatText = computed(() => {
   border: 1px solid var(--rule-strong);
 }
 
+.estat.extret,
 .estat.publicada {
   border-color: var(--ink);
 }
@@ -173,6 +335,53 @@ const estatText = computed(() => {
 .carregant {
   padding: 3rem 0;
   color: var(--ink-faint);
+}
+
+.index-doc {
+  margin-top: 1.5rem;
+  border: var(--vora);
+  background: var(--paper-alt);
+  padding: 0.75rem 1rem;
+  max-width: 46rem;
+}
+
+.index-doc summary {
+  cursor: pointer;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.index-doc ol {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.85rem;
+}
+
+.index-doc li {
+  margin-bottom: 0.25rem;
+}
+
+.index-doc li.nivell-2 {
+  margin-left: 0.8rem;
+}
+
+.index-doc li.nivell-3 {
+  margin-left: 1.6rem;
+}
+
+.index-doc li.nivell-4 {
+  margin-left: 2.2rem;
+}
+
+.index-doc a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.index-doc a:hover {
+  color: var(--accent);
 }
 
 .text {
@@ -237,6 +446,85 @@ const estatText = computed(() => {
   border-left: 2px solid var(--groc);
   padding-left: 0.5rem;
   letter-spacing: 0.03em;
+  scroll-margin-top: 1rem;
+}
+
+.procedencia {
+  border-top: var(--vora);
+  padding: 1.5rem 0 7rem;
+  max-width: 70ch;
+}
+
+.procedencia h2 {
+  font-size: 0.95rem;
+  margin: 0 0 0.75rem;
+}
+
+.procedencia dl {
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.procedencia div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 60%, transparent);
+}
+
+.procedencia dt {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--ink-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.procedencia dd {
+  margin: 0;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+
+.panell-pdf {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  height: calc(100vh - 8rem);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper-alt);
+}
+
+.panell-cap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0.6rem;
+  border-bottom: var(--vora);
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+}
+
+.tanca {
+  font: inherit;
+  font-size: 0.72rem;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.tanca:hover {
+  color: var(--accent);
+}
+
+.panell-pdf iframe {
+  flex: 1;
+  width: 100%;
+  border: 0;
 }
 
 .verificador {
@@ -254,29 +542,80 @@ const estatText = computed(() => {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-top: 0.7rem;
-  padding-bottom: 0.7rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
 }
 
 .paginacio {
   margin: 0;
   font-size: 0.78rem;
   color: var(--paper);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.fletxa {
+  font: inherit;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--paper) 35%, transparent);
+  color: var(--paper);
+  cursor: pointer;
+  width: 1.6rem;
+  height: 1.6rem;
+  line-height: 1;
+}
+
+.fletxa:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.fletxa:not(:disabled):hover {
+  background: var(--groc);
+  color: var(--negre);
+  border-color: var(--groc);
+}
+
+.accions {
+  display: flex;
+  gap: 0.5rem;
 }
 
 .boto-pdf {
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
   background: var(--groc);
   color: var(--negre);
-  border: 0;
-  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--groc);
+  padding: 0.45rem 0.8rem;
+}
+
+.boto-pdf.pla {
+  background: transparent;
+  color: var(--paper);
+  border-color: color-mix(in srgb, var(--paper) 35%, transparent);
+  font-weight: 400;
 }
 
 .boto-pdf:hover {
   background: var(--paper);
+  color: var(--negre);
+  border-color: var(--paper);
+}
+
+@media (max-width: 900px) {
+  .amb-panell .disposicio {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panell-pdf {
+    position: relative;
+    height: 70vh;
+    margin-bottom: 6rem;
+  }
 }
 
 @media (max-width: 640px) {
@@ -284,6 +623,11 @@ const estatText = computed(() => {
     flex-direction: column;
     align-items: stretch;
     gap: 0.5rem;
+  }
+
+  .accions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
   }
 
   .boto-pdf {

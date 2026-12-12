@@ -1,9 +1,47 @@
+import { Readable } from 'node:stream'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
+import { permes } from '../lib/pdf-hosts.mjs'
+
+// El proxy de PDF existeix a `functions/api/pdf.js` per a produccio. En
+// desenvolupament el mateix endpoint el serveix aquest middleware, perque el
+// visor es pugui provar en local.
+function proxyPdf() {
+  return {
+    name: 'municipia-pdf-proxy',
+    configureServer(server) {
+      server.middlewares.use('/api/pdf', async (req, res) => {
+        const url = new URL(req.url, 'http://localhost').searchParams.get('url')
+        if (!url || !permes(url)) {
+          res.statusCode = url ? 403 : 400
+          res.end(url ? 'Origen no permès' : 'Falta url')
+          return
+        }
+        try {
+          const resposta = await fetch(url, {
+            headers: { 'user-agent': 'MunicipIA/0.1' },
+            redirect: 'follow',
+          })
+          if (!resposta.ok) {
+            res.statusCode = 502
+            res.end(`El document no respon (${resposta.status})`)
+            return
+          }
+          res.setHeader('content-type', 'application/pdf')
+          res.setHeader('cache-control', 'public, max-age=3600')
+          Readable.fromWeb(resposta.body).pipe(res)
+        } catch (error) {
+          res.statusCode = 502
+          res.end(String(error))
+        }
+      })
+    },
+  }
+}
 
 export default defineConfig({
-  plugins: [vue()],
+  plugins: [vue(), proxyPdf()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

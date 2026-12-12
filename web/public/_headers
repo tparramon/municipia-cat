@@ -1,0 +1,16 @@
+# Capçaleres de seguretat de Cloudflare Pages.
+#
+# La web és estàtica i no té autenticació: el que cal protegir és que el
+# navegador no interpreti res com una altra cosa, i que ningú pugui incrustar
+# la nostra web en un marc aliè.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+
+# El proxy de PDF només serveix documents oficials i no desa res.
+/api/pdf/*
+  Cache-Control: public, max-age=86400
+  Content-Disposition: inline

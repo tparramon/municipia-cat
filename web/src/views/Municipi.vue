@@ -9,32 +9,36 @@ const props = defineProps({
   ine: { type: String, required: true },
 })
 
-const municipi = computed(() =>
-  directori.municipis.find((m) => m.ine === props.ine)
-)
-
-const ooff = ref(null)
+const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
+const dades = ref(null)
 const carregat = ref(false)
 
 onMounted(async () => {
-  ooff.value = await documentsDe(props.ine)
+  dades.value = await documentsDe(props.ine)
   carregat.value = true
 })
 
-function resumDe(tipus) {
-  const r = tipus.resum ?? {}
-  if (r.slots) {
-    return `${r.publicades} de ${r.slots} publicades · ${r.anuncis ?? 0} anuncis · ${formataNombre(
-      r.pagines ?? 0
-    )} pàgines`
-  }
-  return `${formataNombre(r.documents ?? 0)} documents · ${formataNombre(r.pagines ?? 0)} pàgines`
+const resum = computed(() => dades.value?.resum ?? null)
+
+const families = computed(() =>
+  (dades.value?.families ?? []).map((f) => {
+    const seccions = f.blocs.flatMap((b) => b.seccions.map((s) => ({ ...s, bloc: b })))
+    return {
+      ...f,
+      seccions,
+      ambDades: seccions.filter((s) => s.estat === 'amb-dades').length,
+    }
+  })
+)
+
+function percent(part, total) {
+  if (!total) return 0
+  return Math.round((part / total) * 100)
 }
 
 const json = computed(() =>
   municipi.value ? JSON.stringify(municipi.value, null, 2) : ''
 )
-
 const copiat = ref(false)
 
 async function copia() {
@@ -62,8 +66,139 @@ async function copia() {
         <h1 class="titular">{{ municipi.nom }}</h1>
         <p class="ubicacio">
           {{ municipi.comarca }} · {{ municipi.provincia }}
+          <span v-if="municipi.poblacio">
+            · {{ formataNombre(municipi.poblacio) }} habitants
+            <span v-if="municipi.any_poblacio" class="any">({{ municipi.any_poblacio }})</span>
+          </span>
         </p>
+
+        <div class="accions-cap">
+          <a
+            v-if="dades"
+            class="boto-fort"
+            :href="dades.portal.url"
+            target="_blank"
+            rel="noopener"
+          >
+            Portal de transparència oficial ↗
+          </a>
+          <a
+            v-if="municipi.web"
+            class="boto-pla"
+            :href="municipi.web"
+            target="_blank"
+            rel="noopener"
+          >
+            Web de l'ajuntament ↗
+          </a>
+        </div>
       </header>
+
+      <section v-if="resum" class="cobertura">
+        <div class="cobertura-xifres">
+          <p>
+            <strong>{{ formataNombre(resum.documents) }}</strong> documents amb text
+          </p>
+          <p>
+            <strong>{{ resum.amb_dades }}</strong> de {{ resum.seccions }} seccions amb dades
+          </p>
+          <p>
+            <strong>{{ formataNombre(resum.pagines) }}</strong> pàgines transcrites
+          </p>
+        </div>
+        <div
+          class="barra"
+          role="img"
+          :aria-label="`${resum.amb_dades} de ${resum.seccions} seccions amb dades`"
+        >
+          <span :style="{ width: `${percent(resum.amb_dades, resum.seccions)}%` }"></span>
+        </div>
+        <p class="peu-cobertura mono">
+          revisat {{ dades.revisat }} · les seccions sense dades s'enllacen al portal oficial
+        </p>
+      </section>
+
+      <section v-if="dades" class="portal">
+        <header class="portal-cap">
+          <h2>El portal, secció a secció</h2>
+          <p class="entradeta">
+            La mateixa estructura que el portal de transparència de l'Ajuntament.
+            Quan tenim el text, s'obre aquí; quan no, hi ha l'enllaç a la font oficial.
+          </p>
+        </header>
+
+        <details
+          v-for="familia in families"
+          :key="familia.id"
+          class="familia"
+          :open="familia.ambDades > 0"
+        >
+          <summary>
+            <span class="familia-nom">{{ familia.nom }}</span>
+            <span class="familia-recompte mono">
+              <template v-if="familia.ambDades">
+                {{ familia.ambDades }}/{{ familia.seccions.length }} amb dades
+              </template>
+              <template v-else>sense dades</template>
+            </span>
+          </summary>
+
+          <div class="familia-cos">
+            <div v-for="bloc in familia.blocs" :key="bloc.id" class="bloc-portal">
+              <h3 class="bloc-nom">{{ bloc.nom }}</h3>
+              <ul class="seccions">
+                <li
+                  v-for="seccio in bloc.seccions"
+                  :key="seccio.id"
+                  class="seccio"
+                  :class="{
+                    'amb-dades': seccio.estat === 'amb-dades',
+                    'sense-text': seccio.estat === 'sense-text',
+                  }"
+                >
+                  <RouterLink
+                    v-if="seccio.estat !== 'sense-dades'"
+                    class="seccio-nom"
+                    :to="`/municipi/${ine}/seccio/${seccio.slug}`"
+                  >
+                    {{ seccio.nom }}
+                  </RouterLink>
+                  <span v-else class="seccio-nom">{{ seccio.nom }}</span>
+
+                  <span v-if="seccio.n" class="seccio-n mono">
+                    {{ formataNombre(seccio.n) }}
+                    {{ seccio.mode === 'taula' ? 'files' : 'docs' }}
+                  </span>
+                  <span v-else-if="seccio.estat === 'sense-text'" class="seccio-n mono buit">
+                    sense text
+                  </span>
+                  <span v-else class="seccio-n mono buit">—</span>
+
+                  <a
+                    class="seccio-fora"
+                    :href="seccio.url"
+                    target="_blank"
+                    rel="noopener"
+                    :aria-label="`${seccio.nom} al portal oficial`"
+                  >
+                    ↗
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section v-else-if="carregat" class="bloc">
+        <h2>Documents</h2>
+        <div class="targeta buit">
+          <p>
+            Encara no hi ha documents indexats d'aquest municipi. La canonada
+            d'ingesta ja té l'esquema definit, però no s'ha executat.
+          </p>
+        </div>
+      </section>
 
       <section class="bloc">
         <h2>Dades oficials</h2>
@@ -72,9 +207,7 @@ async function copia() {
             <dt>Població</dt>
             <dd>
               {{ formataNombre(municipi.poblacio) }}
-              <span v-if="municipi.any_poblacio" class="any">
-                ({{ municipi.any_poblacio }})
-              </span>
+              <span v-if="municipi.any_poblacio" class="any">({{ municipi.any_poblacio }})</span>
             </dd>
           </div>
           <div>
@@ -116,75 +249,6 @@ async function copia() {
         </ul>
       </section>
 
-      <section v-if="ooff" class="bloc">
-        <h2>Documents transcrits</h2>
-
-        <div v-for="tipus in ooff.tipus" :key="tipus.id" class="tipus">
-          <h3 class="tipus-nom">{{ tipus.nom }}</h3>
-          <p class="resum">{{ resumDe(tipus) }}</p>
-
-          <template v-for="grup in tipus.grups" :key="grup.nom">
-            <h4 class="subtitol">{{ grup.nom }}</h4>
-            <ul class="llista-ooff">
-              <li v-for="d in grup.documents" :key="d.id">
-                <a
-                  v-if="d.extern"
-                  class="fila-ooff"
-                  :href="d.url"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  <span class="codi mono">{{ d.id }}</span>
-                  <span class="nom-ooff">{{ d.titol }}</span>
-                  <span class="detall mono">{{ d.any }}</span>
-                </a>
-
-                <RouterLink
-                  v-else-if="d.estat === 'publicada'"
-                  class="fila-ooff"
-                  :to="`/municipi/${ine}/document/${d.id}`"
-                >
-                  <span class="codi mono">{{ d.id }}</span>
-                  <span class="nom-ooff">{{ d.titol }}</span>
-                  <span class="detall mono">{{ d.pagines ? `${d.pagines} p.` : '' }}</span>
-                </RouterLink>
-
-                <RouterLink
-                  v-else-if="d.estat === 'dins-anunci' || d.estat === 'modificada'"
-                  class="fila-ooff parcial"
-                  :to="`/municipi/${ine}/document/${d.dins_de}`"
-                >
-                  <span class="codi mono">{{ d.id }}</span>
-                  <span class="nom-ooff">Dins de l'anunci {{ d.dins_de }}</span>
-                  <span class="detall mono">
-                    {{ d.estat === 'modificada' ? 'només modificació' : 'text complet' }}
-                  </span>
-                </RouterLink>
-
-                <div v-else class="fila-ooff manca">
-                  <span class="codi mono">{{ d.id }}</span>
-                  <span class="nom-ooff">No publicada al portal</span>
-                  <span class="detall mono">absent</span>
-                </div>
-              </li>
-            </ul>
-          </template>
-        </div>
-      </section>
-
-      <section v-else-if="carregat" class="bloc">
-        <h2>Documents</h2>
-        <div class="targeta buit">
-          <p>
-            Encara no hi ha documents indexats d'aquest municipi. La canonada
-            d'ingesta ja té l'esquema definit, però no s'ha executat.
-          </p>
-          <p class="mono">
-            estat: pendent · documents: 0 · fonts: <a href="/mcp">MCP</a>
-          </p>
-        </div>
-      </section>
-
       <section class="bloc">
         <h2>Per a agents</h2>
         <p class="entradeta">
@@ -202,9 +266,7 @@ async function copia() {
 
     <template v-else>
       <h1 class="titular">No hi ha cap municipi amb el codi {{ ine }}</h1>
-      <p class="entradeta">
-        Comprova el codi o torna al directori per triar-ne un.
-      </p>
+      <p class="entradeta">Comprova el codi o torna al directori per triar-ne un.</p>
     </template>
   </div>
 </template>
@@ -216,8 +278,7 @@ async function copia() {
 }
 
 .fitxa-cap {
-  padding: 2rem 0 2rem;
-  border-bottom: 2px solid var(--ink);
+  padding: 2rem 0 1.5rem;
 }
 
 .ubicacio {
@@ -226,6 +287,219 @@ async function copia() {
   font-family: var(--display);
   font-size: 1.05rem;
   font-weight: 500;
+}
+
+.any {
+  color: var(--ink-faint);
+  font-size: 0.85rem;
+}
+
+.accions-cap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.boto-fort,
+.boto-pla {
+  display: inline-block;
+  padding: 0.55rem 0.95rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: 1px solid var(--ink);
+}
+
+.boto-fort {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.boto-fort:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--blanc);
+}
+
+.boto-pla {
+  background: transparent;
+  color: var(--ink);
+}
+
+.boto-pla:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.cobertura {
+  border-top: 2px solid var(--ink);
+  border-bottom: var(--vora);
+  padding: 1.25rem 0 1.5rem;
+}
+
+.cobertura-xifres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2.5rem;
+}
+
+.cobertura-xifres p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.cobertura-xifres strong {
+  font-family: var(--display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-right: 0.25rem;
+}
+
+.barra {
+  height: 6px;
+  background: var(--rule);
+  margin: 1rem 0 0.6rem;
+  overflow: hidden;
+}
+
+.barra span {
+  display: block;
+  height: 100%;
+  background: var(--groc);
+  border-right: 1px solid var(--ink);
+}
+
+.peu-cobertura {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+
+.portal {
+  padding: 2.5rem 0 1rem;
+}
+
+.portal-cap h2 {
+  font-size: 1.35rem;
+  margin: 0 0 0.5rem;
+}
+
+.familia {
+  border-top: var(--vora);
+}
+
+.familia > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.familia > summary::-webkit-details-marker {
+  display: none;
+}
+
+.familia > summary::before {
+  content: '＋';
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+  margin-right: 0.6rem;
+  width: 1rem;
+}
+
+.familia[open] > summary::before {
+  content: '−';
+}
+
+.familia-nom {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  flex: 1;
+}
+
+.familia-recompte {
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+
+.familia-cos {
+  padding: 0 0 1.5rem 1.6rem;
+}
+
+.bloc-portal {
+  margin-bottom: 1.25rem;
+}
+
+.bloc-nom {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 0.4rem;
+  font-weight: 400;
+}
+
+.seccions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.seccio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 5rem 1.5rem;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 55%, transparent);
+}
+
+.seccio-nom {
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  text-decoration: none;
+}
+
+.amb-dades .seccio-nom {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.2em;
+}
+
+.amb-dades .seccio-nom:hover {
+  color: var(--accent);
+}
+
+.seccio-n {
+  text-align: right;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+
+.seccio-n.buit {
+  color: var(--rule-strong);
+}
+
+.seccio-fora {
+  text-align: right;
+  color: var(--ink-faint);
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.seccio-fora:hover {
+  color: var(--accent);
 }
 
 .bloc {
@@ -258,11 +532,6 @@ async function copia() {
   font-size: 1.1rem;
 }
 
-.any {
-  color: var(--ink-faint);
-  font-size: 0.85rem;
-}
-
 .contacte {
   list-style: none;
   margin: 0;
@@ -290,12 +559,6 @@ async function copia() {
   margin: 0 0 0.75rem;
   color: var(--ink-soft);
   max-width: 58ch;
-}
-
-.buit p.mono {
-  font-size: 0.75rem;
-  color: var(--ink-faint);
-  margin: 0;
 }
 
 .codi-capsa {
@@ -329,93 +592,5 @@ pre {
   overflow-x: auto;
   font-size: 0.78rem;
   line-height: 1.5;
-}
-
-.tipus {
-  padding-top: 1.5rem;
-  border-top: var(--vora);
-}
-
-.tipus:first-of-type {
-  border-top: 0;
-  padding-top: 0;
-}
-
-.tipus-nom {
-  font-size: 1.2rem;
-  margin: 0 0 0.4rem;
-}
-
-.resum {
-  margin: 0 0 1.25rem;
-  color: var(--ink-soft);
-  font-size: 0.9rem;
-  max-width: 62ch;
-}
-
-.resum .mono {
-  color: var(--ink-faint);
-  font-size: 0.75rem;
-}
-
-.subtitol {
-  margin: 2.5rem 0 0.75rem;
-  font-size: 1.05rem;
-}
-
-.llista-ooff {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-top: var(--vora);
-}
-
-.fila-ooff {
-  display: grid;
-  grid-template-columns: 4.5rem minmax(0, 1fr) 6rem;
-  align-items: baseline;
-  gap: 1rem;
-  padding: 0.6rem 0.25rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
-  text-decoration: none;
-  color: var(--ink);
-}
-
-a.fila-ooff:hover {
-  background: var(--paper-alt);
-  color: var(--ink);
-}
-
-a.fila-ooff:hover .codi {
-  color: var(--accent);
-}
-
-.fila-ooff .codi {
-  font-size: 0.78rem;
-  color: var(--ink-faint);
-}
-
-.nom-ooff {
-  font-size: 0.98rem;
-  line-height: 1.35;
-}
-
-.detall {
-  text-align: right;
-  font-size: 0.72rem;
-  color: var(--ink-faint);
-}
-
-.manca {
-  color: var(--ink-faint);
-}
-
-.manca .nom-ooff {
-  text-decoration: line-through;
-  text-decoration-color: var(--rule-strong);
-}
-
-.buit {
-  margin-top: 0.5rem;
 }
 </style>

@@ -1,0 +1,427 @@
+<script setup>
+import { computed, onMounted, ref, watch } from 'vue'
+import { RouterLink } from 'vue-router'
+import { formataData, formataNombre } from '@/lib/dades.js'
+import { documentsDe, documentsDeSeccio, seccioDe, taulaDe } from '@/lib/ooff.js'
+import TaulaDades from '@/components/TaulaDades.vue'
+
+const props = defineProps({
+  ine: { type: String, required: true },
+  slug: { type: String, required: true },
+})
+
+const dades = ref(null)
+const carregant = ref(true)
+const taules = ref([])
+const carregantTaula = ref(false)
+
+const seccio = computed(() => seccioDe(dades.value, props.slug))
+const documents = computed(() => documentsDeSeccio(seccio.value))
+const mode = computed(() => seccio.value?.mode ?? (seccio.value?.taules?.length ? 'taula' : 'documents'))
+
+onMounted(async () => {
+  dades.value = await documentsDe(props.ine)
+  carregant.value = false
+  if (mode.value === 'taula') await carregaTaules()
+})
+
+watch(mode, async (m) => {
+  if (m === 'taula' && !taules.value.length) await carregaTaules()
+})
+
+function idDe(entrada) {
+  return typeof entrada === 'string' ? entrada : entrada?.id
+}
+
+function nomDe(entrada) {
+  return typeof entrada === 'string' ? null : (entrada?.nom ?? null)
+}
+
+// Una seccio pot tenir mes d'una taula (per exemple, dades generals i dades
+// d'e-administracio). Es carreguen totes i es mostren en ordre.
+async function carregaTaules() {
+  if (!dades.value) return
+  const entrades = seccio.value?.taules ?? []
+  const ids = entrades.length ? entrades.map(idDe) : [seccio.value?.tipus?.[0]]
+  carregantTaula.value = true
+  const carregades = []
+  for (const [index, id] of ids.filter(Boolean).entries()) {
+    const taula = await taulaDe(dades.value.slug, id)
+    if (taula) carregades.push({ id, nom: nomDe(entrades[index]) ?? null, taula })
+  }
+  taules.value = carregades
+  carregantTaula.value = false
+}
+
+// ---- Documents ----
+
+const anysDocuments = computed(() => {
+  const anys = documents.value.map((d) => Number(String(d.data ?? '').slice(0, 4)) || null)
+  return [...new Set(anys.filter(Boolean))].sort((a, b) => b - a)
+})
+
+const filtreAny = ref(null)
+const cercaDocs = ref('')
+
+const documentsVisibles = computed(() => {
+  const agulla = cercaDocs.value.trim().toLowerCase()
+  return documents.value.filter((d) => {
+    if (filtreAny.value && !String(d.data ?? '').startsWith(String(filtreAny.value))) return false
+    if (!agulla) return true
+    return String(d.titol ?? '').toLowerCase().includes(agulla) || d.id.toLowerCase().includes(agulla)
+  })
+})
+
+function potObrir(d) {
+  return !d.extern && d.pagines && d.estat === 'extret'
+}
+
+function externUrl(d) {
+  return d.pdf ?? d.url
+}
+</script>
+
+<template>
+  <div class="marc">
+    <div v-if="carregant" class="carregant">Carregant…</div>
+
+    <template v-else-if="seccio">
+      <nav class="engrunes mono" aria-label="Ubicació">
+        <RouterLink :to="`/municipi/${ine}`">Municipi</RouterLink>
+        <span>/</span>
+        <span>{{ seccio.familia.nom }}</span>
+        <span>/</span>
+        <span>{{ seccio.bloc.nom }}</span>
+      </nav>
+
+      <header class="cap-seccio">
+        <h1 class="titular">{{ seccio.nom }}</h1>
+        <p class="meta mono">
+          <span v-if="seccio.n">{{ formataNombre(seccio.n) }} {{ mode === 'taula' ? 'files' : 'documents' }}</span>
+          <span v-if="seccio.resum?.pagines">{{ formataNombre(seccio.resum.pagines) }} pàgines</span>
+          <a :href="seccio.url" target="_blank" rel="noopener">Secció al portal oficial ↗</a>
+        </p>
+      </header>
+
+      <!-- Taules -->
+      <section v-if="mode === 'taula'" class="bloc">
+        <div v-if="carregantTaula" class="carregant">Carregant la taula…</div>
+        <template v-else-if="taules.length">
+          <article v-for="t in taules" :key="t.id" class="taula-seccio">
+            <h2 v-if="taules.length > 1 && t.nom && t.nom !== seccio.nom" class="subtitular">{{ t.nom }}</h2>
+            <TaulaDades :taula="t.taula" :nom="t.nom" />
+          </article>
+
+          <p class="nota-peu">
+            Dades obertes de l'AOC, sense retocar. La font oficial és la secció
+            enllaçada més amunt.
+          </p>
+        </template>
+        <p v-else class="buit">Aquesta secció encara no té cap taula indexada.</p>
+      </section>
+
+      <!-- Documents -->
+      <section v-else class="bloc">
+        <div v-if="documents.length" class="barra-eines">
+          <div v-if="anysDocuments.length > 1" class="anys" role="tablist" aria-label="Any">
+            <button
+              type="button"
+              class="any-boto mono"
+              :class="{ actiu: filtreAny === null }"
+              @click="filtreAny = null"
+            >
+              Tots
+            </button>
+            <button
+              v-for="any in anysDocuments"
+              :key="any"
+              type="button"
+              class="any-boto mono"
+              :class="{ actiu: filtreAny === any }"
+              @click="filtreAny = any"
+            >
+              {{ any }}
+            </button>
+          </div>
+          <label class="cerca">
+            <span class="sr-only">Cercar documents</span>
+            <input v-model="cercaDocs" type="search" placeholder="Cercar pel títol…" />
+          </label>
+        </div>
+
+        <p class="recompte mono">
+          {{ formataNombre(documentsVisibles.length) }} documents
+        </p>
+
+        <ul class="docs">
+          <li v-for="d in documentsVisibles" :key="d.id" class="doc">
+            <RouterLink
+              v-if="potObrir(d)"
+              class="doc-enllac"
+              :to="`/municipi/${ine}/document/${d.id}`"
+            >
+              <span class="doc-data mono">{{ d.data ? formataData(d.data) : '—' }}</span>
+              <span class="doc-titol">{{ d.titol ?? d.id }}</span>
+              <span class="doc-meta mono">
+                {{ d.pagines ? `${d.pagines} p.` : '' }}
+                <template v-if="d.extraccio === 'ocr'">· OCR</template>
+                <template v-else-if="d.extraccio === 'mixt'">· OCR parcial</template>
+              </span>
+            </RouterLink>
+
+            <a
+              v-else-if="externUrl(d)"
+              class="doc-enllac extern"
+              :href="externUrl(d)"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="doc-data mono">{{ d.data ? formataData(d.data) : '—' }}</span>
+              <span class="doc-titol">{{ d.titol ?? d.id }}</span>
+              <span class="doc-meta mono">PDF ↗</span>
+            </a>
+
+            <div v-else class="doc-enllac pendent">
+              <span class="doc-data mono">{{ d.data ? formataData(d.data) : '—' }}</span>
+              <span class="doc-titol">{{ d.titol ?? d.id }}</span>
+              <span class="doc-meta mono">{{ d.estat }}</span>
+            </div>
+          </li>
+        </ul>
+
+        <p v-if="!documents.length" class="buit">
+          Aquesta secció encara no té documents indexats.
+        </p>
+      </section>
+    </template>
+
+    <template v-else>
+      <h1 class="titular">Secció no trobada</h1>
+      <p class="entradeta">
+        <RouterLink :to="`/municipi/${ine}`">Torna a la fitxa del municipi</RouterLink>.
+      </p>
+    </template>
+  </div>
+</template>
+
+<style scoped>
+.engrunes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 2.5rem 0 0;
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+
+.engrunes a {
+  color: var(--ink-faint);
+}
+
+.cap-seccio {
+  padding: 1.25rem 0 2rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.cap-seccio .titular {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 0;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 1rem 0 0;
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+
+.bloc {
+  padding: 2rem 0;
+}
+
+
+/* Barra d'eines de la llista de documents (les taules tenen les seves) */
+.barra-eines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.anys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.any-boto {
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--rule);
+  padding: 0.25rem 0.6rem;
+  color: var(--ink-soft);
+}
+
+.any-boto.actiu {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.cerca {
+  display: inline-flex;
+  align-items: center;
+}
+
+.cerca input {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper-alt);
+  color: var(--ink);
+  min-width: 14rem;
+}
+
+.cerca input:focus {
+  outline: 2px solid var(--groc);
+  outline-offset: 1px;
+}
+
+.recompte {
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  margin: 0 0 0.75rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.subtitular {
+  font-size: 1.05rem;
+  margin: 0 0 1rem;
+}
+
+.taula-seccio + .taula-seccio {
+  margin-top: 2.5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.nota-peu {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+  max-width: 60ch;
+}
+
+.docs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+
+.doc {
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+
+.doc-enllac {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr) 7rem;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.6rem 0.25rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+a.doc-enllac:hover {
+  background: var(--paper-alt);
+}
+
+a.doc-enllac:hover .doc-titol {
+  color: var(--accent);
+}
+
+.doc-data {
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+
+.doc-titol {
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.doc-meta {
+  text-align: right;
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+}
+
+.pendent {
+  color: var(--ink-faint);
+}
+
+.buit {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 640px) {
+  .doc-enllac {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.2rem;
+  }
+
+  .doc-meta {
+    text-align: left;
+  }
+}
+</style>
