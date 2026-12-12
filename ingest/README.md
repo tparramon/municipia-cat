@@ -28,6 +28,13 @@ uv run python -m municipia.cli neteja       # buida la memoria cau de dades ober
 ja té text no es torna a baixar si no ha canviat el motor d'extracció (`MOTOR` a
 `municipia/extraccio.py`).
 
+## Codi d'ens
+
+El `CODI_ENS` de l'AOC no es dedueix de l'INE. Es llegeix del portal del
+municipi la primera vegada i es desa a `dades/codis-ens.json`, que es versiona:
+així la CI no depèn que el portal respongui ni que el runner pugui validar-ne el
+certificat.
+
 ## Canonada
 
 1. **Dataset → files.** `aoc.files()` consulta CKAN amb el `CODI_ENS` i retorna

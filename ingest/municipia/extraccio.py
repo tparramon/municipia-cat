@@ -446,6 +446,45 @@ def _rangs(numeros: list[int]) -> str:
     return ", ".join(trossos)
 
 
+
+ENCAPCALAMENT_BOP = re.compile(r"^##\s*\*\*([^*#]+?)#?\*\*", re.M)
+
+
+def _retalla_a_municipi(markdown: str, municipi: str | None) -> tuple[str, bool]:
+    """Deixa només la secció del municipi dins d'un full del BOP.
+
+    Un anunci del BOP pot compartir pàgina amb altres ajuntaments. Si el text
+    és d'un butlletí i hi ha més d'un encapçalament de municipi, es talla el
+    tros del nostre: el que no és de Balenyà no ha d'entrar a la cerca de
+    Balenyà. Si no es reconeix l'encapçalament, no es toca res.
+    """
+
+    if not municipi or "BUTLLETÍ OFICIAL DE LA PROVÍNCIA" not in markdown[:2000]:
+        return markdown, False
+    clau = _sens_accent(municipi).split(",")[0].strip()
+    encapcalaments = list(ENCAPCALAMENT_BOP.finditer(markdown))
+    if len(encapcalaments) < 2:
+        return markdown, False
+    propi = next((m for m in encapcalaments if _sens_accent(m.group(1)).strip() == clau), None)
+    if propi is None:
+        return markdown, False
+    seguent = next((m for m in encapcalaments if m.start() > propi.start()), None)
+    if propi.start() == 0 and seguent is None:
+        return markdown, False
+    # Es conserva la marca de pagina del tros, perque el visor pugui enllacar
+    # la pagina del PDF on és el text.
+    marques = list(re.finditer(r"<!-- pàgina (\d+) -->", markdown[: propi.start()]))
+    inici = marques[-1].start() if marques else propi.start()
+    fi = seguent.start() if seguent else len(markdown)
+    # Si la pagina comença abans i el retall deixa només un tros, es queda el
+    # tros amb la seva marca al davant.
+    tros = markdown[inici:fi]
+    if inici != propi.start():
+        tros = tros[tros.index(markdown[propi.start():propi.start()+20]) :]
+        prefix = marques[-1].group(0) + "\n\n"
+        tros = prefix + tros
+    return tros.strip() + "\n", True
+
 def extreu(
     dades: bytes,
     doc_id: str,
@@ -517,6 +556,7 @@ def extreu(
         pagines_text += 1
     markdown = "\n\n".join(parts)
     markdown = CONTROL.sub("", markdown)
+    markdown, retallat = _retalla_a_municipi(markdown, municipi)
     markdown = re.sub(r"\n{4,}", "\n\n\n", markdown).strip() + "\n"
 
     paraules = len(re.findall(r"\w+", markdown))
@@ -537,6 +577,11 @@ def extreu(
             f"El PDF enllaçat és el butlletí sencer del BOP ({pagines} pàgines). "
             f"S'ha transcrit el que fa referència a {municipi} (pàg. {finestra}); "
             "la resta del número són altres anuncis."
+        )
+    elif retallat:
+        avisos = (
+            "El full del BOP comparteix pàgina amb altres ajuntaments; "
+            f"s'ha transcrit només la secció de {municipi}."
         )
 
     return Extraccio(
