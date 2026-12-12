@@ -59,9 +59,12 @@ for (const tipus of await readdir(DADES)) {
       origen: [],
     }
     entrada.origen.push({ tipus, slug, revisat: index.revisat ?? null })
-    for (const doc of index.documents ?? []) {
+    // Segons el tipus, el text viu a `documents`, a `ooff` o a `anuncis`.
+    // Mana el fitxer: si hi ha text transcrit, entra al corpus.
+    const llistes = [index.documents, index.ooff, index.anuncis].filter(Array.isArray)
+    for (const doc of llistes.flat()) {
       if (!doc.fitxer || !doc.id) continue
-      if (doc.estat !== 'extret' && doc.estat !== 'duplicat') continue
+      if (doc.estat === 'error' || doc.estat === 'sense-text') continue
       entrada.documents.push({
         id: doc.id,
         tipus,
