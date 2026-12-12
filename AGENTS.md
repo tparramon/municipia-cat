@@ -59,6 +59,7 @@ i el MCP són índexs derivats que es poden reconstruir sempre.
 ```
 dades/
   municipis.json              directori dels 947 municipis
+  pagina-portal/<municipi>/   text de les 135 pagines + documents enllacats
   <tipus>/<municipi>/         un tipus de document, un municipi
     _municipi.yaml            ine, nom, comarca, seccio del portal, dataset
     _index.json               generat; resum i una entrada per document
@@ -187,6 +188,7 @@ npm run dades                # regenera dades/municipis.json
 cd ingest && uv run python -m municipia.cli resum
 cd ingest && uv run python -m municipia.cli cataleg
 cd ingest && uv run python -m municipia.cli estat 08017
+cd ingest && uv run python -m municipia.cli pagines 08017
 cd ingest && uv run python -m municipia.cli sincronitza 08017 --reintenta
 ```
 

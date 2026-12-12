@@ -46,6 +46,24 @@ certificat.
 4. **Desat.** `dades/<tipus>/<municipi>/documents/<id>.md` amb frontmatter, i
    `_index.json` amb el resum i una entrada per document.
 
+## Les pàgines del portal
+
+```bash
+uv run python -m municipia.cli pagines 08017 [--limit 5] [--forca]
+```
+
+L'API de dades obertes no ho té tot. Aquesta ordre baixa les 135 pàgines del
+catàleg, n'extreu el contingut propi (blocs `journal-content-article`, sense la
+plantilla del portal) i transcriu els documents que hi pengen: decrets
+d'alcaldia, acords de junta de govern, convocatòries de ple, ordenances
+fiscals... Els PDF de `seu-e.cat/documents/` no porten extensió a la URL, i per
+això es reconeixen pel patró i no pel sufix.
+
+El resultat va a `dades/pagina-portal/<municipi>/`, amb dos tipus de document:
+`classe: pagina` (el text de la pàgina) i `classe: document` (el que hi enllacen).
+Cada un declara la seva `seccio` del catàleg. Si el `sha256` del text ja
+existeix per a aquell municipi, es marca `duplicat` i no es desa dues vegades.
+
 ## Formats
 
 | Format | Com es llegeix |

@@ -47,6 +47,25 @@ secció: n'hi ha prou de saber el `CODI_ENS`.
 El `CODI_ENS` **no** es dedueix del codi INE (Balenyà, INE `08017`, és
 `801740003`). Es llegeix del `dataLayer` del portal i es desa a la memòria cau.
 
+## Què no és a l'API: les pàgines
+
+L'API cobreix els documents que el portal publica com a *dataset*. Però una part
+del portal només existeix com a pàgina: descripcions, competències, inventaris,
+memòries... i **documents enllaçats a mà** dins del contingut (decrets
+d'alcaldia, acords de junta de govern, convocatòries de ple, ordenances
+fiscals), que Liferay serveix com a PDF sense extensió
+(`seu-e.cat/documents/…`).
+
+Per això hi ha una segona canonada, `ingest/municipia/portal.py`, que baixa les
+135 pàgines del catàleg, n'extreu el contingut (`journal-content-article`, sense
+la plantilla del portal) i en transcriu els documents enllaçats amb el mateix
+motor d'extracció (text natiu, mixt o OCR). El resultat viu a
+`dades/pagina-portal/<municipi>/` amb un document per pàgina (`classe: pagina`)
+i un per document (`classe: document`), cadascun amb la seva `seccio`.
+
+La deduplicació és per `sha256` del text: si un PDF ja s'havia transcrit per
+l'API, no es desa dues vegades.
+
 ## Catàleg
 
 `ingest/cataleg/transparencia.json` és el mapa del portal: 6 famílies, 135

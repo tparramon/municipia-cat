@@ -107,3 +107,45 @@ cada combinació va a la seva secció.
 "Despeses per programa" ensenyava ingressos i partides econòmiques barrejades:
 un mirall que enganya. El filtre viu al catàleg (`TIPUS_PER_SECCIO`), no al codi
 de la web, i la clau de memòria cau inclou els filtres.
+
+## 11. Les pàgines del portal també es transcriuen
+
+**Decisió.** A més dels datasets de l'AOC, la ingesta baixa les 135 pàgines del
+portal (`python -m municipia.cli pagines <ine>`) i en desa el text propi
+(`dades/pagina-portal/<municipi>/`). Cada pàgina declara a quina secció
+pertany, perquè un sol tipus cobreixi tot el catàleg.
+
+**Per què.** L'API de dades obertes no ho té tot. Hi ha seccions que el portal
+publica només com a pàgina: competències i funcions, inventaris, memòries de
+projectes normatius, i sobretot **documents enllaçats a mà** (decrets
+d'alcaldia, acords de junta de govern, convocatòries de ple) que Liferay serveix
+com a PDF sense extensió a la URL. Sense això, el mirall ensenyava 103 seccions
+buides que al portal tenen contingut.
+
+**Com.** Es llegeixen només els blocs `journal-content-article` (on Liferay
+deixa el contingut de l'ens, no la plantilla), es treu la cuina del portal
+(avisos d'actualització, indicadors, peu de navegació) i es conserven els
+enllaços en markdown. Un bloc de menys de 100 caràcters útils és plantilla.
+
+## 12. Els documents enllaçats es transcriven i es dedupliquen per hash
+
+**Decisió.** Els enllaços de cada pàgina que són documents (PDF, Word, ODT, RTF,
+full de càlcul, o qualsevol `seu-e.cat/documents/…`) es baixen i es passen pel
+mateix motor d'extracció que la resta (`text-natiu`, `mixt` o `ocr`). Si el
+`sha256` del text ja existeix en aquell municipi, no es desa dues vegades: es
+marca `duplicat` amb l'id on és.
+
+**Per què.** És la diferència entre un índex i un mirall. I la deduplicació és
+el que fa possible transcriure sense por: el mateix PDF pot sortir a la pàgina
+d'ordenances fiscals, a la de pressupostos i a l'API alhora.
+
+## 13. Tres estats de secció, no dos
+
+**Decisió.** Una secció pot ser `amb-dades` (documents o taules transcrites),
+`amb-pagina` (només el text que en publica el portal) o `sense-dades` (el portal
+no hi publica res). El recompte de cobertura en diu les tres xifres.
+
+**Per què.** Dir que una pàgina amb text és "amb dades" inflaria la cobertura;
+dir que no en té amagaria el que sí que hi és. L'agent i la persona han de poder
+distingir "aquí hi ha documents per llegir" de "aquí el portal només explica
+què hi hauria d'haver".

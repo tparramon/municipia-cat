@@ -75,6 +75,14 @@ jobs:
             .venv/bin/python -m municipia.cli sincronitza "$INE" --reintenta
           fi
 
+      - name: Transcriu les pagines del portal
+        if: ${{ inputs.nomes_tipus == '' }}
+        working-directory: ingest
+        run: |
+          # Les 135 pagines del cataleg: text propi i documents enllacats a ma
+          # (decrets, acords de junta de govern, convocatories de ple).
+          .venv/bin/python -m municipia.cli pagines "$INE"
+
       - name: Cap binari al repositori
         run: |
           # Invariant: nomes text i metadades. Si mai s'hi cola un PDF, falla.
