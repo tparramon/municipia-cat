@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "08271",
+  "nom": "Sobremunt",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "http://www.sobremunt.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/sobremunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "RP-2025-d7b3f2",
+   "titol": "1 plaça de Peó de Brigada. Pla d'Ocupació Local",
+   "data": "2025-05-29",
+   "url": "https://cido.diba.cat/oposicions/19074695",
+   "pdf": "https://www.sobremunt.cat/media/repository/noticies/ACTA_TRIBUNAL_28052025.pdf",
+   "fitxer": "documents/RP-2025-d7b3f2.md",
+   "pagines": 1,
+   "paraules": 184,
+   "sha256": "9a8e2ca1d6d807b1",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-0b5f4f",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2021-06-23",
+   "url": "https://cido.diba.cat/oposicions/11586170",
+   "pdf": "http://www.sobremunt.cat/media/repository/noticies/ANUNCI_LLISTA_APROVACIO_PERSONES_ADMESES_PER_PLAcA_PEO_BRIGADA.pdf",
+   "fitxer": "documents/RP-2021-0b5f4f.md",
+   "pagines": 2,
+   "paraules": 104,
+   "sha256": "653d16e5f2effdf8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

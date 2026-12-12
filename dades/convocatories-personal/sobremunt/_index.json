@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "08271",
+  "nom": "Sobremunt",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "http://www.sobremunt.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/sobremunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 5,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 1,
+  "pagines": 17,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CP-2026-8378a3",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2026-06-23",
+   "url": "https://cido.diba.cat/oposicions/21520155",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3933374",
+   "fitxer": "documents/CP-2026-8378a3.md",
+   "pagines": 7,
+   "paraules": 2541,
+   "sha256": "4eacb6ffd31aac76",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2025-d7b3f2",
+   "titol": "1 plaça de Peó de Brigada. Pla d'Ocupació Local",
+   "data": "2025-05-29",
+   "url": "https://cido.diba.cat/oposicions/19074695",
+   "pdf": "https://www.sobremunt.cat/media/repository/noticies/ACTA_TRIBUNAL_28052025.pdf",
+   "fitxer": "documents/CP-2025-d7b3f2.md",
+   "pagines": 1,
+   "paraules": 184,
+   "sha256": "9a8e2ca1d6d807b1",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2021-0b5f4f",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2021-06-23",
+   "url": "https://cido.diba.cat/oposicions/11586170",
+   "pdf": "http://www.sobremunt.cat/media/repository/noticies/ANUNCI_LLISTA_APROVACIO_PERSONES_ADMESES_PER_PLAcA_PEO_BRIGADA.pdf",
+   "fitxer": "documents/CP-2021-0b5f4f.md",
+   "pagines": 2,
+   "paraules": 104,
+   "sha256": "653d16e5f2effdf8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2019-7039b9",
+   "titol": "Borsa de treball de places de Peó de la brigada municipal",
+   "data": "2019-07-19",
+   "url": "https://cido.diba.cat/oposicions/9055030",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012927.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2",
+   "fitxer": "documents/CP-2019-7039b9.md",
+   "pagines": 7,
+   "paraules": 2607,
+   "sha256": "8adef661278e2d15",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2016-5728e9",
+   "titol": "2 places de Peó de manteniment (PFO)",
+   "data": "2016-01-21",
+   "url": "https://cido.diba.cat/oposicions/6267533",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/6267533 (http://www.sobremunt.cat/media/noticies/bases_convocatoria.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}
