@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25218",
+  "nom": "Tarrés",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.tarres.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/tarres/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2018-5049ab",
+   "titol": "Conveni entre l'Agència Catalana de l'Aigua (ACA) i l'Ajuntament de Tarrés pel finançament de la gestió i la prestació eficient del servei de sanejament de Tarrés en l'àmbit municipal de Tarrés. CV18000044.",
+   "data": "2018-10-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0172/2018_5_0172_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0172/2018_5_0172_0.pdf",
+   "fitxer": "documents/CVL-2018-5049ab.md",
+   "pagines": 6,
+   "paraules": 2924,
+   "sha256": "cb515e2ab161ccc6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}
