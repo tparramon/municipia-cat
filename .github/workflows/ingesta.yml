@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       ine:
-        description: 'Codi INE del municipi'
+        description: 'Codi INE o llista separada per comes (08017,08067,25223)'
         required: false
         default: '08017'
       nomes_tipus:
@@ -67,13 +67,17 @@ jobs:
       - name: Sincronitza el portal
         working-directory: ingest
         run: |
-          # --reintenta torna a provar el que va fallar (enllaços que apareixen
-          # mes tard, formats nous). El que ja te text no es torna a baixar.
-          if [ -n "$NOMES_TIPUS" ]; then
-            .venv/bin/python -m municipia.cli sincronitza "$INE" --tipus "$NOMES_TIPUS" --reintenta
-          else
-            .venv/bin/python -m municipia.cli sincronitza "$INE" --reintenta
-          fi
+          # Accepta un municipi o una llista: `INE` pot ser "08017,08067".
+          # --reintenta torna a provar el que va fallar. El que ja te text no
+          # es torna a baixar.
+          for ine in $(echo "$INE" | tr ',' ' '); do
+            echo "== $ine"
+            if [ -n "$NOMES_TIPUS" ]; then
+              .venv/bin/python -m municipia.cli sincronitza "$ine" --tipus "$NOMES_TIPUS" --reintenta
+            else
+              .venv/bin/python -m municipia.cli sincronitza "$ine" --reintenta
+            fi
+          done
 
       # El portal te un tallafoc que bloqueja les IP dels runners (403 a totes
       # les pagines). Quan passa, `pagines` no desa res i l'index queda com
@@ -85,8 +89,12 @@ jobs:
         working-directory: ingest
         run: |
           # Les 135 pagines del cataleg: text propi i documents enllacats a ma
-          # (decrets, acords de junta de govern, convocatories de ple).
-          .venv/bin/python -m municipia.cli pagines "$INE"
+          # (decrets, acords de junta de govern, convocatories de ple). Si el
+          # portal bloqueja la IP, cada municipi falla sol i no es desa res.
+          for ine in $(echo "$INE" | tr ',' ' '); do
+            echo "== $ine"
+            .venv/bin/python -m municipia.cli pagines "$ine" || echo "Avís: pagines $ine no ha llegit res"
+          done
 
       - name: Cap binari al repositori
         run: |
@@ -98,7 +106,10 @@ jobs:
 
       - name: Comprova que la ingesta no ha deixat res trencat
         working-directory: ingest
-        run: .venv/bin/python -m municipia.cli estat "$INE"
+        run: |
+          for ine in $(echo "$INE" | tr ',' ' '); do
+            .venv/bin/python -m municipia.cli estat "$ine"
+          done
 
       - name: Regenera l'índex de la web
         run: node scripts/indexa-web.mjs

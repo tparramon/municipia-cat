@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08067",
+  "nom": "Centelles",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.centelles.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2023-489439",
+   "titol": "Estatuts d'Electracomercial Centelles, SL",
+   "data": "2023-07-28",
+   "url": "https://cido.diba.cat/normativa_local/68080",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2003_02_20030208_BOPB_20030208_020_021.pdf",
+   "fitxer": "documents/ET-2023-489439.md",
+   "pagines": 2,
+   "paraules": 2145,
+   "sha256": "ccefdd4203d1df9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "ET-2004-9b9e89",
+   "titol": "Estatuts de la Residència Sant Gabriel",
+   "data": "2004-12-20",
+   "url": "https://cido.diba.cat/normativa_local/27761",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_12_20011218_BOPB_20011218_040_040.pdf",
+   "fitxer": "documents/ET-2004-9b9e89.md",
+   "pagines": 1,
+   "paraules": 1079,
+   "sha256": "2de192072dc2bcb2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "ET-2003-97c7b4",
+   "titol": "Estatuts d'Electradistribució Centelles, SL",
+   "data": "2003-04-08",
+   "url": "https://cido.diba.cat/normativa_local/68380",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_10_20011022_DOGC_20011022_065_065.pdf",
+   "fitxer": "documents/ET-2003-97c7b4.md",
+   "pagines": 1,
+   "paraules": 1207,
+   "sha256": "4d546b02bb52e2ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

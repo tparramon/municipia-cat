@@ -1,6 +1,7 @@
 // Converteix `dades/<tipus>/<municipi>/` + el cataleg del portal en el que
 // consumeix la web:
 //
+//   web/src/dades/index.json            mapa ine -> slug dels municipis
 //   web/src/dades/<slug>/index.json     arbre del portal (families > blocs > seccions)
 //   web/src/dades/<slug>/docs/<id>.json text de cada document en HTML
 //   web/src/dades/<slug>/taules/<t>.json taules grans (pressupostos, plantilles)
@@ -19,7 +20,7 @@ marked.use({ gfm: true, renderer: { html: () => '' } })
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'ingest/cataleg/transparencia.json')
-const DESTI = resolve(ARREL, 'web/src/dades/balenya')
+const DESTI = resolve(ARREL, 'web/src/dades')
 
 const NOMS_TIPUS = {
   'ordenances-fiscals': 'Ordenances fiscals',

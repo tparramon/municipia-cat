@@ -191,7 +191,7 @@ function externUrl(d) {
               class="doc-enllac"
               :to="`/municipi/${ine}/document/${d.id}`"
             >
-              <span class="doc-data mono">{{ d.data ? formataData(d.data) : '—' }}</span>
+              <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
               <span class="doc-meta mono">
                 {{ d.pagines ? `${d.pagines} p.` : '' }}
@@ -216,13 +216,13 @@ function externUrl(d) {
               target="_blank"
               rel="noopener"
             >
-              <span class="doc-data mono">{{ d.data ? formataData(d.data) : '—' }}</span>
+              <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
               <span class="doc-meta mono">PDF ↗</span>
             </a>
 
             <div v-else class="doc-enllac pendent">
-              <span class="doc-data mono">{{ d.data ? formataData(d.data) : '—' }}</span>
+              <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
               <span class="doc-meta mono">{{ d.estat }}</span>
             </div>

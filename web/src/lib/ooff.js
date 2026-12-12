@@ -1,8 +1,10 @@
-import mapa from '@/dades/balenya/index.json'
+import mapa from '@/dades/index.json'
 
-const carregadorsIndex = import.meta.glob('../dades/balenya/*/index.json')
-const carregadorsDocs = import.meta.glob('../dades/balenya/*/docs/*.json')
-const carregadorsTaules = import.meta.glob('../dades/balenya/*/taules/*.json')
+// Els fitxers generats viuen a web/src/dades/<slug>/. El glob és obert perquè
+// qualsevol municipi ingerit entri sol, sense tocar codi.
+const carregadorsIndex = import.meta.glob('../dades/*/index.json')
+const carregadorsDocs = import.meta.glob('../dades/*/docs/*.json')
+const carregadorsTaules = import.meta.glob('../dades/*/taules/*.json')
 
 export function teDocuments(ine) {
   return Boolean(mapa[String(ine)])
@@ -11,7 +13,7 @@ export function teDocuments(ine) {
 export async function documentsDe(ine) {
   const slug = mapa[String(ine)]
   if (!slug) return null
-  const carregador = carregadorsIndex[`../dades/balenya/${slug}/index.json`]
+  const carregador = carregadorsIndex[`../dades/${slug}/index.json`]
   if (!carregador) return null
   const modul = await carregador()
   return modul.default ?? null
@@ -48,14 +50,14 @@ export function documentPerId(dades, id) {
 }
 
 export async function htmlDe(slug, id) {
-  const carregador = carregadorsDocs[`../dades/balenya/${slug}/docs/${id}.json`]
+  const carregador = carregadorsDocs[`../dades/${slug}/docs/${id}.json`]
   if (!carregador) return null
   const modul = await carregador()
   return modul.default?.html ?? null
 }
 
 export async function taulaDe(slug, tipus) {
-  const carregador = carregadorsTaules[`../dades/balenya/${slug}/taules/${tipus}.json`]
+  const carregador = carregadorsTaules[`../dades/${slug}/taules/${tipus}.json`]
   if (!carregador) return null
   const modul = await carregador()
   return modul.default ?? null
