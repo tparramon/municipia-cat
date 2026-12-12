@@ -5,6 +5,7 @@ Us:
     python -m municipia.cli cataleg
     python -m municipia.cli estat 08017
     python -m municipia.cli sincronitza 08017 [--tipus actes-de-ple] [--limit 5] [--forca] [--reintenta]
+    python -m municipia.cli pagines 08017 [--limit 5] [--forca]
     python -m municipia.cli neteja
 """
 
@@ -15,7 +16,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from . import aoc, cataleg, ingesta
+from . import aoc, cataleg, ingesta, portal
 from .directori import carrega_directori
 
 DADES = Path(__file__).resolve().parents[2] / "dades"
@@ -94,6 +95,21 @@ def sincronitza(
     return 0
 
 
+def pagines(ine: str, força: bool, limit: int | None) -> int:
+    index = portal.sincronitza(ine, forca=força, limit=limit)
+    resum = index["resum"]
+    print(
+        f"{index['municipi']['nom']} ({ine}): {resum['pagines_text']} pagines amb text "
+        f"de {resum['pagines']}, {resum['documents_text']} documents transcrits de "
+        f"{resum['documents']}, {resum['sense_text']} sense text, {resum['errors']} errors, "
+        f"{resum['paraules']} paraules, {resum['pagines_pdf']} pagines de PDF"
+    )
+    for doc in index["documents"]:
+        if doc["estat"] != "extret":
+            print(f"  {doc['estat']:8s} {doc['titol'][:60]:60s} {doc.get('motiu', '')[:60]}")
+    return 0
+
+
 def main() -> int:
     args = sys.argv[1:]
     if not args:
@@ -108,6 +124,10 @@ def main() -> int:
     if ordre == "neteja":
         print(f"{aoc.neteja_cache()} fitxers de cache esborrats.")
         return 0
+    if ordre == "pagines" and resta:
+        força = "--forca" in resta
+        limit = int(resta[resta.index("--limit") + 1]) if "--limit" in resta else None
+        return pagines(resta[0], força, limit)
     if ordre == "estat" and resta:
         return estat(resta[0])
     if ordre == "sincronitza" and resta:

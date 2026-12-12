@@ -42,7 +42,10 @@ UA = "MunicipIA/0.1 (+https://github.com/tparramon/municipia-cat)"
 # canvia el resultat.
 MOTOR = "3"
 CACHE = Path(__file__).resolve().parents[1] / ".cache" / "pdfs"
-MAX_BYTES = 60 * 1024 * 1024
+MAX_BYTES = 120 * 1024 * 1024
+# Topall de pagines amb OCR per document (els farcells escanejats en tenen
+# centenars i el que importa es no perdre la resta de la ingesta).
+MAX_OCR_PAGINES = 150
 
 # Formats que sabem llegir. Els PDF son el cas normal; els altres son actes
 # antigues penjades en Word o RTF, que tambe s'han de poder transcribir.
@@ -77,11 +80,17 @@ def baixa(url: str) -> bytes:
     CACHE.mkdir(parents=True, exist_ok=True)
     fitxer = CACHE / _sha(url)
     if fitxer.exists():
-        return fitxer.read_bytes()
+        dades = fitxer.read_bytes()
+        # Una resposta buida no es guarda; si n'hi ha una de desada d'abans,
+        # es torna a baixar en lloc de servir un fitxer de zero bytes.
+        if dades:
+            return dades
 
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=90, context=context_ssl()) as resposta:
         dades = resposta.read(MAX_BYTES + 1)
+    if not dades:
+        raise ValueError(f"El servidor ha respost buit: {url}")
     if len(dades) > MAX_BYTES:
         raise ValueError(f"El document supera {MAX_BYTES // 1024 // 1024} MB: {url}")
     fitxer.write_bytes(dades)
@@ -537,10 +546,17 @@ def extreu(
             for k, c in enumerate(chunks)
         ]
         ocr = 0
+        saltades = 0
         for k, (numero, text) in enumerate(list(parelles)):
             # Pagina sense capa de text: es rasteritza i es passa per OCR. No
             # cal que tingui imatges: hi ha escaneigs amb el text com a vector.
             if len(re.sub(r"\s+", "", text)) < 40:
+                # Els farcells de centenars de documents escanejats no poden
+                # consumir la CI sencera: es fa OCR de les primeres pagines i
+                # es diu quantes queden fora.
+                if ocr >= MAX_OCR_PAGINES:
+                    saltades += 1
+                    continue
                 alternatiu = _ocr_pagina(doc, k)
                 if len(re.sub(r"\s+", "", alternatiu)) > 20:
                     parelles[k] = (numero, alternatiu)
@@ -570,6 +586,11 @@ def extreu(
     avisos = None
     if paraules < 20:
         avisos = "El document no te text llegible ni per OCR."
+    elif saltades:
+        avisos = (
+            f"S'ha fet OCR de {ocr} pagines i {saltades} mes queden fora "
+            f"(topall de {MAX_OCR_PAGINES} pagines amb OCR per document)."
+        )
     elif ocr:
         avisos = f"{ocr} de {pagines} pagines sense capa de text, llegides amb OCR."
     if finestra:
