@@ -96,6 +96,12 @@ function obrePdf() {
 
 const esPdf = computed(() => !doc.value || (doc.value.format ?? 'pdf') === 'pdf')
 
+const textOriginal = computed(() =>
+  doc.value?.format === 'html'
+    ? 'Obre la pàgina oficial'
+    : `Obre el ${nomFormat.value.toLowerCase()} original`
+)
+
 const urlPdf = computed(() => {
   if (!esPdf.value) return null
   const url = doc.value?.pdf ?? doc.value?.url
@@ -103,7 +109,13 @@ const urlPdf = computed(() => {
   return `/api/pdf?url=${encodeURIComponent(url)}#page=${pagina.value}`
 })
 
-const FORMATS = { docx: 'Word', doc: 'Word antic', rtf: 'RTF', odt: 'OpenDocument' }
+const FORMATS = {
+  docx: 'Word',
+  doc: 'Word antic',
+  rtf: 'RTF',
+  odt: 'OpenDocument',
+  html: 'Pàgina web',
+}
 const nomFormat = computed(() => FORMATS[doc.value?.format] ?? 'PDF')
 
 const estatText = computed(() => {
@@ -111,6 +123,7 @@ const estatText = computed(() => {
   if (doc.value.estat === 'publicada') return 'Publicada'
   if (doc.value.estat === 'extret') return 'Text complet'
   if (doc.value.estat === 'dins-anunci') return `Dins de l'anunci ${doc.value.dins_de}`
+  if (doc.value.estat === 'duplicat') return 'Ja transcrit'
   if (doc.value.estat === 'sense-text') return 'Sense text llegible'
   return 'No publicada'
 })
@@ -144,7 +157,8 @@ const metode = computed(() => {
         <div class="columna-text">
           <header class="cap">
             <p class="eyebrow">
-              {{ municipi?.nom }} · {{ doc.id }}
+              {{ municipi?.nom }}
+              <template v-if="doc.grup"> · {{ doc.grup }}</template>
               <template v-if="doc.data"> · {{ doc.data }}</template>
             </p>
             <h1 class="titol">{{ doc.titol ?? `${doc.id} — no publicada` }}</h1>
@@ -160,6 +174,12 @@ const metode = computed(() => {
             Aquesta ordenança no consta al portal de transparència ni dins de cap dels
             documents revisats. El text de sota recull què s'ha comprovat i quan, perquè
             no es confongui una absència amb un error de lectura.
+          </p>
+
+          <p v-else-if="doc.estat === 'duplicat'" class="avis">
+            Aquest document és exactament el mateix que ja tenim transcrit
+            (<span class="mono">{{ doc.dins_de }}</span>). Aquí enllacem la font
+            original per no duplicar el text al repositori.
           </p>
 
           <p v-else-if="doc.estat === 'dins-anunci' && !doc.url" class="avis">
@@ -250,7 +270,7 @@ const metode = computed(() => {
               {{ panellPdf ? 'Amaga el PDF' : 'PDF al costat' }}
             </button>
             <button type="button" class="boto-pdf" @click="obrePdf">
-              Obre el {{ nomFormat.toLowerCase() }} original
+              {{ textOriginal }}
             </button>
           </div>
         </div>

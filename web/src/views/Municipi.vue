@@ -100,7 +100,10 @@ async function copia() {
             <strong>{{ formataNombre(resum.documents) }}</strong> documents amb text
           </p>
           <p>
-            <strong>{{ resum.amb_dades }}</strong> de {{ resum.seccions }} seccions amb dades
+            <strong>{{ resum.amb_dades }}</strong> de {{ resum.seccions }} seccions amb documents
+          </p>
+          <p v-if="resum.amb_pagina">
+            <strong>{{ resum.amb_pagina }}</strong> més només amb text de la pàgina oficial
           </p>
           <p>
             <strong>{{ formataNombre(resum.pagines) }}</strong> pàgines transcrites
@@ -153,6 +156,7 @@ async function copia() {
                   class="seccio"
                   :class="{
                     'amb-dades': seccio.estat === 'amb-dades',
+                    'amb-pagina': seccio.estat === 'amb-pagina',
                     'sense-text': seccio.estat === 'sense-text',
                   }"
                 >
@@ -168,6 +172,9 @@ async function copia() {
                   <span v-if="seccio.n" class="seccio-n mono">
                     {{ formataNombre(seccio.n) }}
                     {{ seccio.mode === 'taula' ? 'files' : 'docs' }}
+                  </span>
+                  <span v-else-if="seccio.estat === 'amb-pagina'" class="seccio-n mono">
+                    text
                   </span>
                   <span v-else-if="seccio.estat === 'sense-text'" class="seccio-n mono buit">
                     sense text
@@ -469,7 +476,8 @@ async function copia() {
   text-decoration: none;
 }
 
-.amb-dades .seccio-nom {
+.amb-dades .seccio-nom,
+.amb-pagina .seccio-nom {
   color: var(--ink);
   text-decoration: underline;
   text-decoration-color: var(--rule-strong);
@@ -477,7 +485,12 @@ async function copia() {
   text-underline-offset: 0.2em;
 }
 
-.amb-dades .seccio-nom:hover {
+.amb-pagina .seccio-nom {
+  color: var(--ink-soft);
+}
+
+.amb-dades .seccio-nom:hover,
+.amb-pagina .seccio-nom:hover {
   color: var(--accent);
 }
 

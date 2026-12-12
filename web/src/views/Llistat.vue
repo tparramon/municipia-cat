@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
+import resums from '@/dades/resum.json'
 import { cercaMunicipis, formataNombre } from '@/lib/dades.js'
 
 const consulta = ref('')
@@ -15,6 +16,20 @@ const resultats = computed(() =>
 )
 
 const filtrat = computed(() => Boolean(consulta.value || comarca.value))
+
+// El municipi amb mes documents transcrits fa de porta d'entrada: es el que
+// ensenya com sera la resta quan estiguin ingerits.
+const pilot = computed(() => {
+  const entrades = Object.entries(resums)
+  if (entrades.length === 0) return null
+  entrades.sort((a, b) => (b[1].documents ?? 0) - (a[1].documents ?? 0))
+  const [ine, resum] = entrades[0]
+  return { ine, ...resum }
+})
+
+function resumDe(ine) {
+  return resums[String(ine)] ?? null
+}
 
 function neteja() {
   consulta.value = ''
@@ -32,6 +47,19 @@ function neteja() {
         és la base sobre la qual s'indexarà la documentació dels portals de
         transparència.
       </p>
+
+      <RouterLink v-if="pilot" class="pilot" :to="`/municipi/${pilot.ine}`">
+        <span class="pilot-text">
+          <span class="pilot-etiqueta mono">Municipi pilot</span>
+          <span class="pilot-nom">{{ pilot.nom }}</span>
+          <span class="pilot-xifres mono">
+            {{ formataNombre(pilot.documents) }} documents ·
+            {{ formataNombre(pilot.pagines) }} pàgines ·
+            {{ pilot.amb_dades }} de {{ pilot.seccions }} seccions amb documents
+          </span>
+        </span>
+        <span class="pilot-fletxa" aria-hidden="true">→</span>
+      </RouterLink>
     </section>
 
     <div class="eines">
@@ -74,7 +102,16 @@ function neteja() {
         <li v-for="municipi in resultats" :key="municipi.ine">
           <RouterLink class="fila" :to="`/municipi/${municipi.ine}`">
             <span class="codi mono">{{ municipi.ine }}</span>
-            <span class="nom">{{ municipi.nom }}</span>
+            <span class="nom">
+              {{ municipi.nom }}
+              <span
+                v-if="resumDe(municipi.ine)"
+                class="badge mono"
+                :title="`${formataNombre(resumDe(municipi.ine).documents)} documents transcrits`"
+              >
+                {{ formataNombre(resumDe(municipi.ine).documents) }} docs
+              </span>
+            </span>
             <span class="comarca">{{ municipi.comarca }}</span>
             <span class="poblacio mono">{{ formataNombre(municipi.poblacio) }}</span>
           </RouterLink>
@@ -151,6 +188,65 @@ select {
 
 select {
   min-width: 13rem;
+}
+
+.pilot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+  border: 1px solid var(--ink);
+}
+
+.pilot:hover,
+.pilot:focus-visible {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.pilot-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.9rem;
+}
+
+.pilot-etiqueta {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.pilot-nom {
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.pilot-xifres {
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
+
+.pilot-fletxa {
+  font-size: 1.4rem;
+}
+
+.badge {
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 500;
+  vertical-align: middle;
+  white-space: nowrap;
 }
 
 .recompte {
@@ -283,7 +379,66 @@ select {
     display: none;
   }
 
-  .recompte {
+  .pilot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+  border: 1px solid var(--ink);
+}
+
+.pilot:hover,
+.pilot:focus-visible {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.pilot-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.9rem;
+}
+
+.pilot-etiqueta {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.pilot-nom {
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.pilot-xifres {
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
+
+.pilot-fletxa {
+  font-size: 1.4rem;
+}
+
+.badge {
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 500;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.recompte {
     margin-left: 0;
   }
 }

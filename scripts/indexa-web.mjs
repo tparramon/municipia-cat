@@ -7,6 +7,7 @@
 //
 // Els fitxers generats no es comitegen.
 
+import { readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -209,7 +210,8 @@ for (const entrada of await readdir(DADES, { withFileTypes: true })) {
       seccio: meta.seccio ?? index.font?.seccio ?? null,
       resum: index.resum ?? {},
       revisat: index.revisat ?? null,
-      grups: taula ? [] : await grupsDe(tipus, origen, index),
+      index,
+      grups: taula || tipus === 'pagina-portal' ? [] : await grupsDe(tipus, origen, index),
       origen,
       taula,
     })
@@ -222,6 +224,7 @@ await mkdir(DESTI, { recursive: true })
 
 const cataleg = JSON.parse(await readFile(CATALEG, 'utf8'))
 const mapa = {}
+const resums = {}
 let totalDocs = 0
 
 for (const [ine, dadesMunicipi] of municipis) {
@@ -235,7 +238,41 @@ for (const [ine, dadesMunicipi] of municipis) {
     if (tipus.seccio) perSeccio.set(tipus.seccio, [...(perSeccio.get(tipus.seccio) ?? []), tipus])
   }
 
+  // Les pagines del portal aporten text propi i documents enllacats a ma. Un
+  // sol tipus (`pagina-portal`) cobreix les 135 seccions, per aixo cada
+  // document declara la seva seccio i aqui es reparteix.
+  const pagines = new Map()
+  for (const tipus of dadesMunicipi.tipus) {
+    if (tipus.id !== 'pagina-portal') continue
+    for (const doc of tipus.index?.documents ?? []) {
+      if (!doc.seccio) continue
+      const entrada = pagines.get(doc.seccio) ?? { pagina: null, documents: [] }
+      if (doc.classe === 'pagina') entrada.pagina = doc
+      else entrada.documents.push(doc)
+      pagines.set(doc.seccio, entrada)
+    }
+  }
+
+  const origenPagines = resolve(DADES, 'pagina-portal', dadesMunicipi.slug)
+
+  async function desaText(doc, origen) {
+    if (doc.extern || !doc.id || !doc.fitxer) return
+    const cami = resolve(origen, doc.fitxer)
+    try {
+      const html = await htmlDe(cami)
+      await writeFile(
+        resolve(destiMun, 'docs', `${doc.id}.json`),
+        `${JSON.stringify({ html, tipus: doc.tipus ?? '' })}\n`,
+        'utf8'
+      )
+      totalDocs += 1
+    } catch {
+      /* document sense text desat */
+    }
+  }
+
   let seccionsAmbDades = 0
+  let seccionsAmbPagina = 0
   let seccionsTotals = 0
   let documentsTotals = 0
   let paginesTotals = 0
@@ -269,20 +306,7 @@ for (const [ine, dadesMunicipi] of municipis) {
             const documents = []
             for (const doc of grup.documents) {
               const net = normalitza(doc)
-              if (!net.extern && net.id) {
-                const cami = resolve(tipus.origen, net.fitxer ?? `documents/${net.id}.md`)
-                try {
-                  const html = await htmlDe(cami)
-                  await writeFile(
-                    resolve(destiMun, 'docs', `${net.id}.json`),
-                    `${JSON.stringify({ html, tipus: tipus.id })}\n`,
-                    'utf8'
-                  )
-                  totalDocs += 1
-                } catch {
-                  /* document sense text desat */
-                }
-              }
+              await desaText({ ...net, fitxer: net.fitxer ?? `documents/${net.id}.md` }, tipus.origen)
               documents.push(net)
               if (net.estat === 'extret' || net.estat === 'publicada' || net.extern) nDocuments += 1
             }
@@ -290,14 +314,49 @@ for (const [ine, dadesMunicipi] of municipis) {
           }
         }
 
-        documentsTotals += nDocuments
-        paginesTotals += resumSeccio?.pagines ?? 0
+        // Les pagines del portal: documents penjats a ma i text propi.
+        const pagina = pagines.get(seccio.id)
+        let nPortal = 0
+        if (pagina) {
+          const docsPortal = []
+          for (const doc of pagina.documents) {
+            const net = normalitza(doc)
+            await desaText(net, origenPagines)
+            docsPortal.push(net)
+            if (net.estat === 'extret' || net.estat === 'duplicat') nPortal += 1
+          }
+          if (docsPortal.length > 0) {
+            grups.push({ nom: 'Documents de la pàgina oficial', documents: docsPortal })
+          }
+          if (pagina.pagina?.estat === 'extret') {
+            const net = normalitza(pagina.pagina)
+            await desaText(net, origenPagines)
+            grups.push({ nom: 'Text de la pàgina oficial', documents: [net] })
+          }
+        }
 
-        // Tres estats: tenim el text, el portal en te pero no l'hem pogut
-        // llegir, o el portal no en publica.
-        const teDades = nDocuments > 0 || (mode === 'taula' && (resumSeccio?.total ?? 0) > 0)
-        const estat = teDades ? 'amb-dades' : entrades.length > 0 ? 'sense-text' : 'sense-dades'
+        documentsTotals += nDocuments + nPortal
+        paginesTotals += resumSeccio?.pagines ?? 0
+        for (const doc of pagina?.documents ?? []) {
+          if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
+        }
+
+        // Quatre estats: documents transcrits, nomes el text de la pagina, una
+        // seccio amb dataset pero res llegible, o cap dada publicada.
+        const teDades =
+          nDocuments > 0 ||
+          nPortal > 0 ||
+          (mode === 'taula' && (resumSeccio?.total ?? 0) > 0)
+        const tePagina = pagina?.pagina?.estat === 'extret'
+        const estat = teDades
+          ? 'amb-dades'
+          : tePagina
+            ? 'amb-pagina'
+            : entrades.length > 0
+              ? 'sense-text'
+              : 'sense-dades'
         if (teDades) seccionsAmbDades += 1
+        else if (tePagina) seccionsAmbPagina += 1
 
         seccions.push({
           id: seccio.id,
@@ -306,7 +365,8 @@ for (const [ine, dadesMunicipi] of municipis) {
           url: seccio.url.replace('{slug}', dadesMunicipi.slug),
           estat,
           mode,
-          n: nDocuments,
+          n: nDocuments + nPortal,
+          nPortal,
           resum: resumSeccio,
           tipus: entrades.map((t) => t.id),
           grups,
@@ -345,6 +405,7 @@ for (const [ine, dadesMunicipi] of municipis) {
     resum: {
       seccions: seccionsTotals,
       amb_dades: seccionsAmbDades,
+      amb_pagina: seccionsAmbPagina,
       documents: documentsTotals,
       pagines: paginesTotals,
     },
@@ -352,13 +413,26 @@ for (const [ine, dadesMunicipi] of municipis) {
   }
 
   await writeFile(resolve(destiMun, 'index.json'), `${JSON.stringify(sortida)}\n`, 'utf8')
+  resums[ine] = {
+    slug: dadesMunicipi.slug,
+    nom: dadesMunicipi.municipi.nom,
+    ...sortida.resum,
+    revisat: sortida.revisat,
+  }
 
   const resum = sortida.resum
   console.log(
     `${dadesMunicipi.municipi.nom} (${ine}): ${resum.seccions} seccions, ` +
-      `${resum.amb_dades} amb dades, ${resum.documents} documents, ${resum.pagines} pàgines`
+      `${resum.amb_dades} amb documents, ${resum.amb_pagina} amb text de la pàgina, ` +
+      `${resum.documents} documents, ${resum.pagines} pàgines`
   )
 }
 
 await writeFile(resolve(DESTI, 'index.json'), `${JSON.stringify(mapa, null, 2)}\n`, 'utf8')
+// Resum per municipi per als llistats i els badges del directori.
+await writeFile(
+  resolve(ARREL, 'web/src/dades/resum.json'),
+  `${JSON.stringify(resums, null, 2)}\n`,
+  'utf8'
+)
 console.log(`Web: ${totalDocs} documents amb text en ${municipis.size} municipis.`)

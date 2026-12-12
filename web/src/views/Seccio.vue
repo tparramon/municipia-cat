@@ -63,14 +63,29 @@ const anysDocuments = computed(() => {
 const filtreAny = ref(null)
 const cercaDocs = ref('')
 
-const documentsVisibles = computed(() => {
+function passaFiltres(d) {
+  if (filtreAny.value && !String(d.data ?? '').startsWith(String(filtreAny.value))) return false
   const agulla = cercaDocs.value.trim().toLowerCase()
-  return documents.value.filter((d) => {
-    if (filtreAny.value && !String(d.data ?? '').startsWith(String(filtreAny.value))) return false
-    if (!agulla) return true
-    return String(d.titol ?? '').toLowerCase().includes(agulla) || d.id.toLowerCase().includes(agulla)
-  })
-})
+  if (!agulla) return true
+  return (
+    String(d.titol ?? '').toLowerCase().includes(agulla) ||
+    d.id.toLowerCase().includes(agulla)
+  )
+}
+
+const documentsVisibles = computed(() => documents.value.filter(passaFiltres))
+
+// Els grups es mantenen separats: "Documents de la pàgina oficial" (els que el
+// portal enllaça a mà) i "Text de la pàgina oficial" no son el mateix que les
+// taules o els documents d'un dataset.
+const grupsVisibles = computed(() =>
+  (seccio.value?.grups ?? [])
+    .map((grup) => ({
+      nom: grup.nom,
+      documents: (grup.documents ?? []).filter(passaFiltres),
+    }))
+    .filter((grup) => grup.documents.length > 0)
+)
 
 function potObrir(d) {
   return !d.extern && d.pagines && d.estat === 'extret'
@@ -153,8 +168,13 @@ function externUrl(d) {
           {{ formataNombre(documentsVisibles.length) }} documents
         </p>
 
+        <section v-for="grup in grupsVisibles" :key="grup.nom" class="grup-docs">
+          <h2 v-if="grupsVisibles.length > 1" class="subtitular">
+            {{ grup.nom }}
+            <span class="mono recompte-grup">{{ formataNombre(grup.documents.length) }}</span>
+          </h2>
         <ul class="docs">
-          <li v-for="d in documentsVisibles" :key="d.id" class="doc">
+          <li v-for="d in grup.documents" :key="d.id" class="doc">
             <RouterLink
               v-if="potObrir(d)"
               class="doc-enllac"
@@ -188,9 +208,17 @@ function externUrl(d) {
             </div>
           </li>
         </ul>
+        </section>
 
         <p v-if="!documents.length" class="buit">
-          Aquesta secció encara no té documents indexats.
+          <template v-if="seccio.estat === 'sense-dades'">
+            El portal oficial no publica cap document ni cap text en aquesta
+            secció. La podeu consultar directament a
+            <a :href="seccio.url" target="_blank" rel="noopener">la font oficial ↗</a>.
+          </template>
+          <template v-else>
+            Encara no hi ha documents indexats en aquesta secció.
+          </template>
         </p>
       </section>
     </template>
@@ -235,6 +263,17 @@ function externUrl(d) {
   margin: 1rem 0 0;
   font-size: 0.75rem;
   color: var(--ink-faint);
+}
+
+.grup-docs + .grup-docs {
+  margin-top: 2rem;
+}
+
+.recompte-grup {
+  margin-left: 0.5rem;
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+  font-weight: 400;
 }
 
 .bloc {
