@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25103",
+  "nom": "Granyanella",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://granyanella.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2023-543602",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-10-25",
+   "url": "https://cido.diba.cat/oposicions/13482046",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/206/202320608806.pdf",
+   "fitxer": "documents/RP-2023-543602.md",
+   "pagines": 1,
+   "paraules": 413,
+   "sha256": "c4bca71a22bfad7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

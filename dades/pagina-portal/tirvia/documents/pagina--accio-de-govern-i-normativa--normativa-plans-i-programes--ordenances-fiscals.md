@@ -1,0 +1,26 @@
+---
+id: "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "25221"
+titol: "Ordenances fiscals"
+url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+pagines: 1
+paraules: 44
+extraccio: "html"
+motor: "3"
+---
+[Convocatòries de personal](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal)
+
+[Normativa urbanística](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme)
+
+[Tauler d'edictes](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
+
+[Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
+
+- Acció i òrgans de govern
+
+- Activitat normativa (ordenances i reglaments)
+
+Tens dubtes sobre els teus impostos? Consulta aquí les normes tributàries locals que regulen els preus públics, les taxes i les prestacions.

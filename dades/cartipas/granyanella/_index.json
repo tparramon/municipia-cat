@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25103",
+  "nom": "Granyanella",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://granyanella.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2023-2271d7",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-08-08",
+   "url": "https://cido.diba.cat/normativa_local/15907206",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/154/202315406883.pdf",
+   "fitxer": "documents/CT-2023-2271d7.md",
+   "pagines": 3,
+   "paraules": 1153,
+   "sha256": "c55a3467654cac60",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2021-ebfe3c",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2021-06-29",
+   "url": "https://cido.diba.cat/normativa_local/9168703",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/123/202112305634.pdf",
+   "fitxer": "documents/CT-2021-ebfe3c.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "840c62b04b4b6b6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

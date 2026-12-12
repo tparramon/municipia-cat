@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25103",
+  "nom": "Granyanella",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://granyanella.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-da3742",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament de Granyanella per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (Rescat) per a la coordinació en matèria de protecció civil.",
+   "data": "2023-10-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0856/2023_5_0856_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0856/2023_5_0856_0.pdf",
+   "fitxer": "documents/CVL-2023-da3742.md",
+   "pagines": 9,
+   "paraules": 4015,
+   "sha256": "8bbe0c3387976284",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-135341",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Granyanella, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Granyanella en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1205/2020_5_1205_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1205/2020_5_1205_0.pdf",
+   "fitxer": "documents/CVL-2020-135341.md",
+   "pagines": 8,
+   "paraules": 4235,
+   "sha256": "ad48871bb3ab09eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

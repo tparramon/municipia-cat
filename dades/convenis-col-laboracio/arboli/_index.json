@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "43015",
+  "nom": "Arbolí",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.arboli.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 39,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-29f025",
+   "titol": "Conveni de col·laboració entre l'associació VIDIA i l'Ajuntament d'Arbolí per a la recollida i reciclatge d'oli vegetal usat.",
+   "data": "2025-07-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1388/2025_11_1388_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1388/2025_11_1388_0.pdf",
+   "fitxer": "documents/CVL-2025-29f025.md",
+   "pagines": 3,
+   "paraules": 627,
+   "sha256": "bb3ca5fddecb061a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2024-6caf27",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament d'Arbolí per a l'execució del Pla Impulsdipta 2024-2027 al municipi.",
+   "data": "2024-08-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2404/2024_11_2404_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2404/2024_11_2404_0.pdf",
+   "fitxer": "documents/CVL-2024-6caf27.md",
+   "pagines": 10,
+   "paraules": 5922,
+   "sha256": "8ab6a59d9d192f53",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-81d8e2",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament d'Arbolí.",
+   "data": "2022-04-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3998/2022_11_3998_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3998/2022_11_3998_0.pdf",
+   "fitxer": "documents/CVL-2022-81d8e2.md",
+   "pagines": 11,
+   "paraules": 5007,
+   "sha256": "9e9936c903ef5ff1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-97187c",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Arbolí i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Arbolí).",
+   "data": "2021-07-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1489/2021_5_1489_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1489/2021_5_1489_0.pdf",
+   "fitxer": "documents/CVL-2021-97187c.md",
+   "pagines": 7,
+   "paraules": 2863,
+   "sha256": "3b54f19111013724",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-6e02ce",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament d'Arbolí per a la prestació dels serveis d'assistència tècnica en l'àmbit d'arquitectura, urbanisme i d'enginyeria.",
+   "data": "2020-08-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3425/2020_11_3425_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3425/2020_11_3425_0.pdf",
+   "fitxer": "documents/CVL-2020-6e02ce.md",
+   "pagines": 8,
+   "paraules": 3073,
+   "sha256": "1f2933c676711f9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

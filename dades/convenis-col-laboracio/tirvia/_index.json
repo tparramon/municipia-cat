@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25221",
+  "nom": "Tírvia",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://tirvia.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-1ca4be",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i Formació Professional, i l'Ajuntament de Tírvia per a la implantació del primer cicle de l'educació infantil a l'escola rural de Tírvia - ZER Alt Pallars Sobirà.",
+   "data": "2024-10-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0977/2024_5_0977_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0977/2024_5_0977_0.pdf",
+   "fitxer": "documents/CVL-2024-1ca4be.md",
+   "pagines": 5,
+   "paraules": 2262,
+   "sha256": "65d44749e95c6f7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2024-15e62f",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Tírvia per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2024-03-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0898/2024_5_0898_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0898/2024_5_0898_0.pdf",
+   "fitxer": "documents/CVL-2024-15e62f.md",
+   "pagines": 6,
+   "paraules": 1941,
+   "sha256": "6202fd59751b9e25",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}
