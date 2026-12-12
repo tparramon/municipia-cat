@@ -206,3 +206,25 @@ sense el proxy que necessiten els runners. El núvol queda per a tandes puntuals
 reprensible i un municipi a mitges es refà sencer. Els commits són per tandes
 (cada `PUBLICA_MINUTOS`, 20 de sèrie) i el push cada `PUSH_MINUTOS` (30), perquè
 800 municipis no han de ser 800 pushes ni 800 desplegaments.
+
+## 17. Adquisició i producte se separen en dos repositoris
+
+**Decisió.** El motor de recopilació (paquet Python `ingest/`, cua de municipis,
+índex d'URLs per municipi, runners i workflows d'ingesta) viu al repositori
+privant `tparramon/municipia-cat-ops`. En aquest repositori hi queda el que cal
+per **servir i construir** el producte: web, MCP, `dades/`, derivadors
+(`indexa-web`, `publica-text`, `indexa-cerca`, `estadistiques`), `functions/` i
+els workflows de CI i desplegament.
+
+**Per què.** El criteri és adquisició contra consum. Un agent o un ciutadà no ha
+de saber com esquivem un 403 ni quin OCR fem servir; i el know-how d'adquisició
+és el que canvia quan un ajuntament canvia de portal. Alhora, els derivadors no
+són adquisició: sense ells el repositori no es pot construir i el desplegament
+no pot publicar res.
+
+**Conseqüències.** Les dades continuen aquí i versionades (és l'històric que
+volem), però les escriu un motor que viu a ops. La ingesta al núvol, per tant,
+necessita `MUNICIPIA_TOKEN` (PAT amb `contents: write` sobre aquest repositori)
+per poder comitejar-hi: sense token, els workflows d'ingesta no fan res i tot es
+fa en local. El paquet Python llegeix `MUNICIPIA_CAT` per saber on són les
+dades, així el mateix motor val per als dos repositoris.

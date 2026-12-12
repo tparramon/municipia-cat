@@ -40,3 +40,15 @@ dades/locals/
 ingest/.cache/
 dades/.reserves/
 .ingesta/
+
+# El motor d'adquisicio (ingest/, cua, URLs de cada municipi) viu al repositori
+# d'operacio: tparramon/municipia-cat-ops. Aqui nomes hi ha el que cal per
+# servir i construir el producte.
+ingest/
+scripts/cua.mjs
+scripts/urls-municipis.mjs
+scripts/ingesta-loop.sh
+scripts/recull-atura.sh
+scripts/fetch-municipis.mjs
+scripts/sincronitza-exercicis.mjs
+scripts/importa-recull.mjs

@@ -72,54 +72,46 @@ uv run python -m municipia.cli estat 08017    # que hi ha, ara mateix
 uv run python -m municipia.cli sincronitza 08017 --reintenta
 ```
 
-## Recopilació en local (els runners de casa)
+## Recopilació
 
-Per fer l'escombrat gran (els ~815 municipis de menys de 10.000 habitants) es
-fa servir la màquina de casa, que el portal deixa llegir sense proxies. **No
-s'instal·la res al sistema**: ni dimonis ni `launchd` ni cap servei. Tot viu
-dins del repositori i l'arrenques tu:
+El **motor d'adquisició** (ingesta de portals, OCR, cua de municipis, índex
+d'URLs de cada municipi, runners i workflows d'ingesta) viu al repositori
+d'operació: **`tparramon/municipia-cat-ops`**. Aquí hi ha el que cal per servir
+i construir el producte: la web, el MCP, les dades i els derivadors.
 
 ```bash
-npm run recull            # engega la recopilació (3 workers, Ctrl-C per parar)
-npm run recull:estat      # quants municipis falten i quins són els següents
-npm run recull:atura      # atura-ho net (si el vas deixar en segon pla)
+cd ../municipia-cat-ops
+npm run recull           # escombrat en local, a mà
+npm run recull:estat
+npm run recull:atura
 ```
 
-Què fa mentre corre:
+Runbook: `municipia-cat-ops/runbooks/recopilacio-local.md`.
 
-- Agafa municipis de la cua (`scripts/cua.mjs`, de més petit a més gran),
+### Què fa mentre corre
+
+- Agafa municipis de la cua (`scripts/cua.mjs`, del més petit al més gran)
   reservant-los amb un `mkdir` atòmic perquè els workers no es trepitgin.
 - Per a cada municipi: `sincronitza` (datasets de l'AOC) i `pagines` (text de
   les 135 pàgines del portal i documents enllaçats a mà).
 - Cada 20 minuts regenera els derivats (`indexa`, `publica`, `cerca`,
   `estadistiques`), fa **commit** de `dades/` i, com a molt cada 30 minuts,
-  **push** a `main`. El workflow `Desplega` publica el que arriba.
+  **push** a `main`. El `Desplega` d'aquest repositori publica el que arriba.
 - Si un municipi no publica res a seu-e, s'anota a `dades/ingesta-errors.json` i
-  no es reintenta sol.
-- Es pot aturar i reprendre quan vulguis: l'estat és a `dades/`. Un municipi que
-  quedés a mitges es refà sencer la propera vegada.
+  no es reintenta sol. Un municipi que quedi a mitges es refà sencer la
+  propera vegada.
 
-Es pot ajustar per variables d'entorn:
+Ajustable: `WORKERS=4 npm run recull`, `PUBLICA_MINUTOS=10`, `PUSH_MINUTOS=0`.
+Logs a `.ingesta/` (no versionat): `ingesta.log` i un fitxer per municipi.
 
-```bash
-WORKERS=4 npm run recull                       # més paral·lel
-PUBLICA_MINUTOS=10 npm run recull              # commits més sovints
-PUSH_MINUTOS=0 npm run recull                  # push a cada commit
-```
+### Workflows
 
-Tot el que genera (log, pid, marques de push) va a `.ingesta/`, que no es
-versiona. Log: `.ingesta/ingesta.log`; un fitxer per municipi a
-`.ingesta/<ine>.log`.
-
-### I des del núvol, quan convingui
-
-- `Ingesta al núvol` (`.github/workflows/ingesta-nuvol.yml`): tanda puntual en
-  paral·lel amb una matriu de runners. Es llança a mà i admet lots; llegeix els
-  portals pel proxy `/api/pagina` perquè els runners no hi poden anar directes.
-- `Ingesta` (`.github/workflows/ingesta.yml`): un o uns quants municipis per codi
-  INE.
-- `Desplega` (`.github/workflows/desplega.yml`): cada push a `main` i cada 12
-  hores, reconstrueix els derivats, passa els tests i publica a Cloudflare Pages.
+| Workflow | On viu | Què fa |
+|---|---|---|
+| `ci.yml` | aquí | tests de la web i del MCP, i build |
+| `desplega.yml` | aquí | push a `main` i cada 12 h: derivats, tests, build i Cloudflare Pages |
+| `ingesta.yml` | ops | un o uns quants municipis per INE (cal `MUNICIPIA_TOKEN`) |
+| `ingesta-nuvol.yml` | ops | tanda en paral·lel amb una matriu de runners |
 
 ## Desplegar la web
 

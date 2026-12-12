@@ -142,7 +142,7 @@ no al reflow.
 Per tornar a derivar els fitxers a partir del recull editorial original:
 
 ```bash
-npm run importa -- "/ruta/al/recull.md"
+cd ../municipia-cat-ops && npm run importa -- "/ruta/al/recull.md"
 ```
 
 ### La web
@@ -170,7 +170,7 @@ i sense desar res. A Vite hi ha el mateix middleware per a desenvolupament.
 web/        Vue 3 + Vite, directori public
             web/public/text/  catàlegs i índexs de cerca (generat; el text ve de dades/)
 mcp/        servidor MCP stdio (@municipia/mcp)
-ingest/     Python, canonada d'ingesta
+ingest/     (no versionat aquí) el motor d'ingesta viu a municipia-cat-ops
 dades/      municipis.json i documents transcrits, versionats
 functions/  Pages Functions (proxy de PDF)
 supabase/   schema.sql
@@ -187,18 +187,12 @@ npm run dev                  # Vite a http://localhost:5173
 npm run build                # build estatic a web/dist
 npm test                     # tests de dades, text i MCP
 npm run indexa               # regenera l'arbre de la web des de dades/
-npm run recull               # recopilació massiva en local (workers, commit i push sols)
-npm run recull:estat         # quants municipis falten
-npm run recull:atura         # atura la recopilació
 npm run publica              # publica el catàleg del corpus a web/public/text/
 npm run cerca                # índex invertit per a la cerca de la web
-npm run dades                # regenera dades/municipis.json
+npm run deploy               # build i publica a Cloudflare Pages
 
-cd ingest && uv run python -m municipia.cli resum
-cd ingest && uv run python -m municipia.cli cataleg
-cd ingest && uv run python -m municipia.cli estat 08017
-cd ingest && uv run python -m municipia.cli pagines 08017
-cd ingest && uv run python -m municipia.cli sincronitza 08017 --reintenta
+cd ../municipia-cat-ops     # ingesta, OCR, cua i runners
+npm run recull:estat
 ```
 
 ## Convencions
@@ -223,6 +217,14 @@ interfície. Vegeu `docs/arquitectura.md`.
 - **Què s'ha fet** → `git log`.
 - **Per què es va decidir** → `docs/decisions.md`, una entrada per decisió.
 - **Com funciona** → aquest fitxer i `docs/arquitectura.md`.
+
+## Adquisició i operació
+
+El motor de recopilació (ingesta de portals, OCR, cua de municipis, índex d'URLs,
+runners i workflows d'ingesta) viu al repositori privat
+**`tparramon/municipia-cat-ops`**. Aquí només hi ha el que cal per servir i
+construir el producte; si una tasca és "aconseguir o processar dades", el codi
+va allà i les dades que en surten es comitegen aquí.
 
 ## Propietat
 
