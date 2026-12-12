@@ -1,5 +1,10 @@
 <script setup>
 import directori from '@dades/municipis.json'
+import resums from '@/dades/resum.json'
+
+const ingressats = Object.values(resums)
+const documents = ingressats.reduce((n, r) => n + (r.documents ?? 0), 0)
+const pagines = ingressats.reduce((n, r) => n + (r.pagines ?? 0), 0)
 
 const configuracio = JSON.stringify(
   {
@@ -30,6 +35,31 @@ const eines = [
     descripcio: 'Llista les comarques amb el nombre de municipis de cadascuna.',
   },
   {
+    nom: 'municipia_portal',
+    descripcio:
+      'Arbre del portal de transparència d’un municipi: les 135 seccions amb l’estat (amb documents, només text de la pàgina o sense dades) i els enllaços a la font oficial.',
+  },
+  {
+    nom: 'municipia_documents',
+    descripcio:
+      'Documents transcrits d’un municipi, amb l’estat de cadascun: text complet, dins d’un anunci, no publicat o il·legible, i el motiu.',
+  },
+  {
+    nom: 'municipia_document',
+    descripcio:
+      'Text pla d’un document pel seu identificador, amb la font oficial, el PDF i les pàgines.',
+  },
+  {
+    nom: 'municipia_taula',
+    descripcio:
+      'Taules de dades obertes (pressupost, liquidació, plantilla, càrrecs) en files i columnes.',
+  },
+  {
+    nom: 'municipia_cerca_documents',
+    descripcio:
+      'Cerca text dins dels documents transcrits d’un municipi i retorna els fragments amb el document i la pàgina.',
+  },
+  {
     nom: 'municipia_font',
     descripcio:
       'Metadades de la font oficial i de la llicencia, per citar l’origen de les dades.',
@@ -43,9 +73,9 @@ const eines = [
       <p class="eyebrow">Servidor MCP · stdio</p>
       <h1 class="titular">Les dades dels ajuntaments, dins del teu agent</h1>
       <p class="entradeta">
-        MunicipIA exposa el directori per MCP, de manera que un agent pot
-        consultar-lo sense navegar per cap portal. Aviat s'hi afegiran les eines
-        de cerca sobre els documents.
+        MunicipIA exposa el directori i els documents dels portals per MCP, de
+        manera que un agent pot consultar-los sense navegar per cap portal: el
+        text pla de cada document, amb la font oficial al costat.
       </p>
     </section>
 
@@ -78,8 +108,11 @@ const eines = [
           {{ directori.meta.organisme }}.
         </p>
         <p class="mono estat">
-          documents indexats: 0 · font: {{ directori.meta.id }} · actualitzat
-          {{ directori.meta.descarregat }}
+          {{ documents.toLocaleString('ca') }} documents ·
+          {{ pagines.toLocaleString('ca') }} pàgines ·
+          {{ ingressats.length }} municipi{{ ingressats.length === 1 ? '' : 's' }}
+          ingerit{{ ingressats.length === 1 ? '' : 's' }} · font:
+          {{ directori.meta.id }}
         </p>
       </div>
     </section>
