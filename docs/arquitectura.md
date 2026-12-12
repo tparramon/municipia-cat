@@ -72,7 +72,9 @@ l'enllaç al portal oficial.
 3. **Formats antics**: `.docx`, `.odt` i `.rtf` es llegeixen amb codi propi;
    `.doc` amb `catdoc`, `antiword`, `textutil` o LibreOffice, el primer que hi
    hagi. Les actes del 2010 i el 2011 de Balenyà estan en Word i RTF.
-4. **Butlletins sencers**: quan l'únic enllaç oficial és el número complet del
+4. **Redireccions del BOP**: els enllaços antics de `dibaaps.diba.cat` responen
+   un HTML amb `meta refresh` cap al PDF; es detecta i se segueix.
+5. **Butlletins sencers**: quan l'únic enllaç oficial és el número complet del
    BOP (200 pàgines d'altres anuncis), es transcreuen només les pàgines que
    parlen del municipi, amb la numeració original intacta i un avís que ho diu.
    Així el text i el PDF continuen coincidint pàgina a pàgina.

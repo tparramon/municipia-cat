@@ -19,10 +19,10 @@ seccions — i cada secció diu si en tenim els documents i enllaça la font. El
 documents transcrits es poden llegir en text, cercar i contrastar amb el PDF
 oficial al costat, pàgina a pàgina.
 
-A hui: 403 documents transcrits i 5.126 pàgines, 30 de les 135 seccions amb
-dades. Les actes de ple hi són totes (178), i també les ordenances fiscals, els
-convenis de col·laboració, els pressupostos i les liquidacions per programa i
-per capítol. Les seccions sense dades no són un forat: enllacen el portal, i les
+A hui: 442 documents transcrits i 5.232 pàgines, 31 de les 135 seccions amb
+dades. Les actes de ple hi són totes (178), i també les 42 ordenances
+reguladores, els 22 calendaris fiscals, els 32 convenis de col·laboració, els
+pressupostos i les liquidacions per programa i per capítol. Les seccions sense dades no són un forat: enllacen el portal, i les
 de contractació hi enllacen el perfil del contractant, que no es publica com a
 dada oberta.
 
