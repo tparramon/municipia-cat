@@ -13,18 +13,22 @@ Directori dels 947 municipis amb les dades oficials (comarca, província,
 població, web, correu, partit judicial) i, per als municipis ingerits, la
 documentació del seu portal de transparència en text.
 
-**Balenyà (08017) és el primer municipi complet.** La fitxa del municipi
-reprodueix l'arbre del portal de transparència oficial — sis famílies, 135
-seccions — i cada secció diu què hi ha i enllaça la font. Els documents
-transcrits es poden llegir en text, cercar i contrastar amb el PDF oficial al
-costat, pàgina a pàgina.
+**Tres municipis ingerits amb la mateixa canonada:** Balenyà (08017),
+Centelles (08067) i Torà (25223). La fitxa de cada municipi reprodueix l'arbre
+del seu portal de transparència oficial — sis famílies, 135 seccions — i cada
+secció diu què hi ha i enllaça la font. Els documents transcrits es poden
+llegir en text, cercar i contrastar amb el PDF oficial al costat, pàgina a
+pàgina.
 
-A hui: 698 documents transcrits i 12.110 pàgines. 38 seccions tenen documents
-(les 178 actes de ple, els 111 acords de Junta de Govern, les 49 convocatòries
-de ple, els 39 decrets d'alcaldia, les 42 ordenances reguladores, els 22
-calendaris fiscals, els 32 convenis de col·laboració, els pressupostos i les
-liquidacions per programa i per capítol); 89 més tenen el text que en publica
-la pàgina oficial, i les 8 restants no hi publiquen res.
+| Municipi | Documents | Pàgines | Seccions amb documents | Només text de la pàgina |
+|---|---|---|---|---|
+| Balenyà | 698 | 12.110 | 38 | 89 |
+| Centelles | 549 | 5.875 | 35 | 93 |
+| Torà | 282 | 3.335 | 27 | 95 |
+| **Total** | **1.929** | **21.320** | | |
+
+La cerca de la web funciona sobre el corpus sencer (1910 documents publicats
+també en text pla a `/text/`), municipi a municipi.
 
 Les seccions sense documents no són un forat: diuen què hi ha al portal i
 l'enllacen. Les de contractació hi enllacen el perfil del contractant, que no es

@@ -167,6 +167,7 @@ watch(resultats, () => carregaFragments())
 }
 input,
 select {
+  min-width: 12rem;
   font: inherit;
   padding: 0.6rem 0.7rem;
   border: 1px solid var(--rule);

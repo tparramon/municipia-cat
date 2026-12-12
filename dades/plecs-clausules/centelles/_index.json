@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08067",
+  "nom": "Centelles",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.centelles.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2003-d8a7d1",
+   "titol": "Plec de clàusules administratives generals aplicable al tipus de contracte d'obres i instal·lacions",
+   "data": "2003-02-12",
+   "url": "https://cido.diba.cat/contractacio/2061526",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_11_20021107_BOPB_20021107_033_033.pdf",
+   "fitxer": "documents/PC-2003-d8a7d1.md",
+   "pagines": 1,
+   "paraules": 1198,
+   "sha256": "708866afb38fe594",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

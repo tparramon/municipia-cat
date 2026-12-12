@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25223",
+  "nom": "Torà",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "http://www.tora.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/tora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 24,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2026-d245f9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Torà i la Comissió Central de Subministraments en què s'estableixen les condicions de participació en el sistema central d'adquisicions de béns i serveis de la Generalitat de Catalunya.",
+   "data": "2026-01-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_5_0019/2026_5_0019_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_5_0019/2026_5_0019_0.pdf",
+   "fitxer": "documents/CVL-2026-d245f9.md",
+   "pagines": 3,
+   "paraules": 1217,
+   "sha256": "45a6894a0a07b158",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-75be7d",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Torà i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Serra de Claret).",
+   "data": "2022-07-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0953/2022_5_0953_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0953/2022_5_0953_0.pdf",
+   "fitxer": "documents/CVL-2022-75be7d.md",
+   "pagines": 6,
+   "paraules": 2762,
+   "sha256": "e1af1097a224e248",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-ea6292",
+   "titol": "Conveni de col·laboració subscrit entre la Diputació de Barcelona, la Diputació de Lleida, els Ajuntaments de Cardona, Castellfollit de Riubregós, La Molsosa, Llobera, Pinós, Riner i Torà i l'Associació de Propietaris Rebrot per a la prevenció d'incendis forestals mitjançant el foment de la gestió forestal estratègica.",
+   "data": "2021-04-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0273/2021_11_0273_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0273/2021_11_0273_1.pdf",
+   "fitxer": "documents/CVL-2021-ea6292.md",
+   "pagines": 15,
+   "paraules": 4776,
+   "sha256": "514388fe8a41bbfb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3"
+  }
+ ]
+}

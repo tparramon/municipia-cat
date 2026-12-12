@@ -1,0 +1,31 @@
+---
+id: "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--ad6a19"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria"
+municipi: "08067"
+titol: "Execucions 1r trimestre 2019"
+url: "https://seu-e.cat/documents/2691568/5458560/1trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/8a7f776f-d28f-4925-ba82-2b7e7bf5998e"
+pdf: "https://seu-e.cat/documents/2691568/5458560/1trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/8a7f776f-d28f-4925-ba82-2b7e7bf5998e"
+pagines: 1
+paraules: 438
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+����  
+ ����� �����  �� C(-0(44(. KLMLNLMOP MNLQRLSOMLTQ &'()*)+,-(./01+2(.0134(./5(/43./&-0+535(./6,)34(.7/81+2(.01(/9/:/&'(1)+)+,/;<9= &-0+535/6,)34>/<=:<?:<@A:BB:<<</// <u>/DEFGHIJ/</u> U7V7;/W-X,12(/3)0*34+Y35,&-0+535/&Z34*3)+[-/:/\(.*4035,/&.03]+4+535W-c1(.,/^1(.*_*(.031+3`3.0,/`1*_,/B52+-+.013)+[-B'*.0(. <u>/^a]4+)3/b/Z34,13)+[-/5(4/)*2_4+2+(-0,C3_3)7ij()7/5(/43/1(c43</u> 5(4/c3.0,d e&-/(4/)3.,/5(/f*(/43/&-0+535/(.0(/.,2(0+53/3/C,-03]+4+535/&2_1(.31+34mLTORLNlTuTS/(4/W-c1(.,/b/`3.0,mLQOlLMORuSk/-,/U+-3-)+(1,/b3/(./5+1()032(-0(PSSLTRMuNN/(4/),2_*03]4(/3/(X()0,./5(4NuNN/g+.0(23/&*1,_(,QTQLMkSuRQ/5(/C*(-03.h MLOOQLNNNuNN:/-,/3_4+)3-MLORMLTkkuOO/3'*.0(./ MmLSNNuNN NuNN STLRNNuRO B'*.0(./_,1 -,/X+-3-)+(1, -,/X+-3-)+(1, _1,_+3/&-0+535 ,_(13)+,-(./+-0(1-3. U+-3-)7/&-0+535 <<7=;?? NkPNlPNmTPnnPNNNdopqrpsspt NkPNlPNmTPnvPNNMdwLdxyzLd{ptLd|zqd}z~ps C3_3)+535ij()(.+535/U+-3-)+3)+[-/5(/43/C,1_,13)+[-/6,)34 6B/C\^\BCWj/6CB6/C^6&/Cj/&6/&8W/&/&g8BW6WB/^\&g^&g8B\WB gW j C^6WW&j8/iWjC^6WW&j8/5(/3)*(15,/),-/6/;i;<9; gW (/3)*(15,/),-/4,/(.03]4()+5,/(-/(4/310)*4,/9@/3_31035,//5(/43/15(-/B^/;9<i;<9;/5(/9/5(/,)0*]1(/_,1/43/f*(/.(/5(.311,443-/43. ,]4+c3)+,-(./5(/.*2+-+.01,/5(/43/+-X,123)+[-/_1(Z+.03./(-/43/6/;i;<9; j vn{nddndo{x{nodox{dnd{}ndd}n|dndo{{dd{oodo{{dzpds dpdy pt¡ q¢z£ gW j |d|ndndo{x{nod{ndd{oodo{{dnddxndoodwno{dxw£dzpds dpdy pt¡ q¢z£ |d|d|ndnddxwddd{oodo{{udvn{nddndo{x{nodox{dodd¤ddnd{}ndd}n|ddxw zpds dpdy pt¡ q¢z£ ~tpKzy qptd¥¦ dy qt¢pzy qptdzsdo§¡s§pqr ¦qy§¡s§pqr d¢psd~¨prK d¢pdtrz~s¢z¢dxpt¡ptrzzd¢psd}¡ d¢pdqr¢z¢ptd pdptr©qd¢pqr d¢psd|pyr dn¢§qtrzy qptdxª~syztd¢pdszdo ¡ zy«qd yzsd 
+
+d 
+
+g+0*3)+[-/5(/43/(-01(c3>/C*2_4+53/,]4+c3)+[d d 
+
+
+     !�"##$
+ %
+
+ 
+
+��
+

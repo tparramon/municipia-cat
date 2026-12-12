@@ -1,0 +1,1453 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c7ff82"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08067"
+titol: "3r trimestre 2017"
+url: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2017.pdf/c0504d9a-8f5b-464a-90b9-69d261155e0b"
+pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2017.pdf/c0504d9a-8f5b-464a-90b9-69d261155e0b"
+pagines: 26
+paraules: 10853
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+#### **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+Atención: recuerde que los cambios que haga aquí pueden afectar a otros formularios, como por ejemplo el Calendario y Presupuesto de tesorería. 
+
+#### **F.1.1.1 Resumen Clasificación Económica** 
+
+**<u>(Unidad: Euros)</u>** 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+|||**Ejercicio**|**Corriente**||**Ejercicios**<br>**cerrados**|**Estimación**|||
+|---|---|---|---|---|---|---|---|---|
+||**Previsiones**|**(A) Estimación**<br>||||**Derechos**<br>|||
+|**INGRESOS**|**iniciales**<br>**Presupuesto**<br>**2017**|**Previsiones**<br>**definitivas al**<br>**final de**<br>**ejercicio(1)**|**(B) Derechos**<br>**Reconocidos**<br>**Netos (2)**|**Recaudación**<br>**Liquida (2)**|**Recaudación**<br>**Liquida (2)**|**Reconocidos**<br>**Netos a 31-**<br>**12-2017**|**Desviación**<br>**(B)/(A)-1 **|<sup>**Observaciones**</sup>|
+|1<br>Impuestos directos|||||||||
+|2<br>Impuestos indirectos|||||||||
+|3<br>Tasas y otros ingresos|**1.268.000,00**|**1.268.000,00**|**306.305,02**|**306.305,02**|**479,31**|**306.305,02**|**-0,76**||
+|4<br>Transferencias corrientes|**275.000,00**|**275.000,00**|**59.508,91**|**59.508,91**|**24.599,18**|**59.508,91**|**-0,78**||
+|5<br>Ingresos patrimoniales|**15.000,00**|**15.000,00**|**3.443,47**|**3.443,47**|**0,00**|**3.443,47**|**-0,77**||
+|6<br>Enajenación de inversiones<br>reales|||||||||
+|7<br>Transferencias de capital|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|**0,00**|**-1,00**||
+|8<br>Activos financieros|||||||||
+|9<br>Pasivos financieros|||||||||
+|**Total Ingresos**|**1.564.000,00**|**1.564.000,00**|**369.257,40**|**369.257,40**|**25.078,49**|**369.257,40**|**-3,30**||
+|||**Ejercicio**|**Corriente**||**Ejercicios**<br>**cerrados**|**Estimación**|||
+|**GASTOS**|**Créditos**<br>**iniciales**<br>**Presupuesto**<br>**2017**|**(A) Estimación**<br>**Créditos**<br>**definitivos al**<br>**final de**<br>**ejercicio(1)**|**(B)**<br>**Obligaciones**<br>**Reconocidas**<br>**Netos (2)**|**Pagos Liquidos**<br>**(2)**|**Pagos Liquidos**<br>**(2)**|**Obligaciones**<br>**Reconocidas**<br>**Netas a 31-**<br>**12-2017**|**Desviación**<br>**(B)/(A)-1 **|<sup>**Observaciones**</sup>|
+|1<br>Gastos de personal|**1.084.300,00**|**1.084.300,00**|**257.144,11**|**257.144,11**|**0,00**|**257.144,11**|**-0,76**||
+|2<br>Gastos en bienes corrientes y<br>servicios|**473.700,00**|**473.700,00**|**88.029,45**|**88.029,45**|**50.888,31**|**88.029,45**|**-0,81**||
+|3<br>Gastos financieros|||||||||
+|4<br>Transferencias corrientes|||||||||
+|5<br>Fondo de contingencia y Otros<br>imprevistos|||||||||
+|6<br>Inversiones reales|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|**0,00**|**-1,00**||
+|7<br>Transferencias de capital|||||||||
+|8<br>Activos financieros|||||||||
+|9<br>Pasivos financieros|||||||||
+|**Total Gastos**|**1.564.000,00**|**1.564.000,00**|**345.173,56**|**345.173,56**|**50.888,31**|**345.173,56**|**-2,57**||
+
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado , incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio 
+
+(2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/Economica.aspx 
+
+1/1
+
+<!-- pàgina 2 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+**F.1.1.2 Desglose de Ingresos corrientes** 
+
+**Comunicación ejecución trimestral correspondiente al 1º trimestre del ejercicio 2017** 
+
+**<u>(Unidad: Euros)</u>** 
+
+|**No olvide pulsar "E**<br>**Los totales c**|**nviar" antes de aban**<br>**oinciden con la Ec**|**donar el formulario**<br>**onómica.**||||
+|---|---|---|---|---|---|
+|**Desglose de los ingresos corrientes**||**Ejercicio**|**Corriente**||**Ejercicios**<br>**cerrados**|
+||**Previsiones**<br>**iniciales**<br>**Presupuesto**<br>**2017**|**Estimación**<br>**Previsiones**<br>**definitivas**<br>**al final de**<br>**ejercicio(1)**|**Derechos**<br>**Reconocidos**<br>**Netos**<br>**(2)**|**Recaudación**<br>**Líquida (2)**|**Recaudación**<br>**Líquida (2)**|
+|**1**<br>**IMPUESTOS DIRECTOS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**10 Impuesto sobre la Renta**||||||
+|100 Impuestos sobre la Renta de las Personas Físicas||||||
+|101 Impuesto sobre Sociedades||||||
+|102 Impuesto sobre la Renta de No Residentes||||||
+|**11 Impuestos sobre el capital**||||||
+|110 Impuesto sobre Sucesiones y Donaciones||||||
+|111 Impuesto sobre Patrimonio||||||
+|112 <sup>Impuesto sobre Bienes Inmuebles. Bienes Inmubles de</sup><br>Naturaleza Rústica.||||||
+|113 <sup>Impuesto sobre Bienes Inmuebles. Bienes inmuebles de</sup><br>Naturaleza Urbana.||||||
+|114 <sup>Impuesto sobre Bienes Inmuebles. Bienes Inmuebles de</sup><br>características especiales.||||||
+|115 Impuesto sobre Vehículos de Tracción Mecánica||||||
+|116 <sup>Impuesto sobre Incremento del Valor de los Terrenos de</sup><br>Naturaleza Urbana||||||
+|117 Impuesto sobre viviendas desocupadas||||||
+|**13 Impuesto sobre las Actividades Económicas**||||||
+|130 Impuesto sobre Actividades Económicas||||||
+|**16 **<sup>**Recargos sobre impuestos directos del Estado y de la**</sup><br>**Comunidad Autónoma**||||||
+|160 Sobre impuestos del Estado||||||
+|161 Sobre impuestos de la Comunidad Autónoma||||||
+|**17 Recargos sobre impuestos directos de otros entes locales**||||||
+|170 En el Impuesto sobre Bienes Inmuebles||||||
+|171 Recargo provincial en el Impuesto sobre Actividades Económicas||||||
+|179 Otros recargos sobre impuestos directos de otros entes locales.||||||
+|**18 Impuestos directos extinguidos**||||||
+|**19 Otros impuestos directos**||||||
+|**2**<br>**IMPUESTOS INDIRECTOS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**21 Impuestos sobre el Valor Añadido**||||||
+|210 Impuesto sobre el Valor Añadido||||||
+|**22 Sobre consumos específicos**||||||
+|**220 Impuestos Especiales**||||||
+|220.00 Impuesto sobre el alcohol y bebidas derivadas||||||
+|220.01 Impuesto sobre la cerveza||||||
+|220.02 Impuesto sobre el vino y bebidas fermentadas||||||
+|220.03 Impuesto sobre las labores del tabaco||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=15 
+
+1/5
+
+<!-- pàgina 3 -->
+
+24/11/2017 
+
+#### Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|220.04 Impuesto sobre hidrocarburos<br>22005Impuesto sobre determinados medios de transporte||||||
+|---|---|---|---|---|---|
+|.  <br>220.06 Impuesto sobre productos intermedios||||||
+|220.07 Impuesto sobre la energía||||||
+|220.08 Impuesto sobre ventas minoristas de hidrocarburos||||||
+|220.09 Exacción sobre la gasolina||||||
+|**26 **<sup>**Recargos sobre impuestos indirectos del Estado y de la**</sup><br>**Comunidad Autónoma.**||||||
+|260 Sobre impuestos del Estado||||||
+|261 Sobre impuestos de la Comunidad Autónoma||||||
+|**27 Recargos sobre impuestos indirectos de otros entes locales.**||||||
+|270 Sobre impuestos de otros entes locales||||||
+|**28 Impuestos indirectos extinguidos**||||||
+|**29 Otros impuestos indirectos**||||||
+|290 Impuesto sobre construcciones, instalaciones y obras||||||
+|291 Impuesto sobre gastos suntuarios (Cotos de caza y pesca)||||||
+|292 <sup>Arbitrio sobre importaciones y entregas de mercancías en</sup><br>Canarias(AIEM)||||||
+|293 Impuesto general indirecto canario (IGIC)||||||
+|294 <sup>Impuesto sobre la producción, los servicios y la importación</sup><br>(IPSI)de CeutayMelilla||||||
+|295 Impuesto sobre primas de seguros||||||
+|296 <sup>Impuesto sobre transmisiones patrimoniales y actos jurídicos</sup><br>documentados||||||
+|299 Otros Impuestos indirectos||||||
+|**3**<br>**TASAS Y OTROS INGRESOS**|**1.268.000,00**|**1.268.000,00**|**306.305,02**|**306.305,02**|**479,31**|
+|**30 Tasas por la prestación de servicios públicos básicos.**||||||
+|300 Servicio de abastecimiento de agua||||||
+|301 Servicio de alcantarillado||||||
+|302 Servicio de recogida de basuras<br>||||||
+|303 Servicio de tratamiento de residuos<br>||||||
+|304 Canon de saneamiento||||||
+|309 Otras tasas por prestación de servicios básicos.||||||
+|**31 **<sup>**Tasas por la prestación de servicios públicos de carácter**</sup><br>**socialy preferente.**|**1.248.000,00**|**1.248.000,00**|**302.645,91**|**302.645,91**|**0,00**|
+|310 Servicios hospitalarios||||||
+|311 Servicios asistenciales|**1.248.000,00**|**1.248.000,00**|**302.645,91**|**302.645,91**|**0,00**|
+|312 Servicios educativos||||||
+|313 Servicios deportivos||||||
+|319 Otras tasas por prestación de servicios de carácter preferente.||||||
+|**32 Tasas por la realización de actividades de competencia local**||||||
+|320 Licencias de caza y pesca||||||
+|321 Licencias urbanísticas||||||
+|322 Cedulas de habitabilidad y licencias de primera ocupación||||||
+|323 Tasas por otros servicios urbanísticos||||||
+|324 Tasas sobre el juego||||||
+|325 Tasa por expedición de documentos.||||||
+|326 Tasa por retirada de vehículos.||||||
+|329 <sup>Otras tasas por la realización de actividades de competencia</sup><br>local||||||
+|<sup>**Tasas por la utilización privativa o el aprovechamiento**</sup>||||||
+|**33 ** <br>**especial del dominiopúblico local**||||||
+|330Tasa de estacionamiento de vehículos||||||
+|<br>331 Tasa por entrada de vehículos||||||
+|332 <sup>Tasa por utilización privativa o aprovechamiento especial por</sup><br>empresas explotadoras de servicios de suministros||||||
+|.<br>333 <sup>Tasa por utilización privativa o aprovechamiento especial por</sup><br>empresas explotadoras de servicios de telecomunicaciones||||||
+|.<br>334 Tasa por apertura de calas y zanjas||||||
+|335 Tasa por ocupación de la vía pública con terrazas<br>||||||
+|336 <sup>Tasa por ocupación de la vía pública con suspensión temporal</sup><br>||||||
+|del tráfico rodado.<br>337 Tasas por aprovechamiento del vuelo||||||
+|338 Compensación de Telefónica de España S.A.||||||
+|339 Otras tasas por utilización privativa del dominio público||||||
+|**34 Precios públicos**||||||
+|340 Servicios hospitalarios<br>341 Servicios asistenciales||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=15 
+
+2/5
+
+<!-- pàgina 4 -->
+
+24/11/2017 
+
+#### Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|342 Servicios educativos<br>343Servicios deportivos||||||
+|---|---|---|---|---|---|
+|<br>344 Entradas a museos, exposiciones, espectáculos.||||||
+|345 Servicio de transporte público urbano||||||
+|349 Otros precios públicos.||||||
+|**35 Contribuciones especiales**||||||
+|350 Para la ejecución de obras<br>||||||
+|351 Para el establecimiento o ampliación de servicios||||||
+|**36 Ventas**||||||
+|**38 Reintegros de operaciones corrientes**||||||
+|380 Reintegro de avales||||||
+|389 Otros reintegros de operaciones corrientes||||||
+|**39 Otros ingresos**|**20.000,00**|**20.000,00**|**3.659,11**|**3.659,11**|**479,31**|
+|**391 Multas**||||||
+|391.00 Multas por infracciones urbanísticas||||||
+|391.10 Multas por infracciones tributarias y análogas||||||
+|391.20 Multas por infracciones de la Ordenanza de circulación.||||||
+|391.90 Otras multas y sanciones||||||
+|**392 **<sup>**Recargos del periodo ejecutivo y por declaración**</sup><br>**extemporánea sin requerimientoprevio**||||||
+|392.00 <sup>Recargos por declaración extemporánea sin</sup><br>requerimientoprevio||||||
+|392.10 Recargo ejecutivo||||||
+|392.11 Recargo de apremio||||||
+|393 Intereses de demora||||||
+|394 Prestación personal||||||
+|395 Prestación de transporte||||||
+|**396 Ingresos por actuaciones de urbanización**||||||
+|396.00 Canon de urbanización||||||
+|396.10 Cuotas de urbanización||||||
+|**397 Aprovechamientos urbanísticos**||||||
+|397.00 Canon por aprovechamientos urbanísticos||||||
+|397.10 Otros ingresos por aprovechamientos urbanísticos||||||
+|398 Indemnizaciones de seguros de no vida||||||
+|399 Otros ingresos diversos|**20.000,00**|**20.000,00**|**3.659,11**|**3.659,11**|**479,31**|
+|**4**<br>**TRANSFERENCIAS CORRIENTES**|**275.000,00**|**275.000,00**|**59.508,91**|**59.508,91**|**24.599,18**|
+|**40 De la Administración General de la Entidad Local.**||||||
+|**41 De Organismos Autónomos de la Entidad Local.**||||||
+|**42 De la Administración del Estado.**||||||
+|**420 De la Administración General del Estado.**||||||
+|420.00 Participación en los Tributos del Estado||||||
+|420.10 Fondo Complementario de Financiación||||||
+|420.20 Compensación por beneficios fiscales||||||
+|420.90 <sup>Otras transferencias corrientes de la Administración</sup><br>General del Estado.||||||
+|**421 De Organismos Autónomos y agencias estatales.**||||||
+|421.00 Del Servicio Público de Empleo Estatal||||||
+|421.90 De otros Organismos Autónomos y Agencias.||||||
+|<br>422 De fundaciones estatales.||||||
+|**423 **<sup>**De sociedades mercantiles estatales, entidades públicas**</sup><br>**empresarialesy otros organismospúblicos.**||||||
+|<br>423.00 De Loterías y Apuestas del Estado||||||
+|423.90 <sup>De otras sociedades mercantiles estatales, entidades</sup><br>públicas empresarialesyorganismospúblicos||||||
+|**43 De la Seguridad Social.**||||||
+|**44 **<sup>**De entes públicos y sociedades mercantiles de la Entidad**</sup><br>||||||
+|**local.**<br>440 De entes públicos||||||
+|<br>441 De sociedades mercantiles||||||
+|**45 De Comunidades Autónomas**|**275.000,00**|**275.000,00**|**59.508,91**|**59.508,91**|**24.599,18**|
+|**450 **<sup>**De la Administración General de las Comunidades**</sup><br>**Autónomas**|**275.000,00**|**275.000,00**|**59.508,91**|**59.508,91**|**24.599,18**|
+|450.00 Participación en tributos de la Comunidad Autónoma<br>450.01 Otras transferencias incondicionadas||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=15 
+
+3/5
+
+<!-- pàgina 5 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|450.02 Transferencias corrientes en cumplimiento de convenios<br>suscritos con la Comunidad Autónoma en materia de<br>Servicios SocialesyPolíticas de Igualdad.||||||
+|---|---|---|---|---|---|
+|450.30<br>Transferencias corrientes en cumplimiento de convenios<br>suscritos con la Comunidad Autónoma en materia de<br>Educación.||||||
+|45050<br>Transferencias corrientes en cumplimiento de convenios<br>suscritos con la Comunidad Autónoma en materia de||||||
+|.<br> <br>EmpleoyDesarrollo local.<br>||||||
+|450.60 <sup>Otras transferencias corrientes en cumplimiento de</sup><br>convenios suscritos con la Comunidad Autónoma.|**275.000,00**|**275.000,00**|**59.508,91**|**59.508,91**|**24.599,18**|
+|450.80 <sup>Otras subvenciones corrientes de la Administración</sup><br>General de la Comunidad Autónoma.<br>||||||
+|451 <sup>De Organismos Autónomos y agencias de las Comunidades</sup><br>Autónomas.||||||
+|452 De fundaciones de las Comunidades Autónomas<br>||||||
+|453<br>De sociedades mercantiles, entidades públicas empresariales y<br>otros organismos públicos dependientes de las Comunidades<br>Autónomas.||||||
+|**46 De Entidades Locales**||||||
+|461 De Diputaciones, Consejos o Cabildos||||||
+|462 De Ayuntamientos||||||
+|463 De Mancomunidades||||||
+|464 De Áreas Metropolitanas||||||
+|465 De Comarcas||||||
+|466 De Entidades que agrupen Municipios||||||
+|467 De Consorcios<br>||||||
+|468 De Entidades locales Menores||||||
+|**47 De Empresas privadas**||||||
+|**48 De familias e instituciones sin fines de lucro**||||||
+|**49 Del exterior**||||||
+|490 Del Fondo Social Europeo||||||
+|491 Del Fondo de Desarrollo Regional||||||
+|492 Del Fondo de Cohesión||||||
+|493 Del Fondo Europeo Agrícola de Garantía (FEAGA)||||||
+|494 Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)||||||
+|495 Del FEOGA-Orientación||||||
+|496 Del Fondo Europeo de la Pesca (FEP)||||||
+|497 Otras transferencias de la Unión Europea.||||||
+|499 Otras tansferencias del exterior, excluyendo la Unión Europea.||||||
+|**5**<br>**INGRESOS PATRIMONIALES**|**15.000,00**|**15.000,00**|**3.443,47**|**3.443,47**|**0,00**|
+|**50 Intereses de títulos y valores**||||||
+|500 Del Estado||||||
+|501 De Organismos Autónomos y agencias.||||||
+|504 <sup>De sociedades mercantiles estatales, entidades públicas</sup><br>empresarialesyotros organismospúblicos||||||
+|505 De Comunidades Autónomas||||||
+|506 De Entidades locales||||||
+|507 De empresas privadas||||||
+|**51 Intereses de anticipos y préstamos concedidos**||||||
+|511 A Organismos Autónomos y agencias.||||||
+|514 <sup>A sociedades mercantiles, entidades públicasempresariales y</sup><br>otros organismospúblicos||||||
+|518 A familias e instituciones sin ánimo de lucro||||||
+|**52 Intereses de depósitos**|**5.000,00**|**5.000,00**|**997,27**|**997,27**|**0,00**|
+|**53 Dividendos y participación beneficios**||||||
+|531 De Organismos Autónomos y agencias.||||||
+|**534 **<sup>**De Sociedades mercantiles, entidades públicas**</sup><br>**empresarialesy otros organismospúblicos.**||||||
+|534.00 <sup>De sociedades y entidades dependientes de las</sup><br>entidades locales||||||
+|<br>534.10 <sup>De sociedades y entidades no dependientes de las</sup><br>entidades locales||||||
+|<br>537 De empresas privadas||||||
+|**54 Rentas de bienes inmuebles**|**10.000,00**|**10.000,00**|**2.446,20**|**2.446,20**|**0,00**|
+|541 Arrendamientos de fincas urbanas|**10.000,00**|**10.000,00**|**2.446,20**|**2.446,20**|**0,00**|
+|542 Arrendamientos de fincas rústicas||||||
+|544 Censos||||||
+|549 Otras rentas de bienes inmuebles<br>||||||
+|**55 Productos de concesiones y aprovechamientos especiales**<br>550 De concesiones administrativas con contraprestación periódica||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=15 
+
+4/5
+
+<!-- pàgina 6 -->
+
+24/11/2017 
+
+#### Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+||551 <sup>De concesiones administrativas con contraprestación no</sup><br>periódica||||||
+|---|---|---|---|---|---|---|
+||552 Derecho de superficie con contraprestación periódica||||||
+||553 Derecho de superficie con contraprestación no periódica||||||
+||**554 Aprovechamientos agrícolas y forestales**||||||
+||554.00 Producto de explotaciones forestales||||||
+||554.10 Fondo de mejora de montes||||||
+||555 Aprovechamientos especiales con contraprestación||||||
+||559 Otras concesiones y aprovechamientos||||||
+|**5**|**9 Otros ingresos patrimoniales**||||||
+||591 Beneficios por realización de inversiones financieras||||||
+||592 Ingresos por operaciones de intercambio financiero||||||
+||599 Otros ingresos patrimoniales||||||
+|**TOTA**|**L INGRESOS DE OPERACIONES CORRIENTES**|**1.558.000,00**|**1.558.000,00**|**369.257,40**|**369.257,40**|**25.078,49**|
+
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio. 
+
+(2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**Los totales coinciden con la Económica.** 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=15 
+
+5/5
+
+<!-- pàgina 7 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+### **F.1.1.3 Desglose de Ingresos de capital y financieros** 
+
+**Comunicación ejecución trimestral correspondiente al 1º trimestre del ejercicio 2017** **<u>(Unidad: Euros)</u>** 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+||**Los totales c**|**oinciden con la Ec**|**onómica.**||||
+|---|---|---|---|---|---|---|
+|**Des**<br>**fina**|**glose de los ingresos de operaciones de capital y**<br>**ncieras**||**Ejercicio**<br>|**Corriente**||**Ejercicios**<br>**cerrados**|
+||||**Estimación**||||
+|||**Previsiones**<br>**iniciales**<br>**Presupuesto**<br>**2017**|**Previsiones**<br>**definitivas**<br>**al final de**<br>**ejercicio(1)**|**Derechos**<br>**Reconocidos**<br>**Netos**<br>**(2)**|**Recaudación**<br>**Líquida (2)**|**Recaudación**<br>**Líquida (2)**|
+|**6**<br>**E**|**NAJENACIÓN DE INVERSIONES REALES**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+||**60 De terrenos**||||||
+||600 Venta de solares||||||
+||601 Venta de fincas rústicas||||||
+||602 Parcelas sobrantes de la vía pública||||||
+||603 Patrimonio público del suelo||||||
+||609 Otros terrenos.||||||
+||**61 De las demás inversiones reales**||||||
+||611 De inversiones de carácter inmaterial||||||
+||612 De objetos valiosos||||||
+||619 De otras inversiones reales||||||
+||**68 Reintegros por operaciones de capital**||||||
+||680 De ejercicios cerrados||||||
+|**7**<br>**T**|**RANSFERENCIAS DE CAPITAL**|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|
+||**70 De la Administración General de la Entidad Local.**||||||
+||**71 De Organismos Autónomos de la Entidad Local**||||||
+||**72 De la Administración del Estado**||||||
+||720 De la Administración General del Estado.||||||
+||**721 De Organismos Autónomos y agencias estatales.**||||||
+||721.00 Del Servicio Público de Empleo Estatal||||||
+||721.90 De otros Organismos Autónomos y agencias.||||||
+||722 De fundaciones estatales.||||||
+||**723 **<sup>**De sociedades mercantiles estatales, entidades públicas**</sup><br>**empresarialesy otros organismospúblicos.**||||||
+||723.00 De Loterías y Apuestas del Estado||||||
+||723.90 <sup>De otras sociedades mercantiles estatales, entidades</sup><br>públicas empresarialesyotros organismospúblicos||||||
+||**73 De la Seguridad Social.**||||||
+||**74 **<sup>**De entes públicos y sociedades mercantiles de la Entidad**</sup><br>**local.**||||||
+||740 De entes públicos.||||||
+||741 De sociedades mercantiles||||||
+||**75 De Comunidades Autónomas**||||||
+||**750 **<sup>**De la Administración General de las Comunidades**</sup><br>**Autónomas**||||||
+||750.00 <sup>Subvenciones afectas a la amortización de préstamos y</sup><br>operaciones financieras.||||||
+||75002<br>Transferencias de capital en cumplimiento de convenios<br>i  l Cidd Aó  i d||||||
+||.<br>suscrtos con a omuna utnoma en matera e<br>Servicios SocialesyPolíticas de Igualdad.||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=69 
+
+1/3
+
+<!-- pàgina 8 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|750.30 Transferencias de capital en cumplimiento de convenios<br>suscritos con la Comunidad Autónoma en materia de<br>Educación||||||
+|---|---|---|---|---|---|
+|.<br><br>Transferencias de capital en cumplimiento de convenios<br>||||||
+|750.50<br>suscritos con la Comunidad Autónoma en materia de<br>EmpleoyDesarrollo local.||||||
+|<br>750.60 <sup>Otras transferencias de capital en cumplimiento de</sup><br>convenios suscritos con la Comunidad Autónoma.||||||
+|750.80 <sup>Otras transferencias de capital de la Administración</sup><br>General de la Comunidad Autónoma.||||||
+|751 <sup>De Organismos Autónomos y agencias de las Comunidades</sup><br>Autónomas.||||||
+|752 De fundaciones de las Comunidades Autónomas||||||
+|753<br>De sociedades mercantiles, entidades públicas empresariales y<br>otros organismos públicos dependientes de las Comunidades<br>Autónomas.||||||
+|**76 De Entidades Locales**||||||
+|761 De Diputaciones, Consejos o Cabildos||||||
+|762 De Ayuntamientos||||||
+|763 De Mancomunidades||||||
+|764 De Áreas Metropolitanas||||||
+|765 De Comarcas||||||
+|766 De otras Entidades que agrupen Municipios||||||
+|767 De Consorcios||||||
+|768 De Entidades locales Menores||||||
+|**77 De empresas privadas**|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|
+|**78 De familias e instituciones sin fines de lucro**||||||
+|**79 Del exterior**||||||
+|790 Del Fondo Social Europeo||||||
+|791 Del Fondo de Desarrollo Regional||||||
+|792 Del Fondo de Cohesión||||||
+|793 Del Fondo Europeo Agrícola de Garantía (FEAGA)||||||
+|794 Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)||||||
+|795 Del FEOGA-Orientación||||||
+|796 Del Fondo Europeo de la Pesca (FEP)||||||
+|797 Otras transferencias de la Unión Europea||||||
+|799 Otras transferencias del exterior, excluyendo la Unión Europea||||||
+|**8**<br>**ACTIVOS FINANCIEROS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**80 Enajenación de deuda del sector público**||||||
+|**800 Enajenación de deuda del sector público a corto plazo**||||||
+|800.00 Del Estado||||||
+|800.10 De Comunidades Autónomas||||||
+|800.20 De Entidades locales||||||
+|**801 Enajenación de deuda del sector público a largo plazo**||||||
+|801.00 Del Estado||||||
+|801.10 De Comunidades Autónomas||||||
+|801.20 De Entidades locales||||||
+|**81 Enajenación de obligaciones y bonos fuera del sector público**||||||
+|810 <sup>Enajenación de obligaciones y bonos fuera del sector público a</sup><br>cortoplazo||||||
+|811 <sup>Enajenación de obligaciones y bonos fuera del sector público a</sup><br>largoplazo||||||
+|**82 **<sup>**Reintegro de préstamos y anticipos concedidos al sector**</sup><br>**público**||||||
+|**820 **<sup>**Reintegro de préstamos y anticipos concedidos al sector**</sup><br>**público a cortoplazo**||||||
+|820.00 Del Estado||||||
+|820.10 De Comunidades Autónomas||||||
+|820.20 De Entidades locales||||||
+|**821 **<sup>**Reintegro de préstamos y anticipos concedidos al sector**</sup><br>**público a largo plazo**||||||
+|821.00 Del Estado||||||
+|821.10 De Comunidades Autónomas||||||
+|821.20 De Entidades locales||||||
+|**83 Reintegros de préstamos de fuera del sector público**||||||
+|830 <sup>Reintegros de préstamos de fuera del sector público a corto</sup><br>plazo.||||||
+|831 <sup>Reintegros de préstamos de fuera del sector público a largo</sup><br>plazo.||||||
+|**84Devolución de depósitos y fianzas constituidos**||||||
+|<br>840 Devolución de depósitos||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=69 
+
+2/3
+
+<!-- pàgina 9 -->
+
+24/11/2017 
+
+#### Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+||841 Devolución de fianzas||||||
+|---|---|---|---|---|---|---|
+|**8**|**5 Enajenación de acciones y participaciones del sector público.**||||||
+|**8**|**6 **<sup>**Enajenación de acciones y participaciones fuera del sector**</sup><br>**público.**||||||
+|**8**|**7 Remanente de tesorería**||||||
+||**870 Remanente de tesorería.**||||||
+||870.00 Para gastos generales||||||
+||870.10 Para gastos con financiación afectada||||||
+|**9**<br>**PA**|**SIVOS FINANCIEROS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**9**|**0 Emisión de Deuda Pública en euros**||||||
+||900 Emisión de Deuda Pública en euros a corto plazo.||||||
+||901 Emisión de Deuda Pública en euros a largo plazo.||||||
+|**9**|**1 Préstamos recibidos en euros**||||||
+||910 Préstamos recibidos a corto plazo de entes del sector público.||||||
+||911 Préstamos recibidos a largo plazo de entes del sector público.||||||
+||912 <sup>Préstamos recibidos a corto plazo de entes de fuera del sector</sup><br>público.||||||
+||913 <sup>Préstamos recibidos a largo plazo de entes de fuera del sector</sup><br>público.||||||
+|**9**|**2 Emisión de Deuda Pública en moneda distinta del euro**||||||
+||920 <sup>Emisión de Deuda Pública en moneda distinta del euro a corto</sup><br>plazo.||||||
+||921 <sup>Emisión de Deuda Pública en moneda distinta del euro a largo</sup><br>plazo.||||||
+|**9**|**3 Préstamos recibidos en moneda distinta del euro**||||||
+||930 Préstamos recibidos en moneda distinta del euro a corto plazo.||||||
+||931 Préstamos recibidos en moneda distinta del euro a largo plazo.||||||
+|**9**|**4 Depósitos y fianzas recibidos**||||||
+||940 Depósitos recibidos||||||
+||941 Fianzas recibidas||||||
+|**TOTA**<br>**FINA**|**L INGRESOS DE OPERACIONES DE CAPITAL Y**<br>**NCIERAS**|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|
+
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio. 
+
+(2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**Los totales coinciden con la Económica.** 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=I&C=69 
+
+3/3
+
+<!-- pàgina 10 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+### **F.1.1.4 Desglose de Gastos corrientes** 
+
+**Comunicación ejecución trimestral correspondiente al 1º trimestre del ejercicio 2017** 
+
+**<u>(Unidad: Euros)</u>** 
+
+|**No olvide pulsar**<br>**Los totales**|**"Enviar" antes de aban**<br>**coinciden con la Ec**|**donar el formulario**<br>**onómica.**||||
+|---|---|---|---|---|---|
+|**Desglose de los gastos corrientes**||**Ejercicio**|**Corriente**||**Ejercicios**<br>**cerrados**|
+||**Créditos**<br>**iniciales**<br>**Presupuesto**<br>**2017**|**Estimación**<br>**Créditos**<br>**definitivos al**<br>**final de**<br>**ejercicio(1)**|**Obligaciones**<br>**Reconocidas**<br>**Netos**<br>**(2)**|**Pagos**<br>**Líquidos (2)**|**Pagos**<br>**Líquidos (2)**|
+|**1**<br>**GASTOS DE PERSONAL**|**1.084.300,00**|**1.084.300,00**|**257.144,11**|**257.144,11**|**0,00**|
+|**10 Órganos de gobierno y personal directivo**||||||
+|**100 **<sup>**Retribuciones básicas y otras remuneraciones de los**</sup><br>**miembros de los órganos degobierno**||||||
+|100.00 Retribuciones básicas||||||
+|100.01 Otras remuneraciones||||||
+|**101 **<sup>**Retribuciones básicas y otras remuneraciones del**</sup><br>**personal directivo**||||||
+|101.00 Retribuciones básicas||||||
+|101.01 Otras remuneraciones||||||
+|**107 Contribuciones a planes y fondos de pensiones**||||||
+|107.00 De los miembros de los órganos de gobierno||||||
+|107.01 Del personal directivo||||||
+|**11 Personal eventual**||||||
+|**110 **<sup>**Retribuciones básicas y otras remuneraciones de**</sup><br>**personal eventual**||||||
+|110.00 Retribuciones básicas||||||
+|110.01 Retribuciones complementarias||||||
+|110.02 Otras remuneraciones||||||
+|117 Contribuciones a planes y fondos de pensiones||||||
+|**12 Personal Funcionario**||||||
+|**120 Retribuciones básicas**||||||
+|120.00 Sueldos del Grupo A1||||||
+|120.01 Sueldos del Grupo A2||||||
+|120.02 Sueldos del Grupo B||||||
+|120.03 Sueldos del Grupo C1||||||
+|120.04 Sueldos del Grupo C2||||||
+|120.05 Sueldos del Grupo E||||||
+|120.06 Trienios||||||
+|120.09 Otras retribuciones básicas||||||
+|**121 Retribuciones complementarias**||||||
+|121.00 Complemento de destino||||||
+|121.01 Complemento específico||||||
+|121.03 Otros complementos||||||
+|122 Retribuciones en especie||||||
+|**124 Retribuciones de funcionarios en prácticas**||||||
+|124.00 Sueldos del Grupo A1||||||
+|124.01 Sueldos del Grupo A2||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=15 
+
+1/5
+
+<!-- pàgina 11 -->
+
+24/11/2017 
+
+|1/2017<br>Ejecuciones trimestrales d<br>124.02 Sueldos del Grupo B|e las Entidades Lo|cales. Trimestre|1 - Ejercicio 201|7||
+|---|---|---|---|---|---|
+|12403Sld dl G C1||||||
+|. ueos e rupo||||||
+|124.04 Sueldos del Grupo C2||||||
+|124.05 Sueldos del Grupo E||||||
+|124.06 Trienios||||||
+|124.09 Otras retribuciones básicas||||||
+|127 Contribuciones a planes y fondos de pensiones||||||
+|**13 Personal Laboral**|**804.800,00**|**804.800,00**|**190.836,21**|**190.836,21**|**0,00**|
+|**130 Laboral Fijo**|**766.000,00**|**766.000,00**|**167.427,40**|**167.427,40**|**0,00**|
+|130.00 Retribuciones básicas|**758.000,00**|**758.000,00**|**167.427,40**|**167.427,40**|**0,00**|
+|130.01 Horas extraordinarias||||||
+|130.02 Otras remuneraciones|**8.000,00**|**8.000,00**|**0,00**|**0,00**|**0,00**|
+|131 Laboral temporal|**38.800,00**|**38.800,00**|**23.408,81**|**23.408,81**|**0,00**|
+|132 Retribuciones en especie<br>||||||
+|137 Contribuciones a planes y fondos de pensiones||||||
+|**14 Otro personal**||||||
+|143 Otro personal||||||
+|147 Contribuciones a planes y fondos de pensiones||||||
+|**15 Incentivos al rendimiento**||||||
+|150 Productividad||||||
+|151 Gratificaciones||||||
+|152 Otros incentivos al rendimiento||||||
+|153 Complemento de dedicación especial||||||
+|**16 Cuotas, prestaciones y gastos sociales a cargo del empleador**|**279.500,00**|**279.500,00**|**66.307,90**|**66.307,90**|**0,00**|
+|**160 Cuotas sociales**|**273.500,00**|**273.500,00**|**62.282,53**|**62.282,53**|**0,00**|
+|160.00 Seguridad Social|**273.500,00**|**273.500,00**|**62.282,53**|**62.282,53**|**0,00**|
+|160.08 Asistencia médico-farmacéutica||||||
+|160.09 Otras cuotas||||||
+|**161 Prestaciones sociales**||||||
+|161.03 Pensiones excepcionales<br>||||||
+|161.04 <sup>Indemnizaciones al personal laboral por jubilaciones</sup><br>anticipadas||||||
+|161.05 Pensiones a cargo de la Entidad local||||||
+|161.07 Asistencia médico-farmacéutica a pensionistas||||||
+|**162 Gastos sociales del personal**|**6.000,00**|**6.000,00**|**4.025,37**|**4.025,37**|**0,00**|
+|162.00 Formación y perfeccionamiento del personal||||||
+|162.01 Economatos y comedores||||||
+|162.02 Transporte de personal||||||
+|162.04 Acción social||||||
+|162.05 Seguros|**6.000,00**|**6.000,00**|**4.025,37**|**4.025,37**|**0,00**|
+|162.09 Otros gastos sociales||||||
+|164 Complemento familiar||||||
+|**2**<br>**GASTOS EN BIENES CORRIENTES Y SERVICIOS**|**473.700,00**|**473.700,00**|**88.029,45**|**88.029,45**|**50.888,31**|
+|**20 Arrendamientos y cánones**|**4.000,00**|**4.000,00**|**904,26**|**904,26**|**0,00**|
+|200 Arrendamientos de terrenos y bienes naturales||||||
+|202 Arrendamientos de edificios y otras construcciones||||||
+|203 Arrendamientos de maquinaria, instalaciones y utillaje||||||
+|204 Arrendamientos de material de transporte||||||
+|205 Arrendamientos de mobiliario y enseres||||||
+|206 Arrendamientos de equipos para procesos de información||||||
+|208 Arrendamientos de otro inmovilizado material||||||
+|209 Cánones|**4.000,00**|**4.000,00**|**904,26**|**904,26**|**0,00**|
+|**21 Reparaciones, mantenimiento y conservación**|**92.000,00**|**92.000,00**|**23.186,06**|**23.186,06**|**5.180,49**|
+|210 Infraestructuras y bienes naturales||||||
+|212 Edificios y otras construcciones|**60.000,00**|**60.000,00**|**17.309,88**|**17.309,88**|**544,91**|
+|<br>213 Maquinaria, instalaciones técnicas y utillaje|**30.000,00**|**30.000,00**|**3.964,98**|**3.964,98**|**4.635,58**|
+|214 Elementos de transporte||||||
+|215 Mobiliario||||||
+|216 Equipos para procesos de información<br>219 Otro inmovilizado material|**2.000,00**|**2.000,00**|**1.911,20**|**1.911,20**|**0,00**|
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=15 
+
+2/5
+
+<!-- pàgina 12 -->
+
+24/11/2017 
+
+#### Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+|**22 Material, suministros y otros**|**377.700,00**|**377.700,00**|**63.939,13**|**63.939,13**|**45.707,82**|
+|---|---|---|---|---|---|
+|**220 Material de oficina**|**8.000,00**|**8.000,00**|**917,29**|**917,29**|**316,61**|
+|220.00 Ordinario no inventariable|**8.000,00**|**8.000,00**|**917,29**|**917,29**|**316,61**|
+|220.01 Prensa, revistas, libros y otras publicaciones||||||
+|220.02 Material informático no inventariable||||||
+|**221 Suministros**|**266.300,00**|**266.300,00**|**45.379,70**|**45.379,70**|**35.617,99**|
+|221.00 Energía eléctrica|**35.000,00**|**35.000,00**|**6.054,14**|**6.054,14**|**2.779,76**|
+|221.01 Agua||||||
+|221.02 Gas|**35.000,00**|**35.000,00**|**8.826,60**|**8.826,60**|**2.951,72**|
+|221.03 Combustibles y carburantes||||||
+|221.04 Vestuario|**2.000,00**|**2.000,00**|**0,00**|**0,00**|**841,01**|
+|221.05 Productos alimenticios|**174.100,00**|**174.100,00**|**28.929,47**|**28.929,47**|**27.234,37**|
+|221.06 Productos farmacéuticos y material sanitario|**200,00**|**200,00**|**32,42**|**32,42**|**0,00**|
+|221.10 Productos de limpieza y aseo|**20.000,00**|**20.000,00**|**1.537,07**|**1.537,07**|**1.811,13**|
+|221.11 <sup>Suministros de repuestos de maquinaria, utillaje y</sup><br>elementos de transporte||||||
+|221.12 <sup>Suministros de material electrónico, eléctrico y de</sup><br>telecomunicaciones||||||
+|221.13 Manutención de animales||||||
+|221.99 Otros suministros||||||
+|**222 Comunicaciones**|**8.000,00**|**8.000,00**|**1.164,39**|**1.164,39**|**0,00**|
+|222.00 Servicios de Telecomunicaciones|**8.000,00**|**8.000,00**|**1.164,39**|**1.164,39**|**0,00**|
+|222.01 Postales<br>||||||
+|222.02 Telegráficas<br>222.03 Informáticas||||||
+|222.99 Otros gastos en comunicaciones||||||
+|223 Transportes||||||
+|224 Primas de seguros|**3.300,00**|**3.300,00**|**0,00**|**0,00**|**0,00**|
+|**225 Tributos**<br>||||||
+|225.00 Tributos estatales<br>225.01 Tributos de las Comunidades Autónomas||||||
+|225.02 Tributos de las Entidades locales||||||
+|**226 Gastos diversos**|**70.100,00**|**70.100,00**|**11.600,39**|**11.600,39**|**8.994,68**|
+|226.01 Atenciones protocolarias y representativas||||||
+|226.02 Publicidad y propaganda|**100,00**|**100,00**|**0,00**|**0,00**|**0,00**|
+|226.03 Publicación en Diarios Oficiales||||||
+|226.04 Jurídicos, contenciosos||||||
+|226.06 Reuniones, conferencias y cursos||||||
+|226.07 Oposiciones y pruebas selectivas||||||
+|226.09 Actividades culturales y deportivas||||||
+|226.99 Otros gastos diversos<br>|**70.000,00**<br>|**70.000,00**<br>|**11.600,39**<br>|**11.600,39**<br>|**8.994,68**<br>|
+|**227 Trabajos realizados por otras empresas y profesionales**|**22.000,00**|**22.000,00**|**4.877,36**|**4.877,36**|**778,54**|
+|227.00 Limpieza y aseo|**22.000,00**|**22.000,00**|**4.877,36**|**4.877,36**|**778,54**|
+|227.01 Seguridad<br>||||||
+|227.02 Valoraciones y peritajes||||||
+|227.04 Custodia, depósito y almacenaje||||||
+|227.05 Procesos electorales||||||
+|227.06 Estudios y trabajos técnicos||||||
+|227.08 Servicios de recaudación a favor de la entidad||||||
+|227.99 <sup>Otros trabajos realizados por otras empresas y</sup><br>profesionales||||||
+|**23 Indemnizaciones por razón del servicio**||||||
+|<br>**230 Dietas**||||||
+|230.00 De los miembros de los órganos de gobierno||||||
+|230.10 Del personal directivo||||||
+|<br>230.20 Del personal no directivo||||||
+|**231 Locomoción**||||||
+|231.00De los miembros de los órganos de gobierno||||||
+|<br>231.10 Del personal directivo||||||
+|231.20 Del personal no directivo||||||
+|233 Otras indemnizaciones||||||
+|**24 Gastos de publicaciones**||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=15 
+
+3/5
+
+<!-- pàgina 13 -->
+
+24/11/2017 
+
+#### Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|240 Gastos de edición y distribución<br>**25 **<sup>**Trabajos realizados por administraciones públicas y otras**</sup><br> **ú**||||||
+|---|---|---|---|---|---|
+|**entidadespblicas**<br>**26 Trabajos realizados por Instituciones sin fines de lucro**||||||
+|**3**<br>**GASTOS FINANCIEROS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**30 De Deuda Pública en euros**<br>||||||
+|300 Intereses<br>301 Gastos de emisión, modificación y cancelación||||||
+|309 Otros gastos financieros de Deuda Pública||||||
+|**31 De préstamos y otras operaciones financieras en euros**||||||
+|310 Intereses||||||
+|311 Gastos de formalización, modificación y cancelación||||||
+|319 <sup>Otros gastos financieros de préstamos y otras operaciones</sup><br>financieras en euros||||||
+|**32 De Deuda Pública en moneda distinta del euro**||||||
+|320 Intereses||||||
+|321 Gastos de emisión, modificación y cancelación||||||
+|322 Diferencias de cambio||||||
+|329 <sup>Otros gastos financieros de Deuda Pública en moneda distinta</sup><br>del euro||||||
+|<br>**33 **<sup>**De préstamos y otras operaciones financieras en moneda**</sup><br>**distinta del euro**||||||
+|330 Intereses||||||
+|331 Gastos de formalización, modificación y cancelación||||||
+|332 Diferencias de cambio||||||
+|339 <sup>Otros gastos financieros de préstamos y otras operaciones</sup><br>financieras en moneda distinta del euro||||||
+|**34 De depósitos, fianzas y otros**||||||
+|<br>340 Intereses de depósitos||||||
+|341 Intereses de fianzas||||||
+|**35 Intereses de demora y otros gastos financieros**||||||
+|352 Intereses de demora||||||
+|353 Operaciones de intercambio financiero||||||
+|357 Ejecución de avales||||||
+|358 Intereses por operaciones de arrendamiento financiero (leasing)||||||
+|359 Otros gastos financieros||||||
+|**4**<br>**TRANSFERENCIAS CORRIENTES**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**40 A la Administración General de la Entidad Local**||||||
+|**41 A Organismos Autónomos de la Entidad Local**||||||
+|**42 A la Administración del Estado**||||||
+|420 A la Administración General del Estado||||||
+|**421 A Organismos Autónomos y agencias del Estado**||||||
+|421.00 Al Servicio Público de Empleo Estatal||||||
+|<br>421.10 A otros organismos autónomos||||||
+|422 A Fundaciones estatales||||||
+|**423 **<sup>**A sociedades mercantiles estatales, entidades públicas**</sup><br>**empresarialesy otros organismospúblicos**||||||
+|423.00 Subvenciones para fomento del empleo||||||
+|423.10 <sup>Subvenciones para bonificación de intereses y primas de</sup><br>seguros||||||
+|423.20 <sup>Subvenciones para reducir el precio a pagar por los</sup><br>consumidores||||||
+|Otras subvenciones a sociedades mercantiles estatales,<br>||||||
+|423.90<br>entidades públicas empresariales y otros organismos<br>úbli||||||
+|pcos<br>**43 A la Seguridad Social**||||||
+|**44 A entes públicos y sociedades mercantiles de la Entidad Local**||||||
+|440Subvenciones ara fomento del emleo||||||
+|p   p<br>441 <sup>Subvenciones para bonificación de intereses y primas de</sup>||||||
+|<br>seguros<br>442 <sup>Subvenciones para reducir el precio a pagar por los</sup><br>consumidores||||||
+|449 <sup>Otras subvenciones a entes públicos y sociedades mercantiles</sup><br>de la Entidad Local||||||
+|**45A Comunidades Autónomas**||||||
+|<br>450 A la Administración General de las Comunidades Autónomas||||||
+|451 <sup>A Organismos Autónomos y agencias de las Comunidades</sup><br>Autónomas||||||
+|452 A fundaciones de las Comunidades Autónomas<br>**453 A sociedades mercantiles, entidades públicas**||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=15 
+
+4/5
+
+<!-- pàgina 14 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|**empresariales y otros organismos públicos dependientes**||||||
+|---|---|---|---|---|---|
+|**de las Comunidades Autónomas**||||||
+|453.00 Subvenciones para fomento del empleo||||||
+|453.10 <sup>Subvenciones para bonificación de intereses y primas de</sup><br>seguros||||||
+|453.20 <sup>Subvenciones para reducir el precio a pagar por los</sup><br>consumidores||||||
+|Otras subvenciones a sociedades mercantiles, entidades||||||
+|453.90<br> <br>públicas empresariales y otros organismos públicos<br>dependientes de las Comunidades Autónomas||||||
+|**46 A Entidades Locales**||||||
+|461 A Diputaciones, Consejos o Cabildos insulares||||||
+|462 A Ayuntamientos||||||
+|463 A Mancomunidades||||||
+|464 A Áreas Metropolitanas||||||
+|465 A Comarcas||||||
+|466 A otras Entidades que agrupen municipios||||||
+|467 A Consorcios||||||
+|468 A Entidades Locales Menores||||||
+|**47 A Empresas privadas**||||||
+|470 Subvenciones para fomento del empleo||||||
+|471 <sup>Subvenciones para bonificación de intereses y primas de</sup><br>seguros||||||
+|472 <sup>Subvenciones para reducir el precio a pagar por los</sup><br>consumidores||||||
+|479 Otras subvenciones a Empresas privadas||||||
+|**48 A Familias e Instituciones sin fines de lucro**||||||
+|**49 Al exterior**||||||
+|**5**<br>**FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**50 **<sup>**Dotación al Fondo de Contingencia de ejecución**</sup><br>**presupuestaria**||||||
+|500 <sup>Fondo de Contingencia Art. 31 de la Ley Organica 2/2012, de</sup><br>Estabilidad PresupuestariaySostenibilidad Financiera||||||
+|501 Otros imprevistos||||||
+|**TOTAL GASTOS DE OPERACIONES CORRIENTES**|**1.558.000,00**|**1.558.000,00**|**345.173,56**|**345.173,56**|**50.888,31**|
+
+
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio. 
+
+(2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**Los totales coinciden con la Económica.** 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=15 
+
+5/5
+
+<!-- pàgina 15 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+### **F.1.1.5 Desglose de Operaciones de capital y financieras** 
+
+**Comunicación ejecución trimestral correspondiente al 1º trimestre del ejercicio 2017** **<u>(Unidad: Euros)</u>** 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+|**Los totales c**|**oinciden con la Ec**|**onómica.**||||
+|---|---|---|---|---|---|
+|**Desglose de los gastos de operaciones de capital y**<br>**financieras**||**Ejercicio**|**Corriente**||**Ejercicios**<br>**cerrados**|
+||**Créditos**<br>**iniciales**<br>**Presupuesto**<br>**2017**|**Estimación**<br>**Créditos**<br>**definitivos al**<br>**final de**<br>**ejercicio(1)**|**Obligaciones**<br>**Reconocidas**<br>**Netos**<br>**(2)**|**Pagos**<br>**Líquidos (2)**|**Pagos**<br>**Líquidos (2)**|
+|**6**<br>**INVERSIONES REALES**|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|
+|**60 **<sup>**Inversión nueva en infraestructuras y bienes destinados al**</sup><br>**usogeneral**||||||
+|600 Inversiones en terrenos||||||
+|609 <sup>Otras inversiones nuevas en infraestructuras y bienes</sup><br>destinados al usogeneral||||||
+|**61 **<sup>**Inversiones de reposición de infraestructuras y bienes**</sup><br>**destinados al usogeneral**||||||
+|610 Inversiones en terrenos||||||
+|619 <sup>Otras inversiones de reposición en infraestructuras y bienes</sup><br>destinados al usogeneral||||||
+|**62 **<sup>**Inversión nueva asociada al funcionamiento operativo de los**</sup><br>**servicios**|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|
+|621 Terrenos y bienes naturales||||||
+|622 Edificios y otras construcciones||||||
+|623 Maquinaria, instalaciones técnicas y utillaje||||||
+|624 Elementos de transporte||||||
+|625 Mobiliario|**6.000,00**|**6.000,00**|**0,00**|**0,00**|**0,00**|
+|626 Equipos para procesos de información||||||
+|627 Proyectos complejos||||||
+|629 <sup>Otras inversiones nuevas asociadas al funcionamiento</sup><br>operativo de los servicios||||||
+|**63 **<sup>**Inversión de reposición asociada al funcionamiento**</sup><br>**operativo de los servicios**||||||
+|631 Terrenos y bienes naturales||||||
+|632 Edificios y otras construcciones||||||
+|633 Maquinaria, instalaciones técnicas y utillaje||||||
+|634 Elementos de transporte||||||
+|635 Mobiliario||||||
+|636 Equipos para procesos de información||||||
+|637 Proyectos complejos||||||
+|639 <sup>Otras inversiones de reposición asociadas al funcionamiento</sup><br>operativo de los servicios||||||
+|**64 Gastos en inversiones de carácter inmaterial**||||||
+|640 Gastos en inversiones de carácter inmaterial||||||
+|641 Gastos en aplicaciones informáticas||||||
+|648 <sup>Cuotas netas de intereses por operaciones de arrendamiento</sup><br>financiero(leasing)||||||
+|**65 Inversiones gestionadas para otros entes públicos**||||||
+|650 Gastos en inversiones gestionadas para otros entes públicos||||||
+|**68 Gastos en inversiones de bienes patrimoniales**||||||
+|681 Terrenos y bienes naturales||||||
+|682 Edificios y otras construcciones||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=69 
+
+1/4
+
+<!-- pàgina 16 -->
+
+24/11/2017 
+
+#### Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|689 Otros gastos en inversiones de bienes patrimoniales<br>**69 Inversiones en bienes comunales**||||||
+|---|---|---|---|---|---|
+|690 Terrenos y bienes naturales||||||
+|692 Inversión en infraestructuras||||||
+|**7**<br>**TRANSFERENCIAS DE CAPITAL**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**70 A la Administración General de la Entidad Local**||||||
+|**71 A Organismos Autónomos de la Entidad Local**||||||
+|**72 A la Administración del Estado**||||||
+|720 A la Administración General del Estado||||||
+|**721 A Organismos Autónomos y agencias**||||||
+|721.00<br>Al Servicio Público de Empleo Estatal||||||
+|721.09<br>A otros organismos autónomos||||||
+|722 A fundaciones estatales||||||
+|723 <sup>A sociedades mercantiles estatales, entidades públicas</sup><br>empresarialesyotros organismospúblicos||||||
+|**73 A la Seguridad Social**||||||
+|**74 A entes públicos y sociedades mercantiles de la Entidad local**||||||
+|**75 A Comunidades Autónomas**||||||
+|750 A la Administración General de las Comunidades Autónomas||||||
+|751 <sup>A Organismos Autónomos y agencias de las Comunidades</sup><br>Autónomas||||||
+|752 A fundaciones de las Comunidades Autónomas||||||
+|753<br>A sociedades mercantiles, entidades públicas empresariales y<br>otros organismos públicos dependientes de las Comunidades<br>Autónomas||||||
+|**76 A Entidades Locales**||||||
+|761 A Diputaciones, Consejos o Cabildos||||||
+|762 A Ayuntamientos||||||
+|763 A Mancomunidades<br>764 A Áreas Metropolitanas||||||
+|765 A Comarcas||||||
+|766 A Entidades que agrupen Municipios||||||
+|767 A Consorcios||||||
+|768 A Entidades Locales Menores||||||
+|**77 A empresas privadas**||||||
+|**78 A familias e instituciones sin fines de lucro**||||||
+|**79 Al exterior**||||||
+|**8**<br>**ACTIVOS FINANCIEROS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**80 Adquisición de deuda del sector público**||||||
+|**800 Adquisición de deuda del sector público a corto plazo**||||||
+|800.00<br>Al Estado||||||
+|800.10<br>A Comunidades Autónomas||||||
+|800.20<br>A Entidades locales||||||
+|800.90<br>A otros subsectores||||||
+|**801 Adquisición de deuda del sector público a largo plazo**||||||
+|801.00<br>Al Estado||||||
+|801.10<br>A Comunidades Autónomas<br>801.20<br>A Entidades locales||||||
+|801.90<br>A otros subsectores||||||
+|**81 Adquisición de Obligaciones y Bonos fuera del sector público**||||||
+|<sup>Adquisición de obligaciones y bonos fuera del sector público a</sup>||||||
+|810  <br>cortoplazo. Desarrollopor sectores.||||||
+|811 <sup>Adquisición de obligaciones y bonos fuera del sector público a</sup><br>largoplazo. Desarrollopor sectores.||||||
+|**82 Concesión préstamos al sector público**||||||
+|**820 Préstamos a corto plazo**||||||
+|820.00<br>Al Estado||||||
+|820.10<br>A Comunidades Autónomas||||||
+|82020<br>A Etidd ll||||||
+|.<br>naes ocaes<br>820.90<br>A otros subsectores||||||
+|**821 Préstamos a largo plazo**<br><br>||||||
+|821.00<br>Al Estado<br>821.10<br>A Comunidades Autónomas||||||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=69 
+
+2/4
+
+<!-- pàgina 17 -->
+
+24/11/2017 
+
+|11/2017<br>Ejecuciones trimestrales de l|as Entidades Lo|cales. Trimestre 1 -|Ejercicio 2017||
+|---|---|---|---|---|
+|821.20<br>A Entidades locales|||||
+|821.90<br>A otros subsectores|||||
+|**83 Concesión de préstamos fuera del sector público**|||||
+|830 Préstamos a corto plazo. Desarrollo por sectores.|||||
+|831 Préstamos a largo plazo. Desarrollo por sectores.|||||
+|**84 Constitución de depósitos y fianzas**|||||
+|**840 Depósitos**|||||
+|840.00<br>A corto plazo|||||
+|840.10<br>A largo plazo|||||
+|**841 Fianzas**|||||
+|841.00<br>A corto plazo|||||
+|841.10<br>A largo plazo|||||
+|**85 Adquisición de acciones y participaciones del sector público**|||||
+|**850 **<sup>**Adquisición de acciones y participaciones del sector**</sup><br>**público**|||||
+|850.10<br>Adquisición de acciones y participaciones para<br>compensarpérdidas|||||
+|850.20<br>Adquisición de acciones y participaciones para<br>financiar inversiones no rentables|||||
+|850.90<br>Resto de adquisiciones de acciones dentro del sector<br>público|||||
+|**86 **<sup>**Adquisición de acciones y participaciones fuera del sector**</sup><br>**público**|||||
+|**860 **<sup>**Adquisición de acciones y participaciones fuera del**</sup><br>**sectorpúblico**|||||
+|860.10<br>De empresas nacionales|||||
+|860.20<br>De empresas de la Unión Europea|||||
+|860.90<br>De otras empresas|||||
+|**87 Aportaciones patrimoniales**|||||
+|870 Aportaciones a fundaciones|||||
+|871 Aportaciones a consorcios|||||
+|**872 Aportaciones a otros entes**|||||
+|872.10<br>Aportaciones para compensar pérdidas|||||
+|872.20<br>Aportaciones para financiar inversiones no rentables|||||
+|872.90<br>Resto de aportaciones|||||
+|**9**<br>**PASIVOS FINANCIEROS**|**0,00**|**0,00**|**0,00**<br>**0,00**|**0,00**|
+|**90 Amortización de Deuda Pública en euros**|||||
+|900 Amortización de Deuda Pública en euros a corto plazo|||||
+|901 Amortización de Deuda Pública en euros a largo plazo|||||
+|**91 Amortización de préstamos y de operaciones en euros**|||||
+|910 <sup>Amortización de préstamos a corto plazo de entes del sector</sup><br>público|||||
+|911 <sup>Amortización de préstamos a largo plazo de entes del sector</sup><br>público|||||
+|912 <sup>Amortización de préstamos a corto plazo de entes de fuera</sup><br>del sector Público|||||
+|913 <sup>Amortización de préstamos a largo plazo de entes de fuera</sup><br>del sectorpúblico|||||
+|**92 Amortización de Deuda Pública en moneda distinta del euro**|||||
+|920 <sup>Amortización de Deuda Pública en moneda distinta del euro a</sup><br>cortoplazo|||||
+|921 <sup>Amortización de Deuda Pública en moneda distinta del euro a</sup><br>largoplazo|||||
+|**93 Amortización de préstamos en moneda distinta del euro**|||||
+|<sup>Amortización de réstamos en moneda distinta del euro a</sup>|||||
+|930 <sup>p</sup><br>cortolazo|||||
+|p<br>931 <sup>Amortización de préstamos en moneda distinta del euro a</sup><br>largoplazo|||||
+|**94 Devolución de depósitos y fianzas**|||||
+|940 Devolución de depósitos|||||
+|941 Devolución de fianzas|||||
+|**TOTAL GASTOS DE OPERACIONES DE CAPITAL Y**|||||
+|**FINANCIERAS**|**6.000,00**|**6.000,00**|**0,00**<br>**0,00**|**0,00**|
+
+
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio. 
+
+(2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**Los totales coinciden con la Económica.** 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=69 
+
+3/4
+
+<!-- pàgina 18 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/DesgloseIG.aspx?T=G&C=69 
+
+4/4
+
+<!-- pàgina 19 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.110.34.251.106 
+
+#### **F.1.1.9 Calendario y Presupuesto de Tesoreria** 
+
+En este formulario los datos se envían automáticamente. 
+
+
+(Importes en EUROS) 
+
+|||**TRIM**<br>**CORRIENTE**|**ESTRE CERRADO R**<br>**AL FINAL DEL **|**ECAUDACIÓN**<br> **TRIMESTRE VE**<br>**NO**|**RE**<br>**/PAGOS ACUMU**<br>**NCIDO (2)**<br>**CERRADOS**|**CAUDACION/PA**<br>**LADA**|**GOS REALES Y ES**|**TIMADOS**<br>**P**<br>**PREVISION RE**|**REVISIONES TR**<br>**CAUDACIÓN/PA**<br>**MES(3)**|**IMESTRE EN CUR**<br>**GOS EN CADA**|**SO**<br>|**PREVISIÓN**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**CONCEPTO**|**NO INCLUIDOS**<br>**EN LOS**<br>**CÁLCULOS DEL**<br>**PERIODO**<br>**MEDIO DE**<br>**PAGO A**<br>**PROVEEDORES**<br>|**INCLUIDOS**<br>**EN LOS**<br>**CÁLCULOS**<br>**DEL PERIODO**<br>**MEDIO DE**<br>**PAGO A**<br>**PROVEEDORES**|**TOTAL**<br><br>**P**|**INCLUIDOS**<br>**EN LOS**<br>**CÁLCULOS**<br>**DEL PERIODO**<br>**MEDIO DE**<br>**PAGO A**<br>**ROVEEDORES**|**INCLUIDOS**<br>**EN LOS**<br>**CÁLCULOS**<br>**DEL PERIODO**<br>**MEDIO DE**<br>**PAGO A**<br>**PROVEEDORES**|**TOTAL**|**TOTAL**|**ABRIL**|**MAYO**|**JUNIO**|**PREVISIÓN**<br>**RECAUD./PAGOS**<br>**EN EL**<br>**TRIMESTRE(4)**|**RECAUD./PAGOS**<br>**RESTODEL**<br>**EJERCICIO (5)**|
+|**Fondos líquidos**<br>**al inicio del**<br>**periodo(1)**|||||||**674.234,14 **|**665.997,05 **|**679.449,12 **|**692.901,19**|**665.997,05**|**690.902,54**|
+|**Cobros**<br>**presupuestarios**|||**369.257,40**|||**25.078,49 **|**394.335,89 **|**127.639,43 **|**127.639,43 **|**127.639,43**|**382.918,29**|**815.800,00**|
+|1. Impuestos<br>directos|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|2. Impuestos<br>indirectos|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|3. Tasas y otros<br>ingresos|||306.305,02|||479,31|306.784,33<br>|101.589,43|101.589,43|101.589,43|304.768,29|660.100,00|
+|4.<br>Transferencias<br>corrientes|||59.508,91|||24.599,18|84.108,09|25.100,00|25.100,00|25.100,00|75.300,00|150.000,00|
+|5. Ingresos<br>patrimoniales|||3.443,47|||0,00|3.443,47|950,00|950,00|950,00|2.850,00|5.700,00|
+|6. Enajenación<br>de inversiones<br>reales|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|7.<br>Transferencias de<br>capital|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|8. Activos<br>financieros|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|9. Pasivos<br>financieros|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|**Cobros no**<br>**presupuestarios**|||**93.654,35**|||**0,00**|**93.654,35**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**Cobros**<br>**li**|||||||||||||
+|**reazados**<br>**pendientes de**<br>|||**0,00**|||**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**aplicación**<br>**definitiva**|||||||||||||
+|**Pagos**<br>**Presupuestarios **|<sup>**345.173,56**</sup>|**0,00 **|**345.173,56**|**0,00 **|**50.888,31**|**50.888,31 **|**396.061,87 **|**114.187,36 **|**114.187,36 **|**129.638,08**|**358.012,80**|**812.397,40**|
+|1. Gastos de<br>personal|257.144,11|0,00|257.144,11|0,00|0,00|0,00|257.144,11|84.039,19|84.039,19|100.039,19|268.117,57|536.470,10|
+|2. Gastos en<br>bienes corrientes<br>yservicios|88.029,45|0,00|88.029,45|0,00|50.888,31|50.888,31|138.917,76|30.148,17|30.148,17|29.598,89|89.895,23|269.927,30|
+|3. Gastos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|4.<br>Transferencias<br>corrientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|5. Fondo de<br>contingencia y<br>Otros imprevistos|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|6. Inversiones<br>reales|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|6.000,00|
+|7.<br>Transferencias de<br>capital|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|8. Activos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|9. Pasivos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+|**Pagos no**<br>**presupuestarios**|**100.165,46**|**0,00 **|**100.165,46**|**0,00**|**0,00**|**0,00 **|**100.165,46**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**Pagos**<br>**realizados**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF_1_1_9_CalendarioPresupuestoTesoreria.aspx 
+
+1/2
+
+<!-- pàgina 20 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+|**pendientes de**<br>**aplicación**<br>**definitiva**||||
+|---|---|---|---|
+|**Fondos líquidos**<br>**al final del**<br>**periodo**|**665.997,05 679.449,12 692.901,19 690.902,54**|**690.902,54**|**694.305,14**|
+
+
+**OBSERVACIONES** 
+
+(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejará: 
+
+En la columna "Trimestre cerrado Recaudación/Pagos acumulada al final del trimestre vencido" el importe del Fondo liquido existente al COMIENZO DEL EJERCICIO 2017 (a 01-01-2017). 
+
+En las columnas de "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" el importe del Fondo liquido previsto al comienzo de cada mes. En la columna de "Previsión Trimestre en curso - Prevision Recaud./Pagos en el trimestre" el importe del Fondo liquido existente al COMIENZO DEL TRIMESTRE EN CURSO. 
+
+(2) Los importes de Recaudación/Pagos en las columnas "Trimestre cerrado Recaudacion/Pagos acumulada al final del trimestre vencido" se corresponden con el TOTAL de Recaudación/Pagos ACUMULADOS realizados en el ejercicio hasta el final del trimestre vencido. 
+
+(3) Los importes de Recaudación/Pagos en las columnas "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" se corresponden con los importes de Recaudación/Pagos previsto realizar en el MES correspondiente con independencia de que se trate de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados. 
+
+(4) Los Cobros/Pagos en la columna "Prevision Recaud/Pagos en el trimestre" se corresponden con el total de Recaudación/Pagos previsto realizar en el trimestre en curso. 
+
+(5) Los importes de Recaudación/Pagos en las columnas "Prevision Recaud./Pagos RESTO Ejercicio" se corresponden con el TOTAL de Recaudación/Pagos previsto realizar en el resto de ejercicio con independencia de que se trate de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados. 
+
+En este formulario los datos se envían automáticamente. 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF_1_1_9_CalendarioPresupuestoTesoreria.aspx 
+
+2/2
+
+<!-- pàgina 21 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+## **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+## **F.1.1.8 Remanente de Tesorería** 
+
+## **Comunicación ejecución trimestral correspondiente al 1º trimestre del ejercicio 2017 (Unidad: Euros)** 
+
+||**CÓDIGO**|**Situación a final**<br>**trimestre vencido**|**Confirm.**<br>**importe**<br>**cero (*)**|
+|---|---|---|---|
+|**1.(+) FONDOS LÍQUIDOS**|**R29t**|**665.997,05**||
+|**2.(+) TOTAL DERECHOS PENDIENTES DE COBRO**|**R09t**|**380,00**||
+|(+) Del Presupuesto corriente|**R01**|**0,00**||
+|(+) De Presupuestos cerrados|**R02**|**0,00**||
+|(+) De Otras operaciones no presupuestarias|**R04**|**380,00**||
+|**3.(-) TOTAL OBLIGACIONES PENDIENTES DE PAGO**|**R19t**|**30.967,85**||
+|(+) Del Presupuesto corriente|**R11**|**0,00**||
+|(+) De Presupuestos cerrados|**R12**|**2.408,76**||
+|(+) De Operaciones no presupuestarias|**R15**|**28.559,09**||
+|**4.(+) PARTIDAS PENDIENTES DE APLICACIÓN**|**R89t**|**0,00**||
+|(-) Cobros realizados pendientes de aplicación definitiva|**R06**|**0,00**||
+|(+) Pagos realizados pendientes de aplicación definitiva|**R16**|**0,00**||
+|**I. REMANENTE DE TESORERÍA TOTAL (1+2-3+4)**|**R39t**|**635.409,20**||
+|II. Saldos de dudoso cobro|**R41**|**0,00**||
+|III. Exceso de financiación afectada|**R42**|**0,00**||
+|**IV. REMANENTE DE TESORERÍA PARA GASTOS GENERALES (I-II-III)**|**R49t**|**635.409,20**||
+|V. Saldo de obligaciones pendientes de aplicar al Presupuesto a final de período|**R59t**|**0,00**||
+|VI. Saldo de acreedores por devolución de ingresos a final de periodo|**R69t**|**0,00**||
+|**VII. REMANENTE DE TESORERÍA PARA GASTOS GENERALES AJUSTADO(IV-V-VI)**|**R79t**|**635.409,20**||
+
+
+(*) Si el importe a reflejar es cero, marcar en este campo para confirmar. 
+
+**No olvide pulsar "Enviar" antes de abandonar el formulario** 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/RemanenteActual.aspx 
+
+1/1
+
+<!-- pàgina 22 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** 
+
+_(13623)_ v.1.1- 
+
+10.34.251.106 
+
+### **F1.1.12 - Dotación de plantillas y retribuciones** 
+
+
+Se cumplimentará un cuadro para cada uno de los sectores de actividad de la Entidad 
+
+##### **<u>Sectores a considerar (X = con datos)</u>** 
+
+- Administracion General de la Entidad Local y resto de sectores 
+
+- Policia Local (personal que presta servicios en la Policía Local) 
+
+- X - Sector Asistencia social y de dependencia 
+
+- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud 
+
+- Educativo Universitario (personal que presta servicio en las Universidades) 
+
+- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria 
+
+- Administracion de Justicia (personal que presta servicio en juzgados y tribunales) 
+
+##### **<u>Datos de Plantillas y retribuciones de un determinado sector</u>** 
+
+Administracion General de la Entidad Local y resto de sectores 
+
+|Número total de efectivos|0|
+|---|---|
+|Importe total de Gastos|0,00|
+
+
+##### **<u>Modelo para cada sector de actividad</u>** 
+
+(importe en EUROS) 
+
+|**G**|**DOTACIÓN DE**<br>**PLANTILLAS A**|**OBLIGACI**|**ONES RECONOC**<br>**1**|**IDAS A FIN DE TRIMES**<br>**0,11,12,13,14,1**|**TRE VENCIDO (**<br>**5)**|**ARTÍCULOS:**|**ASISTENCIAS A ÓRGANOS DE GOBIERNO**|
+|---|---|---|---|---|---|---|---|
+|**RUPO DE PERSONAL**|**FIN DE TRIMESTRE**<br>**VENCIDO**|**BASICAS COMP**|**LEMENTARIAS**|**INCENTIVOS AL**<br>**RENDIMIENTO**|**PLANES DE**<br>**PENSIONES**|**TOTAL**<br>**RETRIBUCIONES**|**(CAPÍTULO 2)**|
+|Titulares de los Organos de<br>Gobierno|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Personal Directivo|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Personal eventual|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Funcionarios de carrera|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Funcionarios interinos|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Funcionarios enprácticas|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Laboral fijo|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Laboral temporal|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|Otropersonal|0|0,00|0,00|0,00|0,00|0,00|0,00|
+|**Total**|**0**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+
+
+##### **<u>Gastos Comunes sin distribuir por tipos de personal</u>** 
+
+|**RETRIBUCIÓN (ARTÍCULO 16)**|**OBLIGACIONES RECONOCIDAS NETAS A FIN DE TRIMESTRE VENCIDO**|
+|---|---|
+|Acción social|0,00|
+|Seguridad Social|0,00|
+|Resto del artículo 16 = Resto de Cuotas, prestacionesy gastos sociales a cargo del empleador|0,00|
+|**Totalgastos comunes**|**0,00**|
+|**OBSERVACIONES**||
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
+
+1/2
+
+<!-- pàgina 23 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
+
+2/2
+
+<!-- pàgina 24 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** 
+
+_(13623)_ v.1.1- 
+
+10.34.251.106 
+
+### **F1.1.B1 Ajustes contemplados en el Informe de Evaluación para relacionar el saldo resultante de Ingresos y Gastos previsto a final de ejercicio con la capacidad o necesidad de financiación calculada conforme a las normas del Sistema Europeo de Cuentas.** 
+
+
+Importes en euros. 
+
+|**Identificador**|**Concepto: Estimación del Resultado operaciones no financieras del ejercicio**<br>**(Cap 1 a 7 de Ingresos - Cap 1 a 7 de Gastos) a final del ejercicio**|**Importe**<br>**Ajuste**<br>**aplicado al**<br>**saldo**<br>**presupuestario**<br>**inicial**<br>**2017 (+/-)**<br>|**Estimación**<br>**de los**<br>**ajustes**<br>**a aplicar a**<br>**los importes**<br>**de ingresos y**<br>**gastos a**<br>**final del**<br>**ejercicio.**<br>**Observaciones**|
+|---|---|---|---|
+|GR000|Ajuste por recaudacion ingresos Capitulo 1|0,00|0,00|
+|GR000b|Ajuste por recaudacion ingresos Capitulo 2|0,00|0,00|
+|GR000c|Ajuste por recaudacion ingresos Capitulo 3|0,00|0,00|
+|GR001|(+)Ajuste por liquidacion PTE - 2008|0,00|0,00|
+|GR002|(+)Ajuste por liquidacion PTE - 2009|0,00|0,00|
+|GR002b|(+/-) Ajuste por liquidación PTE de ejercicios distintos a 2008 y 2009|0,00|0,00|
+|GR006|Intereses|0,00|0,00|
+|GR006b|Diferencias de cambio|0,00|0,00|
+|GR015|(+/-) Ajuste por grado de ejecución del gasto|0,00|0,00|
+|GR009|Inversiones realizadas por Cuenta de la Corporación Local (2)|0,00|0,00|
+|GR004|Ingresos por Ventas de Acciones (privatizaciones)|0,00|0,00|
+|GR003|Dividendos y Participacion en beneficios|0,00|0,00|
+|GR016|Ingresos obtenidos del presupuesto de la Union Europea|0,00|0,00|
+|GR017|Operaciones de permuta financiera (SWAPS)|0,00|0,00|
+|GR018|Operaciones de reintegro y ejecucion de avales|0,00|0,00|
+|GR012|Aportaciones de Capital|0,00|0,00|
+|GR013|Asunción y cancelacion de deudas|0,00|0,00|
+|GR014|Gastos realizados en el ejercicio pendientes de aplicar a presupuesto|0,00|0,00|
+|GR008|Adquisiciones con pago aplazado|0,00|0,00|
+|GR008a|Arrendamiento financiero|0,00|0,00|
+|GR008b|Contratos de asociacion publico privada (APPs)|0,00|0,00|
+|GR010|Inversiones realizadas por la corporación local por cuenta de otra Administracion Publica<br>(3)|0,00|0,00|
+|GR019|Prestamos|0,00|0,00|
+|GR020|Devoluciones de ingresos pendientes de aplicar a presupuesto|0,00|0,00|
+|GR021|Consolidación de transferencias Con otras Administraciones Públicas|0,00|0,00|
+|GR99|Otros (1)|0,00|0,00|
+|Total|Total de ajustes a Presupuesto de la Entidad|0,00|0,00|
+
+
+Importe del ajuste : cantidad con signo (+) incrementa el saldo presupuestario (incrementa la capacidad de financiacion) (-) disminuye el saldo presupuestario (disminuye la capacidad de financiacion). 
+
+(1) Si se incluye este ajuste, en "Observaciones", se hara una breve explicacion del contenido de este ajuste. 
+
+(2) Ajuste por inversiones realizadas por una entidad no integrada en la Corporacion Local para la entidad local. 
+
+(3) Ajuste por inversiones realizadas por la entidad para una entidad no perteneciente a la Corporacion Local. 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoB1AjustesInformeEvaluacion.aspx 
+
+1/1
+
+<!-- pàgina 25 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+### **F.1.1.B2.1: Detalle de las inversiones financieramente sostenibles (DA 6 LO 2/2012)** 
+
+
+Importes en euros. 
+
+Total Estimación de las inversiones financieramente sostenibles <mark>0,00</mark> 
+
+#### **Detalle de las inversiones financieramente sostenibles (DA6 LO 9/2013)** 
+
+|**Id**<br>**fila**|**Descripción inversión**<br>**financieramente**<br>**sostenible**|**Aplicación**<br>**económica**|**Grupo de**<br>**Programa**<br>**de gasto**|**Obligaciones**<br>**Reconocidas**<br>**Netas**<br>**al final del**<br>**trimestre**<br>**financiadas con**<br>**cargo**<br>**al superávit de**<br>**2015**|**Estimación de**<br>**Obligaciones**<br>**Reconocidas**<br>**Netas**<br>**al final del**<br>**ejercicio**<br>**financiadas con**<br>**cargo**<br>**al superávit de**<br>**2015**|**Obligaciones**<br>**Reconocidas**<br>**Netas**<br>**al final del**<br>**trimestre**<br>**financiadas con**<br>**cargo**<br>**al superávit de**<br>**2016**|**Estimación de**<br>**Obligaciones**<br>**Reconocidas**<br>**Netas**<br>**al final del**<br>**ejercicio**<br>**financiadas con**<br>**cargo**<br>**al superávit de**<br>**2016**|**Observaciones**|
+|---|---|---|---|---|---|---|---|---|
+
+
+(1) Deberán detallarse las inversiones financieramente sostenibles que se ajusten en lo dispuesto en la DA sexta de la LO 2/2012 de Estabilidad Presupuestaria y Sostenibilidad Financiera, detallando una descripción de las mismas, su aplicación económica, el grupo de programa. Las ORN al final del trimestre y una estimación de las ORN a fin del ejercicio. Así mismo se diferenciarán las inversiones financieramente sostenibles que son financiadas con cargo al superávit del 2015 y del 2016. 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoB2InformacionAplicacionReglaGasto.aspx 
+
+1/1
+
+<!-- pàgina 26 -->
+
+24/11/2017 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017 
+
+
+# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2017** 
+
+**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.1- 
+
+10.34.251.106 
+
+### **ANEXO IB10. INTERESES Y RENDIMIENTOS DEVENGADOS (INGRESOS)** 
+
+|Unidades: euros|||
+|---|---|---|
+|**EJERCICIO**|**DERECHOS**<br>**RECONOCIDOS NETOS**|**INTERESES**<br>**DEVENGADOS**|
+|1. Intereses de demora(concepto 393-cuenta 769)|0,00|0,00|
+|2. Intereses de títulosyvalores(artículo 50-cuenta 761)|0,00|0,00|
+|3. Intereses de anticiposy préstamos concedidos(artículo 51-cuentas 762/763)|0,00|0,00|
+|4. Intereses de depósitos(artículo 52-cuenta 769)|997,27|997,27|
+|**TOTAL**|**997,27**|**997,27**|
+
+
+En la columna **Derechos reconocidos netos** se recoge el importe que figure en la columna DERECHOS RECONOCIDOS NETOS incluyendo en cada apartado los conceptos o artículos indicados. 
+
+En la columna de **Intereses devengados** se consignará el saldo de las cuentas de ingresos correspondientes. En el caso de intereses de demora e intereses de depositos el importe a consignar será la parte del saldo de la cuenta 769 que corresponda a cada uno de estos ingresos. 
+
+
+https://serviciostelematicosext.minhap.gob.es/sgcal/trimestrales2017/aspx/AnexoB10InteresesRendimientosDevengados.aspx 
+
+1/1
+
