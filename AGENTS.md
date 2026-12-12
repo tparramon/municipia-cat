@@ -10,9 +10,9 @@ i per agents. En català. Sense autenticació.
 
 Tres regles que no es trenquen mai:
 
-1. **Cap document al repositori.** Ni PDFs, ni text extret, ni dumps. Només codi,
-   metadades oficials dels municipis i mostres petites revisades sense dades
-   personals.
+1. **Cap document binari al repositori.** Ni PDFs, ni DOC, ni imatges, ni dumps.
+   El que sí que es versiona és el **text transcrit** i les metadades de cada
+   document, perquè cada canvi sigui un diff revisable.
 2. **Cap barreja amb altres projectes.** Aquest repositori té el seu propi
    projecte de Supabase. No comparteix taules, claus ni esquemes amb res.
 3. **Els documents originals no són nostres.** No es relicencien. S'enllacen.
@@ -52,24 +52,27 @@ d'aquests actius i d'aquesta paleta.
 
 ## Documents transcrits
 
-`dades/<municipi>/` és la font de veritat dels documents. Es versiona al
-repositori perquè cada canvi de transcripció sigui revisable en un diff. La base
-de dades i la web són índexs derivats que es poden reconstruir sempre.
+`dades/<tipus>/<municipi>/` és la font de veritat dels documents. Es versiona al
+repositori perquè cada canvi de transcripció sigui revisable en un diff. La web
+i el MCP són índexs derivats que es poden reconstruir sempre.
 
 ```
 dades/
   municipis.json              directori dels 947 municipis
   <tipus>/<municipi>/         un tipus de document, un municipi
-    _municipi.yaml            ine, nom, comarca, portal
-    _index.json               generat; si canvia, es revisa
-    documents/                documents generics
-    ooff/ i anuncis/          en el cas de les ordenances fiscals
-    exercicis/                resums anuals, quan el portal en publica
+    _municipi.yaml            ine, nom, comarca, seccio del portal, dataset
+    _index.json               generat; resum i una entrada per document
+    documents/<id>.md         text amb frontmatter i marques de pagina
+    _taula.json               nomes en tipus de mode taula
+    ooff/, anuncis/, exercicis/   en el cas de les ordenances fiscals
 ```
 
-Tipus actuals: `ordenances-fiscals` i `planejament-urbanistic`. Afegir-ne un de
-nou vol dir crear la carpeta, importar-hi documents i registrar el nom a
-`NOMS_TIPUS` de `scripts/indexa-web.mjs`.
+Els tipus surten de `ingest/municipia/cataleg.py` (dataset de l'AOC → tipus) i
+el nom visible de `NOMS_TIPUS` a `scripts/indexa-web.mjs`. Els tipus de mode
+`taula` (pressupost, plantilla, càrrecs) no tenen documents: tenen files.
+
+Compatibilitat enrere: les carpetes antigues `dades/<municipi>/` (ordenances
+fiscals i planejament, transcrites a mà) conviuen amb el model nou.
 
 Regles:
 
@@ -82,6 +85,12 @@ Regles:
    pugui detectar que no ha quedat desfasat.
 5. **Canvis de text = canvi de transcripcio.** Si es corregeix una paraula, va en
    un commit propi que es pugui revisar.
+6. **Cap binari al repositori.** La CI ho comprova abans de desplegar.
+7. **Un dataset pot alimentar dues seccions**, però només amb filtres declarats
+   al catàleg (`TIPUS_PER_SECCIO`): si el filtre no hi és, la taula menteix.
+8. **El motor d'extracció té versió.** `MOTOR` a `ingest/municipia/extraccio.py`
+   s'apuja quan canvia el parser; la sincronització torna a processar el que ja
+   tenia text. Si no canvia el resultat, no es toca (estalvia hores de CI).
 
 ### Estats d'una posicio
 
@@ -91,6 +100,10 @@ Regles:
 | `dins-anunci` | el text complet és dins d'un anunci de modificacio |
 | `modificada` | només consta la modificacio; el text base no apareix enlloc |
 | `no-publicada` | no hi ha cap rastre; consta on s'ha buscat i quan |
+| `extret` | el document s'ha transcrit; el text és al fitxer |
+| `sense-text` | el document oficial no té text llegible (stub, escaneig buit) |
+| `sense-document` | la fitxa oficial no enllaça cap document |
+| `error` | no s'ha pogut baixar o llegir; el motiu queda desat |
 
 Confondre `modificada` amb `no-publicada` és un error de fons: son coses
 diferents i la segona només es pot afirmar després de buscar.
@@ -117,7 +130,10 @@ passa per `lib/text.mjs`, que fa dues coses i només dues:
 
 1. Uneix salts de línia tous, quan la línia següent comença en minúscula i
    l'anterior no tanca frase.
-2. Reconstrueix les taules que l'extracció va deixar amb punts suspensius.
+2. Separa encapçalaments legals (`Article 1`, `TÍTOL`, `CAPÍTOL`, `ANNEX`...) i
+   llistes numerades, perquè el text no quedi en un sol bloc.
+3. Reconstrueix les taules que l'extracció va deixar amb punts suspensius i
+   treu marques d'estil (`<br>`, accents greus de cel·la) de les taules.
 
 No canvia cap paraula. Si una taula surt malament, es corregeix al fitxer font,
 no al reflow.
@@ -128,13 +144,30 @@ Per tornar a derivar els fitxers a partir del recull editorial original:
 npm run importa -- "/ruta/al/recull.md"
 ```
 
+### La web
+
+La web no és un directori de documents: és un mirall del portal de
+transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
+`dades/` i genera:
+
+- `index.json` amb l'arbre famílies > blocs > seccions, l'estat de cada secció
+  (`amb-dades`, `sense-text`, `sense-dades`) i l'enllaç al portal oficial.
+- `docs/<id>.json` amb l'HTML de cada document (reflow inclòs).
+- `taules/<tipus>.json` amb les taules grans, carregades només en obrir la
+  secció.
+
+Els PDFs oficials no es poden incrustar (`X-Frame-Options: SAMEORIGIN`). Els
+serveix `functions/api/pdf.js` des del nostre origen, amb llista blanca d'hosts
+i sense desar res. A Vite hi ha el mateix middleware per a desenvolupament.
+
 ## Estructura
 
 ```
 web/        Vue 3 + Vite, directori public
 mcp/        servidor MCP stdio (@municipia/mcp)
 ingest/     Python, canonada d'ingesta
-dades/      municipis.json generat i versionat
+dades/      municipis.json i documents transcrits, versionats
+functions/  Pages Functions (proxy de PDF)
 supabase/   schema.sql
 docs/       arquitectura i cens de plataformes
 scripts/    generadors
@@ -144,12 +177,17 @@ tests/      tests de node
 ## Comandes
 
 ```bash
-npm install                 # instal·la web i mcp
-npm run dev                 # Vite a http://localhost:5173
-npm run build               # build estatic a web/dist
-npm test                    # tests de dades i del MCP
-npm run dades               # regenera dades/municipis.json
+npm install                  # instal·la web i mcp
+npm run dev                  # Vite a http://localhost:5173
+npm run build                # build estatic a web/dist
+npm test                     # tests de dades, text i MCP
+npm run indexa               # regenera l'arbre de la web des de dades/
+npm run dades                # regenera dades/municipis.json
+
 cd ingest && uv run python -m municipia.cli resum
+cd ingest && uv run python -m municipia.cli cataleg
+cd ingest && uv run python -m municipia.cli estat 08017
+cd ingest && uv run python -m municipia.cli sincronitza 08017 --reintenta
 ```
 
 ## Convencions
@@ -172,7 +210,7 @@ interfície. Vegeu `docs/arquitectura.md`.
 
 - **Feina oberta** → issues del repositori.
 - **Què s'ha fet** → `git log`.
-- **Per què es va decidir** → `docs/` o un ADR curt si és una decisió gran.
+- **Per què es va decidir** → `docs/decisions.md`, una entrada per decisió.
 - **Com funciona** → aquest fitxer i `docs/arquitectura.md`.
 
 ## Propietat

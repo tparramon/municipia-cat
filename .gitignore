@@ -29,3 +29,6 @@ dades/locals/
 # Sistema
 .DS_Store
 *.log
+
+# Memoria cau de la ingesta
+ingest/.cache/

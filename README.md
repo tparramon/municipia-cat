@@ -9,24 +9,38 @@ agent pot consultar per MCP.
 
 ## Estat
 
-Ara mateix aquest repositori és el **directori**: els 947 municipis amb les
-dades oficials (comarca, província, població, superfície, web, correu, partit
-judicial) i un servidor MCP que els exposa.
+Directori dels 947 municipis amb les dades oficials (comarca, província,
+població, web, correu, partit judicial) i, per als municipis ingerits, la
+documentació del seu portal de transparència en text.
 
-La ingesta de documents està a `ingest/` amb l'esquema a `supabase/schema.sql`,
-encara sense executar. Res del que hi ha aquí toca altres projectes.
+**Balenyà (08017) és el primer municipi complet.** La fitxa del municipi
+reprodueix l'arbre del portal de transparència oficial — sis famílies, 135
+seccions — i cada secció diu si en tenim els documents i enllaça la font. Els
+documents transcrits es poden llegir en text, cercar i contrastar amb el PDF
+oficial al costat, pàgina a pàgina.
+
+A hui: 403 documents transcrits i 5.126 pàgines, 30 de les 135 seccions amb
+dades. Les actes de ple hi són totes (178), i també les ordenances fiscals, els
+convenis de col·laboració, els pressupostos i les liquidacions per programa i
+per capítol. Les seccions sense dades no són un forat: enllacen el portal, i les
+de contractació hi enllacen el perfil del contractant, que no es publica com a
+dada oberta.
+
+La resta de municipis tenen fitxa i enllaç al seu portal; la ingesta s'hi anirà
+estenent amb la mateixa canonada, perquè el catàleg és genèric.
 
 ## Estructura
 
 ```
 web/        Aplicació Vue 3 + Vite (directori públic, sense autenticació)
 mcp/        Servidor MCP en stdio (@municipia/mcp)
-ingest/     Canonada d'ingesta en Python (scraping + PDF a markdown)
+ingest/     Canonada d'ingesta en Python (dades obertes de l'AOC + PDF a markdown)
 dades/      Directori de municipis i documents transcrits, versionats
+functions/  Cloudflare Pages Functions (proxy de PDF oficials)
 identitat/  Logotips, icones, imatge social i normes de marca
-supabase/   Esquema de la base de dades
+supabase/   Esquema de la base de dades (pla, encara no és dependència)
 scripts/    Generadors de dades, d'identitat i de l'índex web
-docs/       Arquitectura i notes
+docs/       Arquitectura, decisions i cens de plataformes
 ```
 
 ## Comandes
@@ -35,10 +49,24 @@ docs/       Arquitectura i notes
 npm install                 # instal·la web i mcp
 npm run dev                 # http://localhost:5173
 npm run build               # build estàtic a web/dist
-npm test                    # tests de dades i del MCP
+npm test                    # tests de dades, de text i del MCP
+npm run indexa              # regenera l'arbre de la web des de dades/
 npm run dades               # regenera dades/municipis.json des de la Generalitat
 npm run identitat           # regenera logotips, icones i imatge social
 ```
+
+Ingesta d'un municipi (Python 3.13 amb `uv`):
+
+```bash
+cd ingest
+uv run python -m municipia.cli cataleg        # que sap llegir, i d'on
+uv run python -m municipia.cli estat 08017    # que hi ha, ara mateix
+uv run python -m municipia.cli sincronitza 08017 --reintenta
+```
+
+La GitHub Action `.github/workflows/ingesta.yml` ho fa cada dilluns: sincronitza,
+extreu text (OCR només si cal), regenera la web, passa els tests i desplega a
+Cloudflare Pages si hi ha `CLOUDFLARE_API_TOKEN`.
 
 ## Desplegar la web
 
@@ -70,14 +98,21 @@ Configuració per a un client MCP:
 ```
 
 Eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
-`municipia_font`.
+`municipia_font`, `municipia_portal`, `municipia_documents`, `municipia_document`,
+`municipia_taula` i `municipia_cerca_documents`.
 
 ## Dades i privacitat
 
-El repositori només conté codi i les dades oficials dels municipis. No hi ha
-documents, ni PDFs, ni text extret. Els documents viuen als portals d'origen i
-els enllacem; a la base de dades només hi va el hash, les metadades i el text
-necessari per cercar.
+El repositori conté codi, les dades oficials dels municipis i el **text**
+transcrit dels documents. No hi ha cap PDF ni cap document binari: els originals
+viuen als portals d'origen i s'enllacen. De cada document es desa el hash, les
+metadades i el text, per poder cercar i llegir sense redistribuir res.
+
+El visor no desa res: el proxy `/api/pdf` fa streaming dels PDFs oficials amb una
+llista blanca d'hosts.
+
+Els documents poden contenir noms de persones (actes de ple, càrrecs electes).
+Són documents públics; no s'hi afegeix cap dada que no hi sigui.
 
 ## Llicències
 
