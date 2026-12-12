@@ -105,6 +105,22 @@ Eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
 `municipia_font`, `municipia_portal`, `municipia_documents`, `municipia_document`,
 `municipia_taula` i `municipia_cerca_documents`.
 
+## Text pla per a agents
+
+El mateix corpus que serveix la web es publica com a fitxers de text, sense
+autenticació i sense JavaScript. Surt de `dades/` amb `npm run publica` (el
+desplegament i la ingesta ja el generen sols).
+
+- `https://municipia.cat/llms.txt` — mapa del corpus per a un agent.
+- `https://municipia.cat/text/index.json` — municipis disponibles.
+- `https://municipia.cat/text/<ine>/index.json` — catàleg del municipi: una
+  entrada per document amb títol, data, secció del portal, URL oficial i camí
+  del text.
+- `https://municipia.cat/text/<ine>/<id>.md` — el text, en markdown amb
+  frontmatter de procedència.
+
+Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF.
+
 ## Dades i privacitat
 
 El repositori conté codi, les dades oficials dels municipis i el **text**

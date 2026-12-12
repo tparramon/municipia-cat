@@ -98,6 +98,9 @@ jobs:
       - name: Regenera l'índex de la web
         run: node scripts/indexa-web.mjs
 
+      - name: Publica el corpus en text pla
+        run: node scripts/publica-text.mjs
+
       - name: Tests
         run: npm test
 

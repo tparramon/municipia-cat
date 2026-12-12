@@ -14,3 +14,9 @@
 /api/pdf/*
   Cache-Control: public, max-age=86400
   Content-Disposition: inline
+
+# El corpus en text pla es pot cachejar: només canvia quan canvia la ingesta.
+/text/*
+  Cache-Control: public, max-age=3600
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *

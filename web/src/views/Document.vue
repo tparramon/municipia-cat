@@ -211,6 +211,15 @@ const metode = computed(() => {
                   <a :href="doc.url" target="_blank" rel="noopener">{{ doc.url }}</a>
                 </dd>
               </div>
+              <div v-if="doc.estat === 'extret' || doc.estat === 'duplicat'">
+                <dt>Text pla</dt>
+                <dd>
+                  <a :href="`/text/${ine}/${doc.id}.md`" target="_blank" rel="noopener">
+                    Descarrega el text (markdown)
+                  </a>
+                  — per citar-lo o perquè el llegeixi un agent.
+                </dd>
+              </div>
               <div v-if="doc.pdf && doc.pdf !== doc.url">
                 <dt>{{ nomFormat }}</dt>
                 <dd><a :href="doc.pdf" target="_blank" rel="noopener">{{ doc.pdf }}</a></dd>

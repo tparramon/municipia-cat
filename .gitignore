@@ -22,6 +22,12 @@ __pycache__/
 # Generat: surt de dades/balenya a cada build
 web/src/dades/
 
+# Generat: el corpus en text pla per a agents i cercadors
+web/public/text/
+web/public/llms.txt
+web/public/robots.txt
+web/public/sitemap.xml
+
 # Corpus d'origen: mai al repositori
 dades/locals/
 *.pdf

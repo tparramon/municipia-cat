@@ -165,6 +165,7 @@ i sense desar res. A Vite hi ha el mateix middleware per a desenvolupament.
 
 ```
 web/        Vue 3 + Vite, directori public
+            web/public/text/  corpus en text pla per a agents (generat)
 mcp/        servidor MCP stdio (@municipia/mcp)
 ingest/     Python, canonada d'ingesta
 dades/      municipis.json i documents transcrits, versionats
@@ -183,6 +184,7 @@ npm run dev                  # Vite a http://localhost:5173
 npm run build                # build estatic a web/dist
 npm test                     # tests de dades, text i MCP
 npm run indexa               # regenera l'arbre de la web des de dades/
+npm run publica              # publica el corpus en text pla a web/public/text/
 npm run dades                # regenera dades/municipis.json
 
 cd ingest && uv run python -m municipia.cli resum

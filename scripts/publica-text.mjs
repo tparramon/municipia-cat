@@ -1,0 +1,221 @@
+// Publica el corpus en text pla a `web/public/text/`, perque qualsevol agent
+// (o persona) el pugui baixar sense executar JavaScript ni passar pel MCP.
+//
+// Sortida:
+//   web/public/text/<ine>/index.json   cataleg del municipi (una entrada per document)
+//   web/public/text/<ine>/<id>.md      el text, amb frontmatter de procedencia
+//   web/public/text/index.json         municipis disponibles
+//   web/public/llms.txt                resum per a agents (estil llms.txt)
+//   web/public/sitemap.xml             rutes publiques (web + text)
+//   web/public/robots.txt              obertura per a cercadors i agents
+//
+// Els fitxers generats no es versionen: surten de `dades/` a cada build i es
+// tornen a crear iguals. La font de veritat continua sent `dades/`.
+
+import { createHash } from 'node:crypto'
+import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
+import { dirname, join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+const DADES = resolve(ARREL, 'dades')
+const DESTI = resolve(ARREL, 'web/public/text')
+const PUBLIC = resolve(ARREL, 'web/public')
+const SITE = process.env.SITE_URL ?? 'https://municipia.cat'
+const AVUI = new Date().toISOString().slice(0, 10)
+
+const directori = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))
+const fitxaDe = new Map(directori.municipis.map((m) => [m.ine, m]))
+
+// Un municipi pot tenir molts tipus de document. Els recollim tots sota el
+// seu INE, que es l'identificador estable (el slug pot canviar).
+const municipis = new Map()
+
+for (const tipus of await readdir(DADES)) {
+  const carpeta = resolve(DADES, tipus)
+  if (!existsSync(carpeta)) continue
+  let slugs
+  try {
+    slugs = await readdir(carpeta)
+  } catch {
+    continue
+  }
+  for (const slug of slugs) {
+    const indexPath = resolve(carpeta, slug, '_index.json')
+    if (!existsSync(indexPath)) continue
+    const index = JSON.parse(await readFile(indexPath, 'utf8'))
+    const ine = index.municipi?.ine
+    if (!ine) continue
+    const entrada = municipis.get(ine) ?? {
+      ine,
+      slug,
+      nom: index.municipi?.nom ?? slug,
+      comarca: index.municipi?.comarca ?? null,
+      provincia: index.municipi?.provincia ?? null,
+      web: index.municipi?.web ?? null,
+      portal: `https://seu-e.cat/ca/web/${slug}/govern-obert-i-transparencia`,
+      documents: [],
+      origen: [],
+    }
+    entrada.origen.push({ tipus, slug, revisat: index.revisat ?? null })
+    for (const doc of index.documents ?? []) {
+      if (!doc.fitxer || !doc.id) continue
+      if (doc.estat !== 'extret' && doc.estat !== 'duplicat') continue
+      entrada.documents.push({
+        id: doc.id,
+        tipus,
+        titol: doc.titol ?? null,
+        data: doc.data ?? null,
+        seccio: doc.seccio ?? null,
+        classe: doc.classe ?? null,
+        url: doc.url ?? doc.pdf ?? null,
+        paraules: doc.paraules ?? null,
+        pagines: doc.pagines ?? null,
+        estat: doc.estat,
+        fitxer: resolve(carpeta, slug, doc.fitxer),
+      })
+    }
+    municipis.set(ine, entrada)
+  }
+}
+
+await rm(DESTI, { recursive: true, force: true })
+
+const resumMunicipis = []
+let totalDocuments = 0
+let totalFitxers = 0
+
+for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare(b.ine))) {
+  const carpeta = resolve(DESTI, entrada.ine)
+  await mkdir(carpeta, { recursive: true })
+
+  const vistos = new Map()
+  const documents = []
+
+  for (const doc of entrada.documents) {
+    // Els ids son unics dins d'un tipus, pero no entre tipus. Si es repeteixen,
+    // el segon porta el tipus al davant per no trepitjar el primer.
+    let nom = `${doc.id}.md`
+    if (vistos.has(nom)) nom = `${doc.tipus}--${doc.id}.md`
+    if (vistos.has(nom)) continue
+    vistos.set(nom, true)
+
+    const desti = resolve(carpeta, nom)
+    await cp(doc.fitxer, desti)
+    totalFitxers += 1
+
+    const { fitxer, ...meta } = doc
+    documents.push({ ...meta, fitxer: `/text/${entrada.ine}/${nom}` })
+  }
+
+  documents.sort((a, b) => String(b.data ?? '').localeCompare(String(a.data ?? '')))
+  totalDocuments += documents.length
+
+  const index = {
+    municipi: {
+      ine: entrada.ine,
+      nom: entrada.nom,
+      comarca: entrada.comarca,
+      provincia: entrada.provincia,
+      web: entrada.web,
+    },
+    portal: entrada.portal,
+    generat: AVUI,
+    motor: 'municipia',
+    documents,
+  }
+  await writeFile(resolve(carpeta, 'index.json'), `${JSON.stringify(index)}\n`, 'utf8')
+
+  resumMunicipis.push({
+    ine: entrada.ine,
+    nom: entrada.nom,
+    comarca: entrada.comarca,
+    documents: documents.length,
+    index: `/text/${entrada.ine}/index.json`,
+    portal: entrada.portal,
+  })
+
+  console.log(`${entrada.nom} (${entrada.ine}): ${documents.length} documents en text pla`)
+}
+
+await writeFile(
+  resolve(DESTI, 'index.json'),
+  `${JSON.stringify({ generat: AVUI, municipis: resumMunicipis }, null, 2)}\n`,
+  'utf8'
+)
+
+// llms.txt: el mapa del corpus per a un agent que arriba sense context.
+const linies = [
+  '# MunicipIA',
+  '',
+  '> Text pla, en català, de la documentació dels portals de transparència dels',
+  '> ajuntaments de Catalunya. Cada document és una transcripció automàtica del',
+  '> PDF oficial; l\'enllaç a la font original acompanya sempre el text.',
+  '',
+  '## Com llegir-ho',
+  '',
+  `- Índex de municipis: ${SITE}/text/index.json`,
+  '- Cada municipi té un catàleg propi: `/text/<ine>/index.json`, amb una entrada',
+  '  per document (id, títol, data, secció del portal, URL oficial, paraules,',
+  '  pàgines i el camí del fitxer de text).',
+  '- Cada document és markdown amb frontmatter YAML i es pot llegir directament:',
+  '  `/text/<ine>/<id>.md`.',
+  '- Els documents originals són sempre al portal oficial del municipi; aquí no',
+  '  se n\'allotja cap còpia binària.',
+  '',
+  '## Municipis',
+  '',
+  ...resumMunicipis.map(
+    (m) =>
+      `- [${m.nom}](${SITE}${m.index}): ${m.documents} documents` +
+      (m.comarca ? ` · ${m.comarca}` : '') +
+      ` · portal: ${m.portal}`
+  ),
+  '',
+  '## Més',
+  '',
+  `- Web: ${SITE}/`,
+  `- Ús per a agents (MCP): ${SITE}/mcp`,
+  `- Codi i dades: https://github.com/tparramon/municipia-cat`,
+  '',
+  'El text és una transcripció automàtica i pot contenir errors d\'OCR. La font',
+  'de veritat és el document oficial enllaçat a cada entrada.',
+  '',
+]
+await writeFile(resolve(PUBLIC, 'llms.txt'), linies.join('\n'), 'utf8')
+
+// Sitemap: la web publica i el corpus de text.
+const urls = [`${SITE}/`, `${SITE}/mcp`, `${SITE}/text/index.json`]
+for (const m of resumMunicipis) {
+  urls.push(`${SITE}/municipi/${m.ine}`, `${SITE}${m.index}`)
+}
+const sitemap = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...urls.map((u) => `  <url><loc>${u}</loc><lastmod>${AVUI}</lastmod></url>`),
+  '</urlset>',
+  '',
+].join('\n')
+await writeFile(resolve(PUBLIC, 'sitemap.xml'), sitemap, 'utf8')
+
+const robots = [
+  '# MunicipIA: text public, sense autenticació. Els agents hi són benvinguts.',
+  'User-agent: *',
+  'Allow: /',
+  '',
+  `Sitemap: ${SITE}/sitemap.xml`,
+  '',
+].join('\n')
+await writeFile(resolve(PUBLIC, 'robots.txt'), robots, 'utf8')
+
+// Una empremta del corpus, per saber si el desplegament ha canviat.
+const empremta = createHash('sha256')
+  .update(JSON.stringify(resumMunicipis))
+  .digest('hex')
+  .slice(0, 12)
+
+console.log(
+  `Text pla: ${totalDocuments} documents, ${totalFitxers} fitxers, ` +
+    `${resumMunicipis.length} municipis (${empremta}).`
+)
