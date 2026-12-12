@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "43075",
+  "nom": "Margalef",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.margalef.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-ca86a3",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Margalef.",
+   "data": "2022-10-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3907/2022_11_3907_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3907/2022_11_3907_0.pdf",
+   "fitxer": "documents/CVL-2022-ca86a3.md",
+   "pagines": 11,
+   "paraules": 5078,
+   "sha256": "bcc4f7be9f909bd7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2017-7415a3",
+   "titol": "Conveni marc de col·laboració per a l'assistència tècnica en l'àmbit urbanístic entre el Consell Comarcal del Priorat i l'Ajuntament de Margalef",
+   "data": "2017-07-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0971/2017_11_0971_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0971/2017_11_0971_0.pdf",
+   "fitxer": "documents/CVL-2017-7415a3.md",
+   "pagines": 6,
+   "paraules": 3204,
+   "sha256": "0fe64cdb0b70ec81",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}
