@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25060",
+  "nom": "Cabanabona",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://cabanabona.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 1,
+  "errors": 0,
+  "pagines": 20,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-0a51b0",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament de Cabanabona per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (Rescat) per a la coordinació en matèria de protecció civil.",
+   "data": "2023-03-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0111/2023_5_0111_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0111/2023_5_0111_0.pdf",
+   "fitxer": "documents/CVL-2023-0a51b0.md",
+   "pagines": 9,
+   "paraules": 3396,
+   "sha256": "4a5821c014e4087e",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-dcd479",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de la Noguera i l'Ajuntament de Cabanabona en matèria de serveis socials i altres programes relatius al benestar social per al període 2022-2025.",
+   "data": "2022-12-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2434/2022_11_2434_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2434/2022_11_2434_0.pdf",
+   "fitxer": "documents/CVL-2022-dcd479.md",
+   "pagines": 6,
+   "paraules": 12,
+   "sha256": "447d9270035c9be3",
+   "extraccio": "text-natiu",
+   "estat": "sense-text",
+   "error": "El document no te text llegible ni per OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-b702b6",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Cabanabona i el Club de Bitlles Cabanabona - Mig Segre.",
+   "data": "2020-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2477/2020_11_2477_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2477/2020_11_2477_0.pdf",
+   "fitxer": "documents/CVL-2020-b702b6.md",
+   "pagines": 5,
+   "paraules": 1605,
+   "sha256": "fbd11b0f78bfef3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}
