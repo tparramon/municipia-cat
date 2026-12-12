@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "43141",
+  "nom": "Pontils",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.pontils.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 5,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 4,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-f67295",
+   "titol": "1 plaça de Personal de manteniment",
+   "data": "2024-11-12",
+   "url": "https://cido.diba.cat/oposicions/13304740",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13304740 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=927488&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-160068",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-11-11",
+   "url": "https://cido.diba.cat/oposicions/13304744",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13304744 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=927488&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2021-f5be5b",
+   "titol": "1 plaça de Peó de manteniment",
+   "data": "2021-12-21",
+   "url": "https://cido.diba.cat/oposicions/12656518",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/12656518 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916436&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2021-83996f",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2021-12-21",
+   "url": "https://cido.diba.cat/oposicions/12656522",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/12656522 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916436&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2017-8dd314",
+   "titol": "Borsa de treball de places de Peó de manteniment",
+   "data": "2017-05-23",
+   "url": "https://cido.diba.cat/oposicions/6961254",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

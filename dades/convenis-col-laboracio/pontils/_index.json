@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "43141",
+  "nom": "Pontils",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.pontils.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-00f312",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pontils i la Comissió Central de Subministraments, en què s'estableixen les condicions de participació en el sistema central d'adquisicions de béns i serveis de la Generalitat de Catalunya.",
+   "data": "2024-10-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1052/2024_5_1052_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1052/2024_5_1052_0.pdf",
+   "fitxer": "documents/CVL-2024-00f312.md",
+   "pagines": 4,
+   "paraules": 1390,
+   "sha256": "40821b78b32b3ad3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-ed7852",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Pontils.",
+   "data": "2022-02-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3929/2022_11_3929_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3929/2022_11_3929_0.pdf",
+   "fitxer": "documents/CVL-2022-ed7852.md",
+   "pagines": 11,
+   "paraules": 5038,
+   "sha256": "71a98e2d6fff79e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}

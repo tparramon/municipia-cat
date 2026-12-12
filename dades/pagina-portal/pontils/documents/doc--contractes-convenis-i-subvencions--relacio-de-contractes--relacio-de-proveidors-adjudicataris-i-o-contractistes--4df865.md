@@ -1,0 +1,57 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--4df865"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "43141"
+titol: "Relacio_proveidors_2016"
+url: "https://seu-e.cat/documents/1277457/5137899/Relacio_proveidors_2016.pdf/890d6fee-6d06-401c-8e4c-64c89334309f"
+pdf: "https://seu-e.cat/documents/1277457/5137899/Relacio_proveidors_2016.pdf/890d6fee-6d06-401c-8e4c-64c89334309f"
+pagines: 1
+paraules: 149
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Pontils** 
+
+|**PROVEÏDOR**|
+|---|
+|ENDESA ENERGIA XXI SLU|
+|BARA FERRETERS SL|
+|TELEFONICA MOVILES ESPAÑA SA|
+|CONSELL COMARCAL DE LA CONCA DE BARBERÀ|
+|JAVIER AVILÉS FLORES|
+|LABORATORI D'ANÀLISIS CLÍNIQUES SL|
+|DIPUTACIÓ DE TARRAGONA|
+|MANINTEC SERVEIS SL|
+|ASSESSORIA CASANOVAS SL|
+|PROMOTORA MEDITERRANEA DE INFORMACION|
+|PILI BOLADERAS TORRES|
+|AGÈNCIA CATALANA DE L'AIGUA|
+|MATERIALS DE CONSTRUCCIÓ MULLERAT SA|
+|MARIANO AVILÉS NAVAS|
+|PUBLICITAT TAFANER SL|
+|COMERCIAL DE FERRETERIA OL-PAT SL|
+|BARFE 2066 SL|
+|AGROPECUARIA COPERAL SCCL|
+|SOCIETAT GENERAL D'AUTORS I EDITORS|
+|ASSESSORIA D'ASSEGURAQNCES I SERVEIS FR SL|
+|SEGUROS CATALANA OCCIDENTE SA|
+|MGS|
+|EL VALLENC SL|
+|TRANSPORTS I EXCAVACIONS MIRO SL|
+|TELEFONICA DE ESPAÑA SA|
+|SOCIEDAD ESTATAL DE CORREOS Y TELEGRAFOS SA|
+|JURISWEB INTERACTIVA SL|
+|EXCAVACIONS GASSÓ SL|
+|CONSORCI ADMINISTRACIÓ OBERTA DE CATALUNYA|
+|J.M. SANTACANA S.L.|
+|GENERALITAT DE CATALUNYA|
+|BEAUTY BY DIA SAU|
+|GASOILS SANT GUIM SL|
+|GERARD TALENS I BARBERO|
+|FREIXMEL SL|
+|SUBMINISTRAMENTS ROMEU SL|
+
