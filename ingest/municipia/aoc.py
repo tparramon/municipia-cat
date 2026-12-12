@@ -11,11 +11,14 @@ disc per no repetir la mateixa consulta dins d'una mateixa execucio.
 from __future__ import annotations
 
 import json
+import re
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+from .xarxa import context_ssl
 
 BASE = "https://dadesobertes.seu-e.cat/api/3/action/"
 UA = "MunicipIA/0.1 (+https://github.com/tparramon/municipia-cat)"
@@ -33,7 +36,7 @@ def _get(action: str, reintents: int = 3, **params) -> dict:
     for intent in range(reintents):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=90) as resposta:
+            with urllib.request.urlopen(req, timeout=90, context=context_ssl()) as resposta:
                 dades = json.load(resposta)
             if not dades.get("success", True):
                 raise AocError(f"{action}: {dades.get('error')}")
@@ -54,45 +57,87 @@ def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
 
 
+# Els codis d'ens resolts es guarden al repositori perque la CI no depengui
+# d'un portal que pot canviar o bloquejar la IP del runner. Es un fitxer de
+# dades mes, revisable en un diff.
+CODIS_ENS = Path(__file__).resolve().parents[2] / "dades" / "codis-ens.json"
+
+# El portal no sempre serveix el dataLayer igual: pot venir com a objecte JS,
+# com a input ocult o dins d'un JSON. Aquests patrons cobreixen els casos vistos.
+PATRONS_CODI = (
+    re.compile(r"CODI_?ENS'?\s*:\s*'?(\d{6,})", re.I),
+    re.compile(r'name="[^"]*codi_?ens[^"]*"[^>]*value="(\d{6,})"', re.I),
+    re.compile(r'value="(\d{6,})"[^>]*name="[^"]*codi_?ens', re.I),
+)
+
+
+def _codis_desats() -> dict[str, str]:
+    try:
+        return json.loads(CODIS_ENS.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def _desa_codi(ine: str, codi: str) -> None:
+    codis = _codis_desats()
+    if codis.get(ine) == codi:
+        return
+    codis[ine] = codi
+    CODIS_ENS.parent.mkdir(parents=True, exist_ok=True)
+    CODIS_ENS.write_text(json.dumps(dict(sorted(codis.items())), indent=2) + "\n", encoding="utf-8")
+
+
 def codi_ens(ine: str, nom: str | None = None) -> str:
     """Codi d'ens de l'AOC (9-10 xifres) a partir de l'INE.
 
-    No es pot calcular: es un identificador propi de l'AOC. El llegim del
-    `dataLayer` del portal de transparencia del municipi i el cachegem. El slug
-    del portal es la forma normalitzada del nom, que es la convencio de la
-    plataforma.
+    No es pot calcular: es un identificador propi de l'AOC. Es mira primer el
+    fitxer versionat `dades/codis-ens.json`; si no hi es, es llegeix del portal
+    del municipi (el `dataLayer` o el camp ocult del cercador) i es desa per a
+    les properes execucions.
     """
+
+    desat = _codis_desats().get(ine)
+    if desat:
+        return desat
 
     CACHE.mkdir(parents=True, exist_ok=True)
     fitxer = CACHE / f"codi-{ine}.json"
     if fitxer.exists():
-        return json.loads(fitxer.read_text(encoding="utf-8"))["codi"]
+        codi = json.loads(fitxer.read_text(encoding="utf-8"))["codi"]
+        _desa_codi(ine, codi)
+        return codi
 
     if not nom:
         raise AocError(f"Cal el nom del municipi per resoldre el codi d'ens de {ine}")
-
-    import re
 
     candidats = [
         f"https://seu-e.cat/ca/web/{_slug(nom)}/govern-obert-i-transparencia",
         f"https://seu-e.cat/ca/web/{_slug(nom)}",
     ]
+    problemes: list[str] = []
     for url in candidats:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=45) as resposta:
+            with urllib.request.urlopen(req, timeout=45, context=context_ssl()) as resposta:
                 html = resposta.read().decode("utf-8", errors="replace")
-        except (urllib.error.URLError, TimeoutError):
+        except Exception as error:  # xarxa, TLS, HTTP
+            problemes.append(f"{url}: {str(error)[:80]}")
             continue
-        trobat = re.search(r"CODIENS'?\s*:\s*'?(\d{6,})", html)
-        if trobat:
-            codi = trobat.group(1)
-            fitxer.write_text(json.dumps({"ine": ine, "nom": nom, "codi": codi}), encoding="utf-8")
-            return codi
+        for patro in PATRONS_CODI:
+            trobat = patro.search(html)
+            if trobat:
+                codi = trobat.group(1)
+                fitxer.write_text(
+                    json.dumps({"ine": ine, "nom": nom, "codi": codi}), encoding="utf-8"
+                )
+                _desa_codi(ine, codi)
+                return codi
+        problemes.append(f"{url}: sense CODIENS a l'HTML")
 
     raise AocError(
         f"No s'ha pogut resoldre el codi d'ens de {nom} ({ine}). "
-        "Indica'l a ma o revisa que el municipi tingui portal seu-e."
+        f"Prova: {problemes[0] if problemes else 'cap candidat'}. "
+        "Indica'l a ma a dades/codis-ens.json."
     )
 
 

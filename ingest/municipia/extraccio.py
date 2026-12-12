@@ -15,6 +15,8 @@ versiona és només el text i les metadades.
 
 from __future__ import annotations
 
+from .xarxa import context_ssl
+
 import hashlib
 import io
 import re
@@ -69,22 +71,6 @@ def _sha(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
-def _context_ssl():
-    """Magatzem de CA propi si hi és.
-
-    El magatzem del sistema no sempre te les arrels noves (Sectigo R46, que
-    signa documents.dadesobertes.gencat.cat): sense certifi, la baixadafalla
-    amb CERTIFICATE_VERIFY_FAILED encara que el certificat sigui valid.
-    """
-
-    try:
-        import certifi
-
-        return ssl.create_default_context(cafile=certifi.where())
-    except Exception:
-        return None
-
-
 def baixa(url: str) -> bytes:
     """Descarrega amb cache a disc, per URL."""
 
@@ -94,7 +80,7 @@ def baixa(url: str) -> bytes:
         return fitxer.read_bytes()
 
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=90, context=_context_ssl()) as resposta:
+    with urllib.request.urlopen(req, timeout=90, context=context_ssl()) as resposta:
         dades = resposta.read(MAX_BYTES + 1)
     if len(dades) > MAX_BYTES:
         raise ValueError(f"El document supera {MAX_BYTES // 1024 // 1024} MB: {url}")
@@ -567,6 +553,26 @@ def extreu(
     )
 
 
+REDIRECCIO_META = re.compile(
+    rb"""content\s*=\s*["']?\s*\d+\s*;\s*url\s*=\s*["']?([^"'\s>]+)""", re.I
+)
+
+
+def _segueix_redireccio(dades: bytes, url: str) -> tuple[bytes, str] | None:
+    """Alguns enllaços del BOP tornen una pàgina amb meta refresh.
+
+    `dibaaps.diba.cat` respon un HTML de 300 bytes que només fa
+    `meta http-equiv="refresh"` cap al PDF real. urllib no el segueix, així que
+    el document quedava com a "sense text" quan el PDF sí que hi era.
+    """
+
+    encert = REDIRECCIO_META.search(dades[:2048])
+    if not encert:
+        return None
+    desti = urllib.parse.urljoin(url, encert.group(1).decode("utf-8", "replace"))
+    return baixa(desti), desti
+
+
 def _format_de(dades: bytes, url: str) -> str:
     if dades.startswith(b"%PDF"):
         return "pdf"
@@ -651,6 +657,9 @@ def extreu_url(url: str, doc_id: str, municipi: str | None = None) -> tuple[Extr
         oficial = _https(candidat)
         try:
             dades = baixa(oficial)
+            redirigit = _segueix_redireccio(dades, oficial)
+            if redirigit:
+                dades, oficial = redirigit
             extraccio = extreu_fitxer(dades, oficial, municipi=municipi)
         except Exception as error:  # xarxa, TLS, format
             problemes.append(f"{oficial}: {str(error)[:120]}")
