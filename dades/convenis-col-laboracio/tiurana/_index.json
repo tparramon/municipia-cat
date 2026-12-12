@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25222",
+  "nom": "Tiurana",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.tiurana.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 25,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-690d46",
+   "titol": "Conveni entre el Consorci Segre Rialb i l'Ajuntament de Tiurana per a l'execució de l'actuació local finançada pels Fons Europeus Next Generation NGEU, dins del Pla de Sostenibilitat Turística en Destinacions. Convocatòria extraordinària de 2021, dins del marc del component 14 inversió 1 del 'Plan de Recuperación, Transformación y Resiliencia'.",
+   "data": "2023-09-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3356/2023_11_3356_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3356/2023_11_3356_0.pdf",
+   "fitxer": "documents/CVL-2023-690d46.md",
+   "pagines": 10,
+   "paraules": 1050,
+   "sha256": "815c1a358e53bbb4",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "2 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-d21c5b",
+   "titol": "Conveni entre el Consorci Segre Rialb i l'Ajuntament de Tiurana per a l'execució de l'actuació local finançada pels Fons Europeus Next Generation NGEU, dins del Pla de Sostenibilitat Turística en Destinacions. Convocatòria extraordinària de 2021, dins del marc del component 14 inversió 1 del 'Pla de Recuperació, Transformació i Resiliència'.",
+   "data": "2022-11-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4114/2022_11_4114_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4114/2022_11_4114_0.pdf",
+   "fitxer": "documents/CVL-2022-d21c5b.md",
+   "pagines": 10,
+   "paraules": 4280,
+   "sha256": "b22e55f384345cca",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2017-dba50e",
+   "titol": "Conveni de col·laboració entre el Servei Català de Trànsit i l'Ajuntament de Tiurana sobre l'assumpció de les facultats de denúncia i sanció per infraccions a normes de circulació en vies urbanes.",
+   "data": "2017-05-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0017/2017_5_0017_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0017/2017_5_0017_0.pdf",
+   "fitxer": "documents/CVL-2017-dba50e.md",
+   "pagines": 5,
+   "paraules": 1764,
+   "sha256": "d47c20f71bf4532c",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}

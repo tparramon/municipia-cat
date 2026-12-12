@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25222",
+  "nom": "Tiurana",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.tiurana.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-ec5ae6",
+   "titol": "2 places de Monitor per al servei de vigilància i salvament de la piscina municipal. Temporada d'estiu 2025",
+   "data": "2025-06-25",
+   "url": "https://cido.diba.cat/oposicions/19447051",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/91/20259104011.pdf",
+   "fitxer": "documents/RP-2025-ec5ae6.md",
+   "pagines": 7,
+   "paraules": 3042,
+   "sha256": "500e769a2e99cb45",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-bf5f38",
+   "titol": "2 places de Monitor per al servei de vigilància i salvament de la piscina municipal",
+   "data": "2024-07-03",
+   "url": "https://cido.diba.cat/oposicions/17323060",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/82/20248203524.pdf",
+   "fitxer": "documents/RP-2024-bf5f38.md",
+   "pagines": 7,
+   "paraules": 2871,
+   "sha256": "bb8c30818161289d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-b28901",
+   "titol": "1 plaça de Tècnic d'administració general",
+   "data": "2024-05-27",
+   "url": "https://cido.diba.cat/oposicions/13588262",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/102/202410204289.pdf",
+   "fitxer": "documents/RP-2024-b28901.md",
+   "pagines": 1,
+   "paraules": 154,
+   "sha256": "0c0753345369eac2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
