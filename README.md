@@ -109,14 +109,15 @@ Eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
 
 El mateix corpus que serveix la web es publica com a fitxers de text, sense
 autenticació i sense JavaScript. Surt de `dades/` amb `npm run publica` (el
-desplegament i la ingesta ja el generen sols).
+desplegament i la ingesta ja el generen sols). Les URLs surten del domini de
+producció; si un dia hi ha domini propi, es canvia amb `SITE_URL=https://...`.
 
-- `https://municipia.cat/llms.txt` — mapa del corpus per a un agent.
-- `https://municipia.cat/text/index.json` — municipis disponibles.
-- `https://municipia.cat/text/<ine>/index.json` — catàleg del municipi: una
+- `https://municipia-14b.pages.dev/llms.txt` — mapa del corpus per a un agent.
+- `https://municipia-14b.pages.dev/text/index.json` — municipis disponibles.
+- `https://municipia-14b.pages.dev/text/<ine>/index.json` — catàleg del municipi: una
   entrada per document amb títol, data, secció del portal, URL oficial i camí
   del text.
-- `https://municipia.cat/text/<ine>/<id>.md` — el text, en markdown amb
+- `https://municipia-14b.pages.dev/text/<ine>/<id>.md` — el text, en markdown amb
   frontmatter de procedència.
 
 Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF.

@@ -22,7 +22,9 @@ const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const DESTI = resolve(ARREL, 'web/public/text')
 const PUBLIC = resolve(ARREL, 'web/public')
-const SITE = process.env.SITE_URL ?? 'https://municipia.cat'
+// El domini definitiu encara no esta connectat: si no es diu el contrari, les
+// URLs publiques son les del projecte de Pages, que es on hi ha el contingut.
+const SITE = process.env.SITE_URL ?? 'https://municipia-14b.pages.dev'
 const AVUI = new Date().toISOString().slice(0, 10)
 
 const directori = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))
@@ -216,6 +218,8 @@ await writeFile(resolve(PUBLIC, 'llms.txt'), linies.join('\n'), 'utf8')
 const urls = [`${SITE}/`, `${SITE}/mcp`, `${SITE}/text/index.json`]
 for (const m of resumMunicipis) {
   urls.push(`${SITE}/municipi/${m.ine}`, `${SITE}${m.index}`)
+  const cataleg = JSON.parse(await readFile(resolve(DESTI, m.ine, 'index.json'), 'utf8'))
+  for (const doc of cataleg.documents) urls.push(`${SITE}${doc.fitxer}`)
 }
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
