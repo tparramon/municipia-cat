@@ -71,7 +71,7 @@ function indexMunicipi(ine) {
 // Cataleg de seccions del portal de transparencia (el mateix que fa servir la
 // web) i la seccio que declara cada tipus a `_municipi.yaml`.
 const CATALEG = JSON.parse(
-  readFileSync(new URL('../ingest/cataleg/transparencia.json', import.meta.url), 'utf8')
+  readFileSync(new URL('../cataleg/transparencia.json', import.meta.url), 'utf8')
 )
 
 function yamlPla(text) {

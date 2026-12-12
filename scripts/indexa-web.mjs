@@ -18,7 +18,7 @@ import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
-const CATALEG = resolve(ARREL, 'ingest/cataleg/transparencia.json')
+const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
 const DESTI = resolve(ARREL, 'web/src/dades')
 
 const NOMS_TIPUS = {
