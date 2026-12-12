@@ -1,0 +1,512 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fc9914"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08017"
+titol: "JGL 17 23102023 anonim"
+url: "https://seu-e.cat/documents/1953261/15885866/JGL+17+23102023+anonim.pdf/ed424568-5616-434f-b009-f55641ff4fdd"
+data: "2023-10-23"
+pdf: "https://seu-e.cat/documents/1953261/15885866/JGL+17+23102023+anonim.pdf/ed424568-5616-434f-b009-f55641ff4fdd"
+pagines: 24
+paraules: 8019
+extraccio: "text-natiu"
+motor: "2"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA SESSIÓ DE LA JUNTA DE GOVERN LOCAL DEL DIA 23 D´OCTUBRE DE 2023** 
+
+**Identificació de la sessió** Núm. JGL2023000017 Caràcter: Sessió Ordinària Data: 23 d´octubre de 2023 Hora d’inici:  18:30 h Hora de fi: 19:15 h Lloc: Sala de Juntes 
+
+**Hi assisteixen:** 
+
+**Carles Valls Arno, Alcalde Oriol Usart Sanchez, Regidor/A Montserrat Garcia Oliva, Regidor/A M  Mercedes Mauri Puig, Regidor/A Pau Guzman Martin, Regidor/A Mireia Garrido Arimany, Regidor/A Helena Fontarnau Moreso, Regidor/A Miriam Menendez Galceran, Secretària** 
+
+**Amb veu i sense vot:** 
+
+**Han Excusat la seva presència** 
+
+**No han Excusat la seva presència** 
+
+# **ORDRE DEL DIA** 
+
+- 1.- APROVACIÓ ACTA ANTERIOR (09/10/2023) 
+
+- 2.- INFORMES REGIDORIES 
+
+- 3.- APROVACIÓ DE LA COMUNICACIÓ DE PRIMERA OCUPACIÓ D'UN HABITATGE 
+
+- 4.- RENOVACIO TARGETA APARCAMENT 
+
+- 5.- PRECS I PREGUNTES 
+
+- 6.- FORA DE L'ORDRE DEL DIA 
+
+- 6.1.- DESPESES LLAR DEL JUBILAT 3T 2023 
+
+- 6.2.- APROVACIÓ FACTURES SETEMBRE I OCTUBRE
+
+<!-- pàgina 2 -->
+
+# **Desenvolupament de la sessió.** 
+
+Una vegada comprovada per la secretària l’existència del “quòrum” que cal, perquè pugui ser iniciada es passa a tractar dels assumptes inclosos en l’ordre del dia. 
+
+# **1.0.- APROVACIÓ ACTA ANTERIOR (09/10/2023)** 
+
+Oberta la sessió i llegida per la secretària municipal l’acta de la sessió anterior (09/10/2023), els membres de la Junta aproven el text per assentiment unànime. 
+
+En conseqüència la presidenta autoritza la seva transcripció al llibre corresponent. 
+
+# **2.0.- INFORMES REGIDORIES** 
+
+# **3.0.- APROVACIÓ DE LA COMUNICACIÓ DE PRIMERA OCUPACIÓ D'UN** 
+
+# **HABITATGE** 
+
+# **<u>APROVACIÓ DE LA COMUNICACIÓ DE PRIMERA OCUPACIÓ D'UN HABITATGE</u>** 
+
+Vista la sol·licitud presentada pel senyor D.J.J. amb NIF ***4762**, comunicant la primera ocupació de l’habitatge del carrer ... de Balenyà, amb referència cadastral núm. 6598008DG3269N0001YQ (exp. núm. 2436-000031-2019). 
+
+Vist l'informe emès pels serveis tècnics municipals, que diu el següent: 
+
+“... 
+
+Verificada la documentació aportada, 
+
+# INFORMO 
+
+Practicada visita d’inspecció a dia 12 de juny de 2023, conforme a la sol·licitud de l’interessat/da, en relació a l’obra, resulta: 
+
+1.- A data 25/09/2023 s’han aportat plànols modificats de planta i façana, tal com es requeria l’informe tècnic de 12 de juny de 2023, els quals no presenten canvis substancials. 
+
+2.- S’ha aportat fulla d’actualització del cadastre, tal com s’especificava als condicionats de l’arquitecte de la llicència d’obra. 
+
+3.- Arran de les obres de reurbanització del carrer ..., s’ha reparat la vorera, la qual es trobava en mal estat, en gran part degut a l’obra de referència, i s’ha eliminat el gual de vehicles existent. 
+
+4.- Que l’edifici **SI** compleix les normes urbanístiques del municipi. 
+
+5.- Característiques de l’edificació: 
+
+- Nombre de plantes: Planta baixa + 1 planta pis 
+
+- - Superfície de la parcel·la ocupada: 121,44 m2
+
+<!-- pàgina 3 -->
+
+- Superfície construïda segons projecte: 238,70 m2 + 9,64 m2 de porxo 
+
+- - Superfície útil segons projecte: 192,25m2 + 19,29m2 porxo + 15,15m2 terrassa 
+
+- Referència cadastral: 6598008DG3269N0001YQ 
+
+En conseqüència s’informa FAVORABLEMENT la primera ocupació.” 
+
+Atès el que disposa l’article 187 bis b) del text refós de la Llei d’urbanisme, decret legislatiu 1/2010 i l’article 27 de la Llei 18/2007, de 28 de desembre, del dret a l'Habitatge. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern local, en virtut de les delegacions efectuades per l’Alcaldia i el Ple d’aquest Ajuntament, s’acorda per unanimitat: 
+
+Primer.- Donar-se per assabentat de la comunicació de primera ocupació, presentada pel senyor D.J.J., de l’habitatge del carrer ... de Balenyà, del qual va obtenir la llicència d’obres núm. 2436-000031-2019 per acord de la JGL de data 30 d’abril de 2019. 
+
+Segon.- Aprovar la liquidació de la taxa per import de 416’94 euros, per a l’atorgament d’aquesta llicència, d’acord amb l’ordenança fiscal núm. 8 aprovada per l’Ajuntament. 
+
+Tercer.- Comunicar aquest acord a l’interessat. 
+
+Tot això sens perjudici de la necessitat d’haver d’obtenir la cèdula d’habitabilitat, d’acord amb la Llei 18/2007, de 28 de desembre, del dret a l'Habitatge. 
+
+# **4.0.- RENOVACIO TARGETA APARCAMENT** 
+
+# **<u>RENOVACIÓ TARGETA D’APARCAMENT INDIVIDUAL PER A PERSONES AMB DISCAPACITAT</u>** 
+
+Vista la documentació presentada per T.M.P., amb DNI núm. ***6196**, relativa a la renovació de la targeta d’aparcament individual per a persones amb discapacitat, segons el decret 97/2002, de 5 de març, del Departament de Benestar Social de la Generalitat de Catalunya. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’Alcaldia i el Ple d’aquest Ajuntament, la Junta de Govern Local acorda per unanimitat: 
+
+**Primer** .- Renovar la targeta d’aparcament individual per a persones amb discapacitat a: 
+
+- T.M.P., targeta núm. ... de Titular no conductora. 
+
+**Segon** .- Advertir a la persona titular que aquesta targeta és personal i intransferible.
+
+<!-- pàgina 4 -->
+
+**Tercer** .- Comunicar aquest acord a **la persona interessada** , fent-li saber que pot passar per les oficines municipals a **signar i recollir la targeta** . També haureu de retornar l’antiga targeta. 
+
+# **5.0.- PRECS I PREGUNTES** 
+
+# **6.0.- FORA DE L'ORDRE DEL DIA** 
+
+# **6.1.- DESPESES LLAR DEL JUBILAT 3T 2023** 
+
+# **<u>DESPESA LLAR DEL JUBILAT 3T 2023</u>** 
+
+Un cop efectuada la declaració d’urgència a què es refereix l’article 83 del Reglament d’Organització, funcionament i règim jurídic dels ens locals, amb el quòrum d’unanimitat del nombre legal de membres d’aquest òrgan, la Junta de Govern local passa a examinar l’assumpte indicat. 
+
+Atesa la necessitat de procedir a l’autorització i disposició de diverses despeses corresponents a l’exercici econòmic 2023, necessàries per al bon funcionament dels diferents serveis municipals. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldia, la junta de govern local acorda per unanimitat l’autorització i la disposició de les següents despeses: 
+
+Autoritzar i disposar la despesa corresponent a la neteja del local de la Llar del jubilat, despeses de diaris i revistes, realitzats durant el tercer trimestre de 2023, per import total de 1.932,00 euros a la LLAR DEL JUBILAT, reservant el crèdit pressupostari corresponent a la partida 231 21210 del pressupost de despeses de l’Ajuntament de Balenyà per a l’exercici de 2023. 
+
+# **6.2.- APROVACIÓ FACTURES SETEMBRE I OCTUBRE** 
+
+# **<u>APROVACIO FACTURES OCTUBRE 13/2023</u>** 
+
+Un cop efectuada la declaració d’urgència a què es refereix l’article 83 del Reglament d’Organització, funcionament i règim jurídic dels ens locals, amb el quòrum d’unanimitat del nombre legal de membres d’aquest òrgan, la Junta de Govern local passa a examinar l’assumpte indicat. 
+
+Atesa la necessitat de procedir a l’autorització i disposició de diverses despeses corresponents a l’exercici econòmic 2023, necessàries per al bon funcionament dels diferents serveis municipals. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldia, s’acorda per unanimitat l’aprovació de
+
+<!-- pàgina 5 -->
+
+l’autorització i la disposició de despeses,  i l’ordenació del pagament de les següents despeses, relacionades a continuació i que sumen un total de  318.128,14 euros 
+
+|**N.**<br>**d'entrada**|**N. de**<br>**document**|**Import**<br>**total**|<br>**Nom**|**Text Explicatiu**|
+|---|---|---|---|---|
+|F/2023/1654|08975MH<br>3288882|69|COMERCIA GLOBAL<br>PAYMENTS|FAC 08975MH 3288882 -<br>SERVEIS D'ADQUIRENCIA<br>08/2023|
+|F/2023/1655|A/234207|96,8|TRANSPORTS CODINA<br>SA|FAC A/234207 - Entrega a Carites<br>Parroquial|
+|F/2023/1656|D103412|482,44|ELECTRONICA DE SO I<br>TELECOMUNICACIO<br>TECNO SO SL|FAC D103412 - Serveis<br>Contractats|
+|F/2023/1657|42|602,22|EL ROC GROS SL|FAC 42 - Treballs treure jardinera,<br>rebaixar pedra per fer petit<br>pavíment entrada escola + altres<br>treballs mant. escola|
+|F/2023/1658|62|806,47|XANDRIS BROTHERS SL|FAC 62 - Obra la Extranya pareja ,<br>material muntatge i desmuntatge ,4<br>pc complets , allarguis varis ,<br>micros cablej.,...|
+|F/2023/1660|A803259|3993|MUSICS DE<br>CATALUNYA SCCL|FAC A803259 - IMPORT DE<br>L'ACTUACIÓ REALITZADA<br>PER " LA MONTECARLO" EL<br>DIA 25 D'AGOST DE 2023.|
+|F/2023/1661|38|1200|ASSOCIACIO AMICS DE<br>LES HAVANERES -<br>GRUP D'HAVANERES<br>MAR ENDINS|FAC 38 - ACTUACIO<br>D'HAVANERES GRUP MAR<br>ENDINS|
+|F/2023/1662|2023MM36<br>7876|8,53|ESTABANELL IMPULSA<br>SA|FAC. 367876 LLUM CENRTRE-<br>22 REF. Z0566|
+|F/2023/1663|9|106,39|FARMACIA G.M.R.|FAC 9 - APOSAN GUANTES<br>NITRILO TALLA M 50UD /<br>CURESAN BOLSA FRIO<br>INSTANTANEO 15X22 /<br>APOSAN SUERO FISIOLOGICO<br>NASA|
+|F/2023/1664|086161706<br>222 1241<br>P0Z302N01<br>06512|153,46|ENDESA ENERGIA SAU|FAC P0Z302N0106512 - GAS C/<br>SOL LOCAL|
+|F/2023/1665|086161706<br>222 1216<br>P0Z302N01<br>06502|4061,67|ENDESA ENERGIA SAU|FAC P0Z302N0106502 - GAS C/<br>SOL LOCAL|
+
+<!-- pàgina 6 -->
+
+|F/2023/1666|086161706<br>222 1161<br>P0Z302N01<br>06492|249,09|ENDESA ENERGIA SAU|FAC P0Z302N0106492 - GAS C/<br>SOL LOCAL|
+|---|---|---|---|---|
+|F/2023/1667|086161706<br>222 1195<br>P0Z302N01<br>06498|10849,67|ENDESA ENERGIA SAU|FAC P0Z302N0106498 - GAS C/<br>SOL LOCAL|
+|F/2023/1668|086161706<br>222 1176<br>P0Z302N01<br>06494|7388,64|ENDESA ENERGIA SAU|FAC P0Z302N0106494 - GAS C/<br>SOL LOCAL|
+|F/2023/1669|086161706<br>222 1201<br>P0Z302N01<br>06500|7278,06|ENDESA ENERGIA SAU|FAC P0Z302N0106500 - GAS C/<br>SOL LOCAL|
+|F/2023/1670|086161706<br>222 1180<br>P0Z302N01<br>06496|8175,69|ENDESA ENERGIA SAU|FAC P0Z302N0106496 - GAS C/<br>SOL LOCAL|
+|F/2023/1671|086161706<br>222 1235<br>P0Z302N01<br>06508|184,18|ENDESA ENERGIA SAU|FAC P0Z302N0106508 - GAS C/<br>SOL LOCAL|
+|F/2023/1672|086161706<br>222 1254<br>P0Z302N01<br>06513|74,6|ENDESA ENERGIA SAU|FAC P0Z302N0106513 - GAS C/<br>SOL LOCAL|
+|F/2023/1673|086161706<br>222 1220<br>P0Z302N01<br>06505|1491,53|ENDESA ENERGIA SAU|FAC P0Z302N0106505 - GAS C/<br>SOL LOCAL|
+|F/2023/1674|00<br>2023/00/00<br>1627|1487,26|EIX PISCINES SL|FAC 2023/00/001627 - Tancament<br>servei de manteniment i productes<br>quimics piscina municipal|
+|F/2023/1675|00<br>2023/00/00<br>1628|184,62|EIX PISCINES SL|FAC 2023/00/001628 - Tricomplet<br>pastilles (25kg) ( S'entrega amb el<br>producte la FDS corresponent )|
+|F/2023/1676|086161706<br>427 0738<br>PMR301N0<br>478971|95,08|ENDESA ENERGIA SAU|FAC PMR301N0478971 - GAS<br>PLAÇA JOSEP ESPONA-LOCAL|
+|F/2023/1677|086161706<br>484 1288<br>PMR301N0<br>478819|373,3|ENDESA ENERGIA SAU|FAC PMR301N0478819 - GAS C/<br>CANIGO-LOCAL|
+
+<!-- pàgina 7 -->
+
+|F/2023/1678|086161706<br>222 1269<br>PMR301N0<br>478818|70,12|ENDESA ENERGIA SAU|FAC PMR301N0478818 - GAS C/<br>SOL LOCAL|
+|---|---|---|---|---|
+|F/2023/1679|a1172|120,18|J.V.S.|FAC A1172 - BOTIFARRA /<br>CANSALADA|
+|F/2023/1680|2023 23032|3988,84|CATALONIA WATER<br>SAFETY SL|FAC 23032 - Serveis de<br>Socorrisme 3/3 TAQUILLA<br>PISCINA|
+|F/2023/1681|P 2328|158,51|PREMSA D'OSONA SA -<br>DIARI EL 9 NOU|FAC P2328 -  + Albert Llorens i<br>Baulenas 2x2  04/09/2023|
+|F/2023/1682|_23 008|2032,8|O.V.B.|FAC 23 008 -  MANTENIMENT<br>DE VERD URBA|
+|F/2023/1683|23   6528|194,37|PROKIPTON|FAC 6528 - SAC BROSSA<br>IND.90X110 GG200 NEGRE<br>(RLL.10 UN) -ME- / GUANT<br>NITRIFLEX BLAU 3 5GR<br>T/M(PAQ.100UN) / GOT CARTR|
+|F/2023/1684|493|507,53|AUTOREPARACIO<br>BAULENAS SCP|FAC 493 - REPARACIÓ<br>VEHICLE 7573LJB|
+|F/2023/1685|002314100<br>3|615,61|ALGECO<br>CONSTRUCCIONES<br>MODULARES SL|FAC 0023141003 - SETEMBRE<br>2023 - LLOGUER MODUL CAP|
+|F/2023/1686|15|1936|C.U.C.|FAC 15 - TRABAJOS<br>REALIZADOS PABELLON MES<br>DE SEPTIEMBRE|
+|F/2023/1687|17|726|M.S.R.|FAC 17 - Mantenimiento i gestión<br>setembre|
+|F/2023/1688|A/639|174,24|FUNDACIO PRIVADA<br>ARETE|FAC A/639 - BUSTIADA carta<br>Flikflak-PuntJove|
+|F/2023/1689|2023MM37<br>7954|178,23|ESTABANELL IMPULSA<br>SA|FAC. 377954 LLUM ESCOLA<br>JOAN XXIII REF. 61584|
+|F/2023/1690|2023MM37<br>7957|55,94|ESTABANELL IMPULSA<br>SA|FAC. 377957 LLUM ESCOLA<br>JOAN XXIII|
+|F/2023/1691|2023MM37<br>8224|988,69|ESTABANELL IMPULSA<br>SA|FAC. 378224 LLUM DR. COLL<br>ROVIRA / PISCINES REF.<br>C6794|
+|F/2023/1692|2023MM38<br>2542|35,81|ESTABANELL IMPULSA<br>SA|FAC. 382542 LLUM PISCINES<br>REF. D5478|
+|F/2023/1693|2023MM38<br>2543|43,59|ESTABANELL IMPULSA<br>SA|FAC 382543 LLUM ESCOLA<br>JOAN XXIII REF. D5477|
+|F/2023/1694|2023MM38<br>3306|26,02|ESTABANELL IMPULSA<br>SA|FAC 2023MM383306 LLUM<br>LLUMS EMERGÈNCIA<br>PAVELLÓ REF. D4488|
+
+<!-- pàgina 8 -->
+
+|F/2023/1695|2023MM38<br>5557|15,74|ESTABANELL IMPULSA<br>SA|FAC 2023MM385557 LLUM<br>CENTRE-15 REF:A7142|
+|---|---|---|---|---|
+|F/2023/1696|2023MM38<br>5971|388,93|ESTABANELL IMPULSA<br>SA|FAC 2023MM385971 LLUM<br>CAMP DE FUTBOL JOAN<br>SERRA REF: E5587|
+|F/2023/1697|2023MM38<br>5972|429,49|ESTABANELL IMPULSA<br>SA|FAC 2023MM385972 LLUM<br>EDIFICI LA PISTA REF: E5584|
+|F/2023/1698|2023MM38<br>5973|134,06|ESTABANELL IMPULSA<br>SA|FAC 2023MM385973 LLUM<br>CENTRE-1 REF: E5583|
+|F/2023/1699|2023MM38<br>5975|160,63|ESTABANELL IMPULSA<br>SA|FAC 2023MM385975 LLUM<br>CENTRE-5 REF: E5585|
+|F/2023/1700|2023MM38<br>5988|21,9|ESTABANELL IMPULSA<br>SA|FAC 2023MM385988 LLUM<br>MAGATZEM BRIGADA REF:<br>E5577|
+|F/2023/1701|2023MM38<br>5990|113,61|ESTABANELL IMPULSA<br>SA|FAC 2023MM385990 LLUM<br>CENTRE-7 REF: E5576|
+|F/2023/1702|2023MM38<br>5993|16,95|ESTABANELL IMPULSA<br>SA|FAC 2023MM385993 LLUM<br>PISTA POLIVALENT COBERTA<br>REF: E5579|
+|F/2023/1703|2023MM38<br>5995|54,23|ESTABANELL IMPULSA<br>SA|FAC 2023MM385995 LLUM<br>CENTRE-21 + PISTA I<br>PETANCA REF: E5578|
+|F/2023/1704|2023MM38<br>5997|13,43|ESTABANELL IMPULSA<br>SA|FAC 2023MM385997 LLUM<br>CENTRE-3 REF: E5573|
+|F/2023/1705|2023MM38<br>5999|74,27|ESTABANELL IMPULSA<br>SA|FAC 2023MM385999 LLUM<br>MUSEU REF: E5572|
+|F/2023/1706|2023MM38<br>6007|132,38|ESTABANELL IMPULSA<br>SA|FAC 2023MM386007 LLUM<br>CENTRE-2 REF: E5571|
+|F/2023/1707|2023MM38<br>6009|31,14|ESTABANELL IMPULSA<br>SA|FAC 2023MM386009 LLUM<br>SERVEIS SOCIALS REF: E5570|
+|F/2023/1708|2023MM38<br>6968|39,3|ESTABANELL IMPULSA<br>SA|FAC 2023MM386968 LLUM<br>PARADA BUS CTRA. ST.<br>FELIU REF: 1042701|
+|F/2023/1709|2023MM38<br>8274|124,94|ESTABANELL IMPULSA<br>SA|FAC 2023MM388274 LLUM<br>ATENEU REF: E2095|
+|F/2023/1710|2023MM38<br>9150|129,25|ESTABANELL IMPULSA<br>SA|FAC 2023MM389150 LLUM<br>LLAR D'INFANTS EL ROC<br>PETIT REF D0106|
+|F/2023/1711|2023MM38<br>9282|248,04|ESTABANELL IMPULSA<br>SA|FAC 2023MM389282 LLUM<br>PAVELLÓ REF: 89177|
+|F/2023/1712|2023MM39<br>0244|9,02|ESTABANELL IMPULSA<br>SA|FAC 2023MM390244 LLUM<br>BÀSCULA REF: D0360|
+
+<!-- pàgina 9 -->
+
+|F/2023/1713|2023MM39<br>0248|31,33|ESTABANELL IMPULSA<br>SA|FAC 2023MM390248 LLUM<br>FONT PLAÇA JOSEP ESPONA<br>REF: D0361|
+|---|---|---|---|---|
+|F/2023/1714|2023MM39<br>0857|119,44|ESTABANELL IMPULSA<br>SA|FAC 2023MM390857 LLUM<br>AJUNTAMENT REF: C9488|
+|F/2023/1715|2023MM39<br>1647|120,29|ESTABANELL IMPULSA<br>SA|FAC 2023MM391647 LLUM<br>CENTRE-17 REF: 66958|
+|F/2023/1716|2023MM39<br>2063|159,98|ESTABANELL IMPULSA<br>SA|FAC 2023MM392063 LLUM CR<br>VALL-LLOSERA,1 REF:1034585|
+|F/2023/1717|2023MM39<br>2736|65,13|ESTABANELL IMPULSA<br>SA|FAC 2023MM392736 LLUM<br>CENTRE-23 REF: B5155|
+|F/2023/1718|2023MM39<br>2950|34,7|ESTABANELL IMPULSA<br>SA|FAC 2023MM392950 LLUM<br>CENTRE-13 REF: Z0564|
+|F/2023/1719|2023MM39<br>2957|7,67|ESTABANELL IMPULSA<br>SA|FAC 2023MM392957 LLUM<br>CENTRE-7 REF: Z0567|
+|F/2023/1720|2023MM39<br>3835|46,28|ESTABANELL IMPULSA<br>SA|FAC 2023MM393835 LLUM<br>CENTRE-14 REF: 76786|
+|F/2023/1721|2023MM39<br>4271|47,18|ESTABANELL IMPULSA<br>SA|FAC 2023MM394271 LLUM<br>CENTRE-29 REF: B7940|
+|F/2023/1722|2023MM39<br>4570|55,65|ESTABANELL IMPULSA<br>SA|FAC 2023MM394570 LLUM<br>CENTRE-9 REF:E1799|
+|F/2023/1723|2023MM39<br>4664|53,24|ESTABANELL IMPULSA<br>SA|FAC 2023MM394664 LLUM<br>CENTRE 16 REF:E0438|
+|F/2023/1724|2023MM39<br>4669|35,23|ESTABANELL IMPULSA<br>SA|FAC 2023MM394669 LLUM<br>CENTRE-12 REF: E0437|
+|F/2023/1725|2023MM39<br>4699|82,94|ESTABANELL IMPULSA<br>SA|FAC 2023MM394699 LLUM<br>CENTRE-18 REF: E0412|
+|F/2023/1726|2023MM39<br>4701|98,53|ESTABANELL IMPULSA<br>SA|FAC 2023MM394701 LLUM<br>CENTRE-19 REF: E0410|
+|F/2023/1727|2023MM39<br>4702|15,15|ESTABANELL IMPULSA<br>SA|FAC 2023MM394702 LLUM<br>CENTRE-20 REF:: E0511|
+|F/2023/1728|2023MM39<br>4730|201,95|ESTABANELL IMPULSA<br>SA|FAC 2023MM394730 LLUM<br>CENTRE-28 REF: E0406|
+|F/2023/1729|2023MM39<br>6745|159,4|ESTABANELL IMPULSA<br>SA|FAC 2023MM396745 LLUM<br>CENTRE-4 REF: 73245|
+|F/2023/1730|50 1880|13868,05|FUNDACIO PRIVADA<br>TAC OSONA|FAC 50 1880 - SERVEI DE<br>NETEJA MANTENIMENT<br>EDIFICIS MUNICIPALS|
+|F/2023/1731|RG/1562/N<br>C|1512,5|NOVA CELONA SL|FAC RG1562NC -Assessorament<br>jurídic en virtut de l'acord de Junta<br>de Govern Local de 27 de març de<br>2023 en diverses qües|
+
+<!-- pàgina 10 -->
+
+|F/2023/1732|722307324<br>3|115,43|NOMINALIA|FAC 7223073243 NOMI-<br>64FBDEDAAB091 [N4759425]<br>09-09-2023 [ID: #8664520]<br>Certificat SSL InstantSSL OV(30-<br>09-2023 - 29-09-2|
+|---|---|---|---|---|
+|F/2023/1733|234162|678,41|SISTEMAT SCP|FAC 234162 NR5533 RESMA<br>500f PAPER DIN-A3 80 GR /<br>PAPER FOTOCOPIADORA DIN-<br>A4 80grs PAQUET 500 FULLS /<br>PAPER DIBUIX BA|
+|F/2023/1734|G 23/1242|285,23|GESTIOR QUIMICS SL|FAC G23/1242 Tractament de<br>control de plagues (Desratització)<br>del cas urbà i de tot el Terme<br>Municipal, control realitz|
+|F/2023/1735|1016-2023|326,7|ATCONSULTORS<br>ASSESSORAMENT I<br>SERVEIS GLOBAL SL|FAC 1016-2023 Servicio de<br>localización GPS Ruptela 3<br>Vehículos (17 ¿ mensuales por<br>vehículo) periodo de julio 2023 a<br>dic|
+|F/2023/1736|23 7|726|R.R.V.|FAC 23 7 - SERVEIS PRESTATS<br>A LA LLAR DE JUBILATS|
+|F/2023/1737|23-0088|1089|GREEN TEAM<br>INSTAL·LACIONS SLU|FAC 23-0088 - Manteniment<br>Camp de Futbol|
+|F/2023/1738|A 23699|561,92|REGAL PUBLICITARI I<br>SERIGRAFIA<br>INDUSTRIAL|FAC A23699 TAULA DE<br>TALLAR / PERSONALITZACIO<br>1 COLOR 1 POSICIO / FESTA<br>DE LA VELLESSA / GANIVET<br>COLOR BLANC|
+|F/2023/1739|23-00000<br>341|171,09|ELECTROMECANICA<br>CIMA SL|FAC 23-00000 341 - REVISIÓ<br>AIRE CONDICIONAT SALA<br>PETITA I COMPROVAR<br>AEROTERMIA (Escoles)|
+|F/2023/1740|F23/22|1004,3|F.B.F.|FAC F23/22 - Prestació de serveis<br>pròpis d'enginyer tècnic municipal<br>a l'Ajuntament de Balenyà. Juliol<br>2023,|
+|F/2023/1741|F23/24|1004,3|F.B.F.|FAC F23/24 - Prestació de serveis<br>pròpis d'enginyer tècnic municipal<br>a l'Ajuntament de Balenyà. Agost<br>2023.|
+|F/2023/1742|F23/25|2601,5|F.B.F.|FAC F23/25 - Redacció del<br>projecte de legalització de la<br>instal·lació de Baixa Tensió edifici<br>"La Pista" de Balenyà. /|
+|F/2023/1744|2300199|66,89|FORN DE PA<br>GIRVENT,S.L.|FAC 2300199 SUBMINISTRES<br>VARIS PER FESTA MAJOR<br>2023|
+
+<!-- pàgina 11 -->
+
+|F/2023/1745|2023/00185<br>8|135,52|BRAUT EIX<br>AMBIENTAL SL|FAC 2023/001858 Analisi aigua<br>de bany mensual segons<br>RD742/2013 ( Analitiques piscina<br>gran i petita als mesos de Juliol|
+|---|---|---|---|---|
+|F/2023/1746|2023005|150|EL 9 INTER<br>RESTAURANT<br>BRASERIA|FAC 2023005 - MENUS BRASA<br>ELECCIONS 2023|
+|F/2023/1747|2023006|218|EL 9 INTER<br>RESTAURANT<br>BRASERIA|FAC 2023006 - MENUS BRASA /<br>CARTA PRIMERS ORQUESTRA<br>MONTECARLO FESTA MAJOR|
+|F/2023/1748|A1198|20869,57|AMICS DE BALENYA|FAC A1198 MENSUALITAT EL<br>ROC PETIT SETEMBRE 2023|
+|F/2023/1749|2023MM39<br>7658|409,77|ESTABANELL IMPULSA<br>SA|FAC 397658 LLUM ESCOLA<br>JOAN XXIII REF. 54792|
+|F/2023/1750|2023MM39<br>7744|208,22|ESTABANELL IMPULSA<br>SA|FAC 397744 LLUM CR. N152<br>REF. 1010890|
+|F/2023/1751|1 000532|13|CREA SISTEMES<br>TELEMATICS SL|FAC 1 000532 ESCOLA<br>D'ADULTS / CARREGADOR<br>USB + CABLE USB-C BLANC<br>20W|
+|F/2023/1752|B 7056|1877,07|MANCOMUNITAT LA<br>PLANA|FAC B7056 TONES<br>DEIXALLERIA (NO SUBJECTE<br>APLICACIÓ ART. 7.8È LLEI<br>37/1992, 28 DE DESEMBRE, DE<br>L¿IVA) ( DEIX.MALLA -|
+|F/2023/1753|B 7078|195,69|MANCOMUNITAT LA<br>PLANA|FAC B7078 SERVEI DE<br>MINIDEIXALLERIA<br>(EUR/UNITAT/MES)<br>46225/MIDEIX (NO SUBJECTE<br>APLICACIÓ ART. 7.8È LLEI<br>37/1992, 28|
+|F/2023/1754|0 46171|148,5|GARDEN TONA SL|FAC 0 46171 FLOR NATURAL (<br>REF.:TPV N.Albara:142597  Data:<br>10-09-23 )|
+|F/2023/1755|AJUB0923<br>A|95,04|J.C.G.|FAC AJUB0923A LLUM NAU<br>FACTURA ESTABANELL -<br>18/09/2023: 2023MM394440 de<br>95,04 ¿|
+|F/2023/1756|A/2023000<br>9782|227,25|DIARI OFICIAL DE LA<br>GENERALITAT|FAC A20230009782 Pub.anunci<br>taxa normal 23.261.039 -<br>Transcripció Acta i declarar desert<br>procés plaça funcionari/a a|
+|F/2023/1757|G 23/1284|1384,16|GESTIOR QUIMICS SL|FAC G23/1284 Tractament de<br>control de plagues (Desinsectació i<br>Desratització) a l'EDIFICI GRA D<br>¿OR (Escola d ¿adults,|
+
+<!-- pàgina 12 -->
+
+|F/2023/1758|A/2023000<br>9832|227,25|DIARI OFICIAL DE LA<br>GENERALITAT|FAC A20230009832 Pub. anunci<br>taxa normal 23.263.004 -<br>Aprovació definitiva Projecte<br>executiu instal·lació solar fotov|
+|---|---|---|---|---|
+|F/2023/1759|2301732|278,3|SERRA ALARM SL|FAC 2301732 REF. CARITES<br>Test, control de bateria baixa,<br>alarmes, alarmes d'atracament i<br>d'incendi ( si hi ha detector|
+|F/2023/1760|B 7088|6748,28|MANCOMUNITAT LA<br>PLANA|FAC B7088 PORTA A PORTA<br>ORGANICA IMPROPIS<br>INFERIOR 5% DE MITJANA 4<br>ÚLTIMES<br>CARACTERITZACIONS<br>46237/TRAORG (NO SUBJE|
+|F/2023/1761|B 7087|12020,32|MANCOMUNITAT LA<br>PLANA|FAC B7087 RECOLLIDA<br>PORTA A PORTA<br>TREBALLADOR 46230/RECRES<br>(NO SUBJECTE APLICACIÓ<br>ART. 7.8È LLEI 37/1992, 28<br>DEDESEM|
+|F/2023/1762|B 7109|5223,48|MANCOMUNITAT LA<br>PLANA|FAC B7109 NETEJA VIARIA<br>46245/NETVIA  (NO SUBJECTE<br>APLICACIÓ ART. 7.8È LLEI<br>37/1992, 28 DEDESEMBRE, DE<br>L¿IVA) ( 01/0|
+|F/2023/1763|B 7113|130,7|MANCOMUNITAT LA<br>PLANA|FAC B7113 TRANSPORT DE LA<br>DEIXALLERIA MÒBIL<br>46244/DEIXMO (NO SUBJECTE<br>APLICACIÓ ART. 7.8È LLEI<br>37/1992, 28 DEDESEMB|
+|F/2023/1764|722307644<br>2|76,65|NOMINALIA|FAC 7223076422 NOMI-<br>650A5FAF966F1-3 [N4767161]<br>20-09-2023 [ID: B2876276] 100<br>adreces d'email (11-10-2023 - 10-<br>10-2024)|
+|F/2023/1765|A   230069|812,82|ACRO DISTRIBUCIONES<br>DEPORTIVAS SL -<br>SPORTACRO|FAC A 230069 FITBALL<br>PELOTA RESISTENTE TALLA<br>M 65 CM COLOR TURQUESA /<br>BLOQUE DE YOGA KIMJALY<br>CODISEÑADO CORCHO<br>NATURAL|
+|F/2023/1766|2023/1062|746,13|N.P. - GRAFIQUES MOIA|FAC 2023/1062 disseny cartell<br>"rutes culturals" / adaptació flyer<br>"rutes culturals" / adaptació targeta<br>"rutes cultur|
+|F/2023/1767|058|138,29|F.X.O.C.|FAC 058 Repàs pre-ITV / ITV Vic<br>/ Passar ITV i feina|
+
+<!-- pàgina 13 -->
+
+|F/2023/1768|A 23710|306,13|REGAL PUBLICITARI I<br>SERIGRAFIA<br>INDUSTRIAL|FAC A23710 BOSSES DE COTO<br>AMB NANCES /<br>PERSONALITZACIO 1COLOR 1<br>POSICIO / RUTES CULTURALS<br>2023|
+|---|---|---|---|---|
+|F/2023/1769|26|765,33|K.V.M.|FAC 26 22/06 TRACTOR I<br>PICADORA, PARQUING<br>KARIBU I CAMÍ RAL DEL PLA<br>/ 12/07 TREURE UNA CUBA<br>D'AIGUA DEL DIPOSIT G|
+|F/2023/1776|64|5989,5|EL GLOBUS VERMELL|FAC 64 Definició de manera<br>participada del Projecte de<br>renaturalització i adequació de<br>l¿espai exterior de l¿IE<br>CAPDEVIL|
+|F/2023/1777|121|1495,54|J. RUBANYA SL|FAC 121 Reparar congelador 2<br>bigues de ferro perfil grey 5 m,<br>discs, fil i gas (per soldar amb la<br>continua) / Lla|
+|F/2023/1778|4398|290,4|MISSATGERS- J.M.F.|FAC 4398 28163 05/05/2023<br>Balenyà - Barcelona amb retorn /<br>28173 24/05/2023 Balenyà -<br>Barcelona amb retorn / 28174|
+|F/2023/1779|10|121|E.R.A.|FAC 10 HIGIENE CARITAS|
+|F/2023/1780|1 2797|1531,16|IMPRESIO CATIM|FAC 1 2797 TINTA HP 973XL<br>CY / TINTA HOP 973XL MA /<br>TINTA HP 973XL YE / TINTA<br>HP 971XL CY / TINTA HP<br>971XL MA / TINTA|
+|F/2023/1781|7051|152,76|J.P.T. - CARMETAL|FAC 7051  FEINA /<br>SOLDADURA|
+|F/2023/1782|4408|96,8|MISSATGERS- J.M.F.|FAC 4408 28191 19/07/2023<br>Balenyà - Barcelona amb retorn|
+|F/2023/1783|A1396|4105,98|AMICS DE BALENYA|FAC A1396  LLOGUER C/<br>VALL·LLOSSERA, 1 4T/2023|
+|F/2023/1784|A1395|20869,57|AMICS DE BALENYA|FAC A1395 MENSUALITAT EL<br>ROC PETIT OCTUBRE 2023|
+|F/2023/1785|2023HH001<br>772|10,94|ESTABANELL IMPULSA<br>SA|FAC 001772 Actuacions en la<br>mesura LLUM ESCOLA JOAN<br>XXIII REF. 54792|
+|F/2023/1786|A 2159|537,14|RIERA DIGIT SL|FAC A2159 COST PER PÀGINA<br>NEGRE: 1647 A 0.0097¿ / COST<br>PER PÀGINA COLOR: 4430 A<br>0.0966¿|
+
+<!-- pàgina 14 -->
+
+|F/2023/1787|12.2023.15<br>947|14,72|ALTAIA VETERINARIS<br>SL|FAC 15947 PPVD FELINE EN<br>(GASTROINTESTINAL)<br>MOUSSE 195GR / PPVD<br>FELINE HYDRA CARE 85GR /<br>Veronica Gomez|
+|---|---|---|---|---|
+|F/2023/1788|12.2023.15<br>743|55,28|ALTAIA VETERINARIS<br>SL|FAC 15743 Associacio. Visita<br>General / PROENTERIC<br>TRIPLEX 15ML / KESIUM<br>50MG TRACTAMENT<br>(BLISTER) / Associacio. Inje|
+|F/2023/1789|12.2023.16<br>852|25,46|ALTAIA VETERINARIS<br>SL|FAC 16852 Associacio. Visita<br>Revisio / MILBEMAX GAT<br>ADULT (TRACTAMENT) /<br>CAMPANA NECKY<br>TRANSPARENTE CLASICO<br>N.7,5|
+|F/2023/1790|12.2023.15<br>762|27,4|ALTAIA VETERINARIS<br>SL|FAC 15762 PPVD FELINE EN<br>(GASTROINTESTINAL)<br>MOUSSE 195GR / PPVD<br>FELINE EN<br>(GASTROINTESTINAL) POUCH<br>POLLO 85 G / AVET|
+|F/2023/1791|12.2023.15<br>548|296,45|ALTAIA VETERINARIS<br>SL|FAC 15548 Associacio. Visita<br>Urgencies / Associacio.<br>Radiografia / Associacio.<br>Radiografia (2a) / Associacio.<br>Fluido|
+|F/2023/1792|12.2023.15<br>972|151,36|ALTAIA VETERINARIS<br>SL|FAC 15972  Associacio. Visita<br>General / Associacio. Injectable<br>Convenia / FORTIFLORA<br>FELINE NUTR COMPL 1GR /<br>PPVD FEL|
+|F/2023/1793|23025888-<br>R|736,59|LABORAL RISK<br>SERVICIO DE<br>PREVENCION SL|FAC 23025888R Facturació per<br>hores Periode: Del 01/10/2023 al<br>31/12/2023 / Preu per la Vigilància<br>de la Salut Periode: D|
+|F/2023/1794|A154|234,23|INSTAL·LACIONS<br>CASTELLS MOLIST SL|FAC A154 Feines realitzades de<br>manteniment Setembre 2023|
+|F/2023/1795|23B102967|692,58|ESTACIO DE SERVEIS<br>BALENYA SL|FAC 23B102967  GAS/A / GAS/A<br>/ GAS/A / GAS/A / RENTAT<br>COTXE / ASPIRADOR /<br>KARCHER|
+|F/2023/1796|23B102984|393,33|ESTACIO DE SERVEIS<br>BALENYA SL|FAC 23B102984 GASOIL<br>(CAMIONS) / GASOIL<br>(CAMIONS) / GAS/A / GAS/A /<br>S/P 95 / S/P 95 / S/P 95|
+|F/2023/1797|102|2268,75|ART SILVESTRE SL|FAC 102 Manteniment anual de<br>les piscines municipals (3a i 4a<br>part de 4 parts)|
+
+<!-- pàgina 15 -->
+
+|F/2023/1798|A/659|196,02|FUNDACIO PRIVADA<br>ARETE|FAC A659 BUSTIADA flyers<br>rutes culturals Balenyà /<br>REPARTIMENT CARTELLS|
+|---|---|---|---|---|
+|F/2023/1799|590028090<br>6|320,76|VODAFONE ESPAÑA<br>SAU|FAC 5900280906 Mes (setembre)<br>- Serveis Mòbils|
+|F/2023/1800|C/288/23|3581,58|M.C.A.|FAC C/288/23 ARRENJAMENT<br>DANYS INNUNDACIÓ<br>ESCOLA BRESSOL|
+|F/2023/1801|AJUB1023|363|J.C.G.|FAC AJUB1023 LLOGUER NAU<br>OCTUBRE - Carretera Antiga nº<br>152 Baixos 1 Balenyà|
+|F/2023/1802|57611|492,93|SALTOKI VIC SA|FAC 57611 4000006212|SPLIT<br>PARED INVERTER R32<br>KOSNER KSTI 12N/35 NOVA /<br>4200015512|PS ROLLO 5M<br>TUBERIA DOBLE AISLADA|
+|F/2023/1803|183<br>230930183<br>002342|953,81|ALD AUTOMOTIVE SAU|FAC 183002342 Vehículo:<br>1859LLT NISSAN X-TRAIL  -<br>Cuota Alquiler -    C.R: 001<br>Conductor: A DESIGNAR POR<br>LA EMPRESA (N|
+|F/2023/1804|598|407,77|J.M.R.|FAC 598 Neteja general i esporgar<br>arbusts de les escoles|
+|F/2023/1805|Reb-<br>100165117<br>4|346,24|FERRER & OJEDA<br>ASSOCIATS|FAC 1001651174  CATALANA<br>OCCIDENTE:8-22794667<br>B4356NW B4356NW - NISSAN<br>VANETTE FURGON|
+|F/2023/1806|F 232646|35,09|EN ANTENA<br>PRODUCCIONES SL|FAC F232646 EnaCast Streamer.<br>ENCODER AUDIO RADIO<br>PISTA octubre|
+|F/2023/1807|Emit- 2828|850,1|J.C.P.- FERRETERIA|FAC 2828 COPIA CLAU<br>SERRETA / COPIA CLAU<br>SERRETA / PULSADOR<br>DESCARGADOR DOBLE<br>CORTO ROSCADO / PAQUET<br>BOSSES COMPO 2|
+|F/2023/1808|23   7312|526,98|PROKIPTON|FAC 7312 TOVALLOLA ZIC-<br>ZAC V ECOLOGIC (PAQ 196<br>UN) / GEL MANS NEUTRE<br>"SENSI 10" POMA GFA.5KG  1<br>Gfa / ROTLLO PAPER|
+|F/2023/1809|00 273|1238,74|ASSESSORS GESTIO<br>LOCAL EMPRESARIAL<br>SL|FAC 273 Gestió de factura:<br>Comptabilització al programa<br>SICALWIN,  codificació i<br>ocnfecció llista proposta aprov|
+
+<!-- pàgina 16 -->
+
+|F/2023/1810|00 62|2806,7|ASSESSORS GESTIO<br>ECONOMICA I<br>FINANCERA SL|FAC 62 Comptabilització<br>ingressos (organisme de gestió<br>tributària, subvencions,<br>autoliquidacions i altres ingress|
+|---|---|---|---|---|
+|F/2023/1811|2023-F- 157|38,72|V.B.X.|FAC 2023F157 Retocar PDF<br>Equipaments Municipals.|
+|F/2023/1812|_23 009|2202,2|O.V.B.|FAC 23 009 MANTENIMEN<br>DEL VERD URBA|
+|F/2023/1813|A350|327,06|J.C.C.|FAC A350 SERV.<br>MISSATGERIA I PAQUETERIA|
+|F/2023/1814|400378952<br>7|33,31|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS SA|FAC 4003789527<br>CORRESPONDÈNCIA MES DE<br>SETEMBRE 2023|
+|F/2023/1815|10|34,41|FARMACIA G.M.R.|FAC 10 SALVELOX APOSITO<br>ADHESIVO TELA 20U /<br>HANSAPLAST UNIVERSAL<br>APOSITO ADHESIVO /<br>PARACETAMOL<br>FARMAMABO EFG 100|
+|F/2023/1816|2301387|281,48|FERMA RENT 2022 SL<br>(JULA LLOGUER SL)|FAC 2301387 MATERIAL<br>ENTREGAT DURANT EL MES<br>DE SETEMBRE|
+|F/2023/1817|L230324|324,04|FERMA RENT 2022 SL<br>(JULA LLOGUER SL)|FAC L230324 LLOGUER<br>GENERADOR DEL 8/09 AL<br>11/09|
+|F/2023/1818|130-23|741|J.C.F.|FAC 130-23 Classes música mes<br>d'octubre|
+|F/2023/1819|131-23|544,5|J.C.F.|FAC 131-23 Referència Regidoria<br>de Medi ambient: Pressupost<br>1001/23 Assessorament tècnic,<br>gestió i seguiment del ¿Pla|
+|F/2023/1820|CI0921672<br>199|62,32|VODAFONE ESPAÑA<br>SAU|FAC CI0921672199 Total sevicio|
+|F/2023/1821|A 52304|112,94|ADMINISTRACIÓ<br>OBERTA DE<br>CATALUNYA|FAC A52304 T-CAT P programari<br>- R.F.P. -<br>63553FF297A9D07C771935BFD<br>D5291CF - ( Ordinaria) / T-CAT<br>personal - M.M.G. -|
+|F/2023/1822|2301767|1152,23|SERRA ALARM SL|FAC 2301767 REF. CARITAS / -<br>INSTAL-LACIÓ SISTEMA DE<br>SEGURETAT CONTRA<br>INTRUSIÓ  / CENTRAL AJ.<br>HUB2-4G-W  (VERSIO 2|
+|F/2023/1823|F-23-051|487,03|A.S.T.|FAC F23051 Circuito trasero<br>Módulo Micro/Línea Consola<br>Oxigen 4 (Opción A) / Cambio de<br>potenciometros locutorio / Tra|
+
+<!-- pàgina 17 -->
+
+|F/2023/1824|657|1459,2|AUTOREPARACIO<br>BAULENAS SCP|FAC 657 CONSERVACIÓ<br>VEHICLES 0739DWT / 1819LLT<br>/ 0355HJG / 7573LJB|
+|---|---|---|---|---|
+|F/2023/1825|2023/00196<br>5|1597,2|BRAUT EIX<br>AMBIENTAL SL|FAC 2023001965Programa anual<br>complet per la prevencio de la<br>Legionel losi en sistemes AS (<br>PREVENCIO I CONTROL DE<br>LA LEG|
+|F/2023/1826|01<br>00000255|28412,02|GENERAL FACILITIES<br>SLU|FAC 255 Certificació nº 1 de la<br>reforma integral de la cuina actual<br>a l'Institut Escola Carles Capdevila|
+|F/2023/1827|020/23|1168,86|O.L.G.|FAC 020/23 Servei d'invetari de la<br>col·lecció del Museu Balenyano|
+|F/2023/1828|2023/00000<br>1/002774|781,76|BAMASA ASCENSORS<br>SL|FAC 002774 Manteniment<br>Aparell  Elevadors mesos<br>Octubre, Novembre, desembre de<br>2023 / Carrer Canigó, s/n RAE: 1-<br>08-|
+|F/2023/1829|A/234714|72,6|TRANSPORTS CODINA<br>SA|FAC A/234714 Entrega Cariatas<br>Parroquial HOstalets Balenyà|
+|F/2023/1830|2023-133|7428,35|JAX INTEGRADOS|FAC 2023-133 SERVEI DE<br>MANTENIMENT DE L¿<br>AJUNTAMENT DE BALENYÀ<br>PER L¿ANY 2023 - 2n semestre<br>2023|
+|F/2023/1832|01 2023240|834,9|BUGADERIA ZURIZURI<br>SL|FAC 2023240 JAQUETA 3/4 /<br>GORRO o GORRA / PANTALO<br>HIVERN / POLO MANIGA<br>CURTA / POLO MANIGA<br>LLARGA / TAG<br>IDENTIFICACIÓ|
+|F/2023/1833|2023MM40<br>9830|13|ESTABANELL IMPULSA<br>SA|FAC 2023MM409830 LLUM<br>CENTRE-3 REF: E5573|
+|F/2023/1834|2023MM41<br>0005|8,53|ESTABANELL IMPULSA<br>SA|FAC 2023MM420005 LLUM<br>CENTRE-22 REF: Z0566|
+|F/2023/1835|2023MM41<br>0086|229,13|ESTABANELL IMPULSA<br>SA|FAC 2023MM410086 LLUM<br>ESCOLA JOAN XXIII REF:<br>54792|
+|F/2023/1836|59526|131,67|SALTOKI VIC SA|FAC 59526 1900020025|ML<br>TUBO EVACUACION C 25/5<br>ROLLO 25M HIDROTUBO /<br>6600210032|CMB BOLSA 100<br>PKE-1012 PUNTERA HUECA|
+|F/2023/1837|18/2023|2432,1|G.C.S.|FAC 18/2023  treballs varis<br>arquitecte municipal mes de<br>setembre de 2023, honoraris i<br>desplaçaments inclosos|
+
+<!-- pàgina 18 -->
+
+|F/2023/1838|RG/1574/N<br>C|1512,5|NOVA CELONA SL|FAC RG/1574/NC Suport jurídic a<br>la secretaria de la corporació en<br>matèria de dret administratiu<br>general|
+|---|---|---|---|---|
+|F/2023/1839|136|270|OSONAIOGA SCCL|FAC 136 Aula de formació i<br>cultura. Ioga Dijous. 5,19,26<br>octubre / Aula de formació i<br>cultura. Exercisi i respirac|
+|F/2023/1840|/2023 063|1122,03|AGFMP - ASSOCIACIO<br>DE GESTIO FORESTAL<br>MONTSENY PONENT|FAC 063 A partir de l'albarà<br>058/2023 amb data 15-09-2023] /<br>Subministrament estella garbellada<br>P31S - 15/09/23|
+|F/2023/1841|A23<br>2306403|32,13|TECNICS EN<br>SEGURETAT I FOC SL|FAC A23 2306403 Revisió anual<br>extintor AB-6  kgs M / Revisió<br>anual extintor AB-6  kgs M /<br>Revisió anual extintor AB-6kgs|
+|F/2023/1842|23FVR1208<br>09|679,03|DISTERRI SA|FAC 23FVR120809 OQUENDO<br>TALLAT DG C/3X16 /<br>OQUENDO ESPRESSO DG<br>C/3X16 / SUCRE<br>SOBRES+CULLERA C-500 /<br>AIGUA VILADRAU 500|
+|F/2023/1843|23FVR1107<br>78|157,68|DISTERRI SA|FAC 23FVR110778 AIGUA<br>RIBES 5L PET PACK 2 / EURO<br>PALET|
+|F/2023/1844|A23<br>2306407|6,43|TECNICS EN<br>SEGURETAT I FOC SL|FAC A23 2306407 Revisió anual<br>extintor AB-6  kgs M|
+|F/2023/1846|A23<br>2306414|229,32|TECNICS EN<br>SEGURETAT I FOC SL|FAC A23 2306414 Manteniment<br>ANUAL Grup Bombes / Revisió<br>anual extintor AB-6  kgs M /<br>Revisió anual extintor AB-6kgs M<br>/|
+|F/2023/1847|A23<br>2306415|12,85|TECNICS EN<br>SEGURETAT I FOC SL|FAC A23 2306415 Revisió anual<br>extintor AB-6  kgs M / Revisió<br>anual extintor CO2-2 kgs|
+|F/2023/1848|A23<br>2306416|80,38|TECNICS EN<br>SEGURETAT I FOC SL|FAC A23 2306416 Extintor de gas<br>CO2-2 kgs / Cartell senyalització<br>Extintor 210*210 Classe A/Revisió<br>anual extintor AB-6|
+|F/2023/1849|A23<br>2306417|174,58|TECNICS EN<br>SEGURETAT I FOC SL|FAC 2306417 Prova Pressió BIE<br>(5 anys) / Prova Pressió BIE (5<br>anys) / Prova Pressió BIE (5 anys)<br>/ Prova Pressió BIE (|
+|F/2023/1850|B 7134|2132,72|MANCOMUNITAT LA<br>PLANA|FAC B7134 SERVEI<br>D'INTERVENCIÓ<br>SOCIOEDUCATIVA - SIS (NO<br>SUBJECTE APLICACIÓ ART.<br>7.8È LLEI 37/1992, 28<br>DEDESEMBRE, DE|
+
+<!-- pàgina 19 -->
+
+|F/2023/1851|B 7133|35249,18|MANCOMUNITAT LA<br>PLANA|FAC B7133 QUOTA SERVEIS<br>SOCIALS I CIUTADANIA (NO<br>SUBJECTE APLICACIÓ ART.<br>7.8È LLEI 37/1992, 28<br>DEDESEMBRE, DE L¿IVA)|
+|---|---|---|---|---|
+|F/2023/1852|234555|420,6|SISTEMAT SCP|FAC 234555 IMANS<br>PISSARRAS 30MM ASSORTIT /<br>BORRADOR PISSARRA<br>IMMANTAT CARA /<br>RETOLADOR PILOT ROLLER<br>V-BALL BLAU 0.5 M|
+|F/2023/1853|A<br>2023/A/174<br>68|134,08|TECOINSAEN SL|FAC 17468 10120              Trebol,<br>fil nylon 3 mm 131mt / 10118<br>Trebol, Fil Nylon 3.3 36 mts<br>oferta|
+|F/2023/1854|A<br>2023/A/175<br>27|36,08|TECOINSAEN SL|FAC 17527 414027             Caret<br>capçal      maruyama       mx 36|
+|F/2023/1855|086161706<br>484 1292<br>PMR301N0<br>538988|447,43|ENDESA ENERGIA SAU|FAC PMR301N0538988 GAS C/<br>CANIGO|
+|F/2023/1856|086161706<br>222 1273<br>PMR301N0<br>538987|67,49|ENDESA ENERGIA SAU|FAC PMR301N0538987 GAS C/<br>SOL|
+|F/2023/1857|086161706<br>028 1241<br>PMR301N0<br>546290|97,1|ENDESA ENERGIA SAU|FAC PMR301N0546290 GAS C/<br>PISTA 2-AJUNTAMENT|
+|F/2023/1858|405119694<br>2|389,98|WÜRTH ESPAÑA,S.A.|FAC 4051196942 PANTALON-<br>STRETCH-X-GRIS-42  /<br>PULLOVER-PERSEUS-GRIS<br>ANTHRACITA-M / PULLOVER-<br>PERSEUS-GRIS ANTHRACITA-<br>XXL|
+|F/2023/1859|08975MH<br>3714786|49|COMERCIA GLOBAL<br>PAYMENTS|FAC 08975MH 3714786<br>SERVEIS D'ADQUIRENCIA<br>09/2023|
+|F/2023/1860|S 5334|215|PREMSA D'OSONA SA -<br>DIARI EL 9 NOU|FAC S5334 Subscripció període<br>03/10/2023 - 02/10/2024|
+|F/2023/1862|16|1936|C.U.C.|FAC 16 TRABAJOS<br>REALIZADOS PABELLON MES<br>DE OCTUBRE|
+|F/2023/1863|2023MM41<br>7781|25,17|ESTABANELL IMPULSA<br>SA|FAC 2023MM417781 LLUM<br>LLUMS ENERGÈNCIA<br>PAVELLÓ REF: D4488|
+
+<!-- pàgina 20 -->
+
+|F/2023/1864|2023MM41<br>7782|435,03|ESTABANELL IMPULSA<br>SA|FAC 2023MM417782 LLUM<br>PAVELLÓ REF: 89177|
+|---|---|---|---|---|
+|F/2023/1865|2023MM41<br>7789|105,15|ESTABANELL IMPULSA<br>SA|FAC 2023MM417789 LLUM<br>ATENEU REF: E2095|
+|F/2023/1866|2023MM41<br>7790|396,13|ESTABANELL IMPULSA<br>SA|FAC 2023MM417790 LLUM<br>CAMP DE FUTBOL JOAN<br>SERRA REF: E5587|
+|F/2023/1867|2023MM41<br>7791|400,47|ESTABANELL IMPULSA<br>SA|FAC 2023MM417791 LLUM<br>EDIFICI LA PISTA REF: E5584|
+|F/2023/1868|2023MM41<br>7798|346,86|ESTABANELL IMPULSA<br>SA|FAC  2023MM417798 LLUM<br>ESCOLA JOAN XXIII REF:<br>61584|
+|F/2023/1869|2023MM41<br>7817|328,06|ESTABANELL IMPULSA<br>SA|FAC 2023MM417817 LLUM DR.<br>COLL ROVIRA / PISCINES REF:<br>C6794|
+|F/2023/1870|2023MM41<br>7833|190,7|ESTABANELL IMPULSA<br>SA|FAC: 2023MM417833 LLUM<br>LLAR D'INFANTS EL ROC<br>PETIT REF: D0106|
+|F/2023/1871|2023MM41<br>9422|38,73|ESTABANELL IMPULSA<br>SA|FAC 2023MM419422 LLUM<br>ESCOLA JOAN XXIII REF:<br>61586|
+|F/2023/1872|2023MM42<br>1131|9,29|ESTABANELL IMPULSA<br>SA|FAC 2023MM421131 LLUM<br>BÀSCULA REF: D0360|
+|F/2023/1873|2023MM42<br>1134|28,08|ESTABANELL IMPULSA<br>SA|FAC 2023MM421134 LLUM<br>FONT PLAÇA JOSEP ESPONA<br>REF: D0361|
+|F/2023/1874|2023MM42<br>1802|104,98|ESTABANELL IMPULSA<br>SA|FAC 2023MM421802 LLUM<br>AJUNTAMENT REF: C9488|
+|F/2023/1875|2023MM42<br>2526|131,05|ESTABANELL IMPULSA<br>SA|FAC 2023MM422526 LLUM<br>CENTRE-17 REF: 66958|
+|F/2023/1876|2023MM42<br>2955|136,33|ESTABANELL IMPULSA<br>SA|FAC 2023MM422955 LLUM CR<br>VALL-LLOSERA, 1<br>REF:1034585|
+|F/2023/1877|2023MM42<br>3297|60,25|ESTABANELL IMPULSA<br>SA|FAC 2023MM423297 LLUM<br>PISCINES REF: D5478|
+|F/2023/1878|2023MM42<br>3298|65,26|ESTABANELL IMPULSA<br>SA|FAC 2023MM423298 LLUM<br>ESCOLA JOAN XXIII<br>REF:D5477|
+|F/2023/1879|2023MM42<br>3684|71,7|ESTABANELL IMPULSA<br>SA|FAC 2023MM423684 LLUM<br>CENTRE-23 REF: B5155|
+|F/2023/1880|2023MM42<br>3899|38,03|ESTABANELL IMPULSA<br>SA|FAC 2023MM423899 LLUM<br>CENTRE-13 REF: Z0564|
+
+<!-- pàgina 21 -->
+
+|F/2023/1881|2023MM42<br>3915|7,41|ESTABANELL IMPULSA<br>SA|FAC 2023MM423915 LLUM<br>CENTRE-7 REF:Z0567|
+|---|---|---|---|---|
+|F/2023/1882|2023MM42<br>4793|50,26|ESTABANELL IMPULSA<br>SA|FAC 2023MM424793 LLUM<br>CENTRE-14 REF: 76786|
+|F/2023/1883|2023MM42<br>5210|51,77|ESTABANELL IMPULSA<br>SA|FAC 2023MM425210 LLUM<br>CENTRE-29 REF:B7940|
+|F/2023/1884|2023MM42<br>5633|61,47|ESTABANELL IMPULSA<br>SA|FAC 2023MM425633 LLUM<br>CENTRE-9 REF. E1799|
+|F/2023/1885|2023MM42<br>5680|58,41|ESTABANELL IMPULSA<br>SA|FAC 2023MM425680 LLUM<br>CENTRE-16 REF. E0438|
+|F/2023/1886|2023MM42<br>5682|38,09|ESTABANELL IMPULSA<br>SA|FAC 2023MM425682 LLUM<br>CENTRE-12 REF. E0437|
+|F/2023/1887|2023MM42<br>5707|110,34|ESTABANELL IMPULSA<br>SA|FAC 2023MM425707 LLUM<br>CENTRE-18 REF. E0412|
+|F/2023/1888|2023MM42<br>5709|107,86|ESTABANELL IMPULSA<br>SA|FAC 2023MM425709 LLUM<br>CENTRE-19 REF. E0410|
+|F/2023/1889|2023MM42<br>5710|21,44|ESTABANELL IMPULSA<br>SA|FAC 2023MM425710 LLUM<br>CENTRE-20 REF. E0411|
+|F/2023/1890|2023MM42<br>5744|220,34|ESTABANELL IMPULSA<br>SA|FAC 2023MM425744 LLUM<br>CENTRE-28 REF. E0406|
+|F/2023/1891|2023MM42<br>6118|31,2|ESTABANELL IMPULSA<br>SA|FAC 2023MM426118 LLUM<br>CENTRE-15 REF. A7142|
+|F/2023/1892|2023MM42<br>6599|144,22|ESTABANELL IMPULSA<br>SA|FAC 2023MM426599 LLUM<br>CENTRE-1 REF. E5583|
+|F/2023/1893|2023MM42<br>6602|181,83|ESTABANELL IMPULSA<br>SA|FAC 2023MM426602 LLUM<br>CENTRE-5 REF. E5585|
+|F/2023/1894|2023MM42<br>6614|20,78|ESTABANELL IMPULSA<br>SA|FAC 2023MM426614 LLUM<br>MAGATZEM BRIGADA REF.<br>E5577|
+|F/2023/1895|2023MM42<br>6615|127,23|ESTABANELL IMPULSA<br>SA|FAC 2023MM426615 LLUM<br>CENTRE-7 REF.E5576|
+|F/2023/1896|2023MM42<br>6617|47,92|ESTABANELL IMPULSA<br>SA|FAC 2023MM426617 LLUM<br>CENTRE-21 + PISTA I<br>PETANCA REF. E5578|
+|F/2023/1897|2023MM42<br>6618|16,4|ESTABANELL IMPULSA<br>SA|FAC 2023MM426618 LLUM<br>PISTA POLIVALENT COBERTA<br>REF. E5579|
+|F/2023/1898|2023MM42<br>6620|53,79|ESTABANELL IMPULSA<br>SA|FAC 2023MM426620 LLUM<br>MUSEU REF. E5572|
+|F/2023/1899|2023MM42<br>6650|146,72|ESTABANELL IMPULSA<br>SA|FAC 2023MM426650 LLUM<br>CENTRE-2 REF.E5571|
+
+<!-- pàgina 22 -->
+
+|F/2023/1900|2023MM42<br>6651|28,58|ESTABANELL IMPULSA<br>SA|FAC 2023MM426651 LLUM<br>SERVEIS SOCIALS REF. E5570|
+|---|---|---|---|---|
+|F/2023/1901|2023MM42<br>7599|41,27|ESTABANELL IMPULSA<br>SA|FAC 2023MM427599 LLUM<br>PARADA BUS CTRA. ST.<br>FELIU  REF. 1042701|
+|F/2023/1902|2023MM42<br>7616|176,67|ESTABANELL IMPULSA<br>SA|FAC 2023MM427616 LLUM<br>CENTRE-4 REF. 73245|
+|F/2023/1903|18|1210|M.S.R.|FAC 18 Gestió i manteniment<br>octubre edifici La Pista|
+|F/2023/1906|A23<br>2306465|51,4|TECNICS EN<br>SEGURETAT I FOC SL|FAC 2306465 Revisió anual<br>extintor AB-6  kgs M / Revisió<br>anual extintor AB-6  kgs M /<br>Revisió anual extintor AB-6  kgs|
+|F/2023/1907|A23<br>2306466|222,25|TECNICS EN<br>SEGURETAT I FOC SL|FAC 2306466 Tram manguera de<br>45 blanca 20 metres / Revisió<br>anual extintor AB-6  kgs M /<br>Revisió anual extintor CO2-2 k|
+|F/2023/1908|A23<br>2306470|120,7|TECNICS EN<br>SEGURETAT I FOC SL|FAC 2306470 Revisió anual<br>extintor AB-6  kgs M / Revisió<br>anual extintor AB-2 kgs / Revisió<br>anual extintor  CO2-5 kgs /|
+|F/2023/1909|A23<br>2306471|220,12|TECNICS EN<br>SEGURETAT I FOC SL|FAC 2306471 Manteniment<br>ANUAL extinció cuina / Revisió<br>anual extintor AB-6 kgs / Revisió<br>anual extintor AB-6 kgs / Rev|
+|F/2023/1910|A23<br>2306472|100,73|TECNICS EN<br>SEGURETAT I FOC SL|FAC 2306472 Revisió anual<br>extintor CO2-2 kgs / Retimbre<br>Extintor AB-6 34A 233B /<br>Retimbre Extintor AB-6 34A 233B<br>/ Ret|
+|F/2023/1911|A23<br>2306475|82,84|TECNICS EN<br>SEGURETAT I FOC SL|FAC 2306475 Revisió anual<br>extintor AB-6 kgs / Revisió anual<br>extintor AB-6 kgs / Revisió anual<br>extintor AB-6  kgs M / R|
+|F/2023/1912|B 7148|13660,08|MANCOMUNITAT LA<br>PLANA|FAC B7148 FINANÇAMENT<br>SERVEIS SOCIALS BÀSICS<br>(NO SUBJECTE APLICACIÓ<br>ART. 7.8È LLEI 37/1992, 28<br>DEDESEMBRE, DE L¿IVA)|
+|F/2023/1913|23 8|726|R.R.V.|FAC 23 8 SERVEIS PRESTATS<br>A LA LLAR DE JUBILATS|
+|F/2023/1914|1 000584|48,33|CREA SISTEMES<br>TELEMATICS SL|FAC 000584 PORTATIL<br>MIRIAM / CARREGADOR<br>LENOVO AC ADAPTER 65W<br>20V 3.25A|
+
+<!-- pàgina 23 -->
+
+|F/2023/1915|1 000585|263,19|CREA SISTEMES<br>TELEMATICS SL|FAC 000585 AULA<br>D'INFORMÀTICA GRA D'OR /<br>RATOLÍ USB/PS2 OPTIC<br>LOGITECH M90 S/N:<br>2314HS001HR9 /<br>INSTAL·LACIÓ ORDINADOR|
+|---|---|---|---|---|
+|F/2023/1916|1 000587|84,4|CREA SISTEMES<br>TELEMATICS SL|FAC 000587 GUARDIA<br>MUNICIPAL / REVISAR<br>FUNCIONAMENT SERVIDOR,<br>FINESTRES PENJADES.<br>CANVIAR MONITOR PER UN<br>ALTRE. REVIS|
+|F/2023/1917|NA<br>0123NA148<br>588|71,97|BLINKER ESPAÑA SAU|FAC 0123NA148588<br>AGLOMERADO ASFALTICO<br>EN FRIO N|
+|F/2023/1918|B_0420238<br>5407|54,98|R.V.S.A. ENTITAT<br>D'I.T.VEHICLES|FAC B_04202385407 ITV<br>VEHICLE 7573LJB|
+|F/2023/1919|01/2023|360|J.C.F. - FORN NOU|FAC 01/2023 AULA DE<br>FORMACIÓ I CULTURA -<br>CURS ANGLÈS|
+|F/2023/1920|01/2023|225|E.M.D.|FAC 01/2023 AULA DE<br>FORMACIÓ I CULTURA -<br>TALLER ENTRENAMENT DE<br>LA MEMÒRIA OCTUBRE 2023|
+|F/2023/1921|23.29|356|A.S.H.|FAC 23.29 AULA FORMACIÓ I<br>CULTURA - TALLERS<br>CISTELLERIA|
+|F/2023/1922|1/2023|180|N.P.P.|FAC 1/2023 AULA DE<br>FORMACIÓ I CULTURA -<br>TERTÚLIA LITERÀRIA<br>OCTUBRE 2023|
+|F/2023/1923|28/2023|225|M.C.F.A. - ARRELS DE<br>VIURE|FAC 28/2023 AULA DE<br>FORMACIÓ I CULTURA -<br>TALLER DE RIURETERÀPIA<br>OCTUBRE 2023|
+|F/2023/1924|01|630|C.M.G.|FAC 01 AULA DE FORMACIÓ I<br>CULTURA - PILATES I<br>HIPOPRESSIUS|
+|F/2023/1925|7|150|E.R.T.|FAC 7 AULA DE FORMACIÓ I<br>CULTURA - ZUMBA OCTUBRE<br>2023|
+|F/2023/1926|9|2384,4|BALENYA<br>SUPERMERCADO SL -<br>COALIMENT|FAC DESPESES COALIMENT<br>JULIOL, AGOST I SETEMBRE<br>2023|
+|F/2023/1928|01/2023|658,28|M.B.B.|FAC 01/2023 AULA FORMACIÓ<br>I CULTURA - PINTURA<br>OCTUBRE 2023|
+
+<!-- pàgina 24 -->
+
+|F/2023/1930|1|520,00|C.F.L.|FORMACIÓ I ASSESORAMENT<br>EN FUNCIÓ PÚBLICA|
+|---|---|---|---|---|
+|||136,02|AGENCIA TRIBUTARIA<br>DE CATALUNYA|IMPOST SOBRE LES<br>EMISSIONS DE CO2 DELS<br>VEHICLES|
+
+
+**L’ ALCALDE** 
+
+# **LA SECRETÀRIA**
+
