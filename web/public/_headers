@@ -16,7 +16,9 @@
   Content-Disposition: inline
 
 # El corpus en text pla es pot cachejar: només canvia quan canvia la ingesta.
+# El tipus només es força als markdown; els índexs han de seguir sent JSON.
+/text/*/*.md
+  Content-Type: text/markdown; charset=utf-8
 /text/*
   Cache-Control: public, max-age=3600
-  Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
