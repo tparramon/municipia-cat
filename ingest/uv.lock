@@ -1216,13 +1216,17 @@ docling = [
     { name = "docling" },
 ]
 extract = [
+    { name = "certifi" },
     { name = "pymupdf" },
+    { name = "pymupdf4llm" },
 ]
 
 [package.metadata]
 requires-dist = [
+    { name = "certifi", marker = "extra == 'extract'" },
     { name = "docling", marker = "extra == 'docling'" },
     { name = "pymupdf", marker = "extra == 'extract'" },
+    { name = "pymupdf4llm", marker = "extra == 'extract'" },
 ]
 provides-extras = ["extract", "docling"]
 

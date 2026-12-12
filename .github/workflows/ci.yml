@@ -31,4 +31,9 @@ jobs:
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
-      - run: uv run python -m municipia.cli resum
+          python-version: '3.13'
+      # L'extra `extract` porta PyMuPDF i certifi: sense ells el modul no
+      # arrenca i el resum no es pot provar.
+      - run: uv sync --extra extract
+      - run: uv run --extra extract python -m municipia.cli resum
+      - run: uv run --extra extract python -m municipia.cli estat 08017
