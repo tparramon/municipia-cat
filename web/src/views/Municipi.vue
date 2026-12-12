@@ -91,6 +91,13 @@ async function copia() {
           >
             Web de l'ajuntament ↗
           </a>
+          <RouterLink
+            v-if="resum?.documents"
+            class="boto-pla"
+            :to="`/cerca?municipi=${municipi.ine}`"
+          >
+            Cerca dins del text
+          </RouterLink>
         </div>
       </header>
 
