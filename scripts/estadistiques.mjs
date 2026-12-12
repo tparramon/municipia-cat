@@ -34,6 +34,7 @@ const municipis = Object.entries(resum).map(([ine, r]) => {
     amb_dades: ambDades,
     amb_pagina: ambPagina,
     cobertura: r.seccions ? Math.round(((ambDades + ambPagina) / r.seccions) * 100) : 0,
+    tipus: r.tipus ?? 0,
     documents_per_mil: poblacio ? Math.round((documents / poblacio) * 1000 * 10) / 10 : null,
     pagines_per_mil: poblacio ? Math.round((pagines / poblacio) * 1000) : null,
     revisat: r.revisat ?? null,
@@ -57,6 +58,7 @@ const sortida = {
   // habitant (que és on es veu l'esforç real d'un ajuntament petit).
   mes_documents: [...municipis].sort((a, b) => b.documents - a.documents),
   mes_pagines: [...municipis].sort((a, b) => b.pagines - a.pagines),
+  mes_varietat: [...municipis].sort((a, b) => b.tipus - a.tipus || b.documents - a.documents),
   mes_per_habitant: [...municipis]
     .filter((m) => m.documents_per_mil !== null)
     .sort((a, b) => b.documents_per_mil - a.documents_per_mil),

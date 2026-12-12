@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25202",
+  "nom": "Senterada",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "http://www.senterada.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/senterada/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-d557ca",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-09-05",
+   "url": "https://cido.diba.cat/oposicions/13550496",
+   "pdf": "https://www.boe.es/boe/dias/2024/11/22/pdfs/BOE-A-2024-24406.pdf",
+   "fitxer": "documents/RP-2025-d557ca.md",
+   "pagines": 1,
+   "paraules": 192,
+   "sha256": "f01ce5f67bb57170",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

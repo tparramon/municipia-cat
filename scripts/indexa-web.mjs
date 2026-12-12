@@ -255,6 +255,10 @@ for (const [ine, dadesMunicipi] of municipis) {
   let seccionsTotals = 0
   let documentsTotals = 0
   let paginesTotals = 0
+  // Quants tipus de document diferents tenen contingut: la "varietat" d'un
+  // ajuntament és tan important com el volum, i no és el mateix 500 actes de
+  // ple que 20 documents de tipus diferents.
+  const tipusAmbContingut = new Set()
   const families = []
 
   for (const familia of cataleg.familes) {
@@ -314,6 +318,9 @@ for (const [ine, dadesMunicipi] of municipis) {
           }
         }
 
+        for (const t of entrades) {
+          if ((nDocuments > 0 || nPortal > 0) && t.id) tipusAmbContingut.add(t.id)
+        }
         documentsTotals += nDocuments + nPortal
         paginesTotals += resumSeccio?.pagines ?? 0
         for (const doc of pagina?.documents ?? []) {
@@ -387,6 +394,7 @@ for (const [ine, dadesMunicipi] of municipis) {
       amb_pagina: seccionsAmbPagina,
       documents: documentsTotals,
       pagines: paginesTotals,
+      tipus: tipusAmbContingut.size,
     },
     families,
   }
