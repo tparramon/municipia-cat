@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "43046",
+  "nom": "Conesa",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.conesa.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-fb50b1",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Conesa.",
+   "data": "2022-03-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3882/2022_11_3882_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3882/2022_11_3882_0.pdf",
+   "fitxer": "documents/CVL-2022-fb50b1.md",
+   "pagines": 11,
+   "paraules": 5127,
+   "sha256": "e85271b5f069d45d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}
