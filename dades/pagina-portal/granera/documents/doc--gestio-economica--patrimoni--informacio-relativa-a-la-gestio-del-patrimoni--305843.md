@@ -1,0 +1,558 @@
+---
+id: "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--305843"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+municipi: "08095"
+titol: "Gestió del patrimoni"
+url: "https://seu-e.cat/documents/3398199/18618578/Gesti%C3%B3+del+patrimoni/a2bae524-d8ca-4956-b7de-e410c33e7364"
+pdf: "https://seu-e.cat/documents/3398199/18618578/Gesti%C3%B3+del+patrimoni/a2bae524-d8ca-4956-b7de-e410c33e7364"
+pagines: 19
+paraules: 6050
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 1 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.A**<br>**PARCS I JARDINS**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|1|120103<br>11|ZONA VERDA C/ CASTELL, 23||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0<br>31/12/2017|0 00<br>AJUNTAMENT DE<br>GRANERA|||0<br>0|0<br>0|
+|**TOTAL S**|**ubepígraf:**|**I.1.A**<br>**PARCS I JARDINS**|||C. Adq.:<br>**0**|**0**<br>Dot.:||V.B.C.:|**0**||
+|||||||**0**<br>F.A.:<br>||V.C.|**0**||
+|2|6 552 68<br>120102<br>18|00||INSPECCIÓ FÍSICA O<br>INVENTARI|1 309 82<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA|||13.098,25|6.552,68|
+|||CAMÍ DE L'ESGLÉSIA<br>|||31/12/2017||||1.309,82|6.545,57|
+|3|26 019 03<br>120102<br>19|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE<br>GRANERA|||26.019,03|26.019,03|
+|||C/ CASTELL<br>|||31/12/2009<br>||||0|0|
+|4|11 328 92<br>120102<br>20|00||INSPECCIÓ FÍSICA O<br>INVENTARI|1 524 12<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA|||18.945,42|11.328,92|
+|||C/ MONISTROL|||31/12/2009||||1.524,12|7.616,50|
+|5|120102<br>21|CAMÍ DE CAL PEREZ||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2017|0 00<br>AJUNTAMENT DE<br>GRANERA<br>|||0<br>0|0<br>0|
+|6|120102<br>22<br>|CAMÍ DE LA NOVA<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2017<br>|0 00<br>AJUNTAMENT DE<br>GRANERA|||0<br>0|0<br>0|
+|7|15 536 06<br>120102<br>23<br>|00<br>CAMÍ DE LA CLOTA<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|19 661 11<br>0<br>31/12/2017<br>|0 00<br>AJUNTAMENT DE<br>GRANERA<br>|||196.611,46<br>19.661,11|15.536,06<br>181.075,40|
+|8|230 689 13<br>120102<br>24|00||INSPECCIÓ FÍSICA O<br>INVENTARI|35 206 36<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA|||352.063,72|230.689,13|
+
+<!-- pàgina 2 -->
+
+# **<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 2 
+
+**LLIBRE** 
+
+## **A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|||C/ NOU|||31/12/2015||||35.206,36|121.374,59|
+|9|120102<br>25<br>|CAMÍ DE LA CREU<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2017<br>|0 00<br>AJUNTAMENT DE<br>GRANERA<br>|||0<br>0|0<br>0|
+|10|5 501 7<br>120102<br>26|00||INSPECCIÓ FÍSICA O<br>INVENTARI|4 2 0<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA|||47.270,82|5.501,77|
+|||C/ LA CREU<br>|||31/12/2017<br>||||4.727,07|41.769,05|
+|11|952 8<br>120102<br>27|00||INSPECCIÓ FÍSICA O<br>INVENTARI|190 5<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA|||1.905,75|952,85|
+|||C/ VIC|||31/12/2017||||190,57|952,90|
+|12|120102<br>33|C/ CAL GIRA||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2017|0 00<br>AJUNTAMENT DE<br>GRANERA|||0<br>0|0<br>0|
+|**TOTAL S**|**ubepígraf:**|**I.1.B**<br>**PLACES I VIALS URBANS**|||C. Adq.:<br>**0**|**62.619,05**<br>Dot.:||V.B.C.:|**655.914,45**||
+|||||||**296.580,44**<br>F.A.:<br>||V.C.|**359.334,01**||
+|13|6 359 7<br>120104<br>28|00||INSPECCIÓ FÍSICA O<br>INVENTARI|529 86<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA|||7.948,00|6.359,77|
+|||CAMÍ DE LA RIERA|||31/12/2011||||529,86|1.588,23|
+|14|120104<br>29|CAMÍ DE TARTINYÀ||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2017|0 00<br>AJUNTAMENT DE<br>GRANERA<br>|||0<br>0|0<br>0|
+|15|120104<br>30|CAMÍ DEL PAS DE LES ILLES||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2017|0 00<br>AJUNTAMENT DE<br>GRANERA|||0<br>0|0<br>0|
+
+<!-- pàgina 3 -->
+
+# **<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 Pàg. 3 
+
+12:38 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.C**<br>**VIALS NO URBANS**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**<br>**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**<br>**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|16|120104<br>31||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE<br>GRANERA||||0|0|
+|||CAMÍ DEL MARCET||31/12/2017|||||0|0|
+|17|90 916 83<br>120104<br>32|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 0 2 83<br>0|0<br>AJUNTAMENT DE<br>GRANERA|00<br>|||256.092,74|90.916,83|
+|||CAMÍ RAL<br>||31/12/2015<br>|||||17.072,83|165.175,91|
+|18|1 154 6<br>120104<br>85|00|INSPECCIÓ FÍSICA O<br>INVENTARI|230 81<br>0|0|00|||3.462,29|1.154,68|
+|||CTRA. DE SANT LLORENÇ SAVALL||31/12/2018|||||230,81|2.307,61|
+|19|13 35<br>120104<br>88|00|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|3 058 39<br>0|0<br>AJUNTAMENT DE<br>GRANERA|00<br>|||45.875,94|13,35|
+|||POLÍGON 3 PARCELA 90 (CAMÍ<br>ACCÈS DIPÒSIT COLL DE LLEBRE)<br>||28/11/2018<br>|||||3.058,39|45.862,59|
+|20|5 196 2<br>120104<br>102|00|INSPECCIÓ FÍSICA O<br>INVENTARI|1 30 50<br>0|0|0|||25.957,56|5.196,24|
+|||CAMÍ DE MONISTROL DE CALDERS||31/12/2020|||||1.730,50|20.761,32|
+|**TOTAL S**|**ubepígraf:**|**I.1.C**<br>**VIALS NO URBANS**||C. Adq.:<br>**0**|Dot.:|**22.622,39**||V.B.C.:|**339.336,53**||
+||||||F.A.:<br>|**103.640,87**<br>||V.C.|**235.695,66**||
+|21|1 958 67<br>120105<br>104|00|ALTA PER OBRA EN<br>CURS|1 953 32<br>0|0|00|||29.299,84|1.958,67|
+|||CANALITZACIÓ TORRENT DE LA<br>FONT XICA||01/01/2021|||||1.953,32|27.341,17|
+|**TOTAL S**|**ubepígraf:**|**I.1.D**<br>**ALTRES BÉNS D'ÚS PÚBLIC**||C. Adq.:<br>**0**|Dot.:|**1.953,32**||V.B.C.:|**29.299,84**||
+||||||F.A.:|**1.958,67**||V.C.|**27.341,17**||
+
+<!-- pàgina 4 -->
+
+# **<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 4 
+
+## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+|**EPÍGRAF:**|**I.1**|**ÚS PÚBLIC**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**SUBEPÍGRAF:**|**I.1.D**|**ALTRES BÉNS D'ÚS PÚBLIC**||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRIP**|**CIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|**TOTAL Epígraf:**|**I.1**|**ÚS PÚBLIC**|||C. Adq.:<br>**0**|Dot.:|**87.194,76**||V.B.C.:|**1.024.550,82**||
+|||||||F.A.:|**402.179,98**||V.C.|**622.370,84**||
+
+<!-- pàgina 5 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 Pàg. 5 
+
+12:38 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|100101<br>1|||COMPRA|641,08|0 00<br>AJUNTAMENT DE<br>GRANERA||641,08|0|
+|||SOLAR CASA DE LA VILA|||05/03/2001|||0|641,08|
+|2|1 350 6<br>110101<br>2|300||COMPRA|229 43<br>1.282,16|0 00<br>AJUNTAMENT DE<br>GRANERA||11.472,33|1.350,63|
+|||CASA DE LA VILA|||05/03/2001|||229,43|10.121,70|
+|3|100101<br>3|||CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||SOLAR ARXIU (ANTIGUES<br>ESCOLES)<br>|||05/08/1961<br>|||0|0|
+|4|607 6<br>110101<br>4|00||CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|181 96<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA||9.098,83|607,65|
+|||ARXIU (ANTIGUES ESCOLES)|||05/08/1961|||181,96|8.491,18|
+|5|100101<br>5|||CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||SOLAR PLAÇA DE L'ESGLÈSIA|||26/04/2010|||0|0|
+|6|100101<br>6|||COMPRA|60,10|0 00<br>AJUNTAMENT DE<br>GRANERA||60,10|0|
+|||SOLAR POU D'AIGUA<br>PUIGDOMENECH<br>|||02/10/1967<br>|||0|60,10|
+|7|14 512 3<br>110105<br>7|00||INSPECCIÓ FÍSICA O<br>INVENTARI|3 38 63<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA||50.814,77|14.512,35|
+|||POU D'AIGUA PUIGDOMENCH|||31/12/2012|||3.387,63|36.302,42|
+
+<!-- pàgina 6 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 
+
+Data obtenció 17/10/2024 12:38 Pàg. 6 
+
+## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|8|100101<br>8|||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|AJUNTAMENT DE<br>GRANERA||0|0|
+|||SOLAR CAMÍ DE LA CLOTA|||19/04/2011|||0|0|
+|9|100101<br>9|||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||SOLAR DIPÒSIT COVA DELS<br>PENITENTS|||31/12/2017|||0|0|
+|10|110101<br>10|||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||MAGATZEM AMB DIPÒSIT LA COVA<br>DELS PENITENTS|||31/12/2017|||0|0|
+|11|110103<br>12|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||PARC INFANTIL DEL CASAL|||31/12/2017|||0|0|
+|12|110103<br>13|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||PARC INFANTIL DE LA PLAÇA DE<br>L'ESGLÈSIA|||31/12/2017|||0|0|
+|13|100101<br>14|||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|0|0 00<br>AJUNTAMENT DE<br>GRANERA||11.095,04|0|
+|||SOLAR CASAL DE GRANERA|||19/04/2011|||0|11.095,04|
+|14|49 326 7<br>110101<br>15|600||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|5 349 9<br>0|0 00<br>AJUNTAMENT DE<br>GRANERA||267.500,16|49.326,76|
+|||CASAL DE GRANERA|||19/04/2011|||5.349,97|218.173,40|
+
+<!-- pàgina 7 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 7 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|**TOTAL S**|**ubepígraf:**|**I.2.A**<br>**IMMOBLES**|||C. Adq.:<br>**1.983,34**|**9.148,99**<br>Dot.:||V.B.C.:|**350.682,31**||
+|||||||**65.797,39**<br>F.A.:||V.C.|**284.884,92**||
+|15|320201<br>16|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||0|0|
+|||ESTACIÓ TRENCAMENT DE<br>CÀRREGUES|||31/12/2003||||0|0|
+|16|320201<br>17|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||0|0|
+|||ESTACIÓ ELEVADORA DE<br>TANDINYÀ<br>|||31/12/2003<br>||||0|0|
+|17|46 820 8<br>320201<br>34|00||COMPRA|4 565 5<br>2.557,80|0 00|||71.042,21|46.820,83|
+|||ENLLUMENAT PÚBLIC|||31/12/2008||||4.565,57|24.221,38|
+|18|499 751 23<br>320201<br>35|00||COMPRA|1 201 88<br>15.032,22|0 00|||588.383,23|499.751,23|
+|||XARXA D'AIGUA POTABLE<br>|||31/12/2007||||17.201,88|88.632,00|
+|19|2 486 00<br>300102<br>36|00||COMPRA|2.486,00|0 00<br>AJUNTAMENT DE<br>GRANERA|||2.486,00|2.486,00|
+|||ELECTRÒNICA DE XARXA|||31/12/2017|CASA DE LA VILA|||0|0|
+|20|150 00<br>300103<br>37|00||COMPRA|150,00|0 00|||150,00|150,00|
+|||PROCESSADOR<br>|||31/12/2017<br>||||0|0|
+|21|608 79<br>320301<br>38|00||COMPRA|101 21<br>710,00|0 00|||710,00|608,79|
+|||PAELLA DE 500 PLATS I ESCALA<br>D'ALUMINI DE 3 GRAONS<br>|||31/12/2017||||101,21|101,21|
+|22|1 000 0<br>340102<br>39|00||COMPRA|1.000,00|0 00|||1.000,00|1.000,00|
+|||ESCENARI DE FUSTA AMB DUES<br>ESCALES (SALA POLIVALENT DEL|||31/12/2017||||0|0|
+
+<!-- pàgina 8 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 8 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|23|270 0<br>330102<br>40|800<br>2||COMPRA|29 92<br>300,00|0 00<br>AJUNTAMENT DE<br>GRANERA||300,00|270,08|
+|||ARMARIS ( 1 ALT I 1 BAIX)<br>|||31/12/2014<br>|CASA DE LA VILA<br>||29,92|29,92|
+|24|72 0<br>330102<br>41|200<br>1||COMPRA|98<br>80,00|0 00<br>AJUNTAMENT DE<br>GRANERA||80,00|72,02|
+|||ARMARI RACK<br>|||31/12/2014<br>|CASA DE LA VILA<br>||7,98|7,98|
+|25|135 0<br>330102<br>42|400<br>1||COMPRA|14 96<br>150,00|0 00<br>AJUNTAMENT DE<br>GRANERA||150,00|135,04|
+|||ARXIVADOR METÀL·LIC DE 6<br>CALAIXOS<br>|||31/12/2014<br>|CASA DE LA VILA<br>||14,96|14,96|
+|26|3 265 2<br>330102<br>43|00<br>25||COMPRA|361 1<br>3.627,00|0 00<br>AJUNTAMENT DE<br>GRANERA||3.627,00|3.265,29|
+|||CADIRES (23 TAPISSADES AMB<br>BRAÇOS I 2 DE DESPATX)<br>|||31/12/2014<br>|CASA DE LA VILA<br>||361,71|361,71|
+|27|450 1<br>330102<br>44|300<br>6||COMPRA|49 8<br>500,00|0 00<br>AJUNTAMENT DE<br>GRANERA||500,00|450,13|
+|||PRESTATGERIES DE 5 NIVELLS<br>|||31/12/2014<br>|CASA DE LA VILA<br>||49,87|49,87|
+|28|1 044 3<br>330102<br>45|100<br>5||COMPRA|115 69<br>1.160,00|0 00<br>AJUNTAMENT DE<br>GRANERA||1.160,00|1.044,31|
+|||TAULES (3 RECTANGULARS, 1<br>OVALADA GRAN I 1 TAULETA<br>|||31/12/2014<br>|CASA DE LA VILA<br>||115,69|115,69|
+|29|108 0<br>330102<br>46|300<br>1||COMPRA|11 9<br>120,00|0 00<br>AJUNTAMENT DE<br>GRANERA||120,00|108,03|
+|||ARMARI RACK|||31/12/2014|ARXIU||11,97|11,97|
+|30|225 0<br>330102<br>47|600<br>1||COMPRA|24 94<br>250,00|0 00<br>AJUNTAMENT DE<br>GRANERA||250,00|225,06|
+|||ARMARI-PRESTATGERIA|||31/12/2014|ARXIU||24,94|24,94|
+
+<!-- pàgina 9 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+17/10/2024 12:38 9 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|31|330102<br>48|||COMPRA|450,00|AJUNTAMENT DE<br>GRANERA||1.277,64|488,10|
+|||PRESTATGERIES METÀL·LIQUES<br>|||31/12/2014<br>|ARXIU<br>||127,64|789,54|
+|32|225 0<br>330102<br>49|600<br>2||COMPRA|24 94<br>250,00|0 00<br>AJUNTAMENT DE<br>GRANERA||250,00|225,06|
+|||TAULES RECTANGULARS<br>|||31/12/2014<br>|ARXIU<br>||24,94|24,94|
+|33|144 0<br>330102<br>50|400<br>2||COMPRA|15 96<br>160,00|0 00<br>AJUNTAMENT DE<br>GRANERA||160,00|144,04|
+|||ARMARIS RACK|||31/12/2014|EL CASAL||15,96|15,96|
+|34|288 0<br>330102<br>51|800<br>32||COMPRA|31 92<br>320,00|0 00<br>AJUNTAMENT DE<br>GRANERA||320,00|288,08|
+|||CABALLETS DE FUSTA, PLEGABLES<br>|||31/12/2014<br>|EL CASAL<br>||31,92|31,92|
+|35|1 944 5<br>330102<br>52|900<br>180||COMPRA|215 41<br>2.160,00|0 00<br>AJUNTAMENT DE<br>GRANERA||2.160,00|1.944,59|
+|||CADIRES DE PLÀSTIC<br>|||31/12/2014<br>|EL CASAL<br>||215,41|215,41|
+|36|234 0<br>330102<br>53|700<br>13||COMPRA|25 93<br>260,00|0 00<br>AJUNTAMENT DE<br>GRANERA||260,00|234,07|
+|||SOBRES DE TAULA<br>|||31/12/2014<br>|EL CASAL<br>||25,93|25,93|
+|37|742 7<br>330102<br>54|200<br>16||COMPRA|82 28<br>825,00|0 00<br>AJUNTAMENT DE<br>GRANERA||825,00|742,72|
+|||TAULES (15 OVALADES DE PLÀSTIC<br>I 1 TAULA GRAN AMB ALA)<br>|||31/12/2014<br>|EL CASAL<br>||82,28|82,28|
+|38|315 0<br>330105<br>55|900<br>1||COMPRA|34 91<br>350,00|0 00<br>AJUNTAMENT DE<br>GRANERA||350,00|315,09|
+|||TAULA DE BILLAR<br>|||31/12/2014<br>|EL CASAL<br>||34,91|34,91|
+|39|360 1<br>330105<br>56|000<br>2||COMPRA|39 90<br>400,00|0 00<br>AJUNTAMENT DE<br>GRANERA||400,00|360,10|
+
+<!-- pàgina 10 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 
+
+Data obtenció 17/10/2024 12:38 Pàg. 10 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TAULES DE PING-PONG,<br>PLEGABLES<br>|||31/12/2014<br>|EL CASAL<br>||39,90|39,90|
+|40|331 1<br>300101<br>57|400||COMPRA|11 0<br>308,00|0 00<br>AJUNTAMENT DE<br>GRANERA||352,28|331,14|
+|||IMPRESSORA|||31/12/2010|CASA DE LA VILA||11,07|21,14|
+|41|300 0<br>300101<br>58|000||COMPRA|300,00|0 00<br>AJUNTAMENT DE<br>GRANERA||300,00|300,00|
+|||ORDINADOR PERSONAL<br>|||31/12/2017|CASA DE LA VILA<br>||0|0|
+|42|300 0<br>300101<br>59|000||COMPRA|300,00|0 00<br>AJUNTAMENT DE<br>GRANERA||300,00|300,00|
+|||ORDINADOR PERSONAL|||31/12/2017|CASA DE LA VILA||0|0|
+|43|150 0<br>300101<br>60|000||COMPRA|150,00|0 00<br>AJUNTAMENT DE<br>GRANERA||150,00|150,00|
+|||SAI|||31/12/2014|ARXIU||0|0|
+|44|2 409 3<br>300101<br>61|800||COMPRA|500,00|0 00<br>AJUNTAMENT DE<br>GRANERA||2.409,38|2.409,38|
+|||SERVIDOR|||31/12/2014|ARXIU||0|0|
+|45|150 0<br>300101<br>62|000||COMPRA|150,00|0 00<br>AJUNTAMENT DE<br>GRANERA||150,00|150,00|
+|||SAI<br>|||31/12/2014|EL CASAL<br>||0|0|
+|46|160 0<br>330201<br>63|000||COMPRA|160,00|0 00<br>AJUNTAMENT DE<br>GRANERA||160,00|160,00|
+|||TRITURADORA DE PAPER|||31/12/2014|CASA DE LA VILA||0|0|
+|47|115 0<br>330201<br>64|000||COMPRA|115,00|0 00<br>AJUNTAMENT DE<br>GRANERA||115,00|115,00|
+|||PANTALLA AMB COMANDAMENT A<br>DISTANCIA|||31/12/2014|EL CASAL||0|0|
+
+<!-- pàgina 11 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 
+
+Data obtenció 17/10/2024 12:38 Pàg. 11 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|48|330201<br>65|||COMPRA|450,00|AJUNTAMENT DE<br>GRANERA||450,00|450,00|
+|||POJECTOR<br>|||31/12/2014<br>|EL CASAL<br>||0|0|
+|49|108 0<br>330202<br>66|300||COMPRA|11 9<br>120,00|0 00<br>AJUNTAMENT DE<br>GRANERA||120,00|108,03|
+|||DESHUMIFICADOR<br>|||31/12/2014<br>|CASA DE LA VILA<br>||11,97|11,97|
+|50|108 0<br>330202<br>67|300||COMPRA|11 9<br>120,00|0 00<br>AJUNTAMENT DE<br>GRANERA||120,00|108,03|
+|||DESHUMIFICADOR<br>|||31/12/2014<br>|ARXIU<br>||11,97|11,97|
+|51|675 2<br>330202<br>68|000||COMPRA|4 80<br>750,00|0 00<br>AJUNTAMENT DE<br>GRANERA||750,00|675,20|
+|||EQUIP DE CONDENSADORS DE<br>REACTIVA<br>|||31/12/2014|EL CASAL<br>||74,80|74,80|
+|52|649 0<br>330202<br>69|00||COMPRA|649,00|0 00<br>AJUNTAMENT DE<br>GRANERA||649,00|649,00|
+|||NEVERA HORITZONTAL PER<br>AMPOLLES, INOX. (3<br>|||31/12/2011<br>|EL CASAL<br>||0|0|
+|53|225 0<br>320101<br>70|00||COMPRA|25 00<br>300,00|0 00<br>AJUNTAMENT DE<br>GRANERA||300,00|225,06|
+|||2 DESBROSSADORES|||31/12/2014|EL CASAL||25,00|74,94|
+|54|45 0<br>340101<br>71|100||COMPRA|5 00<br>60,00|0 00<br>AJUNTAMENT DE<br>GRANERA||60,00|45,01|
+|||2 ALTAVEUS<br>|||31/12/2014<br>|CASA DE LA VILA<br>||5,00|14,99|
+|55|300 0<br>340101<br>72|600||COMPRA|33 33<br>400,00|0 00<br>AJUNTAMENT DE<br>GRANERA||400,00|300,06|
+|||2 ALTAVEUS AMB PEUS<br>|||31/12/2014<br>|EL CASAL<br>||33,33|99,94|
+|56|210 0<br>340101<br>73|300||COMPRA|23 33<br>280,00|0 00<br>AJUNTAMENT DE<br>GRANERA||280,00|210,03|
+
+<!-- pàgina 12 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 
+
+Data obtenció 17/10/2024 12:38 Pàg. 12 
+
+**LLIBRE** 
+
+## **A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||AMPLIFICADOR|||31/12/2014|EL CASAL||23,33|69,97|
+|57|172 4<br>340101<br>74|900||COMPRA|19 16<br>230,00|0 00<br>AJUNTAMENT DE<br>GRANERA||230,00|172,49|
+|||ETAPA DE POTENCIA<br>|||31/12/2014<br>|EL CASAL<br>||19,16|57,51|
+|58|74 9<br>340101<br>75|00||COMPRA|8 33<br>100,00|0 00<br>AJUNTAMENT DE<br>GRANERA||100,00|74,99|
+|||2 MICRÒFONS INALÀMBRICS<br>|||31/12/2014<br>|EL CASAL<br>||8,33|25,01|
+|59|1 254 8<br>320103<br>76|700||COMPRA|208 50<br>1.463,37|0 00<br>AJUNTAMENT DE<br>GRANERA||1.463,37|1.254,87|
+|||ANTENA I REPETIDOR FIBRA<br>ÒPTICA (A LA TEULADA)<br>|||31/12/2017<br>|ARXIU<br>||208,50|208,50|
+|60|1 255 4<br>320103<br>77|00||COMPRA|208 59<br>1.464,00|0 00<br>AJUNTAMENT DE<br>GRANERA||1.464,00|1.255,41|
+|||ANTENA I REPETIDOR FIBRA<br>ÒPTICA (A LA TEULADA)|||31/12/2017|EL CASAL<br>||208,59|208,59|
+|61|310101<br>78|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||B-5164-AJ<br>|||31/12/2017|||0|0|
+|62|4 145 7<br>300102<br>81|00||ALTA PER OBRA EN<br>CURS|3.410,28|0 00<br>AJUNTAMENT DE<br>GRANERA||4.145,73|4.145,73|
+|||NODES I XARXA PER A CONEXIÓ<br>FIBRA ÒPTICA<br>|||31/12/2018|EL CASAL<br>||0|0,00|
+|63|14 373 5<br>300102<br>82|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE<br>GRANERA||14.373,59|14.373,59|
+|||ENLLAÇ DE COMUNICACIONS<br>ENTRE ELS MUNICIPIS DE CALDES<br>|||31/12/2018<br>|CASA DE LA VILA<br>||0|0|
+|64|513 8<br>340101<br>84|00||ALTA PER OBRA EN<br>CURS|102 2<br>1.232,74|0 00<br>AJUNTAMENT DE<br>GRANERA||1.232,74|513,88|
+
+<!-- pàgina 13 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 
+
+Data obtenció 17/10/2024 12:38 Pàg. 13 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TELÓ PER PROJECCIONS|||31/12/2018|EL CASAL<br>||102,72|718,86|
+|65|330201<br>86|||ALTA PER OBRA EN<br>CURS|0|0 00<br>AJUNTAMENT DE<br>GRANERA||0|0|
+|||PROJECTOR<br>|||31/12/2018<br>|EL CASAL<br>||0|0|
+|66|29 0<br>340101<br>87|100||ALTA PER OBRA EN<br>CURS|5 80<br>69,70|0 00<br>AJUNTAMENT DE<br>GRANERA||69,70|29,01|
+|||ALTAVEU I SOPORT<br>|||31/12/2018<br>|EL CASAL<br>||5,80|40,69|
+|67|52 454 3<br>320201<br>90|500||CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|16 668 19<br>0|0 00||250.023,21|52.454,35|
+|||CONSTRUCCIÓ DIPÒSIT DE COLL<br>DE LLEBRE I ESCOMESA<br>|||28/11/2018<br>|||16.668,19|197.568,86|
+|68|922 6<br>300101<br>94|00||COMPRA|18 05<br>940,72|0 00<br>AJUNTAMENT DE<br>GRANERA||940,72|922,67|
+|||ORDINADOR PERSONAL HP<br>PRODESK 400 15<br>|||30/01/2020<br>|CASA DE LA VILA<br>||18,05|18,05|
+|69|922 6<br>300101<br>95|400||COMPRA|18 0<br>940,71|0 00<br>AJUNTAMENT DE<br>GRANERA||940,71|922,64|
+|||ORDINADOR PERSONAL HP<br>PRODESK 400 15<br>|||30/01/2020<br>|CASA DE LA VILA<br>||18,07|18,07|
+|70|787 2<br>320101<br>97|900||COMPRA|242 50<br>2.910,05|0 00<br>AJUNTAMENT DE<br>GRANERA||2.910,05|787,29|
+|||TRACTOR TALLA-GESPA|||03/10/2020|EL CASAL||242,50|2.122,76|
+|71|146 9<br>300101<br>98|400||COMPRA|3 06<br>184,00|0 00<br>AJUNTAMENT DE<br>GRANERA||184,00|146,94|
+|||PANTALLA ORDINADOR HP 23"<br>|||22/10/2020<br>|CASA DE LA VILA<br>||37,06|37,06|
+|72|412 0<br>330102<br>99|200<br>54||COMPRA|126 59<br>1.265,90|0 00<br>AJUNTAMENT DE<br>GRANERA||1.265,90|412,02|
+
+<!-- pàgina 14 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 
+
+17/10/2024 12:38 
+
+Pàg. 14 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|||CADIRES PLEGABLES I CARRETÓ<br>PER TRANSPORTAR<br>|||30/09/2020<br>|EL CASAL<br>|||126,59|853,88|
+|73|417 8<br>330202<br>100|00||ALTA PER OBRA EN<br>CURS|139 16<br>1.391,64|0 00<br>AJUNTAMENT DE<br>GRANERA|||1.391,64|417,86|
+|||ESTUFA PELLET PER EL CASAL<br>|||31/12/2020<br>|EL CASAL<br>|||139,16|973,78|
+|74|2 767 5<br>340102<br>101|300||ALTA PER OBRA EN<br>CURS|921 6<br>4.608,36|0 00|||4.608,36|2.767,53|
+|||LLUMENARIA NADAL<br>|||31/12/2020<br>||||921,67|1.840,83|
+|75|908 6<br>300101<br>103|600||ALTA PER OBRA EN<br>CURS|453 1<br>1.814,85|0 00<br>AJUNTAMENT DE<br>GRANERA|||1.814,85|908,66|
+|||EQUIP INFORMÀTIC PER A<br>TREBALL REMOT<br>|||31/12/2021<br>|CASA DE LA VILA<br>|||453,71|906,19|
+|76|989 1<br>300101<br>105|00||COMPRA|806 38<br>1.818,57|0 00<br>AJUNTAMENT DE<br>GRANERA|||3.225,53|989,19|
+|||IMPRESSORA MINOLTA BIZHUB<br>C257I<br>|||08/08/2022<br>|CASA DE LA VILA<br>|||806,38|2.236,34|
+|77|613 9<br>330102<br>108|00<br>1||ALTA PER OBRA EN<br>CURS|612 28<br>6.122,84|0 00<br>AJUNTAMENT DE<br>GRANERA|||6.122,84|613,95|
+|||CARPES, TAULES, CADIRES I<br>CARRO DESMUNTABLE PEL CASAL<br>|||31/12/2022<br>|EL CASAL<br>|||612,28|5.508,89|
+|78|521 9<br>320201<br>111|00||ALTA PER OBRA EN<br>CURS|521 99<br>7.829,91|0 00|||7.829,91|521,99|
+|||ENLLUMENAT C. DE LA CLOTA<br>|||01/01/2023<br>||||521,99|7.307,92|
+|79|53 6<br>330108<br>112|600<br>FONT PLACETA D'EN VILATOBÀ||ALTA PER OBRA EN<br>CURS|105 8<br>847,00<br>30/06/2023|0 00|||847,00<br>105,87|53,66<br>793,34|
+|**TOTAL S**|**ubepígraf:**|**I.2.C**<br>**MOBLES**|||C. Adq.:<br>**77.054,66**|**44.505,68**<br>Dot.:||V.B.C.:|**988.210,59**||
+|||||||**651.553,32**<br>F.A.:||V.C.|**336.657,27**||
+
+<!-- pàgina 15 -->
+
+# **<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 15 
+
+|**A**<br>**LLIBRE**||**LIBRO A: BIENES, DE**|**RECHOS Y OBLIGACIONES DEL**|**ENTE LOCAL**||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**EPÍGRAF:**|**I.2**|**SERVEI PÚBLIC**||||||||||
+|**SUBEPÍGRAF:**|**I.2.C**|**MOBLES**||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRI**|**PCIÓ**|**C. COST**|**D- ALTA**|**UBICACIÓ**|||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|**TOTAL Epígraf:**|**I.2**|**SERVEI PÚBLIC**||C. Adq.:<br>**79.038,00**||Dot.:|**53.654,67**||V.B.C.:|**1.338.892,90**||
+|||||||F.A.:|**717.350,71**||V.C.|**621.542,19**||
+
+<!-- pàgina 16 -->
+
+# **<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 16 
+
+|**A**<br>**LLIBRE**||**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL**|**ENTE LOCAL**|||||
+|---|---|---|---|---|---|---|---|---|---|
+|**EPÍGRAF:**|**III.2**|**DRETS REALS**||||||||
+|**SUBEPÍGRAF:**||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+||**DESCRIPC**|**IÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**<br>|**ESPAI**<br>|**DOT. AMORT**|**V.C.**|
+|100102<br>109<br>1|SOLAR DI|PÒSIT COLL DE LLEBRE||CESSIÓ D'ÚS<br>TEMPORAL|0<br>01/01/2022|0|00|0<br>0|0<br>0|
+|**TOTAL Subepígraf:**|||||C. Adq.:<br>**0**|Dot.:|**0**<br>V.B.C.:|**0**||
+|||||||F.A.:|**0**<br>V.C.|**0**||
+|**TOTAL Epígraf:**|**III.2**|**DRETS REALS**|||C. Adq.:<br>**0**|Dot.:<br>F.A.:|**0**<br>V.B.C.:<br>**0**<br>V.C.|**0**<br>**0**||
+
+<!-- pàgina 17 -->
+
+**<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 17 
+
+|**LLIBRE**|**A**<br>|**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|1|2 920 76<br>300102<br>79|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0<br>AJUNTAMENT DE<br>GRANERA|00<br>|||2.920,76|2.920,76|
+|||MATERIAL XARXA<br>|||19/09/2018<br>|CASA DE LA VILA<br>||||0|0|
+|2|201 29<br>320101<br>80|00||INSPECCIÓ FÍSICA O<br>INVENTARI|34 00<br>0|0<br>AJUNTAMENT DE<br>GRANERA|00<br>|||408,01|201,29|
+|||BOMBA SUBMERGIBLE<br>|||30/01/2018<br>|EL CASAL<br>||||34,00|206,72|
+|3|657 29<br>330102<br>91|00<br>2||COMPRA|148 83<br>1.488,30|0<br>AJUNTAMENT DE<br>GRANERA|00<br>|||1.488,30|657,29|
+|||1 TAULA D'ESCRIPTORI, 1 TAULA<br>DE REUNIONS, BUCK 3 CALAIXOS<br>|||02/08/2019<br>|ARXIU<br>||||148,83|831,01|
+|4|47 69<br>330102<br>92|00<br>1||COMPRA|10 80<br>108,00|0<br>AJUNTAMENT DE<br>GRANERA|0<br>|||108,00|47,69|
+|||CADIRA DESPATX  TAPISSAT<br>NEGRE|||02/08/2019|CASA DE LA VILA||||10,80|60,31|
+|**TOTAL S**|**ubepígraf:**||||C. Adq.:<br>**1.596,30**|Dot.:|**193,63**||V.B.C.:|**4.925,07**||
+|||||||F.A.:|**3.827,03**||V.C.|**1.098,04**||
+|**TOTAL E**|**pígraf:**|**III.3**<br>**MOBLES**|||C. Adq.:<br>**1.596,30**|Dot.:<br>F.A.:|**193,63**<br>**3.827,03**||V.B.C.:<br>V.C.|**4.925,07**<br>**1.098,04**||
+
+<!-- pàgina 18 -->
+
+# **<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 18 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+|**EPÍGRAF:**|**III.4**|**DRETS DE PROPIETAT IMMATERIAL**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**SUBEPÍGRAF:**|**III.4.A**|**PROPIETAT INTEL·LECTUAL**|||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRIP**|**CIÓ**<br>**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|302 46<br>400101<br>83<br>1|00||ALTA PER OBRA EN<br>CURS|60 46<br>604,60|0|00|||604,60|302,46|
+||REDACC<br>TEULAD|IÓ MEM. REHABILITACIÓ<br>A I ESCALA ESGLÉSIA||31/12/2018|||||60,46|302,14|
+|**TOTAL Subepígraf:**|**III.4.A**|**PROPIETAT INTEL·LECTUAL**||C. Adq.:<br>**604,60**|Dot.:|**60,46**||V.B.C.:|**604,60**||
+||||||F.A.:|**302,46**||V.C.|**302,14**||
+|**TOTAL Epígraf:**|**III.4**|**DRETS DE PROPIETAT IMMATERIAL**||C. Adq.:<br>**604,60**|Dot.:|**60,46**||V.B.C.:|**604,60**||
+||||||F.A.:|**302,46**||V.C.|**302,14**||
+
+<!-- pàgina 19 -->
+
+# **<mark>0950-Ajuntament de Granera</mark>** 
+
+Data obtenció 17/10/2024 12:38 Pàg. 19 
+
+## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+|**EPÍGRAF:**|**III.4**|**DRETS DE PROPIETAT IMMATERIAL**|||||||
+|---|---|---|---|---|---|---|---|---|
+|**SUBEPÍGRAF:**|**III.4.A**|**PROPIETAT INTEL·LECTUAL**|||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRIP**|**CIÓ**<br>**C. COST**|**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|**TOTAL LLIBRE:**|**A**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENT**|C. Adq.:<br>**81.238,90**|Dot.:|**141.103,52**|V.B.C.:|**2.368.973,39**||
+|||||F.A.:|**1.123.660,18**|V.C.|**1.245.313,21**||
+

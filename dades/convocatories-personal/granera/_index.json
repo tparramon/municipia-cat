@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "08095",
+  "nom": "Granera",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "http://www.granera.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-8b047f",
+   "titol": "1 plaça de Peó de comeses múltiples",
+   "data": "2024-12-13",
+   "url": "https://cido.diba.cat/oposicions/16014803",
+   "pdf": "https://www.boe.es/boe/dias/2023/12/26/pdfs/BOE-A-2023-26287.pdf",
+   "fitxer": "documents/CP-2024-8b047f.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "24863194a75b88a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-22fdc3",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-03-30",
+   "url": "https://cido.diba.cat/oposicions/13591491",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/27/pdfs/BOE-A-2022-22589.pdf",
+   "fitxer": "documents/CP-2023-22fdc3.md",
+   "pagines": 1,
+   "paraules": 206,
+   "sha256": "ea8fc9e7a6fd9a3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2021-fa05ed",
+   "titol": "1 plaça de Peó de serveis de manteniment, projecte de neteja de les fonts del municipi (PFO)",
+   "data": "2021-10-22",
+   "url": "https://cido.diba.cat/oposicions/11377399",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2020-ad8acf",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2020-09-16",
+   "url": "https://cido.diba.cat/oposicions/10450590",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010428.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2",
+   "fitxer": "documents/CP-2020-ad8acf.md",
+   "pagines": 7,
+   "paraules": 3078,
+   "sha256": "21a50e2b248fbbae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}

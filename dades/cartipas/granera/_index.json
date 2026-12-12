@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08095",
+  "nom": "Granera",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "http://www.granera.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2023-40f3a2",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-07-27",
+   "url": "https://cido.diba.cat/normativa_local/15777377",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3488324",
+   "fitxer": "documents/CT-2023-40f3a2.md",
+   "pagines": 1,
+   "paraules": 339,
+   "sha256": "852f4643766b1f4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2019-630a40",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-08-08",
+   "url": "https://cido.diba.cat/normativa_local/9042242",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012576.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2",
+   "fitxer": "documents/CT-2019-630a40.md",
+   "pagines": 2,
+   "paraules": 526,
+   "sha256": "f6aee81f60f5fcdb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2016-a2496a",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2016-08-16",
+   "url": "https://cido.diba.cat/normativa_local/6126535",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015017677.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2",
+   "fitxer": "documents/CT-2016-a2496a.md",
+   "pagines": 1,
+   "paraules": 264,
+   "sha256": "43189c01bdd1a165",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
