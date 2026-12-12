@@ -30,7 +30,11 @@ test('cada document publicat té el fitxer i la font', opcions, () => {
     for (const doc of cataleg.documents) {
       const fitxer = new URL(doc.fitxer.replace(/^\//, ''), ARREL)
       assert.ok(existsSync(fitxer), `falta el text de ${doc.id}`)
-      assert.ok(String(doc.url ?? '').startsWith('http'), `${doc.id} sense font oficial`)
+      // Tota entrada ha de poder-se contrastar: o té enllaç oficial, o diu
+      // dins de quin document del portal és el text, o per què no n'hi ha.
+      const teFont =
+        String(doc.origen ?? '').length > 0 || Boolean(doc.dins_de) || Boolean(doc.motiu)
+      assert.ok(teFont, `${doc.id} sense font ni motiu`)
       const text = readFileSync(fitxer, 'utf8')
       assert.ok(text.startsWith('---\n'), `el text de ${doc.id} no porta frontmatter`)
     }

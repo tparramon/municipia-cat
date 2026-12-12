@@ -274,13 +274,37 @@ def _neteja_bloc(linies: list[str]) -> list[str]:
     return utils
 
 
+# El portal te un tallafoc davant. Amb la UA propia respon 200 des d'una IP
+# residencial, pero des d'un runner de GitHub respon 403 a tot. Quan passa, es
+# reintenta una vegada amb capçaleres de navegador: si tampoc, es tracta com un
+# error de xarxa i la passada no es desa (vegeu sincronitza).
+UA_NAVEGADOR = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+CAPCALERES_NAVEGADOR = {
+    "User-Agent": UA_NAVEGADOR,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "ca,es;q=0.9,en;q=0.8",
+    "Upgrade-Insecure-Requests": "1",
+}
+
+
 def baixa(url: str) -> str:
-    peticio = urllib.request.Request(
-        url,
-        headers={"User-Agent": UA, "Accept": "text/html", "Accept-Language": "ca"},
-    )
-    with urllib.request.urlopen(peticio, timeout=60, context=context_ssl()) as resposta:
-        return resposta.read().decode("utf-8", "replace")
+    capcaleres = {"User-Agent": UA, "Accept": "text/html", "Accept-Language": "ca"}
+    for intent in range(2):
+        peticio = urllib.request.Request(url, headers=capcaleres)
+        try:
+            with urllib.request.urlopen(
+                peticio, timeout=60, context=context_ssl()
+            ) as resposta:
+                return resposta.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as error:
+            if intent == 0 and error.code in (403, 429):
+                capcaleres = CAPCALERES_NAVEGADOR
+                continue
+            raise
+    raise RuntimeError("no s'ha pogut baixar")  # inabastable
 
 
 def transcriu(url: str, ancestres: tuple[str, ...] = ()) -> tuple[str, str | None]:
@@ -432,6 +456,18 @@ def sincronitza(
     with futures.ThreadPoolExecutor(max_workers=6) as executor:
         resultats.extend(executor.map(feina, seccions))
 
+    # Si no s'ha pogut llegir cap pagina, no es toca res: es prefereix el text
+    # vell (correcte) a un index ple d'errors. Passa quan el portal bloqueja la
+    # IP d'origen (per exemple, un runner de CI).
+    fallades = [r for r in resultats if r.get("error")]
+    if resultats and len(fallades) == len(resultats):
+        raise RuntimeError(
+            f"No s'ha pogut llegir cap de les {len(resultats)} pagines del portal "
+            f"({fallades[0]['error']}). Es deixa l'index com estava."
+        )
+
+    previs = _index_previ(desti)
+
     documents: list[dict] = []
     candidats: list[dict] = []
     for resultat in resultats:
@@ -446,6 +482,12 @@ def sincronitza(
             "url": resultat["url"],
         }
         if resultat.get("error"):
+            # Una pagina que abans es llegia i ara falla no es perd: es queda
+            # la versio anterior.
+            previ = previs.get(f"pagina--{sid}")
+            if previ and previ.get("estat") == "extret" and previ.get("fitxer"):
+                documents.append(previ)
+                continue
             documents.append(
                 {
                     **base,

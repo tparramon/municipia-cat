@@ -149,3 +149,21 @@ no hi publica res). El recompte de cobertura en diu les tres xifres.
 dir que no en té amagaria el que sí que hi és. L'agent i la persona han de poder
 distingir "aquí hi ha documents per llegir" de "aquí el portal només explica
 què hi hauria d'haver".
+
+## 14. El corpus també es publica en text pla, i una passada fallida no es desa
+
+**Decisió.** `npm run publica` genera `web/public/text/` amb un índex per
+municipi i un fitxer markdown per document, més `llms.txt`, `robots.txt` i
+`sitemap.xml`. El text no s'ha de llegir del bundle de Vue ni cal instal·lar el
+MCP: un agent el baixa amb `curl`.
+
+**Per què.** L'objectiu és que el corpus serveixi tant a persones com a agents.
+Un bundle JavaScript no és una API, i el MCP exigeix un client que el sàpiga
+arrencar. Un fitxer markdown amb frontmatter sí que és el mínim comú.
+
+**I la segona part.** Si una passada de `pagines` no aconsegueix llegir cap
+pàgina (el portal respon 403 des d'una IP de datacenter), `sincronitza` peta
+abans d'escriure res. Abans, la passada reescrivia l'índex amb 135 errors i
+esborrava els `.md` no referenciats: una fallada de xarxa podia destruir la
+feina. Ara, a més, una pàgina que abans es llegia i ara falla conserva la
+versió anterior.

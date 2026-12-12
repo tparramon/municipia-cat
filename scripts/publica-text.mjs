@@ -13,7 +13,7 @@
 // tornen a crear iguals. La font de veritat continua sent `dades/`.
 
 import { createHash } from 'node:crypto'
-import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
+import { cp, mkdir, open, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -76,10 +76,31 @@ for (const tipus of await readdir(DADES)) {
         paraules: doc.paraules ?? null,
         pagines: doc.pagines ?? null,
         estat: doc.estat,
+        // Les posicions sense text (no-publicada, modificada) expliquen el
+        // motiu: és informació útil, no un forat.
+        motiu: doc.motiu ?? null,
+        dins_de: doc.dins_de ?? null,
         fitxer: resolve(carpeta, slug, doc.fitxer),
       })
     }
     municipis.set(ine, entrada)
+  }
+}
+
+// Quan l'índex no porta url (per exemple els anuncis transcrits a mà), la
+// procedència viu al frontmatter del markdown: el nom del PDF oficial.
+async function origenDelFitxer(ruta) {
+  const fitxer = await open(ruta, 'r')
+  try {
+    const buffer = Buffer.alloc(1600)
+    const { bytesRead } = await fitxer.read(buffer, 0, buffer.length, 0)
+    const cap = buffer.subarray(0, bytesRead).toString('utf8')
+    const url = cap.match(/^ {2}url: *"?([^"\n]+)"?$/m)
+    if (url) return url[1].trim()
+    const nom = cap.match(/^ {2}fitxer: *"?([^"\n]+)"?$/m)
+    return nom ? nom[1].trim() : null
+  } finally {
+    await fitxer.close()
   }
 }
 
@@ -109,7 +130,8 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
     totalFitxers += 1
 
     const { fitxer, ...meta } = doc
-    documents.push({ ...meta, fitxer: `/text/${entrada.ine}/${nom}` })
+    const origen = meta.url ?? (await origenDelFitxer(fitxer))
+    documents.push({ ...meta, origen, fitxer: `/text/${entrada.ine}/${nom}` })
   }
 
   documents.sort((a, b) => String(b.data ?? '').localeCompare(String(a.data ?? '')))
@@ -162,6 +184,8 @@ const linies = [
   '- Cada municipi té un catàleg propi: `/text/<ine>/index.json`, amb una entrada',
   '  per document (id, títol, data, secció del portal, URL oficial, paraules,',
   '  pàgines i el camí del fitxer de text).',
+  '  Les entrades amb estat no-publicada o modificada no tenen text: el camp',
+  '  motiu diu per què i on s\'ha buscat.',
   '- Cada document és markdown amb frontmatter YAML i es pot llegir directament:',
   '  `/text/<ine>/<id>.md`.',
   '- Els documents originals són sempre al portal oficial del municipi; aquí no',

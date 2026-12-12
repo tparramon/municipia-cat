@@ -75,8 +75,13 @@ jobs:
             .venv/bin/python -m municipia.cli sincronitza "$INE" --reintenta
           fi
 
+      # El portal te un tallafoc que bloqueja les IP dels runners (403 a totes
+      # les pagines). Quan passa, `pagines` no desa res i l'index queda com
+      # estava: no es perd text bo. Per refrescar les pagines cal una IP
+      # residencial (ordinador de casa o runner propi).
       - name: Transcriu les pagines del portal
         if: ${{ inputs.nomes_tipus == '' }}
+        continue-on-error: true
         working-directory: ingest
         run: |
           # Les 135 pagines del cataleg: text propi i documents enllacats a ma
