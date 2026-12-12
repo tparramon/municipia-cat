@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "08017",
+  "nom": "Balenyà",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.balenya.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 2,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2010-9b79f9",
+   "titol": "Plecs de clàusules administratives generals de contractació, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als tipus de contractes de serveis i de subministraments, a altres contractes administratius i al",
+   "data": "2010-02-22",
+   "url": "https://cido.diba.cat/contractacio/2330483",
+   "pdf": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090421/BOPB_20090421_041_041.pdf&44505bcce15330c23f71bfd69bd2c7843492725404a859e220db33d8bfe90a8c",
+   "fitxer": "documents/PC-2010-9b79f9.md",
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "ec774a223a9edbbc",
+   "extraccio": "text-natiu",
+   "estat": "sense-text",
+   "error": "El document no te text llegible ni per OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3"
+  },
+  {
+   "id": "PC-2002-5935f3",
+   "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions, de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
+   "data": "2002-12-31",
+   "url": "https://cido.diba.cat/contractacio/2055449",
+   "pdf": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021014/BOPB_20021014_008_008.pdf&7b4460bfd7ae4909e2595ff769c7a8e32041119d80879c517f6c9d913cbe7772",
+   "fitxer": "documents/PC-2002-5935f3.md",
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "4c215efad4fe5a79",
+   "extraccio": "text-natiu",
+   "estat": "sense-text",
+   "error": "El document no te text llegible ni per OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3"
+  }
+ ]
+}
