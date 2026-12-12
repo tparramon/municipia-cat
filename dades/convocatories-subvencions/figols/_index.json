@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08080",
+  "nom": "Fígols",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://figols.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-e205b8",
+   "titol": "Ordenança general de subvencions",
+   "data": "2025-04-10",
+   "url": "https://cido.diba.cat/subvencions/19262690",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3754451",
+   "fitxer": "documents/CS-2025-e205b8.md",
+   "pagines": 1,
+   "paraules": 174,
+   "sha256": "57ee496154df535f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

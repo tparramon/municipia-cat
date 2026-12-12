@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08080",
+  "nom": "Fígols",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://figols.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2021-3862d6",
+   "titol": "1 plaça de Peó de manteniment (PFO)",
+   "data": "2021-05-25",
+   "url": "https://cido.diba.cat/oposicions/11647790",
+   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2070/Inst%C3%A0ncia__F%C3%ADgols.pdf",
+   "fitxer": "documents/RP-2021-3862d6.md",
+   "pagines": 1,
+   "paraules": 333,
+   "sha256": "13586e43d345d9a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
