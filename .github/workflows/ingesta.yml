@@ -33,6 +33,9 @@ jobs:
     env:
       INE: ${{ inputs.ine || '08017' }}
       NOMES_TIPUS: ${{ inputs.nomes_tipus || '' }}
+      # Les pàgines es llegeixen a través del proxy de Pages (el portal bloqueja
+      # les IP dels runners). En local no cal.
+      PAGINA_PROXY: ${{ vars.PAGINA_PROXY || 'https://municipia-14b.pages.dev/api/pagina' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -85,7 +88,6 @@ jobs:
       # residencial (ordinador de casa o runner propi).
       - name: Transcriu les pagines del portal
         if: ${{ inputs.nomes_tipus == '' }}
-        continue-on-error: true
         working-directory: ingest
         run: |
           # Les 135 pagines del cataleg: text propi i documents enllacats a ma

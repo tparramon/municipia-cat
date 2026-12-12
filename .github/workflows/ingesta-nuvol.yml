@@ -1,0 +1,171 @@
+name: Ingesta al núvol
+
+# Recopilació paral·lela a GitHub: reparteix els municipis pendents en lots,
+# cada lot corre en un runner, i al final un sol job ajunta les dades, les
+# comiteja i les deixa a `main` (el desplegament el fa `desplega.yml`).
+#
+# Les pàgines del portal es llegeixen a través del nostre proxy de Pages
+# (`/api/pagina`), perquè el tallafoc de `seu-e.cat` bloqueja les IP dels
+# runners. Sense proxy, cada lot anotaria el municipi com a pendent.
+
+on:
+  workflow_dispatch:
+    inputs:
+      lots:
+        description: 'Nombre de lots en paral·lel'
+        required: false
+        default: '4'
+      per_lot:
+        description: 'Municipis per lot'
+        required: false
+        default: '6'
+      habitants_max:
+        description: 'Població màxima dels municipis a ingerir'
+        required: false
+        default: '10000'
+  schedule:
+    # Cada dia a les 03:10 UTC
+    - cron: '10 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingesta-nuvol
+  cancel-in-progress: false
+
+env:
+  PAGINA_PROXY: ${{ vars.PAGINA_PROXY || 'https://municipia-14b.pages.dev/api/pagina' }}
+
+jobs:
+  prepara:
+    runs-on: ubuntu-latest
+    outputs:
+      lots: ${{ steps.cua.outputs.lots }}
+      buit: ${{ steps.cua.outputs.buit }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - id: cua
+        run: |
+          node scripts/cua.mjs --limit 9999 > /tmp/cua.txt || true
+          node - <<'JS'
+          const fs = require('fs')
+          const lots = Number(process.env.LOTS)
+          const perLot = Number(process.env.PER_LOT)
+          const lines = fs.existsSync('/tmp/cua.txt')
+            ? fs.readFileSync('/tmp/cua.txt', 'utf8').trim().split('\n').filter(Boolean)
+            : []
+          const ines = lines.map((l) => l.split('\t')[0]).slice(0, lots * perLot)
+          if (ines.length === 0) {
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, 'buit=true\n')
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, 'lots=[]\n')
+            process.exit(0)
+          }
+          const inclou = []
+          for (let i = 0; i < lots; i += 1) {
+            const tros = ines.slice(i * perLot, (i + 1) * perLot)
+            if (tros.length) inclou.push({ nom: `lot-${i + 1}`, ines: tros })
+          }
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'buit=false\n')
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, `lots=${JSON.stringify(inclou)}\n`)
+          JS
+        env:
+          LOTS: ${{ inputs.lots || '4' }}
+          PER_LOT: ${{ inputs.per_lot || '6' }}
+
+  ingesta:
+    needs: prepara
+    if: needs.prepara.outputs.buit != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        lot: ${{ fromJSON(needs.prepara.outputs.lots) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instal·la eines d'extracció
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            tesseract-ocr tesseract-ocr-cat catdoc antiword
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: '3.13'
+
+      - name: Dependències de la ingesta
+        working-directory: ingest
+        run: |
+          uv venv --python 3.13 .venv
+          uv pip install --python .venv/bin/python pymupdf pymupdf4llm certifi
+
+      - name: Ingesta del lot
+        working-directory: ingest
+        run: |
+          for ine in ${{ join(matrix.lot.ines, ' ') }}; do
+            echo "== $ine"
+            .venv/bin/python -m municipia.cli sincronitza "$ine" --reintenta || true
+            .venv/bin/python -m municipia.cli pagines "$ine" || echo "Avís: pagines $ine sense text"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dades-${{ matrix.lot.nom }}
+          path: dades
+          if-no-files-found: ignore
+          retention-days: 2
+
+  publica:
+    needs: ingesta
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/lots
+          pattern: dades-*
+          merge-multiple: true
+
+      - name: Ajunta les dades dels lots
+        run: |
+          if [ -d /tmp/lots ]; then
+            cp -R /tmp/lots/. dades/ || true
+          fi
+
+      - name: Regenera els derivats
+        run: |
+          npm run indexa
+          npm run publica
+          npm run cerca
+          node scripts/estadistiques.mjs
+
+      - name: Tests
+        run: npm test
+
+      - name: Comiteja
+        run: |
+          git config user.name 'municipia-bot'
+          git config user.email 'bot@municipia.cat'
+          git add dades
+          if git diff --cached --quiet; then
+            echo "Sense canvis."
+            exit 0
+          fi
+          git commit -m "dades: ingesta en núvol ($(date -u +%FT%TZ))"
+          for intent in 1 2 3; do
+            git push && break
+            git pull --rebase --autostash
+          done

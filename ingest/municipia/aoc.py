@@ -11,6 +11,7 @@ disc per no repetir la mateixa consulta dins d'una mateixa execucio.
 from __future__ import annotations
 
 import json
+import os
 import re
 import time
 import urllib.error
@@ -115,9 +116,11 @@ def codi_ens(ine: str, nom: str | None = None) -> str:
         f"https://seu-e.cat/ca/web/{_slug(nom)}",
     ]
     problemes: list[str] = []
+    proxy = os.environ.get("PAGINA_PROXY")
     for url in candidats:
+        objectiu = f"{proxy}?url={urllib.parse.quote(url, safe='')}" if proxy else url
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(objectiu, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=45, context=context_ssl()) as resposta:
                 html = resposta.read().decode("utf-8", errors="replace")
         except Exception as error:  # xarxa, TLS, HTTP

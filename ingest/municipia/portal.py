@@ -29,6 +29,7 @@ import concurrent.futures as futures
 import hashlib
 import json
 import re
+import os
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -290,7 +291,18 @@ CAPCALERES_NAVEGADOR = {
 }
 
 
+# Quan la ingesta corre en un núvol (runner de GitHub), el portal respon 403 a
+# la IP. `PAGINA_PROXY` apunta al nostre proxy de Pages, que llegeix la pàgina
+# des de Cloudflare i la retorna. En local no cal i no s'usa.
+def _amb_proxy(url: str) -> str:
+    proxy = os.environ.get("PAGINA_PROXY")
+    if not proxy:
+        return url
+    return f"{proxy}?url={urllib.parse.quote(url, safe='')}"
+
+
 def baixa(url: str) -> str:
+    url = _amb_proxy(url)
     capcaleres = {"User-Agent": UA, "Accept": "text/html", "Accept-Language": "ca"}
     for intent in range(2):
         peticio = urllib.request.Request(url, headers=capcaleres)
