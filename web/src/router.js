@@ -32,6 +32,17 @@ export const router = createRouter({
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior(to, from, saved) {
-    return saved ?? { top: 0 }
+    // Tornar enrere ha de deixar la pàgina on era.
+    if (saved) return saved
+    // Els enllaços dins del document (`#seccio`) han d'anar al seu lloc: si es
+    // respon sempre `{ top: 0 }`, el clic sembla que no faci res perquè porta
+    // al capdamunt.
+    if (to.hash) {
+      // `to.hash` pot ser qualsevol id; els ids amb números al davant no són
+      // selectors CSS vàlids, així que es busca per atribut.
+      const id = decodeURIComponent(to.hash.slice(1))
+      return { el: `[id=${JSON.stringify(id)}]`, top: 16, behavior: 'smooth' }
+    }
+    return { top: 0 }
   },
 })

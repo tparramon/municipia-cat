@@ -4,6 +4,7 @@ import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
 import { formataNombre } from '@/lib/dades.js'
 import { documentsDe } from '@/lib/ooff.js'
+import { nivellCobertura } from '@/lib/cobertura.js'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -20,6 +21,8 @@ onMounted(async () => {
 
 const resum = computed(() => dades.value?.resum ?? null)
 
+// Mateixa vara que a la portada: cap municipi té tracte especial.
+const nivell = computed(() => (resum.value ? nivellCobertura(resum.value) : null))
 const families = computed(() =>
   (dades.value?.families ?? []).map((f) => {
     const seccions = f.blocs.flatMap((b) => b.seccions.map((s) => ({ ...s, bloc: b })))
@@ -69,6 +72,14 @@ async function copia() {
           <span v-if="municipi.poblacio">
             · {{ formataNombre(municipi.poblacio) }} habitants
             <span v-if="municipi.any_poblacio" class="any">({{ municipi.any_poblacio }})</span>
+          </span>
+        </p>
+
+        <p v-if="nivell" class="nivell-fitxa">
+          <span class="nivell-etiqueta mono" :class="nivell.clau">{{ nivell.nom }}</span>
+          <span class="nivell-text">
+            {{ nivell.descripcio }}
+            <span class="mono">· {{ nivell.cobertura }}% de les seccions</span>
           </span>
         </p>
 
@@ -306,6 +317,53 @@ async function copia() {
 .any {
   color: var(--ink-faint);
   font-size: 0.85rem;
+}
+
+.nivell-fitxa {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.75rem;
+  margin: 0.9rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.nivell-etiqueta {
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid var(--rule-strong);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.nivell-etiqueta.capdavanter {
+  background: var(--vermell);
+  border-color: var(--vermell);
+  color: var(--blanc);
+}
+
+.nivell-etiqueta.amb-dades {
+  background: var(--groc);
+  border-color: var(--groc);
+  color: var(--negre);
+}
+
+.nivell-etiqueta.primera-passa {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.nivell-etiqueta.sense-dades {
+  border-style: dashed;
+  color: var(--ink-faint);
+}
+
+.nivell-text .mono {
+  color: var(--ink-faint);
+  font-size: 0.78rem;
 }
 
 .accions-cap {

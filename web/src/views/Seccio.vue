@@ -20,10 +20,25 @@ const documents = computed(() => documentsDeSeccio(seccio.value))
 const mode = computed(() => seccio.value?.mode ?? (seccio.value?.taules?.length ? 'taula' : 'documents'))
 
 onMounted(async () => {
+  await carregaSeccio()
+})
+
+// El component es reutilitza en passar d'una secció a una altra: cal tornar a
+// carregar les dades i buidar les taules de la secció anterior.
+watch(
+  () => [props.ine, props.slug],
+  async () => {
+    taules.value = []
+    await carregaSeccio()
+  }
+)
+
+async function carregaSeccio() {
+  carregant.value = true
   dades.value = await documentsDe(props.ine)
   carregant.value = false
   if (mode.value === 'taula') await carregaTaules()
-})
+}
 
 watch(mode, async (m) => {
   if (m === 'taula' && !taules.value.length) await carregaTaules()
@@ -38,19 +53,26 @@ function nomDe(entrada) {
 }
 
 // Una seccio pot tenir mes d'una taula (per exemple, dades generals i dades
-// d'e-administracio). Es carreguen totes i es mostren en ordre.
+// d'e-administracio). Es carreguen totes i es mostren en ordre. Si mentrestant
+// s'ha obert una altra secció, el resultat que arriba tard es descarta.
+let versioTaules = 0
+
 async function carregaTaules() {
   if (!dades.value) return
+  const versio = ++versioTaules
   const entrades = seccio.value?.taules ?? []
   const ids = entrades.length ? entrades.map(idDe) : [seccio.value?.tipus?.[0]]
   carregantTaula.value = true
   const carregades = []
-  for (const [index, id] of ids.filter(Boolean).entries()) {
-    const taula = await taulaDe(dades.value.slug, id)
-    if (taula) carregades.push({ id, nom: nomDe(entrades[index]) ?? null, taula })
+  try {
+    for (const [index, id] of ids.filter(Boolean).entries()) {
+      const taula = await taulaDe(dades.value.slug, id)
+      if (taula) carregades.push({ id, nom: nomDe(entrades[index]) ?? null, taula })
+    }
+    if (versio === versioTaules) taules.value = carregades
+  } finally {
+    if (versio === versioTaules) carregantTaula.value = false
   }
-  taules.value = carregades
-  carregantTaula.value = false
 }
 
 // ---- Documents ----

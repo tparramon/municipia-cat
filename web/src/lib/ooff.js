@@ -1,4 +1,5 @@
 import mapa from '@/dades/index.json'
+import { descarregaText } from './text-fetch.js'
 
 // Els fitxers generats viuen a web/src/dades/<slug>/. El glob és obert perquè
 // qualsevol municipi ingerit entri sol, sense tocar codi.
@@ -52,9 +53,7 @@ export function documentPerId(dades, id) {
 // frontmatter). El serveix una Pages Function a partir de `dades/`, aixi que el
 // bundle no ha de portar un fitxer per document.
 export async function textDe(ine, id) {
-  const resposta = await fetch(`/text/${ine}/${encodeURIComponent(id)}.md`)
-  if (!resposta.ok) return null
-  return await resposta.text()
+  return descarregaText({ ine, id, fitxer: `/text/${ine}/${encodeURIComponent(id)}.md` })
 }
 
 export async function taulaDe(slug, tipus) {

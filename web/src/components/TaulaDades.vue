@@ -204,6 +204,103 @@ const columnes = computed(() => {
 const cerca = ref('')
 const limit = ref(200)
 
+// ---- Ordenació per columnes ----
+//
+// Les taules grans (pressupost, plantilles, tipus impositius, subvencions) no
+// tenen un ordre natural un cop filtrades. Cada capçalera és un botó: ordena
+// numèricament si la columna és de números i alfabèticament (en català, amb
+// `Intl.Collator`) si és de text. Els valors buits queden sempre al final.
+
+const COLLATOR = new Intl.Collator('ca', { numeric: true, sensitivity: 'base' })
+
+const ordre = ref(null)
+
+// Un valor és número si la font el dona com a número o si és un número amb
+// format català ("1.234,56") o amb punt decimal ("1234.56"). Els codis amb
+// zeros al davant ("08017") també es poden ordenar com a números.
+function esNumero(valor) {
+  if (typeof valor === 'number') return Number.isFinite(valor)
+  const text = String(valor ?? '').trim()
+  if (!text) return false
+  return (
+    /^-?\d{1,3}(?:\.\d{3})+(?:,\d+)?$/.test(text) ||
+    /^-?\d+(?:[.,]\d+)?$/.test(text)
+  )
+}
+
+const tipusColumnes = computed(() => {
+  const mapa = {}
+  for (const col of columnes.value) {
+    const valors = files.value
+      .map((f) => f[col])
+      .filter((v) => !buit(v))
+    const numerics = valors.filter((v) => esNumero(v))
+    mapa[col] = valors.length > 0 && numerics.length / valors.length >= 0.8 ? 'num' : 'text'
+  }
+  return mapa
+})
+
+function esColumnaNumerica(col) {
+  return esImport(col) || tipusColumnes.value[col] === 'num'
+}
+
+// Ordre inicial: la columna d'import més important, de més a menys. Si la
+// taula no porta imports (càrrecs, padró…), es manté l'ordre del portal.
+watch(
+  columnes,
+  (cols) => {
+    if (ordre.value && cols.includes(ordre.value.col)) return
+    const import_ = cols.find((c) => esImport(c))
+    ordre.value = import_ ? { col: import_, dir: 'desc' } : null
+  },
+  { immediate: true }
+)
+
+function ordena(col) {
+  if (ordre.value?.col === col) {
+    ordre.value = { col, dir: ordre.value.dir === 'asc' ? 'desc' : 'asc' }
+  } else {
+    ordre.value = { col, dir: esColumnaNumerica(col) ? 'desc' : 'asc' }
+  }
+  limit.value = 200
+}
+
+function buit(valor) {
+  return valor === null || valor === undefined || String(valor).trim() === ''
+}
+
+function comparaPerColumna(a, b) {
+  const { col, dir } = ordre.value
+  const va = a[col]
+  const vb = b[col]
+  // Els buits al final, tant si s'ordena de més a menys com al revés.
+  if (buit(va) && buit(vb)) return 0
+  if (buit(va)) return 1
+  if (buit(vb)) return -1
+  const factor = dir === 'asc' ? 1 : -1
+
+  if (esColumnaNumerica(col)) {
+    const na = typeof va === 'number' ? va : nombre(va)
+    const nb = typeof vb === 'number' ? vb : nombre(vb)
+    if (typeof na === 'number' && typeof nb === 'number') {
+      if (na !== nb) return (na - nb) * factor
+      return 0
+    }
+  }
+  const resultat = COLLATOR.compare(String(va), String(vb))
+  return resultat * factor
+}
+
+function ordreDelPortal(a, b) {
+  // Quan la taula porta despeses i ingressos barrejats, primer es despesa.
+  const pa = String(a.TIPUS_PARTIDA ?? '')
+  const pb = String(b.TIPUS_PARTIDA ?? '')
+  if (pa !== pb) return pa.localeCompare(pb)
+  const ea = String(a.ESTRUCTURA ?? a.CODI_PANTALLA ?? a.CODI_CAPITOL ?? '')
+  const eb = String(b.ESTRUCTURA ?? b.CODI_PANTALLA ?? b.CODI_CAPITOL ?? '')
+  return ea.localeCompare(eb, undefined, { numeric: true })
+}
+
 const filtrades = computed(() => {
   const agulla = cerca.value.trim().toLowerCase()
   const filesAny = colAny.value
@@ -212,16 +309,19 @@ const filtrades = computed(() => {
   const filtradesPerText = agulla
     ? filesAny.filter((f) => Object.values(f).some((v) => String(v ?? '').toLowerCase().includes(agulla)))
     : filesAny
-  return [...filtradesPerText].sort((a, b) => {
-    // Quan la taula porta despeses i ingressos barrejats, primer es despesa.
-    const pa = String(a.TIPUS_PARTIDA ?? '')
-    const pb = String(b.TIPUS_PARTIDA ?? '')
-    if (pa !== pb) return pa.localeCompare(pb)
-    const ea = String(a.ESTRUCTURA ?? a.CODI_PANTALLA ?? a.CODI_CAPITOL ?? '')
-    const eb = String(b.ESTRUCTURA ?? b.CODI_PANTALLA ?? b.CODI_CAPITOL ?? '')
-    return ea.localeCompare(eb, undefined, { numeric: true })
-  })
+  return [...filtradesPerText].sort(ordre.value ? comparaPerColumna : ordreDelPortal)
 })
+
+// Estat de l'ordenació per a `aria-sort` i per pintar la fletxa.
+function estatOrdenacio(col) {
+  if (ordre.value?.col !== col) return 'none'
+  return ordre.value.dir === 'asc' ? 'ascending' : 'descending'
+}
+
+function fletxaOrdenacio(col) {
+  if (ordre.value?.col !== col) return '↕'
+  return ordre.value.dir === 'asc' ? '▲' : '▼'
+}
 
 const visibles = computed(() => ({
   total: filtrades.value.length,
@@ -319,14 +419,30 @@ function indentacio(fila) {
     <p class="recompte mono">
       {{ formataNombre(visibles.mostrades.length) }} de {{ formataNombre(visibles.total) }} files
       <template v-if="exercici"> · exercici {{ exercici }}</template>
+      <template v-if="ordre"> · per {{ etiquetaCol(ordre.col) }} {{ ordre.dir === 'asc' ? '▲' : '▼' }}</template>
     </p>
 
     <div class="taula-capsa">
       <table class="taula">
         <thead>
           <tr>
-            <th v-for="col in columnes" :key="col" :class="{ num: esImport(col) }">
-              {{ etiquetaCol(col) }}
+            <th
+              v-for="col in columnes"
+              :key="col"
+              scope="col"
+              :class="{ num: esImport(col) }"
+              :aria-sort="estatOrdenacio(col)"
+            >
+              <button
+                type="button"
+                class="cap-col"
+                :class="{ actiu: ordre?.col === col }"
+                :title="`Ordena per ${etiquetaCol(col)}`"
+                @click="ordena(col)"
+              >
+                <span>{{ etiquetaCol(col) }}</span>
+                <span class="cap-fletxa" aria-hidden="true">{{ fletxaOrdenacio(col) }}</span>
+              </button>
             </th>
           </tr>
         </thead>
@@ -483,6 +599,51 @@ function indentacio(fila) {
   position: sticky;
   top: 0;
   background: var(--paper);
+}
+
+.cap-col {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  width: 100%;
+  font: inherit;
+  font-family: var(--mono);
+  font-size: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  text-align: inherit;
+}
+
+.taula th.num .cap-col {
+  justify-content: flex-end;
+}
+
+.cap-col:hover,
+.cap-col.actiu {
+  color: var(--ink);
+}
+
+.cap-col:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.cap-fletxa {
+  font-size: 0.62rem;
+  line-height: 1;
+  opacity: 0.45;
+}
+
+.cap-col:hover .cap-fletxa,
+.cap-col.actiu .cap-fletxa {
+  opacity: 1;
+  color: var(--accent);
 }
 
 .taula td {

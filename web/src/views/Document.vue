@@ -1,6 +1,6 @@
 <script setup>
-import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
-import { RouterLink } from 'vue-router'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { RouterLink, useRoute } from 'vue-router'
 import { documentPerId, documentsDe, textDe } from '@/lib/ooff.js'
 import { renderitza } from '@/lib/markdown.js'
 import directori from '@dades/municipis.json'
@@ -10,6 +10,8 @@ const props = defineProps({
   ine: { type: String, required: true },
   id: { type: String, required: true },
 })
+
+const route = useRoute()
 
 const dades = ref(null)
 const doc = computed(() => documentPerId(dades.value, props.id))
@@ -27,7 +29,7 @@ const iframePdf = ref(null)
 let observador = null
 
 const slug = (text, i) =>
-  `${String(text)
+  `s-${String(text)
     .toLowerCase()
     .normalize('NFD')
     .replace(/\p{Diacritic}/gu, '')
@@ -35,7 +37,24 @@ const slug = (text, i) =>
     .replace(/^-|-$/g, '')
     .slice(0, 50)}-${i}`
 
-onMounted(async () => {
+onMounted(() => carrega())
+
+// El mateix component serveix tots els documents: si es passa d'un document a
+// un altre sense desmuntar-lo (historial, enllaços), el text s'ha de tornar a
+// carregar; si no, es veu el document anterior.
+watch(
+  () => [props.ine, props.id],
+  () => carrega()
+)
+
+async function carrega() {
+  carregant.value = true
+  observador?.disconnect()
+  observador = null
+  contingut.value = ''
+  index.value = []
+  totalPagines.value = 0
+  pagina.value = 1
   dades.value = await documentsDe(props.ine)
   const text = doc.value?.ruta ? await textDe(props.ine, props.id) : null
   contingut.value = text ? renderitza(text) : ''
@@ -43,7 +62,17 @@ onMounted(async () => {
   await nextTick()
   preparaIndex()
   preparaPagines()
-})
+  saltaAHash()
+}
+
+// Un enllaç directe amb `#seccio` arriba abans que el text sigui al DOM: el
+// router no pot desplaçar-s'hi, així que es fa quan els encapçalaments ja hi
+// són.
+function saltaAHash() {
+  const id = decodeURIComponent(route.hash.slice(1))
+  if (!id) return
+  document.getElementById(id)?.scrollIntoView({ block: 'start', behavior: 'smooth' })
+}
 
 onBeforeUnmount(() => observador?.disconnect())
 
@@ -440,6 +469,7 @@ const metode = computed(() => {
 .text :deep(h3) {
   font-size: 1.15rem;
   margin: 2rem 0 0.75rem;
+  scroll-margin-top: 1rem;
 }
 
 .text :deep(p) {
