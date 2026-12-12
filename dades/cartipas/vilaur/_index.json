@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "17222",
+  "nom": "Vilaür",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilaur.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/vilaur/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2024-b685a8",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2024-02-22",
+   "url": "https://cido.diba.cat/normativa_local/15815027",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/142/202314206152.pdf",
+   "fitxer": "documents/CT-2024-b685a8.md",
+   "pagines": 1,
+   "paraules": 360,
+   "sha256": "8a332b33cd2e1cca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2021-aaf019",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2021-11-25",
+   "url": "https://cido.diba.cat/normativa_local/10716524",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/193/202019306939.pdf",
+   "fitxer": "documents/CT-2021-aaf019.md",
+   "pagines": 1,
+   "paraules": 158,
+   "sha256": "3a340e241bb21b89",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

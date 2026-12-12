@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17125",
+  "nom": "Pardines",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.pardines.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-519a8b",
+   "titol": "Adjudicació en règim de lloguer d'un habitatge de protecció oficial al Camp del Padró",
+   "data": "2025-03-04",
+   "url": "https://cido.diba.cat/subvencions/19032953",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/43/20254301669.pdf",
+   "fitxer": "documents/CS-2025-519a8b.md",
+   "pagines": 5,
+   "paraules": 2699,
+   "sha256": "b452ea5b2d9b1e55",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2025-ce8886",
+   "titol": "Adjudicació en règim de lloguer de 2 habitatges de protecció oficial",
+   "data": "2025-01-14",
+   "url": "https://cido.diba.cat/subvencions/18360682",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609650.pdf",
+   "fitxer": "documents/CS-2025-ce8886.md",
+   "pagines": 5,
+   "paraules": 2711,
+   "sha256": "85a30db68aec3533",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2024-816920",
+   "titol": "Adjudicació en règim de lloguer de 4 habitatges de protecció oficial, propietat de l'Ajuntament",
+   "data": "2024-05-07",
+   "url": "https://cido.diba.cat/subvencions/8488420",
+   "pdf": "https://pardines.cat/media/sites/217/formulari-HPO.pdf",
+   "fitxer": "documents/CS-2024-816920.md",
+   "pagines": 3,
+   "paraules": 594,
+   "sha256": "631b6e5544e76540",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}

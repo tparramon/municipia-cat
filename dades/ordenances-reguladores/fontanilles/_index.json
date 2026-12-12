@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "17070",
+  "nom": "Fontanilles",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.ajfontanilles.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-reguladores-i-reglaments"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+  "portal": "https://seu-e.cat/ca/web/fontanilles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "OR-2024-0cd46c",
+   "titol": "Pla de protecció civil",
+   "data": "2024-10-25",
+   "url": "https://cido.diba.cat/normativa_local/331088",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_04_20090427_BOPG_20090427_032_032.pdf",
+   "fitxer": "documents/OR-2024-0cd46c.md",
+   "pagines": 1,
+   "paraules": 1128,
+   "sha256": "a8c2aea4d60d344e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "OR-2021-16bed9",
+   "titol": "Ordenança de civisme i convivència ciutadana",
+   "data": "2021-06-17",
+   "url": "https://cido.diba.cat/normativa_local/11640955",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103471.pdf",
+   "fitxer": "documents/OR-2021-16bed9.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "e633a4fef9af6430",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "OR-2017-6ede5b",
+   "titol": "Ordenança de la tinença d'animals",
+   "data": "2017-01-11",
+   "url": "https://cido.diba.cat/normativa_local/6663450",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/217/201621709395.pdf",
+   "fitxer": "documents/OR-2017-6ede5b.md",
+   "pagines": 1,
+   "paraules": 153,
+   "sha256": "9325c4fffecd7966",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "OR-2016-f02d0d",
+   "titol": "Ordenança per al tractament de les façanes i carta de colors",
+   "data": "2016-05-25",
+   "url": "https://cido.diba.cat/normativa_local/6332946",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/53/20165302011.pdf",
+   "fitxer": "documents/OR-2016-f02d0d.md",
+   "pagines": 1,
+   "paraules": 157,
+   "sha256": "2fbd8a3e1b6e221d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

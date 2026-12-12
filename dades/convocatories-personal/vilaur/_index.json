@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17222",
+  "nom": "Vilaür",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilaur.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vilaur/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 29,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2022-135356",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2022-12-20",
+   "url": "https://cido.diba.cat/oposicions/12967927",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/40/20224001462.pdf",
+   "fitxer": "documents/CP-2022-135356.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "820a06c4c699cfc3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2020-b096a7",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2020-04-30",
+   "url": "https://cido.diba.cat/oposicions/10037399",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/76/20207602414.pdf",
+   "fitxer": "documents/CP-2020-b096a7.md",
+   "pagines": 23,
+   "paraules": 8876,
+   "sha256": "ab07c85604f38cbe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2019-febaa0",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2019-08-21",
+   "url": "https://cido.diba.cat/oposicions/9145686",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/160/201916006731.pdf",
+   "fitxer": "documents/CP-2019-febaa0.md",
+   "pagines": 5,
+   "paraules": 2823,
+   "sha256": "b180204d15649ddf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}
