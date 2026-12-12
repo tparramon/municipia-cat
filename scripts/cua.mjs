@@ -17,18 +17,36 @@ const DADES = resolve(ARREL, 'dades')
 const LIMIT_HABITANTS = 10000
 
 const directori = JSON.parse(readFileSync(resolve(DADES, 'municipis.json'), 'utf8'))
-const index = JSON.parse(readFileSync(resolve(ARREL, 'web/src/dades/index.json'), 'utf8'))
 
 const slugDe = (nom) =>
-  nom
+  String(nom)
     .toLowerCase()
     .normalize('NFD')
     .replace(/\p{Diacritic}/gu, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '')
 
-// Un municipi compta com a ingerit si té alguna carpeta de dades amb _index.
-const ingerits = new Set(Object.keys(index))
+// Un municipi compta com a ingerit si té alguna carpeta a dades/. Es mira el
+// disc, no l'índex de la web: la cua ha de poder córrer en un checkout net,
+// abans de generar res.
+const slugsAmbDades = new Set()
+for (const tipus of readdirSync(DADES)) {
+  let fills
+  try {
+    fills = readdirSync(resolve(DADES, tipus), { withFileTypes: true })
+  } catch {
+    continue
+  }
+  for (const fill of fills) {
+    if (fill.isDirectory() && existsSync(resolve(DADES, tipus, fill.name, '_index.json'))) {
+      slugsAmbDades.add(fill.name)
+    }
+  }
+}
+
+const ingerits = new Set(
+  directori.municipis.filter((m) => slugsAmbDades.has(slugDe(m.nom))).map((m) => m.ine)
+)
 
 // Els que han fallat sempre (sense portal a seu-e, per exemple) no es tornen a
 // intentar sols: queden amb el motiu i es poden repescar a mà esborrant-los
