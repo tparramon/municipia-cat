@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08045",
+  "nom": "Capolat",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.capolat.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2024-0b539a",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2024-12-23",
+   "url": "https://cido.diba.cat/normativa_local/18607662",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3708240",
+   "fitxer": "documents/CT-2024-0b539a.md",
+   "pagines": 6,
+   "paraules": 2234,
+   "sha256": "2cb91d6c3bbae064",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2022-6f87ea",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2022-07-08",
+   "url": "https://cido.diba.cat/normativa_local/9193654",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&09/022019015940.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2",
+   "fitxer": "documents/CT-2022-6f87ea.md",
+   "pagines": 3,
+   "paraules": 1262,
+   "sha256": "597b834bb7c9f3f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2015-9df2b5",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2015-07-23",
+   "url": "https://cido.diba.cat/normativa_local/6148775",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018607.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2",
+   "fitxer": "documents/CT-2015-9df2b5.md",
+   "pagines": 2,
+   "paraules": 865,
+   "sha256": "34acbce2bddbcd19",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}
