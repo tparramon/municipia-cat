@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17194",
+  "nom": "Susqueda",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "http://www.susqueda.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-7afc5f",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-03-26",
+   "url": "https://cido.diba.cat/oposicions/13461595",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304692.pdf",
+   "fitxer": "documents/RP-2024-7afc5f.md",
+   "pagines": 1,
+   "paraules": 220,
+   "sha256": "79778d282e2c4af0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2020-234b81",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2020-08-06",
+   "url": "https://cido.diba.cat/oposicions/9758622",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/29/2020290885.pdf",
+   "fitxer": "documents/RP-2020-234b81.md",
+   "pagines": 9,
+   "paraules": 3617,
+   "sha256": "423a3d9a4bb25b12",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2019-bee291",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2019-07-29",
+   "url": "https://cido.diba.cat/oposicions/8821380",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/89/20198903545.pdf",
+   "fitxer": "documents/RP-2019-bee291.md",
+   "pagines": 5,
+   "paraules": 3182,
+   "sha256": "3c961ea9cc00ca82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}
