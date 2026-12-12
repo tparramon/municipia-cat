@@ -7,7 +7,9 @@ dependencies = []
 
 [project.optional-dependencies]
 # Nomes cal per extreure text de PDFs. El resum i el cens funcionen sense res.
-extract = ["pymupdf", "docling"]
+extract = ["pymupdf", "pymupdf4llm", "certifi"]
+# docling es opcional i molt pesat (torch); nomes per a PDFs sense capa de text
+docling = ["docling"]
 
 [project.scripts]
 municipia-ingest = "municipia.cli:main"

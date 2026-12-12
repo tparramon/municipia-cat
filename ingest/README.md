@@ -1,45 +1,75 @@
 # Ingesta
 
-Canonada que converteix el que publiquen els ajuntaments en text que es pot
-cercar i que un agent pot llegir.
+Converteix el que publiquen els ajuntaments en text que es pot cercar i que un
+agent pot llegir.
 
-## Estat
+## Què llegeix
 
-Esquelet. Ara mateix només llegeix el directori i en fa un resum. L'extracció de
-PDFs encara no està implementada.
+El portal de transparència de l'AOC (`seu-e.cat`) es construeix amb Liferay i les
+taules de documents es carreguen per JavaScript. Per això la ingesta no llegeix
+l'HTML: llegeix l'**API de dades obertes** que alimenta el mateix portal,
+`https://dadesobertes.seu-e.cat/api/3/action/`.
+
+Cada municipi s'identifica pel `CODI_ENS` del portal (Balenyà: `801740003`), que
+no es pot deduir del codi INE i es resol llegint el `dataLayer` del portal.
+
+## Ordre
 
 ```bash
-cd ingest
-uv run python -m municipia.cli resum
+uv run python -m municipia.cli resum        # cens dels municipis
+uv run python -m municipia.cli cataleg      # seccions i datasets que sap llegir
+uv run python -m municipia.cli estat 08017  # que hi ha transcrit, ara mateix
+uv run python -m municipia.cli sincronitza 08017 [--tipus actes-de-ple] \
+       [--limit 10] [--forca] [--reintenta]
+uv run python -m municipia.cli neteja       # buida la memoria cau de dades obertes
 ```
 
-## Ordre previst
+`--forca` ho torna a processar tot; `--reintenta` només el que va fallar. El que
+ja té text no es torna a baixar si no ha canviat el motor d'extracció (`MOTOR` a
+`municipia/extraccio.py`).
 
-1. **Cens de plataformes.** Classificar els portals per plantilla, no per poble.
-   Vegeu `docs/plataformes.md`.
-2. **Descarrega.** Per a cada portal, obtenir la llista de documents i el seu
-   hash SHA-256. Si el hash no ha canviat, el document no es torna a tocar.
-3. **Extracció.** Primer text natiu amb PyMuPDF. Només si el text és buit o no
-   conté paraules catalanes habituals, passar a OCR.
-4. **Normalització.** Markdown amb capçalera de metadades i talls de mida
-   raonable per a la cerca.
-5. **Càrrega.** Metadades a `document`, text a `document_text`, talls i
-   embeddings a `document_chunk`.
+## Canonada
+
+1. **Dataset → files.** `aoc.files()` consulta CKAN amb el `CODI_ENS` i retorna
+   les files de la secció (actes, convocatòries, pressupostos...).
+2. **Fila → document.** `ingesta._processa()` resol el títol, la data i la URL,
+   i li assigna un `id` estable (`AP-2024-ab12cd`).
+3. **URL → text.** `extraccio.extreu_url()` segueix la fitxa oficial (CIDO) fins
+   al document, el baixa i n'extreu markdown per pàgines.
+4. **Desat.** `dades/<tipus>/<municipi>/documents/<id>.md` amb frontmatter, i
+   `_index.json` amb el resum i una entrada per document.
+
+## Formats
+
+| Format | Com es llegeix |
+|---|---|
+| PDF amb text | PyMuPDF + `pymupdf4llm` |
+| PDF escanejat | Tesseract (català, 300 dpi) només a les pàgines sense text |
+| `.docx` | `zipfile` + `word/document.xml` (títols i taules) |
+| `.odt` | `zipfile` + `content.xml` |
+| `.rtf` | parser propi (grups, `\uN`, accents hex) |
+| `.doc` | `catdoc`, `antiword`, `textutil` o LibreOffice, el primer que hi hagi |
+
+Els PDFs que són el número sencer del BOP es retallen a les pàgines que parlen
+del municipi abans d'extreure, amb un avís i conservant la numeració original.
 
 ## Regla que no es trenca
 
-Aquí no es guarden PDFs. El hash serveix per deduplicar i per verificar; el text
-extret serveix per cercar; l'original sempre s'enllaça al portal d'origen.
+Aquí no es guarden PDFs. El hash serveix per detectar canvis; el text extret
+serveix per cercar; l'original sempre s'enllaça al portal d'origen.
 
-## Extracció
-
-Les dependències d'extracció són opcionals perquè arrosseguen models grans:
+## Dependències
 
 ```bash
-uv sync --extra extract
+uv sync --extra extract     # pymupdf + pymupdf4llm
 ```
 
-## Variables d'entorn
+`docling` (extra `docling`) és molt pesat i no s'usa a la canonada normal.
 
-Vegeu `.env.example` a l'arrel. La clau de servei no surt mai del procés
-d'ingesta i no s'envia mai al navegador.
+Per als `.doc`, al Linux de la CI s'instal·len `catdoc` i `antiword`; al macOS
+n'hi ha prou amb `textutil`, que ja ve de sèrie.
+
+## Memòria cau
+
+Tot el que es baixa viu a `ingest/.cache/` (documents i respostes de CKAN) i no
+es versiona. Es pot esborrar sense por.
