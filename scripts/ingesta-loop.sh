@@ -176,7 +176,8 @@ publica() {
     return
   fi
   local quants
-  quants=$(git diff --cached --name-only | awk -F/ '{print $2}' | sort -u | wc -l | tr -d ' ')
+  # dades/<tipus>/<municipi>/... : el tercer tros es el municipi.
+  quants=$(git diff --cached --name-only | awk -F/ 'NF>2 {print $3}' | sort -u | wc -l | tr -d ' ')
   git commit -q -m "dades: ingesta massiva local ($quants municipis, $(date -u +%FT%TZ))" || return
 
   local ara ultim
