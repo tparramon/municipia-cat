@@ -41,6 +41,11 @@ const meta = directori.meta
         Els documents originals els publica cada ajuntament i conserven la
         llicència del seu portal.
       </p>
+      <p>
+        Per a agents i cercadors: <a href="/llms.txt">llms.txt</a>,
+        <a href="/text/index.json">corpus en text pla</a> i
+        <RouterLink to="/mcp">servidor MCP</RouterLink>.
+      </p>
       <p class="mono">
         descarregat {{ meta.descarregat }} · {{ meta.total_municipis }} municipis ·
         {{ meta.total_comarques }} comarques
