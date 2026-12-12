@@ -220,6 +220,15 @@ const metode = computed(() => {
                   — per citar-lo o perquè el llegeixi un agent.
                 </dd>
               </div>
+              <div v-if="doc.rpuc">
+                <dt>Expedient urbanístic</dt>
+                <dd>
+                  <a :href="doc.rpuc" target="_blank" rel="noopener">
+                    RPUC, expedient {{ doc.rpuc_expedient ?? '—' }} ↗
+                  </a>
+                  — el registre oficial on consten els documents aprovats.
+                </dd>
+              </div>
               <div v-if="doc.pdf && doc.pdf !== doc.url">
                 <dt>{{ nomFormat }}</dt>
                 <dd><a :href="doc.pdf" target="_blank" rel="noopener">{{ doc.pdf }}</a></dd>

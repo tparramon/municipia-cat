@@ -19,7 +19,9 @@
       "any": 2005,
       "pagines": 241,
       "url": "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-      "fitxer": "documents/NNSS-2005.md"
+      "fitxer": "documents/NNSS-2005.md",
+      "rpuc": "https://planejamenturbanisme.territori.gencat.cat/rpucportal/#/consulta/detallExpedient/99020/documents",
+      "rpuc_expedient": "99020"
     },
     {
       "id": "NNSS-2000",
@@ -28,7 +30,18 @@
       "any": 2000,
       "pagines": 232,
       "url": "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-      "fitxer": "documents/NNSS-2000.md"
+      "fitxer": "documents/NNSS-2000.md",
+      "rpuc": "https://planejamenturbanisme.territori.gencat.cat/rpucportal/#/consulta/detallExpedient/99020/documents",
+      "rpuc_expedient": "99020"
     }
-  ]
+  ],
+  "font": {
+    "plataforma": "seu-e",
+    "tipus": "planejament-urbanistic",
+    "rpuc": {
+      "expedient": "99020",
+      "url": "https://planejamenturbanisme.territori.gencat.cat/rpucportal/#/consulta/detallExpedient/99020/documents",
+      "nota": "Expedient de planejament urbanístic al Registre de Planejament Urbanístic de Catalunya (RPUC), amb tots els documents aprovats."
+    }
+  }
 }

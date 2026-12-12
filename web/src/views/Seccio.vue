@@ -75,6 +75,10 @@ function passaFiltres(d) {
 
 const documentsVisibles = computed(() => documents.value.filter(passaFiltres))
 
+// Quan el tipus té una font oficial més enllà del portal (per exemple el RPUC
+// per al planejament urbanístic), la secció la destaca al capdamunt.
+const rpuc = computed(() => documents.value.find((d) => d.rpuc)?.rpuc ?? null)
+
 // Els grups es mantenen separats: "Documents de la pàgina oficial" (els que el
 // portal enllaça a mà) i "Text de la pàgina oficial" no son el mateix que les
 // taules o els documents d'un dataset.
@@ -87,8 +91,10 @@ const grupsVisibles = computed(() =>
     .filter((grup) => grup.documents.length > 0)
 )
 
+// El que mana és si tenim el text desat, no l'estat: les ordenances fiscals i
+// les NNSS estan `publicada` i també s'han de poder llegir.
 function potObrir(d) {
-  return !d.extern && d.pagines && d.estat === 'extret'
+  return !d.extern && Boolean(d.fitxer)
 }
 
 function externUrl(d) {
@@ -115,6 +121,11 @@ function externUrl(d) {
           <span v-if="seccio.n">{{ formataNombre(seccio.n) }} {{ mode === 'taula' ? 'files' : 'documents' }}</span>
           <span v-if="seccio.resum?.pagines">{{ formataNombre(seccio.resum.pagines) }} pàgines</span>
           <a :href="seccio.url" target="_blank" rel="noopener">Secció al portal oficial ↗</a>
+        </p>
+        <p v-if="rpuc" class="font-rpuc">
+          Expedient al <a :href="rpuc" target="_blank" rel="noopener">Registre de
+          Planejament Urbanístic de Catalunya (RPUC) ↗</a>, amb tots els documents
+          aprovats.
         </p>
       </header>
 
@@ -188,6 +199,15 @@ function externUrl(d) {
                 <template v-else-if="d.extraccio === 'mixt'">· OCR parcial</template>
               </span>
             </RouterLink>
+            <a
+              v-if="potObrir(d) && (d.pdf ?? d.url)"
+              class="doc-pdf mono"
+              :href="d.pdf ?? d.url"
+              target="_blank"
+              rel="noopener"
+              :title="`Obre el document oficial de ${d.titol ?? d.id}`"
+              >PDF ↗</a
+            >
 
             <a
               v-else-if="externUrl(d)"
@@ -408,7 +428,39 @@ function externUrl(d) {
 }
 
 .doc {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+
+/* El text és l'enllaç principal; el PDF oficial queda a la vora, petit. */
+.doc-enllac {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.doc-pdf {
+  flex: 0 0 auto;
+  padding: 0.6rem 0.5rem 0.6rem 0;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.doc-pdf:hover {
+  color: var(--accent);
+}
+
+.font-rpuc {
+  margin: 0 0 1.5rem;
+  padding: 0.7rem 0.9rem;
+  border-left: 3px solid var(--accent);
+  background: var(--paper-alt);
+  font-size: 0.88rem;
 }
 
 .doc-enllac {

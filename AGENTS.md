@@ -185,6 +185,7 @@ npm run build                # build estatic a web/dist
 npm test                     # tests de dades, text i MCP
 npm run indexa               # regenera l'arbre de la web des de dades/
 npm run publica              # publica el corpus en text pla a web/public/text/
+npm run cerca                # índex invertit per a la cerca de la web
 npm run dades                # regenera dades/municipis.json
 
 cd ingest && uv run python -m municipia.cli resum

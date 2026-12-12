@@ -122,6 +122,10 @@ producció; si un dia hi ha domini propi, es canvia amb `SITE_URL=https://...`.
 
 Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF.
 
+La web té una **cerca** (`/cerca`) que baixa un índex invertit per municipi
+(generat amb `npm run cerca`) i resol les consultes al navegador, sense cap
+servei ni autenticació.
+
 ## Dades i privacitat
 
 El repositori conté codi, les dades oficials dels municipis i el **text**

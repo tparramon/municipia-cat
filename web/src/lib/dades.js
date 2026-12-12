@@ -28,7 +28,11 @@ export function formataNombre(valor) {
 
 export function formataData(valor) {
   if (!valor) return '—'
-  const data = new Date(valor)
+  // Alguns documents només tenen l'any (les ordenances fiscals, les NNSS).
+  // `new Date(2005)` seria l'1 de gener del 1970.
+  const text = String(valor)
+  if (/^\d{4}$/.test(text)) return text
+  const data = new Date(text)
   if (Number.isNaN(data.getTime())) return '—'
   return new Intl.DateTimeFormat('ca-ES', {
     day: 'numeric',

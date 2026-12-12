@@ -106,6 +106,9 @@ jobs:
       - name: Publica el corpus en text pla
         run: node scripts/publica-text.mjs
 
+      - name: Indexa la cerca del corpus
+        run: node scripts/indexa-cerca.mjs
+
       - name: Tests
         run: npm test
 

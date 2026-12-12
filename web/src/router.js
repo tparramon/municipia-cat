@@ -20,6 +20,11 @@ export const router = createRouter({
     },
     { path: '/municipi/:ine', name: 'municipi', component: Municipi, props: true },
     {
+      path: '/cerca',
+      name: 'cerca',
+      component: () => import('./views/Cerca.vue'),
+    },
+    {
       path: '/mcp',
       name: 'mcp',
       component: () => import('./views/Mcp.vue'),

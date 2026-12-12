@@ -168,6 +168,8 @@ const normalitza = (doc) => ({
   format: doc.format ?? (doc.pdf ? 'pdf' : null),
   extraccio: doc.extraccio ?? null,
   dins_de: doc.dins_de ?? null,
+  rpuc: doc.rpuc ?? null,
+  rpuc_expedient: doc.rpuc_expedient ?? null,
   fitxer: doc.fitxer ?? null,
   extern: Boolean(doc.extern),
 })
