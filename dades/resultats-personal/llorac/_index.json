@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "43073",
+  "nom": "Llorac",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.llorac.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-a2d7d3",
+   "titol": "1 plaça de Peó",
+   "data": "2024-09-30",
+   "url": "https://cido.diba.cat/oposicions/12649069",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/12649069 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916336&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-9bb78a",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-09-30",
+   "url": "https://cido.diba.cat/oposicions/12649066",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/12649066 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916336&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-049eec",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples",
+   "data": "2021-11-17",
+   "url": "https://cido.diba.cat/oposicions/12319329",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

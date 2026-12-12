@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "43073",
+  "nom": "Llorac",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.llorac.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 20,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-26f9ae",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament de Llorac i el Centre de Telecomunicacions i Tecnologies de la Informació (CTTI) de la Generalitat de Catalunya relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 25 de maig de 2021 (n. conveni: 39021C101).",
+   "data": "2024-11-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0803/2024_5_0803_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0803/2024_5_0803_0.pdf",
+   "fitxer": "documents/CVL-2024-26f9ae.md",
+   "pagines": 2,
+   "paraules": 691,
+   "sha256": "947e7f980d00945e",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-a61654",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Llorac.",
+   "data": "2022-03-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3895/2022_11_3895_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3895/2022_11_3895_0.pdf",
+   "fitxer": "documents/CVL-2022-a61654.md",
+   "pagines": 11,
+   "paraules": 5114,
+   "sha256": "e9642175569d9a54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-04e503",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Llorac i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE LLORAC).",
+   "data": "2021-05-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1015/2021_5_1015_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1015/2021_5_1015_0.pdf",
+   "fitxer": "documents/CVL-2021-04e503.md",
+   "pagines": 7,
+   "paraules": 2778,
+   "sha256": "7f49c483ebe8a37a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}
