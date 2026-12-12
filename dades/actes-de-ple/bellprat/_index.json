@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08021",
+  "nom": "Bellprat",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.bellprat.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-ag-actes-de-ple"
+  ],
+  "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+  "portal": "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "AP-2016-4146d9",
+   "titol": "Acta del Ple ordinària del 18 de juny de 2016",
+   "data": "2016-06-18",
+   "url": "https://media.seu-e.cat/acteca/802140003/2016/2f1063a7-79ff-43a1-8ec3-83f9e855cb09/Ple%20ordinari%2018-06-2016.docx",
+   "pdf": "https://media.seu-e.cat/acteca/802140003/2016/2f1063a7-79ff-43a1-8ec3-83f9e855cb09/Ple%20ordinari%2018-06-2016.docx",
+   "fitxer": "documents/AP-2016-4146d9.md",
+   "pagines": null,
+   "paraules": 965,
+   "sha256": "0776cca86a299c26",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2011-ee5a04",
+   "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+   "data": "2011-06-11",
+   "url": "https://media.seu-e.cat/acteca/802140003/2011/597f4e8d-edfe-4a4f-9d1b-304c594da944/Acta%20Bellprat.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/802140003/2011/597f4e8d-edfe-4a4f-9d1b-304c594da944/Acta%20Bellprat.pdf",
+   "fitxer": "documents/AP-2011-ee5a04.md",
+   "pagines": 5,
+   "paraules": 1688,
+   "sha256": "23d1f96c0f1af95e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2010-e5258f",
+   "titol": "Acta del Ple ordinària del 23 de octubre de 2010",
+   "data": "2010-10-23",
+   "url": "https://media.seu-e.cat/acteca/802140003/2010/1623791d-eca2-49c1-9688-e53c1a839127/Ple%20ordinari%2023-10-2010.%20v%e0lida.doc",
+   "pdf": "https://media.seu-e.cat/acteca/802140003/2010/1623791d-eca2-49c1-9688-e53c1a839127/Ple%20ordinari%2023-10-2010.%20v%e0lida.doc",
+   "fitxer": "documents/AP-2010-e5258f.md",
+   "pagines": null,
+   "paraules": 822,
+   "sha256": "02010fbe3b78ae68",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}
