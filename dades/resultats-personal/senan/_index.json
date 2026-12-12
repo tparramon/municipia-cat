@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "43146",
+  "nom": "Senan",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.senan.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/senan/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 5,
+  "amb_text": 1,
+  "sense_document": 3,
+  "sense_text": 0,
+  "errors": 1,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-01160d",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2026-11-18",
+   "url": "https://cido.diba.cat/oposicions/18069514",
+   "pdf": "https://www.boe.es/boe/dias/2026/02/14/pdfs/BOE-A-2026-3423.pdf",
+   "fitxer": "documents/RP-2026-01160d.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "daf466f5f3ecb67a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-a5ea02",
+   "titol": "Borsa de treball de places de Dinamitzador sociocultural i de suport a la promoció econòmica",
+   "data": "2025-06-26",
+   "url": "https://cido.diba.cat/oposicions/19612343",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-3baec8",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2025-05-23",
+   "url": "https://cido.diba.cat/oposicions/18682788",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-8b18e4",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2023-02-08",
+   "url": "https://cido.diba.cat/oposicions/14339726",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/14339726 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=943689&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-a1135d",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2021-12-29",
+   "url": "https://cido.diba.cat/oposicions/12369955",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

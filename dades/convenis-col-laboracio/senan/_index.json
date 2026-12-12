@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "43146",
+  "nom": "Senan",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.senan.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/senan/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-a6216b",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Senan.",
+   "data": "2022-05-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3952/2022_11_3952_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3952/2022_11_3952_0.pdf",
+   "fitxer": "documents/CVL-2022-a6216b.md",
+   "pagines": 11,
+   "paraules": 5081,
+   "sha256": "f75fc6e67995124d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-a97912",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Senan i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Camí de la Bassa).",
+   "data": "2022-01-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0903/2022_5_0903_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0903/2022_5_0903_0.pdf",
+   "fitxer": "documents/CVL-2022-a97912.md",
+   "pagines": 7,
+   "paraules": 2838,
+   "sha256": "35d2ec466786897b",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}
