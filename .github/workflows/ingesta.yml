@@ -120,6 +120,9 @@ jobs:
       - name: Indexa la cerca del corpus
         run: node scripts/indexa-cerca.mjs
 
+      - name: Estadistiques de cobertura
+        run: node scripts/estadistiques.mjs
+
       - name: Tests
         run: npm test
 

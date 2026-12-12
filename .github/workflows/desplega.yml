@@ -1,0 +1,53 @@
+name: Desplega
+
+# Cada push a main desplega la web. Així el bucle d'ingesta pot córrer en local
+# (que és on el portal no bloqueja la IP) i el desplegament surt sol.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: desplega-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  desplega:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Regenera els derivats
+        run: |
+          npm run indexa
+          npm run publica
+          npm run cerca
+          node scripts/estadistiques.mjs
+
+      - name: Tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Publica a Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "Sense CLOUDFLARE_API_TOKEN: no es desplega."
+            exit 0
+          fi
+          npx --yes wrangler@4 pages deploy web/dist --project-name municipia

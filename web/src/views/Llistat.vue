@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
 import resums from '@/dades/resum.json'
+import estadistiques from '@/dades/estadistiques.json'
 import { cercaMunicipis, formataNombre } from '@/lib/dades.js'
 
 const consulta = ref('')
@@ -60,6 +61,33 @@ function neteja() {
         </span>
         <span class="pilot-fletxa" aria-hidden="true">→</span>
       </RouterLink>
+    </section>
+
+    <section class="cobertura-home">
+      <h2 class="subtitular">Què hi ha publicat avui</h2>
+      <p class="cobertura-xifres">
+        <strong>{{ formataNombre(estadistiques.ingerits) }}</strong> municipis ingerits
+        de {{ formataNombre(estadistiques.total_municipis) }} ·
+        <strong>{{ formataNombre(estadistiques.totals.documents) }}</strong> documents ·
+        <strong>{{ formataNombre(estadistiques.totals.pagines) }}</strong> pàgines.
+        <span class="cobertura-pendents">
+          {{ formataNombre(estadistiques.pendents) }} municipis de menys de 10.000
+          habitants encara per ingerir.
+        </span>
+      </p>
+
+      <ol class="ranking" aria-label="Municipis amb més documents publicats">
+        <li v-for="m in estadistiques.mes_documents.slice(0, 5)" :key="m.ine">
+          <RouterLink :to="`/municipi/${m.ine}`" class="ranking-fila">
+            <span class="ranking-nom">{{ m.nom }}</span>
+            <span class="ranking-xifres mono">
+              {{ formataNombre(m.documents) }} docs ·
+              {{ formataNombre(m.pagines) }} pàg. ·
+              {{ m.amb_dades }} de {{ m.seccions }} seccions
+            </span>
+          </RouterLink>
+        </li>
+      </ol>
     </section>
 
     <div class="eines">
@@ -133,6 +161,50 @@ function neteja() {
 </template>
 
 <style scoped>
+.cobertura-home {
+  margin: 2rem 0 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+.subtitular {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+}
+.cobertura-xifres {
+  margin: 0 0 1rem;
+  max-width: 52rem;
+  color: var(--ink-soft);
+}
+.cobertura-pendents {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+}
+.ranking {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+.ranking li {
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+.ranking-fila {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.55rem 0.25rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+.ranking-fila:hover {
+  background: var(--paper-alt);
+}
+.ranking-xifres {
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
 .presentacio {
   padding: 3.5rem 0 2.5rem;
   border-bottom: 2px solid var(--ink);

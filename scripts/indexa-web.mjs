@@ -439,3 +439,7 @@ await writeFile(
   'utf8'
 )
 console.log(`Web: ${totalDocs} documents amb text en ${municipis.size} municipis.`)
+
+// Les estadistiques de portada surten del mateix resum: aixi qualsevol build
+// les te, sense un pas extra que es pugui oblidar.
+await import('./estadistiques.mjs')
