@@ -24,7 +24,9 @@
     "cerca": "node scripts/indexa-cerca.mjs",
     "estadistiques": "node scripts/estadistiques.mjs",
     "cua": "node scripts/cua.mjs",
-    "loop": "./scripts/ingesta-loop.sh"
+    "recull": "./scripts/ingesta-loop.sh",
+    "recull:atura": "./scripts/recull-atura.sh",
+    "recull:estat": "node scripts/cua.mjs --resum"
   },
   "engines": {
     "node": ">=22"

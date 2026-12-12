@@ -187,7 +187,10 @@ npm run dev                  # Vite a http://localhost:5173
 npm run build                # build estatic a web/dist
 npm test                     # tests de dades, text i MCP
 npm run indexa               # regenera l'arbre de la web des de dades/
-npm run publica              # publica el corpus en text pla a web/public/text/
+npm run recull               # recopilació massiva en local (workers, commit i push sols)
+npm run recull:estat         # quants municipis falten
+npm run recull:atura         # atura la recopilació
+npm run publica              # publica el catàleg del corpus a web/public/text/
 npm run cerca                # índex invertit per a la cerca de la web
 npm run dades                # regenera dades/municipis.json
 

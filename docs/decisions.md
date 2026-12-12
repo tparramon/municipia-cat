@@ -188,3 +188,21 @@ amb el mateix reflow que feia el build), així que el text que veu una persona �
 exactament el que baixa un agent. Si el corpus creix fins que el repositori no
 sigui un bon CDN, només cal canviar la variable `CORPUS_BASE` que llegeix la
 funció: el contracte públic (`/text/<ine>/<id>.md`) no es toca.
+
+## 16. La recopilació massiva s'arrenca a mà i no instal·la res al sistema
+
+**Decisió.** L'escombrat dels ~815 municipis petits es fa amb
+`npm run recull` (workers locals), i s'atura amb `npm run recull:atura`. No hi
+ha cap servei de `launchd`, cap dimoni ni cap fitxer fora del repositori: els
+logs i les marques viuen a `.ingesta/`, que no es versiona.
+
+**Per què.** L'ordinador és de l'empresa i no ha de quedar-hi res instal·lat ni
+res que s'arrenqui sol. I per a l'escombrat llarg, la màquina de casa és més
+barata que GitHub: no té el límit de 6 hores per job i el portal deixa llegir
+sense el proxy que necessiten els runners. El núvol queda per a tandes puntuals
+(`ingesta-nuvol.yml`) i per desplegar.
+
+**Conseqüències.** El progrés no depèn del procés sinó de `dades/`: el bucle és
+reprensible i un municipi a mitges es refà sencer. Els commits són per tandes
+(cada `PUBLICA_MINUTOS`, 20 de sèrie) i el push cada `PUSH_MINUTOS` (30), perquè
+800 municipis no han de ser 800 pushes ni 800 desplegaments.
