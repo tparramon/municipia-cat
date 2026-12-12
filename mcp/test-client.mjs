@@ -28,6 +28,8 @@ try {
     'municipia_documents',
     'municipia_font',
     'municipia_municipi',
+    'municipia_portal',
+    'municipia_taula',
   ])
   console.log('tools', noms.join(', '))
 
@@ -98,7 +100,7 @@ try {
       })
     )
   )
-  assert.equal(docs.tipus.length, 2)
+  assert.ok(docs.tipus.length >= 2, `tipus: ${docs.tipus.map((t) => t.id).join(',')}`)
   const ooff = docs.tipus.find((t) => t.id === 'ordenances-fiscals')
   assert.equal(ooff.resum.slots, 37)
   assert.equal(ooff.resum.publicades, 30)
@@ -118,6 +120,23 @@ try {
   assert.match(of01, /Article 1/)
   assert.match(of01, /\[OF-01 · p\. 1\]/)
 
+  const portal = JSON.parse(
+    firstText(
+      await client.callTool({
+        name: 'municipia_portal',
+        arguments: { ine: '08017', response_format: 'json' },
+      })
+    )
+  )
+  assert.ok(portal.families.length >= 6, `families: ${portal.families.length}`)
+  assert.ok(portal.resum.seccions > 100, `seccions: ${portal.resum.seccions}`)
+  assert.ok(portal.resum.amb_dades > 0)
+  const seccions = portal.families.flatMap((f) => f.blocs.flatMap((b) => b.seccions))
+  const actes = seccions.find((s) => s.tipus.includes('actes-de-ple'))
+  assert.ok(actes, 'la seccio d actes de ple hauria de tenir dades')
+  assert.match(actes.url, /^https:\/\/seu-e\.cat\//)
+  console.log('portal', portal.resum, 'seccions', seccions.length)
+
   const manca = firstText(
     await client.callTool({
       name: 'municipia_document',
@@ -126,6 +145,20 @@ try {
   )
   assert.match(manca, /no publicada/)
   console.log('document OF-01 i OF-09 ok')
+
+  // Un document sense text ha de respondre amb un avis, no amb un ENOENT.
+  const senseText = JSON.parse(
+    firstText(
+      await client.callTool({
+        name: 'municipia_document',
+        arguments: { ine: '08017', id: 'CF-2007-686715', response_format: 'json' },
+      })
+    )
+  )
+  assert.equal(senseText.document.estat, 'sense-text')
+  assert.ok(senseText.document.avis, 'el document sense text ha d explicar el motiu')
+  assert.ok(senseText.document.pdf, 'el document sense text ha d enllacar el PDF original')
+  console.log('document sense text ok')
 
   const cercaDocs = JSON.parse(
     firstText(

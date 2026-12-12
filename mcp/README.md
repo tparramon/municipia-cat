@@ -1,6 +1,7 @@
 # @municipia/mcp
 
-Servidor MCP en stdio que exposa el directori dels 947 municipis de Catalunya.
+Servidor MCP en stdio que exposa el directori dels 947 municipis de Catalunya i
+els documents transcrits dels seus portals de transparència.
 
 ## Executar
 
@@ -30,9 +31,25 @@ npm run mcp
 | `municipia_municipi` | Fitxa completa d'un municipi |
 | `municipia_comarques` | Comarques amb nombre de municipis i població |
 | `municipia_font` | Font oficial i llicència, per citar |
+| `municipia_portal` | Arbre del portal de transparència: famílies, blocs, seccions i quines tenim |
+| `municipia_documents` | Documents transcrits, per tipus, amb estat, pàgines i format |
+| `municipia_document` | Text complet d'un document, amb marques de pàgina i finestra opcional |
+| `municipia_taula` | Taules obertes: pressupost, plantilla, càrrecs, endeutament, PMP |
+| `municipia_cerca_documents` | Cerca text dins dels documents i retorna fragments |
 
 Totes són de només lectura i retornen `markdown` o `json` segons
 `response_format`.
+
+## Com llegeixen les dades
+
+Llegeixen directament `dades/`: `municipis.json` per al directori i
+`dades/<tipus>/<municipi>/` per als documents. No cal cap base de dades ni cap
+servidor.
+
+El text d'un document pot ser llarg: `MAX_TEXT` el trunca a 40.000 caràcters. Per
+llegir un document gran, `municipia_document` accepta `pagina_inici` i
+`pagina_fi`, i les marques `<!-- pàgina N -->` conserven la numeració del PDF
+original, així que el fragment es pot contrastar amb la font.
 
 ## Test
 
@@ -42,8 +59,3 @@ npm test -w mcp
 
 Arrenca el servidor, enllaça el client, crida les eines i comprova els
 invariants bàsics.
-
-## Quan hi hagi documents
-
-S'afegiran eines de cerca sobre `document_chunk` a través d'una funció de la
-base de dades, no consultant la taula directament.

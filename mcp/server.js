@@ -6,7 +6,7 @@
  * - Nomes lectura: exposa dades publiques, no escriu res.
  * - La font i la llicencia viatgen amb cada resposta perque l'agent pugui citar.
  */
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
@@ -68,6 +68,117 @@ function indexMunicipi(ine) {
   return entrada
 }
 
+// Cataleg de seccions del portal de transparencia (el mateix que fa servir la
+// web) i la seccio que declara cada tipus a `_municipi.yaml`.
+const CATALEG = JSON.parse(
+  readFileSync(new URL('../ingest/cataleg/transparencia.json', import.meta.url), 'utf8')
+)
+
+function yamlPla(text) {
+  const dades = {}
+  for (const linia of text.split('\n')) {
+    const parell = linia.match(/^([a-z_]+):\s*(.*)$/)
+    if (parell) dades[parell[1]] = parell[2].replace(/^"|"$/g, '')
+  }
+  return dades
+}
+
+function municipiYaml(index) {
+  try {
+    return yamlPla(
+      readFileSync(new URL(`${index.carpeta}/_municipi.yaml`, CARPETA_DADES), 'utf8')
+    )
+  } catch {
+    return {}
+  }
+}
+
+function taulaDe(index) {
+  try {
+    return JSON.parse(
+      readFileSync(new URL(`${index.carpeta}/_taula.json`, CARPETA_DADES), 'utf8')
+    )
+  } catch {
+    return null
+  }
+}
+
+function esTaula(index) {
+  return Boolean(taulaDe(index))
+}
+
+function portalDe(entrada) {
+  // La seccio de cada tipus viu a `_municipi.yaml`; la resta del portal surt
+  // del cataleg, que es generic per a qualsevol municipi de la plataforma.
+  const perSeccio = new Map()
+  let portal = null
+  let plataforma = null
+  for (const [tipus, index] of Object.entries(entrada.tipus)) {
+    const meta = municipiYaml(index)
+    if (meta.portal) portal ??= meta.portal
+    if (meta.plataforma) plataforma ??= meta.plataforma
+    if (!meta.seccio) continue
+    const llista = perSeccio.get(meta.seccio) ?? []
+    llista.push(tipus)
+    perSeccio.set(meta.seccio, llista)
+  }
+  // Una seccio te dades si el seu tipus ha transcrit documents o te files a la
+  // taula; si te el dataset pero res llegible, es "sense text"; si no te
+  // dataset, "sense dades". Son els mateixos tres estats que publica la web.
+  const estatDe = (tipus) => {
+    if (!tipus.length) return 'sense-dades'
+    return tipus.some((t) => {
+      const index = entrada.tipus[t]
+      if (!index) return false
+      if (esTaula(index)) return (index.resum?.total ?? 0) > 0
+      // Mateix criteri que la web: text transcrit o publicacio propia, tambe
+      // les transcripcions manuals (estat "publicada") i els enllacos externs.
+      return documentsDeTipus(index).some(
+        (d) => d.estat === 'extret' || d.estat === 'publicada' || d.extern
+      )
+    })
+      ? 'amb-dades'
+      : 'sense-text'
+  }
+
+  const families = CATALEG.familes.map((familia) => ({
+    id: familia.id,
+    nom: familia.nom,
+    blocs: familia.blocs.map((bloc) => ({
+      id: bloc.id,
+      nom: bloc.nom,
+      seccions: bloc.seccions.map((seccio) => ({
+        id: seccio.id,
+        nom: seccio.nom,
+        url: seccio.url.replace('{slug}', entrada.municipi.nom.toLowerCase()),
+        tipus: perSeccio.get(seccio.id) ?? [],
+        estat: estatDe(perSeccio.get(seccio.id) ?? []),
+      })),
+    })),
+  }))
+  const seccions = families.flatMap((f) => f.blocs.flatMap((b) => b.seccions))
+  return {
+    portal,
+    plataforma,
+    cataleg: { versio: CATALEG.versio, familes: CATALEG.familes.length, seccions: seccions.length },
+    resum: {
+      seccions: seccions.length,
+      amb_dades: seccions.filter((s) => s.estat === 'amb-dades').length,
+    },
+    families,
+  }
+}
+
+function totalDocumentsIndexats() {
+  let total = 0
+  for (const entrada of INDEXOS.values()) {
+    for (const index of Object.values(entrada.tipus)) {
+      total += documentsDeTipus(index).length
+    }
+  }
+  return total
+}
+
 function documentsDeTipus(index) {
   return [...(index.ooff ?? []), ...(index.anuncis ?? []), ...(index.documents ?? [])]
 }
@@ -76,7 +187,11 @@ function textDocument(entrada, id) {
   for (const [tipus, index] of Object.entries(entrada.tipus)) {
     const doc = documentsDeTipus(index).find((d) => d.id === id)
     if (!doc) continue
-    const cru = readFileSync(new URL(`${index.carpeta}/${doc.fitxer}`, CARPETA_DADES), 'utf8')
+    const cami = new URL(`${index.carpeta}/${doc.fitxer}`, CARPETA_DADES)
+    // Els documents sense text (PDF stub, enllac mort) son a l'index pero no
+    // tenen .md: no han de fer petar les eines, han d'explicar per que.
+    if (!doc.fitxer || !existsSync(cami)) return { doc, tipus, cos: '', senseText: true }
+    const cru = readFileSync(cami, 'utf8')
     return { doc, tipus, cos: cru.replace(/^---\n[\s\S]*?\n---\n/, '').trim() }
   }
   throw new Error(`No existeix el document ${id} a ${entrada.municipi.nom}.`)
@@ -114,13 +229,32 @@ const server = new McpServer({ name: SERVER_NAME, version: SERVER_VERSION })
 
 const responseFormatSchema = z.enum(['markdown', 'json']).default('markdown')
 
-function cap(text) {
+function cap(text, potTallar = true) {
   if (text.length <= MAX_TEXT) return text
+  // Un JSON tallat a mitges no es pot llegir. Si el resultat es JSON, es
+  // retorna sencer: qui el demana ja pot paginar amb limit i offset.
+  if (!potTallar) return text
   return `${text.slice(0, MAX_TEXT)}\n\n… resultat truncat a ${MAX_TEXT} caracters.`
 }
 
-function textResult(text) {
-  return { content: [{ type: 'text', text: cap(text) }] }
+// Talla el text per pagines. Les marques `<!-- pàgina N -->` les posa la
+// ingesta i conserven la numeracio de l original.
+function retallaPagines(cos, inici, fi) {
+  if (!inici && !fi) return cos
+  const trossos = cos.split(/(?=<!-- p[àa]gina \d+ -->)/)
+  const triats = trossos.filter((tros) => {
+    const numero = Number(tros.match(/^<!-- p[àa]gina (\d+) -->/)?.[1])
+    if (!numero) return false
+    if (inici && numero < inici) return false
+    if (fi && numero > fi) return false
+    return true
+  })
+  if (triats.length === 0) return cos
+  return triats.join('')
+}
+
+function textResult(text, esJson = false) {
+  return { content: [{ type: 'text', text: cap(text, !esJson) }] }
 }
 
 function errorResult(error) {
@@ -270,7 +404,7 @@ server.registerTool(
       municipis: pagina.map(serialitza),
     }
     if (args.response_format === 'json') {
-      return textResult(JSON.stringify(output, null, 2))
+      return textResult(JSON.stringify(output, null, 2), true)
     }
     const linies = [`# ${output.total} municipis`, '', taulaMunicipis(pagina)]
     if (output.has_more) {
@@ -299,7 +433,7 @@ server.registerTool(
       municipi: serialitza(municipi),
     }
     if (args.response_format === 'json') {
-      return textResult(JSON.stringify(output, null, 2))
+      return textResult(JSON.stringify(output, null, 2), true)
     }
     return textResult(fitxaMarkdown(municipi))
   })
@@ -330,7 +464,7 @@ server.registerTool(
     )
     const output = { total: comarques.length, comarques }
     if (args.response_format === 'json') {
-      return textResult(JSON.stringify(output, null, 2))
+      return textResult(JSON.stringify(output, null, 2), true)
     }
     const linies = [
       `# ${comarques.length} comarques`,
@@ -361,10 +495,11 @@ server.registerTool(
       font: META,
       llicencia_documents:
         'Els documents originals pertanyen a cada ajuntament i conserven la llicencia del seu portal.',
-      documents_indexats: 0,
+      documents_indexats: totalDocumentsIndexats(),
+      municipis_amb_documents: INDEXOS.size,
     }
     if (args.response_format === 'json') {
-      return textResult(JSON.stringify(output, null, 2))
+      return textResult(JSON.stringify(output, null, 2), true)
     }
     const linies = [
       '# Font de les dades',
@@ -394,30 +529,43 @@ server.registerTool(
       'Llista les ordenances fiscals d un municipi amb el seu estat: publicada, dins dun anunci o no publicada. Les absencies tambe son registres datats. Nomes lectura.',
     inputSchema: {
       ine: z.string().min(1).describe('Codi INE de 5 digits, per exemple 08017.'),
+      tipus: z.string().optional().describe('Limita a un tipus, per exemple actes-de-ple.'),
+      limit: z.number().int().min(1).max(200).default(50).describe('Maxim de documents per tipus.'),
+      offset: z.number().int().min(0).default(0).describe('Desplacament per paginar.'),
       response_format: responseFormatSchema,
     },
     annotations: READ_ONLY,
   },
   toolHandler(async (args) => {
     const entrada = indexMunicipi(args.ine)
-    const tipus = Object.entries(entrada.tipus).map(([id, index]) => ({
+    const tipus = Object.entries(entrada.tipus)
+      .filter(([id]) => !args.tipus || id === args.tipus)
+      .map(([id, index]) => ({
       id,
       resum: index.resum ?? {},
-      documents: documentsDeTipus(index).map((d) => ({
+      total_documents: documentsDeTipus(index).length,
+      offset: args.offset,
+      documents: documentsDeTipus(index)
+        .slice(args.offset, args.offset + args.limit)
+        .map((d) => ({
         id: d.id,
         titol: d.titol ?? null,
         estat: d.estat ?? null,
         any: d.any ?? d.exercici ?? null,
         pagines: d.pagines ?? null,
+        paraules: d.paraules ?? null,
+        format: d.format ?? (d.pdf ? 'pdf' : null),
+        finestra: d.finestra ?? null,
         url: d.url ?? null,
-        dins_de: d.dins_de ?? null,
-      })),
+        pdf: d.pdf ?? null,
+          dins_de: d.dins_de ?? null,
+        })),
       exercicis: exercicisDe(index),
     }))
     const output = { municipi: entrada.municipi, tipus }
 
     if (args.response_format === 'json') {
-      return textResult(JSON.stringify(output, null, 2))
+      return textResult(JSON.stringify(output, null, 2), true)
     }
 
     const linies = [`# ${entrada.municipi.nom}`, '']
@@ -429,13 +577,26 @@ server.registerTool(
           `${r.publicades ?? 0} de ${r.slots} publicades · ${r.dins_anunci ?? 0} dins d un anunci · ${r.modificades ?? 0} nomes modificacio · ${r.no_publicades ?? 0} no publicades`,
           ''
         )
-      } else if (r.documents) {
-        linies.push(`${r.documents} documents · ${r.pagines ?? 0} pagines`, '')
+      } else if (r.amb_text !== undefined) {
+        linies.push(
+          `${r.total ?? 0} documents · ${r.amb_text ?? 0} amb text · ${r.pagines ?? 0} pagines${
+            r.errors ? ` · ${r.errors} errors` : ''
+          }`,
+          ''
+        )
+      } else if (r.total !== undefined) {
+        linies.push(`${r.total} files · ${r.columnes ?? 0} columnes`, '')
       }
-      linies.push('| Id | Titol | Estat | Pagines |', '|---|---|---|---|')
+      if (t.documents.length === 0) {
+        linies.push('Sense documents: aquesta seccio es una taula de dades.', '')
+        continue
+      }
+      linies.push('| Id | Titol | Estat | Pagines | Format |', '|---|---|---|---|---|')
       for (const d of t.documents) {
         const estat = d.dins_de ? `${d.estat} (${d.dins_de})` : d.estat
-        linies.push(`| ${d.id} | ${d.titol ?? '—'} | ${estat ?? '—'} | ${d.pagines ?? '—'} |`)
+        linies.push(
+          `| ${d.id} | ${d.titol ?? '—'} | ${estat ?? '—'} | ${d.pagines ?? '—'} | ${d.format ?? '—'} |`
+        )
       }
       if (t.exercicis.length > 0) {
         linies.push('', '| Exercici | Publicat | Fitxa oficial |', '|---|---|---|')
@@ -457,14 +618,20 @@ server.registerTool(
       'Retorna el text complet transcrit dun document, amb les marques de pagina de l original. Nomes lectura.',
     inputSchema: {
       ine: z.string().min(1).describe('Codi INE del municipi.'),
-      id: z.string().min(1).describe('Identificador, per exemple OF-01 o A7.'),
+      id: z.string().min(1).describe('Identificador, per exemple OF-01 o AP-2024-abc123.'),
+      pagina_inici: z.number().int().min(1).optional().describe('Primera pagina a retornar.'),
+      pagina_fi: z.number().int().min(1).optional().describe('Ultima pagina a retornar.'),
       response_format: responseFormatSchema,
     },
     annotations: READ_ONLY,
   },
   toolHandler(async (args) => {
     const entrada = indexMunicipi(args.ine)
-    const { doc, tipus, cos } = textDocument(entrada, args.id)
+    const { doc, tipus, cos, senseText } = textDocument(entrada, args.id)
+    const text = senseText ? '' : retallaPagines(cos, args.pagina_inici, args.pagina_fi)
+    const avis = senseText
+      ? doc.error || doc.motiu || 'El document oficial no te text llegible. Consulta el PDF original.'
+      : null
     if (args.response_format === 'json') {
       return textResult(
         JSON.stringify(
@@ -477,23 +644,28 @@ server.registerTool(
               estat: doc.estat,
               exercici: doc.exercici ?? doc.any ?? null,
               pagines: doc.pagines,
+              format: doc.format ?? (doc.pdf ? 'pdf' : null),
+              finestra: doc.finestra ?? null,
               url: doc.url ?? null,
+              pdf: doc.pdf ?? null,
               motiu: doc.motiu ?? null,
+              avis,
             },
-            markdown: cos,
+            markdown: text,
           },
           null,
           2
-        )
+        ),
+        true
       )
     }
     const capcalera =
       doc.estat === 'no-publicada'
         ? `# ${doc.id} — no publicada\n\n**Avis:** ${doc.motiu}\n\n`
         : `# ${doc.id} — ${doc.titol}\n\n> ${entrada.municipi.nom} · ${doc.exercici ?? doc.any ?? 'any desconegut'} · ${doc.pagines ?? '?'} pagines${
-            doc.url ? ` · original: ${doc.url}` : ''
-          }\n\n`
-    return textResult(`${capcalera}${cos}`)
+            doc.finestra ? ` · text de les pag. ${doc.finestra}` : ''
+          }${doc.url ? ` · original: ${doc.url}` : ''}\n\n${avis ? `**Avis:** ${avis}\n\n` : ''}`
+    return textResult(`${capcalera}${text}`)
   })
 )
 
@@ -522,6 +694,7 @@ server.registerTool(
         for (const meta of documentsDeTipus(index)) {
           if (meta.estat === 'no-publicada') continue
           const { cos } = textDocument(entrada, meta.id)
+          if (!cos) continue
           for (const bloc of cos.split(/\n{2,}/)) {
             const net = normalitza(bloc)
             if (bloc.trim().length < 40) continue
@@ -544,7 +717,7 @@ server.registerTool(
     const resultats = trobats.slice(0, args.limit)
     const output = { consulta: args.consulta, total: trobats.length, count: resultats.length, resultats }
     if (args.response_format === 'json') {
-      return textResult(JSON.stringify(output, null, 2))
+      return textResult(JSON.stringify(output, null, 2), true)
     }
     if (resultats.length === 0) {
       return textResult(`Cap fragment coincideix amb "${args.consulta}".`)
@@ -552,6 +725,112 @@ server.registerTool(
     const linies = [`# ${output.count} de ${output.total} fragments`, '']
     for (const r of resultats) {
       linies.push(`## ${r.id} · ${r.titol ?? 'sense titol'}`, '', `> ${r.municipi}`, '', r.text, '')
+    }
+    return textResult(linies.join('\n'))
+  })
+)
+
+server.registerTool(
+  'municipia_portal',
+  {
+    title: 'Arbre del portal de transparencia d un municipi',
+    description:
+      'Retorna les families, blocs i seccions del portal de transparencia oficial tal com les publica la plataforma, amb la URL real de cadascuna i quines tenim transcrites. Serveix per navegar el portal com ho faria una persona. Nomes lectura.',
+    inputSchema: {
+      ine: z.string().min(1).describe('Codi INE de 5 digits, per exemple 08017.'),
+      response_format: responseFormatSchema,
+    },
+    annotations: READ_ONLY,
+  },
+  toolHandler(async (args) => {
+    const entrada = indexMunicipi(args.ine)
+    const portal = portalDe(entrada)
+    const output = { municipi: entrada.municipi, ...portal }
+    if (args.response_format === 'json') {
+      return textResult(JSON.stringify(output, null, 2), true)
+    }
+    const linies = [
+      `# ${entrada.municipi.nom} — portal de transparencia`,
+      '',
+      `- Portal: ${portal.portal ?? 'desconegut'}`,
+      `- Plataforma: ${portal.plataforma ?? 'desconeguda'}`,
+      `- ${portal.resum.amb_dades} de ${portal.resum.seccions} seccions amb documents transcrits`,
+      '',
+    ]
+    for (const familia of portal.families) {
+      linies.push(`## ${familia.nom}`, '')
+      for (const bloc of familia.blocs) {
+        linies.push(`### ${bloc.nom}`, '')
+        for (const seccio of bloc.seccions) {
+          const marca = seccio.tipus.length > 0 ? `**${seccio.tipus.join(', ')}**` : 'sense dades'
+          linies.push(`- ${seccio.nom} — ${marca} — ${seccio.url}`)
+        }
+        linies.push('')
+      }
+    }
+    return textResult(linies.join('\n'))
+  })
+)
+
+server.registerTool(
+  'municipia_taula',
+  {
+    title: 'Taules de dades d un municipi',
+    description:
+      'Retorna les taules obertes del portal: pressupost, liquidacio, plantilla, carrecs electes, endeutament, periode mitja de pagament. Filtra per exercici o per text. Nomes lectura.',
+    inputSchema: {
+      ine: z.string().min(1).describe('Codi INE de 5 digits, per exemple 08017.'),
+      tipus: z
+        .string()
+        .min(1)
+        .describe('Taula: pressupost-despeses, pressupost-ingressos, liquidacio-despeses, carrecs-electes, pmp...'),
+      exercici: z.number().int().min(1990).max(2100).optional().describe('Any de l exercici.'),
+      consulta: z.string().max(120).optional().describe('Text a buscar dins les files.'),
+      limit: z.number().int().min(1).max(500).default(100).describe('Maxim de files.'),
+      response_format: responseFormatSchema,
+    },
+    annotations: READ_ONLY,
+  },
+  toolHandler(async (args) => {
+    const entrada = indexMunicipi(args.ine)
+    const index = entrada.tipus[args.tipus]
+    if (!index) {
+      throw new Error(
+        `Aquest municipi no te la taula "${args.tipus}". Disponibles: ${Object.keys(entrada.tipus).join(', ')}.`
+      )
+    }
+    const taula = taulaDe(index)
+    if (!taula) throw new Error(`"${args.tipus}" no es una taula: son documents.`)
+    const agulla = normalitza(args.consulta)
+    const files = taula.files.filter((fila) => {
+      if (args.exercici !== undefined) {
+        const any = fila.ANY_EXERCICI ?? fila.EXERCICI ?? fila.ANY
+        if (String(any ?? '').slice(0, 4) !== String(args.exercici)) return false
+      }
+      if (!agulla) return true
+      return normalitza(Object.values(fila).join(' ')).includes(agulla)
+    })
+    const output = {
+      municipi: entrada.municipi,
+      tipus: args.tipus,
+      columnes: taula.columnes,
+      total: taula.files.length,
+      count: Math.min(files.length, args.limit),
+      files: files.slice(0, args.limit),
+    }
+    if (args.response_format === 'json') {
+      return textResult(JSON.stringify(output, null, 2), true)
+    }
+    const linies = [
+      `# ${entrada.municipi.nom} — ${args.tipus}`,
+      '',
+      `${output.count} de ${files.length} files · ${taula.columnes.length} columnes`,
+      '',
+      `| ${taula.columnes.filter((c) => c !== 'CODI_PANTALLA').join(' | ')} |`,
+      `|${'---|'.repeat(taula.columnes.length - 1)}`,
+    ]
+    for (const fila of output.files) {
+      linies.push(`| ${taula.columnes.filter((c) => c !== 'CODI_PANTALLA').map((c) => fila[c] ?? '').join(' | ')} |`)
     }
     return textResult(linies.join('\n'))
   })
