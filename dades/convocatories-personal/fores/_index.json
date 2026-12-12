@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "43061",
+  "nom": "Forès",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.fores.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 5,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 3,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-4d21f2",
+   "titol": "1 plaça d'Agutzil - Peó de serveis",
+   "data": "2024-09-25",
+   "url": "https://cido.diba.cat/oposicions/17671709",
+   "pdf": "https://www.boe.es/boe/dias/2024/08/07/pdfs/BOE-A-2024-16347.pdf",
+   "fitxer": "documents/CP-2024-4d21f2.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "af4b70b713320fbd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-eaacec",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-12-15",
+   "url": "https://cido.diba.cat/oposicions/14844188",
+   "pdf": "https://www.boe.es/boe/dias/2023/07/25/pdfs/BOE-A-2023-17101.pdf",
+   "fitxer": "documents/CP-2023-eaacec.md",
+   "pagines": 1,
+   "paraules": 219,
+   "sha256": "a8848abf51644c42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-6895bd",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2022-12-30",
+   "url": "https://cido.diba.cat/oposicions/13445764",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13445764 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928921&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2019-a5daba",
+   "titol": "Borsa de treball de places de Tècnic administratiu de cultura i turisme, i serveis administratius",
+   "data": "2019-05-25",
+   "url": "https://cido.diba.cat/oposicions/8479897",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/8479897 (https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=842442&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2019-7aecfa",
+   "titol": "1 plaça de Tècnic de cultura i turisme, i serveis administratius",
+   "data": "2019-02-26",
+   "url": "https://cido.diba.cat/oposicions/8479818",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/8479818 (https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=842407&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

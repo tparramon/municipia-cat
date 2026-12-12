@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "43061",
+  "nom": "Forès",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.fores.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 35,
+  "ocr": 4
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-3e04ba",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament de Forès per a l'execució del Pla ImpulsaDipta 2024-2027 al municipi.",
+   "data": "2024-09-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2466/2024_11_2466_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2466/2024_11_2466_0.pdf",
+   "fitxer": "documents/CVL-2024-3e04ba.md",
+   "pagines": 10,
+   "paraules": 5953,
+   "sha256": "148b304197ec9f54",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2023-ce1e56",
+   "titol": "Conveni entre el Consell Comarcal de la Conca de Barberà i l'Ajuntament de Forès per a la prestació dels serveis tècnics municipals, quadrienni 2023 - 2026.",
+   "data": "2023-05-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3362/2023_11_3362_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3362/2023_11_3362_0.pdf",
+   "fitxer": "documents/CVL-2023-ce1e56.md",
+   "pagines": 8,
+   "paraules": 2084,
+   "sha256": "cbbdcba532201b13",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 8 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2023-48cfc5",
+   "titol": "Conveni administratiu de col·laboració en matèria de promoció econòmica i desenvolupament local entre l'Ajuntament de Forès i l'Organisme autònom de desenvolupament de la Conca de Barberà del Consell Comarcal de la Conca de Barberà.",
+   "data": "2023-05-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3361/2023_11_3361_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3361/2023_11_3361_0.pdf",
+   "fitxer": "documents/CVL-2023-48cfc5.md",
+   "pagines": 6,
+   "paraules": 2682,
+   "sha256": "36db6eddf96eb113",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-d41b94",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Forès.",
+   "data": "2022-05-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3888/2022_11_3888_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3888/2022_11_3888_0.pdf",
+   "fitxer": "documents/CVL-2022-d41b94.md",
+   "pagines": 11,
+   "paraules": 5152,
+   "sha256": "121bd533142975f5",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}
