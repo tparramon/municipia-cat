@@ -141,19 +141,45 @@ function portalDe(entrada) {
       : 'sense-text'
   }
 
+  // Les pagines del portal aporten text propi i documents enllacats a ma,
+  // repartits per seccio dins d'un sol tipus (`pagina-portal`).
+  const pagines = new Map()
+  for (const doc of documentsDeTipus(entrada.tipus['pagina-portal'] ?? {})) {
+    if (!doc.seccio) continue
+    const actual = pagines.get(doc.seccio) ?? { pagina: null, documents: [] }
+    if (doc.classe === 'pagina') actual.pagina = doc
+    else actual.documents.push(doc)
+    pagines.set(doc.seccio, actual)
+  }
+
+  const ambText = (docs) =>
+    docs.some((d) => d.estat === 'extret' || d.estat === 'duplicat' || d.extern)
+
   const families = CATALEG.familes.map((familia) => ({
     id: familia.id,
     nom: familia.nom,
     blocs: familia.blocs.map((bloc) => ({
       id: bloc.id,
       nom: bloc.nom,
-      seccions: bloc.seccions.map((seccio) => ({
-        id: seccio.id,
-        nom: seccio.nom,
-        url: seccio.url.replace('{slug}', entrada.municipi.nom.toLowerCase()),
-        tipus: perSeccio.get(seccio.id) ?? [],
-        estat: estatDe(perSeccio.get(seccio.id) ?? []),
-      })),
+      seccions: bloc.seccions.map((seccio) => {
+        const pagina = pagines.get(seccio.id)
+        const deDataset = estatDe(perSeccio.get(seccio.id) ?? [])
+        const estat =
+          deDataset === 'amb-dades' || ambText(pagina?.documents ?? [])
+            ? 'amb-dades'
+            : pagina?.pagina?.estat === 'extret'
+              ? 'amb-pagina'
+              : deDataset
+        return {
+          id: seccio.id,
+          nom: seccio.nom,
+          url: seccio.url.replace('{slug}', entrada.municipi.nom.toLowerCase()),
+          tipus: perSeccio.get(seccio.id) ?? [],
+          estat,
+          documents_portal: (pagina?.documents ?? []).map((d) => d.id),
+          pagina: pagina?.pagina?.estat === 'extret' ? pagina.pagina.id : null,
+        }
+      }),
     })),
   }))
   const seccions = families.flatMap((f) => f.blocs.flatMap((b) => b.seccions))
@@ -164,6 +190,7 @@ function portalDe(entrada) {
     resum: {
       seccions: seccions.length,
       amb_dades: seccions.filter((s) => s.estat === 'amb-dades').length,
+      amb_pagina: seccions.filter((s) => s.estat === 'amb-pagina').length,
     },
     families,
   }
