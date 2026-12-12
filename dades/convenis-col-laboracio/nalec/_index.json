@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "25145",
+  "nom": "Nalec",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.nalec.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 5,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 1,
+  "errors": 0,
+  "pagines": 30,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-2b3ec6",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Urgell i l'Ajuntament de Nalec per al finançament de polítiques de joventut recollit en el Contracte Programa per als exercicis 2024-2025.",
+   "data": "2024-11-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2567/2024_11_2567_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2567/2024_11_2567_0.pdf",
+   "fitxer": "documents/CVL-2024-2b3ec6.md",
+   "pagines": 5,
+   "paraules": 10,
+   "sha256": "82f65dd37eb3d323",
+   "extraccio": "text-natiu",
+   "estat": "sense-text",
+   "error": "El document no te text llegible ni per OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2024-ad05fc",
+   "titol": "Conveni de col·laboració interadministrativa entre el Consell Comarcal de l'Urgell i l'Ajuntament  de Nalec en matèria de prestació de serveis de cura puntual per a nenes i nens dels 0 als 16  anys (Resolució IFE/3681/2023, de 31 d'octubre).",
+   "data": "2024-07-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2552/2024_11_2552_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2552/2024_11_2552_0.pdf",
+   "fitxer": "documents/CVL-2024-ad05fc.md",
+   "pagines": 5,
+   "paraules": 2063,
+   "sha256": "edea82324aff18af",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2023-04de3e",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Urgell i l'Ajuntament de Nalec en matèria de serveis socials i altres programes relatius al benestar social.",
+   "data": "2023-07-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3679/2023_11_3679_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3679/2023_11_3679_1.pdf",
+   "fitxer": "documents/CVL-2023-04de3e.md",
+   "pagines": 5,
+   "paraules": 2506,
+   "sha256": "15577f48d5ddb62e",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-dbf463",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Nalec, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Nalec en un context de control dels rebrots de la malaltia.",
+   "data": "2020-11-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1196/2020_5_1196_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1196/2020_5_1196_0.pdf",
+   "fitxer": "documents/CVL-2020-dbf463.md",
+   "pagines": 8,
+   "paraules": 4191,
+   "sha256": "b2157b541c3e5f17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2016-07d324",
+   "titol": "Conveni de col·laboració per a l'organització de la trobada joves de la comarca.",
+   "data": "2016-11-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0195/2016_11_0195_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0195/2016_11_0195_0.pdf",
+   "fitxer": "documents/CVL-2016-07d324.md",
+   "pagines": 7,
+   "paraules": 2327,
+   "sha256": "281acf4ce37a26ee",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}
