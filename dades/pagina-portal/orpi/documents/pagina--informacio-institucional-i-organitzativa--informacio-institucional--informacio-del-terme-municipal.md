@@ -1,0 +1,14 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+municipi: "08152"
+titol: "Informació del terme municipal"
+url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+pagines: 1
+paraules: 30
+extraccio: "html"
+motor: "3"
+---
+Quina superfície té el terme municipal? A quina altitud sobre el nivell del mar està? Quants habitants té? Aquestes són algunes de les dades que pots descobrir en aquest apartat.

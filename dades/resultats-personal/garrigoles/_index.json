@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17076",
+  "nom": "Garrigoles",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.garrigoles.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/garrigoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 51,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-693d96",
+   "titol": "1 plaça d'Arquitecte tècnic",
+   "data": "2025-01-29",
+   "url": "https://cido.diba.cat/oposicions/18586002",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010863.pdf",
+   "fitxer": "documents/RP-2025-693d96.md",
+   "pagines": 15,
+   "paraules": 5652,
+   "sha256": "99a517ab09cdc22c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-2eaf51",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-02-13",
+   "url": "https://cido.diba.cat/oposicions/14439524",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/236/2022236010777.pdf",
+   "fitxer": "documents/RP-2023-2eaf51.md",
+   "pagines": 19,
+   "paraules": 7320,
+   "sha256": "caf63f4ab6824680",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-ffb654",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2022-10-13",
+   "url": "https://cido.diba.cat/oposicions/13443936",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210504702.pdf",
+   "fitxer": "documents/RP-2022-ffb654.md",
+   "pagines": 17,
+   "paraules": 7223,
+   "sha256": "c0b556fe9a57598f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3"
+  }
+ ]
+}

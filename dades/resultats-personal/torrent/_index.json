@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17197",
+  "nom": "Torrent",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.torrent.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/torrent/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-14787b",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2024-08-16",
+   "url": "https://cido.diba.cat/oposicions/13461451",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304539.pdf",
+   "fitxer": "documents/RP-2024-14787b.md",
+   "pagines": 1,
+   "paraules": 258,
+   "sha256": "b14e8987d0f3f9f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-62b829",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-08-16",
+   "url": "https://cido.diba.cat/oposicions/13461455",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304539.pdf",
+   "fitxer": "documents/RP-2024-62b829.md",
+   "pagines": 1,
+   "paraules": 258,
+   "sha256": "b14e8987d0f3f9f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-b6c2e7",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-08-16",
+   "url": "https://cido.diba.cat/oposicions/13461434",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304539.pdf",
+   "fitxer": "documents/RP-2024-b6c2e7.md",
+   "pagines": 1,
+   "paraules": 258,
+   "sha256": "b14e8987d0f3f9f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

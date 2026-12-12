@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25247",
+  "nom": "Vilamòs",
+  "comarca": "Aran",
+  "provincia": "Lleida",
+  "web": "http://vilamos.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-34bdfe",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2025-01-07",
+   "url": "https://cido.diba.cat/oposicions/13583582",
+   "pdf": "https://www.boe.es/boe/dias/2023/02/23/pdfs/BOE-A-2023-4870.pdf",
+   "fitxer": "documents/RP-2025-34bdfe.md",
+   "pagines": 1,
+   "paraules": 218,
+   "sha256": "33756c5e810a6246",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

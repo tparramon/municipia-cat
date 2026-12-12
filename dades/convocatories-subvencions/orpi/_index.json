@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "08152",
+  "nom": "Orpí",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://orpi.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2018-e0ccbc",
+   "titol": "Ajuts socials",
+   "data": "2018-08-23",
+   "url": "https://cido.diba.cat/subvencions/8052962",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018017529.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2018-e0ccbc.md",
+   "pagines": 1,
+   "paraules": 363,
+   "sha256": "77ea82730badd303",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2017-31eef2",
+   "titol": "Ordenança general de subvencions",
+   "data": "2017-05-16",
+   "url": "https://cido.diba.cat/subvencions/7032736",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017008796.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2017-31eef2.md",
+   "pagines": 1,
+   "paraules": 149,
+   "sha256": "04f1d17acd76d47a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2016-b09a73",
+   "titol": "Ajuts econòmics de caràcter universal, de suport a la família i a l'educació dels infants, per al 2016",
+   "data": "2016-06-16",
+   "url": "https://cido.diba.cat/subvencions/6440593",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016010292.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2016-b09a73.md",
+   "pagines": 3,
+   "paraules": 1371,
+   "sha256": "22a1fb8198c96559",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2015-3cf229",
+   "titol": "Ajuts econòmics de caràcter universal, de suport a la infància i a la família per al 2015",
+   "data": "2015-12-22",
+   "url": "https://cido.diba.cat/subvencions/6252501",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015027146.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2015-3cf229.md",
+   "pagines": 4,
+   "paraules": 1679,
+   "sha256": "5b839e69232bbedc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  }
+ ]
+}

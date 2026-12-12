@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08087",
+  "nom": "Gallifa",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "http://www.gallifa.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-87e421",
+   "titol": "1 plaça d'Enginyer agrònom",
+   "data": "2024-01-31",
+   "url": "https://cido.diba.cat/oposicions/16797328",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3581155",
+   "fitxer": "documents/CP-2024-87e421.md",
+   "pagines": 2,
+   "paraules": 393,
+   "sha256": "c182c8a160917851",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2019-fee15e",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2019-04-26",
+   "url": "https://cido.diba.cat/oposicions/8378476",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022018025317.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CP-2019-fee15e.md",
+   "pagines": 1,
+   "paraules": 94,
+   "sha256": "f75313a58d98bc8b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2017-87f288",
+   "titol": "Borsa de treball de places d'Administratiu",
+   "data": "2017-02-16",
+   "url": "https://cido.diba.cat/oposicions/6836735",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/022017001779.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CP-2017-87f288.md",
+   "pagines": 8,
+   "paraules": 3835,
+   "sha256": "8476085c7a200b31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "17197",
+  "nom": "Torrent",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.torrent.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/torrent/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-39f56d",
+   "titol": "Ajuts al transport d'estudiants de Torrent als centres d'ensenyament de Palafrugell, curs 2026-2027",
+   "data": "2026-12-01",
+   "url": "https://cido.diba.cat/subvencions/22345969",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/201/202620108759.pdf",
+   "fitxer": "documents/CS-2026-39f56d.md",
+   "pagines": 1,
+   "paraules": 354,
+   "sha256": "27bf9d9f506e86c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2018-62960f",
+   "titol": "Subvencions destinades a complementar les prestacions que reben els veïns de Torrent, en concepte d'ajuts del Programa Individualitzat d'Atenció de l'Institut Català d'Assistència i Serveis Socials de la Generalitat de Catalunya, amb motiu de la reducció que hagin vist aplicada respecte la prestació rebuda els anys anteriors",
+   "data": "2018-11-02",
+   "url": "https://cido.diba.cat/subvencions/7708400",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/64/20186402708.pdf",
+   "fitxer": "documents/CS-2018-62960f.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "05a3868bd6048bb5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2017-412363",
+   "titol": "Subvencions destinades a complementar les prestacions que reben els veïns de Torrent, en concepte d'ajuts del Programa Individualitzat d'Atenció de l'Institut Català d'Assistència i Serveis Socials\nde la Generalitat de Catalunya,",
+   "data": "2017-01-12",
+   "url": "https://cido.diba.cat/subvencions/6777288",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/8/201780120.pdf",
+   "fitxer": "documents/CS-2017-412363.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "29170e88db0cd9a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2015-4f1c9a",
+   "titol": "Subvencions destinades a complementar les prestacions que reben els veïns de Torrent, en concepte d'ajuts del Programa Individualitzat d'Atenció de l'Institut Català d'Assistència i Serveis Socials de la Generalitat de Catalunya",
+   "data": "2015-12-10",
+   "url": "https://cido.diba.cat/subvencions/6242345",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/237/2015237011401.pdf",
+   "fitxer": "documents/CS-2015-4f1c9a.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "18f0d69b72b96f70",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

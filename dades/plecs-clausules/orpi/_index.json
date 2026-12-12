@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08152",
+  "nom": "Orpí",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://orpi.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2005-3e70df",
+   "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions, de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
+   "data": "2005-08-16",
+   "url": "https://cido.diba.cat/contractacio/2165264",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2005_08_20050812_BOPB_20050812_065_066.pdf",
+   "fitxer": "documents/PC-2005-3e70df.md",
+   "pagines": 2,
+   "paraules": 2082,
+   "sha256": "eb22e1c93f2a6dbd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17197",
+  "nom": "Torrent",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.torrent.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/torrent/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-f12cce",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-12-30",
+   "url": "https://cido.diba.cat/normativa_local/15823977",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/143/202314306170.pdf",
+   "fitxer": "documents/CT-2025-f12cce.md",
+   "pagines": 1,
+   "paraules": 394,
+   "sha256": "faec27aa6dd16960",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2021-cff6ff",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2021-12-15",
+   "url": "https://cido.diba.cat/normativa_local/9181974",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/170/201917006918.pdf",
+   "fitxer": "documents/CT-2021-cff6ff.md",
+   "pagines": 2,
+   "paraules": 364,
+   "sha256": "281339d4420b2080",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2019-1946ff",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2019-04-12",
+   "url": "https://cido.diba.cat/normativa_local/7703874",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/62/20186202614.pdf",
+   "fitxer": "documents/CT-2019-1946ff.md",
+   "pagines": 1,
+   "paraules": 255,
+   "sha256": "7cbb1b6060b2c8bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

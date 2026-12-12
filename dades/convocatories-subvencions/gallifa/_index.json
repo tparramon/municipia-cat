@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "08087",
+  "nom": "Gallifa",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "http://www.gallifa.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-5c3ee9",
+   "titol": "Adjudicació d'un habitatge jove en règim de lloguer",
+   "data": "2025-12-30",
+   "url": "https://cido.diba.cat/subvencions/20591256",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3856214",
+   "fitxer": "documents/CS-2025-5c3ee9.md",
+   "pagines": 5,
+   "paraules": 2293,
+   "sha256": "c0a4fa773fa840f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2023-2b2c69",
+   "titol": "Adjudicació de l'habitatge assistencial municipal Can Munné, estatge 1 per a l'emancipació de joves",
+   "data": "2023-03-15",
+   "url": "https://cido.diba.cat/subvencions/14803351",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3387652",
+   "fitxer": "documents/CS-2023-2b2c69.md",
+   "pagines": 5,
+   "paraules": 2389,
+   "sha256": "ba9a07095f73a983",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}

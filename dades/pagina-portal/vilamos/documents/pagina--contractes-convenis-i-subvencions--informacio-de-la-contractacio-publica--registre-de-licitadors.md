@@ -1,0 +1,18 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-de-licitadors"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors"
+municipi: "25247"
+titol: "Registre de licitadors"
+url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors"
+pagines: 1
+paraules: 34
+extraccio: "html"
+motor: "3"
+---
+En aquest apartat hi trobaràs referenciades les empreses que volen contractar amb aquest ens i que consten inscrites al Registre electrònic d'empreses licitadores.
+
+[Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
+
+Les diverses formes de contactar amb l'Ajuntament de Vilamòs

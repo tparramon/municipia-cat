@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "17076",
+  "nom": "Garrigoles",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.garrigoles.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/garrigoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-b96efe",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-11-24",
+   "url": "https://cido.diba.cat/normativa_local/15888111",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/148/202314806413.pdf",
+   "fitxer": "documents/CT-2025-b96efe.md",
+   "pagines": 6,
+   "paraules": 1719,
+   "sha256": "92f10ddce100f2ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2019-39b9e6",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-09-23",
+   "url": "https://cido.diba.cat/normativa_local/9231368",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/182/201918207351.pdf",
+   "fitxer": "documents/CT-2019-39b9e6.md",
+   "pagines": 2,
+   "paraules": 656,
+   "sha256": "c0f6e6a2cc2cd64a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "08133",
+  "nom": "Montmaneu",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.montmaneu.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2016-5c33b8",
+   "titol": "Ajuts per a la pràctica de la natació per a l'any 2016",
+   "data": "2016-11-16",
+   "url": "https://cido.diba.cat/subvencions/6564035",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015794.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2016-5c33b8.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "99cff0d27496eab9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2015-24dedf",
+   "titol": "Ajuts per a la pràctica de la natació per a l'any 2015",
+   "data": "2015-10-22",
+   "url": "https://cido.diba.cat/subvencions/6192336",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023384.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2015-24dedf.md",
+   "pagines": 1,
+   "paraules": 128,
+   "sha256": "d1407958921163fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

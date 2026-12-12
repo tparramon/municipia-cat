@@ -1,0 +1,25 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats"
+municipi: "25247"
+titol: "Organismes dependents o vinculats"
+url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats"
+pagines: 1
+paraules: 42
+extraccio: "html"
+motor: "3"
+---
+ITA 2017:
+ Indicador 5.
+
+- Acció i òrgans de govern
+
+- Creació, participació i dissolució d'organismes
+
+Coneix quina és la relació dels organismes que depenen o estan vinculats a aquesta entitat.
+
+[Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
+
+Les diverses formes de contactar amb l'Ajuntament de Vilamòs

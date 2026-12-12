@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "08133",
+  "nom": "Montmaneu",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.montmaneu.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 66,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-a08b36",
+   "titol": "1 plaça de Peó de manteniment. Pla Local d'Ocupació 2026",
+   "data": "2026-03-27",
+   "url": "https://cido.diba.cat/oposicions/21170112",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3903602",
+   "fitxer": "documents/RP-2026-a08b36.md",
+   "pagines": 8,
+   "paraules": 3093,
+   "sha256": "a817966304f2d07d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-e8992e",
+   "titol": "1 plaça de Peó de manteniment. Pla Local d'Ocupació 2025",
+   "data": "2025-05-27",
+   "url": "https://cido.diba.cat/oposicions/19398277",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3767073",
+   "fitxer": "documents/RP-2025-e8992e.md",
+   "pagines": 8,
+   "paraules": 3097,
+   "sha256": "5eaf93fce3c7b81e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-c1819c",
+   "titol": "1 plaça de Peó de manteniment, Pla local d'ocupació 2023",
+   "data": "2023-09-15",
+   "url": "https://cido.diba.cat/oposicions/15857624",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3502145",
+   "fitxer": "documents/RP-2023-c1819c.md",
+   "pagines": 11,
+   "paraules": 5105,
+   "sha256": "66a297a4a138f98a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-172fff",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-01-18",
+   "url": "https://cido.diba.cat/oposicions/13590990",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3352740",
+   "fitxer": "documents/RP-2023-172fff.md",
+   "pagines": 28,
+   "paraules": 10883,
+   "sha256": "2b16e9ef2197e5d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-c9feda",
+   "titol": "1 plaça de Peó de manteniment",
+   "data": "2022-05-11",
+   "url": "https://cido.diba.cat/oposicions/13207455",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3223265",
+   "fitxer": "documents/RP-2022-c9feda.md",
+   "pagines": 11,
+   "paraules": 4463,
+   "sha256": "b7251f547bb01378",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}
