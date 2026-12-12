@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25063",
+  "nom": "Canejan",
+  "comarca": "Aran",
+  "provincia": "Lleida",
+  "web": "http://www.canejan.org"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-e76d0a",
+   "titol": "2 places de Peó",
+   "data": "2025-01-13",
+   "url": "https://cido.diba.cat/oposicions/13479845",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/176/202417607329.pdf",
+   "fitxer": "documents/RP-2025-e76d0a.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "3a103d9370bd6d9d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-29b796",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-01-13",
+   "url": "https://cido.diba.cat/oposicions/13479823",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/176/202417607329.pdf",
+   "fitxer": "documents/RP-2025-29b796.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "3a103d9370bd6d9d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
