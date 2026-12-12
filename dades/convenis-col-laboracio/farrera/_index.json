@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25089",
+  "nom": "Farrera",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "https://www.ajuntamentfarrera.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 14,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-a1af3d",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Farrera per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2024-02-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0889/2024_5_0889_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0889/2024_5_0889_0.pdf",
+   "fitxer": "documents/CVL-2024-a1af3d.md",
+   "pagines": 6,
+   "paraules": 2654,
+   "sha256": "1587e715deb47bac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2023-479077",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Farrera i el Centre de Telecomunicacions i Tecnologies de la Informació (CTTI) de la Generalitat de Catalunya per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE TÍRVIA).",
+   "data": "2023-02-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0367/2023_5_0367_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0367/2023_5_0367_0.pdf",
+   "fitxer": "documents/CVL-2023-479077.md",
+   "pagines": 8,
+   "paraules": 2943,
+   "sha256": "0070c1189f0f4a5d",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}
