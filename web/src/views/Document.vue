@@ -1,7 +1,8 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
-import { documentPerId, documentsDe, htmlDe } from '@/lib/ooff.js'
+import { documentPerId, documentsDe, textDe } from '@/lib/ooff.js'
+import { renderitza } from '@/lib/markdown.js'
 import directori from '@dades/municipis.json'
 import { formataNombre } from '@/lib/dades.js'
 
@@ -36,7 +37,8 @@ const slug = (text, i) =>
 
 onMounted(async () => {
   dades.value = await documentsDe(props.ine)
-  contingut.value = (await htmlDe(dades.value?.slug, props.id)) ?? ''
+  const text = doc.value?.ruta ? await textDe(props.ine, props.id) : null
+  contingut.value = text ? renderitza(text) : ''
   carregant.value = false
   await nextTick()
   preparaIndex()
@@ -201,6 +203,11 @@ const metode = computed(() => {
           </details>
 
           <article ref="contenidor" class="text" v-html="contingut" />
+
+          <p v-if="!contingut && doc.estat !== 'no-publicada'" class="avis">
+            D'aquest document no en tenim el text transcrit. La font oficial
+            enllaçada a sota és l'única que el conté.
+          </p>
 
           <footer class="procedencia">
             <h2>D'on surt aquest text</h2>

@@ -167,3 +167,24 @@ abans d'escriure res. Abans, la passada reescrivia l'índex amb 135 errors i
 esborrava els `.md` no referenciats: una fallada de xarxa podia destruir la
 feina. Ara, a més, una pàgina que abans es llegia i ara falla conserva la
 versió anterior.
+
+## 15. El text es serveix des del repositori, no es copia al desplegament
+
+**Decisió.** El desplegament de Cloudflare Pages no porta ni un fitxer per
+document. `npm run indexa` desa a cada entrada la `ruta` del `.md` dins de
+`dades/` i la web demana el text a `/text/<ine>/<id>.md`, que serveix
+`functions/text/[[path]].js` llegint el catàleg del municipi i tornant el
+markdown des del repositori (primari) o des de jsDelivr (alternatiu), amb caché
+d'edge d'un dia.
+
+**Per què.** Amb 36 municipis el desplegament ja tenia 20.000 fitxers i el
+desplegament fallava: el límit de Pages és de 20.000 fitxers. Un fitxer HTML
+pre-renderitzat per document no escala a 947 municipis ni de bon tros. Amb
+aquesta decisió el desplegament té un `index.json` i un `cerca.json` per
+municipi (uns 2.900 fitxers amb tots), i el text té un sol lloc de veritat.
+
+**Conseqüències.** El markdown es renderitza al navegador (`web/src/lib/markdown.js`,
+amb el mateix reflow que feia el build), així que el text que veu una persona és
+exactament el que baixa un agent. Si el corpus creix fins que el repositori no
+sigui un bon CDN, només cal canviar la variable `CORPUS_BASE` que llegeix la
+funció: el contracte públic (`/text/<ine>/<id>.md`) no es toca.

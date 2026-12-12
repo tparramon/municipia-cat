@@ -153,7 +153,10 @@ transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
 
 - `index.json` amb l'arbre famílies > blocs > seccions, l'estat de cada secció
   (`amb-dades`, `sense-text`, `sense-dades`) i l'enllaç al portal oficial.
-- `docs/<id>.json` amb l'HTML de cada document (reflow inclòs).
+- `ruta` de cada document: el fitxer `.md` de `dades/` que conté el text. El
+  bundle no porta cap fitxer per document; el text el serveix
+  `functions/text/[[path]].js` a `/text/<ine>/<id>.md` i el navegador el
+  renderitza (`web/src/lib/markdown.js`).
 - `taules/<tipus>.json` amb les taules grans, carregades només en obrir la
   secció.
 
@@ -165,7 +168,7 @@ i sense desar res. A Vite hi ha el mateix middleware per a desenvolupament.
 
 ```
 web/        Vue 3 + Vite, directori public
-            web/public/text/  corpus en text pla per a agents (generat)
+            web/public/text/  catàlegs i índexs de cerca (generat; el text ve de dades/)
 mcp/        servidor MCP stdio (@municipia/mcp)
 ingest/     Python, canonada d'ingesta
 dades/      municipis.json i documents transcrits, versionats

@@ -2,6 +2,8 @@
 //
 // Per a cada municipi genera `web/public/text/<ine>/cerca.json`, un índex
 // invertit a nivell de document: terme normalitzat -> documents on apareix.
+// Els textos es llegeixen de `dades/` (la `ruta` de cada entrada del cataleg):
+// els `.md` no es copien al desplegament.
 // Els documents es guarden com a números (posició dins del catàleg) i les
 // llistes van delta-codificades i en base64 perquè el fitxer baixi lleuger.
 //
@@ -65,8 +67,8 @@ for (const municipi of municipis.municipis) {
   const postings = new Map()
 
   for (const [index, doc] of documents.entries()) {
-    const cami = resolve(ARREL, 'web/public', `.${doc.fitxer}`)
-    if (!existsSync(cami)) continue
+    const cami = doc.ruta ? resolve(ARREL, doc.ruta) : null
+    if (!cami || !existsSync(cami)) continue
     const text = await readFile(cami, 'utf8')
     const vistes = new Set()
     for (const paraula of normalitza(text).match(PARAULES) ?? []) {

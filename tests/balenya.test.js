@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { reflueix } from '../lib/text.mjs'
+import { reflueix } from '../web/src/lib/text.js'
 
 const arrel = new URL('../dades/ordenances-fiscals/balenya/', import.meta.url)
 const index = JSON.parse(readFileSync(new URL('_index.json', arrel), 'utf8'))

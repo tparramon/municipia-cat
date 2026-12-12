@@ -3,19 +3,22 @@
 //
 // Sortida:
 //   web/public/text/<ine>/index.json   cataleg del municipi (una entrada per document)
-//   web/public/text/<ine>/<id>.md      el text, amb frontmatter de procedencia
 //   web/public/text/index.json         municipis disponibles
 //   web/public/llms.txt                resum per a agents (estil llms.txt)
 //   web/public/sitemap.xml             rutes publiques (web + text)
 //   web/public/robots.txt              obertura per a cercadors i agents
 //
-// Els fitxers generats no es versionen: surten de `dades/` a cada build i es
-// tornen a crear iguals. La font de veritat continua sent `dades/`.
+// Els `.md` no es copien: cada entrada del cataleg porta la `ruta` del fitxer a
+// `dades/`, i `/text/<ine>/<id>.md` el serveix la Pages Function de
+// `functions/text/`. Aixi el repositori té un unic lloc de veritat i el
+// desplegament no creix un fitxer per document (Pages en limita 20.000).
+//
+// Els fitxers generats no es versionen: surten de `dades/` a cada build.
 
 import { createHash } from 'node:crypto'
-import { cp, mkdir, open, readFile, readdir, rm, writeFile } from 'node:fs/promises'
+import { mkdir, open, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
-import { dirname, join, resolve } from 'node:path'
+import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -127,13 +130,17 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
     if (vistos.has(nom)) continue
     vistos.set(nom, true)
 
-    const desti = resolve(carpeta, nom)
-    await cp(doc.fitxer, desti)
     totalFitxers += 1
 
     const { fitxer, ...meta } = doc
     const origen = meta.url ?? (await origenDelFitxer(fitxer))
-    documents.push({ ...meta, origen, fitxer: `/text/${entrada.ine}/${nom}` })
+    documents.push({
+      ...meta,
+      origen,
+      // Ruta dins del repositori: es el que la funcio `/text/...` llegeix.
+      ruta: relative(ARREL, fitxer).split(sep).join('/'),
+      fitxer: `/text/${entrada.ine}/${nom}`,
+    })
   }
 
   documents.sort((a, b) => String(b.data ?? '').localeCompare(String(a.data ?? '')))
@@ -215,11 +222,25 @@ const linies = [
 await writeFile(resolve(PUBLIC, 'llms.txt'), linies.join('\n'), 'utf8')
 
 // Sitemap: la web publica i el corpus de text.
+// Un sitemap admet 50.000 URLs. Quan el corpus creixi, els documents
+// deixaran de caber-hi: les pagines de municipi i els catalegs hi son sempre,
+// i els `.md` s'hi afegeixen mentre hi hagi lloc. Els cercadors tambe els
+// troben pel cataleg de cada municipi.
+const TOPALL = 45000
 const urls = [`${SITE}/`, `${SITE}/mcp`, `${SITE}/text/index.json`]
 for (const m of resumMunicipis) {
   urls.push(`${SITE}/municipi/${m.ine}`, `${SITE}${m.index}`)
+}
+let fora = 0
+for (const m of resumMunicipis) {
   const cataleg = JSON.parse(await readFile(resolve(DESTI, m.ine, 'index.json'), 'utf8'))
-  for (const doc of cataleg.documents) urls.push(`${SITE}${doc.fitxer}`)
+  for (const doc of cataleg.documents) {
+    if (urls.length >= TOPALL) {
+      fora += 1
+      continue
+    }
+    urls.push(`${SITE}${doc.fitxer}`)
+  }
 }
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
@@ -248,5 +269,6 @@ const empremta = createHash('sha256')
 
 console.log(
   `Text pla: ${totalDocuments} documents, ${totalFitxers} fitxers, ` +
-    `${resumMunicipis.length} municipis (${empremta}).`
+    `${resumMunicipis.length} municipis (${empremta}).` +
+    (fora > 0 ? ` ${fora} documents fora del sitemap (topall de ${TOPALL} URLs).` : '')
 )

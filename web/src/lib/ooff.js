@@ -3,7 +3,6 @@ import mapa from '@/dades/index.json'
 // Els fitxers generats viuen a web/src/dades/<slug>/. El glob és obert perquè
 // qualsevol municipi ingerit entri sol, sense tocar codi.
 const carregadorsIndex = import.meta.glob('../dades/*/index.json')
-const carregadorsDocs = import.meta.glob('../dades/*/docs/*.json')
 const carregadorsTaules = import.meta.glob('../dades/*/taules/*.json')
 
 export function teDocuments(ine) {
@@ -49,11 +48,13 @@ export function documentPerId(dades, id) {
   return null
 }
 
-export async function htmlDe(slug, id) {
-  const carregador = carregadorsDocs[`../dades/${slug}/docs/${id}.json`]
-  if (!carregador) return null
-  const modul = await carregador()
-  return modul.default?.html ?? null
+// El text d'un document es demana a `/text/<ine>/<id>.md` (markdown amb
+// frontmatter). El serveix una Pages Function a partir de `dades/`, aixi que el
+// bundle no ha de portar un fitxer per document.
+export async function textDe(ine, id) {
+  const resposta = await fetch(`/text/${ine}/${encodeURIComponent(id)}.md`)
+  if (!resposta.ok) return null
+  return await resposta.text()
 }
 
 export async function taulaDe(slug, tipus) {

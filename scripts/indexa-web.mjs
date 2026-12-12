@@ -3,20 +3,19 @@
 //
 //   web/src/dades/index.json            mapa ine -> slug dels municipis
 //   web/src/dades/<slug>/index.json     arbre del portal (families > blocs > seccions)
-//   web/src/dades/<slug>/docs/<id>.json text de cada document en HTML
 //   web/src/dades/<slug>/taules/<t>.json taules grans (pressupostos, plantilles)
+//
+// El text dels documents NO es copia aqui: cada document porta la `ruta` del seu
+// `.md` a `dades/`, i la web el demana a `/text/<ine>/<id>.md`. Aixi el
+// desplegament no creix un fitxer per document (Cloudflare Pages en limita
+// 20.000 per desplegament) i el corpus te un unic lloc de veritat.
 //
 // Els fitxers generats no es comitegen.
 
 import { readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
-import { dirname, resolve } from 'node:path'
+import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { marked } from 'marked'
-import { reflueix } from '../lib/text.mjs'
-
-marked.use({ gfm: true, renderer: { html: () => '' } })
-
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'ingest/cataleg/transparencia.json')
@@ -79,9 +78,6 @@ function nomDeSeccio(id) {
 // Dins d'una seccio amb dues taules, quina va primer.
 const ORDRE_TAULA = { 'dades-generals': 0, 'dades-administracio': 1 }
 
-const MARCAPAGINA =
-  /\*\*\[[A-Z0-9-]+ · p\. (\d+)\]\*\*|<!--\s*pàgina(?: de l'escaneig)?\s+(\d+)[^>]*-->/g
-
 const frontmatter = (text) => {
   const bloc = text.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? ''
   const dades = {}
@@ -103,18 +99,6 @@ const yamlPla = (text) => {
 }
 
 const slugDe = (id) => id.split('/').join('--')
-
-async function htmlDe(cami) {
-  const text = await readFile(cami, 'utf8')
-  const cos = text.replace(/^---\n[\s\S]*?\n---\n/, '')
-  const ambMarques = cos.replace(MARCAPAGINA, (_, a, b) => `§§PAGINA:${a ?? b}§§`)
-  return marked
-    .parse(reflueix(ambMarques))
-    .replace(
-      /§§PAGINA:(\d+)§§/g,
-      (_, p) => `<span class="marca-pagina" id="p${p}" data-pagina="${p}">pàg. ${p}</span>`
-    )
-}
 
 async function exercicisDe(origen) {
   const carpeta = resolve(origen, 'exercicis')
@@ -156,8 +140,17 @@ async function grupsDe(tipus, origen, index) {
   return []
 }
 
-const normalitza = (doc) => ({
+// El text no es copia al bundle: es desa la ruta dins `dades/` i la web el
+// demana a `/text/<ine>/<id>.md`, que el serveix la funcio de `functions/text`.
+const rutaDe = (doc, origen) => {
+  if (doc.extern || !doc.fitxer || !origen) return null
+  return relative(ARREL, resolve(origen, doc.fitxer)).split(sep).join('/')
+}
+
+const normalitza = (doc, tipus, origen) => ({
   id: doc.id,
+  tipus: tipus ?? doc.tipus ?? null,
+  ruta: rutaDe(doc, origen),
   titol: doc.titol ?? null,
   data: doc.data ?? doc.any ?? null,
   any: doc.any ?? (doc.data ? Number(String(doc.data).slice(0, 4)) : (doc.exercici ?? null)),
@@ -232,7 +225,6 @@ let totalDocs = 0
 
 for (const [ine, dadesMunicipi] of municipis) {
   const destiMun = resolve(DESTI, dadesMunicipi.slug)
-  await mkdir(resolve(destiMun, 'docs'), { recursive: true })
   await mkdir(resolve(destiMun, 'taules'), { recursive: true })
   mapa[ine] = dadesMunicipi.slug
 
@@ -257,22 +249,6 @@ for (const [ine, dadesMunicipi] of municipis) {
   }
 
   const origenPagines = resolve(DADES, 'pagina-portal', dadesMunicipi.slug)
-
-  async function desaText(doc, origen) {
-    if (doc.extern || !doc.id || !doc.fitxer) return
-    const cami = resolve(origen, doc.fitxer)
-    try {
-      const html = await htmlDe(cami)
-      await writeFile(
-        resolve(destiMun, 'docs', `${doc.id}.json`),
-        `${JSON.stringify({ html, tipus: doc.tipus ?? '' })}\n`,
-        'utf8'
-      )
-      totalDocs += 1
-    } catch {
-      /* document sense text desat */
-    }
-  }
 
   let seccionsAmbDades = 0
   let seccionsAmbPagina = 0
@@ -308,8 +284,8 @@ for (const [ine, dadesMunicipi] of municipis) {
           for (const grup of tipus.grups) {
             const documents = []
             for (const doc of grup.documents) {
-              const net = normalitza(doc)
-              await desaText({ ...net, fitxer: net.fitxer ?? `documents/${net.id}.md` }, tipus.origen)
+              const net = normalitza(doc, tipus.id, tipus.origen)
+              if (net.ruta) totalDocs += 1
               documents.push(net)
               if (net.estat === 'extret' || net.estat === 'publicada' || net.extern) nDocuments += 1
             }
@@ -323,8 +299,8 @@ for (const [ine, dadesMunicipi] of municipis) {
         if (pagina) {
           const docsPortal = []
           for (const doc of pagina.documents) {
-            const net = normalitza(doc)
-            await desaText(net, origenPagines)
+            const net = normalitza(doc, 'pagina-portal', origenPagines)
+            if (net.ruta) totalDocs += 1
             docsPortal.push(net)
             if (net.estat === 'extret' || net.estat === 'duplicat') nPortal += 1
           }
@@ -332,8 +308,8 @@ for (const [ine, dadesMunicipi] of municipis) {
             grups.push({ nom: 'Documents de la pàgina oficial', documents: docsPortal })
           }
           if (pagina.pagina?.estat === 'extret') {
-            const net = normalitza(pagina.pagina)
-            await desaText(net, origenPagines)
+            const net = normalitza(pagina.pagina, 'pagina-portal', origenPagines)
+            if (net.ruta) totalDocs += 1
             grups.push({ nom: 'Text de la pàgina oficial', documents: [net] })
           }
         }

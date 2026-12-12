@@ -1,7 +1,8 @@
 name: Desplega
 
-# Cada push a main desplega la web. Així el bucle d'ingesta pot córrer en local
-# (que és on el portal no bloqueja la IP) i el desplegament surt sol.
+# Cada push a main desplega la web, i cada 12 hores es refresca encara que no
+# hi hagi pushos. La recopilacio va per un altre cami (ingesta-nuvol.yml): aqui
+# nomes es reconstrueixen els derivats i es publica el que hi ha a `dades/`.
 
 on:
   push:
@@ -43,6 +44,20 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      # Cloudflare Pages admet 20.000 fitxers per desplegament. El text dels
+      # documents no hi va (el serveix functions/text/ des del repositori), pero
+      # si que hi van un index.json i un cerca.json per municipi: amb 947
+      # municipis son uns 2.900 fitxers. Si algun dia se supera el topall, es
+      # millor saber-ho abans de desplegar.
+      - name: Comprova el nombre de fitxers
+        run: |
+          n=$(find web/dist -type f | wc -l)
+          echo "Fitxers al desplegament: $n"
+          if [ "$n" -gt 19000 ]; then
+            echo "Massa fitxers per a Cloudflare Pages (topall 20.000)."
+            exit 1
+          fi
 
       - name: Publica a Cloudflare Pages
         env:

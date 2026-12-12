@@ -2,11 +2,13 @@ import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
 import test from 'node:test'
 
-// El corpus en text pla és la cara per a agents: fitxers `.md` estàtics amb un
-// índex per municipi. Es genera amb `npm run publica`; si encara no s'ha
-// generat, aquests tests no diuen res (un clon net no els ha de fer fallar).
+// El corpus en text pla és la cara per a agents: un catàleg per municipi que
+// apunta als `.md` versionats a `dades/`. Es genera amb `npm run publica`; si
+// encara no s'ha generat, aquests tests no diuen res (un clon net no els ha de
+// fer fallar).
 
 const ARREL = new URL('../web/public/', import.meta.url)
+const REPO = new URL('../', import.meta.url)
 const TEXT = new URL('text/', ARREL)
 
 const hi_es = existsSync(new URL('index.json', TEXT))
@@ -28,8 +30,11 @@ test('cada document publicat té el fitxer i la font', opcions, () => {
     assert.equal(cataleg.municipi.ine, m.ine)
     assert.equal(cataleg.documents.length, m.documents)
     for (const doc of cataleg.documents) {
-      const fitxer = new URL(doc.fitxer.replace(/^\//, ''), ARREL)
-      assert.ok(existsSync(fitxer), `falta el text de ${doc.id}`)
+      // El text viu a `dades/` i el serveix `/text/<ine>/<id>.md`.
+      assert.match(doc.fitxer, /^\/text\//, `${doc.id} sense URL de text`)
+      assert.ok(doc.ruta, `${doc.id} sense ruta al repositori`)
+      const fitxer = new URL(doc.ruta, REPO)
+      assert.ok(existsSync(fitxer), `falta el text de ${doc.id} (${doc.ruta})`)
       // Tota entrada ha de poder-se contrastar: o té enllaç oficial, o diu
       // dins de quin document del portal és el text, o per què no n'hi ha.
       const teFont =

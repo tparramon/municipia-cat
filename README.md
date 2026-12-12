@@ -122,9 +122,12 @@ producció; si un dia hi ha domini propi, es canvia amb `SITE_URL=https://...`.
   entrada per document amb títol, data, secció del portal, URL oficial i camí
   del text.
 - `https://municipia-14b.pages.dev/text/<ine>/<id>.md` — el text, en markdown amb
-  frontmatter de procedència.
+  frontmatter de procedència. El serveix una Pages Function a partir dels `.md`
+  versionats a `dades/`, amb la cache d'edge al davant.
 
-Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF.
+Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF. El text no
+es copia dins del desplegament: Cloudflare Pages admet 20.000 fitxers per
+desplegament i el corpus en tindria molts més.
 
 La web té una **cerca** (`/cerca`) que baixa un índex invertit per municipi
 (generat amb `npm run cerca`) i resol les consultes al navegador, sense cap

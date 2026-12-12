@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { reflueix } from '../lib/text.mjs'
+import { reflueix } from '../web/src/lib/text.js'
 
 test('uneix salts de linia tous dins d un paragraf', () => {
   const entrada = 'Aixo es una frase\nque continua a la linia seguent.'
