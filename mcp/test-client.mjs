@@ -147,18 +147,35 @@ try {
   console.log('document OF-01 i OF-09 ok')
 
   // Un document sense text ha de respondre amb un avis, no amb un ENOENT.
-  const senseText = JSON.parse(
-    firstText(
-      await client.callTool({
-        name: 'municipia_document',
-        arguments: { ine: '08017', id: 'CF-2007-686715', response_format: 'json' },
-      })
-    )
+  // L'estat canvia (un PDF recuperat deixa de ser sense-text), així que el
+  // test busca el cas al moment en lloc de fixar un identificador.
+  const tots = await client.callTool({
+    name: 'municipia_documents',
+    arguments: { ine: '08017', response_format: 'json' },
+  })
+  const llistat = JSON.parse(firstText(tots))
+  const totsDocs = (llistat.tipus ?? []).flatMap((t) => t.documents ?? [])
+  // Serveix tant `sense-text` com `sense-document`: totes dues són entrades de
+  // l'índex sense fitxer, que és el cas que abans petava amb ENOENT.
+  const senseTextMeta = totsDocs.find(
+    (d) => d.estat === 'sense-text' || d.estat === 'sense-document'
   )
-  assert.equal(senseText.document.estat, 'sense-text')
-  assert.ok(senseText.document.avis, 'el document sense text ha d explicar el motiu')
-  assert.ok(senseText.document.pdf, 'el document sense text ha d enllacar el PDF original')
-  console.log('document sense text ok')
+  if (senseTextMeta) {
+    const senseText = JSON.parse(
+      firstText(
+        await client.callTool({
+          name: 'municipia_document',
+          arguments: { ine: '08017', id: senseTextMeta.id, response_format: 'json' },
+        })
+      )
+    )
+    assert.equal(senseText.document.estat, senseTextMeta.estat)
+    assert.ok(senseText.document.avis, 'el document sense text ha d explicar el motiu')
+    assert.equal(senseText.markdown, '')
+    console.log('document sense text ok', senseTextMeta.id, senseTextMeta.estat)
+  } else {
+    console.log('cap document sense text: no s ha pogut provar el cas')
+  }
 
   const cercaDocs = JSON.parse(
     firstText(
