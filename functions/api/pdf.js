@@ -40,6 +40,14 @@ export async function onRequestGet({ request }) {
     return new Response('El document no és un PDF', { status: 415 })
   }
 
+  // Els butlletins sencers del BOP poden passar de 100 MB. El visor no els
+  // necessita i no volem fer de CDN d'un altre: es talla amb un 413.
+  const MAX_BYTES = 80 * 1024 * 1024
+  const mida = Number(resposta.headers.get('content-length') ?? 0)
+  if (mida > MAX_BYTES) {
+    return new Response('El document supera els 80 MB', { status: 413 })
+  }
+
   return new Response(resposta.body, {
     headers: {
       'content-type': 'application/pdf',
