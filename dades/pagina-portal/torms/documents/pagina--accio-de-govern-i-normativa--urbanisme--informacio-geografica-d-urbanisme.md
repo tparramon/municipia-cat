@@ -1,0 +1,27 @@
+---
+id: "pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme"
+municipi: "25224"
+titol: "Informació geogràfica d'urbanisme"
+url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme"
+pagines: 1
+paraules: 36
+extraccio: "html"
+motor: "3"
+---
+[Normativa urbanística](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme)
+
+[Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
+
+[Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
+
+ITA 2017:
+ Indicador 60.
+
+- Urbanisme, obres i mobilitat
+
+- Informació del territori
+
+Aquest apartat et derivarà al mapa que et permetrà visualitzar la informació urbanística de manera gràfica.

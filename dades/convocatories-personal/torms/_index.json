@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25224",
+  "nom": "Torms",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.elstorms.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 1,
+  "pagines": 22,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-8b3287",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-12-05",
+   "url": "https://cido.diba.cat/oposicions/18271155",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/234/202423409767.pdf",
+   "fitxer": "documents/CP-2024-8b3287.md",
+   "pagines": 19,
+   "paraules": 8283,
+   "sha256": "bac6093b11331e64",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-330dab",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2023-07-25",
+   "url": "https://cido.diba.cat/oposicions/15152375",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/141/202314106337.pdf",
+   "fitxer": "documents/CP-2023-330dab.md",
+   "pagines": 3,
+   "paraules": 544,
+   "sha256": "0645be93beb00182",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-f738e5",
+   "titol": "1 plaça de Peó oficis diversos",
+   "data": "2023-02-28",
+   "url": "https://cido.diba.cat/oposicions/14976453",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/14976453 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=953327&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}
