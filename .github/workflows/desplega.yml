@@ -57,6 +57,12 @@ jobs:
 
       - name: Regenera els derivats
         if: steps.fresc.outputs.salta != 'si'
+        env:
+          # L'índex global de cerca (5,4 milions de termes) passa dels 4 GB que
+          # Node dona per defecte i el runner en té 16: sense aquest marge, la
+          # regeneració mor amb «JavaScript heap out of memory» i el
+          # desplegament no arriba mai.
+          NODE_OPTIONS: --max-old-space-size=8192
         run: |
           npm run indexa
           npm run publica
