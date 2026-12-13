@@ -36,6 +36,8 @@ const fitxaDe = new Map(directori.municipis.map((m) => [m.ine, m]))
 // Un municipi pot tenir molts tipus de document. Els recollim tots sota el
 // seu INE, que es l'identificador estable (el slug pot canviar).
 const municipis = new Map()
+// Les sessions (plens, juntes de govern) van a part: son estructura, no text.
+const plens = new Map()
 
 for (const tipus of await readdir(DADES)) {
   const carpeta = resolve(DADES, tipus)
@@ -64,6 +66,12 @@ for (const tipus of await readdir(DADES)) {
       origen: [],
     }
     entrada.origen.push({ tipus, slug, revisat: index.revisat ?? null })
+    // Els plens no son documents: son sessions estandarditzades que apunten a
+    // documents. Es tracten a part (vegeu `plens` mes avall).
+    if (tipus === 'plens') {
+      plens.set(ine, index)
+      continue
+    }
     // Segons el tipus, el text viu a `documents`, a `ooff` o a `anuncis`.
     // Mana el fitxer: si hi ha text transcrit, entra al corpus.
     const llistes = [index.documents, index.ooff, index.anuncis].filter(Array.isArray)
@@ -161,11 +169,28 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
   }
   await writeFile(resolve(carpeta, 'index.json'), `${JSON.stringify(index)}\n`, 'utf8')
 
+  // Les sessions del municipi, si en te. Es un fitxer a part perque pot ser
+  // gran (un ajuntament amb 200 plens) i nomes es baixa si s'obre la vista.
+  const sessions = plens.get(entrada.ine)
+  const numSessions = sessions?.sessions?.length ?? 0
+  if (numSessions) {
+    const cos = {
+      municipi: index.municipi,
+      generat: AVUI,
+      resum: sessions.resum,
+      sessions: sessions.sessions,
+    }
+    await writeFile(resolve(carpeta, 'plens.json'), `${JSON.stringify(cos)}\n`, 'utf8')
+  }
+
   resumMunicipis.push({
     ine: entrada.ine,
     nom: entrada.nom,
     comarca: entrada.comarca,
     documents: documents.length,
+    // Quantes sessions estandarditzades te (plens, juntes de govern). Si es 0
+    // no hi ha `plens.json` i la fitxa no en mostra l'enllac.
+    sessions: numSessions,
     index: `/text/${entrada.ine}/index.json`,
     portal: entrada.portal,
   })

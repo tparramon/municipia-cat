@@ -18,6 +18,12 @@ export const router = createRouter({
       component: () => import('./views/Document.vue'),
       props: true,
     },
+    {
+      path: '/municipi/:ine/plens',
+      name: 'plens',
+      component: () => import('./views/Plens.vue'),
+      props: true,
+    },
     { path: '/municipi/:ine', name: 'municipi', component: Municipi, props: true },
     {
       path: '/cerca',
