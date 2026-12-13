@@ -978,3 +978,31 @@ explícit que hi havia al workflow era una segona passada per res.
 existint un a un. L'única cosa que no s'ha de fer és tornar a fer servir
 `\p{Diacritic}` sobre el text sencer ni tornar a comptar ocurrències com a
 fitxers.
+
+## 43. El text servit no es pot quedar vell encara que la cache vagi de pressa
+
+**El problema.** Es va tornar a transcriure el calendari de conservació de Santa
+Maria de Palautordera (654 paraules amb el text duplicat i la taula trencada a
+360 paraules amb la taula ben feta) i el web va continuar ensenyant la versió
+vella. No era el desplegament: `main` ja tenia el text nou. Eren dues caches, i
+les dues tapaven el mateix senyal:
+
+1. La resposta de `/text/<ine>/<id>.md` sortia amb `max-age=3600`.
+2. La crida a `raw.githubusercontent.com`, amb `cf: { cacheTtl: 86400 }`, també
+   passava per la cache d'edge. Una retranscripció no es veia fins a l'endemà.
+
+**Decisió.** La cache compartida de la resposta és de 30 segons i la del
+navegador de dos minuts, i la URL que es demana al repositori porta la versió
+del document (`?v=<paraules>-<pàgines>-<data>-<motor>`), que surt del catàleg.
+La versió fa de clau: quan el text canvia, canvia la URL encaixada i la cache no
+té res a servir.
+
+**Per què no n'hi ha prou amb un TTL curt sol.** Amb 30 segons n'hi hauria prou
+per a la resposta, però no per a la crida interna de 24 hores; i apujar-la a 300
+no garanteix res: el text també pot canviar sense que canviï el recompte de
+paraules. La clau ho resol sense haver de purgar res a mà.
+
+**Cost de canviar-ho.** Si el catàleg deixa de portar `paraules`, `pàgines`,
+`data` o `motor`, la versió s'empobreix i el text pot quedar-se vell fins que
+caduca la cache. `tests/` no ho pot veure: és una propietat del catàleg, no del
+codi de la funció.
