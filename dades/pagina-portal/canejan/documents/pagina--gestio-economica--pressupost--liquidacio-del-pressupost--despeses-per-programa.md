@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-prog
 municipi: "25063"
 titol: "Despeses per programa"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa"
+data: "2026-11-05"
+font_ens: "https://presidencia.gencat.cat/"
 pagines: 1
 paraules: 22
 extraccio: "html"

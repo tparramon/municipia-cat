@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25097"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/fulleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2016-10-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 704
 extraccio: "html"

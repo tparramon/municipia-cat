@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "25074"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2016-12-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 107
 extraccio: "html"

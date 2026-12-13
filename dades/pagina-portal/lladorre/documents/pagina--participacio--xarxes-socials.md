@@ -6,6 +6,8 @@ seccio: "participacio/xarxes-socials"
 municipi: "25123"
 titol: "Xarxes socials"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/participacio/xarxes-socials"
+data: "2017-07-12"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 11
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "43039"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
+data: "2026-02-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 19
 extraccio: "html"

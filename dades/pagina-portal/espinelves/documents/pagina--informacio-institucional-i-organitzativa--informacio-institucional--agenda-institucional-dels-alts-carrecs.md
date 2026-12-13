@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "17063"
 titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
+data: "2017-09-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 236
 extraccio: "html"

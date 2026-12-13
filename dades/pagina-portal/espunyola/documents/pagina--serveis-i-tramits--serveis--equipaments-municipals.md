@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "08078"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2022-05-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 100
 extraccio: "html"

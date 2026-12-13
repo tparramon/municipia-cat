@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "43045"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+data: "2026-12-12"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 13
 extraccio: "html"

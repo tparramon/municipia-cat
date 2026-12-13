@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25109"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2019-10-08"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 62
 extraccio: "html"

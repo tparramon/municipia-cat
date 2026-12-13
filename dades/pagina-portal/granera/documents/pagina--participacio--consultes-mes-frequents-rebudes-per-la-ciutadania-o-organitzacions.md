@@ -6,6 +6,8 @@ seccio: "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organi
 municipi: "08095"
 titol: "Consultes més freqüents rebudes per la ciutadania o organitzacions"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
+data: "2025-11-12"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 64
 extraccio: "html"

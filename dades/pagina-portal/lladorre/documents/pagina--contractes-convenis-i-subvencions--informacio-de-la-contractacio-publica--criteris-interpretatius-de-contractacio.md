@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "25123"
 titol: "Criteris interpretatius de contractació"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio"
+data: "2026-03-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 14
 extraccio: "html"

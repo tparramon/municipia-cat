@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausu
 municipi: "17055"
 titol: "Plecs de clàusules generals"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+data: "2021-12-28"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"

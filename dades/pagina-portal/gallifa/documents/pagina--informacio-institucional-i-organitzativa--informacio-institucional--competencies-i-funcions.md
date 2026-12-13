@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08087"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2023-10-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 322
 extraccio: "html"

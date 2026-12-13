@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/d
 municipi: "43053"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2024-07-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

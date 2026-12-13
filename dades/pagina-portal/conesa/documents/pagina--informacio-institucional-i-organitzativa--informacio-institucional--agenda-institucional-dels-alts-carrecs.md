@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "43046"
 titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
+data: "2022-07-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 24
 extraccio: "html"

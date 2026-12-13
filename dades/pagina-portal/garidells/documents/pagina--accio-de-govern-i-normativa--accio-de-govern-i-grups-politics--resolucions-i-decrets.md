@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43066"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2024-04-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 23
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "43041"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+data: "2020-04-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

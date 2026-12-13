@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "17055"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+data: "2021-12-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 8
 extraccio: "html"

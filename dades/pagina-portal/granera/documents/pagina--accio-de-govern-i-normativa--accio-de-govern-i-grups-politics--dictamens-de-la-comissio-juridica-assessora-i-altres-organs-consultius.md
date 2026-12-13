@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-
 municipi: "08095"
 titol: "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius"
+data: "2024-01-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 800
 extraccio: "html"

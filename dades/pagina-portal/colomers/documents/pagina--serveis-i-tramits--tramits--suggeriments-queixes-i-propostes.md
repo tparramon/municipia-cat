@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
 municipi: "17055"
 titol: "Suggeriments, queixes i propostes"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
+data: "2020-01-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17068"
 titol: "Planejament urbanístic"
 url: "https://seu-e.cat/ca/web/foixa/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+data: "2020-02-28"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

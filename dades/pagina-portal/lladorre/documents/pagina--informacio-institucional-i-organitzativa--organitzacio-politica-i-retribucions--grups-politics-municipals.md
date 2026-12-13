@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25123"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 26
 extraccio: "html"

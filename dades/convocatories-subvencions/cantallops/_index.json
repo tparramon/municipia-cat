@@ -1,0 +1,101 @@
+{
+ "municipi": {
+  "ine": "17041",
+  "nom": "Cantallops",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.cantallops.cat",
+  "slug_portal": "cantallops"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-fa8b46",
+   "titol": "Subvencions per a material escolar, curs 2026-2027",
+   "data": "2026-10-21",
+   "url": "https://cido.diba.cat/subvencions/22358240",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620309006.pdf",
+   "fitxer": "documents/CS-2026-fa8b46.md",
+   "pagines": 3,
+   "paraules": 1515,
+   "sha256": "1d850f2d6915b01c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2026-047808",
+   "titol": "Subvencions per a material escolar, curs 2025-2026",
+   "data": "2026-04-20",
+   "url": "https://cido.diba.cat/subvencions/21442245",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403079.pdf",
+   "fitxer": "documents/CS-2026-047808.md",
+   "pagines": 2,
+   "paraules": 1296,
+   "sha256": "0831a206517c7913",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2026-4d41f1",
+   "titol": "Ajuts econòmics al transport adaptat, 2026",
+   "data": "2026-04-15",
+   "url": "https://cido.diba.cat/subvencions/21411557",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102916.pdf",
+   "fitxer": "documents/CS-2026-4d41f1.md",
+   "pagines": 2,
+   "paraules": 834,
+   "sha256": "1f96349f19d4688d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2025-4b058f",
+   "titol": "Ordenança municipal general de subvencions",
+   "data": "2025-10-14",
+   "url": "https://cido.diba.cat/subvencions/19857713",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/140/202514006628.pdf",
+   "fitxer": "documents/CS-2025-4b058f.md",
+   "pagines": 1,
+   "paraules": 221,
+   "sha256": "ff1177b4d3ee349c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

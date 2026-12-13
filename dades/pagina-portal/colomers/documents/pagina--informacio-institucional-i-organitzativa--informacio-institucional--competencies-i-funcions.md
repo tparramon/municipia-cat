@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17055"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2020-01-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 194
 extraccio: "html"

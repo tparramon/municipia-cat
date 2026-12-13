@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25063"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2016-03-01"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 69
 extraccio: "html"

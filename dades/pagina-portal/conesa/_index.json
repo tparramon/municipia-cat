@@ -21,7 +21,10 @@
   "sense_text": 122,
   "errors": 0,
   "paraules": 78137,
-  "pagines_pdf": 301
+  "pagines_pdf": 301,
+  "actualitzat": "2026-12-13",
+  "antigues": 6,
+  "amb_data": 60
  },
  "documents": [
   {
@@ -61,13 +64,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "titol": "Actes de Ple",
-   "data": null,
+   "data": "2026-12-13",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://presidencia.gencat.cat"
   },
   {
    "classe": "pagina",
@@ -91,13 +95,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "titol": "Convocatòries de sessions del Ple",
-   "data": null,
+   "data": "2018-10-18",
    "paraules": 4,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -166,13 +171,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "titol": "Resolucions i decrets",
-   "data": null,
+   "data": "2018-06-21",
    "paraules": 24,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -181,7 +187,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis",
    "titol": "Tauler d'edictes i anuncis",
-   "data": null,
+   "data": "2022-11-22",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -271,13 +277,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "titol": "Calendari i padrons fiscals",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
   },
   {
    "classe": "pagina",
@@ -301,13 +308,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "titol": "Estatuts",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -316,7 +324,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
    "titol": "Memòries i documents dels projectes normatius en curs",
-   "data": null,
+   "data": "2025-12-02",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -331,13 +339,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "titol": "Ordenances fiscals",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -346,13 +355,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "titol": "Ordenances reguladores i reglaments",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -391,13 +401,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius",
    "titol": "Tipus impositius",
-   "data": null,
+   "data": "2026-11-06",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://municat.gencat.cat"
   },
   {
    "classe": "pagina",
@@ -466,7 +477,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme",
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme",
    "titol": "Plans territorials d'urbanisme",
-   "data": null,
+   "data": "2015-11-26",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -481,13 +492,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
    "titol": "Ajuts atorgats",
-   "data": null,
+   "data": "2026-12-10",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://www.hacienda.gob.es"
   },
   {
    "classe": "pagina",
@@ -526,13 +538,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
    "titol": "Convocatòries de subvencions i ajuts",
-   "data": null,
+   "data": "2026-12-12",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -571,13 +584,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
    "titol": "Subvencions atorgades",
-   "data": null,
+   "data": "2026-12-10",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://www.hacienda.gob.es"
   },
   {
    "classe": "pagina",
@@ -631,7 +645,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio",
    "titol": "Òrgans de contractació",
-   "data": null,
+   "data": "2016-08-26",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -826,13 +840,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/gestio-economica/cost-efectiu-dels-serveis",
    "id": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
    "titol": "Cost efectiu dels serveis",
-   "data": null,
+   "data": "2026-12-02",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://www.hacienda.gob.es"
   },
   {
    "classe": "pagina",
@@ -841,13 +856,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/gestio-economica/endeutament",
    "id": "pagina--gestio-economica--gestio-economica--endeutament",
    "titol": "Endeutament",
-   "data": null,
+   "data": "2026-09-16",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://www.hacienda.gob.es"
   },
   {
    "classe": "pagina",
@@ -871,13 +887,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
    "id": "pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors",
    "titol": "Període Mitjà de Pagament a Proveïdors (PMP)",
-   "data": null,
+   "data": "2026-12-02",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://www.hacienda.gob.es"
   },
   {
    "classe": "pagina",
@@ -916,7 +933,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials",
    "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
    "titol": "Inventari de vehicles oficials",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -946,13 +963,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria",
    "id": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
    "titol": "Compliment dels objectius d’estabilitat pressupostària",
-   "data": null,
+   "data": "2026-11-05",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://www.hacienda.gob.es"
   },
   {
    "classe": "pagina",
@@ -961,13 +979,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general",
    "id": "pagina--gestio-economica--pressupost--compte-general",
    "titol": "Compte general",
-   "data": null,
+   "data": "2025-02-20",
    "paraules": 16,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--compte-general.md"
+   "fitxer": "documents/pagina--gestio-economica--pressupost--compte-general.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -976,13 +995,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "id": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
    "titol": "Execució pressupostària trimestral",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 7,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md"
+   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -991,13 +1011,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
    "id": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
    "titol": "Informació de les campanyes institucionals",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1006,13 +1027,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
    "titol": "Liquidació del pressupost",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 24,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost.md"
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1021,13 +1043,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
-   "data": null,
+   "data": "2026-11-05",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://presidencia.gencat.cat/"
   },
   {
    "classe": "pagina",
@@ -1036,13 +1059,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
-   "data": null,
+   "data": "2026-11-05",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://presidencia.gencat.cat/"
   },
   {
    "classe": "pagina",
@@ -1051,13 +1075,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
-   "data": null,
+   "data": "2026-11-05",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://presidencia.gencat.cat/"
   },
   {
    "classe": "pagina",
@@ -1066,13 +1091,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos",
    "id": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "titol": "Modificació de pressupostos",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -1096,13 +1122,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
-   "data": null,
+   "data": "2026-11-06",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://presidencia.gencat.cat/"
   },
   {
    "classe": "pagina",
@@ -1111,13 +1138,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa",
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
-   "data": null,
+   "data": "2026-11-06",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://presidencia.gencat.cat/"
   },
   {
    "classe": "pagina",
@@ -1126,13 +1154,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
-   "data": null,
+   "data": "2026-11-06",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://presidencia.gencat.cat/"
   },
   {
    "classe": "pagina",
@@ -1171,13 +1200,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--alliberats-sindicals",
    "titol": "Alliberats/ades sindicals",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1186,13 +1216,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
    "titol": "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical",
-   "data": null,
+   "data": "2026-12-04",
    "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical.md",
+   "font_ens": "https://treball.gencat.cat"
   },
   {
    "classe": "pagina",
@@ -1201,13 +1232,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "titol": "Convocatòries de personal",
-   "data": null,
+   "data": "2026-12-12",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -1216,13 +1248,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
    "titol": "Llistes de personal per cada procés de formació i/o promoció",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1231,13 +1264,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
    "titol": "Plantilla d'empleats públics",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -1246,13 +1280,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
    "titol": "Relació de contractes temporals i d'interinatge",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 36,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1261,13 +1296,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
    "titol": "Relació de llocs de treball (RLT)",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -1276,13 +1312,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
    "titol": "Resolucions sobre el règim d'incompatibilitats dels empleats públics",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1291,13 +1328,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa",
    "titol": "Responsable de comunicació/premsa",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 19,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1306,13 +1344,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
    "titol": "Resultats de les convocatòries de personal",
-   "data": null,
+   "data": "2026-12-12",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -1321,13 +1360,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "titol": "Retribucions, indemnitzacions i dietes dels empleats públics",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 7,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1336,7 +1376,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens",
    "titol": "Tècnics/es de l'ens",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -1366,13 +1406,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs",
    "titol": "Agenda institucional dels alts càrrecs",
-   "data": null,
+   "data": "2022-07-19",
    "paraules": 24,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1381,7 +1422,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
    "titol": "Competències i funcions",
-   "data": null,
+   "data": "2022-07-19",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -1411,13 +1452,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-generals-de-l-ens",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens",
    "titol": "Dades generals de l'ens",
-   "data": null,
+   "data": "2026-12-13",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://municat.gencat.cat"
   },
   {
    "classe": "pagina",
@@ -1426,13 +1468,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal",
    "titol": "Informació del terme municipal",
-   "data": null,
+   "data": "2026-12-13",
    "paraules": 9,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md",
+   "font_ens": "https://municat.gencat.cat"
   },
   {
    "classe": "pagina",
@@ -1456,13 +1499,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
    "titol": "Organigrama de l'ens",
-   "data": null,
+   "data": "2022-07-19",
    "paraules": 7,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1471,13 +1515,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part",
    "titol": "Organismes dels que forma part",
-   "data": null,
+   "data": "2026-11-17",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://municat.gencat.cat"
   },
   {
    "classe": "pagina",
@@ -1486,13 +1531,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats",
    "titol": "Organismes dependents o vinculats",
-   "data": null,
+   "data": "2022-07-19",
    "paraules": 21,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1516,13 +1562,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--registre-de-funcionaris-habilitats",
    "titol": "Registre de funcionaris habilitats",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://www.aoc.cat/"
   },
   {
    "classe": "pagina",
@@ -1531,7 +1578,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
-   "data": null,
+   "data": "2018-09-20",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
@@ -1546,13 +1593,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes",
    "titol": "Càrrecs electes",
-   "data": null,
+   "data": "2026-12-05",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://municat.gencat.cat"
   },
   {
    "classe": "pagina",
@@ -1561,13 +1609,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "titol": "Cartipàs: organització política",
-   "data": null,
+   "data": "2026-12-11",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi.",
+   "font_ens": "https://cido.diba.cat/"
   },
   {
    "classe": "pagina",
@@ -1591,13 +1640,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
    "titol": "Òrgans de govern i funcions",
-   "data": null,
+   "data": "2022-07-19",
    "paraules": 8,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1606,13 +1656,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "titol": "Resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu",
-   "data": null,
+   "data": "2022-07-27",
    "paraules": 9,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1621,13 +1672,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
    "titol": "Delegat/da de Protecció de Dades",
-   "data": null,
+   "data": "2022-07-25",
    "paraules": 30,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1636,13 +1688,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
-   "data": null,
+   "data": "2026-03-04",
    "paraules": 1,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1651,13 +1704,14 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
    "titol": "Registre de les activitats de tractament de dades personals",
-   "data": null,
+   "data": "2025-09-09",
    "paraules": 7,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md",
+   "font_ens": "Propi ens"
   },
   {
    "classe": "pagina",
@@ -1861,7 +1915,7 @@
    "url": "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana",
    "id": "pagina--serveis-i-tramits--serveis--atencio-ciutadana",
    "titol": "Atenció ciutadana",
-   "data": null,
+   "data": "2017-11-29",
    "paraules": 0,
    "pagines": 1,
    "format": "html",

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08045"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-01-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 83
 extraccio: "html"

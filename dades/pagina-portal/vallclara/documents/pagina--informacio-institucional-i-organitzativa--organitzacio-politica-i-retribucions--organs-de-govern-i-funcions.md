@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43158"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+data: "2021-12-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

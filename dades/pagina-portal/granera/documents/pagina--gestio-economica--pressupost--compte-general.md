@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "08095"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
+data: "2025-09-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 87
 extraccio: "html"

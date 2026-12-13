@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/dades
 municipi: "08095"
 titol: "Dades estadístiques"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques"
+data: "2023-11-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 308
 extraccio: "html"

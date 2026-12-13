@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats
 municipi: "25094"
 titol: "Ajuts atorgats"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+data: "2019-07-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 51
 extraccio: "html"

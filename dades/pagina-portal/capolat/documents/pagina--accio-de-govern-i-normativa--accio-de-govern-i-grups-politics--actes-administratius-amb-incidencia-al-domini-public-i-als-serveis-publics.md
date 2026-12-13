@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-admi
 municipi: "08045"
 titol: "Actes administratius amb incidència al domini públic i als serveis públics"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics"
+data: "2025-04-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"

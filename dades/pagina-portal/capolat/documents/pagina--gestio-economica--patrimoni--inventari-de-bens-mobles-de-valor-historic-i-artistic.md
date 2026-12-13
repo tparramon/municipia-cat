@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i
 municipi: "08045"
 titol: "Inventari de béns mobles de valor històric i artístic"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
+data: "2025-04-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

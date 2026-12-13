@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "25089"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+data: "2026-12-12"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 10
 extraccio: "html"

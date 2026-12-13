@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "17055"
 titol: "Registre de licitadors"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors"
+data: "2021-10-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 15
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i
 municipi: "08095"
 titol: "Notícies i opinions sobre les actuacions de govern i de l'oposició"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio"
+data: "2025-02-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

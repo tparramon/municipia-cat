@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "25103"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2017-02-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"

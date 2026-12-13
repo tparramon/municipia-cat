@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "25094"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+data: "2016-05-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 22
 extraccio: "html"

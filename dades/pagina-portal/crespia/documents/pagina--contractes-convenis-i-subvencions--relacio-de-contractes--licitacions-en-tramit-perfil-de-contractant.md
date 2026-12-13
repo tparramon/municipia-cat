@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "17058"
 titol: "Licitacions en tràmit (perfil de contractant)"
 url: "https://seu-e.cat/ca/web/crespia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+data: "2016-02-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"

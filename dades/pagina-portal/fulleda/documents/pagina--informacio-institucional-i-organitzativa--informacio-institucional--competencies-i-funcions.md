@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25097"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/fulleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2016-04-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 53
 extraccio: "html"

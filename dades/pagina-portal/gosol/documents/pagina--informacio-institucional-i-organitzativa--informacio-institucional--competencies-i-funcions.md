@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25100"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2025-03-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 83
 extraccio: "html"

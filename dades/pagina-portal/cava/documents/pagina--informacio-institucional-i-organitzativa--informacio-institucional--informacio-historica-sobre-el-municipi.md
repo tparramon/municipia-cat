@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25071"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/cava/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2016-12-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

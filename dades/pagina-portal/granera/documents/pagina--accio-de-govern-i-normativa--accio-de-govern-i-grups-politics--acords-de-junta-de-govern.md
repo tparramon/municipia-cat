@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08095"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+data: "2025-02-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"

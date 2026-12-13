@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08045"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2026-08-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

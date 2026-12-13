@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/factures-electroniques"
 municipi: "08090"
 titol: "Factures electròniques"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques"
+data: "2026-11-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 91
 extraccio: "html"

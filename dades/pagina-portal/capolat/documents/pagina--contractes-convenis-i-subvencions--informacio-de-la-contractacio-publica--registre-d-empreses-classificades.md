@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "08045"
 titol: "Registre d'empreses classificades"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-d-empreses-classificades"
+data: "2025-01-30"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 4
 extraccio: "html"

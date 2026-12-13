@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositiu
 municipi: "25094"
 titol: "Tipus impositius"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius"
+data: "2018-01-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

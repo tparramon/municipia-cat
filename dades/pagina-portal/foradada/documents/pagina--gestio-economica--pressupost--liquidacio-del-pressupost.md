@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "25094"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2021-01-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 4
 extraccio: "html"

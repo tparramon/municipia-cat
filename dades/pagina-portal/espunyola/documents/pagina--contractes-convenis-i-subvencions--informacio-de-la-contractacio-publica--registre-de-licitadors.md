@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "08078"
 titol: "Registre de licitadors"
 url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors"
+data: "2025-03-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

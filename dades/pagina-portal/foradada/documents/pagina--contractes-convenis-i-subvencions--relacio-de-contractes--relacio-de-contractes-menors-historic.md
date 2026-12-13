@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-cont
 municipi: "25094"
 titol: "Relació de contractes menors (històric)"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+data: "2019-07-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

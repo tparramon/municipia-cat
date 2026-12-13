@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "25094"
 titol: "Relació de proveïdors, adjudicataris i/o contractistes"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+data: "2018-01-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "43045"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2016-08-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

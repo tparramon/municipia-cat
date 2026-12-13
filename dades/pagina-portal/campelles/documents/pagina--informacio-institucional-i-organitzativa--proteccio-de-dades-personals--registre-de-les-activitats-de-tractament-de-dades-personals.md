@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/r
 municipi: "17037"
 titol: "Registre de les activitats de tractament de dades personals"
 url: "https://seu-e.cat/ca/web/campelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals"
+data: "2026-02-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 4
 extraccio: "html"

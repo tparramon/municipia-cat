@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-pai
 municipi: "08045"
 titol: "Estudis d'impacte ambiental i paisatgístic"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic"
+data: "2025-07-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 23
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43158"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2018-07-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"

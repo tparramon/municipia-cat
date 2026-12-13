@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25085"
 titol: "Alts càrrecs, personal directiu i càrrecs eventuals"
 url: "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+data: "2016-11-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 204
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43041"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2022-05-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 29
 extraccio: "html"

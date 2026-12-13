@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
 municipi: "08095"
 titol: "Catàleg i cartes de serveis"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
+data: "2025-02-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 68
 extraccio: "html"

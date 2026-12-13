@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 municipi: "17055"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+data: "2022-11-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "25094"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
+data: "2018-01-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 51
 extraccio: "html"

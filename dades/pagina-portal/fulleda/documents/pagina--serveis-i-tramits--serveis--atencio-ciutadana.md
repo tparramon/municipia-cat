@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25097"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/fulleda/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2016-04-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 87
 extraccio: "html"
@@ -27,4 +29,4 @@ Horari d’atenció al públic dilluns 16:00h a 19:00h, dimarts, dijous i divend
 
 Horari d’oficina dilluns 16:00h a 19:00h, dimarts, dijous i divendres de 09:00h a 14:00h.
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#31505b445f45505c545f457157445d5d5455501f525045)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dcbdb6a9b2a8bdb1b9b2a89cbaa9b0b0b9b8bdf2bfbda8)

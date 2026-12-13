@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25124"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/lladurs/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2016-06-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"

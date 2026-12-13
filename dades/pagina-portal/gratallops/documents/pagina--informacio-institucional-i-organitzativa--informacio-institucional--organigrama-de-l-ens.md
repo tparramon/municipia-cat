@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43069"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2024-08-28"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 14
 extraccio: "html"

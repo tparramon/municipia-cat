@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/endeutament"
 municipi: "25063"
 titol: "Endeutament"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/gestio-economica/gestio-economica/endeutament"
+data: "2026-09-16"
+font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 22
 extraccio: "html"

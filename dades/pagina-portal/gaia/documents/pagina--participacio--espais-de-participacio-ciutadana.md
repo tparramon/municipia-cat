@@ -6,6 +6,8 @@ seccio: "participacio/espais-de-participacio-ciutadana"
 municipi: "08090"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
+data: "2025-01-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 757
 extraccio: "html"

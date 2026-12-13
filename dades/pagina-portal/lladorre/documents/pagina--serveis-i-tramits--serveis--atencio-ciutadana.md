@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25123"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2017-07-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 20
 extraccio: "html"

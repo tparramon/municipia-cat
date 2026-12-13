@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "08045"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+data: "2025-08-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 19
 extraccio: "html"

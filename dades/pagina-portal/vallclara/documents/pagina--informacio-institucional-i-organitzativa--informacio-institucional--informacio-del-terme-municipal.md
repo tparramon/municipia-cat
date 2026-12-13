@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "43158"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2021-12-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

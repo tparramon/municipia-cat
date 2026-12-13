@@ -6,11 +6,15 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08080"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 75
+paraules: 78
 extraccio: "html"
 motor: "3"
 ---
+Ordenances fiscals 2025
+
 - [OF1 - Impost sobre béns immobles](https://www.seu-e.cat/documents/1796301/19228182/OF1+-+Impost+sobre+b%C3%A9ns+immobles.pdf/b5da3bee-f2f0-4682-bcdf-d74cbfd3ce75)
 
 - [OF1 - Impost sobre béns immobles (esmena errors)](https://www.seu-e.cat/documents/1796301/19228182/OF1+-+Impost+sobre+b%C3%A9ns+immobles+%28esmena+errors%29.pdf/04ec74ad-189f-4d8d-921b-4c34aa2b4ffe)

@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "25094"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
+data: "2021-01-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

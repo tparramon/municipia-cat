@@ -6,8 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08095"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2026-12-13"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 167
+paraules: 214
 extraccio: "html"
 motor: "3"
 ---
@@ -41,3 +43,12 @@ Granera està dividit en dos “barris”, el del castell i el de l’església.
 [Geoportal](https://sitmun.diba.cat/idelocals/?id=08095)
 
 [http://www.diba.cat/web/municipis/inici/-/directori/detall/08095/08095](http://www.diba.cat/web/municipis/inici/-/directori/detall/08095/08095)
+
+| Codi | 80958 |
+| Comarca | Moianès |
+| Població ( Hab. padró 2023) | 93 |
+| Homes | 57 |
+| Dones | 36 |
+| Superície (Km2) | 23,73 |
+| Densitat (hab./km2) | 3,9 |
+| Altitud (m) | 782 |

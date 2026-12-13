@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classif
 municipi: "25061"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
+data: "2017-03-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 19
 extraccio: "html"

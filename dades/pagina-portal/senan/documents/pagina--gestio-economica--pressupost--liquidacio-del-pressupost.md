@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43146"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/senan/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2026-05-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

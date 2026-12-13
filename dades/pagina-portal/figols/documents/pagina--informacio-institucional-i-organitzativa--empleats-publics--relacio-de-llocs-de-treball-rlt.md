@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "08080"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+data: "2025-04-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i
 municipi: "08095"
 titol: "Inventari de béns mobles de valor històric i artístic"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
+data: "2024-10-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 75
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositiu
 municipi: "25063"
 titol: "Tipus impositius"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius"
+data: "2026-11-06"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 22
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43045"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2021-12-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

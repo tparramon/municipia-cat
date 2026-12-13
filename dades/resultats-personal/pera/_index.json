@@ -1,0 +1,65 @@
+{
+ "municipi": {
+  "ine": "17130",
+  "nom": "Pera",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.lapera.cat",
+  "slug_portal": "lapera"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/lapera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-c297a7",
+   "titol": "2 places de Personal oficis varis brigada municipal",
+   "data": "2025-06-19",
+   "url": "https://cido.diba.cat/oposicions/18659695",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/239/2023239010558.pdf",
+   "fitxer": "documents/RP-2025-c297a7.md",
+   "pagines": 1,
+   "paraules": 155,
+   "sha256": "5f1a4519989ecab6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-272354",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-10-10",
+   "url": "https://cido.diba.cat/oposicions/13374387",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/96/20229604250.pdf",
+   "fitxer": "documents/RP-2023-272354.md",
+   "pagines": 2,
+   "paraules": 454,
+   "sha256": "fb4e6dda59eaaa9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

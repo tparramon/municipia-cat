@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/e
 municipi: "43045"
 titol: "Exercici dels drets relatius a la protecció de dades personals"
 url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals"
+data: "2022-01-28"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 20
 extraccio: "html"

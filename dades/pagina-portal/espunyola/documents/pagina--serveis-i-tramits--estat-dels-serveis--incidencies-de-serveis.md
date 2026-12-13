@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
 municipi: "08078"
 titol: "Incidències de serveis"
 url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
+data: "2022-05-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"

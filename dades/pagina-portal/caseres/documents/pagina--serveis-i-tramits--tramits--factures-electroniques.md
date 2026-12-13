@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/factures-electroniques"
 municipi: "43041"
 titol: "Factures electròniques"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques"
+data: "2016-09-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 54
 extraccio: "html"

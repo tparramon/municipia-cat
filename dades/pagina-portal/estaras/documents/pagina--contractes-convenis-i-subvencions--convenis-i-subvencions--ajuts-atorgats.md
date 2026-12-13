@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats
 municipi: "25085"
 titol: "Ajuts atorgats"
 url: "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+data: "2016-11-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"

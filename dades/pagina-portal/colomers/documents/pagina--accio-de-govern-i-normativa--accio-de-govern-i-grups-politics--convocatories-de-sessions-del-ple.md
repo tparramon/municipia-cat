@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+data: "2026-12-13"
 pagines: 1
 paraules: 286
 extraccio: "html"

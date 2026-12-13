@@ -1,0 +1,17 @@
+---
+id: "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+municipi: "08080"
+titol: "Inventari de vehicles oficials"
+url: "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2025-05-25"
+pagines: 1
+paraules: 31
+extraccio: "html"
+motor: "3"
+---
+| Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
+|---|---|---|---|---|---|---|
+| Ford Ranger | Ford | Ranger |  | 2005 | 1 |  |

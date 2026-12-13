@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-de
 municipi: "08090"
 titol: "Instruments de descripció documental"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+data: "2026-05-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"

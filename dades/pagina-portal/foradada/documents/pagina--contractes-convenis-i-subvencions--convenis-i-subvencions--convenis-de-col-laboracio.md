@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "25094"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2021-01-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

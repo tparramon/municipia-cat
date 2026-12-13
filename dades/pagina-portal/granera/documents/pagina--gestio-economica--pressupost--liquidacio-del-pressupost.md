@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08095"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2024-09-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

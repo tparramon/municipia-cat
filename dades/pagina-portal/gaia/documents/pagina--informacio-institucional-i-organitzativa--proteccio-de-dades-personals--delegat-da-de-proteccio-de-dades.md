@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/d
 municipi: "08090"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2026-02-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 688
 extraccio: "html"

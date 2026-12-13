@@ -6,6 +6,8 @@ seccio: "participacio/agenda-i-activitats-de-les-associacions"
 municipi: "08095"
 titol: "Agenda i activitats de les associacions"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/participacio/agenda-i-activitats-de-les-associacions"
+data: "2025-11-12"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 20
 extraccio: "html"

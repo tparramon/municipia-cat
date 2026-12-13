@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "08095"
 titol: "Informe de contractes adjudicats segons el procediment"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment"
+data: "2025-11-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

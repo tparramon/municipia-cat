@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "25094"
 titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+data: "2016-05-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"

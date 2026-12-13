@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/auditories-de-comptes"
 municipi: "08095"
 titol: "Auditories de comptes"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes"
+data: "2024-10-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

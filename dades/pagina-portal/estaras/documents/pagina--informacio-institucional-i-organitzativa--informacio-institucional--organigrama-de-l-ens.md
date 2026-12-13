@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "25085"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2016-11-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 248
 extraccio: "html"

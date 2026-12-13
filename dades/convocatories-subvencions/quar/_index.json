@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "08177",
+  "nom": "Quar",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.laquar.cat",
+  "slug_portal": "laquar"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/laquar/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 14,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2018-e66a1e",
+   "titol": "Prestacions econòmiques de caràcter social",
+   "data": "2018-01-10",
+   "url": "https://cido.diba.cat/subvencions/7086932",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&06/022017010436.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2018-e66a1e.md",
+   "pagines": 14,
+   "paraules": 7530,
+   "sha256": "d1eafc40df9aaf76",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3"
+  }
+ ]
+}

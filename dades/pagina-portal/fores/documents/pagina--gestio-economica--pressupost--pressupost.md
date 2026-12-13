@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43061"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2016-07-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"

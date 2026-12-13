@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43158"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2023-05-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 12
 extraccio: "html"

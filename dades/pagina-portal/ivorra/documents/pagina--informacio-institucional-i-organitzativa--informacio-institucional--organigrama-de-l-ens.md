@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "25114"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/ivorra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2016-11-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 61
 extraccio: "html"

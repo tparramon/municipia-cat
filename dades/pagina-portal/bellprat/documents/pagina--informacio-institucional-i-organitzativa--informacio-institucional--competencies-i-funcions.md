@@ -9,10 +9,22 @@ url: "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/informacio-
 data: "2024-12-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 2021
+paraules: 2466
 extraccio: "html"
 motor: "3"
 ---
+Les competències d'aquest municipi estan regulades en:
+
+- [Estatut d'Autonomia de Catalunya](http://web.gencat.cat/ca/generalitat/estatut/estatut2006/), aprovat per la Llei orgànica 6/2006 de 19 de juliol. Disposicions sobre Règim Local (títol II, capítols VI i VII, arts. 83-93 i 94; títol VI, capítol III, arts. 217-221).
+
+- [Llei Municipal i de Règim Local de Catalunya](https://dogc.gencat.cat/ca/document-del-dogc/?documentId=320821) (Text refós-Decret Legislatiu 2/2003, de 28 d'abril pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya).
+
+- [Llei 7/1985](https://portaljuridic.gencat.cat/ca/document-del-pjur/?documentId=850616), de 2 d'abril, reguladora de les bases del règim local.-
+
+Normativa sectorial
+
+- [Llei 7/1985](https://portaljuridic.gencat.cat/ca/document-del-pjur/?documentId=850616), de 2 d'abril, reguladora de les bases del règim local:
+
 Organització
 
 Article 20
@@ -117,6 +129,50 @@ Article 22
 
 Competències:
 
+Article 25
+
+- El municipi, per a la gestió dels seus interessos i en l’àmbit de les seves competències, pot promoure tota mena d’activitats i prestar tots els serveis públics que contribueixin a satisfer les necessitats i aspiracions de la comunitat veïnal.
+
+- El municipi exerceix, en tot cas, competències, en els termes de la legislació de l’Estat i de les comunitats autònomes, en les matèries següents:
+
+- Ordenació, gestió, execució i disciplina urbanística; promoció i gestió d’habitatges; parcs i jardins, pavimentació de vies públiques urbanes i conservació de camins i vies rurals.
+
+- Protecció del medi ambient.
+
+- Subministrament d’aigua i enllumenat públic; serveis de neteja viària, de recollida i tractament de residus, clavegueram i tractament d’aigües residuals.
+
+- Prestació dels serveis socials i de promoció i reinserció social.
+
+- Ordenació del trànsit de vehicles i persones en les vies urbanes.
+
+- Transport públic de viatgers.
+
+- Activitats o instal·lacions culturals i esportives; ocupació del temps lliure; turisme.
+
+- Abastaments, escorxadors, fires, mercats i defensa d’usuaris i consumidors.
+
+- Protecció de la salubritat pública.
+
+- Cementiris i serveis funeraris.
+
+- Promoció de l’esport i instal·lacions esportives i d’ocupació del temps lliure.
+
+- Participar en la programació de l’ensenyament i cooperar amb l’Administració educativa en la creació, construcció i sosteniment dels centres docents públics, intervenir en els seus òrgans de gestió i participar en la vigilància del compliment de l’escolaritat obligatòria.
+
+- Promoció en el seu terme municipal de la participació dels ciutadans en l’ús eficient i sostenible de les tecnologies de la informació i les comunicacions.
+
+- Actuacions en la promoció de la igualtat entre homes i dones així com contra la violència de gènere.
+
+- Seguretat en llocs públics.
+
+- Protecció civil, prevenció i extinció d’incendis.
+
+- Patrimoni historicoartístic.
+
+- Participació en la gestió de l’atenció primària de la salut.
+
+- Les competències municipals en les matèries enunciades en aquest article s’han de determinar per llei i s’ha d’avaluar la conveniència de la implantació de serveis locals de conformitat amb els principis de descentralització, eficiència, estabilitat i sostenibilitat financera.
+
 Article 26
 
 - Els municipis per si mateixos o associats han de prestar, en tot cas, els serveis següents:
@@ -146,6 +202,8 @@ Article 26
 - Els municipis poden sol·licitar a la comunitat autònoma respectiva la dispensa de l’obligació de prestar els serveis mínims que els corresponguin segons el que disposa el número anterior quan, per les seves característiques peculiars, sigui impossible o molt difícil complir l’establiment i la prestació d’aquests serveis pel mateix ajuntament.
 
 - L’assistència de les diputacions als municipis, que preveu l’article 36, s’ha d’adreçar preferentment a l’establiment i adequada prestació dels serveis públics mínims, així com la garantia del desenvolupament en les corporacions municipals de les funcions públiques a què es refereix el número 3 de l’article 92 d’aquesta Llei.
+
+Article 27
 
 - L’Administració de l’Estat, de les comunitats autònomes i altres entitats locals poden delegar en els municipis l’exercici de competències en matèries que afectin els seus interessos propis, sempre que amb això es millori l’eficàcia de la gestió pública i s’aconsegueixi més participació ciutadana. La disposició o l’acord de delegació ha de determinar l’abast, el contingut, les condicions i la durada d’aquesta, així com el control que es reserva l’Administració delegant i els mitjans personals, materials i econòmics que aquesta transfereix.
 

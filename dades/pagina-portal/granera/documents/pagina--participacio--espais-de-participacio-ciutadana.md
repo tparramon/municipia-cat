@@ -6,6 +6,8 @@ seccio: "participacio/espais-de-participacio-ciutadana"
 municipi: "08095"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
+data: "2025-02-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 106
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "17063"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2024-09-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

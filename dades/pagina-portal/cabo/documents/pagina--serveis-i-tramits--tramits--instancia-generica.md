@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "25061"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
+data: "2022-07-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 9
 extraccio: "html"

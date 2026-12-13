@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25063"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2020-01-15"
 pagines: 1
 paraules: 22
 extraccio: "html"

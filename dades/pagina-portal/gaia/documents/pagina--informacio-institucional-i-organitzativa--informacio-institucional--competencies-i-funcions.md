@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08090"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-06-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 422
 extraccio: "html"

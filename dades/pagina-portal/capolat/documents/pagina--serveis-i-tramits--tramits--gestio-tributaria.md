@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/gestio-tributaria"
 municipi: "08045"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
+data: "2021-10-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 61
 extraccio: "html"

@@ -6,8 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositiu
 municipi: "08095"
 titol: "Tipus impositius"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius"
+data: "2026-11-06"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 637
+paraules: 639
 extraccio: "html"
 motor: "3"
 ---
@@ -69,6 +71,8 @@ Deute tributari: 112,00 x 1,6 = 179,20 €
 
 IAE (Impost sobre Activitats Econòmiques)
 
+Normativa
+
 - Articles 78 al 91 del text refós de la Llei reguladora de les Hisendes Locals, aprovat per Reial Decret Legislatiu 2/2004, de 5 de març (TRLRHL).
 
 - Tarifes i instruccions, aprovades pels Reials Decrets Legislatius 1175/1990, de 28 de setembre, i 1259/1991, de 2 d’agost.
@@ -88,6 +92,8 @@ El període impositiu coincideix amb l’any natural, tret que es tracti de decl
 ICO (Impost sobre instal·lacions, construccions i Obres)
 
 L'Impost sobre construccions, instal·lacions i obres està regulat als articles 100 a 103 del Text refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març.
+
+Definició
 
 L'ICIO és un tribut municipal que els ajuntaments poden exigir si prèviament ho han decidit així i han aprovat l'Ordenança fiscal corresponent.
 

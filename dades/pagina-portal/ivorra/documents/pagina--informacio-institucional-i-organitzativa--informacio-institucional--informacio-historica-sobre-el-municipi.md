@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25114"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/ivorra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2016-11-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 399
 extraccio: "html"

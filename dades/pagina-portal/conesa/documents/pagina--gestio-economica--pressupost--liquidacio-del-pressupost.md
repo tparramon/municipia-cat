@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43046"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2022-07-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 24
 extraccio: "html"

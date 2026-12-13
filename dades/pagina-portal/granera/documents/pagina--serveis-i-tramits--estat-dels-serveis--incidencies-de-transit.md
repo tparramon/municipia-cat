@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-transit"
 municipi: "08095"
 titol: "Incidències de trànsit"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-transit"
+data: "2025-02-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 92
 extraccio: "html"

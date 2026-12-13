@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43039"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-02-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 212
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/dades
 municipi: "08045"
 titol: "Dades estadístiques"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques"
+data: "2025-01-30"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

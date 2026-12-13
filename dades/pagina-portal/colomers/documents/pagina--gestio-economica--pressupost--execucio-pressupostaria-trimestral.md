@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17055"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2022-04-08"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 45
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/llistes-de-pe
 municipi: "43053"
 titol: "Llistes de personal per cada procés de formació i/o promoció"
 url: "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio"
+data: "2024-10-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 14
 extraccio: "html"

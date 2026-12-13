@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "25145"
 titol: "Registre de factures"
 url: "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+data: "2019-10-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 12
 extraccio: "html"

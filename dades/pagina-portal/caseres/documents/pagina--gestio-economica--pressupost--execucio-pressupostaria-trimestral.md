@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43041"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2024-09-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 37
 extraccio: "html"

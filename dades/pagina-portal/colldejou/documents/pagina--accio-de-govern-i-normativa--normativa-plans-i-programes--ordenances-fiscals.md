@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43045"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 4
 extraccio: "html"

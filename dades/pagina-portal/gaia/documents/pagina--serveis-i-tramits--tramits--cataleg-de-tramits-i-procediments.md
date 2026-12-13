@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments"
 municipi: "08090"
 titol: "Catàleg de tràmits i procediments"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments"
+data: "2026-11-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"

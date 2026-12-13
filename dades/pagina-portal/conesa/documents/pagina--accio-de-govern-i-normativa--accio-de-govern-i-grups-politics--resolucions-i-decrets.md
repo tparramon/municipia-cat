@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43046"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2018-06-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 24
 extraccio: "html"

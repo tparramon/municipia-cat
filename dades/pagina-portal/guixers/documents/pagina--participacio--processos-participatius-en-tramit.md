@@ -6,6 +6,8 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "25111"
 titol: "Processos participatius en tràmit"
 url: "https://seu-e.cat/ca/web/guixers/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit"
+data: "2021-11-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 66
 extraccio: "html"

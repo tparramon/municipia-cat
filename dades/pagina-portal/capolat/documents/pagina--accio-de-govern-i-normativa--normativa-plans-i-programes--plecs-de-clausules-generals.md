@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausu
 municipi: "08045"
 titol: "Plecs de clàusules generals"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+data: "2025-07-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

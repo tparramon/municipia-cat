@@ -6,6 +6,8 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "43041"
 titol: "Processos participatius en tràmit"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit"
+data: "2022-07-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 108
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serve
 municipi: "08078"
 titol: "Avaluacions de qualitat dels serveis públics"
 url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics"
+data: "2022-05-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

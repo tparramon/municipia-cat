@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats
 municipi: "17055"
 titol: "Ajuts atorgats"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+data: "2021-10-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 8
 extraccio: "html"

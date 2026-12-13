@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 municipi: "08095"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+data: "2025-02-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"

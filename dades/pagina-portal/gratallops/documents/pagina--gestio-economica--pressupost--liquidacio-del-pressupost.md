@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43069"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2026-01-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 9
 extraccio: "html"

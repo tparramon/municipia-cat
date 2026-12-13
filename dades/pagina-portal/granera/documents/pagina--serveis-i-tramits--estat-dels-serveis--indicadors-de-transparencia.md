@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08095"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
+data: "2025-07-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 254
 extraccio: "html"

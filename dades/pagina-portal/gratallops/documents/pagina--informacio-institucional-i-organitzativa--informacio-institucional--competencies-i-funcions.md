@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43069"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2024-09-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1075
 extraccio: "html"

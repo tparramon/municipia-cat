@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17063"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2024-08-30"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 19
 extraccio: "html"

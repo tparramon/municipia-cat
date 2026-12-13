@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43053"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2025-07-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 24
 extraccio: "html"

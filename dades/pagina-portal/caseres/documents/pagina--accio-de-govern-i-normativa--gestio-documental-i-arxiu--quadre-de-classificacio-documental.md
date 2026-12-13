@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classif
 municipi: "43041"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
+data: "2022-06-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 202
 extraccio: "html"

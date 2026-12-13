@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-
 municipi: "43158"
 titol: "Informació de l'execució dels convenis"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis"
+data: "2021-05-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 130
 extraccio: "html"

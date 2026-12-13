@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43158"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2021-12-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 53
 extraccio: "html"

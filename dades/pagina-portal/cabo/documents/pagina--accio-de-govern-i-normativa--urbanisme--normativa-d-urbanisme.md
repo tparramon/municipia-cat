@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "25061"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+data: "2016-03-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"

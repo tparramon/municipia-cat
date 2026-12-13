@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43046"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2022-07-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

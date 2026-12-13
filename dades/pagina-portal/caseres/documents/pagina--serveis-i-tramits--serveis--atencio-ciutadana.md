@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "43041"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2022-04-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 51
 extraccio: "html"

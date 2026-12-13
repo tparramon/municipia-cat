@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "25123"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2016-04-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"

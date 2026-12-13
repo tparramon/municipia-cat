@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "08090"
 titol: "Subvencions atorgades"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+data: "2026-12-10"
+font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 1
 extraccio: "html"

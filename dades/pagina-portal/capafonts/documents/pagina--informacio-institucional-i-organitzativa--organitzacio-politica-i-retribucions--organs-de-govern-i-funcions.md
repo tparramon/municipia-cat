@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43039"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+data: "2020-04-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

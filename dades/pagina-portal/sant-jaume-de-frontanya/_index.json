@@ -14,13 +14,13 @@
  "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
-  "total": 136,
+  "total": 135,
   "pagines": 135,
   "pagines_text": 134,
-  "documents": 1,
+  "documents": 0,
   "documents_text": 0,
   "sense_text": 1,
-  "errors": 1,
+  "errors": 0,
   "paraules": 2124,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 84,
@@ -2187,20 +2187,6 @@
    "extraccio": "html",
    "estat": "extret",
    "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme--04fa68",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme",
-   "ine": "08216",
-   "titol": "http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/",
-   "url": "http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Format desconegut a http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/"
   }
  ]
 }

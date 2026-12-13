@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "43066"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
+data: "2024-04-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadan
 municipi: "08095"
 titol: "Normativa, reglaments i directrius de participació ciutadana"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana"
+data: "2025-11-12"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"

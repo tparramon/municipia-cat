@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "08080"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
+data: "2022-02-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

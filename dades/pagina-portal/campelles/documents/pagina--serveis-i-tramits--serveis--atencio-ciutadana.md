@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17037"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/campelles/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2026-12-10"
+font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 35
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "43061"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2016-09-08"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

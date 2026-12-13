@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25094"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+data: "2019-07-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 672
 extraccio: "html"

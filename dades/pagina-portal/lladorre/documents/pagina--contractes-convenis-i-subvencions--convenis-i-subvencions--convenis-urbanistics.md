@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urban
 municipi: "25123"
 titol: "Convenis urbanístics"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics"
+data: "2017-07-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

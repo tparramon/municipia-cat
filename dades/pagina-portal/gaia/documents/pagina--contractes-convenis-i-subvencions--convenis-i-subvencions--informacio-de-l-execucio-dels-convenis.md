@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-
 municipi: "08090"
 titol: "Informació de l'execució dels convenis"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis"
+data: "2026-03-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

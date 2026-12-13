@@ -1,0 +1,65 @@
+{
+ "municipi": {
+  "ine": "17041",
+  "nom": "Cantallops",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.cantallops.cat",
+  "slug_portal": "cantallops"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-fe7fa8",
+   "titol": "1 plaça de Peó de brigada municipal",
+   "data": "2023-02-15",
+   "url": "https://cido.diba.cat/oposicions/13564274",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404601.pdf",
+   "fitxer": "documents/CP-2023-fe7fa8.md",
+   "pagines": 2,
+   "paraules": 473,
+   "sha256": "8f700823c9dfcaed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-6054cf",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-02-15",
+   "url": "https://cido.diba.cat/oposicions/13564264",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404601.pdf",
+   "fitxer": "documents/CP-2023-6054cf.md",
+   "pagines": 2,
+   "paraules": 473,
+   "sha256": "8f700823c9dfcaed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

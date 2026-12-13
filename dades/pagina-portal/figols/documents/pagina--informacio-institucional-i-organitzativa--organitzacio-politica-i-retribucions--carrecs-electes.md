@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08080"
 titol: "Càrrecs electes"
 url: "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+data: "2026-12-05"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 149
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-
 municipi: "25094"
 titol: "Informació de l'execució dels convenis"
 url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis"
+data: "2019-07-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 468
 extraccio: "html"

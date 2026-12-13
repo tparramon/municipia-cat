@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08078"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2022-05-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 44
 extraccio: "html"

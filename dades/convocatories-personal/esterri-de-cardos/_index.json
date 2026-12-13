@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "25087",
+  "nom": "Esterri de Cardós",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://esterricardos.ddl.net",
+  "slug_portal": "esterridecardos"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/esterridecardos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 2,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2022-e11ee4",
+   "titol": "1 plaça de Personal de serveis administratius",
+   "data": "2022-12-15",
+   "url": "https://cido.diba.cat/oposicions/12370004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-0c5b52",
+   "titol": "1 plaça de Personal de serveis administratius",
+   "data": "2022-11-07",
+   "url": "https://cido.diba.cat/oposicions/14214079",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2017-43911c",
+   "titol": "1 plaça de Jove en pràctiques, Programa de Garantia Juvenil",
+   "data": "2017-11-17",
+   "url": "https://cido.diba.cat/oposicions/7392628",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/7392628 (http://esterricardos.ddl.net/fotos/esterricardos//noticies/OFERTA_TREBALL.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

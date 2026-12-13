@@ -1,0 +1,53 @@
+{
+ "municipi": {
+  "ine": "25032",
+  "nom": "Arsèguel",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "http://arseguel.ddl.net",
+  "slug_portal": "arseguel"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "taules-del-portal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "sessions": 1,
+  "amb_documents": 0,
+  "documents": 0,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "anys": {
+   "2016": 1
+  }
+ },
+ "avisos": [
+  "Adjunts",
+  "Descripció",
+  "Serveis que afecta",
+  "Títol"
+ ],
+ "sessions": [
+  {
+   "organ": null,
+   "numero": null,
+   "data": "2016-11-10",
+   "any": "2016",
+   "hora": "09:00",
+   "lloc": null,
+   "tipus": null,
+   "ordre_del_dia": null,
+   "documents": [],
+   "hora_fi": "17:00",
+   "data_fi": "2016-11-11",
+   "seccio": "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis",
+   "titol_seccio": "Incidències de serveis",
+   "url": "https://seu-e.cat/ca/web/arseguel/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis",
+   "pagina": "pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis",
+   "taula": "_101_INSTANCE_Sf15j6l6KXaT_dataTable",
+   "id": "2016-11-10--sessio"
+  }
+ ]
+}

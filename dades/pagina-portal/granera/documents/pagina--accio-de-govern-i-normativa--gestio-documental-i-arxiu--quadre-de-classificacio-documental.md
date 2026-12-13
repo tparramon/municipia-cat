@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classif
 municipi: "08095"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
+data: "2025-11-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 77
 extraccio: "html"

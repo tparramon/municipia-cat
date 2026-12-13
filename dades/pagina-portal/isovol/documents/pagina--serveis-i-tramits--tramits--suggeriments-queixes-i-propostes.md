@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
 municipi: "17084"
 titol: "Suggeriments, queixes i propostes"
 url: "https://seu-e.cat/ca/web/isovol/govern-obert-i-transparencia/serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
+data: "2018-05-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 4
 extraccio: "html"

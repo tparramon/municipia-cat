@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "08045"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2022-06-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"

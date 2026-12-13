@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "25061"
 titol: "Subvencions atorgades"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+data: "2017-03-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

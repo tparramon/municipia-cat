@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "17058"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/crespia/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+data: "2016-10-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 8
 extraccio: "html"

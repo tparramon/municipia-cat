@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "43046"
 titol: "Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge"
+data: "2022-07-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"
