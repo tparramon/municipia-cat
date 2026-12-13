@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { cercaMunicipis, formataNombre, normalitza } from '../web/src/lib/dades.js'
+import { cercaMunicipis, formataDecimal, formataNombre, normalitza } from '../web/src/lib/dades.js'
 
 const directori = JSON.parse(
   readFileSync(new URL('../dades/municipis.json', import.meta.url), 'utf8')
@@ -67,4 +67,10 @@ test('cercaMunicipis filtra per comarca exacta', () => {
 test('formataNombre fa servir el format catala', () => {
   assert.equal(formataNombre(1731649), '1.731.649')
   assert.equal(formataNombre(null), '—')
+})
+
+test('les mitjanes es mostren amb coma decimal', () => {
+  assert.equal(formataDecimal(96.3), '96,3')
+  assert.equal(formataDecimal(19), '19')
+  assert.equal(formataDecimal(null), '—')
 })

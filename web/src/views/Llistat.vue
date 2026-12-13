@@ -4,7 +4,7 @@ import { RouterLink, useRoute, useRouter } from 'vue-router'
 import directori from '@dades/municipis.json'
 import resums from '@/dades/resum.json'
 import estadistiques from '@/dades/estadistiques.json'
-import { cercaMunicipis, formataNombre } from '@/lib/dades.js'
+import { cercaMunicipis, formataDecimal, formataNombre } from '@/lib/dades.js'
 import { nivellCobertura, NIVELLS } from '@/lib/cobertura.js'
 
 const route = useRoute()
@@ -444,7 +444,7 @@ function neteja() {
             </span>
             <span class="barra-secundari mono">
               {{ formataNombre(t.municipis) }} municipis ({{ t.cobertura }}%) ·
-              {{ t.mitjana }} per municipi
+              {{ formataDecimal(t.mitjana) }} per municipi
             </span>
           </li>
         </ol>
@@ -478,7 +478,8 @@ function neteja() {
               <span class="barra-valor mono">{{ formataNombre(t.municipis) }}</span>
             </span>
             <span class="barra-secundari mono">
-              {{ t.percentatge }}% dels portals · {{ t.mitjana }} documents de
+              {{ t.percentatge }}% dels portals ·
+              {{ formataDecimal(t.mitjana) }} documents de
               mitjana
             </span>
           </li>

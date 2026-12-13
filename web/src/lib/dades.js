@@ -23,6 +23,16 @@ export function formataNombre(valor) {
   return new Intl.NumberFormat('ca-ES').format(valor)
 }
 
+// Les mitjanes (documents per municipi) porten un decimal. En catala el
+// separador es la coma: 96,3 i no 96.3.
+export function formataDecimal(valor, decimals = 1) {
+  if (valor === null || valor === undefined) return '—'
+  return new Intl.NumberFormat('ca-ES', {
+    minimumFractionDigits: 0,
+    maximumFractionDigits: decimals,
+  }).format(valor)
+}
+
 // La font dona la superficie en hectarees, pero te valors inconsistents
 // (per exemple Barcelona). Es queda al JSON i no es mostra a la vista.
 
