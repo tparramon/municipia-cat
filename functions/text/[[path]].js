@@ -39,7 +39,11 @@ export async function onRequestGet({ request, env, params }) {
   }
 
   const base = (env.CORPUS_BASE ?? BASE).replace(/\/$/, '')
-  const resposta = await baixa(`${base}/${doc.ruta}`, env)
+  // La crida al repositori tambe passa per la cache d'edge (24 h). Si no hi
+  // posem res que canvii, una retranscripcio no es veu fins a l'endema: la
+  // versio surt del cataleg (paraules, pagines, data i motor) i fa de clau.
+  const versio = [doc.paraules ?? 0, doc.pagines ?? 0, doc.data ?? '-', dades.motor ?? '-'].join('-')
+  const resposta = await baixa(`${base}/${doc.ruta}?v=${encodeURIComponent(versio)}`, env)
 
   if (!resposta.ok) {
     return new Response(`El text no respon (${resposta.status})`, { status: 502 })
@@ -48,7 +52,11 @@ export async function onRequestGet({ request, env, params }) {
   return new Response(resposta.body, {
     headers: {
       'content-type': 'text/markdown; charset=utf-8',
-      'cache-control': 'public, max-age=3600',
+      // Mig minut a l'edge i dos al navegador: quan es torna a transcriure un
+      // document, el desplegament el publica de seguida i la cache d'edge el
+      // servia vell durant una hora. Servir un text vell es molt pitjor que
+      // tornar a muntar la resposta, que nomes son dos fetch petits.
+      'cache-control': 'public, max-age=120, s-maxage=30',
       'access-control-allow-origin': '*',
       'x-municipia-origen': doc.ruta,
       'x-municipia-font': doc.url ?? doc.origen ?? 'desconeguda',
