@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08004",
+  "nom": "Alpens",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "http://alpens.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2002-807c25",
+   "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions, de consultoria i assistència, de serveis i subministraments, a altres contractes administratius i als privats",
+   "data": "2002-08-27",
+   "url": "https://cido.diba.cat/contractacio/2033104",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_08_20020823_BOPB_20020823_042_042.pdf",
+   "fitxer": "documents/PC-2002-807c25.md",
+   "pagines": 1,
+   "paraules": 1045,
+   "sha256": "2745a384af5ff5d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

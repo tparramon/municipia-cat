@@ -1,0 +1,14 @@
+---
+id: "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "43041"
+titol: "Ordenances fiscals"
+url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+pagines: 1
+paraules: 5
+extraccio: "html"
+motor: "3"
+---
+[Ordenances fiscals publicades a BASE](https://www.base.cat/web/ca/ciutadans/SobreBASE/OnAdrecar-se/XarxaAjuntaments/TerraAlta/Caseres.html)

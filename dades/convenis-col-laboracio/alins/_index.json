@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25017",
+  "nom": "Alins",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://alins.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/alins/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-1b7f90",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament d'Alins per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2024-03-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0884/2024_5_0884_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0884/2024_5_0884_0.pdf",
+   "fitxer": "documents/CVL-2024-1b7f90.md",
+   "pagines": 6,
+   "paraules": 2639,
+   "sha256": "59b9000b5c8ba3ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2016-d969c5",
+   "titol": "Conveni de col·laboració entre el Consorci de Comerç, Artesania i Moda de Catalunya, organisme adscrit al Departament d'Empresa i Coneixement de la Generalitat de Catalunya, i l'Ajuntament d'Alins per a la realització de la VII Fira del Ferro Pirinenc.",
+   "data": "2016-11-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0287/2016_5_0287_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0287/2016_5_0287_0.pdf",
+   "fitxer": "documents/CVL-2016-d969c5.md",
+   "pagines": 6,
+   "paraules": 1804,
+   "sha256": "04653b184b65c165",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}

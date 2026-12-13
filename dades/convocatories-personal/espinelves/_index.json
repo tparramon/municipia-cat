@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "17063",
+  "nom": "Espinelves",
+  "comarca": "Osona",
+  "provincia": "Girona",
+  "web": "http://www.espinelves.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-725eaf",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2024-11-15",
+   "url": "https://cido.diba.cat/oposicions/13427157",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004317.pdf",
+   "fitxer": "documents/CP-2024-725eaf.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "de241d78ecf0407c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-b91b0a",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2024-07-19",
+   "url": "https://cido.diba.cat/oposicions/16954310",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/140/202414006247.pdf",
+   "fitxer": "documents/CP-2024-b91b0a.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "a2c7e8b5d8617efe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-b3476c",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2023-03-02",
+   "url": "https://cido.diba.cat/oposicions/13427141",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004317.pdf",
+   "fitxer": "documents/CP-2023-b3476c.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "de241d78ecf0407c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-a3082d",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-03-02",
+   "url": "https://cido.diba.cat/oposicions/13427101",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004317.pdf",
+   "fitxer": "documents/CP-2023-a3082d.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "de241d78ecf0407c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-6282df",
+   "titol": "2 places de Personal de recollida",
+   "data": "2022-05-25",
+   "url": "https://cido.diba.cat/oposicions/13427175",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004317.pdf",
+   "fitxer": "documents/CP-2022-6282df.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "de241d78ecf0407c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

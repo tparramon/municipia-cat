@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "08293",
+  "nom": "Vallcebre",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.vallcebre.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 27,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CS-2026-24c1c2",
+   "titol": "Adjudicació d'habitatge municipal en règim d'arrendament, dels habitatges de l'edifici anomenat Cal Costa",
+   "data": "2026-06-08",
+   "url": "https://cido.diba.cat/subvencions/21717215",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3952826",
+   "fitxer": "documents/CS-2026-24c1c2.md",
+   "pagines": 1,
+   "paraules": 218,
+   "sha256": "f19b090b0c470435",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2026-3923e8",
+   "titol": "Adjudicació en règim d'arrendament d'un habitatge i local situat a l'immoble de Castellnou",
+   "data": "2026-05-22",
+   "url": "https://cido.diba.cat/subvencions/21627355",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3945528",
+   "fitxer": "documents/CS-2026-3923e8.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "ece8fef1df14c6ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2025-a40038",
+   "titol": "Ajuts individuals de mobilitat per a l'alumnat d'ensenyaments postobligatoris, any 2024",
+   "data": "2025-01-09",
+   "url": "https://cido.diba.cat/subvencions/18708692",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3718320",
+   "fitxer": "documents/CS-2025-a40038.md",
+   "pagines": 8,
+   "paraules": 2454,
+   "sha256": "fda344777fc2923a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2024-abf081",
+   "titol": "Adjudicació d'un habitatge a la primera planta de l'immoble denominat Castellnou, en règim d'arrendament",
+   "data": "2024-11-04",
+   "url": "https://cido.diba.cat/subvencions/18341756",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691140",
+   "fitxer": "documents/CS-2024-abf081.md",
+   "pagines": 11,
+   "paraules": 3295,
+   "sha256": "f158b093ee86bb28",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "5 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2016-ffafb2",
+   "titol": "Adjudicació de l'habitatge dotacional públic Casa del Mestre",
+   "data": "2016-07-25",
+   "url": "https://cido.diba.cat/subvencions/6495406",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012622.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2016-ffafb2.md",
+   "pagines": 6,
+   "paraules": 2794,
+   "sha256": "cec25559cf1cec21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}
