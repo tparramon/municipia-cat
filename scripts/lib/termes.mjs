@@ -121,6 +121,71 @@ export function termesDe(text) {
   return termes
 }
 
+// ---- Parelles de mots amb majúscula (noms propis) ----
+//
+// L'índex invertit és a nivell de document: diu que «josep» i «maria» són al
+// document, però no si van junts. Amb això sol, buscar «josep maria» retornava
+// els 13.875 documents que tenen les dues paraules en algun lloc —la majoria
+// «Santa Maria de Palautordera» amb un Josep a qualsevol pàgina— i la persona
+// que buscava un nom no trobava res.
+//
+// Guardar les posicions de totes les paraules multiplicaria l'índex per vint.
+// Guardar només les parelles de paraules que comencen amb majúscula («Josep
+// Maria», «Santa Maria», «Pla Territorial») costa un 10-20% i cobreix el cas
+// que importa: els noms propis. Una parella es desa com un terme més, amb un
+// punt volat al mig («josep·maria»), que no pot sortir de cap paraula del text
+// i per tant no xoca amb cap terme normal.
+//
+// Només compten les parelles separades per espais: un salt de línia o un signe
+// de puntuació vol dir que les paraules no van juntes a la frase.
+
+const MOT = /[\p{L}\p{M}\p{N}]+/gu
+const SEPARADOR = /^ {1,2}$/
+export const PARELLA = '·'
+
+// Un mot comença amb majúscula si el primer caràcter ho és. Es mira el
+// caràcter i prou: `toUpperCase()` sobre una lletra és barat.
+function comencaAmbMajuscula(mot) {
+  const c = mot[0]
+  return c !== undefined && c.toUpperCase() === c && c.toLowerCase() !== c
+}
+
+function clauDeMot(mot) {
+  return mot
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(DIACRITICS, '')
+    .replace(/[^a-z0-9]/g, '')
+}
+
+// Les parelles úniques d'un document, en l'ordre en què surten.
+export function parellesDe(text) {
+  const parelles = new Set()
+  const cadena = String(text)
+  MOT.lastIndex = 0
+  let anterior = null // { clau, fi, nom }
+  let trobat
+  while ((trobat = MOT.exec(cadena)) !== null) {
+    const mot = trobat[0]
+    const nom = comencaAmbMajuscula(mot)
+    if (anterior && anterior.nom && nom) {
+      const separat = cadena.slice(anterior.fi, trobat.index)
+      if (SEPARADOR.test(separat)) {
+        const segona = clauDeMot(mot)
+        // Les paraules d'una lletra («L'Esport» → «L» + «Esport») i els buits
+        // no fan parella: omplirien l'índex de soroll.
+        if (anterior.clau.length >= 2 && segona.length >= 2) {
+          if (!BUITS.has(anterior.clau) && !BUITS.has(segona)) {
+            parelles.add(`${anterior.clau}${PARELLA}${segona}`)
+          }
+        }
+      }
+    }
+    anterior = { clau: clauDeMot(mot), fi: trobat.index + mot.length, nom }
+  }
+  return [...parelles]
+}
+
 // Postings delta-codificats en base64: el format que desxifra el client.
 export function varints(numeros) {
   const bytes = []

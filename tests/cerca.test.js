@@ -3,12 +3,15 @@ import { existsSync, readFileSync } from 'node:fs'
 import test from 'node:test'
 import {
   cerca,
+  cercaDetallada,
   cercaGlobal,
   fragmentsAmbPagina,
   paraulesDe,
   porcioDe,
   puntsDeText,
+  variantsDe,
 } from '../web/src/lib/cerca.js'
+import { parellesDe, varints } from '../scripts/lib/termes.mjs'
 
 // L'índex de cerca es genera amb `npm run cerca` després de `npm run publica`.
 // Si encara no s'ha generat, aquests tests no diuen res.
@@ -140,4 +143,108 @@ test('la cerca global troba documents de qualsevol municipi', senseGlobal, async
   } finally {
     globalThis.fetch = original
   }
+})
+
+// ---- Morfologia i expressió ----
+//
+// Aquests tests no depenen del corpus generat: munten un índex mínim amb la
+// mateixa forma que el de debò, per poder provar la lògica que decideix què
+// vol dir cercar «josep maria».
+
+function indexDeProva(documents) {
+  const postings = new Map()
+  for (const [index, doc] of documents.entries()) {
+    for (const terme of doc.termes) {
+      const llista = postings.get(terme)
+      if (llista) llista.push(index)
+      else postings.set(terme, [index])
+    }
+  }
+  const termes = {}
+  for (const [terme, llista] of postings) termes[terme] = varints(llista)
+  return {
+    termes,
+    documents: documents.map((doc, i) => ({
+      id: String(i),
+      titol: doc.titol ?? doc.id ?? `Document ${i}`,
+      data: doc.data ?? null,
+    })),
+  }
+}
+
+test('la paraula sencera no arrossega els derivats: «maria» no troba «marit»', () => {
+  const index = indexDeProva([
+    { termes: ['maria', 'josep'], titol: 'Nomenament de Maria' },
+    { termes: ['marit', 'marina', 'marisc'], titol: 'El marit i la marina' },
+  ])
+  const trobats = cerca(index, 'maria')
+  assert.equal(trobats.length, 1)
+  assert.equal(trobats[0].titol, 'Nomenament de Maria')
+})
+
+test('el plural es troba des del singular i a l’inrevés', () => {
+  const index = indexDeProva([
+    { termes: ['ordenances', 'fiscals'], titol: 'Ordenances fiscals' },
+    { termes: ['pressupostos'], titol: 'Pressupostos' },
+  ])
+  assert.equal(cerca(index, 'ordenança').length, 1)
+  assert.equal(cerca(index, 'pressuposto').length, 1)
+  assert.deepEqual([...variantsDe('maria')].sort(), ['maria', 'marias', 'maries'])
+})
+
+test('«josep maria» busca l’expressió, no les dues paraules per separat', () => {
+  const index = indexDeProva([
+    { termes: ['josep', 'maria'], titol: 'Acta del ple amb en Josep a taula i la Maria al públic' },
+    {
+      termes: ['josep', 'maria', 'josep·maria'],
+      titol: 'Nomenament de Josep Maria Isern com a secretari',
+    },
+  ])
+  const { resultats, mode } = cercaDetallada(index, 'josep maria')
+  assert.equal(mode, 'frase')
+  assert.equal(resultats.length, 1)
+  assert.match(resultats[0].titol, /Josep Maria/)
+})
+
+test('sense l’expressió a l’índex, es busquen les paraules i es diu', () => {
+  const index = indexDeProva([
+    { termes: ['josep', 'maria'], titol: 'Acta del ple' },
+    { termes: ['josep', 'maria'], titol: 'Conveni' },
+  ])
+  const { resultats, mode } = cercaDetallada(index, 'josep maria')
+  assert.equal(mode, 'paraules')
+  assert.equal(resultats.length, 2)
+})
+
+test('amb cometes, l’expressió és obligatòria: si no hi és, no hi ha resultats', () => {
+  const index = indexDeProva([{ termes: ['josep', 'maria'], titol: 'Acta del ple' }])
+  const { resultats, mode } = cercaDetallada(index, '"josep maria"')
+  assert.equal(mode, 'frase')
+  assert.equal(resultats.length, 0)
+})
+
+test('una expressió de tres paraules demana les dues parelles', () => {
+  const index = indexDeProva([
+    { termes: ['josep', 'maria', 'isern', 'josep·maria'], titol: 'Josep Maria, veí' },
+    {
+      termes: ['josep', 'maria', 'isern', 'josep·maria', 'maria·isern'],
+      titol: 'Josep Maria Isern, secretari',
+    },
+  ])
+  const { resultats, mode } = cercaDetallada(index, 'josep maria isern')
+  assert.equal(mode, 'frase')
+  assert.equal(resultats.length, 1)
+  assert.match(resultats[0].titol, /Isern/)
+})
+
+test('les parelles són noms propis: dues majúscules seguides', () => {
+  assert.deepEqual(parellesDe('Nomenament de Josep Maria Isern, secretari.'), [
+    'josep·maria',
+    'maria·isern',
+  ])
+  // «Santa Maria de Palautordera»: «de» en minúscula trenca la parella.
+  assert.deepEqual(parellesDe('Ajuntament de Santa Maria de Palautordera'), ['santa·maria'])
+  // Un salt de línia o un signe de puntuació també la trenquen.
+  assert.deepEqual(parellesDe('Josep\nMaria'), [])
+  assert.deepEqual(parellesDe('Josep, Maria'), [])
 })

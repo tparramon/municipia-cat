@@ -35,6 +35,56 @@ const BUITS = new Set(
 
 const PARAULA_MINIMA = 3
 
+// El mateix separador que fa servir l'índex per a les parelles de noms propis
+// («josep·maria»). Vegeu `parellesDe()` a scripts/lib/termes.mjs.
+const PARELLA = '·'
+
+// ---- Variants morfològiques ----
+//
+// L'índex no porta arrels: porta paraules. Perquè cercar en singular trobi el
+// plural (i al revés) es proven les formes regulars del català, que són poques
+// i es comproven contra els termes que l'índex té de debò.
+//
+// Abans es feia servir «la paraula sense l'última lletra» com a arrel, i això
+// barrejava paraules que no hi tenen res a veure: «maria» trobava «marit»,
+// «marina» i «marisc», i «josep» arrossegava qualsevol cosa que comencés per
+// «jose». Amb les regles de plural, «maria» només troba «maria» i «maries».
+export function variantsDe(paraula) {
+  const variants = new Set([paraula])
+  const afegeix = (forma) => {
+    if (forma && forma.length >= PARAULA_MINIMA && forma !== paraula) variants.add(forma)
+  }
+
+  // Singular -> plural. Les formes es generen amb les regles regulars i, si no
+  // existeixen a l'índex, no troben res: no cal encertar-les totes.
+  if (paraula.endsWith('a')) {
+    afegeix(`${paraula.slice(0, -1)}es`) // ordenança -> ordenances, acta -> actes
+    if (paraula.length <= 3) afegeix(`${paraula}ns`) // pla -> plans, pa -> pans
+  } else if (paraula.endsWith('io')) {
+    afegeix(`${paraula.slice(0, -2)}ions`) // bonificació -> bonificacions
+  } else if (paraula.endsWith('o')) {
+    afegeix(`${paraula}s`) // foto -> fotos
+  } else if (!/[aeiou]$/.test(paraula)) {
+    afegeix(`${paraula}os`) // pressupost -> pressupostos, mes -> mesos
+  }
+  afegeix(`${paraula}s`) // conveni -> convenis, home -> homes
+
+  // Plural -> singular.
+  if (paraula.endsWith('s')) {
+    afegeix(paraula.slice(0, -1)) // convenis -> conveni
+    if (paraula.endsWith('ns')) afegeix(paraula.slice(0, -2)) // plans -> pla
+    if (paraula.endsWith('os')) afegeix(paraula.slice(0, -2)) // pressupostos -> pressupost
+    if (paraula.endsWith('ons')) afegeix(`${paraula.slice(0, -3)}io`) // bonificacions -> bonificacio
+    if (paraula.endsWith('ions')) afegeix(`${paraula.slice(0, -4)}io`) // subvencions -> subvencio
+    if (paraula.endsWith('es')) {
+      afegeix(paraula.slice(0, -2))
+      afegeix(`${paraula.slice(0, -2)}a`) // ordenances -> ordenanca, actes -> acta
+    }
+  }
+
+  return variants
+}
+
 export async function municipisAmbCerca() {
   const resposta = await fetch('/text/cerca.json', { cache: 'force-cache' })
   if (!resposta.ok) return []
@@ -85,7 +135,10 @@ function termesDe(index) {
   let cache = cacheTermes.get(index)
   if (!cache) {
     const llista = Object.keys(index.termes ?? {})
-    cache = { llista, conjunt: new Set(llista) }
+    // Les parelles («josep·maria») no són paraules: no han d'entrar a la
+    // llista on es busquen variants ni arrels.
+    const simples = llista.filter((terme) => !terme.includes(PARELLA))
+    cache = { llista, simples, conjunt: new Set(llista) }
     cacheTermes.set(index, cache)
   }
   return cache
@@ -108,26 +161,24 @@ export function paraulesDe(consulta) {
 // singular deixava fora mig portal. Els documents amb la paraula exacta es
 // marquen per ordenar-los primer.
 function documentsDeParaula(index, paraula, cache) {
-  const exactes = cache.conjunt.has(paraula) ? descodifica(index.termes[paraula]) : null
-  const variants = []
-  if (paraula.length >= 5) {
-    // Arrel = la paraula sense l'última lletra: cobreix plurals i derivats
-    // propers sense arribar a barrejar paraules curtes.
-    const arrel = paraula.slice(0, -1)
-    for (const terme of cache.llista) {
-      if (terme !== paraula && terme.startsWith(arrel)) variants.push(terme)
-    }
-  } else if (!exactes) {
-    for (const terme of cache.llista) {
+  let variants = [...variantsDe(paraula)].filter((forma) => cache.conjunt.has(forma))
+  // Una arrel escrita a mitges («bonific» per «bonificació») no és cap
+  // paraula: només en aquest cas, i si no ha sortit res, es prova el prefix.
+  // Amb la paraula sencera no es fa mai, que és el que barrejava «maria» amb
+  // «marit».
+  if (variants.length === 0 && paraula.length >= 4) {
+    for (const terme of cache.simples) {
       if (terme.startsWith(paraula)) variants.push(terme)
     }
   }
-  if (!exactes && variants.length === 0) return null
-  const unio = new Set(exactes ?? [])
-  for (const terme of variants) {
-    for (const doc of descodifica(index.termes[terme])) unio.add(doc)
+  if (variants.length === 0) return null
+  const exactes = cache.conjunt.has(paraula) ? new Set(descodifica(index.termes[paraula])) : new Set()
+  const unio = new Set(exactes)
+  for (const variant of variants) {
+    if (variant === paraula) continue
+    for (const doc of descodifica(index.termes[variant])) unio.add(doc)
   }
-  return { docs: [...unio], exactes: new Set(exactes ?? []) }
+  return { docs: [...unio], exactes }
 }
 
 const titolsNormalitzats = new WeakMap()
@@ -171,15 +222,104 @@ function comparaData(a, b) {
   return da < db ? 1 : -1
 }
 
+// ---- Cerca per expressió ----
+//
+// L'índex porta les parelles de noms propis que van junts al text
+// («josep·maria», «santa·maria»). Amb això, «josep maria» es pot buscar com una
+// expressió i no com un AND de dues paraules que apareixen en qualsevol lloc
+// del document.
+//
+// Les parelles es proven amb les variants morfològiques de cada paraula: si algú
+// escriu «josep maries» no hauria de trobar res, però «ordenances fiscals» i
+// «ordenança fiscal» sí que han de ser la mateixa cosa.
+
+// Si la consulta va entre cometes, l'expressió és obligatòria: no es cau a la
+// cerca per paraules.
+export function obligatoria(consulta) {
+  return /["“”]/.test(String(consulta ?? ''))
+}
+
+// Claus de parella que existeixen a l'índex per a dues paraules seguides.
+function clausDeParella(a, b, cache) {
+  const claus = []
+  for (const primera of variantsDe(a)) {
+    for (const segona of variantsDe(b)) {
+      const clau = `${primera}${PARELLA}${segona}`
+      if (cache.conjunt.has(clau)) claus.push(clau)
+    }
+  }
+  return claus
+}
+
+// Una llista de claus per a cada parella adjacent de la consulta. Si alguna
+// parella no és a l'índex, l'expressió sencera no s'hi pot buscar.
+function parellesDeConsulta(paraules, cache) {
+  if (paraules.length < 2) return null
+  const perParella = []
+  for (let i = 0; i + 1 < paraules.length; i += 1) {
+    const claus = clausDeParella(paraules[i], paraules[i + 1], cache)
+    if (claus.length === 0) return null
+    perParella.push(claus)
+  }
+  return perParella
+}
+
+// Els documents on surten TOTES les parelles (una expressió de tres paraules en
+// demana dues). Retorna null si no n'hi ha cap.
+function docsDeParelles(index, perParella) {
+  let interseccio = null
+  for (const claus of perParella) {
+    const unio = new Set()
+    for (const clau of claus) {
+      for (const doc of descodifica(index.termes[clau])) unio.add(doc)
+    }
+    if (unio.size === 0) return null
+    if (interseccio === null) {
+      interseccio = unio
+    } else {
+      const seguent = new Set()
+      for (const doc of interseccio) if (unio.has(doc)) seguent.add(doc)
+      interseccio = seguent
+    }
+    if (interseccio.size === 0) return null
+  }
+  return interseccio
+}
+
 // Consulta completa, amb diagnòstic: quines paraules s'han buscat i quines no
 // existeixen a l'índex del municipi (per poder-ho dir a la persona).
 export function cercaDetallada(index, consulta) {
   const paraules = paraulesDe(consulta)
   if (!index || paraules.length === 0) {
-    return { resultats: [], paraules, absents: [] }
+    return { resultats: [], paraules, absents: [], mode: 'cap' }
   }
 
   const cache = termesDe(index)
+
+  // Primer es prova l'expressió sencera: «josep maria» ha de trobar els
+  // documents on el nom va junt, no els 13.000 que tenen «josep» en un lloc i
+  // «maria» en un altre. Si l'expressió no és a l'índex, es busca per paraules.
+  const perParella = parellesDeConsulta(paraules, cache)
+  if (perParella) {
+    const deFrase = docsDeParelles(index, perParella)
+    if (deFrase) {
+      const docs = [...deFrase].map((i) => index.documents[i]).filter(Boolean)
+      const punts = puntua(index, docs, paraules, consulta, new Map())
+      docs.sort(
+        (a, b) =>
+          (punts.get(b) ?? 0) - (punts.get(a) ?? 0) ||
+          comparaData(a, b) ||
+          String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca')
+      )
+      return { resultats: docs, paraules, absents: [], mode: 'frase' }
+    }
+  }
+  // Amb cometes, l'expressió és el que s'ha demanat: si no hi és (o ni tan sols
+  // és a l'índex), no es cau a la cerca per paraules.
+  if (paraules.length > 1 && obligatoria(consulta)) {
+    return { resultats: [], paraules, absents: [], mode: 'frase' }
+  }
+
   const absents = []
   let interseccio = null
   const exactes = new Map()
@@ -205,7 +345,7 @@ export function cercaDetallada(index, consulta) {
 
   // Si una paraula no existeix, el AND no pot donar res: es diu quina falta.
   if (absents.length > 0 || !interseccio) {
-    return { resultats: [], paraules, absents }
+    return { resultats: [], paraules, absents, mode: 'paraules' }
   }
 
   const docs = [...interseccio].map((i) => index.documents[i]).filter(Boolean)
@@ -218,7 +358,7 @@ export function cercaDetallada(index, consulta) {
       String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca')
   )
 
-  return { resultats: docs, paraules, absents }
+  return { resultats: docs, paraules, absents, mode: 'paraules' }
 }
 
 // Compatible amb qui només vol la llista (tests i el MCP del navegador).
@@ -229,14 +369,13 @@ export function cerca(index, consulta) {
 // ---- Fragment de context amb la paraula destacada ----
 
 // Un mot del text compta com a coincidència si és la paraula, la comença o
-// comparteix l'arrel que fa servir la cerca («ordenança» ~ «ordenances»).
+// comparteix la variant morfològica que fa servir la cerca («ordenança» ~
+// «ordenances»). No es fa servir l'arrel curta: «maria» no ha de marcar
+// «marit».
 function coincideix(mot, paraules) {
   if (!mot) return false
   return paraules.some(
-    (p) =>
-      mot === p ||
-      mot.startsWith(p) ||
-      (p.length >= 5 && mot.startsWith(p.slice(0, -1)))
+    (p) => mot === p || variantsDe(p).has(mot) || (p.length >= 5 && mot.startsWith(p))
   )
 }
 
@@ -479,6 +618,13 @@ export function carregaIndexGlobal() {
       .then((r) => (r.ok ? r.json() : null))
       .then((dades) => (dades ? { ...dades, docs: dades.docs ?? [] } : null))
       .catch(() => null)
+      .then((dades) => {
+        // Si la baixada ha fallat, no es desa el fracàs: la propera cerca ho
+        // torna a provar. Abans quedava un `null` enganxat i la pàgina deia
+        // «cap resultat» per sempre.
+        if (!dades) promesaGlobal = null
+        return dades
+      })
   }
   return promesaGlobal
 }
@@ -491,9 +637,14 @@ function carregaPorcio(prefix) {
       if (!dades) return null
       const termes = dades.termes ?? {}
       const llista = Object.keys(termes)
-      return { termes, llista, conjunt: new Set(llista) }
+      const simples = llista.filter((terme) => !terme.includes(PARELLA))
+      return { termes, llista, simples, conjunt: new Set(llista) }
     })
     .catch(() => null)
+    .then((dades) => {
+      if (!dades) cachePorcions.delete(prefix)
+      return dades
+    })
   cachePorcions.set(prefix, promesa)
   return promesa
 }
@@ -507,10 +658,140 @@ async function documentsDeParaulaGlobal(paraula) {
   return documentsDeParaula({ termes: porcio.termes }, paraula, porcio)
 }
 
+// Totes les claus de parella que es podrien provar per a una consulta, sense
+// mirar si existeixen: aquí les porcions encara no s'han baixat.
+function parellesDeConsultaGlobal(paraules) {
+  const perParella = []
+  for (let i = 0; i + 1 < paraules.length; i += 1) {
+    const claus = []
+    for (const primera of variantsDe(paraules[i])) {
+      for (const segona of variantsDe(paraules[i + 1])) claus.push(`${primera}${PARELLA}${segona}`)
+    }
+    perParella.push(claus)
+  }
+  return perParella
+}
+
+// Els documents on surten totes les parelles, baixant només les porcions de la
+// primera paraula de cada parella.
+async function docsDeParellesGlobal(perParella) {
+  let interseccio = null
+  for (const claus of perParella) {
+    const perPrefix = new Map()
+    for (const clau of claus) {
+      const primera = clau.slice(0, clau.indexOf(PARELLA))
+      const prefix = porcioDe(primera)
+      const llista = perPrefix.get(prefix)
+      if (llista) llista.push(clau)
+      else perPrefix.set(prefix, [clau])
+    }
+    const unio = new Set()
+    for (const [prefix, clausPorcio] of perPrefix) {
+      const porcio = await carregaPorcio(prefix)
+      if (!porcio) continue
+      for (const clau of clausPorcio) {
+        if (!porcio.conjunt.has(clau)) continue
+        for (const doc of descodifica(porcio.termes[clau])) unio.add(doc)
+      }
+    }
+    if (unio.size === 0) return null
+    if (interseccio === null) {
+      interseccio = unio
+    } else {
+      const seguent = new Set()
+      for (const doc of interseccio) if (unio.has(doc)) seguent.add(doc)
+      interseccio = seguent
+    }
+    if (interseccio.size === 0) return null
+  }
+  return interseccio
+}
+
+// Els índexs del manifest global són números: es converteixen en documents, es
+// deduplica el mateix document penjat a diversos portals i s'ordena.
+function preparaGlobal(index, indexos, paraules, consulta) {
+  const frase = normalitza(consulta)
+  const docs = [...indexos]
+    .map((i) => index.docs[i])
+    .filter(Boolean)
+    .map((doc) => ({
+      ine: doc.m,
+      municipi: doc.n,
+      id: doc.i,
+      titol: doc.t,
+      data: doc.d,
+      classe: doc.k,
+    }))
+
+  // El mateix document (un conveni, una ordenança supramunicipal) penja del
+  // portal de diversos ajuntaments amb el mateix títol i la mateixa data. Es
+  // mostra una vegada i s'anoten els altres municipis: si no, la primera
+  // pàgina de resultats és el mateix document vuit vegades.
+  //
+  // I dins d'un mateix portal, el mateix PDF apareix en més d'una secció. Es
+  // veu de seguida perquè el títol i la data són els mateixos: es queda una
+  // entrada, sense «també a», perquè no és un altre municipi.
+  const perId = new Map()
+  const perTitol = new Set()
+  const unics = []
+  for (const doc of docs) {
+    const perTitolClau = `${doc.ine}|${normalitza(doc.titol ?? '')}|${doc.data ?? ''}`
+    const perIdClau = `${doc.id}|${normalitza(doc.titol ?? '')}|${doc.data ?? ''}`
+    const vist = perId.get(perIdClau)
+    if (vist) {
+      vist.tambeA = vist.tambeA ?? []
+      if (doc.municipi) vist.tambeA.push(doc.municipi)
+      continue
+    }
+    perId.set(perIdClau, doc)
+    if (perTitol.has(perTitolClau)) continue
+    perTitol.add(perTitolClau)
+    unics.push(doc)
+  }
+
+  // Mateixa puntuació que dins d'un municipi (títol i data), però en global el
+  // volum és molt més gran i el títol encara ajuda més a encertar.
+  for (const doc of unics) {
+    const titol = normalitza(doc.titol ?? '')
+    let total = 0
+    for (const paraula of paraules) {
+      if (titol.split(' ').includes(paraula)) total += 12
+      else if (titol.includes(paraula)) total += 8
+    }
+    if (titol.includes(frase)) total += 20
+    doc.punts = total
+  }
+
+  unics.sort(
+    (a, b) =>
+      b.punts - a.punts ||
+      comparaData(a, b) ||
+      String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca')
+  )
+  return unics
+}
+
 export async function cercaGlobal(index, consulta) {
   const paraules = paraulesDe(consulta)
   if (!index || paraules.length === 0) {
-    return { resultats: [], paraules, absents: [] }
+    return { resultats: [], paraules, absents: [], mode: 'cap' }
+  }
+
+  // L'expressió sencera primer: és el que fa que «josep maria» trobi el nom i
+  // no els 13.000 documents amb les dues paraules per separat.
+  if (paraules.length > 1) {
+    const deFrase = await docsDeParellesGlobal(parellesDeConsultaGlobal(paraules))
+    if (deFrase) {
+      return {
+        resultats: preparaGlobal(index, deFrase, paraules, consulta),
+        paraules,
+        absents: [],
+        mode: 'frase',
+      }
+    }
+  }
+  if (paraules.length > 1 && obligatoria(consulta)) {
+    return { resultats: [], paraules, absents: [], mode: 'frase' }
   }
 
   const absents = []
@@ -536,60 +817,15 @@ export async function cercaGlobal(index, consulta) {
   }
 
   if (absents.length > 0 || !interseccio) {
-    return { resultats: [], paraules, absents }
+    return { resultats: [], paraules, absents, mode: 'paraules' }
   }
 
-  const frase = normalitza(consulta)
-  const docs = [...interseccio]
-    .map((i) => index.docs[i])
-    .filter(Boolean)
-    .map((doc) => ({
-      ine: doc.m,
-      municipi: doc.n,
-      id: doc.i,
-      titol: doc.t,
-      data: doc.d,
-      classe: doc.k,
-    }))
-
-  // El mateix document (un conveni, una ordenança supramunicipal) penja del
-  // portal de diversos ajuntaments amb el mateix títol i la mateixa data. Es
-  // mostra una vegada i s'anoten els altres municipis: si no, la primera
-  // pàgina de resultats és el mateix document vuit vegades.
-  const perClau = new Map()
-  for (const doc of docs) {
-    const clau = `${doc.id}|${normalitza(doc.titol ?? '')}|${doc.data ?? ''}`
-    const vist = perClau.get(clau)
-    if (vist) {
-      vist.tambeA = vist.tambeA ?? []
-      if (doc.municipi) vist.tambeA.push(doc.municipi)
-      continue
-    }
-    perClau.set(clau, doc)
+  return {
+    resultats: preparaGlobal(index, interseccio, paraules, consulta),
+    paraules,
+    absents,
+    mode: 'paraules',
   }
-  const unics = [...perClau.values()]
-
-  // Mateixa puntuació que dins d'un municipi (títol i data), però en global el
-  // volum és molt més gran i el títol encara ajuda més a encertar.
-  for (const doc of unics) {
-    const titol = normalitza(doc.titol ?? '')
-    let total = 0
-    for (const paraula of paraules) {
-      if (titol.split(' ').includes(paraula)) total += 12
-      else if (titol.includes(paraula)) total += 8
-    }
-    if (titol.includes(frase)) total += 20
-    doc.punts = total
-  }
-
-  unics.sort(
-    (a, b) =>
-      b.punts - a.punts ||
-      comparaData(a, b) ||
-      String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca')
-  )
-
-  return { resultats: unics, paraules, absents }
 }
 
 // Reordena els primers resultats amb el text a la mà: primer els que tenen la

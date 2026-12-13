@@ -29,11 +29,13 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { termesDe, varints } from './lib/termes.mjs'
+import { parellesDe, termesDe, varints } from './lib/termes.mjs'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const TEXT = resolve(ARREL, 'web/public/text')
-const SORTIDA = resolve(TEXT, 'tothom')
+// `TEXT` es pot canviar per provar l'índex sobre una còpia sense tocar el
+// desplegament (els textos es continuen llegint de l'arrel del repositori).
+const TEXT = resolve(process.env.MUNICIPIA_TEXT ?? resolve(ARREL, 'web/public/text'))
+const SORTIDA = resolve(process.env.MUNICIPIA_TOTHOM ?? resolve(TEXT, 'tothom'))
 
 // Una porció per les dues primeres lletres: «jo» per a «josep», «josefina»…
 // Els termes curts (números) van a la porció del seu prefix igualment.
@@ -51,11 +53,18 @@ const docs = []
 const postings = new Map() // terme -> number[] (creixent)
 let saltats = 0
 
-function apunta(index, termes) {
+function apunta(index, termes, parelles) {
   for (const terme of termes) {
     const llista = postings.get(terme)
     if (llista) llista.push(index)
     else postings.set(terme, [index])
+  }
+  // Les parelles de noms propis («josep·maria») van al mateix índex: són el
+  // que permet cercar «josep maria» com una expressió.
+  for (const parella of parelles) {
+    const llista = postings.get(parella)
+    if (llista) llista.push(index)
+    else postings.set(parella, [index])
   }
 }
 
@@ -108,7 +117,7 @@ for (const municipi of municipis.municipis) {
     }
     const index = docs.length
     docs.push(entrada(municipi, doc))
-    apunta(index, termesDe(text))
+    apunta(index, termesDe(text), parellesDe(text))
   }
 }
 
@@ -134,8 +143,11 @@ for (const [ruta, ocurrencia] of blocs) {
     continue
   }
   let termes
+  let parelles
   try {
-    termes = termesDe(await readFile(camiText, 'utf8'))
+    const text = await readFile(camiText, 'utf8')
+    termes = termesDe(text)
+    parelles = parellesDe(text)
   } catch {
     saltats += ocurrencia.length
     continue
@@ -145,7 +157,7 @@ for (const [ruta, ocurrencia] of blocs) {
   for (const { municipi, doc } of ocurrencia) {
     const index = docs.length
     docs.push(entrada(municipi, doc))
-    apunta(index, termes)
+    apunta(index, termes, parelles)
   }
 }
 

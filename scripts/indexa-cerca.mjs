@@ -19,7 +19,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { termesDe, varints } from './lib/termes.mjs'
+import { parellesDe, termesDe, varints } from './lib/termes.mjs'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const TEXT = resolve(ARREL, 'web/public/text')
@@ -44,10 +44,18 @@ async function indexaMunicipi(municipi) {
     const cami = doc.ruta ? resolve(ARREL, doc.ruta) : null
     if (!cami || !existsSync(cami)) continue
     const text = await readFile(cami, 'utf8')
+    // Els termes sols i les parelles de noms propis («josep·maria»): amb les
+    // parelles, la cerca pot tractar «josep maria» com una expressió i no com
+    // dues paraules independents.
     for (const terme of termesDe(text)) {
       const llista = postings.get(terme)
       if (llista) llista.push(index)
       else postings.set(terme, [index])
+    }
+    for (const parella of parellesDe(text)) {
+      const llista = postings.get(parella)
+      if (llista) llista.push(index)
+      else postings.set(parella, [index])
     }
   }
 

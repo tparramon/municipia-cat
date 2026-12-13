@@ -25,9 +25,13 @@ const indexLocal = ref(null)
 const indexGlobal = ref(null)
 const carregant = ref(false)
 const refinant = ref(false)
+const errorIndex = ref(false)
 const resultats = ref([])
 const paraules = ref([])
 const absents = ref([])
+// 'frase' quan s'ha trobat l'expressió sencera («josep maria»), 'paraules' quan
+// s'ha hagut de buscar cada paraula per separat, 'cap' sense consulta.
+const mode = ref('')
 const limit = ref(30)
 const llistaResultats = ref(null)
 
@@ -36,6 +40,11 @@ const hiHaConsulta = computed(() => consulta.value.trim().length > 1)
 const aTothom = computed(() => ine.value === '')
 const visibles = computed(() => resultats.value.slice(0, limit.value))
 const ambFrase = computed(() => paraules.value.length > 1)
+const consultaEscrita = computed(() => consulta.value.trim())
+// Amb cometes, la persona demana l'expressió i prou; sense, si no hi és es
+// busquen les paraules.
+const entreCometes = computed(() => /["“”]/.test(consultaEscrita.value))
+const fraseDeLaConsulta = computed(() => paraules.value.join(' '))
 const llistaAbsents = computed(() => absents.value.map((p) => `«${p}»`).join(' ni '))
 
 // Sense consulta, però amb un municipi triat, s'ensenya el seu catàleg: quants
@@ -118,6 +127,7 @@ async function busca() {
     resultats.value = []
     paraules.value = []
     absents.value = []
+    mode.value = ''
     refinant.value = false
     if (aTothom.value) {
       indexGlobal.value = indexGlobal.value ?? (await carregaIndexGlobal())
@@ -131,6 +141,15 @@ async function busca() {
   if (!aTothom.value && !indexLocal.value) await preparaIndex()
   if (meu !== torn) return
 
+  // Si l'índex no s'ha pogut baixar, no es pot dir «cap resultat»: és un error
+  // de càrrega, i s'ha de veure.
+  errorIndex.value = aTothom.value ? !indexGlobal.value : !indexLocal.value
+  if (errorIndex.value) {
+    resultats.value = []
+    refinant.value = false
+    return
+  }
+
   const trobat = aTothom.value
     ? await cercaGlobal(indexGlobal.value, text)
     : cercaDetallada(indexLocal.value, text)
@@ -138,6 +157,7 @@ async function busca() {
 
   paraules.value = trobat.paraules
   absents.value = trobat.absents
+  mode.value = trobat.mode ?? ''
   resultats.value = trobat.resultats
   limit.value = 30
 
@@ -152,6 +172,12 @@ async function busca() {
     resultats.value = refinats
     refinant.value = false
   }
+}
+
+// Passa la consulta a mode expressió (entre cometes) sense tocar el camp de
+// text: així el watcher de la consulta ja torna a buscar.
+function buscaSolsFrase() {
+  consulta.value = `"${consultaEscrita.value}"`
 }
 
 function teclesCamp(event) {
@@ -194,12 +220,13 @@ function enllacPagina(doc, fragment) {
   <div class="marc">
     <header class="cap">
       <p class="eyebrow">Cerca</p>
-      <h1 class="titular">Cerca dins del text transcrit</h1>
+      <h1 class="titular">Cerca dins del text dels portals</h1>
       <p class="entrada">
-        Busca una paraula o una expressió dins dels documents transcrits dels
-        portals de transparència. Quan hi ha diverses paraules, els documents han
-        de contenir-les totes. Cada resultat et mostra on surt, amb la pàgina, i
-        enllaça el text i el document oficial.
+        Busca dins del text transcrit dels portals de transparència. Si escrius
+        més d'una paraula, primer es busca l'expressió sencera —«josep maria»
+        troba el nom, no dos papers on surten per separat— i, si no consta, els
+        documents que les contenen totes. Cada resultat diu en quina pàgina surt
+        i enllaça el text i el document oficial.
       </p>
     </header>
 
@@ -210,7 +237,7 @@ function enllacPagina(doc, fragment) {
           v-model="consulta"
           type="search"
           name="q"
-          placeholder="per exemple, bonificació fotovoltaica"
+          placeholder="per exemple, «josep maria» o bonificació fotovoltaica"
           autocomplete="off"
           autofocus
           aria-describedby="ajuda-cerca"
@@ -227,16 +254,24 @@ function enllacPagina(doc, fragment) {
     </div>
 
     <p id="ajuda-cerca" class="ajuda mono">
-      No distingeix accents ni majúscules · accepta arrels («bonific» troba
-      «bonificació») · Enter obre el primer resultat
+      Sense accents ni majúscules · el plural i el singular es troben · les
+      cometes («josep maria») obliguen l'expressió exacta · Enter obre el primer
+      resultat
     </p>
 
     <p v-if="carregant" class="carregant">Carregant l'índex…</p>
 
     <template v-else-if="hiHaConsulta">
-      <p class="recompte mono" aria-live="polite">
+      <p v-if="errorIndex" class="buit">
+        No s'ha pogut carregar l'índex de cerca. Torna-ho a provar d'aquí a un
+        moment o cerca dins d'un municipi concret.
+      </p>
+
+      <p v-if="!errorIndex" class="recompte mono" aria-live="polite">
         {{ formataNombre(resultats.length) }}
         {{ resultats.length === 1 ? 'document' : 'documents' }}
+        <template v-if="mode === 'frase'"> amb l'expressió «{{ fraseDeLaConsulta }}» </template>
+        <template v-else> amb totes les paraules </template>
         <template v-if="aTothom"> a tot el corpus </template>
         <template v-else-if="municipi"> a {{ municipi.nom }} </template>
         <template v-if="resultats.length > visibles.length">
@@ -245,9 +280,12 @@ function enllacPagina(doc, fragment) {
         <template v-if="refinant"> · mirant el text dels primers…</template>
       </p>
 
-      <p v-if="ambFrase && resultats.length > 24" class="ajuda mono">
-        Amb més paraules s'afina molt: «{{ paraules.join(' ') }}» surt en molts
-        documents, sovint en signatures o llistes.
+      <p v-if="mode === 'paraules' && ambFrase" class="ajuda mono">
+        No s'ha trobat «{{ fraseDeLaConsulta }}» com a expressió a l'índex: es
+        mostren els documents que contenen les paraules per separat.
+        <button type="button" class="enllac-boto" @click="buscaSolsFrase">
+          Busca només l'expressió
+        </button>
       </p>
 
       <ul v-if="visibles.length" ref="llistaResultats" class="resultats">
@@ -295,8 +333,13 @@ function enllacPagina(doc, fragment) {
         Mostra'n {{ Math.min(60, resultats.length - visibles.length) }} més
       </button>
 
-      <p v-if="resultats.length === 0" class="buit">
-        <template v-if="absents.length">
+      <p v-if="resultats.length === 0 && !errorIndex" class="buit">
+        <template v-if="mode === 'frase'">
+          Cap document no conté l'expressió «{{ fraseDeLaConsulta }}»<template v-if="aTothom">
+            a tot el corpus</template><template v-else-if="municipi"> a {{ municipi.nom }}</template>.
+          Prova les paraules per separat, sense cometes.
+        </template>
+        <template v-else-if="absents.length">
           Cap document no conté
           <strong>{{ llistaAbsents }}</strong>
           <template v-if="aTothom"> a tot el corpus</template>
@@ -321,7 +364,7 @@ function enllacPagina(doc, fragment) {
     <template v-else-if="!aTothom && municipi">
       <p class="recompte mono">
         {{ formataNombre(cataleg.length) }}
-        {{ cataleg.length === 1 ? 'document transcrit' : 'documents transcrits' }}
+        {{ cataleg.length === 1 ? 'document amb text' : 'documents amb text' }}
         de {{ municipi.nom }}
       </p>
       <ul v-if="catalegVisible.length" class="cataleg">
@@ -341,7 +384,7 @@ function enllacPagina(doc, fragment) {
         Mostra'n {{ Math.min(60, cataleg.length - catalegVisible.length) }} més
       </button>
       <p v-if="!cataleg.length" class="buit">
-        Aquest municipi encara no té cap document amb text transcrit. Consulta el
+        Aquest municipi encara no té cap document amb text. Consulta el
         portal oficial des de la seva fitxa.
       </p>
     </template>
