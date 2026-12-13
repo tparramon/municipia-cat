@@ -493,6 +493,7 @@ interfície. Vegeu `docs/arquitectura.md`.
 - **Què s'ha fet** → `git log`.
 - **Per què es va decidir** → `docs/decisions.md`, una entrada per decisió.
 - **Com funciona** → aquest fitxer i `docs/arquitectura.md`.
+- **Dates i activitat dels ajuntaments** → `docs/activitat.md`.
 
 ## Adquisició i operació
 
