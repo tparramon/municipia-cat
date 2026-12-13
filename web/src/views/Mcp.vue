@@ -1,11 +1,13 @@
 <script setup>
 import directori from '@dades/municipis.json'
-import resums from '@/dades/resum.json'
 import estadistiques from '@/dades/estadistiques.json'
 
-const ingressats = Object.values(resums)
-const documents = ingressats.reduce((n, r) => n + (r.documents ?? 0), 0)
-const pagines = ingressats.reduce((n, r) => n + (r.pagines ?? 0), 0)
+// Les xifres surten de les estadístiques, no de sumar els municipis u a u:
+// `resum.json` té una entrada per a tots els 947 (els que no tenen portal hi
+// són amb zero) i comptar-ne les claus deia que els 947 estaven ingerits.
+const documents = estadistiques.totals?.documents ?? 0
+const pagines = estadistiques.totals?.pagines ?? 0
+const ingressats = estadistiques.ingerits ?? 0
 const rpuc = estadistiques.rpuc ?? null
 
 const configuracio = JSON.stringify(
@@ -141,8 +143,8 @@ const eines = [
         <p class="mono estat">
           {{ documents.toLocaleString('ca') }} documents del portal ·
           {{ pagines.toLocaleString('ca') }} pàgines ·
-          {{ ingressats.length }} municipi{{ ingressats.length === 1 ? '' : 's' }}
-          ingerit{{ ingressats.length === 1 ? '' : 's' }}
+          {{ ingressats.toLocaleString('ca') }} municipi{{ ingressats === 1 ? '' : 's' }}
+          ingerit{{ ingressats === 1 ? '' : 's' }}
         </p>
         <p v-if="rpuc" class="mono estat">
           Planejament del RPUC: {{ rpuc.expedients.toLocaleString('ca') }} expedients ·
