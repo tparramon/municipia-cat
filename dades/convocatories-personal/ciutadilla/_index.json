@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25074",
+  "nom": "Ciutadilla",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://ciutadilla.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 1,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-62e411",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-06-09",
+   "url": "https://cido.diba.cat/oposicions/13575063",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/29/pdfs/BOE-A-2022-23682.pdf",
+   "fitxer": "documents/CP-2023-62e411.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "d8ed80bbd275a15a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2020-be9f18",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2020-10-26",
+   "url": "https://cido.diba.cat/oposicions/10336930",
+   "pdf": "https://www.boe.es/boe/dias/2020/07/20/pdfs/BOE-A-2020-8181.pdf",
+   "fitxer": "documents/CP-2020-be9f18.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "cba48c8436cf26e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2016-b22d86",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2016-04-04",
+   "url": "https://cido.diba.cat/oposicions/6345745",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/6345745 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=721869&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

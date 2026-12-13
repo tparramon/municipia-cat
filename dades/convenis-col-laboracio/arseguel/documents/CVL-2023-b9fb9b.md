@@ -12,9 +12,8 @@ font:
   pagines_text: 5
   pagines: 5
   sha256: "afc54cad844429a9"
-  extraccio: "mixt"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
 CONVENI PER IMPLEMENTAR LA COL-LABORACIÓ DIRECTA DEL CONSELL
@@ -85,116 +84,219 @@ Antoni Casanovas Alís (31/03/2023 12:30)
 
 <!-- pàgina 2 -->
 
-<mark>������������������������������������������������������������������������� ��������������������������������������������������������������������� ������������������������������������������������������������������������ ���������������������������������������������������������������������� ������������������������������������������������������������������������������� ����������������������������������������</mark> 
+serveis públics municipals entre els que s'inclouen els serveis per a la promoció de la
+erradicació de la violència de gènere, o bé que s'han creat específicament per a la
+realització de programes o projectes amb càrrec als fons rebuts per al compliment del
+Pacte d'Estat en matèria de violència de gènere. A aquest efectes, els ajuntaments
+aportaran, amb la justificació dels fons el conveni, l'acord o l'instrument jurídic pel qual
+s'hagin constituit aquestes entitats locals.
 
-������������������������������������������������������������������������ ������������������������������������������������������������������� 
+Per a l'exercici de 2022, que comprèn entre l'1 de juliol del 2022 fins al 31 de juliol de
+2023, es presenta al Ple una nova proposta, que contempla les seguents accions:
 
-����������������������������������������������������������������������� ����������������������������������������������������������������������� 
+- Materials i dinamització de la campanya comarcal sobre la prevenció de violències
+masclistes "També és cosa meva. Per un Alt Urgell lliure de violències masclistes".
 
-���������������������������������������������������������������������� ��������������������������������������������������������������������� 
+- Disseny i implementació d'una estratègia de comunicació i de gestió de les xarxes
+socials de l'Àrea de Polítiques d'Igualtat del Consell Comarcal de l'Alt Urgell.
 
-�������������������������������������������������������������������� ���������������������������������������������� 
+-Formació en coeducació a primària i secundària: Diagnosi de centre, formació i
+acompanyament del professorat i tallers a l'alumnat.
 
-��������������������������������������������������������������������� ������������������������������������������������������������������������� ��������������������� 
+- Bossa de tallers a escoles de Primària de la comarca en matèria de prevenció de les
+violències masclistes (cicle mitjà o cicle superior, a demanda per tots els centres de
+primària de la comarca).
 
-��������������������������������������������������������������������� ������������������������������������������������������������������� ��������� 
+-Bossa de tallers a centres educatius de secundària en matèria de prevenció de les
+violències masclistes (a ESO, a demanda per tots els centres de secundària de la
+comarca).
 
-������������������������������������������������������������������������ 
+-Bossa de contes coeducatius a escoles de primària", a demanda per part dels centres.
 
-������������������������������������������������������������������������������������������� ��������������������������������������������������������������������������������������� �������������������������������������������������������������������������������������������� ���������������������� 
+"només s'oferirà als centres de primària de la Seu d'Urgell i de Montferrer i Castellbò, en tant que a la resta
+de centres educatius de primària de la comarca — ZER Narieda i ZER Urgellet- ja es van treballar en el marc
+dels actes del 25N. Des de l'Àrea de Polítiques d'Igualtat es va decidir dividir aquesta acció en dos períodes
+durant el curs 2022-2023.
 
-������������������������������������������������������������������� ���������������������������������������� 
+Per tal de dur a terme els projectes previstos de forma coordinada amb el Consell
+Comarcal, els ajuntaments que així ho disposin
 
-# **���������** 
+CONVENEN:
+Primer. Objecte.
 
-# **���������������** 
+1.1 Cooperació amb el municipi per tal de dur a terme l'execució de programes o
+projectes amb càrrec als fons rebuts per al compliment del Pacte d'Estat en
+matèria de violència de gènere, d'acord amb el disposat per l'article 28 d) de la Llei
+de l'Organització Comarcal de Catalunya.
 
-**����������������������������������������������������������������� ��������������������������������������������������������������� ����������������������������������������������������������������������� ������������������������������������** 
+Els ajuntaments que vulguin que els fons s'executin a través de la comarca, accepten
+que la signatura d'aquest conveni comporti la cooperació, mitjançant l'assoliment de la
+col-laboració directa del Consell Comarcal, amb la seva pròpia organització i personal,
+en la gestió de competències municipals, per tal de dur a terme l'execució de mesures
+del Pacte d'Estat contra la Violència de gènere i d'adhesió al projecte d'actuacions de la
+comarca, en relació a les transferències rebudes pels ajuntaments per aquest concepte.
 
-����������������������������������������������������������������������� ���������������������������������������������������������������������������� ���������������������������������������������������������������������������� ����������������������������������������������������������������������� ���������������������������������������������������������������������������� ��������������������������������������������������������������������������� 
-
-**��������������������������������������������������������������� ���������������������������������������������������**
+1.2. Adhesió dels ajuntaments al projecte d'actuacions de la comarca per a
+l'execució del Pacte d'Estat contra la violència de gènere.
 
 <!-- pàgina 3 -->
 
-������������������������������������������������������� ���������������������� ������������������������������������������������������������������������� ����� 
+El període per a la realització d'actuacions de l'exercici 2022, amb càrrec als fons rebuts
+pels ajuntaments, comprèn les accions fetes entre l'1 de juliol de 2022 i el 30 de juny de
+2023.
 
-������������������������������� 
+Es contemplen les accions seguents:
 
-����������������������������������������������������������������������� ����������������������������������������������������������������������� 
+- Materials i dinamització de la campanya comarcal sobre la prevenció de violències
+masclistes "També és cosa meva. Per un Alt Urgell lliure de violències masclistes".
 
-���������������������������������������������������������������������� ��������������������������������������������������������������������� 
+- Disseny i implementació d'una estratègia de comunicació i de gestió de les xarxes
+socials de l'Area de Polítiques d'Igualtat del Consell Comarcal de l'Alt Urgell.
 
-�������������������������������������������������������������������� ���������������������������������������������� 
+-Formació en coeducació a primària i secundària: Diagnosi de centre, formació i
+acompanyament del professorat i tallers a l'alumnat.
 
-��������������������������������������������������������������������� ������������������������������������������������������������������������� ��������������������� 
+- Bossa de tallers a escoles de Primària de la comarca en matèria de prevenció de les
+violències masclistes (cicle mitjà o cicle superior, a demanda per tots els centres de
+primària de la comarca).
 
-��������������������������������������������������������������������� ������������������������������������������������������������������� ��������� 
+-Bossa de tallers a centres educatius de secundària en matèria de prevenció de les
+violències masclistes (a ESO, a demanda per tots els centres de secundària de la
+comarca).
 
-������������������������������������������������������������������������ 
+-Bossa de contes coeducatius a escoles de primària", a demanda per part dels centres.
 
-������������������������������������������������������������������������������������������� ��������������������������������������������������������������������������������������� �������������������������������������������������������������������������������������������� ���������������������� 
+"només s'oferirà als centres de primària de la Seu d'Urgell i de Montferrer i Castellbò, en tant que a la resta
+de centres educatius de primària de la comarca — ZER Narieda i ZER Urgellet- ja es van treballar en el marc
+dels actes del 25N. Des de l'Àrea de Polítiques d'Igualtat es va decidir dividir aquesta acció en dos períodes
+durant el curs 2022-2023.
 
-# **���������������������������������** 
+Segon. Cost i finançament del programa
 
-������������������������������������������������������������������������������� ��������������������������������������������������������������������������� ����������������������������������������������������������������������������� �������������������������������������������������������������������������� ����������������� 
+Els fons destinats al compliment del Pacte d'Estat, assignats via transferència finalista i
+directa, o a través d'altres entitats locals, als ajuntaments per a programes dirigits a
+l'erradicació de la violència de gènere, previstos en la disposició final sisena de la Llei
+6/2018, de 3 de juliol, de Pressupostos Generals de l'Estat, es distribuiran segons els
+seguents criteris:
 
-- ���������������������������������������������������������������������� ������������������������������������������������������������������������ ��������������������������������������������������������������������� �������������������������������������������������� _SecretarÍa de Estado de Igualdad y contra la Violencia de Género_ ������������������������� 
+a) El 3090 de la quantitat total dels fons es repartirà, a parts iguals, entre tots els
+municipis constituits segons les dades del Registre d'Entitats Locals fins a la data
+de la darrera declaració de xifres oficials de població dels municipis espanyols
+publicada pel Govern abans d'adoptar-se la resolució de la Secretaría de Estado
+de Igualdad y contra la Violencia de Género a què es refereix l'article 3.
 
-- ��������������������������������������������������������������������� ����������������������������������������������������������������������� ������������������������������������������������������������������������ ���������������������������������������������������������������������� ������������������������������������������������������������������ �������������������������������� _SecretarÍa de Estado de Igualdad y contra la Violencia de Género_ ������������������������� 
+b) El 209o de la quantitat total dels fons es repartirà entre els municipis de manera
+proporcional al número d'habitants de dret del municipi. La quantitat per habitant
+s'obtindrà com a resultat de repartir aquest 2090 entre el total d'habitants a l'Estat
+espanyol. La xifra d'habitants de dret serà la que resulti de la darrera declaració
+de xifres oficials de població dels municipis espanyols publicada pel Govern
+abans d'adoptar-se la resolució de la Secretaría de Estado de Igualdad y contra
+la Violencia de Género a què es refereix l'article 3.
 
-- �� ������������������������������������������
+c) El 5090 restant es distribuirà de la seguent forma:
 
 <!-- pàgina 4 -->
 
-��������������������������������������������������������������� ����������������������������������������������������������������� ���������������������������������������������������������������� 
+1r: El 3090 (que suposa un 1590 del total dels fons) es repartirà a parts iguals
+entre tots els municipis incorporats al Sistema de Seguiment Integral en els
+casos de Violència de Gènere (Sistema VioGén) del Ministeri de l'Interior.
 
-���������������������������������������������������������������� �������������������������������������������������������������� ������������������������������������������������������������� ������������������������������������������������������������������� ��������������������������������� 
+2n: El 7/0970 (que suposa un 3590 del total dels fons) es distribuirà en funció del
+número de dones usuàries del Servei Telefònic d'Atenció i Protecció per a
+víctimes de violència de gènere (ATENPRO) empadronades a cada municipi
+abans de que s'adopti la resolució de transferències per a l'assignació de fons
+anual, d'acord amb els seguents trams:
 
-- ��������������������������������������������������������������� ������������������������������������� 
+- ee Un 2590 a repartir entre tots aquells municipis en els que hi hagi d'1 a 5 dones
+empadronades usuàries del servei ATENPRO.
 
-- ����������������������������������������������������������� ������������������������������������������ 
+- Un 2590 a repartir entre tots aquells municipis en els que hi hagi de 6 a 25
+dones empadronades usuàries del servei ATENPRO.
 
-- ������������������������������������������������������������ ������������������������������������������ 
+- Un 2590 a repartir entre tots aquells municipis en els que hi hagi de 26 a 50
+dones empadronades usuàries del servei ATENPRO.
 
-- ������������������������������������������������������������ ������������������������������������������ 
+- Un 2590 a repartir entre tots aquells municipis en els que hi hagi més de 50
+dones empadronades usuàries del servei ATENPRO.
 
-���������������������������������������������������������������� ���������������������������������������������������������������� ���������������������������������������������������������������������� ���������������������������������������������������������������� 
+En cas que hi hagi algun tram buit per no haver-hi municipis amb aquest número
+d'usuàries del servei ATENPRO empadronades en aquests, el percentatge que
+correspondria a aquells municipis es distribuiria a parts iguals entre el total de
+municipis que tinguessin dones empadronades usuàries del servei ATENPRO.
 
-���������������������������������������������������������������������� ���������������������������������������� 
+L'import total dels fons a transferir a cada municipi estarà determinat per la suma
+de les quantitats anteriorment assenyalades.
 
-������������������������������������������������������������������������� ������������������������������������������������������������������������ ������������������������������������������������������������������������� ��������������������������������������������������������������������������� ������������������������������������������������������������������������� ���������������������������������������������������������������������������������� ����������������������������������������������������������������������� �������������������������������������������������������������� 
+Aquests fons s'han de destinar a programes dirigits a l'erradicació de la violència de
+gènere, com la realització de campanyes de sensibilització i prevenció de qualsevol
+forma de violència contra les dones i elaboració de materials per oferir informació en
+matèria de violència contra les dones, creació i millora de les Unitats de recolzament en
+l'àmbit local o Taules de coordinació local o instruments de cooperació i coordinació
+similars, consells locals d'igualtat, reforç de serveis d'atenció a les víctimes de violència,
+formació de professionals de l'àmbit local, i altres accions sempre i quan no siguin
+incloses al capítol 6, i que també podrien incloure despeses de personal.
 
-������������������������������������������������������������������������� 
+L'import total atorgat per aquest fons als ajuntaments de la comarca és de 35.377,14€.
 
-# **���������������������������** 
+Tercer. Adhesió i justificació
 
-**�������������������** ������������������������������������������������������� ������������������������������������������������������������������������� �������������������������������������������������������������������������� ����������������������������������������������������������������������� ��������� 
+3.1. Forma d'adhesió. Els ajuntaments que desitgin adherir-se al projecte d'actuació
+conjunta a la comarca per a l'execució del Pacte d'Estat contra la Violència de gènere,
+implementat des del Consell Comarcal de l'Alt Urgell, hauran d'aprovar-ho mitjançant
+acord de l'òrgan competent, a través de la signatura d'aquest conveni amb el Consell
+Comarcal.
 
-**�����������������** ���������������������������������������������������� ���������������������������������� _Secretaría de Estado de Igualdad_ �� ��������������������������������� _Secretaria de Estado de Igualdad_ �������������� ��������������������������������������������������������������������������������� ����������������� 
-
-������������������������������������������������������������������
+3.2. Justificació. Una cop finalitzat el període d'execució i no més tard del 30 de
+setembre de 2023, s'haurà de remetre a la Secretaria de Estado de Igualdad la
+justificació a través dels models de la Secretaria de Estado de Igualdad. La presentació
+de la justificació es realitzarà preferentment a través del procediment electrònic habilitat
+a la seu electrònica
+(httos://igualdad.sede.gob.es/procedimientos/index/categoria/1374)
 
 <!-- pàgina 5 -->
 
-����������������������������������������������������������������������� ������������������������������������������������������������������������� ������������������������������������������������������������������� �������������������������������������������������������������������� ������������������������������������� 
+En referència a la documentació a presentar, d'acord amb el Real Decreto 1023/2020,
+de 17 de novembre, pel que s'actualitzen les quanties, els criteris i el procediment de
+distribució de les transferències per al desenvolupament de noves o ampliades
+competències reservades a les entitats locals en el Pacto de Estado en matèria de
+violència de gènere s'expressa el seguent:
 
-����������������������������������������������������������������������� ��������������������������������������������������������������������������� ���������������������������������������������������������������������������� ��������������������������������������������������������������������� ���������������������������������������������������������������������� ���������� 
+L'experiència acumulada fins a la data pel Ministerio de Igualdad en la gestió de les
+transferències del Pacto de Estado per a las entitats locals corresponents als anys 2018
+i 2019 i en la recepció, revisió i explotació de la justificació presentada pels municipis
+per a les transferències corresponents a 2018 i a 2019, fa aconsellable habilitar
+l'execució dels fons bé pels propis municipis o bé per mancomunitats de municipis o
+comarques.
 
-��������������������������������������������������������������������������� ������������������������������������������������������������������������� ������������������������������������������������������������������������� ������������������������������������������������������������������������� ����������������������������������� 
+En aquest últim cas, hauran d'acreditar que tenen atribuides, entre les seves funcions,
+les d'executar actuacions destinades a la promoció de la igualtat entre homes i dones o
+contra la violència de gènere. En consequència, quan es produeixi l'execució a través
+d'aquestes entitats supramunicipals, aquestes presentaran una única justificació
+signada per tots els municipis afectats.
 
-# **�������������������������** 
+Quart. Comissió de seguiment
 
-������������������������������������������������������������������������ ������������������������������������������������������������������������� ���������������������������������������������������������� 
+Cada ajuntament, conjuntament amb la tècnica d'igualtat constituirà la Comissió de
+seguiment d'aquest conveni, als efectes de control i proposta de millora, i almenys un
+cop a l'any s'inclourà al seu ordre del dia la valoració del programa.
 
-# **�������������������������** 
+Cinquè. Vigència del conveni
 
-�������������������������������������������������������������������������� ��������������������������������������������������������������������� �������������������� _Secretaria de Estado de Igualdad_ ������������������������ ����������������������������������������������������������������������� �������������������������������������������������������������������� ���������������������������������������������������������������������� ����������� 
+La vigència inicial d'aquest conveni es preveu fins a 30/9/2023, o en qualsevol cas fins
+a la finalització del termini corresponent als fons per al període 2022, en cas que
+s'ajornés per part de la Secretaria de Estado de Igualdad, tot i que es podrà prorrogar
+per anys successius per programes amb les mateixes finalitats, amb la previsió d'un
+annex específic per a les accions previstes en cada anualitat, sempre que tingui
+finançament i els ajuntaments signataris així ho acordin mitjan acord del Ple de la
+Corporació.
 
-# **���������������������** 
+Sisè. Causes d'extinció
 
-�������������������������������������������������������������������������� ������������������������������������������������������������������ 
+Seran causes d'extinció del conveni el transcurs de la seva vigència sense que se n'hagi
+acordat la pròrroga i les prevista la legislació vigent, inclòs el mutu acord.
 
-���������������������������������������������������������������������������� ����������������������� 
+Si l'extinció és anticipada, l'Ajuntament adherit haurà de fer-se càrrec de les despeses
+de les accions executades.
 
-���������������������������������������������������������������������� ����������������������������������������������������
+Il per a què consti i en prova de la seva conformitat se signa aquest document, amb data
+de vigència la de la darrera de les signatures electròniques.

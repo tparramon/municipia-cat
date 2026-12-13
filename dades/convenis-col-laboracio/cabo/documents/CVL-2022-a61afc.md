@@ -12,158 +12,131 @@ font:
   pagines_text: 3
   pagines: 3
   sha256: "fa7b69982a1ba43f"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-# ��� 
-�  ��
- �  �� � 
-�� �  ��� �� � 
+CONVENI PER AL FINANÇAMENT DE L'OBRA "BARRERA DE SEGURETAT AL CAMÍ
+D'ACCES A CABO"
 
-���� !  "#$%� 
+Núm. Exp. CNV 2022/195
+IDENTIFICACIÓ DE LES PARTS
 
-� ���
-� � 
+A. Per l'Ajuntament de Cabó
 
-# �'(�) *+,-.',-�/'��.01� 
+Nom Ajuntament de Cabó
 
-|2�|3456789:67�;:�<8=>�|
-|---|---|
-|�|?@ABCDBBE�<br>|
-|2FGF)F�|HIJKLIM8N�IO6��@ACPQ��<3RS�|
-|'('T',-.,-�|UVI:W�X8YZ5[I�<8I786\N�8K]8K;:�|
-|'/.-^(F.�|�I:]Y:7`YM8�|
-|+-2(F-a.GF1�|b:]Y:7�;c3K]8K;M8�@dO@B@@�;:�d@�;:�98MJ�;:�@B@@�|
+NIF P2507300H
 
+Domicili Església, s/n 25794 CABÓ
 
-# �')��2,T'))��2.(G.)�/'�) )-�(e'))� 
+Representant Josep Marquès Castany, alcalde
 
-|2�|<V6I:KK�<V98Y]8K�;:�Kf<br>3K7�gYJ:KK�|
-|---|---|
-|�|?CABBBBhi��|
-|2FGF)F�|?Jj�UV86�RY5;M:5N�dA��@ACBB�k3�lHg�bcgmiHkk�|
-|'('T',-.,-�|X8Y7n�mM:Y8�mVoMY8N�WY:IM;:67�|
-|'/.-.(F�|:]Y:78YM�|
-|+-2(F-a.GF1�|b:]Y:7�;:�?Y:IM;[6]M8�@B@@O@dB�;:�P�;:�98MJ�;:�@B@@�|
+Fedatària secretària
 
+Autorització Decret d'Alcaldia 21/2022 de 12 de maig de 2022
+B. Pel Consell Comarcal de l'Alt Urgell
 
-3K�KKV]�M�;878�M6;M]87I�8�Kc:6]8Wr8K89:67� 
+Nom Consell Comarcal de l'Alt Urgell
 
-���������s��� 
+NIF P7500006G
 
-K:I�W:YIV6:I�]M78;:I�867:YMVY9:67N�Z5:�:I�Y:]V6:Mt:6�9u7589:67�]8W8]M787�W:Y�8�V=KMJ8Yv I:�:6�8Z5:I7�8]7:�M�� 
+Domicili Pg. Joan Brudieu, 15 25700 LA SEU D'URGELL
+Representant Martí Riera Rovira, president
 
-# � ��������� 
+Fedatari ecretari
 
-39=;5:I�W8Y7IN�:6�K8�Y:WY:I:678]M>�89=�K8�Z58K�8]75:6N� 
+Autorització Decret de Presidència 2022/210 de 9 de maig de 2022
 
-�s������ 
+Al lloc i data indicats a l'encapçalament
+ES REUNEIXEN
 
-dj�kf8Y7M]K:�hC�;:�b:]Y:7�K:JMIK87M5�@O@BBDN�W:K�Z58K�Ic8WYVo8�:K�w:t7�Y:x>I�;:�K8�kK:M�956M]MW8K� M�;:�Y[JM9�KV]8K�;:�<878K56\8N�:6�W:Yx:]78�]V6]VY;86r8�89=�Kf8Y7M]K:�@hvd�8y�;:�K8�kK:M�COdPzA� ;:�@�;f8=YMK�Y:J5K8;VY8�;:�K:I�R8I:I�;:�m[JM9�kV]8KN�Y:J5K8�56�]V64567�;:�I:Yo:MI�Z5:�q86� ;:�WY:I78YN�]V9�8�9n6M9N�7V7I�:KI�956M]MWMIN�;f:67Y:�:KI�Z58KI�]8K�8II:6\8K8YN�8KI�:x:]7:I�;:K� WY:I:67�]V6o:6MN:K�;:KI�8]]:IIVI�8�65]KMI�;:�WV=K8]M>j� 
+les persones citades anteriorment, que es reconeixen mútuament capacitat per a obligar-
+se en aquest acte i
 
-@j�H6�Y:K8]M>�89=�K:I�8]7MoM787I�M�:KI�I:Yo:MI�;:�]V9W:7[6]M8�956M]MW8KN�Kf8Y7M]K:�@Ajdj=y�M�@h� ;:K�b:]Y:7�K:JMIK87M5�QO@BBD�W:K�Z58K�Ic8WYVo8�:K�7:t7�Y:x>I�;:�K8�kK:M�;:�Kc{YJ86M7|8]M>� ]V98Y]8K�;:�<878K56\8N�WY:o:5N�:67Y:�;f8K7Y:I�x>Y95K:I�;fM67:Yo:6]M>N�]VK}K8=VY8]M>�M� ]VVY;M68]M>N�K8�WVIIM=MKM787�Z5:�7:6:6�K:I�]V98YZ5:I�;f:t:Y]MY�K:I�;M7:I�]V9W:7[6]M:I� 9M7486r867�;:K:J8]M>�V�]V6o:6Mj��
+MANIFESTEN
+Ambdues parts, en la representació amb la qual actuen,
+EXPOSEN
+
+1. L'article 67 de Decret legislatiu 2/2003, pel qual s'aprova el Text refós de la Llei municipal
+i de règim local de Catalunya, en perfecta concordança amb l'article 26-1 a) de la Llei 7/1985
+de 2 d'abril reguladora de les Bases de Règim Local, regula un conjunt de serveis que han
+de prestar, com a mínim, tots els municipis, d'entre els quals cal assenyalar, als efectes del
+present conveni,el dels accessos a nuclis de població.
+
+2. En relació amb les activitats i els serveis de competència municipal, l'article 25.1.b) i 26
+del Decret legislatiu 4/2003 pel qual s'aprova el text refós de la Llei de l'Organització
+comarcal de Catalunya, preveu, entre d'altres fórmules d'intervenció, col-laboració i
+coordinació, la possibilitat que tenen les comarques d'exercir les dites competències
+mitjançant delegació o conveni.
+
+Document signat digitalment per:
+Martin Riera Rovira (12/05/2022 14:46)
+(12/05/2022 14:49)
+JOSEP MARQUES CASTANY (12/05/2022 17:01)
+(12/05/2022 17:02)
 
 <!-- pàgina 2 -->
 
-��� �
-� � � �
-� � �
-� �
-��� � � �    �  � � �  �
- �
- !� � � �
- " �   �� ��� �#� 
+3. El Consell Comarcal de l'Alt Urgell, mitjançant el seu Programa d'Actuació Comarcal, i a
+través de les específiques delegacions atorgades per diferents ajuntaments, assumeix en
+l'actualitat les competències relatives a accessos a nuclis de població
 
-$�� �
-�� � �  ��� � �� �
-� #� �% 
- � �& ��' #� �
- � �(#�)*+,,-,+�/-� 0-12,-3+3�+4�5+67�/8+5590�+�:+;<=� ��
- �  � �
- � �� �  > ?� 
+4. El Consell Comarcal té previst incloure aquesta actuació al Conveni del Pla de Camins
+amb el Departament de Territori i Sostenibilitat, pel cofinançament de l'obra "Barrera de
+seguretat al camí d'accés a Cabó", de tal manera que el finançament previst fóra el
+seguent:
 
-@� � �(#�AB�C�DE�F?��������������� @�� �
-�MGJ�FN?��������������� @���
- ��MDJ�FN?� � � 
+- — Pressupost de l'obra IVA inclòs 21 90: 10.085,61 €
+- — Aportació Consell Comarcal (75 90): 52.564,21 €
+- — Aportació Ajuntament (25 90): 17.521,40 €
 
-��GHHIJKE�L� 
+5. Per tal que la delegació d'aquesta competència per part de l'Ajuntament en favor del
+Consell Comarcal de l'Alt Urgell pugui produir efectes legals, s'estableix entre ambdues
+Administracions locals aquest Conveni, Negoci Jurídic de base contractual, de naturalesa de
+Dret Públic i de relació interadministrativa.
 
-��JDJK$DE�L� 
+En la seva virtut,
+CONVENEN
 
-� � � ��EGJDE$H�L� 
+PRIMER. L'Ajuntament, delega les competències a favor del Consell Comarcal de l'Alt Urgell
+per l'exercici de les competències municipals en matèria d'accessos a nuclis de població i
+concreta la delegació per a l'obra del projecte titulat "Barrera de seguretat al camí d'accés
+a Cabó" que li atribueix l'article 67 de Decret legislatiu 2/2003, pel qual s'aprova el Text
+refós de la Llei municipal i de règim local de Catalunya, en relació amb l'article 26-1-a) de la
+Llei 7/1985 de bases de Règim Local, i en fa l'encàrrec de gestió per a la seva execució.
 
-J� ��  ��  �  �
- "� �� �
- � �� � �
-� �� ���   � � # !�  �
-# � ��  � �O �P� �# �� � � � % �Q#�� � � 
- � 
+SEGON. El Consell Comarcal de l'Alt Urgell accepta expressament aquesta delegació en
+virtut de les atribucions que per a exercir competències municipals per delegació o per
+conveni li atribueix l'article 25.1.b) de la Decret legislatiu 4/2003 pel qual s'aprova el text
+refós de la Llei de l'Organització comarcal de Catalunya
 
-�� �� 
+TERCER. El Consell Comarcal de l'Alt Urgell, com a organisme executor de la competència
+que és objecte del present conveni, gaudirà de totes les facultats inherents a la
+programació, coordinació i execució de les actuacions previstes per a cada exercici en la
+xarxa de camins veinals i rurals de la comarca i contribuirà al seu finançament que per
+aquesta obra concreta s'estableix el seguent cofinançament segons percentatge:
 
-# :�R�S�T�U�S�U�S� 
+- — Pressupost de l'obra IVA inclòs 21 90: 10.085,61 €
+- — Aportació Consell Comarcal (75 90): 52.564,21 €
+- — Aportació Ajuntament (25 90): 17.521,40 €
 
-VWXYUWZ�[
- �  � �
- " ��� � �
-� � � � � ! � � �
- " �
-� �
-"� ��� �#��  ��  � ��(#� �  � �)*+,,-,+�/-�0-12,-3+3�+4�5+67�/8+5590� +�:+;<\�  ��# !�  �KG� �%  � �D]DHH�� � �(� �& !� � ��[ �
- �� �"
-�� �^� � �
-#� �DK@E@N� �� [ �G]E_IJ� �# � �`"
-�[�� ��( a � � � ��� � ! � 
+QUART. Als efectes de regularitzar de manera efectiva l'aportació municipal, l'Ajuntament
+es compromet a garantir la seva aportació al finançament d'aquesta obra com pel que
+afecta a la disponibilitat dels terrenys necessaris per a la seva realització.
 
-bUcRSZ�� �
-� �� � � ! 
- �  �  � � � � �#�  � �� ! �
- " �
-� �  �� � ��# !� �DJE#N� ��%  �� �$]DHH�� � �(� � !� � ��[ � �(de�
-� �^� 
-
-fUW:UWZ�� �
-� � � �
-��
- � ! � ��
- "�  ��#  � �  � �a� � � ��g  ��� 
-��� ! � �� ��  � ��� ! � �� !!� �
-� h��� ��
-��#a�� �
- �  � �  �#� �( # !� � > �
- � �   ?�� 
-
-@� � �(#�AB�C�DE�F?��������������� @�� �
-�MGJ�FN?��������������� @���
- ��MDJ�FN?� � � 
-
-��GHHIJKE�L� ��JDJK$DE�L� ��EGJDE$H�L� 
-
-ijkWfZ��   � � e� �
- �  ��
-�
- � �
-
- ���� ���
- �(  �#�
-� �  � ���#� �  ^�  � ��� � e� 
-
- �  �#� � �(
- �a�(� a� ���  �� ��
-�� �
-��� �  �( ! � �(#� �� �  ��(� �
- � ��l  �  � a��  
- �� �
-�
+Per aquesta obra en concret l'Ajuntament farà l'aportació dinerària de la part corresponent a
+fons propis municipals al Consell Comarcal un cop se certifiqui l'execució de l'obra. Per la
+part corresponent a l'aportació del finançament de la Generalitat aquesta serà pagada
+directament al Consell Comarcal.
 
 <!-- pàgina 3 -->
 
-� 
-� 
-�������   ���� ��� �� � ������! 
-����    ��  ��"�# � � � � � $ ��!  � � �%�� ����� $ ��� �%�! �� � ����  ���#�  &� 
+CINQUÈ. Així mateix l'Ajuntament es compromet a posar a disposició del Consell Comarcal
+de l'Alt Urgell, amb una antelació mínima d'un mes de la data fixada per a la iniciació de
+l'obra, els terrenys, servituds, energia, concessions, permisos i autoritzacions tant oficials
+com particulars, que són necessaris per a la normal realització de les obres que afectin al
+municipi i aportar els documents acreditatius de la seva obtenció.
 
-'�%(� 
-� � �� �%��� �) �� � ������� �) %�
+l, perquè així consti, ambdues parts signen aquest document, per mitjans electrònics, al
+lloc i data de la darrera de les signatures electròniques

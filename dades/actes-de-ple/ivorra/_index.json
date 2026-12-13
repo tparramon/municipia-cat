@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 1066,
-  "ocr": 69
+  "ocr": 69,
+  "paraules": 332470
  },
  "documents": [
   {
@@ -194,11 +195,11 @@
    "pdf": "https://media.seu-e.cat/acteca/2511420002/2024/f79976c4-2939-4fa6-8141-fa49f7e0b7af/20241203_Acta_ACTA%20DEL%20PLE%202024-0006%20[Esborrany%20d%27acta]%20(1).pdf",
    "fitxer": "documents/AP-2024-a3bd91.md",
    "pagines": 26,
-   "paraules": 12843,
+   "paraules": 12193,
    "sha256": "9603abf47babbc18",
    "extraccio": "mixt",
    "estat": "extret",
-   "error": "2 de 26 pagines sense capa de text, llegides amb OCR.",
+   "error": "10 de 26 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 26,

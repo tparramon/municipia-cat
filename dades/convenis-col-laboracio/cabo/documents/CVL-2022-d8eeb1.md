@@ -12,266 +12,263 @@ font:
   pagines_text: 5
   pagines: 5
   sha256: "dd1817ecdab6095c"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-��� 
- �
-��
+CONVENI PER IMPLEMENTAR LA COL:LABORACIÓ DIRECTA DEL CONSELL
+COMARCAL DE L'ALT URGELL EN L'EXERCICI DE COMPETÈNCIES PER A
+L'EXECUCIÓ DE MESURES DEL PACTE D'ESTAT EN MATERIA DE VIOLÈNCIA
+DE GÈNERE Il ADHESIÓ AL PROJECTE D'ACTUACIONS DE LA COMARCA EN
+RELACIÓ A LES TRANSFERÈNCIES REBUDES PER L'AJUNTAMENT DES DE
+L'ADMINISTRACIÓ DE L'ESTAT
 
-����
-��
+Núm. exp. 2022/108 (CNV/2)
+IDENTIFICACIÓ DE LES PARTS
 
-� � �
-��
+A. Per l'Ajuntament de Cabó
 
-�
+Nom Ajuntament de Cabó
 
-��
-����� ���� ���� �
-����� ��
-�� ����
-�������
-�� ��� 
-���
-�����
- ���  ���
-� 
+NIF P2507300H
 
-�� !  "#!$�%�" &� 
+Domicili Església, s/n 25794 CABÓ
+Representant Josep Marquès Castany, alcalde
+Fedatari secretària
+Autorització Acord del Ple de 29 de març de 2022
 
-����
-�� 
+B. Pel Consell Comarcal de l'Alt Urgell
 
-�'�()*+,-.,-�/��.01� 
+Nom Consell Comarcal de l'Alt Urgell
 
-|2�|3456789:67�<:�=8>?�|
-|---|---|
-|�|@ABCDECCF�<br>|
-|2GHG(G�|IJKLMJN8O�JP6��ABDQR��=3ST�|
-|'U,-.,-�|VWJ:X�Y8Z[5\J�=8J786]O�8L^8L<:�|
-|/.-.'G�|�J:^Z:7`ZN8�|
-|+-2'G-a.HG1�|3^WZ<�<:L�@L:�<:�AQ�<:�98Zb�<:�ACAA�|
+NIF P7500006G
 
+Domicili Pg. Joan Brudieu, 15 25700 LA SEU D'URGELL
+Representant Martí Riera Rovira, president
 
-# �(��2,U((��2.'H.(�/�()(-�'c((� 
+Fedatari , Secretari
+Autorització Acord del Ple del 13 d'abril del 2022
 
-|2�|=W6J:LL�=W98Z^8L�<:�Ld<br>3L7�eZK:LL�|
-|---|---|
-|�|@DBCCCCfg��|
-|2GHG(G�|@Kh�VW86�SZ5<N:5O�iB��ABDCC�j3�kIe�lmengIjj�|
-|'U,-.,-�|Y8Z7o�nN:Z8�nWpNZ8O�XZ:JN<:67�|
-|/.-.'G�|O�J:^Z:78ZN��|
-|+-2'G-a.HG1�|3^WZ<�<:L�@L:�<:L�iE�<m8>ZNL�<:L�ACAA�|
+Les persones citades anteriorment, que es reconeixen mútuament capacitat per a
+obligar-se en aquest acte i
 
+MANIFESTEN
 
-j:J�X:ZJW6:J�^N78<:J�867:ZNWZ9:67O�[5:�:J�Z:^W6:Ns:6�9t7589:67�^8X8^N787�X:Z�8� W>LNK8ZuJ:�:6�8[5:J7�8^7:�N�� 
+Ambdues parts, en la representació amb la qual actuen,
+EXPOSEN
 
-# ���������� 
+El mes de desembre de 2017, els grups parlamentaris estatals, les comunitats
+autònomes i les entitats locals representades per la FEMP, van ratificar el Pacte
+d'Estat contra la Violència de Gènere. Aquest Pacte s'estructura en 11 eixos de treball,
+i així la Llei 6/2018, de 3 de juliol, de Pressupostos Generals de l'Estat, recull una
+partida per fer front a les mesures establertes.
 
-39><5:J�X8Z7JO�:6�L8�Z:XZ:J:678^N?�89>�L8�[58L�8^75:6O� 
+Aquesta Llei de Pressupostos inclou en l'estat de despeses per al any 2018, prorrogat
+per a 2019, 2020 i 2021, crèdit per a transferències per al desenvolupament de noves
+o ampliades competències reservades a les entitats locals en el Pacte d'Estat contra la
+Violència de Gènere, a través de la Secretaria de Estado de Igualdad y Contra la
+Violencia de Género, adscrita al Ministerio de Igualdad.
 
-# ������� 
+L'apartat setè de la Resolució de transferències de la Secretaria de Estado de
+Iigualdad de data 01/08/2019, disposa que els ajuntaments executaran els fons rebuts
+directament o a través d'altres entitats locals: mancomunitats de municipis o
+comarques.
 
-<mark>IL�9:J�<:�<:J:9>Z:�<:�ACiDO�:LJ�KZ5XJ�X8ZL89:678ZNJ�:J7878LJO�L:J�^W956N787J� 857v6W9:J�N�L:J�:67N787J�LW^8LJ�Z:XZ:J:678<:J�X:Z�L8�qIY@O�p86�Z87NwN^8Z�:L�@8^7:� <mIJ787�^W67Z8�L8�xNWL\6^N8�<:�g\6:Z:h�3[5:J7�@8^7:�Jm:J7Z5^75Z8�:6�ii�:NsWJ�<:�7Z:>8LLO� N�8Nso�L8�jL:N�fPACiyO�<:�E�<:�45LNWLO�<:�@Z:JJ5XWJ7WJ�g:6:Z8LJ�<:�LmIJ787O�Z:^5LL�568� X8Z7N<8�X:Z�w:Z�wZW67�8�L:J�9:J5Z:J�:J78>L:Z7:Jh�</mark> 
-
-<mark>3[5:J78�jL:N�<:�@Z:JJ5XWJ7WJ�N6^LW5�:6�Lm:J787�<:�<:JX:J:J�X:Z�8L�86]�ACiyO�XZWZZWK87� X:Z�8�ACiQO�ACAC�N�ACAiO�^Z\<N7�X:Z�8�7Z86Jw:Z\6^N:J�X:Z�8L�<:J:6pWL5X89:67�<:�6Wp:J� W�89XLN8<:J�^W9X:7\6^N:J�Z:J:Zp8<:J�8�L:J�:67N787J�LW^8LJ�:6�:L�@8^7:�<mIJ787�^W67Z8�L8� xNWL\6^N8�<:�g\6:Z:O�8</mark> �7Z8pMJ�<:�L8�k:^Z:78ZN8�<:�IJ78<W�<:�zK58L<8<�]�=W67Z8�L8� xNWL:6^N8�<:�gM6:ZWO�8<J^ZN78�8L�YN6NJ7:ZNW�<:�zK58L<8<h� 
-
-<mark>jm8X8Z787�J:7\�<:�L8�n:JWL5^N?�<:�7Z86Jw:Z\6^N:J�<:�L8�k:^Z:78ZN8�<:�IJ78<W�<:� zK58L<8<�<:�<878�CiPCyPACiQO�<NJXWJ8�[5:�:LJ�8456789:67J�:s:^578Z86�:LJ�wW6J�Z:>57J� <NZ:^789:67�W�8�7Z8pMJ�<m8L7Z:J�:67N787J�LW^8LJ{�986^W956N787J�<:�956N^NXNJ�W� ^W98Z[5:Jh</mark> �
+Document signat digitalment per:
+JOSEP MARQUES CASTANY (02/05/2022 12:27)
+Martín Riera Rovira (02/05/2022 12:40)
+(02/05/2022 12:42)
+(02/05/2022 13:48)
 
 <!-- pàgina 2 -->
 
-<mark>���� ��
-� ���������  � �� � �� ������ �� ��� � ��������� �������� ���
-����  ������!��
-� ����� "��������#�$� �
-�� � ��� 
-��
-������ � ��  �� � ��#�</mark> 
+En el cas que els fons s'executin a través de les entitats locals esmentades, els
+ajuntaments hauran d'acreditar que aquestes estan constituides per a la prestació de
+serveis públics municipals entre els que s'inclouen els serveis per a la promoció de la
+erradicació de la violència de gènere, o bé que s'han creat específicament per a la
+realització de programes o projectes amb càrrec als fons rebuts per al compliment del
+Pacte d'Estat en matèria de violència de gènere. A aquest efectes, els ajuntaments
+aportaran, amb la justificació dels fons el conveni, el acord o l'instrument jurídic pel
+qual s'hagin constituit aquestes entitats locals.
 
-"����%&%'� �
- ��('�� ��%&%%����"��'(� ��%&%%� ��� ���)�*� 
+Per a l'exercici de 2021, que finalitza el 31 de juliol de 2022, es presenta al Ple de 13
+d'abril de 2022 una nova proposta, que contempla les seguents accions:
 
-+�,�� *����
-���
-�!��  !�� �����*�� 
+- Formació en coeducació: bossa d'hores de formació per a families, primària i
+secundària dels instituts i escoles de la comarca:
 
-- +��,*�- ������.$�/0� +��"!*�1 #�- ���2�.$�/0� 
+- Famílies: Quan la diversitat és la norma (Antisida Lleida)
 
-- +�"
-�� *�,�������� /3456-
-7*�3��.$�/�8��"��9� 0� 
+- Primària: Sexualitats. Què en volem saber72 (Antisida Lleida)
 
-+�8����� ��
-7 ������� ��/3546
-7��$�:#� 
+- Professionals del lleure: Formació en prevenció de violència de gènere i
+LGBTIQfòbia: Generant perspectiva (Antisida Lleida, Colors de Ponent i d'altres
+entitats)
 
-+�$������;������<5�� �#�"� �$�:� ����/3546
-7=� 
+- Creació i posada en escena d'un teatre fòrum sobre la prevenció de les violències
+masclistes i LGTBlfòbia a l'Alt Urgell.
 
-+�$���>�� �$
- ��$�:� 
+- Accions en el marc de la campanya de prevenció de violències masclistes "També és
+cosa meva. Per un Alt Urgell lliure de masclisme i LGTBIfòbia"
 
-+�8 ��
- ��� ������� ������6���;*�<?� �� �=#� 
+- Assessorament a la Xarxa d'Educació Afectivosexual de l'Alt Urgell
 
-+�@;��� ��� ������� ������AB��%CD�������� �������$�:#�� 
+- Comunicació i difusió de protocols municipals per a l'abordatge de les violències
+masclistes en espais públics d'oci i Implementació de la campanya: "Oliana lliure de
+violències masclistes".
 
-+�@;�����;������AB��%CD� ��������������$�:#� 
+- Disseny i implementació d'una estratègia de comunicació i de gestió de les xarxes
+socials per les jornades reivindicatives del 8M i 25N, contra la violència masclista i per
+a la prevenció de violències masclistes a l'Alt Urgell.
 
-"��� �������
-����8� 8�� � ���� 
+- Disseny dels cartells de les campanyes de les jornades reivindicatives del 8M i 25N,
+contra la violència masclista i per a la prevenció de violències masclistes a l'Alt Urgell.
 
-E�G�H�I�J�H�J�HK� 
+Per tal de dur a terme els projectes previstos de forma coordinada amb el Consell
+Comarcal, els ajuntaments que així ho disposin
 
-LMNOPMQ�GRSPTUPQ�� 
+CONVENEN:
+Primer. Objecte.
 
-VQV�EWWXPMYTNZ�YOR�P[�O\]NTNXN�XPM�UY[�^P�^\M�Y�UPMOP�[_P`PT\TNZ�^P�XMWaMYOPb�W� XMWSPTUPb�YOR�TcMMPT�Y[b�dW]b�MPR\Ub�XPM�Y[�TWOX[NOP]U�^P[�LYTUP�^_JbUYU�P]� OYUeMNY�^P�fNW[e]TNY�^P�ae]PMPg�^_YTWM^�YOR�P[�^NbXWbYU�XPM�[_YMUNT[P�hi�^j�^P�[Y� k[PN�^P�[_GMaY]NUlYTNZ�EWOYMTY[�^P�EYUY[\]mYQ��
+1.1 Cooperació amb el municipi per tal de dur a terme l'execució de programes o
+projectes amb càrrec als fons rebuts per al compliment del Pacte d'Estat en
+matèria de violència de gènere, d'acord amb el disposat per l'article 28 d) de la
+Llei de l'Organització Comarcal de Catalunya.
 
 <!-- pàgina 3 -->
 
-� 
- ������ �� ���
-� � �� � ��
- ���
- �
- ��� � ���
-�
-���� ���� �� ��
-  �
-�� ���� 
-���
-� �! �  � ��" �� ��#�� � �� �
-�����  ��� 
- �� �  $�� 
+Els ajuntaments que vulguin que els fons s'executin a través de la comarca, accepten
+que la signatura d'aquest conveni comporti la cooperació, mitjan l'assoliment de la
+col-laboració directa del Consell Comarcal, amb la seva pròpia organització i personal,
+en la gestió de competències municipals, per tal de dur a terme l'execució de mesures
+del Pacte d'Estat contra la Violència de gènere i d'adhesió al projecte d'actuacions de
+la comarca, en relació a les transferències rebudes pels ajuntaments per aquest
+concepte.
 
-%&'&�()*+,-.�)+/,�0123405+34,�0/�6781+94+�):094209-83,�)+�/0�9850790�6+7�0�/0� +;+929-.�)+/�<094+�):=,404�983470�/0�>-8/?39-0�)+�@?3+7+�� 
+1.2. Adhesió dels ajuntaments al projecte d'actuacions de la comarca per a la
+execució del Pacte d'Estat contra la violència de gènere
 
-�A���� � ���BCBD�
-�E���  �� 
- �
- ��� � �D����BCBD���FC�� G��BCBB$�� 
+El període per a la realització d'actuacions de l'exercici 2021, amb càrrec als fons
+rebuts pels ajuntaments, comprèn les accions fetes entre l'1 de juliol de 2021 i el 30 de
+juny de 2022.
 
-� 
-���H I� 
+Es contemplen les accions seguents:
 
-J�K
-��I��#��
-���
-A�
-E�� E��   �����
-I�� 
+- Formació en coeducació: bossa d'hores de formació per a families, primària i
+secundària dels instituts i escoles de la comarca:
 
-J��K
-AI�L��  ���
-�MN �OP� 
+- Famílies: Quan la diversitat és la norma (Antisida Lleida)
 
-- J��!
-EI�Q  $�L ��
-�R�MN �OP� 
+- Primària: Sexualitats. Què en volem saber (Antisida Lleida)
 
-- J�!��I�K
-���� �� �� OSTUVLI�S � �MN �O���! ��W �    P� 
+- Professionals del lleure: Formació en prevenció de violència de gènere i
+LGBTIQfòbia: Generant perspectiva (Antisida Lleida, Colors de Ponent i d'altres
+entitats)
 
-J�������  �
-������ �  ��OSUTV��N �X$� 
+- Creació i posada en escena d'un teatre fòrum sobre la prevenció de les violències
+masclistes i LGTBlfòbia a l'Alt Urgell.
 
-J�N���
-���
-G���� �
- �YU
-�� �
-$�!��N �X���
+- Accions en el marc de la campanya de prevenció de violències masclistes "També és
+cosa meva. Per un Alt Urgell lliure de masclisme i LGTBlfòbia"
 
-��OSUTVZ� 
+- Assessorament a la Xarxa d'Educació Afectivosexual de l'Alt Urgell
 
-J�N
- ���[��N ��N �X� 
+- Comunicació i difusió de protocols municipals per a l'abordatge de les violències
+masclistes en espais públics d'oci i Implementació de la campanya: "Oliana lliure de
+violències masclistes".
 
-J�
-���� �
-��� ��� �  ���\���V
+- Disseny i implementació d'una estratègia de comunicació i de gestió de les xarxes
+socials per les jornades reivindicatives del 8M i 25N, contra la violència masclista i per
+a la prevenció de violències masclistes a l'Alt Urgell.
 
- ���
-GI�Y]���  �
- Z$� 
+- Disseny dels cartells de les campanyes de les jornades reivindicatives del 8M i 25N,
+contra la violència masclista i per a la prevenció de violències masclistes a l'Alt Urgell.
 
-J�^G��
+Segon. Cost i finançament del programa
 
- ��   ��
-��� ���� ���� ��_`��Bab� ��� �
- ��� ���� �
- ��N �X$�� 
-
-J�^G�� ���
-G���� ��_`��Bab�  ��� �
- ������� �
- ��N �X$� 
-
-# c+@83&��d8,4�-�e-303f05+34�)+/�678@7050� 
-
-��  ��
-
- ��! �  � ��  � ��  �� � �   ��� 
- ���
-� �� ��� �� � ����� ���O�
+Els fons destinats al compliment del Pacte d'Estat, assignats via transferència finalista i
+directa, o través d'altres entitats locals, als ajuntaments per a programes dirigits a
+l'erradicació de la violència de gènere, previstos en la disposició final sexta de la Llei
 
 <!-- pàgina 4 -->
 
-�� �
-� �� � �  � �� �� � �   � � 
+6/2018, de 3 de juliol, de Pressupostos Generals de l'Estat, es distribuiran segons els
+seguents criteris:
 
-- � �!�"#� �$%� � & �� �� ���
-� �'� � � (� �%� %� 
+a) Una quantitat fixa per municipi. Pel període 1 de juliol del 2021 a 30 de juny de
+2022, serà de 1.000 euros.
 
-- � �!�"#� �")� �*$ �+� � � �$%�,� #"�+� � � (�� �)� �)�$�- ��� �   � �.��"$ �-� �- %�,�!� ��'��  (� �� � �+�/�! � �%� 
+b) Una quantitat fixa, en funció del número d'habitants de dret del municipi. La
+xifra d'habitants de dret serà la de població del Padró municipal vigent a 1 de
+gener de 2017 i oficialment aprovada pel Govern. La quantia per a l'any 2021
+serà de 0,18 euros per habitant (igual que el 2020).
 
-0! �"�+� � ��$ ��� )� ��-1� � 1  �$�� 2)� �$' � � 2)�� - )� �! -� "$� �-1�� � �� )� �$ � �" �"$)� � $1� �-1�� � � )��$� � � � � 2$ �� �($���3 � �)���$ � � )��)� $� ��� "4� � - � )�� �-&$ � � -1�"$)� �" � �($��� �� $ ��!�� � ��&����! �$5� � �   � � %� 
+Aquests fons s'han de destinar a programes dirigits a l'erradicació de la violència de
+gènere, com la realització de campanyes de sensibilització i prevenció de qualsevol
+forma de violència contra les dones i elaboració de materials per oferir informació en
+matèria de violència contra les dones, creació i millora de les Unitats de recolzament
+en l'àmbit local o Taules de coordinació local o instruments de cooperació i coordinació
+similars, consells locals d'igualtat, reforç de serveis d'atenció a les víctimes de
+violència, formació de professionals de l'àmbit local, i altres accions sempre i quan no
+siguin incloses al capítol 6, i que també podrien incloure despeses de personal.
 
-,$��� �! �"��$ � ��$�5� �66%6
-768%�� 
+L'import total atorgat per aquest fons als ajuntaments de la comarca és de 44.843,94€.
 
-# :;<=;<>�?@A;BCD�C�EFBGCHC=I=CD� 
+Tercer. Adhesió i justificació
 
-J>K>�LM<NI�@OI@A;BCD>��$ �! � �+ P ��  �)� ���$� �� # )� � ����Q1� �1  � $ $ � � �R �R$� �0�  �+�-P+�$4� � �S�$  ��-5� ���! �- �$� �R � R$%� 
+3.1. Forma d'adhesió. Els ajuntaments que desitgin adherir-se al projecte d'actuació
+conjunta a la comarca per a l'execució del Pacte d'Estat contra la Violència de gènere,
+implementat des del Consell Comarcal de l'Alt Urgell, hauran d'aprovar-ho mitjançant
+acord de l'òrgan competent, a través de la signatura d'aquest conveni amb el Consell
+Comarcal.
 
-J>T>�UFBGCHC=I=CD>� ��"2� � & � # )���$5�� �
-� �   $ � ��+(� � $  ���V  &� �� �W�� ")��-5� �$ � ��V  � �� �W%�� 
+3.2. Justificació. Una cop finalitzat el període d'execució i no més tard del 30 de
+setembre de 2022, s'haurà de remetre a la Secretaria de Estado de Igualdad la
+justificació a través dels models de la Secretaria de Estado de Igualdad.
 
-� " 1���$ )��  ��$� �X �Y  �
-�  �.� �- $ � �! �2 � �! � � �� � $ � � )� � �" 1 � ��  -$ � �- ��$ � $ 1 �  - �� � �� � �� �� �$1� � -1� �1  � # � �  �� 
+En referència a la documentació a presentar, d'acord amb el Real Decreto 1023/2020,
+de 1/ de novembre, pel que s'actualitzen les quanties, els criteris i el procediment de
+distribució de les transferències per al desenvolupament de noves o ampliades
+competències reservades a les entitats locals en el Pacto de Estado en matèria de
+violència de gènere s'expressa el seguent:
 
-, # 1�$�"���� �Z � �W� �� )� � � " 1 � �� �� ��� ��  ��'� ��7�� ��  )� -)�� #)� ��")�  � � $� �� �" 1 �  �����7�"�  � +� # )� �"�5� ��$��5� �$$� � $��$! %�� 
+L'experiència acumulada fins a la data pel Ministerio de Igualdad en la gestió de les
+transferències del Pacto de Estado per a las entitats locals corresponents als anys
+2018 i 2019 i en la recepció, revisió i explotació de la justificació presentada pels
+municipis per a les transferències corresponents a 2018 i a 2019, fa aconsellable
+habilitar l'execució dels fons bé pels propis municipis o bé per mancomunitats de
+municipis o comarques.
 
-�! �*$��+� �! �  �[ �  � � - �"� � # ��  ���$)� ���  �+$ �� � ���-1� �1  %�� !1�!� � #� # )�� -5�!  � �$�!  �  ��*�")� � �� �$�" %� 
+En aquest últim cas, hauran d'acreditar que tenen atribuides, entre les seves funcions,
+les d'executar actuacions destinades a la promoció de la igualtat entre homes i dones
+o contra la violència de gènere. En consequència, quan es produeixi l'execució a
+través d'aquestes entitats supramunicipals, aquestes presentaran una única justificació
+signada per tots els municipis afectats.
 
-# \FI<G>�]MNCBBCD�@;�B;^FCN;_G�
+Quart. Comissió de seguiment
 
 <!-- pàgina 5 -->
 
-�� 
-� ��������� �   � � 
-��   � ���� �
-�� �� ����� � � ���� ��� 
+Cada ajuntament, conjuntament amb la tècnica d'igualtat constituirà la Comissió de
+seguiment d'aquest conveni, als efectes de control i proposta de millora, i almenys un
+cop a l'any s'inclourà al seu ordre del dia la valoració del programa.
 
-# !"#�%&"'(�)*+�',-*� 
+Cinquè. Vigència del conveni
 
-.��� � � �  ���/01213033
-�� � ��� ��4� � �  ��� �� 5 �3036
-� �� � 7� �� ��8  �9
-��� � ��� ��  � � �� � : �
-��� �� :�  5� �� ��  � ��
-�  � ��; �� � ��:5�<���� �= � ������ 
+La vigència inicial d'aquest conveni es preveu fins a 30/9/2022, o en qualsevol cas fins
+a la finalització del termini corresponent als fons per al període 2021, en cas que
+s'ajornés per part de la Secretaria d'Igualtat, tot i que es podrà prorrogar per anys
+successius per programes amb les mateixes finalitats, amb la previsió d'un annex
+específic per a les accions previstes en cada anualitat, sempre que tingui finançament i
+els ajuntaments signataris així ho acordin mitjan acord del Ple de la Corporació.
 
-# >?"#�(!?*?�)@*AB'C� 
+Sisè. Causes d'extinció
 
-8 � � :� � � �� �� ��  � � � <���D�� � �� � 
-�D� ��� 
+Seran causes d'extinció del conveni el transcurs de la seva vigència sense que se
+n'hagi acordat la pròrroga i les prevista la legislació vigent, inclòs el mutu acord.
 
-8� :�7�
-�E �< �<� � F � � � �   �  � �� :  � 
+Si l'extinció és anticipada, l'Ajuntament adherit haurà de fer-se càrrec de les despeses
+de les accions executades.
 
-9� ����� �� �� �� �� � 
-�� � ��� �� � � � �  D �
+l per a què consti i en prova de la seva conformitat se signa aquest document, amb
+data de vigència la de la darrera de les signatures electròniques.

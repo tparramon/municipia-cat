@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25055",
+  "nom": "Biosca",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "http://biosca.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-b2c1ac",
+   "titol": "1 plaça d'Operari de manteniment",
+   "data": "2024-04-08",
+   "url": "https://cido.diba.cat/oposicions/13473575",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/06/pdfs/BOE-A-2023-394.pdf",
+   "fitxer": "documents/RP-2024-b2c1ac.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "557b69aec5d56076",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-1d945f",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-04-08",
+   "url": "https://cido.diba.cat/oposicions/13473564",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/06/pdfs/BOE-A-2023-394.pdf",
+   "fitxer": "documents/RP-2024-1d945f.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "557b69aec5d56076",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

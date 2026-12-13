@@ -12,65 +12,618 @@ font:
   pagines_text: 8
   pagines: 8
   sha256: "126f7baff4f44f80"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-�� 
-�� <u>� �</u> "��� <u>� �#"� � �� �! """"""""" $</u> %&'()'*+,)-+.+/0)1)%2%*3+4)+/0.%52.%*3+4)+*6,2/7.+)')-8*.9+6*//&-.+ 4)+/0):*%*;'%*.+)')-8;5*%.+*+8)75*3+4)+/0)'//26)'.5+*+)4*:*%*7+,<=/*%7+ .+/0./5+2-8)//9+>.?@AB?CD+EF?BE+?FGCHBHIBJB+KLE+,&+:FHM+)ANFKLA+JL+ 4LMLHOFEAKBPLH@+-LQCFHBE+:)4)-+JL+%B@BEAHRB+STUVWSTSTX+ %FGCHBHIBPLH@+EF?BEM+C+BA@FNC@YB?CD+@LNNLHRM+ <u>+ +++++++++++++++++++++++%'(+STUZ[VVV+</u> *4)'5*:*%.%*3+4)+/)7+,.-57++ .9+ <u>\]^$ _]`abcc$_]^defdc$gb$chicj$kelbcc$mb`$b`gdnd`j$bc$_]`abcc$_]^defdco$ \pq$ rstuuuuvw$ x]^yfycy$ rlz$gb${]d`$|e}gyb}~$tz$tsuu$i$k$xhkw$ bebab`jd`j$ y}bc$dcd$y$}`jdgd~$ebaygb`j$ qbgdjdey$ qbe`d`g]$yndea$|dfba~$abfebjdey$</u> ie]ndfy$ if]eg$gbc$rcb$gb$$gb$abjb^eb$gb$u$ <u>_]`gyfy$ `a$b`byfydey$y$bbf}j]e$ +</u> =9+ <u>\]^$ i}`jd^b`j$gieal}bc$ \pq$ rtuuup$ x]^yfycy$ rcz$d]e~$$$ts$$iwk$ bebab`jd`j$ i`j]`y$_dad`]nda$ica~$dcfdcgb$ qbgdjeyd$ da^y`d$_]ajd$afdc~$abfebjeyd$ ie]ndfy$ if]eg$gbc$rcb$g$gb$`]nb^eb$gb$u$ _]`gyfy$ re]ybjdey$y$b`a$f]y`d`dg]e$ +</u> i$cd$gdjd$}b$f]`ajy$d$cd$cjy^d$gb$cba$ayl`dj}eba$ <u>$</u> )+7+++-+)+2+'+)+*+1+)+'+ <u>+</u> cba$bea]`ba$fyjdgba$d`jbey]e^b`j~$}b$ba$ebf]`byb`$^j}d^b`j$fddfyjdj$be$d$ ]cyldeab$b`$d}baj$dfjb$y$ <u>$</u> 6+.+'+*+:+)+7+5+)+'+ + U9+c$gyd$uvzuszu$ba$nd$}cyfde$dc$xw_$c�¡¢£¤¥¦§¤¨¦¥©ª��¨��«¬­®¯­ª�°�­±� ²¬�³´±°¯µ¶�­³�·±³³�¸¬­±¯³�°�±�­±�³­¹¹®º��­³�¯°±¹®¯¶³��­³�¶»®»±»³� ­¯¹±­³�³¬³¹°»®·­³��¹¯¼®¶±¶½±¾¶»�°­�¡�¿£À£¢��Á±»±­¬¶Â±�¨¦¥ÃÄ¨¦¨¦ª�£®Å¯³� °®¯®»±®³�Ã�®�Æ�y$bc$gyd$uzuzu$ba$nd$}cyfde$dc$xw_$cd$¢£ÇÈÉÁÊË� ¡¢£¤¨¦¥Ì¤¨¦¥©ª��¨§��«¬­®¯­ª��¹¯¶µ¯¹±»Í®±�­�¹¯¼®¶±¶½±¾¶»�±�­³�¶»®»±»³�­¯¹±­³� °�±­³�®Å¯³�°®¯®»±®³�Ã�®�Æ�°­�¡�¿£À£¢��Á±»±­¬¶Â±�¨¦¥ÃÄ¨¦¨¦�Î¼Ï�ÐÀÑÇ� Ã¥¦¨¦¥ÒÏ� � � + + """""$$"
+IMPULSA ENERGIA
+
+Millora de l'eficiència i gestió
+Gen Comarcal de l'enllumenat i edificis públics a
+
+de l'Alt Urgell V'Alt Urgell.
+
+CONVENI PER A L'EXECUCIÓ DE L'ACTUACIÓ DE IMPULSA ENERGIA. MILLORA
+DE L'EFICIÈNCIA ENERGÈTICA I GESTIÓ DE L'ENLLUMENAT I EDIFICIS PÚBLICS
+A L'ALT URGELL. (Actuació local cofinançada pel PO Fons Europeu de
+Desenvolupament Regional FEDER de Catalunya 2014-2020)
+
+Cofinançament locals i autorització terrenys CNV 2019/444
+
+IDENTIFICACIÓ DE LES PARTS
+
+A.
+
+Nom Consell Comarcal de l'Alt Urgell (en endavant el Consell Comarcal)
+NIF P7500006G
+
+Domicili Pg. de Joan Brudieu, 15. 25700 LA SEU D'URGELL
+Representant Miquel Sala i Muntada, president
+
+Fedatari Fernando Rivarés Baches, secretari
+
+Aprovació Acord del Ple de 12 de setembre de 2019
+
+Condició Ens beneficiari i executor
+
+B.
+
+Nom Ajuntament d'Arsèguel
+
+NIF P2503900I
+
+Domicili Pl. Major, 3 25722 ARSÈGUEL
+
+Representant Antoni Casanovas Alís, alcalde
+
+Fedatària Yasmina Costa Escalé, secretària
+
+Aprovació Acord del Ple d'13 de novembre de 2019
+
+Condició Propietari i ens cofinançador
+
+A la data que consti a la última de les signatures
+ES REUNEIXEN
+
+les persones citades anteriorment, que es reconeixen mútuament capacitat per a
+obligar-se en aquest acte i
+
+MANIFESTEN
+
+1. El dia 06.07.2018 es va publicar al DOGC l'Ordre PRE/105/2016, de 2 de juliol, per la
+que s'aproven les bases reguladores per a la selecció de les operacions de les entitats
+locals susceptibles de cofinançament pel PO FEDER de Catalunya 2014-2020, Eixos
+prioritaris 4 i 6 i el dia 03.09.2018 es va publicar al DOGC la RESOLUCIÓ
+PRE/2017/2018, de 25 de juliol, de convocatòria del cofinançament a les entitats locals
+per als eixos prioritaris 4 i 6 pel PO FEDER de Catalunya 2014-2020 (ref. BDNS
+410201).
+
+amar
+
+vs IE Generalitat de Catalunya
+Unió Europea Ú hi Departament de Governació LS
+Fons Europeu Le o. . HE ú Públiqi
+
+: EE: Diputació de Lleida
+Document signat digitalment per:
+
+Fernando Rivares Baches (02/12/2019 13:33), Miquel Sala Muntada (03/12/2019 09:54) Ta rr rs — ge xi Rem Bis dem.
+Antoni Casanovas Alís (11/03/2020 10:42), Yasmina Costa Escalé (13/03/2020 09:49) P
 
 <!-- pàgina 2 -->
 
-�� 
-�� �����" ���� ��#" �! """"""""" %&'()*+,-$./$0/-)-$)-1),2/3)-4$5+3),$+52/6$/$./$7+,8+7/296:/$.)-$3:5;2/7:+,-4$).-$ 7+,-)..-$7+1/67/.-$:$).-$/<;,2/1),2-$3)$1;,:7:5:-$/10$;,/$5+0./7:=$3)$1>-$3)$?@A@@@$ B/0:2/,2-$3)$C/2/.;,D/$E;)$7+15.):F:,$).-$6)E;:-:2-$)-2/0.)62-$),$/E;)-2)-$0/-)-$ 6)*;./3+6)-A$ G&$H$./$8:-2/$3I/E;)-2/$.:1:2/7:=$3)$5+0./7:=4$).$C+,-)..$C+1/67/.$8/$2),:6$./$:,:7:/2:8/$3)$ 56+1+;6)$./$56)-),2/7:=$3I;,$56+<)72)$5)6$/$1:..+6/6$.I),..;1),/2$5J0.:7$3).-$,;7.:-$3)$./$ 7+1/67/4$:$5)6$2/,2$.)-$/72;/7:+,-$-)6/,$3;2)-$/$2)61)$5).$C+,-)..$C+1/67/.4$2/,2$.)-$ :,8)6-:+,-$56)8:-2)-$7+1$./$3+2/7:=$3)$5)6-+,/.4$7+1$/$),-$0),)K:7:/6:4$)F)7;2+6$:$ 6)-5+,-/0.)$3).$0+,$K:$3)$.)-$/72;/7:+,-$3/8/,2$./$L:6)77:=$M),)6/.$3NH31:,:-26/7:=$ O+7/.$3)$./$M),)6/.:2/2$$3)$C/2/.;,D/4$6)-5+,-/0.)-$3).-$56+<)72)-$7+K:,/,P/2-$5).$ QRLRSA$ T&$ONH<;,2/1),24$7+1$/$),2:2/2$5/62:7:5/,2$3).$56+<)72)$:$7+1$/$56+5:)2/6:$3).-$2)66),D-4$ )-2U$3N/7+63$),$./$6)/.:2V/7:=$3)$./$:,8)6-:=$:$7+1$/$2/.$-:*,/$/E;)-2$7+,8),:$/.-$)K)72)-$ 3)$7+156+1W-$3)$K:,/,P/1),2$:$3)$5+-/3/$/$3:-5+-:7:=$3).-$2)66),D-$5)6$/$.N)F)7;7:=$3)$ .)-$/72;/7:+,-4$:$),$/E;)-2$-),2:24$.I/.7/.3)4$).$3:/$X$3)$,+8)106)$3)$?@YZ$8/$3:72/6$).$ L)76)2$3IH.7/.3:/$,J1A$[X\?@YZ$E;)4$/$./$5/62$3:-5+-:2:8/4$)-$7+156+1)2:/$/$5/62:7:5/6$/.$ 56+<)72)4$/--;1:6],)$).$7+K:,/,P/1),24$/;2+6:2V/6$./$3:-5+,:0:.:2/2$3).-$:,-2/.^./7:+,-A$ _&$R.$3:/$X\Y?\?@YZ4$).$C+,-)..$C+1/67/.$8/$56)-),2/6$./$-+.^.:7:2;3$7+,<;,2/$5)6$/$2+2/$./$ 7+1/67/4$E;)$:,7.+;$.I/72;/7:=$56)8:-2/$/$.IH<;,2/1),2A$ <u>$</u> `&$R.$3:/$[\@a\?@Yb$)-$8/$5;0.:7/6$/.$L:/6:$cK:7:/.$3)$./$M),)6/.:2/2$3)$C/2/.;,D/$d,J1A$ [Zb?e$./$fghijklmnopfqrstuvruwsxyozgo{ozgo|k}~yogojokjohgohgjgllmi}g}ojgho iglmi}hozgojghog}mhojiljhohkhlgmjghozgolim}}g}ogjopoqqfozgo jk}~ouws{uwuwyogmihomimmho{omo4$E;)$:,7.+/$3:,-$./$..:-2/$3I/72;/7:+,-$ -;08),7:+,/3)-$./$56)-),2/3/$5).$C+,-)..$C+1/67/.A$ <u>$</u> C+1$/$7+15.)1),2$3I/E;)-2/$-;08),7:=4$).$C+,-)..$C+1/67/.$,IB/$3)1/,/2$;,/$/$./$ L:5;2/7:=$E;)$7+06):F:$).$?X$$3)$.I:15+62$-),-)$HA$$ &$O/$3:-26:0;7:=$3)$7+-2+-$2+2/.-$3)$.I/72;/7:=$56)8:-2/$>-$./$-)*),2$$ <u>&'' ¡¢'' $ 15+62$-\$H$H$?Y$$ £+2/.$</u> (;1/$3)$.)-$:,8)6-:+,-$2+2/.-$d:,7.+;$).$YA¥¦YAX¦?4¦?$?ZYA[?¥4bY$YAa?¥A?aaA¥¥$ <u>CCH¤e$ §&'¨©'ª «¬'¡' '¢'¡­¬¡«'</u> YA$RE;:5/1),2$/5/6)..-$2).)$*)-2:=$] [AbX@4@@$ YAaab4X@$ bAaYb4X@$ .I <u>/;3:2+6:/$2®7,:7$56+<)72)A$H72;/7:=$H?$ ?A$L)-5)-)-$¯)6-+,/.A$H72;/7:=$H¥$ XXAbZ¥4?@$ @@4@@$ XXAbZ¥4?@$ ¥A$C+1;,:7/7:=A$H72;/7:=$H¦$</u> Y?A@@@4@@$ ?AX?@4@@$ Y¦AX?@4@@$ <u>°&'± ¡¢&$ $</u> YA¦Y[A¦[X4a?$?ZXAbY¥4¥X$YA[@¥A¥ZZ4b[$ <u>$</u> ²&$H2),),2$/$./$3:-26:0;7:=$3).$56)--;5+-2$3I:,8)6-:=$1/2)6:/.$3)$2+2$).$7+,<;,2$3)$ /72;/7:=4$/$.IH<;,2/1),2$.:$7+66)-5+,$;,$Y4¦@$$3I/E;)-2$7+-24$2),:,2$),$7+152)$).$ 5)67),2/2*)$-+06)$).$2+2/.$3).$56+<)72)4$:$/5.:7/,2$/E;)-2/$56)8:-:=$-+06)$).$56)--;5+-2$ 2+2/.4$).$7+-2$).)*:0.)$7+66)-5+,),2$/$.IH<;,2/1),2$>-$).$-)*),2$ """""$$"
+IMPULSA ENERGIA
+
+Millora de l'eficiència i gestió
+Rei Comarcal de l'enllumenat i edificis públics a
+
+de l'Alt Urgell V'Alt Urgell.
+
+2. Segons la bases esmentades, poden optar a la convocatòria les diputacions, els
+consells comarcals i els ajuntaments de municipis amb una població de més de 20.000
+habitants de Catalunya que compleixin els requisits establerts en aquestes bases
+reguladores.
+
+3. A la vista d'aquesta limitació de població, el Consell Comarcal va tenir la iniciativa de
+promoure la presentació d'un projecte per a millorar l'enllumenat públic dels nuclis de la
+comarca, i per tant les actuacions seran dutes a terme pel Consell Comarcal, tant les
+inversions previstes com la dotació de personal, com a ens beneficiari, executor i
+responsable del bon fi de les actuacions davant la Direcció General d'Administració
+Local de la Generalitat de Catalunya, responsables dels projectes cofinançats pel
+FEDER.
+
+4. L'Ajuntament, com a entitat participant del projecte i com a propietari dels terrenys,
+està d'acord en la realització de la inversió i com a tal signa aquest conveni als efectes
+de compromís de finançament i de posada a disposició dels terrenys per a l'execució de
+les actuacions, i en aquest sentit, l'alcalde, el dia 5 de novembre de 2018 va dictar el
+Decret d'Alcaldia núm. 75/2018 que, a la part dispositiva, es comprometia a participar al
+projecte, assumir-ne el cofinançament, autoritzar la disponibilitat dels instal-lacions.
+
+5. El dia 5/12/2018, el Consell Comarcal va presentar la sol-licitud conjunta per a tota la
+comarca, que inclou l'actuació prevista a l'Ajuntament.
+
+6. El dia 7//06/2019 es va publicar al Diari Oficial de la Generalitat de Catalunya (núm.
+1892) la Resolució PRE/1527/2019, de 4 de juny, per la qual se seleccionen les
+operacions de les entitats locals susceptibles de cofinançament pel PO FEDER de
+Catalunya 2014-2020, eixos prioritaris 4 i 6, que incloia dins la llista d'actuacions
+subvencionades la presentada pel Consell Comarcal.
+
+Com a complement d'aquesta subvenció, el Consell Comarcal n'ha demanat una a la
+Diputació que cobreixi el 25 Yo de l'import sense IVA.
+
+7. La distribució de costos totals de l'actuació prevista és la seguent:
+
+A. Inversió total
+
+Import s/ IVA j IVA 21 90 Total
+
+Suma de les inversions totals (inclou el / 1.341.542,42 I 281.723,91 / 1.623.266.33
+CCAU)
+B. Despeses comunes a tots els ajuntaments
+
+1. Equipament aparells tele gestió - 7.950,00 1.669,50 9.619,50
+auditoria tècnic projecte. Actuació A2
+
+2. Despeses Personal. Actuació A3 55.983,20 00,00 55.983,20
+3. Comunicació. Actuació A4 12.000,00 2.520,00 14.520,00
+C. Total.
+
+l1.417.475,62 l 285.913,35 / 1.703.388,97
+
+8. Atenent a la distribució del pressupost d'inversió material de tot el conjunt de
+l'actuació, a l'Ajuntament li correspon un 1,40 9o d'aquest cost, tenint en compte el
+percentatge sobre el total del projecte, i aplicant aquesta previsió sobre el pressupost
+total, el cost elegible corresponent a l'Ajuntament és el seguent:
+
+amar
+
+RE Generalitat de Catalunya
+Unió Europea Ú hi Departament de Governació LS
+Boig, Euro Pfa . o Admiimracions Públiques
+
+Diputació de Lleida
+bis be dm bis ge us de
+
+Led : Ll
+
+be
+r
+Ei
+
+er
+La
+él
+f
+di
+de
 
 <!-- pàgina 3 -->
 
-�� 
-�� <u>� � "��� � �#�" � �� �! """"""""" %&'()*+,*+,)',)-* ./'012* 34$56789:$;<4$5=>?9@AB$63:?9A3C$ <D4EEFGHI$J$</u> K4$56789:$;H$LMNA736?=:$;739?CC@$:?C?$O?@:AB$P$3NQA:89A3$:RS=AS$ <<UGEV$J$ <u>798T?S:?$ S4$56789:$;I4$W?@7?@?@$X?9@8=3C4$;S:N3SAB$ DY<GI<$J$ Q4$56789:$;F4$Z86N=AS3SAB$ <[DGFD$J$ ?4$56789:$?C?OAKC?$\3]K]S]Q^$ <E4UVIGE[$J$ 5_;$\@8K9?$3]K]Q^$ I4YIDGH[$J$</u> %02-`* aabcdefaa*g* <u>$</u> h3$AQ?=:AiAS3SAB$A$79?@@N78@:$Q?:3CC3:$Q?$C?@$3S:N3SA8=@$S8=@:?=$3$`j-kk,l*e$\Q?:3CC$ QmA=>?9@A8=@$3C$6N=ASA7A$A$Q?C@$iA=3=n36?=:@^4$ db$hm;TN=:36?=:G$S86$3$?=:A:3:$739:ASA73=:$Q?C$798T?S:?$A$S86$3$7987A?:39A$Q?C@$:?99?=o@$8=$ @mp3$Q?$i?9$C3$A=>?9@ABG$?@:q$Qm3S89Q$?=$C3$9?3CA:r3SAB$Q?$C3$A=>?9@AB$A$S86$3$:3C$@AO=3$ 3MN?@:$S8=>?=A$36K$C3$iA=3CA:3:$Qs?=S863=39$i8963C6?=:$3C$Z8=@?CC$Z8639S3C$MN?$i3SA$ C?@$3S:N3SA8=@G$Qs3@@N6A9$S867986t@$Q?$iA=3=n36?=:$A$Q?$78@39$3$QA@78@ASAB$Q?C@$ :?99?=o@$7?9$3$Cm?u?SNSAB$Q?$C?@$3S:N3SA8=@4$ evb$X?9$3$78Q?9$A=ASA39$C3$O?@:AB$Q?C@$:9q6A:@$7?9$3$?u?SN:39$C?@$3S:N3SA8=@$ @NK>?=SA8=3Q?@G$S3C$S867:39$79R>A36?=:$36K$?C$S867986t@$i?96$Q?$iA=3=n36?=:$Q?$ S3Q3$;TN=:36?=:4$$ s $ ;$C3$>A@:3$Q?C$MN?$@sp3$?u7CAS3:G$C?@$739:@$?@$9?S8=?Au?=$6w:N36?=:$S373SA:3:$7?9$3$ 8KCAO39P@?$?=$3MN?@:$3S:?$A$CCAN9?6?=:$@NK@S9AN?=$C?@$@?Ox?=:@$ $ C A:r3SA y*z*{*|*}*|*z*~*}* O?@:A @NK>?=SA$ =3=n39PC 1&/,1-b*,2,b* ebeb$hm8KT?S:?$Qs3MN?@:$S8=>?=A$@$?@:3KCA9$C?=Sq99?S$Q?$C?@$3S:N3SA8=@$?@6?=:3Q?@$3C@$ 3=:?S?Q?=:@G$Q?:?96A=39$?C$9ROA6$Q?$iA=3=n36?=:$A$Qm?u?SNSAB$Q?$Cm3S:N3SAB$Q?$C?@$ 3S:N3SA8=@$8KT?S:?$Q?$C3$@NK>?=SAB4$ * ebab$hs;TN=:36?=:$?=S399?O3$i8963C6?=:$3C$Z8=@?C$Z8639S3C$C3$9?3C B$Q?$:8:?@$C?@$ 8=@$7?9$3$?u?SN:39$C?@$3S:N3SA8=@$8KT?S:?$Qs3MN?@:$S8=>?=A$A$7?9$3$O?@:A8=39$:8:?@$C?@$ 8=@$MN?$7NONA$8K:?=A9$7?9$3$iA ?@4$ * ebb*LC$Z8=@?CC$Z8639S3C$3SS?7:3$i8963C6?=:$3MN?@:$?=Sq99?S$A$?@$S867986?:$3$i?9$C?@$ O?@:A8=@$Qs3S89Q$36K$C3$=8963:A>3$>AO?=:$A$C?@$79?>A@A8=@$Qs3MN?@:$S8=>?=A4$ $ },0k-b*y0k+&&0k)*+,*`,)*'-12)b* ;$:8:@$?C@$?i?S:?@$9?C3SA8=3:@$36K$3MN?@:3$3S:N3SABG$?C$Z8=@?CC$Z8639S3C$3@@N6?Au$ i8963C6?=:$C3$S8=QASAB$Qs?=@$K?=?iASA39A$A$?u?SN:89$A$Cs;TN=:36?=:$3@@N6?Au$i8963C6?=:$ C3$S8=QASAB$Q?$7987A?:39A$A$?=@$S8iA=3=n3Q894$ $ * * """""$$"
+IMPULSA ENERGIA
+
+Millora de l'eficiència i gestió
+Gen Comarcal de l'enllumenat i edificis públics a
+
+de l'Alt Urgell V'Alt Urgell.
+
+Tipus de despesa Import
+
+a. Import A1. Inversió material 17.994,23 €
+b. Import A2 Equipament Aparells tele gestió - auditoria tècnic 110,95 €
+projecte
+
+c. Import A3. Despeses Personal. Actuació 181,31 €
+d. Import A4. Comunicació 167,47 €
+e. Import elegible (atbtctd) 19.053,96 €
+IVA (sobre atbtd) 3.837,26 €
+Total 22.891,22 €
+
+La identificació i pressupost detallat de les actuacions consten a l'annex 1 (detall
+d'inversions al municipi i dels finançaments).
+
+9. L'Ajuntament, com a entitat participant del projecte i com a propietari dels terrenys on
+s'ha de fer la inversió, està d'acord en la realització de la inversió i com a tal signa
+aquest conveni amb la finalitat d'encomanar formalment al Consell Comarcal que faci
+les actuacions, d'assumir compromís de finançament i de posar a disposició dels
+terrenys per a l'execució de les actuacions.
+
+10. Per a poder iniciar la gestió dels tràmits per a executar les actuacions
+subvencionades, cal comptar prèviament amb el compromís ferm de finançament de
+cada Ajuntament.
+
+A la vista del que s'ha explicat, les parts es reconeixen mútuament capacitat per a
+obligar-se en aquest acte i lliurement subscriuen les seguents
+
+CLÀUSULES
+Primera. Objecte.
+
+1.1. L'objecte d'aquest conveni és establir l'encàrrec de les actuacions esmentades als
+antecedents, determinar el règim de finançament i d'execució de l'actuació de les
+actuacions objecte de la subvenció.
+
+1.2. L'Ajuntament encarrega formalment al Consell Comarcal la realització de totes les
+gestions per a executar les actuacions objecte d'aquest conveni i per a gestionar totes les
+subvencions que pugui obtenir per a finançar-les.
+
+1.3. El Consell Comarcal accepta formalment aquest encàrrec i es compromet a fer les
+gestions d'acord amb la normativa vigent i les previsions d'aquest conveni.
+
+Segona. Condicions de les parts.
+
+A tots els efectes relacionats amb aquesta actuació, el Consell Comarcal assumeix
+formalment la condició d'ens beneficiari i executor i l'Ajuntament assumeix formalment
+la condició de propietari i ens cofinançador.
+
+amar
+
+pp Genera
+
+de Cata
+Unió Europea Í 1 tiet de Governació LS
+Bons, Euro Pfa . i E Admiimracions Públiques
+
+Diputació de Lleida
+
+br
+DE
+L
+
+GE
+es
 
 <!-- pàgina 4 -->
 
-�� 
-�� �����" ���� ��#" <u>�! """""""""</u> %&'(&')*+,-.)./)0&.1*+ 2*3*$456$7$897:;<7:=>$58$?@AB588$?@C76:78$;D$7;6=E<F;$<A$:@G=A7AH7C5A;$IJKJL$M58$NO$P$ M5$89=CQ@6;$B5AB5$RST$Q6@U=A5A;$M5$87$K=65::=>$V5A5678$MWTMC=A=B;67:=>$X@:78Y$T$CDBZ$58$ ?@AB588$?@C76:78$[7$B@8\8=:=;7;$7$87$K=Q<;7:=>$<A7$B<EU5A:=>$M58$]N$P$M5$89=CQ@6;$B5AB5$ RST^$87$65B;7$[7$M5$G=A7AH76_87$89T`<A;7C5A;Y$ 2*a*$458$b<5$G7$7$87$Q76;$:@665BQ@A5A;$7$8WT`<A;7C5A;Z$58$G=A7AH7C5A;$Q65U=B=E85$M5$;@;$58$ Q6@`5:;5Z$=A:8@5A;$897Q@6;7:=>$B@8\8=:=;7M7$7$87$K=Q<;7:=>Z$DB$58$B5cd5A;e$ <u>IJKJL$fNO$P$B5AB5$RSTg$ hYN]iZhj$k$ K=Q<;7:=>$f]N$P$B5AB5$RSTg$ lYminZlh$k$ T`<A;7C5A;$f65B;7g$ jYiOOZmN$k$</u> %o1)p+qr.(po&.1+rstu+ aa*vw3xaa+y+ <u>+</u> z{)'1)*+|)p&.})'-+~'&-1+~&'+)+p&+)(1{)(-o.*+ *3*$J8$:785AM76=$@6=5A;7;=<$Q65U=B;$Q56$7$87$6578=;7:=>$M5$85B$7:;<7:=@AB$DB$58$B5cd5A;e$ t(1{)(-+ )1)+p0-1+ <u>TQ6@U7:=>$M5$Q85:B$M5$:@AM=:=@AB$=$:@AU@:7;6=7$M5$8=:=;7:=>$ K5B5CE65$]Oh$ E56;<67$M5$Q8=b<5B$ I5E656$]Oh$ TM`<M=:7:=>$ 76H$]O]O$ =cA7;<67$M58$:@A;67:;5$ 76H$]O]O$</u> I=A78$M5$8W55:<:=>$ K5B5CE65$]O]O$ <u>$</u> *a*$Tb<5B;7$Q65U=B=>$DB$A=:7C5A;$@6=5A;7;=U7$=$Q@M6$;5A=6$58$C76c5$b<5$5B$Q<c<=$ M5C7A76$Q56$Q666@c7$5A$8W55:<:=>$M58$Q6@Q=$Q6@c67C7$IJKJLY$ <u>+</u> *2Y$J8$?@AB588$?@C76:78$Q@M6$@Q;76$Q56$7$8=:=;76$58$:@A;67:;5$@$7M`<M=:76_8@$5A$E7B5$78$ b<5$[7c=$65B<8;7;$M5$87$8=:=;7:=>$M5$87$?5A;678$M5$:@CQ65B$M5$89TBB@:=7:=>$:7;787A7$M5$ <A=:=Q=BY$ <u>$</u> |-.{&.)*+p-)(-o.+}&p+|o.&pp+|o0)'()p*+ J8$?@AB588$?@C76:78$7BB<C5=$85B$B5cd5A;B$@E8=c7:=@ABe$ $ 7Y$?@AB=cA76$7$8W5B;7;$M5$M5BQ5B5B$M58B$B5<B$Q65BB<Q@B;@B$=CQ@6;$;@;78$M5$85B$ 7:;<7:=@ABZ$7CE$8W@E`5:;5$M5$M5B;=A76_8@B$7$8W55:<:=>$M5$8W7:;<7:=>$65c<87M7$ 5A$7b<5B;$:@AU5A=Y$ $ EY$IJKJLZ$89?@AB=cA76$7$8W5B;7;$MW=Ac65BB@BZ$=$:@C$7$B<EU5A:=@AB$58$:@G=A7AH7C5A;$7Q@6;7:=>$M5$89T`<A;7C5A;$=$b<78B5U@8$78;65$G=A7AH7C5A;$5;56A$b<5$ 65E=Y$ $ :Y$8W55:<:=>$M5$85B$7:;<7:=@ABZ$=$Q65B5A;76_8@B$7$8WT`<A;7C5A;$Q56$;78TQ6@U76$=$;67C=;76$87$M@:<C5A;7:=>$;:A=:7$6587;=U7$7$85B$=AU56B=@AB$Q56$7$$b<5$[=$M@A=$ 87$B5U7$:@AG@6C=;7;$5A$87$G@6C7$65c<87M7$5A$7b<5B;$:@AU5A=Z$B5c@AB$ BW5B;7E85=$7$87$:8<B<87$m$MW7b<5B;$:@AU5A=Y$ $ 5Q5M=5A;$Q56$7$:@A;67:;76$8W55:<:=>$M5$85B$7:;<7:=@AB$Q65U=B;5B$ MY$67C=;76$89 """""$$"
+IMPULSA ENERGIA
+
+Millora de l'eficiència i gestió
+Gen Comarcal de l'enllumenat i edificis públics a
+
+de l'Alt Urgell V'Alt Urgell.
+
+Tercera. Finançament.
+
+3.1. Per a l'actuació el Consell Comarcal té atribuit un cofinançament FEDER del 50 90
+de l'import sense IVA provinent de la Direcció General d'Administració Local. A més, el
+Consell Comarcal ha sol:licitat a la Diputació una subvenció del 25 90 de l'import sense
+IVA, la resta ha de finançar-la l'Ajuntament.
+
+3.2. Pel que fa a la part corresponent a l'Ajuntament, el finançament previsible de tot el
+projecte, incloent l'aportació sol:licitada a la Diputació, és el seguent:
+
+FEDER (50 20 sense IVA) 9.526,98 €
+Diputació (25 20 sense IVA) 4.163,49 €
+Ajuntament (resta) 8.600,75 €
+Total (Incloent IVA) 22.891,22 €
+
+Quarta. Calendari previst per a les actuacions.
+
+4.1. El calendari orientatiu previst per a la realització de les actuacions és el seguent:
+
+Actuació Data límit
+Aprovació de plecs de condicions i convocatòria de licitació Desembre 2019
+Obertura de pliques Febrer 2019
+Adjudicació Març 2020
+Signatura del contracte Març 2020
+Final de l'execució Desembre 2020
+
+4.2. Aquesta previsió és únicament orientativa i podrà tenir el marge que es pugui
+demanar per pròrroga en l'execució del propi programa FEDER.
+
+4.3. El Consell Comarcal podrà optar per a licitar el contracte o adjudicar-lo en base al
+que hagi resultat de la licitació de la Central de compres de l'Associació catalana de
+Municipis.
+
+Cinquena. Obligacions del Consell Comarcal.
+
+El Consell Comarcal assumeix les seguents obligacions:
+
+a. Consignar a l'estat de despeses dels seus pressupostos import total de les
+actuacions, amb l'objecte de destinar-los a l'execució de l'actuació regulada
+en aquest conveni.
+
+b. Consignar a l'estat d'ingressos, i com a subvencions el cofinançament
+FEDER, l'aportació de l'Ajuntament i qualsevol altre finançament extern que
+rebi.
+
+C. Aprovar i tramitar la documentació tècnica relativa a les inversions per a
+l'execució de les actuacions, i presentar-los a l'Ajuntament per tal que hi doni
+la seva conformitat en la forma regulada en aquest conveni, segons
+s'estableix a la clàusula / d'aquest conveni.
+
+d. Tramitar l'expedient per a contractar l'execució de les actuacions previstes
+
+amar
+
+pp Genera
+
+de Cata
+Unió Europea Í 1 tiet de Governació LS
+Bons, Euro Pfa . i E Admiimracions Públiques
+
+Diputació de Lleida
+
+Led : Ll
+
+be
+dr
+i
+
+et
+La
+6:
+Of
+di
+de
 
 <!-- pàgina 5 -->
 
-||�� 
-��<br>�����<br>���� ��<br> <br><br><br><br><br><br><br><br>|
-|---|---|
-||<br> <br> <br>!<br><br>#<br><br><br><br><br><br><br><br><br>|
-||<br> <br> <br> <br><br><br>%&'()*+,-+./.(.0.(12+&3<br>+4+,5,.67<br><br><br><br><br><br><br><br><br>|
-|+<br><br>|<br> <br> <br><br><br><br><br><br>78995:.(-)-+9&+9);&.0%,.)29&+0%&9/%<%2-/+&9,)2-(%,-.9-+97<br><br><br><br><br><br><br><br><br><br>|
-|=7<br>07<br><br>|>+(-)-+9&+9)'+(%,.)29,)((+9')2+2-9%&%0+9-.6/+-)-+9&+995;<+2,.)29<br>?5+(+;.+2(+&%,.6%%?5+9-%%,-5%,.67<br><br>@(+9+2-%(%&A8*52-%:+2-+2&%=)(:%.2/.,%/%%&%,&B595&%C7D/A%?5+9-<br>,)2<+2.E&%&.?5./%,.6,)((+9')2+2-/+&'+(,+2-%-0+/+,)=.2%2F%:+2-<br>/A%?5+9-,):%+29&),%&'%(-.,.'%2-%&'()*+,-+E?5+,):%:G2.:9+(B<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
-|K<br><br>|,).2,./+2-%:;&%,+(-.=.,%,.6/+/+9'+9+9?5++9'(+9+2-.%&%HI8J.%&%<br>H.'5-%,.6/+J&+./%'+&,%9?5+9.05.+29,)=.2%2F%/)(7<br><br>7L59-)/.%(-)-%&%/),5:+2-%,.6*59-.=.,%-.<%/+&'(),+/.:+2-/+,)2-(%,-%,.6E<br>A<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
-||+4+,5,.6.'%0%:+2-/+&%,-5%,.6E'+(-%&/+')9%(1&%%/.9')9.,.6/+-)-9+&<br>9<br>+29?5+K%0.<br>2=+-%')(-%,.<br>)29'+(%&<br>3<br>+4+,5,.<br>6/+&<br>+9%,-5%,.<br>)297<br><br><br><br><br><br>A<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
-|.7<br>*7<br><br>|M+%&.<br>-N%(&%(+,+',.6/+&%.<br>2=(%+9-(5,-5(%);*+,-+/+<br>&<br><br>%,-5%,.<br>6E52%<+0%/%<br>+4+,5-%/%7<br><br>L)29+(<%(&%.<br>2=(%+9-(5,-5(%);*+,-+/+&A%,-5%,.<br>6%&9+5.<br>2<+2-%(./+;O29E'+(<br>52'+(G)/+2).<br>2=+(.<br>)(9%P%2Q9E%/9,(.<br>-%&+9%,-.<br><.<br>-%-9.=.<br>2%&.<br>-%-9)(.<br>0.2B(.<br>+9E<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
-||'+(9.:%-+.4):.<br>-*%2F%2-,)2<+2.%:;52%&<br>-(++29E%,):'-%(/+&%=.<br>2%&.<br>-N%,.6<br>/+&'()*+,-+7<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
-|R7<br>&7<br><br><br><br><br>|J&.5(%(&%.2=(%+9-(5,-5(%);*+,-+/+&A%,-5%,.6%&A8*52-%:+2-52,)'=.2%&.-N%-<br>+&-+(:.2./+,.2,%2Q9+9:+2-%-%&A%'%(-%-%2-+(.)(7<br><br>8995:.(&%(+9')29%;.&.-%-?5++9'505.<br>0+2+(%(/+(.<br><%/%/+&<br>%,)2-(%,-%,.<br>6.<br>0+9-.<br>6<br>/+&<br>%95;<+2,.<br>6.<br>5+.<br>:&<br>.<br>5.<br>52%(+/5,,.<br>6/+&<br>3<br>.<br>:)(-95;<+2,.<br>)2%-)52.<br>2,(+:+2-<br><br><br><br><br><br>|
-||?<br>'<br><br>?<br><br><br><br>'<br><br><br>/+&<br>3<br>.<br>:')(-/+&<br>9,)2-(%,-+97<br><br><br><br><br><br><br>|
-|STUVW<br><br><br><br><br>|XY[\]T^X_T`WUaV]bcdeWfXgVWfY<br><br><br><br><br><br><br><br>|
-|hYiJA<br><br>%7<br><br><br><br>|8*52-%:+2-%995:+.4+&9,):'():.9)99+0j+2-9k<br>L)29.02%(%&A+9-%-/+/+9'+9+9/+&99+59'(+995')9-)9&A.:')(-/+lYhmmnop<br><br><br><br><br><br><br><br><br><br><br><br>|
-|;7<br><br><br><br>|q%:;&A);*+,-+/+/+9-.2%(1&)9,):%%')(-%,.<br>6:52.<br>,.<br>'%&<br>%&A+4+,5,.6/+<br>&A%,-5%,.6(+05&%/%+2%?5+9-,)2<+2.7<br>@%0%(%&L)29+&&L):%(,%&+&9.:')(-9,)((+9')2+2-9(+95&-%2-9/+&%<br><br><br><br><br><br><br><br>|
-||/+9'+9%(+%&:+2-+4+,5-%/%+2&%=)(:%.2/.,%/%+2%?5+9-,)2<+2.7r&<br>'%0%:+2-+9=%(B+2&%=)(:%.2/.,%/%+2%?5+9-,)2<+2.7<br><br><br><br><br><br>|
-|,7<br><br>/7|M+;(+&+9%,-5%,.)29.=+(12++&:%2-+2.:+2-.&%,)29+(<%,.6'+(-%&?5++9<br>:%2-.205.2+2,)2/.,.)292)(:%&9/3<br>s97<br>8995:.(&%(+9')29%;.&.-%-/+&%.2/+:2.-N%,.6%&L)29+&&L):%(,%&'+&<br>A<br>|
-||'%0%:+2-/+-)-+9&+9%,-5%,.)29?5+9K%0.2=+-%&:52.,.'.'+&,%9?5+'+(<br>/+,.9.6),%59+9.:'5-%;&+9%%?5+9-8*52-%:+2-2)+9'505.+4+,5-%(+&|
-|"""""<br>$$"<br><br><br><br>||
+$
+
+Consell Comarcal
+
+IMPULSA ENERGIA
+
+Millora de l'eficiència i gestió
+
+al projecte i dirigir-ne l'execució.
+Assumir totes les obligacions legals davant dels contractistes.
+
+Fer totes les operacions corresponents a la gestió de totes les subvencions
+que rebi en relació a aquesta actuació.
+
+Presentar a l'Ajuntament en la forma indicada a la clàusula 7.2 d'aquest
+conveni, la liquidació corresponent del percentatge de cofinançament
+d'aquest com a ens local participant al projecte, que com a mínim serà
+coincident amb la certificació de despeses que es presenti a la DGAL i a la
+Diputació de Lleida pel cas que sigui ens cofinançador.
+
+Custodiar tota la documentació justificativa del procediment de contractació,
+execució i pagament de l'actuació, per tal de posar-la a disposició de tots els
+ens que hagin fet aportacions per a l'execució de les actuacions.
+
+Realitzar la recepció de la infraestructura objecte de l'actuació, una vegada
+executada.
+
+Conservar la infraestructura objecte de l'actuació al seu inventari de béns, per
+un període no inferiors a 5 anys, adscrit a les activitats i finalitats originàries,
+per si mateix o mitjançant conveni amb un altre ens, a comptar de la finalització
+del projecte.
+
+Lliurar la infraestructura objecte de l'actuació a l'Ajuntament un cop finalitzat
+el termini de cinc anys esmentat a l'apartat anterior.
+
+Assumir la responsabilitat que es pugui generar derivada de la contractació i gestió
+de la subvenció i que impliqui una reducció de l'import subvencionat o un increment
+de l'import dels contractes.
+
+Sisena. Obligacions de l'Ajuntament.
+
+6.1 L'Ajuntament assumeix els compromisos seguents:
+
+a. Consignar a l'estat de despeses dels seus pressupostos l'import de 8.600,75
+
+i Pes $o $o Pe Pre fe de
+
+€ amb l'objecte de destinar-los com a aportació municipal a l'execució de
+l'actuació regulada en aquest conveni.
+
+Pagar al Consell Comarcal els imports corresponents resultants de la
+despesa realment executada en la forma indicada en aquest conveni. El
+pagament es farà en la forma indicada en aquest conveni.
+
+Rebre les actuacions i fer-ne el manteniment i la conservació per tal que es
+mantinguin en condicions normals d'ús.
+
+Assumir la responsabilitat de la indemnització al Consell Comarcal pel
+pagament de totes les actuacions que s'hagin fet al municipi pel cas que per
+decisió o causes imputables a aquest Ajuntament no es pugui executar el
+
+RITE Generalitat de Catalunya
+Departament de Governació
+La Agmiminracions Públiques
+
+Unió Eu ropea
+de'b, uropeu
+
+pament Regi
+
+br
+GE
+DF
+Qi
+get
+
+de l'enllumenat i edificis públics a
+de l'Alt Urgell l'Alt Urgell.
+
+Diputació de Lleida
+
+Ll
+que
 
 <!-- pàgina 6 -->
 
-�� 
-�� �����" ���� ��#" �! """"""""" %&'()*+)$,-.-/$%)&$0123%'&+$+'+40$5)$04$5)6%)64$)7)*+8454$396$0123%'&+$:8)$ %)&$54;<6$2$%)&(852*26$)6$%8=2$2;*>&&)&?$ $ )?$-;$4%02*4*2>$5)0$:8)$%&)@)8$0A4&+2*0)$BC?C?D$5)0$E)F+$&)7>6$5)$04$G0)2$ /)=8045'&4$5)$0)6$H26);5)6$G'*406$2$+);2;+$);$*'3%+)$:8)$4:8)6+$96$8;$ %&'()*+)$,-.-/$:8)$61I4$5)*04&4+$*'3$4$JK$=);)&45'&$512;=&)66'6L$ 01M(8;+43);+$;'$%'5&N$)6+4D02&$%&)86$%OD02*6$;2$+4F)6$%)&$4$01O6$5)$0)6$ 2;7&4)6+&8*+8&)6$'D()*+)$5)0$*';@);2?$$ $ PQRQ$S'3$4$*'3%0)3);+$5)$0)6$4*+84*2';6$)63);+45)6L$0AM(8;+43);+$);$4:8)6+$4*+)T$ $ 4?$M8+'&2+U4$40$S';6)00$S'34&*40$0AO6$2$'*8%4*2>$5)06$)6%426$38;2*2%406$ ;)*)664&26$%)&$4$)F)*8+4&$0)6$4*+84*2';6$'D()*+)$5)0$*';@);2?$ $ D?$M8+'&2+U4$04$*'0V0'*4*2>$5)06$&W+'0$2;52*4+286$5)0$72;4;X43);+$);$)0$00'*$:8)$)6$ 0A5)+)&32;2?$ Y Z[\[]^QY_`]\a^b\^bcdeY[f[bgbcdYcYhgi\cjcb^bcdYk[Yl[iY^b\g^bc`]iYcYlcmgck^bc`]iQY nQoQ$G4$=)6+2>$5)$04$*';+&4*+4*2>$5)$0)6$4*+84*2';6$+2;5&N$);$*';625)&4*2>$0)6$%&)@262';6$ 6)=p);+6T$ 0A $ 4?$q)&$4$*';+&4*+4&$0)6$4*+84*2';6$'D()*+)$5)0$%&'()*+)$);$*';(8;+$)63);+4+$4$ 4;+)*)5);+$r$2$sL$)0$S';6)00$S'34&*40$%'5&N$'%+4&$%)&$4$*';+&4*+4&tI'$*'3$8;4$ O;2*4$4*+84*2>$*';(8;+4$'$D9$);$0'+6?$ $ D?$q)0$:8)$74$4$014%&'@4*2>$5)06$%0)*6$5)$*';52*2';6$ $ C?$MD4;6$5A4%&'@4&$)06$%0)*6$5)$*';52*2';6L$)0$S';6)00$S'34&*40$;A);@24&N$ )6D'&&4;<$4$0AM(8;+43);+$%)&$+40$:8)$)06$4;402+U2$2L$);$)0$+)&32;2$5)$Cu$52)6$ ;4+8&406L$34;27)6+2$7'&3403);+$)0$:8)$*&)=82$*';@);2);+L$2$)0$S';6)00$ 5A &)6'05&N$)0$:8)$);$&)680+2$5)06$2;7'&3)6$+W*;2*6?$ B?$-06$%0)*6$5)$*';52*2';6$4532;26+&4+2@)6$2$+W*;2:8)6$I48&4;$5)$+);2&$5)$ *'3%+)$:8)$01M(8;+43);+$I4$5)$%'5)&$4;402+U4&$0A45):84*2>$5)0$34+)&240$ '7)&+$4$0)6$%&)@262';6$5)06$q0)*6$5)$*';52*2';6$ $ *?$q)0$:8)$74$4$0145(852*4*2>$2$)F)*8*2>$ $ C?$-0$S';6)00$S'34&*40$;'+272*4&N$7'&3403);+$4$0AM(8;+43);+$04$&)6'08*2>$'$4*'&5$ 45(852*4*2>$2$0)6$*';52*2';6$5)$0A'7)&+4$5)$0A45(852*4+4&2?$ B?$S46$:8)$);$40=8;$3'3);+$5)$04$+&432+4*2>$)6$%&)6);+2$40=8;$&)*8&6L$)0$S';6)00$ S'34&*40$)0$+&43)+&N$4$0AM(8;+43);+$%)&$+40$:8)$);$+2;=82$*';)2F)3);+?$v2$)0$ &)*8&6$)6$7';43);+4$)0$40=8;$46%)*+)$&)04*2';4+$43D$04$5'*83);+4*2>$ 4%'&+454$%)&$0AM(8;+43);+L$4:8)6+$+2;5&N$5&)+$4$7)&tI2$40V0)=4*2';6$7'&3406$%)&$ 4$4*04&2&$0)6$:p)6+2';6$5)D4+85)6?$ $ 5?$q)0$:8)$74$4$01)F)*8*2>$ $ C?$-0$S';6)00$S'34&*40$*'38;2*4&N$4$0AM(8;+43);+$04$54+4$5A2;2*2$5)$0)6$ 4*+84*2';6$43D$8;4$4;+)04*2>$3w;234$5)$B$6)+34;)6?$$ $ """""$$"
+Consell Comarcal
+de l'Alt Urgell V'Alt Urgell.
+
+6.2. Com a complement de les actuacions esmentades, l'Ajuntament en aquest acte:
+
+a.
+
+IMPULSA ENERGIA
+
+Millora de l'eficiència i gestió
+de l'enllumenat i edificis públics a
+
+projecte FEDER per l'import total de la despesa efectuada més l'import que
+per danys i perjudicis es pugi incórrer.
+
+En aplicació del que preveu l'article 21.1.b del Text refós de la Llei
+Reguladora de les Hisendes Locals i tenint en compte que aquest és un
+projecte FEDER que s'ha declarat com a NO generador d'ingressos,
+l'Ajuntament no podrà establir preus públics ni taxes per a l'ús de les
+infraestructures objecte del conveni.
+
+Autoritza al Consell Comarcal l'ús i ocupació dels espais municipals
+necessaris per a executar les actuacions objecte del conveni.
+
+Autoritza la col-locació dels rètol indicatius del finançament en el lloc que es
+determini.
+
+Setena. Contractació, execució i justificació de les actuacions i liquidacions.
+
+7.1. La gestió de la contractació de les actuacions tindrà en consideració les previsions
+seguents:
+
+a.
+
+i Pes $o $o Pe Pre fe de
+
+Unió Eu ropea
+de'b, uropeu
+
+Per a contractar les actuacions objecte del projecte en conjunt esmentat a
+l'antecedent 7 i 8, el Consell Comarcal podrà optar per a contractar-ho com una
+
+única actuació conjunta o bé en lots.
+
+Pel que fa a l'aprovació dels plecs de condicions
+
+1. Abans d'aprovar els plecs de condicions, el Consell Comarcal n'enviarà
+l'esborrany a l'Ajuntament per tal que els analitzi i, en el termini de 15 dies
+naturals, manifesti formalment el que cregui convenient, i el Consell
+
+resoldrà el que en resulti dels informes tècnics.
+
+2. Els plecs de condicions administratives i tècniques hauran de tenir de
+compte que l'Ajuntament ha de poder analitzar l'adequació del material
+
+ofert a les previsions dels Plecs de condicions
+
+Pel que fa a l'adjudicació i execució
+
+1. El Consell Comarcal notificarà formalment a l'Ajuntament la resolució o acord
+
+d'adjudicació i les condicions de l'oferta de l'adjudicatari.
+
+2. Cas que en algun moment de la tramitació es presenti algun recurs, el Consell
+Comarcal el trametrà a l'Ajuntament per tal que en tingui coneixement. Si el
+recurs es fonamenta el algun aspecte relacionat amb la documentació
+aportada per l'Ajuntament, aquest tindrà dret a fer-hi al-legacions formals per
+
+a aclarir les questions debatudes.
+
+Pel que fa a l'execució
+
+1. El Consell Comarcal comunicarà a l'Ajuntament la data d'inici de les
+
+actuacions amb una antelació mínima de 2 setmanes.
+
+t Regi po MH Aniniaraciont Públiques
+
+br
+GE
+DF
+Qi
+get
+
+RITE Generalitat de Catalunya V
+I Departament de Governació o)
+
+Diputació de Lleida
+
+Ll
+que
 
 <!-- pàgina 7 -->
 
-�� 
-�� �����" ���� ��#" �! """"""""" %&$'($)*+,-(($)*./01/($1*.2+31/04$/$(5672+8/.-+8$8*8-,$(-,$3+139:+13-,$;2-$-,$ <0*92-3=3+$920/+8$(5-=-1213>$9-($1*+80/18-&$ $ ?&$@+$1*<$-=-128/9/$(5/182/13>A$(5672+8/.-+8$83+904$90-8$/$,-0$<0-,-+8$-+$(5/18/$ 9-$0-1-<13>$9-(,$80-B/((,&$ $ CDED$F/$G-,83>$9-($</G/.-+8$9-$(5/<*08/13>$9-$(5672+8/.-+8$-,$H/04$9-$(/$H*0./$,-GI-+8J$ $ /&$K3$-+$(5/972931/13>$L3$L/$B/3=/A$(5/<*08/13>$9-$(5672+8/.-+8$,*B0-$/;2-,8/$</08$-,$ 0-92304$-+$-($./8-3=$<-01-+8/8G-A$<-($;2-$H/$/$(-,$9-,<-,-,$9M3+N-0,3>&$ $ B&$'($)*+,-(($)*./01/($<0-,-+8/04$(M672+8/.-+8$(/$(3;239/13>$1*00-,<*+-+8$9-($ <-01-+8/8G-$9-$1*H3+/+O/.-+8$9M/;2-,8$1*.$/$-+,$(*1/($</08313</+8$/($<0*7-18-A$ ;2-$1*.$/$.P+3.$,-04$1*3+139-+8$/.B$(/$1-083H31/13>$9-$9-,<-,-,$;2-$-,$<0-,-+83$ /$(/$Q-+-0/(38/8$<-0$(/$G-,83>$9-$R'S'T$3$/$(/$S3<28/13>$9-$F(-39/$<-($1/,$;2-$ ,3G23$-+,$1*H3+/+O/9*0&$ $ 1&$'+$(/$(3;239/13>$,M3+931/04$(/$</08$1*00-,<*+-+8$/$9-,<-,-,$1*.2+,$$ $ 9&$K3$(5672+8/.-+8$1*+,39-0/$;2-$(/$(3;239/13>$9-$;2/(,-N*($9-$(-,$9-,<-,-,$+*$U,$ 1*00-18/A$L*$1*.2+31/04$H*0./(.-+8$/($)*+,-(($)*./01/($3+931/+8$(-,$0/*+,$9-$(/$ ,-N/$*<*,313>&$6$(/$N3,8/$95/;2-,8$-,1038A$-($)*+,-(($)*./01/($0-,*(904$-($;2-$ 1*+,39-03$/93-+8&$$ $ -&$FM672+8/.-+8$-H-182/04$-($</G/.-+8$9-$(M3.<*08$0-,2(8/+8$9-$(/$(3;239/13>$;2-$ <0-,-+83$-+$)*+,-(($)*./01/($-+$-($8-0.3+3$9-$?V$93-,$/$1*.<8/0$9-$(/$,-N/$ 0-1-<13>&$ $ WXYZ[\]D^_[`]\Yab[a^c[^a[dXYb[\Ze^fYdYgh\`Y]^Y^`i\Zjig^c[^gk[l[`X`Ym^c[g^`i\f[\Y^^ nDoD$'($,-G23.-+8$*093+/03$9-$(M-=-1213>$9-(,$80-B/((,$<-0$/$;2/(,-N*($3+139:+13/$-,$H/04$ -+80-$-($0-,<*+,/B(-$9-($1*+80/18-$9-($)*+,-(($1*./01/($3$-($8:1+31$.2+313</($9-,3G+/8$/$ (M-H-18-&$ $ nDED$6$<-8313>$9-$;2/(,-N*($9-$(-,$</08,$-,$1*+,8382304$2+/$)*.3,,3>$9-$,-G23.-+8A$ H*0./9/$<-0$2+/$0-<0-,-+8/13>$8:1+31/p<*(P831/$</038403/$9-$1/9/,12+/$9-$(-,$</08,$ ,3G+/8403-,$9-($<0-,-+8$1*+N-+3A$/.B$2+$.4=3.$9-$q$<-0,*+-,A$;2-$83+904$(-,$H2+13*+,$ 9-$H-0$-($,-G23.-+8$3$-($1*+80*($9-($;2-$,M-,83<2(/$3$9-$0-,*(90-$-(,$92B8-,$9M3+8-0<0-8/13>$ ;2-$<2G23+$,*0G30$920/+8$(/$,-N/$-=-1213>&$ $ rif[\]D^sXtgY`YZ]ZD^ '+$8*8-,$(-,$.-,20-,$9M3+H*0./13>$3$1*.2+31/13>$;2-$92G23$/$8-0.-A$-($)*+,-(($)*./01/($ L/$9-$H-0$1*+,8/0$-($,2<*08$9-($R'S'T$/$(M*<-0/13>A$<-0$/3=u$L/$9-$.*,80/0J$(M-.B(-./$ 9-$(/$@+3>$3$2+/$0-H-0:+13/$/$(/$@+3>$'20*<-/v$/3=P$1*.$2+/$0-H-0:+13/$/($R*+,$'20*<-2$ 9-$S-,-+N*(2</.-+8$T-G3*+/($wR'S'Tx&$6$8/(($9M-=-.<(-$,-$138/$-($,-GI-+8J$ yz{|}~�y�z������������|�� $����� ��¡���¢£��¤¡¢¥���|� �����{¦�¡¢��§¨�©ª«¬©©­�®��«��¯�� """""$$"
+IMPULSA ENERGIA
+
+Millora de l'eficiència i gestió
+Gen Comarcal de l'enllumenat i edificis públics a
+
+de l'Alt Urgell V'Alt Urgell.
+
+2. El Consell Comarcal comunicarà a l'Ajuntament totes les incidències que es
+produeixin durant l'execució del contracte.
+
+3. Un cop executada l'actuació, l'Ajuntament tindrà dret a ser present en l'acta
+de recepció dels treballs.
+
+7.2. La gestió del pagament de l'aportació de l'Ajuntament es farà de la forma seguent:
+
+a. Si en l'adjudicació hi ha baixa, l'aportació de l'Ajuntament sobre aquesta part es
+reduirà en el mateix percentatge, pel que fa a les despeses d'inversió.
+
+b. El Consell Comarcal presentarà l'Ajuntament la liquidació corresponent del
+percentatge de cofinançament d'aquest com a ens local participant al projecte,
+que com a mínim serà coincident amb la certificació de despeses que es presenti
+a la Generalitat per la gestió de FEDER i a la Diputació de Lleida pel cas que
+sigui ens cofinançador.
+
+c. En la liquidació s'indicarà la part corresponent a despeses comuns
+
+d. Si l'Ajuntament considera que la liquidació de qualsevol de les despeses no és
+correcta, ho comunicarà formalment al Consell Comarcal indicant les raons de la
+seva oposició. A la vista d'aquest escrit, el Consell Comarcal resoldrà el que
+consideri adient.
+
+e. L'Ajuntament efectuarà el pagament de l'import resultant de la liquidació que
+presenti en Consell Comarcal en el termini de 30 dies a comptar de la seva
+recepció.
+
+Vuitena. Mecanismes de seguiment, vigilància i control de l'execució del conveni
+
+8.1. El seguiment ordinari de l'execució dels treballs per a qualsevol incidència es farà
+entre el responsable del contracte del Consell comarcal i el tècnic municipal designat a
+l'efecte.
+
+8.2. A petició de qualsevol de les parts es constituirà una Comissió de seguiment,
+formada per una representació tècnica-política paritària de cadascuna de les parts
+signatàries del present conveni, amb un màxim de 4 persones, que tindrà les funcions
+de fer el seguiment i el control del que s'estipula i de resoldre els dubtes d'interpretació
+que puguin sorgir durant la seva execució.
+
+Novena. Publicitat.
+
+En totes les mesures d'informació i comunicació que dugui a terme, el Consell Comarcal
+ha de fer constar el suport del FEDER a l'operació, per això ha de mostrar: l'emblema
+de la Unió i una referència a la Unió Europea, així com una referència al Fons Europeu
+de Desenvolupament Regional (FEDER). A tall d'exemple se cita el seguent:
+
+IMPULSA ENERGIA. Millora de l'eficiència i gestió de l'enllumenat i edificis públics a l'Alt Urgell. Aquesta
+actuació està cofinançada en un 5026 pel Fons Europeu de Desenvolupament Regional (FEDER) de la Unió
+Europea en el marc del PO FEDER de Catalunya 2014-2020, Eixos prioritaris 4 i 6.
+
+Le IE Generalitat de Catalunya vai
+Unió Europea Ú hi Departament de Governació LS
+Fons Europeu R . po FH Administracions Públiques
+
+de D pament Reg i Diputació de Lleida
+
+i Pes $o $o Pe Pre fe de
+
+be
+PE
+i
+
+Ge
+4
+Di
+DF
+Qi
 
 <!-- pàgina 8 -->
 
-�� 
-�� �����" ���� ��#" �! """"""""" %&'()$*+,&-.&/$0+1/234-.5$35*$'5*-.5*$0+1/64.'&217$8-5$24..5*94/:-1/$953$ 2461/&/;&'5/<$05$3&$=19-<&217$05$>3510&?$*1$*+5*2&-@$ ABCBDEFGHIJKDLIEG M8-5*<$24/N5/1$5*<&.O$5/$N1:4.$5/$3&$0&<&$05$3&$*5N&$*1:/&<-.&$1$'&/<1/0.O$3&$*5N&$ N1:P/21&$5/$<&/<$/4$*+,&:1/$935/&'5/<$5Q52-<&<$53*$24'9.4'1*4*$&**-'1<*$95.$35*$9&.<*$ *1:/&<O.15*?$1$5/$<4<$*5.O$N1:5/<$61/*$&$R$&/S*$&$24'9<&.$05$3&$0&<&$05$3&$T3<1'&$05$35*$ 25.<1612&214/*$5'5*5*@$$ $ U$5/$9.4N&$05$24/64.'1<&<?$35*$9&.<*$*1:/5/$&8-5*<$24/N5/1$05$24495.&217$1$2461/&/;&'5/<$ 5/$042-'5/<$5352<.V/12?$&$3&$0&<&$05$3&$0&..5.&$05$35*$*1:/&<-.5*$8-5$,1$24/*<1/@$ $ " $ 
+IMPULSA ENERGIA
 
-"""""$$"
+Millora de l'eficiència i gestió
+Gen Comarcal de l'enllumenat i edificis públics a
+
+de l'Alt Urgell V'Alt Urgell.
+
+També s'hauran d'incloure les mesures d'informació que corresponguin pel
+cofinançament de la Diputació de Lleida, si s'escau.
+
+Desena. Vigència
+
+Aquest conveni estarà en vigor en la data de la seva signatura i mantindrà la seva
+vigència en tant no s'hagin plenament executat els compromisos assumits per les parts
+signatàries, i en tot serà vigent fins a 5 anys a comptar de la data de la última de les
+certificacions emeses.
+
+l en prova de conformitat, les parts signen aquest conveni de cooperació i cofinançament
+en document electrònic, a la data de la darrera de les signatures que hi constin.
+
+Anar
+
+. IE Generalitat de Catalunya
+
+Unió Europea UI) Departament de Governació: LS
+
+Bons, Europeu t Regi i UA Admiimracions Públiques
+e
+
+Diputació de Lleida
+
+Ll

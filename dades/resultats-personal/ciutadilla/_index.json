@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25074",
+  "nom": "Ciutadilla",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://ciutadilla.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-12",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2023-62e411",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-06-09",
+   "url": "https://cido.diba.cat/oposicions/13575063",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/29/pdfs/BOE-A-2022-23682.pdf",
+   "fitxer": "documents/RP-2023-62e411.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "d8ed80bbd275a15a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2020-be9f18",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2020-10-26",
+   "url": "https://cido.diba.cat/oposicions/10336930",
+   "pdf": "https://www.boe.es/boe/dias/2020/07/20/pdfs/BOE-A-2020-8181.pdf",
+   "fitxer": "documents/RP-2020-be9f18.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "cba48c8436cf26e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

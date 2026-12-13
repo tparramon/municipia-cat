@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 8,
   "pagines": 1845,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 729924
  },
  "documents": [
   {
@@ -734,11 +735,11 @@
    "pdf": "https://media.seu-e.cat/acteca/4307330008/2021/8f05d6c1-6b92-46b0-a93e-2fa0b4f06bc7/acta_14_abril_2021.pdf",
    "fitxer": "documents/AP-2021-e10361.md",
    "pagines": 60,
-   "paraules": 20583,
+   "paraules": 23527,
    "sha256": "521d3534777c92ee",
-   "extraccio": "text-natiu",
+   "extraccio": "mixt",
    "estat": "extret",
-   "error": null,
+   "error": "5 de 60 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 60,

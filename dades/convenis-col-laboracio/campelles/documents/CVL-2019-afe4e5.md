@@ -12,935 +12,713 @@ font:
   pagines_text: 12
   pagines: 12
   sha256: "c45d5be6aae53a3a"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� <u>�� � � 
- � � � ������ !"#$� �%&'()*&+)*��,�</u> ,�� <u>�-�../�/�/0���1�/�,-�</u> /�//� <u>� � ��</u> 2343536�789�:4�4239;<9292=� � >?�@ABCD??�@AEFGHF?�ID?�JKLA??MCN�GDLGDCDBOFO�LD?�CDP�LGDCKIDBON�Q?R?ES�TDBUAG�>PIF?I�VKHFC�K� WKOXFYK?FN�FCCKCOKO�LDG�?F�CDHGDOZGKF�ID�?F�HAGLAGFHK[N�CDBUAGF�WKGDKF�\GFP�K�TFIPGB]N�DB�YKGOPO�ID� ?DC�^FHP?OFOC�HAB^DGKIDC�LDG�FHAGI�ID?�@ABCD??�ID�\AYDGB�ID?�IKF�_�ID�BAYDE`GD�ID�abcS�� � defghijklmijnoD�@FELD??DCN�GDLGDCDBOFO�LD?�CDP�F?HF?IDN�Q?R?PCOG]CCKE�TDBUAG�pAFB�qAGIFC�K� JKPN�FCCKCOKO�LD?�CDBUAG�pACDL�JPKr�K�WPsArN�CDHGDOFGK�omntefghijklmiju� � � 239v9w9236�4�xy34<5v4z�� � �>B�IFOF�a{�ID�EFK|�ID�abcN�YF�DBOGFG�DB�YK|AG�D?�JD|?FEDBO�}~>N�ab__N�ID?�VFG?FEDBO� hmhnnomtnimttnomnnnoektnomnnmtkjhnktnjkjklmijnomnokomnmiktnnkntkn tthmnhtknoekhmjmnokomnnmtnhktnmnomkntknomjknnntmnilmnmjkjktn ID�IDCL?D|FEDBO�PD�?F�IDCDBYA?PLDB�}�{�K�Jq�ababS� � >?�JD|?FEDBO�\DBDGF?�ID�VGAODHHK[�ID�qFIDC�ID�?F�~BK[�>PGALDF�}J\Vq�F�KBOGAIPO�BAYDOFOC� ltjnljkijnoemijmntmnhktnktnomjkkntknimmjkjnhmnmtnmiktmnn DBHFGGD|FOC�ID?�OGFHOFEDBO�ID�IFIDC�ID�HFGZHODG�LDGCABF?�FPGFB�ID�IDCK|BFG�PB�qD?D|FO�ID� LGAODHHK[�ID�IFIDCN�DB�D?C�CPLCKOC�PD�D?�LGALK�JD|?FEDBO�FK ]�A�IDODGEKBKS�DC� HAGLAGFHKABC�L¡`?KPDC�C[B�DBHFGGD|FIDC�ID?�OGFHOFEDBO�ID�?DC�IFIDC�LDGCABF?C�F�?DC�PF?C� jihink¢nminte£ljnomntknmknkjjkjn¤tku� � >?�J\Vq�DCOF`?DK �PD�D?�ID?D|FO�ID�LGAODHHK[�ID�IFIDC�CDGZ�IDCK|BFO�FODBDBO�F�?DC�CDYDC� PF?KOFOC�LGA^DCCKABF?C�KN�DB�LFGOKHP?FGN�F?C�CDPC�HABDK DEDBOC�DCLDHKF?KOrFOC�DB�D?�qGDO�K�?F� LGZHOKHF�DB�EFOMGKF�ID�LGAODHHK[�ID�IFIDC�K�F�?F�CDYF�HFLFHKOFO�LDG�IDCDBYA?PLFG�?DC�CDYDC� ^PBHKABCS� � ¥K ]�EFODK N�D?�J\Vq�LGDYDP�?F�LACCK`K?KOFO�PD�?DC�^PBHKABC�ID?�ID?D|FO�ID�LGAODHHK[�ID�IFIDC� mnijkjinm¦jmiklmijnknjk¢noehinijkjmnomnmmunfhmjknn¢nmmktlmijn FIKDBO�DB�D?�HFC�ID�LDOKODC�HAGLAGFHKABC�A�LDOKOC�EPBKHKLKCN�PD�DC�LAIDB�`DBD^KHKFG�ID?�CDGYDK� � �
+Exp. 856/2018
+
+CONVENI ENTRE EL CONSELL COMARCAL DEL RIPOLLÈS 1 L'AJUNTAMENT DE CAMPELLES
+PER A LA CONTRACTACIÓ AGREGADA DE DIFERENTS SERVEIS EN MATÈRIA DE PROTECCIÓ
+DE DADES
+
+Entitats que hi intervenen:
+
+El Consell Comarcal del Ripollès, representat pel seu president, ll-lm. Senyor Eudald Picas i
+Mitjavila, assistit per la secretària de la corporació, senyora Mireia Grau i Sadurní, en virtut de
+les facultats conferides per acord del Consell de Govern del dia 6 de novembre de 2018.
+
+L'Ajuntament de Campelles, representat pel seu alcalde, ll-lustríssim Senyor Joan Dordas i
+Riu, assistit pel senyor Josep Ruiz i Mufioz, secretari de l'Ajuntament.
+
+Antecedents i motivació
+
+1. En data 25 de maig de 2018, va entrar en vigor el Reglament (UE), 2016/679, del Parlament
+Europeu i del Consell, de 27 d'abril de 2016, relatiu al tractament de dades personals i a la
+lliure circulació d'aquestes dades i pel qual es deroga la directiva 95/46 i les normes estatals
+de desplegament que la desenvolupen (LO 15/1999 i RD 1720/2017).
+
+El Reglament General de Protecció de Dades de la Unió Europea (RGPD) ha introduit novetats
+molt importants, d'entre les quals cal destacar la necessitat que els responsables i
+encarregats del tractament de dades de caràcter personal hauran de designar un Delegat de
+protecció de dades, en els supòsits que el propi Reglament així ho determini. Les
+corporacions públiques són encarregades del tractament de les dades personals a les quals
+tinguin accés en l'àmbit de la seva activitat pública.
+
+El RGPD estableix que el delegat de protecció de dades serà designat atenent a les seves
+qualitats professionals i, en particular, als seus coneixements especialitzats en el Dret i la
+pràctica en matèria de protecció de dades i a la seva capacitat per desenvolupar les seves
+funcions.
+
+Així mateix, el RGPD preveu la possibilitat que les funcions del delegat de protecció de dades
+es contractin externament a través d'un contracte de serveis. Aquesta opció és especialment
+adient en el cas de petites corporacions o petits municipis, que es poden beneficiar del servei
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 2 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� �� � � 
+que ofereixi un ens supramunicipal -diputació o consell comarcal-, o permet optar per
+contractar els serveis d'entitats privades especialitzades.
 
-��� 
+2. Diversos municipis de la comarca, en la seva qualitat d'encarregats dels tractament de
+dades de caràcter personal, han traslladat al Consell Comarcal del Ripollès la seva inquietud
+davant la necessitat d'haver de donar compliment a la normativa vigent en matèria de
+protecció de dades i li han sol-licitat la seva col-laboració per afrontar les obligacions que se'n
+deriven, pel fet de no disposar de mitjans personals suficients en nombre i especialització per
+assumir aquestes obligacions. Principalment es detecta la impossibilitat de designar d'entre
+el personal de la corporació un delegat de la protecció de dades, així com el repte derivat del
+fet de tenir molt limitada la seva capacitat econòmica per fer-hi front.
 
-�
+Diferents consorcis de la comarca, com són el Consorci Servei Recaptació Cerdanya-Ripollès
+(integrat pel Consell Comarcal de la Cerdanya i el del Ripollès) i l'Agència de Ripollès
+Desenvolupament, ambdós adscrits al Consell Comarcal del Ripollès, el Consorci de Benestar
+Social del Ripollès, que està integrat pel Consell Comarcal del Ripollès i l'Ajuntament de Ripoll
+i està adscrit a aquest darrer, i el Consorci per a la protecció dels Espais d'Interès Natural del
+Ripollès -CEINR-, adscrit a la Generalitat de Catalunya, estan en la mateixa situació
+d'insuficiència de mitjans personals i materials per fer front a les obligacions derivades de la
+vigent normativa en matèria de protecció de dades.
 
-��� �� � � � � !�!"#!�$%#!�&#"$!�!&# #'$!(� � )*+,
-- �
+En aquest sentit cal posar de relleu que el propi Consell Comarcal del Ripollès, davant de
+l'entrada en vigor imminent del RGPD, va externalitzar aquest servei a l'empara de la
+possibilitat prevista en el propi Reglament, ja que en l'actualitat tampoc disposa dels mitjans
+materials ni personals, amb l'especialització requerida, per emprendre les modificacions
+derivades del Reglament i la futura Llei Orgànica de Protecció de Dades.
 
+No obstant aquesta la situació descrita, tots aquests ens queden obligats al compliment del
+RGPD.
 
-��� .�� �!"�/0 #�$%  1�� �� �� 2 � �3� ��4�4 ��5
-6��-�
+3. La Memòria de la Gerència de data 30 d'octubre de 2018, justifica la necessitat que el
+Consell Comarcal tramiti la contractació agregada del servei de delegat de protecció de dades
+i altres serveis connexos derivats de la normativa vigent en la matèria de protecció de dades,
+a la qual es podrien adherir tots els ajuntaments i consorcis públics de la comarca que així ho
+desitgin, a més de la pròpia corporació.
 
-� $"� �!!#�$%7"�$�$�8& #8�� �8#"�"#9��8:#�$�  
-���
-�
-�3�;
+Aquesta contractació agregada s'emmarca en les competències que el Consell Comarcal té
+legalment atribuides en matèria d'assistència i cooperació, que l'obliguen a prestar
+assistència tècnica, jurídica i econòmica als municipis, de conformitat amb allò que disposa
+l'article 28.1.a) del Decret legislatiu 4/2003, de 4 de novembre, pel qual s'aprova el text refós
+de la Llei de l'organització comarcal de Catalunya, amb la finalitat que en tots els municipis
+del seu àmbit territorial es duguin a terme, amb nivells de qualitat homogenis, els serveis, les
+activitats i les prestacions que, d'acord amb els articles 66 i 67 del Decret legislatiu 2/2003, de
 
-��-� < =#>�&�?� !�= #9#!�/0�!%�  
--�����
- ��
-@� �
+Document signat digitalment per:
 
-��A �
-�
-
-B
-� � 
- ��A
-1
-C�D 
-
-�!�$� �#8&!!#=# #�$�$!#9�$%� � ���  
-��1��� 
-���
-E��� � 
--�� ��
- ��
-
-��-�
-�F
-� � 3
-� C� � ,
- � 
-��� ����4 
-�G -
-�5
-�4 H5
-6� I
-1 �& �J!  �J8 �$� �J$K�#� �$ �L#&  :!M�#� %N9:#�$�L#&  :!� ,-�A� 
-��4�4 ��5
-6��4 
-��O � P# �$ �L#&  :!.�/0�!Q�#9�& �J!  �J8 �$ �L#&  :!�#� %NR08��5
-� #�!Q�$!#��/0!�$.�#� �J!#�&�� �&#>�$ !�S!&#!�$%T:!�U0 �$ � 5
-6�4VWX5� 
-���Y 
-��4H����
-�
-
-� $%#!0?##:#�$�8#R!�&! !�#�8# !�&�?� ���A
-1
-� 
--��� -
-1� 
--��6 
-�� 
-��C� � V��
-�� �� ��� 
-�4�4 ��5
-6�-�� %$��"#9�#88#�$ �LZ[\.�"�] #'�/0!�!"#�� % ��� 
-A
-
-� -
-��� 
-�51�@��� %0 #��
-��
-@� 8# !�#�&! !.�8=� %!&# #'#>�/0#$.�&�8&$� !�8$#?##!�  
--��51�
-�� �^
-�_ 12
-��D 
-��,C�� � X�A���
-
-� 
-�����A
-1��
-�� 5YD,C� + `*�a�b8c#�$� �Z:#�$�$�de�$%0=�$�fegh.�R0!#?#� �!!#��� 4�4 � 
-
-�� 
-�1 1�� -
-��1�� 
-��� � � -
-�� 
--��� 
--�-
-1���6 
-�� 
-��� ���� 
-�3 
- ���@�
-� 
-�iA
-��� ��
-E�3� 
-1
-��j��� F
-�  
-C� � N/0!�#>�99$�!%88�� !�8&:#!�/0� �J!  �J8 �k� 9 8�#=0l$!��8:#�$%!!#!:#�#�&#>.�/0� %= #90��&!� 
-6
-�6
-�@ E
-�
-�F
-��
-
-
-�� 
-�A�F��
-� m 
-�nCoCp��, �1
-
-�qrsst��q��-A ���m -��� � ��^
-��m 1
-B
-� ��4H�A��
-
-�����
-
-
-� ��2A
-�  
- 
-��1
-�� �A�
--��
-�31
-�� -
-�� 
--
-�
-�� 
-��m �A�� 
-�uu�
-�uv��, �1
-
-�rsst�� � �
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 3 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� �� � � 
-���
-���
-�������
-��� !� ���"� � #$%&'()*$$%&'+,-.,$%/*$%012'$$3)%45%$,%1(4*(.16%/7,8-*8,-%$,%/*+,(/,%/*$)%)*-9*1)%/*%2-'4*..16% /*%/,/*):%,+;%<(%1(4*-3)%.'+=%/7*)4,$91%*.'(>+1.%1%2-'.*/1+*(4,$:%/��
-� �� � 
-��?�*(%+,43-1,%/7,))1)43(.1,%1%.''2*-,.16% �� ��
-��?@AB��
+28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya,
+són de competència local.
 
-������ 
-���,%4-,95)%/7<(%.'(4-,.4*%/*%)*-9*1)�$71(4*-3)%1%$,%2-*/1)2')1.16%+')4-,4)%2*� ��
-���
-�1%$*)%2-*91)1'()%/7,/C<1)1.16%.*(4-,$14D,/,%/*%$,%E$*1% FGHIJ���� 
-�� 
-��K
-�AL �M KAN"�� � O���
-�PQ:%PPR%1%$7,2,-4,4%ST%/*%$,%U1)2')1.16%V/�
-��� KA� -*.'(*1W*(%$,%2'))1;1$14,4%/7,.'
-�
-��
+El Consell Comarcal del Ripollès té la intenció d'agregar la demanda dels serveis de protecció
+de dades, amb un interès comú d'estalvi econòmic i procedimental, donades les descrites
+competències del Consell Comarcal del Ripollès en matèria d'assistència i cooperació
+municipal, la possibilitat que atorga el RGPD de contractar les funcions del delegat de
+protecció de dades a través d'un contracte de serveis, l'interès i la predisposició mostrats pels
+municipis i consorcis de la comarca i les previsions d'adquisició centralitzada de la Llei
+9/2017, de 8 de novembre, de Contractes del Sector Públic (LCSP).
 
-��
-�
-��
-�� /7,/C<1)1.16%.*(4-,$14D,/,X%� � E7,-41.$*%PPQXY%/*%$,%E&Z[%*)4,;$*1W%C<*%$*)%.'-2'-,.1'()%$'.,$)%2'/-,(%.-*,-%.*(4-,$)%/*% 
-�\]�
-��"�O���� � 
-�\]�
-� ��A���I^����HI� ��_`A��@
-�L"�IHa��H�� ��HI������
-��
-�
+En efecte, els articles 227, 228 i l'apartat 10 de la Disposició Addicional 3ra de la LCSP,
+reconeixen la possibilitat d'acords entre les corporacions locals per dur a terme sistemes
+d'adquisició centralitzada.
 
-��
-� )7b,(%/*$*8,4%,$%&'()*$$%/*%c'9*-(X� � de�U7,$4-,%;,(/,:%$7,-41.$*%II����fTgPTSh:%/7S%/7'.4<;-*:%/*%0381+%i<-j/1.%/*$%)*.4'-% L �2-*9*<%C<*%$,%-*,$14D,.16%/7,.41914,4)%/*%.,-k.4*-%+,4*-1,$������ �l
-�
-��
-����L ��m
-�
+L'article 227.3 de la LCSP estableix que les corporacions locals podran crear centrals de
+contractació mitjançant acord de ple. En el cas del Consell Comarcal, mitjançant acord
+adoptat pel Ple de data 15 de maig de 2018, publicat al BOP de Girona núm. 104, de 30 de
+maig de 2018, totes les competències que en matèria de contractació corresponen al plenari,
+s'han delegat al Consell de Govern.
 
-�� 
-*)%>-8,():%'-8,(1)+*)%'%*(414,4)%2=;$1C<*)%/*%$,%+,4*1W,%,/+1(1)4-,.16%'%/7<(,%,$4-,%/*% 
-�
-��
-����n�n���
-�
-� /7*o1.k.1,%'%C<,(%('%*)%41(8<1(%*$)%+14i,()%43.(1.)%1/'(1)%2*-%/<-p��
-"�qr�� $7,2,-4,4%YX;s%/7,C<*)4%,-41.$*%2-*9*<%C<*%)1%$7>-8,(:%'-8,(1)+*%'%*(414,4%2=;$1.,%C<*%-*2% $7*(.k--*.%('%2*-4,(t%,%$,%+,4*1W,%,/+1(1)4-,.16%C<*%*$%o,:%$7*(.k--*.%)7b,%/*%o'-+,$14D,-% \]��"�� � ue�O� � 
-��?�
-m�v 
+4. D'altra banda, l'article 11 de la Llei 40/2015, d'1 d'octubre, de Règim jurídic del sector
+públic preveu que la realització d'activitats de caràcter material o tècnic de la competència
+dels Òrgans administratius, els organismes o les entitats públiques pot ésser encarregada a
+altres Òrgans, organismes o entitats públiques de la mateixa administració o d'una altra de
+diferent, sempre que entre les seves competències hi hagi aquestes activitats, per raons
+d'eficàcia o quan no es tinguin els mitjans tècnics idonis per dur-la a terme. Així mateix,
+l'apartat 3.b) d'aquest article preveu que si l'Òrgan, organisme o entitat pública que rep
+l'encàrrec no pertany a la mateixa administració que el fa, l'encàrrec s'ha de formalitzar
+mitjançant un conveni.
 
-� ����
-���� 
-������ �
-������
-�� 
-����
+5. El Consell Comarcal del Ripollès pretén col-laborar amb els municipis i consorcis de la
+comarca en el compliment de les obligacions derivades de la legislació vigent en matèria de
+protecció de dades i crearà una central de contractació als efectes de la tramitació de
+l'expedient de contractació agregada d'aquests serveis per tots aquells ens que així ho
+acordin.
 
-w��
-��
-�����
-�� $7*��
-,.4,.16%,8-*8,/,%/7,C<*)4)%)*-9*1)%2*-%4'4)%,C<*$$)%*()%C<*%,1Wj%b'% 
-"� �� #(%91-4<4%/7,C<*)4%+,-.%$*8,$:%$7Vi<(4,+*(4% �w�
-��
+En virtut d'aquest marc legal, l'Ajuntament Campelles està interessat a participar en el
+benefici que comporta la contractació agregada del servei de delegat de protecció de dades i
+altres serveis connexos derivats de la normativa vigent en la matèria de protecció de dades,
+amb la gestió del Consell Comarcal. L'Alcaldia de l'Ajuntament ha aprovat, en data 16 de
+novembre de 2018, encarregar al Consell Comarcal la gestió de la contractació agregada del
 
-��� ��
-��
-�
-��
-����
-���� 
-�
-��
-���
-����
-��
-���  ��16%/*$%&'()*$$%&'+,-.,$X%E7V$.,$/1,%/*%$7Vi<(4,+*(4�n�
-���Ix��  
-��HI�
+Document signat digitalment per:
 
-
-�� � 
-�����
-�
-��� � �
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 4 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� 
+servei del servei de delegat de protecció de dades i altres serveis connexos derivats de la
+normativa vigent en la matèria de protecció de dades.
 
-� �� � � 
-�� � 
-� �� �  ��
-��� � �
-� ���
-�� �� �  � � �� ���
-�������
-��� � � !"#$%& &� '()*'+&,-.*/0*&1*2&/345*4(&& 6+6+&789:;<;=><?@AB8CD>E;>@FBGH=>:;@E89I>9<@J>K=AGJ@>A:@FJ>;:@<@8CA<KGE<89:@F>@A>:@LGJ;:@:<K9G9;:@ >9@J>AGE<M@G@AB>9ENJJ>E@H=>@ABOD=9;GP>9;�Q
-�
-�R
+En virtut de tot això, les parts subscriuen aquest conveni amb subjecció als seguents
 
-�R
-� 
-�S
+PACTES:
 
-���
-� EJ>GE<M@FB=9G@E>9;JGA@F>�� 
-�� � 
-� �� �  ��
-� �� � �
-����
-�� �� �  �T� �
-�� 
-�� � �U@G@V<@FB8C;>9<J@=9@>:;GAI<@ �� 
-�� � 6+W+�XA@789:>AA@78PGJEGA@;JGP<;GJN@AB>?L>F<>9;@L>J@G@AG@E89;JGE;GE<M@GKJ>KGFG@F>A@�� FB=9@F>A>KG;@F>@LJ8;>EE<M@F>@FGF>:�� � 
-��<@E89:8JE<:@H=>@:BY<@ Z��Z[� � �
-��
-��\� ]�^9V8JPGJ@<@G::>::8JGJ@GA@J>:L89:GCA>@8@G@AB>9EGJJ>KG;@F>
-���
-�
-� H=>@:B8E=L<9@F>A@;JGE;GP>9;@F>@A>:@8CA<KGE<89:@H=>@>A:@<9E=PC><?<9@>9@I<J;=;@F>A@_`ab@ <@FBGA;J>:@F<:L8:<E<89:@F>@LJ8;>EE<M@F>@FGF>:@F>@AG@c�� ]�d�A@E8PLA<P>9;@FBGAAe@H=>@F<:L8:G@>A@LJ8L<@_`ab@<@FBGA;J>:@F<:L8:<E<89:@F>@ � �  � �
-�c� � f�Q�� 
-� 
-� �� �  �� ��� ;G:H=>:@FBG::>::8JGP>9;@<@:=L>JI<:<M@>9U@>9;J>@FBGA;J>:U@A>:@:>Kg>�[\� ]�R
-� ��
-�
-���
-� �
-� �Q
-� h�� � �  � ]�i Q� �
-��T � 
-�� ]�j
-� �
-� �Q
-� Q� �
-����
-�
+Primer. Objecte del conveni
 
- � 
-� �  � ]�� ��
-��� � � �� TQ� Q� �
-�
-��
-��
-� �� � � ]�b<::>9k@<@<PLAG9;GE<M@F>@P>:=J>:@FB<9V8JPGE<M@GA:@Q�
-�� � � ]�X:;GCA<P>9;@F>@P>EG9<:P>:@F>@J>E>LE<M@<@K>:;<M@F>@A>:@:8AlA<E<;=F:@FB>?>JE<E<@F>@FJ>;:@ �� 
-�� ]�mGA8JGE<M@F>@A>:@:8AlA<E<;=F:@FB>?>JE<E<@F>@FJ>;:@L>J@LGJ;@F>A:@<9;>J>::G;:n� ]�789;JGE;GE<M@FB>9EGJJ>KG;:@F>��
-�
-�� 
-���� T ��
-�
-�
-�
-]� � �
+1.1. Constitueix l'objecte d'aquest conveni regular els drets i obligacions de les parts signants
+en relació a l'encàrrec que l'Ajuntament formula al Consell Comarcal del Ripollès, per a la
+creació d'una central de contractació del servei de delegat de protecció de dades i altres
+serveis connexos derivats de la normativa vigent en la matèria de protecció de dades, així
+com la tramitació del corresponent expedient de contractació, a fi d'obtenir un estalvi
+econòmic i procedimental.
+
+1.2. El Consell Comarcal tramitarà l'expedient per a la contractació agregada del servei extern
+d'un delegat de protecció de dades per cadascun dels municipis i consorcis que s'hi
+adhereixin, que haurà de donar compliment a les tasques seguents:
+- — Informar i assessorar al responsable o a l'encarregat del tractament i als empleats
+que s'ocupin del tractament de les obligacions que els incumbeixin en virtut del RGPD
+i d'altres disposicions de protecció de dades de la Unió Europea.
+- Supervisar el compliment d'allò que disposa el propi RGPD i d'altres disposicions de
+protecció de dades de la Unió.
+
+Aquestes funcions genèriques del delegat de protecció de dades es poden concretar en
+tasques d'assessorament i supervisió en, entre d'altres, les seguents àrees:
+
+- — Compliment de principis relatius al tractament, com els de limitació de finalitat,
+minimització o exactitud de dades.
+
+- — Identificació de les bases jurídiques dels tractaments.
+
+- — Valoració de compatibilitat de finalitats diferents de les que van originar la recollida
+inicial de dades.
+
+- e EXistència de normativa sectorial que pugui determinar condicions de tractament
+específiques diferents de les establertes per la normativa general de protecció de
+dades.
+
+- — Disseny i implantació de mesures d'informació als afectats pels tractaments de
+dades.
+
+- — Establiment de mecanismes de recepció i gestió de les sol-licituds d'exercici de drets
+per part dels interessats.
+
+- — Valoració de les sol-licituds d'exercici de drets per part dels interessats.
+
+- Contractació d'encarregats de tractament, inclòs el contingut dels contractes o actes
+jurídics que regulin la relació responsable-encarregat.
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 5 -->
 
-� 
+Y Consell Comarcal
+ad
 
-� 
+f
 
-� 
+el Ripollès
 
-� �� � � 
+Identificació dels instruments de transferència internacional de dades adequats a les
+necessitats i característiques de l'organització i de les raons que justifiquin la
+transferència.
 
+Disseny i implantació de polítiques de protecció de dades.
 
-��
-  �� 
-�
- 
-��� ��� �� !"�#�$%&'()��#�$���* 
+Auditoria de protecció de dades.
 
+Establiment i gestió dels registres d'activitats de tractament.
 
-�� 
-+� �,
--�
-�
-. 
-��./ 
-��. 
-��+� �0
- 
-��. 
-��+� �12$3��')�#$�'�#%4�#�35� �06
+Anàlisi de risc dels tractaments realitzats.
 
-��
-��   �
- 7 +� �. 
-�����. 
-�����
--�
-�. 
-�� �.� ���
-�
-� ��   +� �. 
-�����8  ���
-�
-� ��   +� �9 :
- ��.
- ��8 
-��;
+Implantació de les mesures de protecció de dades des del disseny i protecció de
+dades per defecte adequades als riscos i naturalesa dels tractaments.
 
-��8  ���<� $&�$%4$")�#$��=�$�#��$$2�#$�>��$�=&#3�#�  
+Implantació de les mesures de seguretat adequades als riscos i naturalesa dels
+tractaments.
 
+Establiment de procediments de gestió de violacions de seguretat de les dades,
+inclosa l'avaluació del risc per als drets i llibertats dels afectats i els procediments de
+notificació a les autoritats de supervisió als afectats.
 
-��� 
-  ��.;
+Determinació de la necessitat de realitzar avaluacions d'impacte sobre la protecció de
+dades.
 
-��  +� �, 
+Realització d'avaluacions d'impacte sobre la protecció de dades.
 
-���
-  ��
- 7�;
-�%3=�&2�$�=&)�#� +� �?$()�#%4$"&�#%3=�&2�$�=&)�#�##5� �@
-�:�� 
-  ��.;
+Relacions amb les autoritats de supervisió.
 
-+� �. 
-��.8��
-�
-�
-:
+Implantació de programes de formació i sensibilització del personal en matèria de
+protecció de dades.
 
- 7
-��.�� 
-�� . 
-��+� � ,�
-  �:��@AB,<��.
+De conformitat amb el RGPD, la posició del delegat de protecció de dades comporta el
+seguent:
 
-��8 ��. 
-���. �� 8C D� �E�. 
+La participació de forma adequada i en temps oportú, en totes les questions relatives
+a la protecció de dades de caràcter personal.
 
-.
-����
-�� .�. F<��  ��C 
-� 
-;� ��. 
-����6 �.+� �@:��7 ��.:��8 <��G6��
+Rebre el recolzament del responsable o encarregat, que haurà de facilitar-li els
+recursos necessaris per al desenvolupament de les serves funcions.
 
- 
-�� �
-�.��;. ���;�
-+� �H&�2�=�")��$$I�!"�>�>J�$�#4&$"=3�#%!"� >"&���&��#"K��&�=$�=&2$�&�$%8 �.�� $&#�32�$%L�#%!"�>"&5� �@
-�. �
-  ��M� �
-;�*6
-�:��.:�� 8 +� � 9�����
-�
-�
-8��8 ��. 
-��<��   �
-6<���/
-<�� �8C D� N�OP$�#�$�")��3J�#�=&)�#�##�#�$%�=Q2$�#�!"J�� 5�?#)R�4)��#=)�#$�>&3"$R�&$S$"#�#%�� #&"3�3&�=�$%�#�!"J��+� N�@;
+No rebre cap instrucció en allò que fa referència al desenvolupament d'aquestes
+funcions i a no ser destituit ni sancionat pel responsable o l'encarregat per causes
+relacionades amb l'exercici d'aquestes funcions.
 
-�
-�. 
-��  <�;
-�
-� �6�:� �� � 
+Rendir comptes directament als més alt nivell jeràrquic amb el responsable o
+encarregat.
 
-�:��+� N�@;
+En el marc de les funcions relacionades assignades al delegat de protecció de dades, el
+contracte inclourà, com a mínim, les tasques seguents:
 
-��.
- ��� 
-;�� .
-�� 
-��. 
-�� +� N�@8
- ��� 
-;
-  ��   +� � �
+Anàlisi de la situació en matèria de protecció de dades de l'ens públic de què es
+tracti. Redacció, revisió i adaptació dels formularis, sol-licituds d'interessats i
+documents emesos per l'ens de què es tracti.
+
+Revisió i adaptació de contractes, convenis i altres encàrrecs amb tercers que tenen
+incidència sobre les dades.
+
+Revisió del compliment de la normativa de transparència en matèria de protecció de
+dades.
+
+Registre de les activitats de tractament.
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 6 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� �� � � 
-���������� � �!"#$
-%�$�
-&%$
-%��'(�
-(# (��)
-*'$
-%��'&� 
-&%$+&�# &%� ,�-� � �.(((( &
-%�)%$#�&�'&�) * &)$/��0#1�(�% &)%$2�($"&%�#&�* (&�$�#� )%&)%��  1)$&3� �4���5�6��7��89�:��; � �.&*%&)$/�$�)
-*'$
-%��'&�#%# &�<'$�= ">$)&��? %))$/��@&(��0#&'(+'� ��-����A���� � B CDEFGHBIJDKKLMFKNBOPQROBSDTBUFGNJVUNDBWLDBDGBDTBKDLBOFODGNBDKBXFJOVTRNYRB B ZH[HB\'�* ((#*(%�
->]$
-�&#&'�* �&�'&�* (%&)$/�'�( +$�%&''&%�&'�?&)%�^3_2�&% $`#a`'�&� ���-�:,�&�'&�)% &)%&)$/�&" "&&2�b(�'�("c%d� � e�fFGKDTTBfFOVJUVTBSDTBgRMFTThKi�j kl9�mn;5�o�pqr � � e�fFGKFJURKiB e�s( )$�! +$�t)&*%&)$/�s &u&evA�wxyvxvz{�j 899�mn;5�o�pqr � e�rA��|��vA�wr|vz{�j jk9�mn;5�o�pqr � e�x��}�y��vA�wx}yvz{�j 899�mn;5�o�~.3� e�x��pA���vA�wxpvz{j 899�mn;5�o�pqr � � e�LGNVODGNKiBB e�4�99�:6��l9�mn;5�o�pqr �� e�|�98��8999�:6��8 999�mn;5�o�pqr � e�|�8998��l99�:6��8l99�mn;5�o�pqr �� e�b(��^�&`$%&�n��v��l999�mn;5�o�pqr �� � \'(�*')(� "#'& (��'&�)% &)%&)$/�* +# &�&0#(%(�$
-* %(�)
-�&�
->]$
-(�$�
-b(� * &�( �
-$'' &%(�&�'&�`&$]&3�\'�)% &)%��* +# >� +$($/��* #(3� � ZHZHB��,���-�-��)% &)%2�(�*   &%& >��^_�&)%# (� (#&'(3�� � <��&�* (%&)$/�'�( +$�(�* #$ >�&�$&�^�'�
-(�("c%�&'��'&�&%&��'&�  
-&'$%&)$/�'�)% &)%3�� � �-��-�:,�����6������ ��A���6��5������� ��8�����������-�3� � �-A5�:��������% $ �&�'&�&%&� ��A���-��5��-����� � �
+e Informe d'avaluació d'impacte i document descriptiu de les mesures de seguretat.
+
+e Seguiment i manteniment de les mesures de compliment de la normativa durant
+l'exercici que correspongui.
+
+e Assessorament continu a la corporació de què es tracti, designant una persona i un
+contacte de referència.
+
+e Formació a la plantilla, amb un mínim de 10 h durant l'any.
+
+e Adaptació i compliment de la futura Llei Orgànica de Protecció de Dades o qualsevol
+altra norma que resulti d'aplicació en matèria de protecció de dades.
+
+Segon. Pressupost màxim del contracte que en el seu moment es formalitzi
+
+2.1. El pressupost màxim anual per a la prestació del servei detallat al Pacte 1.2, atribuible a
+cadascun dels ens que s'adhereixin a la contractació agregada, és el seguent:
+
+- — Consell Comarcal del Ripollès: 2.450 €/any, més IVA.
+
+- Consorcis:
+
+- — Consorci Servei Recaptació Cerdanya-Ripollès (CSRCR): 2.100 €/any, més IVA.
+- — Agència de Desenvolupament del Ripollès (ADR): 2.240 €/any, més IVA.
+
+- — Consorci de Benestar Social del Ripollès (CBSR): 2.100 €/any, més IVA.
+
+- — Consorci Espais d'Interès Natural del Ripollès (CEINR):2.100 €/any, més IVA.
+
+- — Ajuntaments:
+
+- — Fins 300 habitants - 750 €/any, més IVA.
+
+- — De 301 a 1000 habitants - 1.000 €/any, més IVA.
+
+- — De 1001 a 3500 habitants - 1500 €/any, més IVA.
+
+- — Més de 3501 habitants /cas de Ripoll - 5000 €/any, més IVA.
+
+Els plecs reguladors de la contractació preveuran aquests imports com a màxims i només
+podran ser millorats a la baixa. El contracte no preveurà revisió de preus.
+
+2.2. El preu màxim anual pel qual s'adjudiqui el contracte, es prorratejarà en 12 factures
+mensuals.
+
+L'inici de la prestació del servei es produirà a dia 1 del mes seguent al de la data de la
+formalització del contracte.
+
+Per aquells ens que s'adherexin a la contractació agregada amb posterioritat a la data d'inici
+de la vigència del contracte amb l'empresa adjudicatària, el contracte es començarà a prestar
+a dia 1 del mes seguent al de la data de la formalització d'aquest conveni.
+
+En consequència, l'adhesió a la contractació agregada en un moment posterior a la data
+inicial de vigència del contracte que es formalitzi, comportarà que a l'ajuntament o consorci
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 7 -->
 
-� �� � �� 
-�������� � �
-����� � � � !"#$%$&'(&)*$+,")$%-�.��
-�-��� /0'(1+$ 1+� ��2� �� ��!/%3($/%#$&'(&)3()%/%!"4*&) 1+%&% 5�6� � � 789:89�;<=>?@:>ABC�D8�=8C�E@9FC� � G�;<=>?@:>ABC�D8=�HABC8==�HAI@9:@=� � J�K-����5� ���5������ 5� ���������5����� !"4+**)L%&%&$&#M%!"%$%+4+#%/#% (1)*)!)#%)%*41#4"*)#%&%/$%*4 $"*$%3(%#N� N�� � J�O"$ )+$",%/P!&)1+%&%*415������ 5���� ������ 5��� � J�K-���� ��5������ ��.2������N���5�6� � J�Q-�� R����
-� -��� 5�S� �$&4!+$"%/#%&*)#)41#%)%&)*+$"%/#%)1#+"(**)41#%1*##,")#%$%T)%&$##U("$"%/$% �5��� 5� � � J�V-����%/ !"#$%3(%"#(/+)%$&'(&)*$+,")$%)%/#% (1)*)!)#%)% *41#4"*)#%3(%#$&W"��� � J�X-�/) !4"+%&%/#%T$*+("#%3(% 1#($/ 1+% +)%/ !"#$%$&'(&)*$+,")$� � � ��� Y � 5�����Z[��� ���� ���� 5� � � �;<=\]^_\`abcdecfg^hiaj^keaj� � J�$!"4l$*)L%)%T4" $/)+m$*)L%&$3(#+%*41l1)%*4 !4"+$%/$&W#)L%$%/$%/)*)+$*)L%$U"U$&$% ����� 5���������� 5����� 5���
-�-��K�K� � J�V�����
-��.2���-�.��
-� �� � �
+f
+
+Y Consell Comarcal
+ad
+
+el Ripollès
+
+se li apliqui el contracte en tots els seus extrems, pel temps que resti de vigència del
+contracte.
+
+2.3.
+
+L'empresa adjudicatària emetrà factures mensuals, que girarà directament a
+
+l'Ajuntament, per la dotzena part del preu anual pel qual s'adjudiqui el procediment de
+licitació conjunta.
+
+Tercer. Obligacions de les parts
+
+3.1. Obligacions del Consell Comarcal
+
+Crearà una central de contractació per a la licitació del servei de delegat de protecció
+de dades i altres serveis connexos derivats de la legislació vigent en matèria de
+protecció de dades, per a tots els municipis i consorcis de la comarca que s'hi
+adhereixin.
+
+Tramitarà l'expedient de contractació del servei de delegat de protecció de dades i
+altres serveis connexos en matèria de protecció de dades.
+
+Comunicarà el resultat del procediment de contractació i el contingut del contracte
+que es formalitzi , a tots els ens adherits a la licitació conjunta.
+
+Nomenarà un responsable del contracte al qual correspondrà la seva supervisió, així
+com adoptar les decisions i dictar les instruccions necessàries a fi d'assegurar la
+correcta execució de la prestació pactada.
+
+Actuarà com a intermediari entre l'empresa que resulti adjudicatària i els municipis i
+consorcis que s'adhereixin al contracte.
+
+Pagarà l'import de les factures que mensualment emeti l'empresa adjudicatària pel
+servei prestat a la pròpia corporació, dins del termini de 30 dies a comptar des de la
+data de la seva presentació.
+
+3.2. Obligacions de l'ajuntament
+
+L'aprovació i formalització d'aquest conveni comporta l'adhesió a la licitació agregada
+del servei de delegat de protecció de dades i altres serveis connexos derivats de la
+legislació vigent en matèria de protecció de dades que tramitarà el Consell Comarcal.
+
+Assumir les condicions del contracte que es formalitzi, tal com està definit en aquest
+conveni.
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 8 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� 
+- — Acceptar íntegrament el contingut dels plecs de clàusules administratives particulars i
+del plec de prescripcions tècniques, així com de les valoracions efectuades, les
+propostes d'adjudicació i la resta de decisions preses per la mesa de contractació.
 
-� �� � � � 
-� 
- ��  �����
- 
- �
- 
-�� ���� �
-����
+- o Acceptar la realització unificada de la tramitació del procediment fins que s'adjudiqui
+i posteriorment es formalitzi el contracte.
 
-� 
-�� !" #$%&$'($)*&*)+#)#,&#" !&#$"#$"*) )- #" " #"#,&#." &#$"#*-!&*!&*)+/#� � �0**"!&#,&#"&,)!1&*)+#(-)2)*&$&#$"#,&#!&.)!&*)+#$",#*"$)."-!#2)- #3("# %&4� �  ��
- 5�� 
- 6�� � �0  (.)#," #" ,(*)- #$%&$'($)*&*)+#"-#!! #", # "( #!"." #)#*-$)*)- 7#)#,&# 8�� 
- ��
- �
- � ��6� � � 
-���� 
-�� �
- 
- ��
-�
-��  
- �
-9�
-�
- 
-� ��� �
-��9
-���� �� :) !&#"*-;.)*# "%-#$"):)-���
-�
-  
- � 6� � �<&=&#,%).!#$"#," #2&*!(" #3("#."- (&,."-!#"."!)#,%"." &#&$'($)*&!>)&7#$)- # � ��?@��A �
-� 
-���
-�
- 
-��
-�
-� 
-86� � �B
-�
-�
-���
-�
-8��
-�� ��
-� 
-� 8�� 
- ����
-�C�C
+- Assumir les resolucions d'adjudicació en tots els seus termes i condicions, i la
+perfecció del contracte en aquests mateixos termes i condicions.
 
-�
-�
-�� �6� � �D&#2.&,)!1&*)+#$%&3(" !#*-:"-)#*.!&�3("#,%4 
- �E
-��
- � ,%&$F" )+7#*.#&#.G-).7#$(&-!#", #$ #&-H #$"#:)=I-*)&#)-)*)&,#$",#*-!&*!"#3("#" # 2.&,)!1)/#J-#*& #3("#,%&$F" )+# %"2"*!(K�
-9�  
- �
-�
-�
- 5
-8��  
- "7#,%4 
- � 
-�9
- �
-�
- �
-�
-�
-E8���
-�� 
-�
- 
-���
- 5�� ���
-L�
-�� 
- 6� M NOPQRSMTUQVWPXYZM[\M]PM[\^U\^PMM _`"#,&#`& "#$%&3(" !#*-:"-)7#,%&:&*)+#)#$)  )*)+#$"#,&#$" " &#&
-�
-���a�  9�� 
- �
-9�
-b��
-��
- �c�" -#&#,%0'(-!&."-!6�� � D%0'(-!&."-!� %E
-�� �
-�":"("#"-#",#"  ( !#$"#,%"d"*)*)#efgh����  ���i@i@��i@ij�
-�
- 
-�
-��� �
-� �
+- —Adoptar el compromís de dotar els pressupostos afectats per la vigència del
+contracte, amb la partida suficient per fer front a les obligacions que des del punt de
+vista econòmic se'n derivin, i en la quantitat suficient.
 
-� ��� �� 
-9��kl@�m7#.n #gop7o�m7#*" -"-!#&,#eg#q#$%rs07#3("#  
-�� �  
-����t@kl�m/� ��%F&(>#$%&$!&#"-#",#  ��
-�
- �6� M uYvwOxSMyQVX\[Yz\vRMM {�D%0'(-!&."-!#" #*.."!#&#,%&:&*)+#"#&*$#$",#<,"##$|&3�b
-��� � 
-� 
-��
-�8��
-�
-�
+- — Pagar l'import de les factures que mensualment emeti l'empresa adjudicatària, dins
+del termini de 30 dies seguents a comptar des de la data de la seva presentació.
 
-�
-���� �� 
-��
-�� �� 
-8����
- �� 8��
-��  ����
- 
-�� 8��
-6�� � �
+- — Designar una persona dins de la corporació que faci el seguiment de la correcta
+execució del contracte i que comuniqui al Consell Comarcal qualsevol incidència que
+es produeixi.
+
+- La formalització d'aquest conveni comporta que l'Ajuntament haurà de mantenir
+l'adhesió, com a mínim, durant els dos anys de vigència inicial del contracte que es
+formalitzi. En cas que l'adhesió s'efectui amb posterioritat a la formalització del
+contracte, l'Ajuntament estarà obligat a mantenir la seva adhesió fins, com a mínim,
+la data en què finalitzi el termini dels dos anys inicials del contracte.
+
+Quart. Aprovació de la despesa
+Sobre la base d'aquest conveni, l'aprovació i disposició de la despesa anual màxima que li és
+repercutible, de conformitat amb allò que disposa el pacte Segon, correspon a l'Ajuntament.
+
+L'Ajuntament s'haurà de comprometre a preveure en el pressupost de l'exercici 2019 i en els
+pressupostos dels exercicis 2020 i 2021, la partida necessària per fer front al pressupost anual
+màxim que li pot ser imputable de 750 €, més 157,5 €, corresponent al 21 26 d'IVA, que
+resulta un import total màxim de 907,5 €. Aquest compromís l'haurà d'adoptar en el
+moment que aprovi aquest conveni.
+
+Cinquè. Procediment
+
+a) L'Ajuntament es compromet a l'aprovació per acord del Ple o d'aquell òrgan que en tingui
+la competència, de la disposició de la despesa anual necessària, que serà un requisit previ
+essencial per iniciar el procediment de licitació del servei de delegat de protecció de dades i
+altres serveis connexos en matèria de protecció de dades.
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 9 -->
 
-� 
+f
 
-� �� � �� 
-� ���� �!��"#$%�&'�($# �$� �
-�)*+�,�- . /�01 -�)*+�
-� 
-23�, �* �4 4,�� � -�, �1*5-��)*-)-�01 �
-�64*� * 4�01 -�4 -+7��3�
-�),
-�  �!8�9:&��!&���##�#��;##<�=$##<>�?-�@� 
-� *�3@�, �A� -)-�, -�, �
-�,�01 � 
-�B)*- 
+Y Consell Comarcal
+A del Ripollès
 
-�B)
-�5).�01 -�)*. *7�5 � *� 
-�5) , *�, �)*+/� CD�E� �!��"#$%�F#'�� ��!$�7�, �)*)� � 
-�5) , *�)*1
-�01 � -�7��
-�
+b) Amb el certificat d'aquest acord, el Consell Comarcal del Ripollès elaborarà l'expedient per
+a la contractació d'aquest servei. Aquesta contractació la realitzarà de manera agregada amb
+la resta de municipis i consorcis que li hagin encarregat aquesta gestió, i triarà la modalitat
+contractual més favorable d'acord amb el seu criteri i la legislació d'aplicació. Es fixa el
+termini màxim de 2 mesos des de la data que el Consell Comarcal aprovi aquest conveni, per
+iniciar el procediment de contractació.
 
-)�) �, -�, 
-�51*�, �.-�, � 01
-G5 17��)
-23� 
-�) -5)* *�)* /� D�E� �!�! #'��H1* *�F##<�9!#I#<�#� # ;�� )* ��*�, �
-�5 -+�, 
-�- . /� D�J�9#<�#:�� #<�;;��'��!��! � ;;�#�K'��#9  *-�1*5-��)4*- -7�)��1
--�� -5)*-
- -�, 
-� -5 1�54 */�?
-�54 *�- 3� *-1
-/� �?
-�B)*- 
+c) El Consell Comarcal del Ripollès adjudicarà el contracte a l'empresa que, de conformitat
+amb el procediment contractual que es tramiti, faci la millor oferta des del punt de vista de
+qualitat-preu, i formalitzarà el corresponent contracte.
 
-�B)
-�, 
-�L5)
+d) El Consell Comarcal comunicarà a l'Ajuntament l'adjudicació, formalització i contingut del
+contracte i l'inici de la prestació del servei.
 
-M-�. 
+e) La facturació derivada d'aquesta contractació agregada es durà a terme de manera
+segregada i s'adreçarà als diferents municipis i organismes, com a titulars i responsables del
+respectiu pagament. El pagament serà mensual.
 
-3� 
-�)5
- *�, 
--�  -�)*1
--�G-
-2*� -�-01 -�, �
-N 5 -�01 � -1
-�,H1,3G�� 
-23�1*�- 41 *�, �
-N @ 1+�  >�O!&8�'�!��# � �!$�F#'#�#�� H1* *-��)*-)-�5 ��)-� 
--�  -�01 �-41*� 
+f) El Consell Comarcal del Ripollès vetllarà el compliment dels termes contractuals -fiscalitzant
+les tasques de l'empresa que resulti adjudicatària- i realitzarà un seguiment de l'execució
+contractual. També actuarà com a interlocutor entre l'empresa adjudicatària i els
+ajuntaments i consorcis per a tots els temes que siguin rellevants en la gestió del servei.
 
- .*-� *�
-�4 -+�, 
-�- . /�� 4D�JPF ! �#; '� '# *�1*�5 -)*� -5)*-
- �, 
-�)* �01 � '�!��# �!&�� �!�#�! #'��!$�F#'#� -�- . -�*  ---7� 01  *-��)*-1
- -/�� � � QRSTUVWXYZ[R\]SVZ^_VY`X^abXSZVZcdecR[ZfgbRZVV J!$�# '�&4+�)*1
-�, �5 -� 
--�- . -�, *-� *�01 -�)*. *�� PF ! 7��!&��$�#�� ## �9#(� �� >�� � JPF ! �, -4*3�*  --3 *�1*�5 -)*� -5)*-
- �, 
-�)* �01 � )1*3�
-�B)*- 
+g) L'Ajuntament designarà necessàriament una persona responsable del contracte que
+actuarà com a interlocutor amb el Consell Comarcal i comunicarà a l'empresa adjudicatària
+les seves necessitats, requeriments i consultes.
 
-�B)
-��13�)��* 
-)1)��01 -/��01 -�5 -)*� , -4*,�5 �H1* *�'� ;��! #��!$�F#'#�� - . -�*  ---7� 01  *-��)*-1
- -/�� � JPF ! �613�, �54��
-N 5 -�,H1,3� *� 
-� *�3@�, � *�, -7� *� )5
- *�, �
-�h
- �ijkAlil7�, �j�, �H1
-)
-7�, �),+�, �
-�h
- �mkAlln7�, �A�, � !&�$���&#( ��!��#� ��!#� �� )5 )*-�) 
--/�� � QXfTUVQXoeR^X]fVRVR][RcT][RXSVV ?
-� -5)*-
- �, 
-�)* �, -4*�5 
-�B)*- 
+Sisè. Relacions amb l'empresa adjudicatària
+L'empresa tindrà l'obligació contractual de prestar els serveis definits en aquest conveni a
+l'Ajuntament, d'acord amb el preu i les condicions fixades en el contracte.
 
-�B)
-�3�
- -�-01 -�, �- 41 *�� )*)
-�, 
--�),-�)*1
--��
-N 5 -�,H1,3�p.
-,+�, �1 -7� )5
- *�, �)5)-)-7�*,M* -7� //� � � �
+L'Ajuntament designarà necessàriament una persona responsable del contracte que
+comunicarà al Consell Comarcal i actuarà com a interlocutor amb aquest. Aquesta persona
+designada per l'Ajuntament serà l'encarregada de comunicar a l'empresa adjudicatària les
+seves necessitats, requeriments i consultes.
+
+L'Ajuntament haurà de pagar a l'empresa adjudicatària en el termini màxim de trenta dies, en
+compliment de la Llei 15/2010, de 5 de juliol, de modificació de la Llei 3/2004, de 29 de
+desembre, per la qual s'estableixen les mesures de lluita contra la morositat en les
+operacions comercials.
+
+Setè. Seguiment i incidències
+
+El responsable del contracte designat pel Consell Comarcal farà les tasques de seguiment i
+control dels acords contractuals amb l'empresa adjudicatària (Validació de factures,
+compliment de compromisos, incidències, etc.).
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 10 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� 
+Així mateix, a través del contracte el Consell Comarcal implantarà sistemes de seguiment i
+supervisió, a fi de garantir-ne el degut compliment i qualitat en l'execució, tals com sistemes
+de control de l'obligada formació al personal de les corporacions, lliurament de models,
+enquestes periòdiques de satisfacció i reunions de seguiment.
 
-� �� � � 
-�
-�
-��
-��� 
+L'Ajuntament també exercirà el control de l'execució del contracte al seu ens, a través de la
+persona que designi a l'efecte (Pacte Sisè). Aquesta persona comunicarà al Consell Comarcal
+del Ripollès les incidències que es derivin del desenvolupament de l'execució del contracte
+perquè en tingui coneixement i constància administrativa per a una possible resolució.
 
-� 
+Vuitè. Incompliment de les obligacions derivades d'aquest conveni
 
-� �� �� �
-���
+8.1. En cas que l'Ajuntament incompleixi de manera reiterada el termini establert per al
+pagament de les factures que mensualment emeti l'adjudicatària, haurà de fer front als
+interessos corresponents, així com a les consequències que puguin derivar-se en aplicació de
+les previsions dels plecs.
 
-���  ��
+8.2. En primera instància les parts es comprometen a resoldre de forma amistosa les
+possibles controvèrsies que es puguin originar en la interpretació o aplicació d'aquest
+Conveni. Si no fos possible, atesa la naturalesa juridicoadministrativa de les actuacions
+litigioses que es puguin plantejar, quedaran sotmeses a l'ordre jurisdiccional contenciós
+administratiu.
 
-� !"#$ % &'&()*�
-� � � ���#$+,#(-./." 
-�
-�
-���
-�
- �� � �0��
+8.3. El contracte que se subscrigui preveurà el règim de les penalitats a aplicar a l'empresa
+adjudicatària en cas d'incompliment.
 
-���� 1� � 2$34'!5.6 !5�5.6,7" % 8&(89" #"&+!58+#"/ "#$ % &'&()"/ #"&+!58.&5 ".#": '" !:*"."58.;7:"/ "#." < 8:+!."=' "/ :(-!("."#$ > &5 "?@.&5 "ABC1�
-�
-� 
-�
-�� 
+Novè. Vigència del conveni
+9.1. La vigència d'aquest conveni és des de la data de la seva formalització, fins a la
+finalització del termini de vigència del contracte de serveis que es subscrigui.
 
-� �D#E:"# :"(!&(/E!&( :"=' " :"/ 8(;(!"/ #"/ : !;+#'<.6 !5"/ "#$ % &'&()"/ #"&+!58.&5 " B��� ��
-�
- 
+El termini de vigència del contracte de serveis serà de dos anys, prorrogables, com a màxim,
+un any més.
 
-��
-�
-�F�1�� � � GHIJKLMNOPQRSTURVOWMXVMTVYMQZTU[\PUQOYMXV]U^\XVYMX_\`aVYWMPQO^VOUb cdedbf�
-��$34'!5.6 !5� �� 
+9.2. El Consell Comarcal, de conformitat amb el nivell de satisfacció i degut compliment del
+servei contractat per part de l'empresa adjudicatària, com a mínim quatre mesos abans de la
+data de finalització del termini inicial de vigència del contracte -dos anys-, haurà de
+comunicar a tots els ens adherits si s'acordarà o no la pròrroga del contracte. Aquest és el
+termini mínim que es considera necessari per poder tramitar una nova licitació, en cas que
+s'acordés no prorrogar el contracte.
 
-�
+10
 
-�� �
-F��
-� 
+Document signat digitalment per:
 
- ���
-�� 
- � �g
-h
-
-�i
-����
-� ��
-� �
-��jB���
-��
-
-�� ���1� � cdkdbf� 
-�
-��
-��  �
-��� 
-�
- 
-�� <+::(,# :"&+!58+;E8:( :"=' " :"<'-'(!"+8(-(!.8" !"#."(!5 8<8 5.&()"+".<#(&.&()"/$.=' :5" 1�l���F�
-
-�
-�
-
-
-�h
- 
-
-���
-
-� #(5(-(+: :"=' " :"<'-'(!"<#.!5 4.8*"=' /.8.!":+56 : :"."#$+8/8 "4'8(:/(&&(+!.#"&+!5 !&():"  
-1� � cdmdbf�
-���F���B ���< !.#(5.5:".".<#(&.8"."#$ 6<8 :." ./4'/(&.598(." !"&.:"/$(!&  1� � � nopqdbGIrqstIubvwxbtospwsIb yded�z
-�B
-�/$.=' :5�����
-�
-
-��
-�
-� 
-{
-��
-�
-� 
-{
-�� ��B
-��
-�����F1� � f� ��B
-��
-������
-|�
-F� �
-�  � �
-|� 1�� � ydkd�f�� 
-
-�� 
-�
- F����
-
-���  ��� : 8; ("&+!58.&5.5"< 8"<.85"/ "#$ 6<8 :."./4'/(&.598(.*"& �
-��  �
-� �
-F
-��
-� 
-
-��
-{
-�� �
-��B
-��
-��
-|�i
-��  
-�
-����
-i��:$
-
-���
-�0
-��
-1����  �  ���
-�
-���
- 
-�
-�
-�
-��
-�� :$.&+8/7:"!+"<8+88+-.8" #"&+!58.&5 }� � � �
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 11 -->
 
-� 
+f
 
-� 
+Y Consell Comarcal
+A del Ripollès
 
-� �� � � 
-��
-��
- ���� �!"!" #�$�$%�& �!'!� ('' "��)* �)'!#�!'��'+'�,�' **�-*�& ��&"�& �(".!/�& � " '�!�& �0!�& �!"!" �1&*�2*13� � 4565�7�!*�8 ��9"' "��!*!� " �&$ 1* ��8 *"�!'� &� :�;<=<=
-�
-�
->>
-?�>�<=
-#�$�$%�& �!'!��)* �)'!� !'��'+'�&*�' **��-*�& ��&"� �80� " �8 � "� �� �!"!" 3� � @�"� ( !" #�$%�& � * "��*A!"&� � *!"#���('".�8 *"�! � �
- =�<��<:B
-<���>=C�
-�;
-==�>�
-�C
-�=
->
-��CB<=�#� �""� !*#�* %�* ' ��&"��& �' *�* D "��8 �' *��E�F
-B�:=��<CG� � HIJK5LMNOPQPRSRPTLOIULRNVWIVPL X�;=;�<��;=C�
-;�
+Així mateix, en cas que l'Ajuntament no vulgui prorrogar el contracte, ho haurà de comunicar
+formalment al Consell Comarcal, com a mínim 4 mesos abans de la data de finalització del
+termini inicial de vigència del contracte -dos anys-.
 
-�;=
-�>� <>Y
-?�>
-�<CG�Z�
-�
-=B�>�
-� * �0!�*+*�� ! **""�' *"��9*"(!&�& �'&(!!/#� 8 %� �""�!*� 
-!&�%' �& *�*"*3�� � [V\K5L]IJNU^RPTLOIULRNV_`SR_I� Z?�
-�>�=<?�>
-�<Ca� 1�b
-�;?�;=�
+9.3. En cas que algun ajuntament o consorci pretengui adherir-se a aquesta compra agregada
+amb posterioritat a l'adjudicació del contracte, ho haurà de comunicar al Consell Comarcal
+com a mínim dos mesos abans de la data en què pretengui que entri en vigor el contracte.
 
-� ;
-:�
-�c
-> =
-?�>�c�>�<:�>
-� ! � ��" '�* ��**�' **�& *�& ��&"�** 2&� � �'" d� ��* �!3� 1�7�& **"' "���** */�& �! � ��" '�* ���2#�!&"� � e&'*"!/�!"!""3�� 1�b
-<=>� �>��
-> =
-<�B
-� 1�f�'**-""�*- &� �1� 
-=
-�<�;=�< ; �B=�<� 
-Y� & � *�*  *�!%* *3� L HN_\K5Lgh_PVRPTLOIULRNVWIVPL @8 *"�! � *�&%� d"� � *�!* *�* D "*i�� jk�;=E��F
-B�=
-l
-�<:�<�F
-B�;=
-��= G�� mn� �=<?�>
-<=>�
- :�
-�o
-�
-=<=G�� pn� �'"�!&3�� qn� �8* �"�!*�&'**- � �& "3�� � r`I_\K5Ls^`PJOPRRPTLRNtuI_IV_L @8 *"�! �"v�" *�&'*""#� ��8�!*�! *&%���9*&!!/� !" !*�&'*""�!0d � *�8D *"*�"* *�8 ��*� �� "  "!/#�'&(!!/#� *!/�� ( !" *3�� � � � � � �
+A tal efecte, haurà de presentar una sol-licitud per escrit, aprovar i formalitzar aquest conveni
+i assumir totes les obligacions que se'n deriven a partir de la seva entrada en vigor que, en tot
+cas, serà sempre a data 1 del mes seguent a aquell mes en què s'hagi subscrit el conveni.
+
+Desè. Modificació del conveni
+En principi no es preveu cap causa expressa de modificació d'aquest conveni. Si al llarg de la
+seva vigència sorgís una necessitat imprevista i justificada de modificació, requerirà en tot cas
+l'acord unànime dels signants.
+
+Onzè. Resolució del contracte
+Són causes de resolució d'aquest conveni:
+
+- — La suspensió per causa imputable a l'administració de l'inici de l'objecte d'aquest
+conveni en un termini superior a sis mesos des de la data assenyalada en el mateix
+per al seu inici.
+
+- — El desistiment o la suspensió del conveni per un termini superior a 1 any, acordat per
+l'administració contractant.
+
+- L'acord mutu de les administracions signants
+
+- — La impossibilitat sobrevinguda legal - material o per l'incompliment greu o manifest
+de les seves clàusules.
+
+Dotzè. Extinció del conveni
+
+Aquest conveni es podrà extingir per les causes segúents:
+
+ad) perquè se n'hagi realitzat l'objecte o n'hagi expirat el termini.
+b) per resolució, d'acord amb la clàusula anterior.
+
+c) per mutu acord.
+
+d) per qualsevol altra causa admissible en dret.
+
+Tretzè. Jurisdicció competent
+
+Aquest conveni té naturalesa administrativa, per la qual cosa correspondrà a la jurisdicció
+contenciosa administrativa conèixer les questions litigioses que puguin sorgir en la
+interpretació, modificació, resolució i efectes.
+
+11
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2019 16:46)
 
 <!-- pàgina 12 -->
 
-� 
+i
 
-� �� � � �
-�� �
-��� �� 
+Consell Comarcal
+RG del Ripollès
 
-�� 
-� �
-� � �
-� � � � � � !"#� !$%& %�� '()*+,-./01-2(01� %$#�� � � � � � � � 
-�� +,4564578� ���$
-3� 9�: ��&� � � � � � � � � 
- �� � � � � 
- � $ �; ��# <�� � � 9�&=��$>=�� 
+l, per tal de deixar-ne constància i en prova de conformitat, les parts subscriuen aquest
+conveni per duplicat.
 
-�
+PEL CONSELL COMARCAL PER L'AJUNTAMENT CAMPELLES
+El president L'alcalde
+
+Eudald Picas i Mitjavila Joan Dordas i Riu
+
+La secretària El secretari
+
+Mireia Grau i Sadurní Josep Ruiz i Mufioz
+
+12
+
+Document signat digitalment per:
+
+Josep Ruiz Mutioz (17/01/2019 15:31)
+Mireia Grau Sadurni (18/01/2018 08:37)
+JOAN DORDAS RIU (42/01/2019 16:14)
+Eudald Ficas Mitjavila (05/02/2018 16:46)
