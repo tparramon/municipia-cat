@@ -8,7 +8,7 @@ titol: "Estudis d'impacte ambiental i paisatgístic"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic"
 data: "2024-11-26"
 pagines: 1
-paraules: 270
+paraules: 266
 extraccio: "html"
 motor: "3"
 ---
@@ -21,8 +21,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

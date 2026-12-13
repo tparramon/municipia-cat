@@ -16,16 +16,16 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 18,
+  "pagines_text": 9,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 117,
+  "sense_text": 126,
   "errors": 0,
-  "paraules": 5467,
+  "paraules": 4140,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 73,
   "seccions_antigues": 0,
-  "pagines_pdf": 27
+  "pagines_pdf": 9
  },
  "documents": [
   {
@@ -53,12 +53,12 @@
    "titol": "Actes administratius amb incidència al domini públic i als serveis públics",
    "data": "2025-07-30",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -213,12 +213,12 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2024-12-19",
    "font_ens": "Propi ens",
-   "paraules": 70,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -261,12 +261,12 @@
    "titol": "Registre d'eliminació de documents",
    "data": "2026-09-16",
    "font_ens": "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document",
-   "paraules": 32,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -741,12 +741,12 @@
    "titol": "Resolucions de recursos, actes de desistiment, renúncia i resolució de contractes",
    "data": "2024-12-19",
    "font_ens": "Propi ens",
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -805,7 +805,7 @@
    "titol": "Registre de factures",
    "data": "2026-11-03",
    "font_ens": "https://www.aoc.cat/",
-   "paraules": 104,
+   "paraules": 103,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1157,12 +1157,12 @@
    "titol": "Pressupost",
    "data": "2025-05-22",
    "font_ens": "Propi ens",
-   "paraules": 638,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1237,12 +1237,12 @@
    "titol": "Registre de grups d'interès",
    "data": "2026-07-21",
    "font_ens": "Propi ens",
-   "paraules": 204,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--registre-de-grups-d-interes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1461,12 +1461,12 @@
    "titol": "Agenda institucional dels alts càrrecs",
    "data": "2026-07-21",
    "font_ens": "Propi ens",
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1701,7 +1701,7 @@
    "titol": "Òrgans de govern i funcions",
    "data": "2024-12-19",
    "font_ens": "Propi ens",
-   "paraules": 76,
+   "paraules": 75,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1957,12 +1957,12 @@
    "titol": "Indicadors de transparència",
    "data": "2025-07-09",
    "font_ens": "Propi ens",
-   "paraules": 4,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": "2025-05-19",
    "font_ens": "Propi ens",
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2165,7 +2165,7 @@
    "titol": "Sol·licitud d'accés a la informació pública",
    "data": "2024-12-04",
    "font_ens": "Propi ens",
-   "paraules": 749,
+   "paraules": 747,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

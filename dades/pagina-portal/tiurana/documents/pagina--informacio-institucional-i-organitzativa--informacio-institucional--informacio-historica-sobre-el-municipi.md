@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/informacio-i
 data: "2017-07-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 918
+paraules: 917
 extraccio: "html"
 motor: "3"
 ---
@@ -24,8 +24,6 @@ LA TIURANA ACTUAL:
 Tiurana és una vila i municipi de zona de muntanya de la comarca de la Noguera. Oficialment inaugurat el 2007, el poble hereta el nom de l'antiga vila de Tiurana, que va haver d'abandonar-se el 1999 per permetre la inundació del pantà de Rialb.
 
 Tiurana va quedar totalment negada per les aigües, però la tenacitat d'un poble per a conservar la seva identitat, va fer possible la reconstrucció del nou Tiurana prop de la seva patrona, la Mare de Déu de Solés.
-
--
 
 Què veure-hi?
 

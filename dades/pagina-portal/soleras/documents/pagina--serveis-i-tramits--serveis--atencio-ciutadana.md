@@ -9,17 +9,11 @@ url: "https://seu-e.cat/ca/web/elsoleras/govern-obert-i-transparencia/serveis-i-
 data: "2016-03-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 78
+paraules: 56
 extraccio: "html"
 motor: "3"
 ---
-Els canals d'accés als serveis de l'Ajuntament són:
-
-- Accés electrònic a través d'Internet:
-
 [https://www.seu-e.cat/web/elsoleras/seu-electronica](https://www.seu-e.cat/web/elsoleras/seu-electronica)
-
-- Atenció presencial a les oficines de l'ajuntament:
 
 Adreça: Carretera de Bellpuig, 23 – CP 25163 – El Soleràs (Lleida)
 

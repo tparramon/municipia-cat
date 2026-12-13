@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/elspratsderei/govern-obert-i-transparencia/gestio
 data: "2026-03-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 21
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
 L'Ajuntament no disposa en el seu inventari de patrimoni de cap bé moble de valor històric i/o artístic.
-
-Disculpeu les molèsties.

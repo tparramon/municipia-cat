@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/serveis-i-trami
 data: "2026-07-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 204
+paraules: 200
 extraccio: "html"
 motor: "3"
 ---
@@ -22,11 +22,5 @@ El grau de compliment es mesura amb un percentatge segons el nombre d'indicadors
 Clica [aquí](https://infoparticipa.info/maps) per conèixer el nivell de compliment de l'índex Infoparticipa de l'Ajuntament de Mura.
 
 També podem avaluar la transparència d'una administració pública a través dels indicadors d'Í[ndex de Maduresa Digital](https://www.aoc.cat/blog/2024/revisio-indicadors-imd-2023/)
-
--
-
-Avaluació externa
-
--
 
 L’informe d’avaluació de la transparència emès pel [Síndic de Greuges de Catalunya](https://www.sindic.cat/ca/page.asp?id=356)

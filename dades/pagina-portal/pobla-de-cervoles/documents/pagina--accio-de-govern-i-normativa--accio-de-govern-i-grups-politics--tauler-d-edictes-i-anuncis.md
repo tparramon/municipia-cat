@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/ac
 data: "2024-06-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 32
+paraules: 24
 extraccio: "html"
 motor: "3"
 ---
-Per accedir al tauler d'edictes seleccionar l'enllaç següent:
-
 [Tauler d'edictes](https://lapobladecervoles.eadministracio.cat/board)
 
 Per consultar els edictes amb data anterior a l'11 de juny de 2024 heu de seleccionar l'enllaç següent:

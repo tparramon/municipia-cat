@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/serveis-i-tr
 data: "2016-06-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 72
+paraules: 64
 extraccio: "html"
 motor: "3"
 ---
 Els canals d'accés als serveis de l'Ajuntament de l'Albagés són:
 
 - Accés electrònic a través d'Internet: [www.seu.cat/albages](http://www.seu.cat/albages)
-
-- Atenció presencial a les oficines de l'Ajuntament:
 
 C/Santiago Russinyol, n 9.
 

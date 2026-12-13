@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-07-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 50
+paraules: 48
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Durant aquest any, i fins a la data d'actualització de la informació, l'Ajuntament de Palau de Santa Eulàlia no ha aprovat cap estudi d'impacte ambiental i paisatgístic.
-
-2025
 
 Durant aquest any l'Ajuntament de Palau de Santa Eulàlia no va aprovar cap estudi d'impacte ambiental i paisatgístic.
 

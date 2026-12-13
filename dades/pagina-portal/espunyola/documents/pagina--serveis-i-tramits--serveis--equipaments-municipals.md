@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/serveis-i-
 data: "2022-05-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 100
+paraules: 92
 extraccio: "html"
 motor: "3"
 ---
@@ -18,8 +18,6 @@ motor: "3"
 Carretera de Solsona a Berga, s/n - 08614 L Espunyola - Barcelona (Catalunya)
 
 Nom de contacte: Dolors Rosell
-
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Cementiri](https://www.espunyola.cat/el-municipi/guia-del-municipi/equipaments/1340-cementiri.html)
 
@@ -42,8 +40,6 @@ Carretera de Solsona a Lleida - 08614 L Espunyola - Barcelona (Catalunya)
 Nom de contacte: Dolors Rosell
 
 Telèfon: 938231055
-
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Pista poliesportiva](https://www.espunyola.cat/el-municipi/guia-del-municipi/equipaments/pista-poliesportiva.html)
 

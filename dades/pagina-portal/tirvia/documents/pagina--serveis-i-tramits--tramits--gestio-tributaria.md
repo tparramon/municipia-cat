@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/serveis-i-tra
 data: "2016-05-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 17
 extraccio: "html"
 motor: "3"
 ---
@@ -21,10 +21,6 @@ motor: "3"
 
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
 
-Delegat a l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida:
-
 oficina de Tremp
 
 Telèfon: 973 650 263
-
-Web pròpia: [http://www.oagrtl.cat](http://www.oagrtl.cat/?set_language=ca)

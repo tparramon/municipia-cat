@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-econo
 data: "2016-04-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 42
+paraules: 41
 extraccio: "html"
 motor: "3"
 ---
 Exercici 2015
 
 Detall
-
-Import
 
 Publicacions revistes municipals
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/informacio
 data: "2026-02-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 270
+paraules: 267
 extraccio: "html"
 motor: "3"
 ---
@@ -21,13 +21,9 @@ motor: "3"
 
 - [Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives](https://www.centelles.cat/ajuntament/docs/retribucions-consistori-2024.pdf)
 
-2023
-
 - [Retribucions del personal funcionari i laboral](https://seu-e.cat/documents/2691568/7485968/relacio-llocs-treball-2023.pdf/26f61c26-29d7-4097-ba39-eae11d2d0e3d)
 
 - [Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives](https://seu-e.cat/documents/2691568/7485968/retribucions-carrecs-electes-2023.pdf/2e429ac0-82af-472b-9c47-a693cfcadf56)
-
-2022
 
 - [Retribucions del personal funcionari i laboral](https://seu-e.cat/documents/2691568/7485968/relacio-llocs-treball-2022.pdf/fcfb1ee7-e668-4ada-a108-ef1724073a04)
 
@@ -42,8 +38,6 @@ motor: "3"
 - [Retribucions personal funcionari i laboral](https://seu-e.cat/documents/2691568/7485968/SOUS+PERSONAL+AJUNTAMENT+2020.pdf/5e3c379b-bc27-4fe4-b79a-69567e98e025)
 
 - [Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives (juliol 2019)](https://seu-e.cat/documents/2691568/7485968/2019-retribucions-carrecs-electes-assistencia-ple-junta-govern.pdf/66b1b248-20dd-4874-a744-beacba6820a2)
-
-2018
 
 - [Retribucions càrrecs electes i del personal funcionari i laboral](https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics)
 

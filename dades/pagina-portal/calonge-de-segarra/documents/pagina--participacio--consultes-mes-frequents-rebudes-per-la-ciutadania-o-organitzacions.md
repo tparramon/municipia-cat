@@ -9,19 +9,13 @@ url: "https://seu-e.cat/ca/web/calongedesegarra/govern-obert-i-transparencia/par
 data: "2026-02-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-Quin es l’horari de l’Ajuntament?
-
-Horari d'atenció al públic
-
 De dilluns a divendres: MATÍ: de 9:00h a 14:00h
 
 Els dijous: TARDA: de 16:00h a 19:00h*
-
-Quins tràmits puc fer a l’Ajuntament?
 
 [Tràmits i gestions](https://seu-e.cat/ca/web/calongedesegarra/tramits-i-gestions)
 

@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/santperesallavinera/govern-obert-i-transparencia/
 data: "2025-05-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 13
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
 Judit Solans Calderó
 
 Administrativa
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 938 69 88 30
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/peramola/govern-obert-i-transparencia/informacio-
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 125
+paraules: 123
 extraccio: "html"
 motor: "3"
 ---
@@ -19,11 +19,7 @@ motor: "3"
 
 #### Aquest codi té dos objectius fonamentals:
 
--
-
 #### Establir els principis ètics que han de guiar l’actuació dels alts càrrecs dels ens locals i les normes de conducta que se’n deriven.
-
--
 
 #### Determinar els principis de bon govern que han de servir per fomentar una millor actuació dels ens locals.
 

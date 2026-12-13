@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/serveis-i-tram
 data: "2016-03-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 91
+paraules: 69
 extraccio: "html"
 motor: "3"
 ---
@@ -19,13 +19,7 @@ motor: "3"
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
 
-Els canals d'accés als serveis de l'Ajuntament són:
-
-- Accés electrònic a través d'Internet:
-
 [https://www.seu-e.cat/web/torms/seu-electronica](https://www.seu-e.cat/web/torms/seu-electronica)
-
-- Atenció presencial a les oficines de l'ajuntament:
 
 Adreça: Plaça Major, 4 – CP 25164 – Els Torms (Lleida)
 

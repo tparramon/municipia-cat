@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/acci
 data: "2026-07-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 57
+paraules: 55
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins al moment d'actualitzar la informació, els grups municipals de l'Ajuntament no s'han constituït com a grups polítics, i i tampoc existeix un espai específic on es publiquin les notícies i opinions dels grups municipals.
-
-2025
 
 Durant aquest any l'Ajuntament no ha tingut un espai específic on es publiquessin les notícies i opinions dels grups municipals.

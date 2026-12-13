@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/serveis-i-
 data: "2017-01-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 39
+paraules: 36
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ motor: "3"
 Adreça: Pl. de la Constitució, 6
 
 Codi Postal: 17133
-
-Comarca: Baix Empordà
 
 Telèfon: 972 769 161
 

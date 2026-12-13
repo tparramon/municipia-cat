@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lesoluges/govern-obert-i-transparencia/informacio
 data: "2017-04-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 139
+paraules: 137
 extraccio: "html"
 motor: "3"
 ---
-Personal laboral
-
 Denominació del lloc: auxiliar administratiu
 
 Forma de provisió: concurs .Grup C.2

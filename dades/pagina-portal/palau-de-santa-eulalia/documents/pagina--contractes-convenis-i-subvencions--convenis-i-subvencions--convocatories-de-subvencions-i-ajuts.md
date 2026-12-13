@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-12-12"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 50
+paraules: 48
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 En el pressupost inicial d'aquest any no hi ha previst crèdit per a realitzar cap actuació relacionada en matèria de subvencions.
-
-2025
 
 Durant aquest any l'Ajuntament no ha aprovat cap convocatòria de subvencions o ajuts.
 

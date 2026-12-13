@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/contractes-
 data: "2026-11-03"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
-paraules: 15
+paraules: 14
 extraccio: "html"
 motor: "3"
 ---
-2021
-
 - [Registre de factures (en format pdf)](https://www.seu-e.cat/documents/5594529/13174700/REGISTRE+FACTURES+2021/4facdc17-3c7b-4ebf-8efc-0595674ec6e8)
 
 - [Registre de factures (en format csv)](https://www.seu-e.cat/documents/5594529/13174700/LLISTAT+FACTURES+2021+CSV/41f563a5-f517-4910-b88a-5206b6e5c247)

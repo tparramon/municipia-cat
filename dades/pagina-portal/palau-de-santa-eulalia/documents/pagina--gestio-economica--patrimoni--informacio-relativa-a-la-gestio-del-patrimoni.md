@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-05-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 38
+paraules: 36
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins a aquest moment, l'Ajuntament no ha comprat, venut, cedit, llogat ni posat en lloguer cap immoble.
-
-2025
 
 Durant aquest any l'Ajuntament no va comprar, vendre, cedir, llogar ni posar en lloguer cap immoble.
 

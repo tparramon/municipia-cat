@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-12-11"
 font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
-paraules: 12
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
 Podeu veure el [calendari de pagaments actualitzat aquí.](https://www.xalocgirona.cat/contribuent/calendari-del-contribuent)
-
-2025
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

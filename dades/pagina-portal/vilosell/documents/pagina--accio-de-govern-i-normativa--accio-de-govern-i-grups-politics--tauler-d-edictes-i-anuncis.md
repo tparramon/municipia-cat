@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/accio-de-
 data: "2025-05-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 28
+paraules: 20
 extraccio: "html"
 motor: "3"
 ---
-Per accedir al tauler d'edictes seleccionar l'enllaç següent:
-
 [https://vilosell.eadministracio.cat/board](https://vilosell.eadministracio.cat/board)
 
 Per consultar els edictes amb data anterior del 30 de maig de 2025 heu de seleccionar l'enllaç següent:

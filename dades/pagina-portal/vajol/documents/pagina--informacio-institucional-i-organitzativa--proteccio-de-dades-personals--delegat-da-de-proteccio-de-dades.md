@@ -9,14 +9,8 @@ url: "https://seu-e.cat/ca/web/lavajol/govern-obert-i-transparencia/informacio-i
 data: "2026-10-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 22
+paraules: 4
 extraccio: "html"
 motor: "3"
 ---
-Nom: Servei d'Assistència i Cooperació als Municipis
-
 Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#85f5f7eaf1e0e6e6eceae1e0e1e4e1e0f6c5e1e1e2ecabe6e4f1)
-
-Telèfon: 972.18.52.05
-
-Adreça: Pujada de Sant Martí, 4-5 CP 17004 Girona

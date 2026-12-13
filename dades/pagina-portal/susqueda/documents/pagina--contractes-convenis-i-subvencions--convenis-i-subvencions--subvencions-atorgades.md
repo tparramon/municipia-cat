@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/contractes-
 data: "2026-02-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 685
+paraules: 551
 extraccio: "html"
 motor: "3"
 ---
@@ -17,42 +17,17 @@ motor: "3"
 
 Num
 
-|
- |
-|
- |
-
 Subvenció (i acció)
-
-|
- |
 
 Beneficiari
 
-|
- |
-
 Import concedit
-
-1
-
-|
- |
 
 X2025000291
 
-|
- |
-
 Ajut per a la finalització d'estudis
 
-|
- |
-
 ***6124**
-
-|
- |
 
 300,00 €
 
@@ -60,290 +35,109 @@ Ajut per a la finalització d'estudis
 
 Num
 
-|
- |
-|
- |
-
 Subvenció (i acció)
-
-|
- |
 
 Beneficiari
 
-|
- |
-
 Import concedit
-
-1
-
-|
- |
 
 X2024000288
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2024-2025.
-
-|
- |
 
 ***8559**
 
-|
- |
-
 550,00 €
-
-2
-
-|
- |
 
 X2024000288
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***8934**
-
-|
- |
 
 505,00 €
 
-3
-
-|
- |
-
 X2024000288
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2024-2025.
-
-|
- |
 
 ***4127**
 
-|
- |
-
 550,00 €
-
-4
-
-|
- |
 
 X2024000288
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***4555**
-
-|
- |
 
 598,06 €
 
-5
-
-|
- |
-
 X2024000288
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2024-2025.
-
-|
- |
 
 ***1503**
 
-|
- |
-
 550,00 €
-
-6
-
-|
- |
 
 X2024000288
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2024-2025.
-
-|
- |
 
 ***9241**
 
-|
- |
-
 550,00 €
-
-2023:
 
 Num
 
-|
- |
-
 Data de la concessió
-
-|
- |
 
 Subvenció (i acció)
 
-|
- |
-
 Beneficiari
-
-|
- |
 
 Import concedit
 
-1
-
-|
- |
-
 14/12/2023
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2023-2024.
-
-|
- |
 
 ***8934**
 
-|
- |
-
 550,00 €
-
-2
-
-|
- |
 
 14/12/2023
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2023-2024.
-
-|
- |
 
 ***8559**
 
-|
- |
-
 700,00 €
-
-3
-
-|
- |
 
 14/12/2023
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2023-2024.
-
-|
- |
 
 ***1503**
 
-|
- |
-
 550,00 €
-
-4
-
-|
- |
 
 14/12/2023
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2023-2024.
-
-|
- |
 
 ***4555**
 
-|
- |
-
 679,00 €
-
-5
-
-|
- |
 
 14/12/2023
 
-|
- |
-
 Ajut destinat a despeses pel curs escolar 2023-2024.
-
-|
- |
 
 ***4127**
 
-|
- |
-
 550,00 €
-
-2022:
 
 - [Ajuda econòmica de caràcter social derivada de la Covid-19](https://www.seu-e.cat/documents/5594529/13981840/ACORD+APROV+ATORGAMENT+AJUDA+ECONOMICA+SOCIAL+COVID-19+25032022/975473eb-0330-4a44-90fb-7f3eb4bb67a7) (consultar en el document la relació completa d'adjudicataris i imports atorgats)
 

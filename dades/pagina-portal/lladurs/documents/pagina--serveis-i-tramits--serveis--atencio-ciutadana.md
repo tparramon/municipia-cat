@@ -9,13 +9,11 @@ url: "https://seu-e.cat/ca/web/lladurs/govern-obert-i-transparencia/serveis-i-tr
 data: "2016-06-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 33
 extraccio: "html"
 motor: "3"
 ---
 AJUNTAMENT DE LLADURS
-
-Horari:
 
 Matins de dilluns a divendres de 10 h a 13 h
 

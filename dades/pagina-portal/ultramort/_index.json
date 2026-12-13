@@ -16,12 +16,12 @@
  "resum": {
   "total": 387,
   "pagines": 135,
-  "pagines_text": 15,
+  "pagines_text": 13,
   "documents": 252,
   "documents_text": 245,
-  "sense_text": 120,
+  "sense_text": 122,
   "errors": 7,
-  "paraules": 409715,
+  "paraules": 409211,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 55,
   "seccions_antigues": 7,
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1221,12 +1221,12 @@
    "titol": "Codi de conducta dels alts càrrecs i de bon govern",
    "data": "2026-11-25",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 480,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1989,7 +1989,7 @@
    "titol": "Atenció ciutadana",
    "data": "2017-01-18",
    "font_ens": "Propi ens",
-   "paraules": 39,
+   "paraules": 36,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

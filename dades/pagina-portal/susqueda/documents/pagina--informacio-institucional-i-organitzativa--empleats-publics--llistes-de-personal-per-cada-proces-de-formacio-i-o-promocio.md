@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-
 data: "2025-09-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 33
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 En aquests moments l'Ajuntament de Susqueda no té cap procés obert de formació i/o promoció interna. En el moment que se'n obri algun es publicarà en aquest espai juntament amb la llista d'aspirants.

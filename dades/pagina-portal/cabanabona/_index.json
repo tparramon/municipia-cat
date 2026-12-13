@@ -16,16 +16,16 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 15,
+  "pagines_text": 13,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 120,
+  "sense_text": 122,
   "errors": 0,
-  "paraules": 14668,
+  "paraules": 11696,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 43,
   "seccions_antigues": 6,
-  "pagines_pdf": 41
+  "pagines_pdf": 26
  },
  "documents": [
   {
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -709,12 +709,12 @@
    "titol": "Registre d'empreses classificades",
    "data": "2021-11-18",
    "font_ens": "Propi ens",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-d-empreses-classificades.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1541,7 +1541,7 @@
    "titol": "Informació històrica sobre el municipi",
    "data": "2017-02-27",
    "font_ens": "Propi ens",
-   "paraules": 281,
+   "paraules": 280,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1557,7 +1557,7 @@
    "titol": "Organigrama de l'ens",
    "data": "2017-02-27",
    "font_ens": "Propi ens",
-   "paraules": 1110,
+   "paraules": 16,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1637,7 +1637,7 @@
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": "2017-02-27",
    "font_ens": "Propi ens",
-   "paraules": 124,
+   "paraules": 47,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1701,7 +1701,7 @@
    "titol": "Òrgans de govern i funcions",
    "data": "2017-02-27",
    "font_ens": "Propi ens",
-   "paraules": 1799,
+   "paraules": 27,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1733,7 +1733,7 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2022-04-04",
    "font_ens": "Propi ens",
-   "paraules": 95,
+   "paraules": 91,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

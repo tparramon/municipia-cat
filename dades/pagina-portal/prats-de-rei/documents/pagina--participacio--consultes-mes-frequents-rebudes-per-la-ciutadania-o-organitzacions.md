@@ -9,18 +9,12 @@ url: "https://seu-e.cat/ca/web/elspratsderei/govern-obert-i-transparencia/partic
 data: "2026-02-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 33
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
-Quin es l’horari de l’Ajuntament?
-
-Horari d'atenció al públic
-
 De dilluns a dijous: de 8:30h a 15:30h
 
 Els divendres: : de 08:30h a 14:00h
-
-Quins tràmits puc fer a l’Ajuntament?
 
 [Tràmits i gestions.](https://www.seu-e.cat/ca/web/elspratsderei/tramits-i-gestions)

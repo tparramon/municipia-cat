@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/informacio-
 data: "2024-12-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 55
+paraules: 51
 extraccio: "html"
 motor: "3"
 ---
@@ -22,8 +22,6 @@ Casa de la Vila s/n 43421 Bellprat
 Telèfon: 977882140
 
 Fax: 977881240
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Adreça web: http://www.bellprat.cat
 

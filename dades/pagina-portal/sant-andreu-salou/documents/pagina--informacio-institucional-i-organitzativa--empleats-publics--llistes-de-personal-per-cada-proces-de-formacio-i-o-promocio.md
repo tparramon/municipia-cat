@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2026-08-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 53
+paraules: 51
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 En aquests moments l'Ajuntament no té cap procés obert de formació ni de promoció interna. Quan se'n obri algun es publicarà a l'espai de [Convocatòries de personal](https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal), i es publicarà en aquest espai la llista d'aspirants.
-
-2025
 
 Durant aquell any l'Ajuntament no va obrir cap procés de formació ni de promoció interna.

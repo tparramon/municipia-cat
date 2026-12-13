@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/acci
 data: "2026-07-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 55
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 [Relació de resolucions de l'alcaldia del primer semestre de l'any (fitxer en format xlsx).](https://seu-e.cat/documents/7177961/21625618/DECRETS+2026.xlsx/bab9665b-a022-4c76-b03e-ecf5097f4ca5)
 
 [Relació de resolucions de l'alcaldia del primer semestre de l'any (fitxer en format pdf).](https://seu-e.cat/documents/7177961/21625618/DECRETS+2026.pdf/f990cd0f-5a53-42d6-9729-a2d14b2bd0a1)

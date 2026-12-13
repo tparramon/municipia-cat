@@ -9,20 +9,10 @@ url: "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/part
 data: "2022-10-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 16
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
 Disposeu de la informació del municipi a
 
--
-
 [Facebook negro redondo ](https://www.facebook.com/ajuntamentpladelpenedes/)
-
--
-
--
-
--
-
--

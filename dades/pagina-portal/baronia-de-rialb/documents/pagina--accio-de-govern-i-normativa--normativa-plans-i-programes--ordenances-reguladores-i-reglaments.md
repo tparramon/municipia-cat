@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/acc
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 3658
+paraules: 3650
 extraccio: "html"
 motor: "3"
 ---
@@ -82,8 +82,6 @@ No són permeses, sense l’escaient autorització, l’alteració del sòl, de 
 - Art. 37.1 de la Llei 12/1985, de 13 de juny, d’espais naturals.
 
 - Art. 74.2 e) de la Llei 6/1988, de 30 de març, forestal de Catalunya.
-
-Article 7
 
 Protecció de l’aigua
 
@@ -257,8 +255,6 @@ Queda prohibit, de manera específica, l’abandonament de vehicles, maquinària
 
 - Art. 46 de la Llei 22/2011, de 28 de juliol, de Residuos.
 
-Article 20
-
 Edificis, instal·lacions, mobiliari i altres béns públics
 
 Queda prohibit malmetre o deteriorar les instal·lacions, edificis, mobiliari, senyalització i la resta d’elements d’ús públic instal·lats en el municipi, així com realitzar-hi pintades o enganxar-hi cartells o propaganda de cap tipus.
@@ -271,8 +267,6 @@ Queda prohibit malmetre o deteriorar les instal·lacions, edificis, mobiliari, s
 
 - Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal
 
-Article 21
-
 Sorolls i pertorbacions
 
 Amb caràcter general la utilització d’equips d’amplificació sonora resta prohibida a tot l’àmbit, llevat d’aquells esdeveniments que comptin amb l’autorització de l’Ajuntament.
@@ -282,8 +276,6 @@ Amb caràcter general la utilització d’equips d’amplificació sonora resta 
 - Art. 38.4 de la Ley 4/1989, de 27 de marzo, de conservación de los Espacios Naturales y de la Flora y Fauna silvestres.
 
 - Arts. 7 i 12.5 de la Llei 16/2002 de protecció contra la contaminació acústica.
-
-Article 22
 
 Foc
 

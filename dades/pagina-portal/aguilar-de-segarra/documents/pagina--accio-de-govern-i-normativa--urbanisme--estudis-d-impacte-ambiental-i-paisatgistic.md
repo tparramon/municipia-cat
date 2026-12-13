@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/aguilardesegarra/govern-obert-i-transparencia/acc
 data: "2026-05-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 385
+paraules: 252
 extraccio: "html"
 motor: "3"
 ---
-ESTUDIS D'IMPACTE I INTEGRACIÓ PAISATGÍSTICA
-
 Els estudis d'impacte i integració paisatgística (EIIP) són documents tècnics que tenen com a objectiu considerar les conseqüències que tenen sobre el paisatge alguns projectes i actuacions -en els casos previstos per la normativa vigent-, i a exposar els criteris adoptats per a la seva integració paisatgística.
 
 El procés d’integració paisatgística de la proposta en el seu entorn ha de ser inherent al procés d’elaboració de la mateixa proposta. Per tant, l’objectiu principal de l’EIIP no és establir mesures correctores sinó demostrar que els criteris i les mesures previstes són les més adequades i suficients per garantir una correcta integració de les actuacions en el paisatge.
@@ -29,18 +27,6 @@ L'avaluació d’impacte ambiental és el procediment administratiu instrumental
 
 A Calunya el marc jurídic actual respecte l’avaluació d’impacte ambiental de projectes és regulat mitjançant la [Ley 21/2013, de 9 de diciembre, de evaluación ambiental](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913)
 
-L'avaluació ambiental inclou:
-
 Avaluació d’impacte ambiental estratègica de plans i programes
-
-L'avaluació ambiental de plans i programes té com a objecte garantir la integració dels valors i dels criteris ambientals en la preparació, l'aprovació i el seguiment dels plans i els programes que poden tenir efectes significatius en el medi ambient.
-
-En fase de planejament urbanístic garanteix que els efectes mediambientals d'aquests instruments es considerin i s'integrin adequadament durant el seu procés de redacció i d'adopció.
-
-Avaluació d'impacte ambiental de projectes
-
-L'avaluació d'impacte ambiental de projectes és el conjunt d'estudis i anàlisis tècnics que permeten valorar els efectes que l'execució d'un determinat projecte pot causar sobre el medi ambient. En el cas de les infraestructures, aquests efectes acostumen a afectar extenses parts d'un territori amb usos diferents.
-
-Més informació: [Medi Ambient i Sostenibilitat (Generalitat de Catalunya)](https://mediambient.gencat.cat/ca/05_ambits_dactuacio/avaluacio_ambiental/)
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/aguilardesegarra/indicadors-de-transparencia)

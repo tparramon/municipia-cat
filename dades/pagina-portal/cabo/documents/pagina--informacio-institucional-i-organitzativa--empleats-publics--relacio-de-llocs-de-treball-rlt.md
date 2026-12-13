@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/informacio-inst
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 108
+paraules: 69
 extraccio: "html"
 motor: "3"
 ---
@@ -19,80 +19,21 @@ NP= nombre places; PV= places vacants; PE= places extingir; G =grup.
 
 LABORAL
 
-|
- |
-
 NP
-
-|
- |
 
 PV
 
-|
- |
-
 PE
-
-|
- |
 
 G
 
 Administratiu
 
-|
- |
-
-1
-
-|
- |
-
-1
-
-|
- |
-
-0
-
-|
- |
-
 C
 
 LABORAL
 
-|
- |
-|
- |
-|
- |
-|
- |
-
 Operari-agutzil (temporal - jornada reduïda)
-
-|
- |
-
-1
-
-|
- |
-
-0
-
-|
- |
-
-0
-
-|
- |
-
-E
 
 | LABORAL | NP | PV | PE | G |
 | Administratiu | 1 | 1 | 0 | C |

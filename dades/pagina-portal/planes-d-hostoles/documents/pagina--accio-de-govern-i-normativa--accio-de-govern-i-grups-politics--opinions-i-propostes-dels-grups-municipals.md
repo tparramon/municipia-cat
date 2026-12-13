@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-09-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 412
+paraules: 410
 extraccio: "html"
 motor: "3"
 ---
@@ -36,8 +36,6 @@ Any 2025
 - 250424 Ple ordinari – No es van presentar mocions
 
 - 250226 Ple ordinari – No es van presentar mocions
-
-Any 2024
 
 - 241220 Ple ordinari – No es van presentar mocions
 

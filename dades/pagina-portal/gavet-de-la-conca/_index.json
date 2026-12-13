@@ -16,12 +16,12 @@
  "resum": {
   "total": 140,
   "pagines": 135,
-  "pagines_text": 7,
+  "pagines_text": 5,
   "documents": 5,
   "documents_text": 5,
-  "sense_text": 128,
+  "sense_text": 130,
   "errors": 0,
-  "paraules": 42086,
+  "paraules": 41888,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 39,
   "seccions_antigues": 1,
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1989,7 +1989,7 @@
    "titol": "Atenció ciutadana",
    "data": "2021-05-13",
    "font_ens": "Propi ens",
-   "paraules": 35,
+   "paraules": 31,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

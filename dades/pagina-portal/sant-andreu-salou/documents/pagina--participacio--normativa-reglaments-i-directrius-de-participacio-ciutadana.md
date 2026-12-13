@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/part
 data: "2025-12-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 16
+paraules: 15
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 Fins al moment, l'Ajuntament no ha aprovat cap normativa, reglament o directriu de participació ciutadana.

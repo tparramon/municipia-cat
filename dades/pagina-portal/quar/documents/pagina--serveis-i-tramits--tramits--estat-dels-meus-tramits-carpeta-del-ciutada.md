@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/laquar/govern-obert-i-transparencia/serveis-i-tra
 data: "2026-04-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 71
+paraules: 49
 extraccio: "html"
 motor: "3"
 ---
 Des del següent enllaç podràs iniciar i fer seguiment dels teus tràmits personals amb l'Ajuntament de La Quar.
 
 [SEU ELECTRÒNICA - CARPETA CIUTADANA](https://laquar.eadministracio.cat/)
-
-Si vols consultar i fer seguiment dels teus tràmits amb altres administracions pots accedir al servei El Meu Espai del Consorci AOC.
 
 [CONSORCI AOC - EL MEU ESPAI](https://seu-e.cat/mygov/0817700000/inici)
 

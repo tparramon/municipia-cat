@@ -8,7 +8,7 @@ titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/puigverdagramunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 data: "2019-10-10"
 pagines: 1
-paraules: 153
+paraules: 138
 extraccio: "html"
 motor: "3"
 ---
@@ -23,9 +23,6 @@ motor: "3"
 
 | Nom | Funcions | Correu-e |
 | RAMON BOBET BOIXADERA | Secretaria-Intervenció-Tresoreria | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-
-| Nom | Funcions | Correu-e |
-|  | Assistent Social (Consell Comarcal) |  |
 
 | Nom | Funcions | Correu-e |
 | RAFEL CASANOVES | Tècnic/a |  |

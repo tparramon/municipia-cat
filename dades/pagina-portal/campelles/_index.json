@@ -16,16 +16,16 @@
  "resum": {
   "total": 137,
   "pagines": 135,
-  "pagines_text": 18,
+  "pagines_text": 13,
   "documents": 2,
   "documents_text": 2,
-  "sense_text": 117,
+  "sense_text": 122,
   "errors": 0,
-  "paraules": 35754,
+  "paraules": 35489,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 52,
   "seccions_antigues": 13,
-  "pagines_pdf": 136
+  "pagines_pdf": 118
  },
  "documents": [
   {
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1733,7 +1733,7 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2026-06-26",
    "font_ens": "Propi ens",
-   "paraules": 40,
+   "paraules": 22,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1877,12 +1877,12 @@
    "titol": "Xarxes socials",
    "data": "2016-04-21",
    "font_ens": "Propi ens",
-   "paraules": 5,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--xarxes-socials.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1989,7 +1989,7 @@
    "titol": "Atenció ciutadana",
    "data": "2026-12-10",
    "font_ens": "https://www.aoc.cat/",
-   "paraules": 39,
+   "paraules": 35,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2117,12 +2117,12 @@
    "titol": "Gestió tributària",
    "data": "2016-04-06",
    "font_ens": "Propi ens",
-   "paraules": 35,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--gestio-tributaria.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2149,12 +2149,12 @@
    "titol": "Notificacions electròniques",
    "data": "2021-04-08",
    "font_ens": "Propi ens",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--notificacions-electroniques.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",

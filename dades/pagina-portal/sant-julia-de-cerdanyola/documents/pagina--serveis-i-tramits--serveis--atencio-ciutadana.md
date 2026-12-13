@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparenci
 data: "2022-05-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 59
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -20,10 +20,6 @@ Local municipal, s/n - 08694 Sant Julià de Cerdanyola - Barcelona
 Telèfon: 938 227 667
 
 Fax: 938 227 669
-
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
-
-Horari:
 
 - De dilluns a divendres, de 9 a 14 h
 

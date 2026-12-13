@@ -16,16 +16,16 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 9,
+  "pagines_text": 7,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 126,
+  "sense_text": 128,
   "errors": 0,
-  "paraules": 5083,
+  "paraules": 2126,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 40,
   "seccions_antigues": 8,
-  "pagines_pdf": 12
+  "pagines_pdf": 3
  },
  "documents": [
   {
@@ -101,7 +101,7 @@
    "titol": "Convocatòries de sessions del Ple",
    "data": "2021-05-21",
    "font_ens": "Propi ens",
-   "paraules": 58,
+   "paraules": 57,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1557,7 +1557,7 @@
    "titol": "Organigrama de l'ens",
    "data": "2016-11-24",
    "font_ens": "Propi ens",
-   "paraules": 1168,
+   "paraules": 61,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1637,7 +1637,7 @@
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": "2016-11-24",
    "font_ens": "Propi ens",
-   "paraules": 180,
+   "paraules": 119,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1701,7 +1701,7 @@
    "titol": "Òrgans de govern i funcions",
    "data": "2016-11-24",
    "font_ens": "Propi ens",
-   "paraules": 1788,
+   "paraules": 48,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1733,12 +1733,12 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2025-02-18",
    "font_ens": "Propi ens",
-   "paraules": 27,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

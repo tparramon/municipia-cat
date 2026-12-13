@@ -9,26 +9,10 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/participacio/c
 data: "2026-03-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 6
 extraccio: "html"
 motor: "3"
 ---
-Les Consultes més freqüents rebudes per la ciutadania o organitzacions son:
-
--
-
-Com empadronar-se o canviar de domicili.
-
--
-
-Emissió o renovació del volant/certificat d’empadronament.
-
--
-
-Com obtenir certificats municipals.
-
--
-
 Contactar amb serveis socials.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

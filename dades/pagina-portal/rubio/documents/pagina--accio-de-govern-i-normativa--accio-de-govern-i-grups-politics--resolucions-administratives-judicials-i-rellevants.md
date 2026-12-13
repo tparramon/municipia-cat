@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/accio-de-gover
 data: "2026-03-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 14
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
 L'ajuntament no disposa de resolucions administratives i judicials rellevants.
-
-Disculpeu les molèsties.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

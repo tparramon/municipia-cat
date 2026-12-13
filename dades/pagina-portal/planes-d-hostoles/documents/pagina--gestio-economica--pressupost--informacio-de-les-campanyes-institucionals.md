@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/g
 data: "2026-01-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 381
+paraules: 380
 extraccio: "html"
 motor: "3"
 ---
@@ -112,7 +112,5 @@ Contracte amb Ràdio Olot
 - Cost: 500 € + IVA
 
 - Documentació: [Contracte Ràdio Olot](https://www.seu-e.cat/documents/1455031/8674649/Conveni+R%C3%80DIO+OLOT/41efb584-fc24-4e7e-bd1e-73a6f55a7bc4)
-
--
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

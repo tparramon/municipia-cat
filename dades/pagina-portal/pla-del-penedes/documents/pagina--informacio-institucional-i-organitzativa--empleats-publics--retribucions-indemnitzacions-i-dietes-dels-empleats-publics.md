@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/info
 data: "2023-12-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 191
+paraules: 159
 extraccio: "html"
 motor: "3"
 ---
@@ -17,61 +17,27 @@ Retribucions dels empleats públics de l’Ajuntament del Pla del Penedès, sego
 
 GRUP
 
-|
- |
-
 SOU BASE ANUAL
-
-|
- |
 
 TRIENNIS ANUALS
 
-A1
-
-|
- |
-
 15.577,66
-
-|
- |
 
 599,38
 
-C1
-
-|
- |
-
 10.491,24
-
-|
- |
 
 383,68
 
 C2
 
-|
- |
-
 8.892,54
-
-|
- |
 
 265,92
 
 E (agrupacions professionals)
 
-|
- |
-
 8.149,54
-
-|
- |
 
 200,48
 
@@ -79,32 +45,17 @@ A més es percep un complement de destí corresponent al nivell del lloc de treb
 
 NIVELL
 
-|
- |
-
 COMPLEMENT DESTÍ ANUAL
 
-|
- |
-
 Nivell 16
-
-|
- |
 
 5.199,74
 
 Nivell 18
 
-|
- |
-
 5.866,28
 
 Nivell 22
-
-|
- |
 
 7.575,68
 

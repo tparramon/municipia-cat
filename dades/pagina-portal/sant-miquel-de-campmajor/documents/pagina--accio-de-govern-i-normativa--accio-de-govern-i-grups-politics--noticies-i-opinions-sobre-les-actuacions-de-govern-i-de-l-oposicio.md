@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparenci
 data: "2026-08-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 105
+paraules: 103
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins a data d'actualització de l'ítem, no hi hagut un espai espai específic on es publiquin noticies i opinions dels grups municipals
-
-2025
 
 Durant aquest any l'ajuntament no ha tingut un espai específic on es publiquin noticies i opinions dels grups municipals
 

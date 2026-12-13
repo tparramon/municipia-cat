@@ -16,16 +16,16 @@
  "resum": {
   "total": 169,
   "pagines": 135,
-  "pagines_text": 26,
+  "pagines_text": 23,
   "documents": 34,
   "documents_text": 34,
-  "sense_text": 109,
+  "sense_text": 112,
   "errors": 0,
-  "paraules": 73744,
+  "paraules": 73705,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 51,
   "seccions_antigues": 15,
-  "pagines_pdf": 229
+  "pagines_pdf": 203
  },
  "documents": [
   {
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1381,12 +1381,12 @@
    "titol": "Responsable de comunicació/premsa",
    "data": "2020-04-14",
    "font_ens": "Propi ens",
-   "paraules": 17,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1749,12 +1749,12 @@
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
    "data": "2021-10-20",
    "font_ens": "Propi ens",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/granyenadesegarra/govern-obert-i-transparencia/in
 data: "2017-02-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 151
+paraules: 148
 extraccio: "html"
 motor: "3"
 ---
-# PLANTILLA ORGÀNICA
-
 Escala d’habilitació estatal
 
 1 plaça de secretari-interventor. Grup A.2. Subescala secretaria-intervenció.

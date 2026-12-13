@@ -16,12 +16,12 @@
  "resum": {
   "total": 161,
   "pagines": 135,
-  "pagines_text": 18,
+  "pagines_text": 13,
   "documents": 26,
   "documents_text": 25,
-  "sense_text": 117,
+  "sense_text": 122,
   "errors": 1,
-  "paraules": 27285,
+  "paraules": 27140,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 50,
   "seccions_antigues": 6,
@@ -181,12 +181,12 @@
    "titol": "Resolucions i decrets",
    "data": "2020-02-20",
    "font_ens": "Propi ens",
-   "paraules": 30,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -469,12 +469,12 @@
    "titol": "Normativa d'urbanisme",
    "data": "2020-02-20",
    "font_ens": "Propi ens",
-   "paraules": 10,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1925,12 +1925,12 @@
    "titol": "Incidències de serveis",
    "data": "2020-02-26",
    "font_ens": "Propi ens",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1989,7 +1989,7 @@
    "titol": "Atenció ciutadana",
    "data": "2020-02-26",
    "font_ens": "Propi ens",
-   "paraules": 52,
+   "paraules": 48,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2069,12 +2069,12 @@
    "titol": "El meu espai personal",
    "data": "2022-11-02",
    "font_ens": "Propi ens",
-   "paraules": 60,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",

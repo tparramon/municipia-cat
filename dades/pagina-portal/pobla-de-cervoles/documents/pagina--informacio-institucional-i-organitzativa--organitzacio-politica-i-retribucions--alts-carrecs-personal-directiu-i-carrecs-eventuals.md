@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/in
 data: "2016-11-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 26
+paraules: 16
 extraccio: "html"
 motor: "3"
 ---
-RETRIBUCIONS, INDEMNITZACIONS I DIETES DELS EMPLEATS PÚBLICS
-
 Aocalde president Jaume Estradé Vall
-
-Jornada: 75 %
 
 Sou brut anual (12 pagues) : xxxxxxxxxxx euros
 

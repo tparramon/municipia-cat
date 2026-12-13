@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia/serveis-
 data: "2016-09-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 65
+paraules: 57
 extraccio: "html"
 motor: "3"
 ---
 Els canals d'accés als serveis de l'Ajuntament dels Omellons són:
 
 - Accés electrònic a través d'Internet: [www.seu.cat/omellons](https://www.seu.cat/omellons)
-
-- Atenció presencial a les oficines de l'Ajuntament:
 
 Plaça Major, 13. 25412 Omellons.
 

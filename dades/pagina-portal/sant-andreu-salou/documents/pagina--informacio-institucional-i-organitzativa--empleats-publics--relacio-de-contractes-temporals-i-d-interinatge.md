@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2026-08-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 43
+paraules: 41
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Durant aquest any, i fins al moment d'actualitzar aquesta informació, l'Ajuntament no ha contractat de forma temporal ni de forma interina a cap treballador/a.
-
-2025
 
 Durant aquest any l'Ajuntament no va contractar de forma temporal ni de forma interina a cap treballador/a.

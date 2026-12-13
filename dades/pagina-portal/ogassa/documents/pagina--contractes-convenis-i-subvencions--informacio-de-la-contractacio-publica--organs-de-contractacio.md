@@ -9,18 +9,8 @@ url: "https://seu-e.cat/ca/web/ogassa/govern-obert-i-transparencia/contractes-co
 data: "2026-09-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 253
+paraules: 31
 extraccio: "html"
 motor: "3"
 ---
-Els òrgans de contractació són els següents:
-
-- ALCALDIA - comptencies regulades per l'article 21 de la llei 7/1985, de 2 d'abril, reguladora de les bases del règim local
-
-Les contractacions i concessions de tota classe quan el seu import no superi el 10 per 100 dels recursos ordinaris del pressupost, i, en qualsevol cas, els sis milions d'euros, així com, els contractes i concessions plurianuals quan la seva durada sigui superior a quatre anys i els plurianuals de menor durada quan l'import acumulat de totes les anualitats superi el percentatge indicat, referit als recursos ordinaris del pressupost del primer exercici, i, en qualsevol cas, quan sigui superior a la quantia assenyalada en aquesta lletra.
-
-- PLE - comptencies regulades per l'article 22 de la llei 7/1985, de 2 d'abril, reguladora de les bases del règim local
-
-Les contractacions i concessions de tota classe quan el seu import superi el 10 per 100 dels recursos ordinaris del pressupost, i, en qualsevol cas, els sis milions d'euros, així com, els contractes i concessions plurianuals quan la seva durada sigui superior a quatre anys i els plurianuals de menor durada quan l'import acumulat de totes les anualitats superi el percentatge indicat, referit als recursos ordinaris del pressupost del primer exercici, i, en qualsevol cas, quan sigui superior a la quantia assenyalada en aquesta lletra
-
 En el Ple de data 6 de juliol de 2023, es va aprovar les delegacions del Ple cap a Alcaldia. Aquesta delegació es va publicar al [BOPG número 147 de 31/07/2023](https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706340.pdf)

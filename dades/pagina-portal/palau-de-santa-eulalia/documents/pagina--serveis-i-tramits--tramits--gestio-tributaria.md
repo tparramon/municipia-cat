@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-01-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 192
+paraules: 188
 extraccio: "html"
 motor: "3"
 ---
@@ -34,8 +34,6 @@ C/ Nou, 169
 [Com arribar](https://maps.google.com/?q=42.26487,2.96358)
 
 [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3b5a574f5e564b54495f5a7b435a5754585c524954555a15585a4f)
-
-Horari d'atenció al públic:
 
 De dilluns a divendres de 9:00 a 14:00
 

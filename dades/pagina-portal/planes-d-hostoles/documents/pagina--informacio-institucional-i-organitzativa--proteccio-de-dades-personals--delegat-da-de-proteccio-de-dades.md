@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/i
 data: "2026-10-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 168
+paraules: 162
 extraccio: "html"
 motor: "3"
 ---
@@ -40,8 +40,6 @@ Funcions del delegat de protecció de dades:
 - Supervisar que es compleixi la normativa.
 
 - Assessorar respecte de l'avaluació d'impacte relativa a la protecció de dades.
-
-- Cooperar amb l'autoritat de control.
 
 - Actuar com a punt de contacte per a qüestions relatives al tractament.
 

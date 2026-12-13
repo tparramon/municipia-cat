@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/informacio-
 data: "2025-07-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 24
+paraules: 17
 extraccio: "html"
 motor: "3"
 ---
@@ -17,8 +17,4 @@ Exercici dels drets
 
 Per a l'exercici dels drets adreceu-vos a:
 
-Delegat de protecció de dades
-
 C/ Torres Jonama, 2, 17214 - Regencós
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

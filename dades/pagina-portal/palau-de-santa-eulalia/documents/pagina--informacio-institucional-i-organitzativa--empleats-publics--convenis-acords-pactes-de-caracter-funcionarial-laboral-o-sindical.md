@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-12-04"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
-paraules: 26
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 Fins a aquest moment, l'Ajuntament no ha aprovat cap conveni, acord o pacte que reguli les condicions de treball del seu personal.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/serv
 data: "2025-12-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 107
+paraules: 103
 extraccio: "html"
 motor: "3"
 ---
@@ -34,7 +34,5 @@ Gran Via de Jaume I, 39
 [Com arribar](https://maps.google.com/?q=41.962477,2.8124677)
 
 [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b0c3d5c2c6d5d9c3d3d5dec4c2d1dcc3f0c8d1dcdfd3d7d9c2dfded19ed3d1c4)
-
-Horari d'atenció al públic:
 
 De dilluns a divendres de 9:00 a 14:00

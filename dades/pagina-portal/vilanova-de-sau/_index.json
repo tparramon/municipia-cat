@@ -16,12 +16,12 @@
  "resum": {
   "total": 137,
   "pagines": 135,
-  "pagines_text": 28,
+  "pagines_text": 22,
   "documents": 2,
   "documents_text": 2,
-  "sense_text": 107,
+  "sense_text": 113,
   "errors": 0,
-  "paraules": 7185,
+  "paraules": 5154,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 77,
   "seccions_antigues": 0,
@@ -213,12 +213,12 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 74,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2025-05-16",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -853,12 +853,12 @@
    "titol": "Relació de proveïdors, adjudicataris i/o contractistes",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1157,7 +1157,7 @@
    "titol": "Pressupost",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 681,
+   "paraules": 292,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1413,12 +1413,12 @@
    "titol": "Retribucions, indemnitzacions i dietes dels empleats públics",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1477,12 +1477,12 @@
    "titol": "Competències i funcions",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 1192,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1733,7 +1733,7 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 363,
+   "paraules": 228,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2117,7 +2117,7 @@
    "titol": "Gestió tributària",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 153,
+   "paraules": 145,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2149,7 +2149,7 @@
    "titol": "Notificacions electròniques",
    "data": "2025-04-04",
    "font_ens": "Propi ens",
-   "paraules": 532,
+   "paraules": 527,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

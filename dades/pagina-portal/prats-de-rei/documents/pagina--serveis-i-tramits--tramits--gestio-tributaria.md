@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elspratsderei/govern-obert-i-transparencia/servei
 data: "2025-03-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 92
+paraules: 89
 extraccio: "html"
 motor: "3"
 ---
@@ -24,5 +24,3 @@ IGUALADA
 Telèfon: 934 72 91 40
 
 Adreça: C/Sant Carles, 43
-
-Email: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

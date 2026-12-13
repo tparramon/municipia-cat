@@ -9,17 +9,13 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/in
 data: "2026-07-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 186
+paraules: 183
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 L'Ajuntament de la Tallada d'Empordà no disposa de càrrecs de confiança ni personal eventual.
 
 Retribucions dels regidors
-
-Legislatura 2023-2027
 
 Aquí pots consultar els[ anuncis d’establiment del règim de dedicacions, retribucions, assistències i indemnitzacions dels regidors](http://ssl4.ddgi.cat/bopV1/pdf/2023/151/202315106606.pdf)[.](https://ssl4.ddgi.cat/bopV1/pdf/2023/151/202315106606.pdf)
 

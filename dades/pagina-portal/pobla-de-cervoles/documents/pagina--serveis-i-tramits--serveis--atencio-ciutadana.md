@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/se
 data: "2016-09-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 58
+paraules: 50
 extraccio: "html"
 motor: "3"
 ---
 Els canals d'accés als serveis de l'Ajuntament de la Pobla de Cérvoles són:
 
 - Accés electrònic a través d'Internet: [https://www.seu-e.cat/web/lapobladecervoles](https://www.seu-e.cat/web/lapobladecervoles)
-
-- Atenció presencial a les oficines de l'Ajuntament:
 
 Pl. Sant Miquel, 9.
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/informacio-
 data: "2025-07-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 27
 extraccio: "html"
 motor: "3"
 ---
@@ -17,8 +17,4 @@ El nou Delegat de protecció de dades ha estat designat per[ Decret d'Alcaldia 2
 
 Dades de contacte:
 
-Delegat de protecció de dades
-
 Cr. Torres Jonama, 2, 17214 - Regencós
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

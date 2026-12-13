@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-i
 data: "2026-12-11"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
-paraules: 220
+paraules: 219
 extraccio: "html"
 motor: "3"
 ---
@@ -22,8 +22,6 @@ Nomenar els seus funcionaris habilitats (entre els quals s’inclouran, com a m�
 Ser responsable de mantenir actualitzat el seu RFH.
 
 Finalment, qualsevol usuari/ària d'EACAT pot consultar el Registre de funcionaris habilitats, per tal de donar compliment al marc normatiu i per facilitar la interoperabilitat d’aquest registre. I es publicarà al Portal de la Transparència la informació actualitzada per donar compliment a la llei.
-
-Normativa
 
 Articles 12, apartats 2 i 3, i 27.1 de la Llei 39/2015 d’1 d’octubre, del procediment administratiu comú de les administracions públiques (LPAC) i article 30 del Reial decret 203/2021, de 30 de març, pel qual s’aprova el Reglament d’actuació i funcionament del sector públic per mitjans electrònics.
 

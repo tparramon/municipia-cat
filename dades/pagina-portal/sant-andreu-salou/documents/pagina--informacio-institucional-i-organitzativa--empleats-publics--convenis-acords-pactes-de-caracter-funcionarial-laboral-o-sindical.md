@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2026-12-04"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
-paraules: 23
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 Fins a aquest moment, l'Ajuntament no ha aprovat cap conveni, acord o pacte que reguli les condicions de treball del seu personal.

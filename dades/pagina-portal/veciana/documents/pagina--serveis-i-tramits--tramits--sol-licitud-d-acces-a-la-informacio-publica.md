@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/serveis-i-tr
 data: "2024-12-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 749
+paraules: 747
 extraccio: "html"
 motor: "3"
 ---
@@ -64,7 +64,5 @@ A les oficines municipals en horari d’atenció al públic: de dilluns a divend
 Per correu postal
 
 A l'adreça de les oficines municipals: Plaça de Ramon Servitje, s/n 08289 Veciana
-
-Per internet
 
 Per correu electrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#443221272d252a25043221272d252a256a272530) o bé completant la instància que s’adjunta a continuació.

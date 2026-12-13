@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/i
 data: "2017-03-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 111
+paraules: 108
 extraccio: "html"
 motor: "3"
 ---
-# PLANTILLA ORGÀNICA
-
 1 Plaça Administrativa C 1
 
 1 Personal de manteniment AP

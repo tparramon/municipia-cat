@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/bellmuntdurgell/govern-obert-i-transparencia/info
 data: "2022-04-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 96
+paraules: 92
 extraccio: "html"
 motor: "3"
 ---
@@ -22,5 +22,3 @@ Dades de contacte del DPD de l'Ajuntament de Bellmunt d'Urgell:
 Adreça: C/ Major, 18. 25336 - Bellmunt d'Urgell
 
 Telèfon: 973 610 436
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

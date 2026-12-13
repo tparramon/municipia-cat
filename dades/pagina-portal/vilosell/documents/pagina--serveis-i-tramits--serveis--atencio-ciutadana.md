@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/serveis-i
 data: "2016-09-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 66
+paraules: 58
 extraccio: "html"
 motor: "3"
 ---
 Els canals d'accés als serveis de l'Ajuntament del Vilosell són:
 
 - Accés electrònic a través d'Internet: [https://www.seu.cat/vilosell](https://www.seu.cat/vilosell)
-
-- Atenció presencial a les oficines de l'Ajuntament:
 
 Plaça de l'Ajuntament 3.
 

@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/s
 data: "2016-02-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 60
+paraules: 52
 extraccio: "html"
 motor: "3"
 ---
 Els canals d'accés als serveis de l'Ajuntament de La Pobla de Massaluca són:
 
 - Accés electrònic a través d'Internet: [www.seu.cat/poblamassaluca](https://www.seu.cat/poblamassaluca)
-
-- Atenció presencial a les oficines de l'ajuntament:
 
 Pl. Major, 1
 

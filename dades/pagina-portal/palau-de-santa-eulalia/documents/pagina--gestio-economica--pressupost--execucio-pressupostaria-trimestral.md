@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-03-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 56
+paraules: 55
 extraccio: "html"
 motor: "3"
 ---
 En la base 34 del [document de bases d'execució del pressupost](https://seu-e.cat/documents/27944/20800825/BASES+EXECUCI%C3%93+PRESSUPOST+2026.pdf/b0d91311-677d-486d-bda3-d921c2c5de44#page=28), s'estableix que es trametrà al ple de l'Ajuntament la informació semestral sobre l'execució del pressupost.
 
 Per aquest motiu, a continuació s'ofereix la informació de l'execució semestral del pressupost:
-
-2025
 
 [Execució del 2n semestre del 2025 (liquidació)](https://seu-e.cat/documents/27944/20979243/LIQUIDACI%C3%93+PRESSUP+2025.pdf/734cf3af-20f2-4954-a9d5-77223dddeb18)
 

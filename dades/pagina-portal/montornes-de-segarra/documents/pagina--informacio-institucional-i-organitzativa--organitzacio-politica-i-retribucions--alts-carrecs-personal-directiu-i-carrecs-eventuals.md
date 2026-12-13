@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia/i
 data: "2024-02-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 115
+paraules: 110
 extraccio: "html"
 motor: "3"
 ---
-RETRIBUCIONS DELS CÀRRECS DE L'AJUNTAMENT
-
 Amb efectes del dia 17 de juny de 2023, s'estableix que cap dels membres de l’Ajuntament de Montornès de Segarra, exercirà el seu càrrec en règim de dedicació parcial, així doncs, no hi haurà cap membre donat d’alta al règim general de la Seguretat Social.
 
 S'estableix a favor dels membres de la Corporació que no exerceixin els seus càrrecs en règim de dedicació exclusiva o parcial, el règim d’indemnitzacions següent:

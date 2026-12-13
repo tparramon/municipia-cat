@@ -16,18 +16,16 @@
  "resum": {
   "total": 210,
   "pagines": 135,
-  "pagines_text": 25,
+  "pagines_text": 22,
   "documents": 75,
   "documents_text": 61,
-  "sense_text": 110,
+  "sense_text": 113,
   "errors": 14,
-  "paraules": 238800,
+  "paraules": 238397,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 50,
   "seccions_antigues": 8,
-  "pagines_pdf": 800,
-  "antigues": 8,
-  "amb_data": 50
+  "pagines_pdf": 775
  },
  "documents": [
   {
@@ -503,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1479,7 +1477,7 @@
    "titol": "Competències i funcions",
    "data": "2016-05-03",
    "font_ens": "Propi ens",
-   "paraules": 347,
+   "paraules": 29,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1735,12 +1733,12 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2022-05-18",
    "font_ens": "Propi ens",
-   "paraules": 63,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1751,12 +1749,12 @@
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
    "data": "2021-12-20",
    "font_ens": "Propi ens",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

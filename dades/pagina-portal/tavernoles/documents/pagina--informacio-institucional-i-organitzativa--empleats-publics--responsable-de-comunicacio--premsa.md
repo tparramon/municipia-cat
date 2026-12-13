@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/informaci
 data: "2023-08-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 16
+paraules: 14
 extraccio: "html"
 motor: "3"
 ---
@@ -18,8 +18,6 @@ Elisabet Buson Rovira
 Plaça de l'Església, 1
 
 08519 Tavèrnoles
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 938887308
 

@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 24
+paraules: 23
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 Fins al moment, l'Ajuntament no disposa de cap organisme dependent o vinculat i per això no ha aprovat cap estatut.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

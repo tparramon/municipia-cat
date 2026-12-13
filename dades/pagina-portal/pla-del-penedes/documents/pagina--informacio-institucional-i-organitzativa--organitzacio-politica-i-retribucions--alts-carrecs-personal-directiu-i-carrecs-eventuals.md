@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/info
 data: "2023-12-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 125
+paraules: 113
 extraccio: "html"
 motor: "3"
 ---
@@ -23,27 +23,13 @@ La resta de regidors/res que no tenen assignada la dedicació exclusiva ni parci
 
 ASSISTÈNCIA A LES SESSIONS DELS ÒRGANS COL.LEGIATS
 
-|
- | |
- |
-
 Ple Corporatiu
 
 Sessió ordinària o extraordinària
 
-|
- |
-|
- |
-
 50,00€
 
 Junta de Govern
-
-|
- |
-|
- |
 
 150,00€
 

@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santperesallavinera/govern-obert-i-transparencia/
 data: "2025-05-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 32
+paraules: 23
 extraccio: "html"
 motor: "3"
 ---
-Hi podeu contactar mitjançant:
-
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
-
 - Adreça de contacte: DSTSC-SAMSE. Recinte Mundet-Migjorn. Bloc B (2a planta). Pg. Vall Hebron,171
 
 - Telèfon: 93 472 65 00

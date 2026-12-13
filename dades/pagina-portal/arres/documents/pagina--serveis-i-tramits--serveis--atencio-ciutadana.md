@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/serveis-i-tram
 data: "2016-03-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 47
+paraules: 43
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Plaça Major 25551 Arres (Val d'Aran)
 Telèfon: 973 64 18 19 / 973 64 07 08
 
 Fax:973 64 18 19
-
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/arres/indicadors-de-transparencia)
 

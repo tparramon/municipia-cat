@@ -16,12 +16,12 @@
  "resum": {
   "total": 158,
   "pagines": 135,
-  "pagines_text": 4,
+  "pagines_text": 3,
   "documents": 23,
   "documents_text": 0,
-  "sense_text": 131,
+  "sense_text": 132,
   "errors": 23,
-  "paraules": 779,
+  "paraules": 758,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 34,
   "seccions_antigues": 1,
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

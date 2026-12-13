@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transpare
 data: "2016-02-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 654
+paraules: 651
 extraccio: "html"
 motor: "3"
 ---
-Calendari de conservació
-
 Tota la documentació és de custodia permanent menys les segënts sèries que se'ls hi aplica els següents criteris aprovats per la Junta de Govern Local:
 
 Codi Classificació

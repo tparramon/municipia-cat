@@ -9,13 +9,11 @@ url: "https://seu-e.cat/ca/web/pedretimarza/govern-obert-i-transparencia/informa
 data: "2025-01-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
 - Delegat de Protecció de dades: Servei d’Assistència i Cooperació als Municipis
-
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 - Telèfon: 972.18.52.05
 

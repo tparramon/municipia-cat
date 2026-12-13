@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/inform
 data: "2017-04-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 123
+paraules: 121
 extraccio: "html"
 motor: "3"
 ---
-Personal laboral
-
 Denominació del lloc: auxiliar administratiu
 
 Forma de provisió: concurs .Grup C.2

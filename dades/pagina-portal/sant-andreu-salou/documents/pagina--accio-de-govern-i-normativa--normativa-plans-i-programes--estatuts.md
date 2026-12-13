@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/acci
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 21
+paraules: 20
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 Fins al moment, l'Ajuntament no disposa de cap organisme dependent o vinculat i per això no ha aprovat cap estatut.

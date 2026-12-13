@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/gestio-economi
 data: "2025-06-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 17
+paraules: 16
 extraccio: "html"
 motor: "3"
 ---
 [Consulta la informació sobre el Retaule de Santa Maria de Rubió en aquest enllaç](http://rubio.cat/index.php/patrimoni/santa-maria-de-rubio).
-
-.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

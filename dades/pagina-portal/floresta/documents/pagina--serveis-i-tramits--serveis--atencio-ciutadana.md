@@ -9,13 +9,11 @@ url: "https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia/serveis-i
 data: "2016-11-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 54
+paraules: 46
 extraccio: "html"
 motor: "3"
 ---
 Els canals d'accés als serveis de l'Ajuntament de la Floresta són:
-
-- Atenció presencial a les oficines de l'Ajuntament:
 
 - C/ La Font, s/n
 

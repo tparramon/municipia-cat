@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/serradedaro/govern-obert-i-transparencia/serveis-
 data: "2017-03-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 64
+paraules: 61
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Edifici de l'Ajuntament Edifici de l’Ajuntament
 Adreça: C/Daró, 3
 
 Codi Postal: 17133
-
-Comarca: Baix Empordà
 
 Telèfon: 972 757 120
 

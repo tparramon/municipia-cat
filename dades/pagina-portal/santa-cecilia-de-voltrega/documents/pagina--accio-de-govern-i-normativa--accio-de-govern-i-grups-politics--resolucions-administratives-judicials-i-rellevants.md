@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparenc
 data: "2022-12-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 61
+paraules: 23
 extraccio: "html"
 motor: "3"
 ---
 Fins a l'actualita no existeix cap resolució administrativa, ni judicial amb rellevància pública, en la qual l’ens sigui part processal.
-
-Tampoc existeix cap resolució judicial definitiva que afecti les persones obligades (alcaldes, regidors) al compliment de la Llei de transparència, accés a la informació pública i bon govern, per raó de l’exercici de les seves funcions i responsabilitats.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/santaceciliadevoltrega/indicadors-de-transparencia)

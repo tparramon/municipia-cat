@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/castellfollitderiubregos/govern-obert-i-transpare
 data: "2026-04-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 19
+paraules: 16
 extraccio: "html"
 motor: "3"
 ---
 Actualment l'Ajuntament no disposa de memòries i documents dels projectes normatius en curs.
-
-Disculpeu les molèsties.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/castellfollitderiubregos/indicadors-de-transparencia)

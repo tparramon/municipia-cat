@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/in
 data: "2016-11-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 154
+paraules: 92
 extraccio: "html"
 motor: "3"
 ---
-ALCALDE PRESIDENT
-
 JAUME ESTRADÉ VALL
 
 Lloc de naixement:
@@ -25,8 +23,6 @@ Regidoria: Governació, Cultura, Festes i Esports
 
 Altres: membre de la Comissió Especial de Comptes, de la mesa de contractació i representant de la Mancomunitat de la Música de les Garrigues
 
-TINENT D’ALCALDE
-
 Noms i cognoms:
 
 Lloc de naixement:
@@ -34,10 +30,6 @@ Lloc de naixement:
 Data naixement:
 
 Regidoria: Educació i Noves Tecnològies
-
-Altres: membre de la Comissió Especial de Comptes i de la mesa de contractació
-
-REGIDOR
 
 Noms i cognoms:
 
@@ -47,10 +39,6 @@ Data naixement:
 
 Regidoria: Obres i Serveis Municipals
 
-Altres: membre de la Comissió Especial de Comptes, de la mesa de contractació
-
-REGIDOR
-
 Noms i cognoms:
 
 Lloc de naixement:
@@ -59,10 +47,6 @@ Data naixement:
 
 Regidoria: Economía i Hisenda
 
-Altres: membre de la Comissió Especial de Comptes i de la mesa de contractació
-
-REGIDOR
-
 Noms i cognoms:
 
 Lloc de naixement:
@@ -70,7 +54,5 @@ Lloc de naixement:
 Data naixement:
 
 Regidoria: Urbanisme i Promoció Empresarial
-
-Altres: membre de la Comissió Especial de Comptes i de la mesa de contractació
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/lapobladecervoles/indicadors-de-transparencia)

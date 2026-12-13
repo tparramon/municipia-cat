@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/serveis-i-tr
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 26
+paraules: 23
 extraccio: "html"
 motor: "3"
 ---
@@ -21,8 +21,6 @@ Municipi
 
 Brull
 
-Telèfon
-
 93-8840041
 
 Horari
@@ -30,8 +28,6 @@ Horari
 Matins de dilluns a divendres de 9 a 13 hores
 
 E-mail
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 https://www.elbrull.cat/ajuntament-seu-electronica/serveis-i-tramits/oficines-datencio-al-ciutada.html
  [Atenció ciutadana](https://seu-e.cat/ca/web/elbrull/atencio-ciutadana)

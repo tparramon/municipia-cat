@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/brunyola/govern-obert-i-transparencia/accio-de-go
 data: "2019-09-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 14
+paraules: 12
 extraccio: "html"
 motor: "3"
 ---
-2019
-
 [Llista decrets 1er semestre](https://www.seu-e.cat/documents/2879425/8977889/Relaci%C3%B3+decrets+1er+semestre+2019/4fdbf2cb-3a61-4bdc-9fec-02d93efbe5dc)
-
-2018
 
 [Llista decrets 1er semestre](https://www.seu-e.cat/documents/2879425/8977889/Relaci%C3%B3+decrets+1er+semestre+2018/67d4104f-05e0-43f4-9159-ba9303995dcf)
 

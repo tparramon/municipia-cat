@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/castellfollitderiubregos/govern-obert-i-transpare
 data: "2026-03-31"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 18
+paraules: 15
 extraccio: "html"
 motor: "3"
 ---
 L'ajuntament no consta de retribució de les persones directives beneficiàries de subvencions.
-
-Disculpeu les molèsties.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/castellfollitderiubregos/indicadors-de-transparencia)

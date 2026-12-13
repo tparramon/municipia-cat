@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2025-12-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 26
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 Fins al moment l'Ajuntament no té cap persona alliberada de realitzar una part de la seva jornada laboral per a fer funcions de representació sindical.

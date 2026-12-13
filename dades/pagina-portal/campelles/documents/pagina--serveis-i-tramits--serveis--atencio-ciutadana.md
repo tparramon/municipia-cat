@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/campelles/govern-obert-i-transparencia/serveis-i-
 data: "2026-12-10"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
-paraules: 39
+paraules: 35
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Horari d'atenció al públic: 10:00h a 14:00h de dimarts a divendres.
 Telèfon: 972 72 72 73
 
 Adreça: Plaça de l'ajuntament, 2 (17534)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Pàgina web: [www.campelles.cat](http://www.campelles.cat)
 

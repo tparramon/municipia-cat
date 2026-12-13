@@ -8,7 +8,7 @@ titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 data: "2019-10-14"
 pagines: 1
-paraules: 171
+paraules: 156
 extraccio: "html"
 motor: "3"
 ---
@@ -21,9 +21,6 @@ motor: "3"
 
 | Nom | Funcions | Correu-e |
 | INGRID MAGRÍ BOSCH | Secretària - interventora | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#99eafcfaebfcedf8ebf0f8d9faf0ecedf8fdf0f5f5f8b7faf8ed) |
-
-| Nom | Funcions | Correu-e |
-|  | Assistent Social (Consell Comarcal) |  |
 
 | Nom | Funcions | Correu-e |
 |  | Tècnic/a |  |

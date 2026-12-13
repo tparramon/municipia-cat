@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/informacio-ins
 data: "2016-03-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 296
+paraules: 160
 extraccio: "html"
 motor: "3"
 ---
@@ -19,23 +19,11 @@ motor: "3"
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
 
-ALTS CÀRRECS I CÀRRECS EVENTUALS
-
-ALCALDE
-
 Noms i cognoms: Josep Bardia Preixens
-
-Lloc de naixement: Lleida (Lleida)
 
 Data naixement: 16/08/1967
 
-Càrrec: ALCALDE
-
 Regidoria: Urbanisme, Xarxa d’aigua i Hisenda
-
-Altres: membre de la Comissió Especial de Comptes, de la mesa de contractació i representant de la Mancomunitat d’Aigües de les Garrigues
-
-Partit Polític: Convergència i Unió
 
 Retribucions: 774,92 € bruts /mes (12 mensualitats)
 
@@ -49,15 +37,7 @@ Lloc de naixement: Els Torms (Lleida)
 
 Data naixement: 14/04/1989
 
-Càrrec: TINENT D’ALCALDE
-
 Regidoria: Noves Tecnologies
-
-Altres: membre de la Comissió Especial de Comptes, de la mesa de contractació i representant de la Mancomunitat d’Aigües de les Garrigues
-
-Partit Polític: Convergència i Unió
-
-Retribucions: cap
 
 Dades de contacte: 973 128 113
 
@@ -73,15 +53,9 @@ Càrrec: 2n TINENT D’ALCALDE
 
 Regidoria: Infància, Cultura i Ensenyament
 
-Altres: membre de la Comissió Especial de Comptes i de la mesa de contractació
-
 Partit Polític: Independents pels Torms – Acord Municipal
 
-Retribucions: cap
-
 Dades de contacte: 973 128 113
-
-REGIDOR
 
 Noms i cognoms: Josep Masip Flix
 
@@ -89,34 +63,16 @@ Lloc de naixement: Els Torms (Lleida)
 
 Data naixement: 02/03/1951
 
-Càrrec: REGIDOR
-
 Regidoria: Agricultura, Medi Ambient, Coto de Caça i Festes
-
-Altres: membre de la Comissió Especial de Comptes i de la mesa de contractació
-
-Partit Polític: Convergència i Unió
-
-Retribucions: cap
 
 Dades de contacte: 973 128 113
 
-REGIDOR
-
 Noms i cognoms: Josep Guiu Clarimon
-
-Lloc de naixement: Lleida (Lleida)
 
 Data naixement: 11/02/1970
 
-Càrrec: REGIDOR
-
 Regidoria: Esports, Joventut i Turisme
 
-Altres: membre de la Comissió Especial de Comptes i de la mesa de contractació
-
 Partit Polític: Independents pels Torms – Acord Municipal
-
-Retribucions: cap
 
 Dades de contacte: 973 128 113

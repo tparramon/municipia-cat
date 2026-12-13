@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/acc
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 2465
+paraules: 2421
 extraccio: "html"
 motor: "3"
 ---
@@ -45,9 +45,6 @@ La quantia de la taxa regulada en aquesta Ordenança serà la fixada en les tari
 
 A OCUPACIÓ MÀXIM 21 PLACES
 
-|
- |
-
 planta baixa i primera planta
 
 |
@@ -59,9 +56,6 @@ planta baixa i primera planta
 
 B OCUPACIÓ MÀXIM 29 PLACES
 
-|
- |
-
 planta baixa, primera planta i segona planta
 
 | |
@@ -70,9 +64,6 @@ planta baixa, primera planta i segona planta
  | |
 
 C OCUPACIÓ MÀXIM 37 PLACES
-
-|
- |
 
 alberg sencer
 
@@ -90,103 +81,49 @@ alberg sencer
 
 PREUS ALBERG
 
-|
- |
-
 A
 
-|
- |
-
 B
-
-|
- |
 
 C
 
 Dormir 4 nits
 
-|
- |
-
 500,00
 
-|
- |
-
 700,00
-
-|
- |
 
 900,00
 
 Dormir una setmana (6 nits)
 
-|
- |
-
 800,00
 
-|
- |
-
 1.000,00
-
-|
- |
 
 1.200,00
 
 Dormir 2 setmanes (13 nits)
 
-|
- |
-
 1.100,00
 
-|
- |
-
 1.300,00
-
-|
- |
 
 1.500,00
 
 Dormir 4 setmanes (27 nits)
 
-|
- |
-
 1.600,00
 
-|
- |
-
 1.800,00
-
-|
- |
 
 2.000,00
 
 *nit addicional
 
-|
- |
-
 150,00
 
-|
- |
-
 200,00
-
-|
- |
 
 250,00
 
@@ -297,8 +234,6 @@ Zona aparcament A (places num.1-35) 20€/vehicle/dia
 Zona aparcament B (places num.36-54) 30€/vehicle/dia
 
 Zona aparcament C (places num.55-67) 40€/vehicle/dia
-
-Article 7
 
 Exempcions i bonificacions
 

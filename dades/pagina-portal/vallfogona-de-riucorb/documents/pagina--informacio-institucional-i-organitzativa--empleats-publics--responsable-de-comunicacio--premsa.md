@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/vallfogonaderiucorb/govern-obert-i-transparencia/
 data: "2016-05-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 20
+paraules: 12
 extraccio: "html"
 motor: "3"
 ---
-Aquest Ajuntament no disposa de responsable de comunicació/premsa.
-
 Aquestes funcions les realitza l'Alcalde Sr. Francesc LLobet Albareda.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/vallfogonaderiucorb/indicadors-de-transparencia)

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-i
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 122
+paraules: 115
 extraccio: "html"
 motor: "3"
 ---
@@ -21,11 +21,7 @@ Municipi
 
 Brull
 
-Telèfon
-
 93-8840041
-
-CIF
 
 P0802600G
 
@@ -51,15 +47,11 @@ N
 
 Any cens
 
-2024
-
 Cens
 
 295
 
 Codi tipus
-
-2
 
 Superfície
 
@@ -68,8 +60,6 @@ Superfície
 Article
 
 El
-
-Tipus
 
 Municipis
 
@@ -102,8 +92,6 @@ Capital
 El Brull
 
 E-mail
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Web
 

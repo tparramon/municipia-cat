@@ -16,12 +16,12 @@
  "resum": {
   "total": 145,
   "pagines": 135,
-  "pagines_text": 48,
+  "pagines_text": 46,
   "documents": 10,
   "documents_text": 9,
-  "sense_text": 87,
+  "sense_text": 89,
   "errors": 1,
-  "paraules": 213739,
+  "paraules": 213676,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 117,
   "seccions_antigues": 67,
@@ -213,7 +213,7 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2016-03-18",
    "font_ens": "Propi ens",
-   "paraules": 75,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2021-03-25",
    "font_ens": "Propi ens",
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1445,12 +1445,12 @@
    "titol": "Agenda d'activitats",
    "data": "2024-03-28",
    "font_ens": "Propi ens",
-   "paraules": 17,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-d-activitats.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",

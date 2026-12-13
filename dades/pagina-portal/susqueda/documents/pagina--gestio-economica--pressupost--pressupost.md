@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-econ
 data: "2025-12-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 233
+paraules: 227
 extraccio: "html"
 motor: "3"
 ---
@@ -41,26 +41,14 @@ Capítol VI: Inversions reals: Rehabilitació d’elements funcionals a Coll de 
 
 A continuació tens disponible diversa documentació del pressupost municipal.
 
-2026
-
 [Anuncis d'aprovació del pressupost](https://cido.diba.cat/normativa_local/20727945/pressupost-i-plantilla-per-a-lany-2026-ajuntament-de-susqueda)
-
-2025
 
 [Anuncis d'aprovació del pressupost](https://cido.diba.cat/normativa_local/18665019/pressupost-i-plantilla-per-a-lany-2025-ajuntament-de-susqueda)
 
-2024
-
 [Anuncis d'aprovació del pressupost](https://cido.diba.cat/normativa_local/16669914/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-susqueda)
-
-2023
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011575.pdf)
 
-2022
-
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2022/22/2022220633.pdf)
-
-2021
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2021/29/20212901018.pdf)

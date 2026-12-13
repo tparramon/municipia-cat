@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santamariademerles/govern-obert-i-transparencia/s
 data: "2026-06-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 82
+paraules: 81
 extraccio: "html"
 motor: "3"
 ---
@@ -24,8 +24,6 @@ Telèfon: 938 250 400
 Fax: 938 250 400
 
 Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5f2c2b713271323a2d333a2c1f3b363d3e713c3e2b)
-
-Horari:
 
 - Tots el dies de 9:00h a 13:00h menys els dimecres
 

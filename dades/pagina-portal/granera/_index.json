@@ -16,16 +16,16 @@
  "resum": {
   "total": 161,
   "pagines": 135,
-  "pagines_text": 61,
+  "pagines_text": 54,
   "documents": 26,
   "documents_text": 19,
-  "sense_text": 74,
+  "sense_text": 81,
   "errors": 7,
-  "paraules": 358615,
+  "paraules": 357949,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 97,
   "seccions_antigues": 0,
-  "pagines_pdf": 1080
+  "pagines_pdf": 1019
  },
  "documents": [
   {
@@ -213,7 +213,7 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2025-11-05",
    "font_ens": "Propi ens",
-   "paraules": 262,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -229,12 +229,12 @@
    "titol": "Instruments de descripció documental",
    "data": "2025-11-05",
    "font_ens": "Propi ens",
-   "paraules": 106,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -357,7 +357,7 @@
    "titol": "Ordenances fiscals",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 307,
+   "paraules": 298,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -421,7 +421,7 @@
    "titol": "Tipus impositius",
    "data": "2026-11-06",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 639,
+   "paraules": 638,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1349,12 +1349,12 @@
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1397,12 +1397,12 @@
    "titol": "Resultats de les convocatòries de personal",
    "data": "2026-12-12",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1621,7 +1621,7 @@
    "titol": "Registre de funcionaris habilitats",
    "data": "2026-12-11",
    "font_ens": "https://www.aoc.cat/",
-   "paraules": 220,
+   "paraules": 219,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1701,7 +1701,7 @@
    "titol": "Òrgans de govern i funcions",
    "data": "2024-09-17",
    "font_ens": "Propi ens",
-   "paraules": 603,
+   "paraules": 601,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1733,12 +1733,12 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2024-09-17",
    "font_ens": "Propi ens",
-   "paraules": 19,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1765,12 +1765,12 @@
    "titol": "Registre de les activitats de tractament de dades personals",
    "data": "2025-02-05",
    "font_ens": "Propi ens",
-   "paraules": 118,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1989,12 +1989,12 @@
    "titol": "Atenció ciutadana",
    "data": "2026-12-13",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--atencio-ciutadana.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2101,7 +2101,7 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": "2025-02-05",
    "font_ens": "Propi ens",
-   "paraules": 358,
+   "paraules": 168,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2181,12 +2181,12 @@
    "titol": "Suggeriments, queixes i propostes",
    "data": "2022-12-08",
    "font_ens": "Propi ens",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--90cc3c",

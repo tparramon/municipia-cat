@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/s
 data: "2016-09-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 122
+paraules: 89
 extraccio: "html"
 motor: "3"
 ---
@@ -17,33 +17,15 @@ motor: "3"
 
 Codis DIR3
 
-| Codi oficina comptable: |
- |
-
 L01431107
-
-| Oficina comptable: |
- |
 
 Ajuntament de la Pobla de Massaluca
 
-| Codi unitat tramitadora: |
- |
-
 L01431107
-
-| Unitat tramitadora: |
- |
 
 Ajuntament de la Pobla de Massaluca
 
-| Codi òrgan gestor: |
- |
-
 L01431107
-
-| Òrgan gestor: |
- |
 
 Ajuntament de la Pobla de Massaluca
 

@@ -9,17 +9,13 @@ url: "https://seu-e.cat/ca/web/granyenadelesgarrigues/govern-obert-i-transparenc
 data: "2016-03-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 85
+paraules: 71
 extraccio: "html"
 motor: "3"
 ---
 Els canals d’atenció ciutadana de l'Ajuntament són:
 
-- Accés electrònic a través d'Internet:
-
 [https://www.seu-e.cat/web/granyenadelesgarrigues/seu-electronica](https://www.seu-e.cat/web/granyenadelesgarrigues/seu-electronica)
-
-- Atenció presencial a les oficines de l'ajuntament:
 
 Adreça: C/ Portal, 5 – CP 25160 – Granyena de les Garrigues (Lleida)
 

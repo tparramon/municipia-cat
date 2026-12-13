@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-
 data: "2024-05-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 46
+paraules: 45
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Organigrama vigent
 *A l'Ajuntament de Susqueda no hi ha càrrecs de confiança.
 
 Organigrames anteriors
-
-2023
 
 *A l'Ajuntament de Susqueda no hi ha càrrecs de confiança.
 

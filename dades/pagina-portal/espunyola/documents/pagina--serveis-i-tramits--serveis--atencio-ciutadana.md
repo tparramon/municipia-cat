@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/serveis-i-
 data: "2022-05-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 40
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Adreça: Ctra. Solsona a Berga, s/n. 08614 L'Espunyola
 Telèfon: 938 231 055
 
 A/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
-
-Horari d'atenció al públic
 
 Dimarts de 9:00 a 14:30 i de 17:00 a 20:00 h.
 

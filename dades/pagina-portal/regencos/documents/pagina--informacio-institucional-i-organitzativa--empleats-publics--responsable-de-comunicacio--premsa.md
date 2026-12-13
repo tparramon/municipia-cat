@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/informacio-
 data: "2016-02-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 23
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
 L'Alcaldia és la responsable de comunicació/premsa de l'Ajuntament de Regencós.
 
 Mª Pilar Pagès i Andrés
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telf. 972 611369 - 972 611516

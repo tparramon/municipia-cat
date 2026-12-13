@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia/accio-de-
 data: "2016-07-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 24
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
 L'Ajuntament de Cantallops no disposa de Junta de govern, i per tant, no existeixen acords d'aquest organ de govern per mostrar.
-
-Disculpeu les molèsties.

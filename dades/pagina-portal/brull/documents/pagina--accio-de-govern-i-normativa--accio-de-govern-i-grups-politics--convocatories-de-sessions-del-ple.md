@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/accio-de-gov
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 237
+paraules: 234
 extraccio: "html"
 motor: "3"
 ---
-2024
-
 [Descarrega Convocatòria ple ordinari 1 - Febrer 2024](https://seu-e.cat/documents/17164264/0/CONVOCATORIA_PLE_1_2024.pdf/67bfdc1e-bdc0-41b0-938a-3714176b0270)
 
 [Descarrega Convocatòria ple ordinari 2 - Març 2024](https://seu-e.cat/documents/17164264/0/CONVOCATORIA_PLE_2_2024.pdf/bc0bdb60-7e4f-4724-8c43-4310070c4e50)
@@ -37,8 +35,6 @@ motor: "3"
 
 [Descarrega Convocatòria ple ordinari 10 - Desembre 2024](https://seu-e.cat/documents/17164264/0/DECRET_CONVOCATORIA_2024_11.pdf/cb9f0077-bf78-4b80-af9d-540c8ceb06f1)
 
-2025
-
 [Descarrega Convocatòria ple ordinari 1 - Febrer 2025](https://seu-e.cat/documents/17164264/0/DECRET_CONVOCATORIA_2025_bona.pdf/0af6b0ff-2542-4182-9cc0-497e7702d706)
 
 [Descarrega Convocatòria ple ordinari 2 - Març 2025](https://seu-e.cat/documents/17164264/0/xxxxxxx.pdf/9bb8ab7a-75af-4445-8cff-80ad803cf42f)
@@ -58,8 +54,6 @@ motor: "3"
 [Descarrega Convocatòria ple ordinari 9 - Novembre 2025](https://seu-e.cat/documents/17164264/0/edicte-5.pdf/b19088fd-9de1-43bd-89d3-1e6ff18a8c6d)
 
 [Descarrega Convocatòria ple ordinari 10 - Desembre 2025](https://seu-e.cat/documents/17164264/0/convocatoria+ple+10.pdf/ad9d2a84-bd7a-44e3-9b94-003d63dd0275)
-
-2026
 
 [Descarrega Convocatòria ple ordinari 1 - Gener 2026](https://seu-e.cat/documents/17164264/0/convocatoria+ple+gener+2026.pdf/0241e3a7-23ae-43f3-bbf4-088eab3900f8)
 

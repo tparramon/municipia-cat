@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/informacio-ins
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 52
+paraules: 50
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Grup Places Vacant
 Personal Funcionari amb habilitació estatal
 
 Secretari – Interventor (Exempt) A1 0 0
-
-Personal laboral
 
 Personal de salut A2 2 0
 

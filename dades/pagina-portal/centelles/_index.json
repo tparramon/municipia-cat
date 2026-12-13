@@ -15,16 +15,16 @@
  "resum": {
   "total": 304,
   "pagines": 135,
-  "pagines_text": 32,
+  "pagines_text": 30,
   "documents": 169,
   "documents_text": 154,
-  "sense_text": 103,
+  "sense_text": 105,
   "errors": 13,
-  "paraules": 1382429,
-  "pagines_pdf": 3430,
+  "paraules": 1382408,
   "actualitzat": "2026-12-13",
-  "antigues": 28,
-  "amb_data": 69
+  "seccions_amb_data": 69,
+  "seccions_antigues": 28,
+  "pagines_pdf": 3398
  },
  "documents": [
   {
@@ -712,13 +712,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
    "titol": "Resolucions de recursos, actes de desistiment, renúncia i resolució de contractes",
    "data": "2016-12-01",
-   "paraules": 11,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "font_ens": "Propi ens",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -978,7 +978,7 @@
    "id": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
    "titol": "Compliment dels objectius d’estabilitat pressupostària",
    "data": "2026-03-02",
-   "paraules": 345,
+   "paraules": 342,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1372,7 +1372,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "titol": "Retribucions, indemnitzacions i dietes dels empleats públics",
    "data": "2026-02-17",
-   "paraules": 270,
+   "paraules": 267,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1820,13 +1820,13 @@
    "id": "pagina--participacio--xarxes-socials",
    "titol": "Xarxes socials",
    "data": "2016-07-12",
-   "paraules": 4,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--xarxes-socials.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "font_ens": "Propi ens",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",

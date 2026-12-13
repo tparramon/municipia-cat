@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-econ
 data: "2024-11-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 65
+paraules: 61
 extraccio: "html"
 motor: "3"
 ---
@@ -26,8 +26,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

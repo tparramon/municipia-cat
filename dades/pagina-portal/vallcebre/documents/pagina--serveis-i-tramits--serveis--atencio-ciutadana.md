@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/serveis-i-
 data: "2022-05-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 26
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
-Ajuntament:
-
 Plaça de l'ajuntament s/n - 08699 Vallcebre
 
 Tel: 93 822 70 31

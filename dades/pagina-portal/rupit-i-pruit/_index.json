@@ -16,12 +16,12 @@
  "resum": {
   "total": 136,
   "pagines": 135,
-  "pagines_text": 16,
+  "pagines_text": 13,
   "documents": 1,
   "documents_text": 1,
-  "sense_text": 119,
+  "sense_text": 122,
   "errors": 0,
-  "paraules": 2806,
+  "paraules": 1561,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 72,
   "seccions_antigues": 4,
@@ -69,12 +69,12 @@
    "titol": "Actes de Ple",
    "data": "2026-12-13",
    "font_ens": "https://presidencia.gencat.cat",
-   "paraules": 26,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -213,12 +213,12 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2016-08-26",
    "font_ens": "Propi ens",
-   "paraules": 74,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1221,7 +1221,7 @@
    "titol": "Codi de conducta dels alts càrrecs i de bon govern",
    "data": "2026-11-25",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 747,
+   "paraules": 71,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1733,7 +1733,7 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2025-12-10",
    "font_ens": "Propi ens",
-   "paraules": 976,
+   "paraules": 680,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

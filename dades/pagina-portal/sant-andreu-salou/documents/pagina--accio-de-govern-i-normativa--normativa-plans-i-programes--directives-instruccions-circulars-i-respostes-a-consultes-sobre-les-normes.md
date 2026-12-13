@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/acci
 data: "2026-06-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 35
+paraules: 33
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins a aquest moment, l'Ajuntament no ha aprovat cap directiva, instrucció, circular i/o resposta sobre alguna norma.
-
-2025
 
 Durant aquell any l'Ajuntament no va aprovar cap directiva, instrucció, circular i/o resposta sobre alguna norma.

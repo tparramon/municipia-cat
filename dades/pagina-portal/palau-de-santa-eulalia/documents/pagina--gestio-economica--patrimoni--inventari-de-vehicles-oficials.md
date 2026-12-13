@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-05-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 26
+paraules: 24
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins al moment, l'Ajuntament no té en propietat cap vehicle.
-
-2025
 
 Durant aquest any l'Ajuntament no ha tingut en propietat cap vehicle.
 

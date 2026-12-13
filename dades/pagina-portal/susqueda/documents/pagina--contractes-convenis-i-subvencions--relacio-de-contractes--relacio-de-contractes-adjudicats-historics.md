@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/contractes-
 data: "2026-10-18"
 font_ens: "https://economia.gencat.cat"
 pagines: 1
-paraules: 25
+paraules: 24
 extraccio: "html"
 motor: "3"
 ---
-2022
-
 [Relació de tots els contractes adjudicats durant l'any (arxiu en format pdf)](https://www.seu-e.cat/documents/5594529/13174700/LLISTAT+CONTRACTES+ADJUDICATS+2022.pdf/9fa7e173-fb7f-4e1d-b1bc-d69d4c27cb5f)
 
 [Relació de tots els contractes adjudicats durant l'any (arxiu en format xls)](https://www.seu-e.cat/documents/5594529/13174700/LLISTAT+CONTRACTES+ADJUDICATS+2022.xls/df43bc50-0287-411a-a585-bc726477cb62)

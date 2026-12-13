@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-eco
 data: "2026-03-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 345
+paraules: 342
 extraccio: "html"
 motor: "3"
 ---
@@ -21,11 +21,7 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 
 - [Informe intervenció amb relació al compliment d'estabilitat pressupostària 2024](https://seu-e.cat/documents/2691568/5458560/informe-compliment-estabilitat-pressupostaria-2024.pdf/df2752fc-f136-4375-908e-1899f2be1a16)
 
-2023
-
 - [Informe intervenció amb relació al compliment d'estabilitat pressupostària 2023](https://seu-e.cat/documents/2691568/5458560/informe-compliment-estabilitat-pressupostaria-2023.pdf/0746c9b4-9c19-4fb7-98c9-0a330b5e8a38)
-
-2022
 
 - [Execucions 4t trimestre 2022](https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2022.pdf/26f07da2-392b-4cfe-a4f7-066e16fb992d)
 
@@ -64,8 +60,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 - [Execucions 2n trimestre 2019](https://seu-e.cat/documents/2691568/5458560/2trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/7a8b0ca3-c541-434a-b6be-10c92e409a60)
 
 - [Execucions 1r trimestre 2019](https://seu-e.cat/documents/2691568/5458560/1trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/8a7f776f-d28f-4925-ba82-2b7e7bf5998e)
-
-2018
 
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2018](https://seu-e.cat/documents/2691568/5458560/2018-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/10070098-e628-463f-8ee5-3615152e93a1)
 

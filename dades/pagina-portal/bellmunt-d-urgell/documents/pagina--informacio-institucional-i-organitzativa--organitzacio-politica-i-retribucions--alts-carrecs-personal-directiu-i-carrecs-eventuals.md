@@ -9,20 +9,12 @@ url: "https://seu-e.cat/ca/web/bellmuntdurgell/govern-obert-i-transparencia/info
 data: "2020-03-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 180
+paraules: 92
 extraccio: "html"
 motor: "3"
 ---
-RETRIBUCIONS DELS CÀRRECS DE L'AJUNTAMENT
-
 L'alcaldessa de l’Ajuntament de Bellmunt d'Urgell, exercirà el seu càrrec en règim de dedicació parcial, és a dir una retribució mensual de 1.033,23 € amb 12 pagues, corresponent a una dedicació del 75%, i en el seu cas, serà donada d’alta al règim corresponent de la Seguretat Social.
 
-La percepció d’aquestes retribucions, en règim de dedicació parcial, la percepció d’aquestes retribucions estarà sotmesa al règim establert a l’article 75 de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local.
-
-Els membres de la Corporació que no exerceixin els seus càrrecs en règim de dedicació exclusiva o parcial, el règim d’indemnitzacions següent:
-
 Per assistència a les sessions de Ple: 60,00 € bruts /sessió
-
-Establir a favor dels membres de la Corporació el dret a ser indemnitzats per les despeses efectivament realitzades en l’exercici del càrrec, prèvia acreditació documental d’aquestes.
 
 Així docns, s’estableix el preu de quilometratge: 0,32 € per quilòmetre, d'aquests 0,19 €/km estan exempts i la resta, és a dir, 0,13 €/km seràn bruts i caldrà aplicar-hi la corresponent retenció d'IRPF

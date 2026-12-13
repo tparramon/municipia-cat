@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/gest
 data: "2026-07-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 26
+paraules: 24
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins al moment d'actualitzar aquesta informació, l'Ajuntament no té cap vehicle en propietat.
-
-2025
 
 Durant aquest any l'Ajuntament no ha tingut cap vehicle en propietat.

@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 27
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins al moment, l'Ajuntament no ha aprovat cap codi de conducta.
-
-2025
 
 Durant aquest any l'Ajuntament no va aprovar cap codi de conducta.
 

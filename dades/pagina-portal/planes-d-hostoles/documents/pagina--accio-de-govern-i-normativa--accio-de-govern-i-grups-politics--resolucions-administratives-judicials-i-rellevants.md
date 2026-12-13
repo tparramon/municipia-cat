@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 493
+paraules: 491
 extraccio: "html"
 motor: "3"
 ---
@@ -24,8 +24,6 @@ Any 2025
 Durant l’any 2025 no s’ha publicat cap sentència ni s’han dictat resolucions administratives ni judicials en què l’Ajuntament de Les Planes d’Hostoles en sigui part, o que afectin les persones que exerceixen funcions públiques en la Corporació.
 
 Tampoc s’han dictat resolucions judicials definitives sobre el compliment d’obligacions en matèria de transparència, accés a la informació pública i bon govern a l’Ajuntament de Les Planes d’Hostoles dins l’any 2025.
-
-Any 2024
 
 Durant l’any 2024 no s’ha publicat cap sentència ni s’han dictat resolucions administratives ni judicials en què l’Ajuntament de Les Planes d’Hostoles en sigui part, o que afectin les persones que exerceixen funcions públiques en la Corporació.
 

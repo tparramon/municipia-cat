@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/informacio-ins
 data: "2022-09-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 479
+paraules: 385
 extraccio: "html"
 motor: "3"
 ---
@@ -27,31 +27,7 @@ Telèfon: 972 740 387
 
 Josep Coma Guitart
 
-Delegat de protecció de dades
-
-Servei d’Assistència i Cooperació als Municipis de la Diputació de Girona
-
-Descripció
-
-Descripció
-
-Descripció
-
-Descripció
-
-Descripció
-
-Descripció
-
-Descripció
-
-Descripció
-
-Descripció
-
 - AGENDA INSTITUCIONAL
-
-Descripció
 
 Gestió de l’agenda institucional de l’ajuntament
 
@@ -61,37 +37,9 @@ Compliment d’una missió realitzada en interès públic (art. 6.1.e RGPD)
 
 Ciutadans, residents, persones jurídiques i entitats sense entitat jurídica pròpia
 
-Descripció
-
-Descripció
-
-- CEMENTIRIS
-
-Descripció
-
-Control i gestió del cementiri municipal
-
-Empleats, clients i usuaris, proveïdors, persones de contacte, representants legals
-
-Interessats legítims, Administració tributària
-
-Descripció
-
 - XARXES SOCIALS
 
-Descripció
-
-Control i gestió de les interaccions realitzades a les xarxes socials per part dels usuaris
-
-Altres finalitats, Fins d’interès públic basats en la legislació vigent, Elaboració de perfils
-
-Clients i usuaris
-
-Descripció
-
 - VIDEOVIGILÀNCIA
-
-Descripció
 
 Gestió i control amb càmeres de seguretat de diferents espais
 
@@ -104,8 +52,6 @@ Imatges, marques físiques
 Característiques personals
 
 - GESTIÓ DE PROVEÏDORS
-
-Descripció
 
 Registre de persones amb les que existeix una relació econòmica per a la realització d’obres o prestació de serveis
 
@@ -121,13 +67,7 @@ Daces de transaccions, ecenòmiques, financeres i d’assegurances
 
 Administració tributària, Sindicatura de Comptes, persones que accedeixen a la informació per la difusió que en fa la institució en compliment de les obligacions de publicitat activa
 
-Descripció
-
-Descripció
-
 - GESTIÓ DEL PROVEÏMENT D’AIGUA
-
-Descripció
 
 Gestió del servei de proveïment d’aigua
 
@@ -139,17 +79,11 @@ Dades comercials, de circumstàncies socials, econòmiques, financeres, d’asse
 
 - ENVIAMENT D’INFORMACIÓ
 
-Descripció
-
 Gestió de la informació relativa a l’actualitat del municipi
 
 Proporcionar informació sobre serveis, activitats o esdeveniments de l’ajuntament
 
-Descripció
-
 - GESTIÓ PISCINA MUNICIPAL
-
-Descripció
 
 Gestió de la piscina municipal
 
@@ -158,8 +92,6 @@ Registre dels usuaris, gestió administrativa i comptable de la piscina municipa
 Ciutadans i representants legals
 
 - REGISTRE I SERVEIS ALS USUARIS DE LA BIBLIOTECA
-
-Descripció
 
 Gestió dels usuaris de la biblioteca municipal
 

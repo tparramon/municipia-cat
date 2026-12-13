@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia/acc
 data: "2016-08-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 94
+paraules: 93
 extraccio: "html"
 motor: "3"
 ---
-AJUNTAMENT
-
 -A: Aigua: -Padrons
 
 -Cànon ACA

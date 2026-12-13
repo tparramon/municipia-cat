@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elsomellsdenagaia/govern-obert-i-transparencia/se
 data: "2019-08-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 62
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -22,7 +22,5 @@ Els canals d'accés als serveis dels Omells de na Gaia són:
 - Horari: dilluns a divendres de 12:00h a 14:00h
 
 - Atenció telefònica a través del telèfon: 973330235
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/elsomellsdenagaia/indicadors-de-transparencia)

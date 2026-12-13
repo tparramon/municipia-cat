@@ -16,16 +16,16 @@
  "resum": {
   "total": 135,
   "pagines": 135,
-  "pagines_text": 20,
+  "pagines_text": 12,
   "documents": 0,
   "documents_text": 0,
-  "sense_text": 115,
+  "sense_text": 123,
   "errors": 0,
-  "paraules": 2721,
+  "paraules": 529,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 88,
   "seccions_antigues": 2,
-  "pagines_pdf": 20
+  "pagines_pdf": 0
  },
  "documents": [
   {
@@ -213,7 +213,7 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2025-10-08",
    "font_ens": "Propi ens",
-   "paraules": 261,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -229,12 +229,12 @@
    "titol": "Instruments de descripció documental",
    "data": "2025-10-08",
    "font_ens": "Propi ens",
-   "paraules": 90,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -245,12 +245,12 @@
    "titol": "Quadre de classificació documental",
    "data": "2025-10-08",
    "font_ens": "Propi ens",
-   "paraules": 171,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -309,12 +309,12 @@
    "titol": "Directives, instruccions, circulars i respostes a consultes sobre les normes",
    "data": "2025-04-09",
    "font_ens": "Propi ens",
-   "paraules": 16,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -341,12 +341,12 @@
    "titol": "Memòries i documents dels projectes normatius en curs",
    "data": "2025-04-09",
    "font_ens": "Propi ens",
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1157,12 +1157,12 @@
    "titol": "Pressupost",
    "data": "2025-04-07",
    "font_ens": "Propi ens",
-   "paraules": 697,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1637,12 +1637,12 @@
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": "2026-05-28",
    "font_ens": "Propi ens",
-   "paraules": 19,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1733,7 +1733,7 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2025-03-05",
    "font_ens": "Propi ens",
-   "paraules": 870,
+   "paraules": 113,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2069,7 +2069,7 @@
    "titol": "El meu espai personal",
    "data": "2025-03-23",
    "font_ens": "Propi ens",
-   "paraules": 52,
+   "paraules": 30,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

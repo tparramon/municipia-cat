@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-t
 data: "2022-11-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 48
+paraules: 45
 extraccio: "html"
 motor: "3"
 ---
@@ -18,8 +18,6 @@ motor: "3"
 Adreça: Pl. Vila, 1
 
 Codi Postal: 17144
-
-Comarca: Baix Empordà
 
 Telèfon: 972 768 066
 

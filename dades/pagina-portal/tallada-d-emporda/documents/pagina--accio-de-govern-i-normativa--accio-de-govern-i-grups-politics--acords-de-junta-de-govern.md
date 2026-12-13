@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ac
 data: "2026-08-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 26
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 [Actes JGL juny ](https://seu-e.cat/documents/2039753/21534147/actes+JGL+juny+2026.pdf/39c27a62-f13c-474e-9145-94d0063c8db8)
 
 [Actes JGL maig ](https://seu-e.cat/documents/2039753/21534147/actes+JGL+maig+2026.pdf/3395850f-2a79-4b85-8205-af6e4333249b)

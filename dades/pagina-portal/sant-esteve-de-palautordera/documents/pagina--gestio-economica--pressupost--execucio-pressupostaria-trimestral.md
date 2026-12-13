@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transpare
 data: "2026-11-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 215
+paraules: 214
 extraccio: "html"
 motor: "3"
 ---
-AJUNTAMENT
-
 Execució pressupotària 1t 2024
 
 Execució pressupostària 2t 2024

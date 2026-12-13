@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/pradelldelateixeta/govern-obert-i-transparencia/i
 data: "2026-04-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 701
+paraules: 679
 extraccio: "html"
 motor: "3"
 ---
-DECRET LEGISLATIU 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya
-
 Article 66
 
 66.1 El municipi, per a la gestió dels seus interessos i en l'àmbit de les seves competències, pot promoure tota mena d'activitats i prestar tots els serveis públics que contribueixin a satisfer les necessitats i les aspiracions de la comunitat de veïns.

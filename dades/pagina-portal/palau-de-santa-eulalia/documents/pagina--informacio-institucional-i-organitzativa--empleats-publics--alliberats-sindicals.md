@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2025-11-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 29
+paraules: 28
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 Fins al moment l'Ajuntament no té cap persona alliberada de realitzar una part de la seva jornada laboral per a fer funcions de representació sindical.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/palaudesantaeulalia/indicadors-de-transparencia)

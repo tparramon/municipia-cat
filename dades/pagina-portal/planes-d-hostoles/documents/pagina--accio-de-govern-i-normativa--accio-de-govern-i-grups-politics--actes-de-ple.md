@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 383
+paraules: 381
 extraccio: "html"
 motor: "3"
 ---
@@ -42,8 +42,6 @@ Any 2025
 - [250424 Ple ordinari](https://seu-e.cat/documents/1455031/20598381/250424+Ple+ordinari.pdf/6731143e-a158-4646-861b-ab26d91ecb6f)
 
 - [250226 Ple ordinari](https://seu-e.cat/documents/1455031/20598381/250226+Ple+ordinari.pdf/c08e3092-84c4-410b-a5e7-5e58af868257)
-
-Any 2024
 
 - [241220 Ple ordinari](https://www.seu-e.cat/documents/1455031/17511037/Ple+ordinari+20+12+2024.pdf/e25b29bb-d9b0-4e18-aa8f-ec8ec89d79a4)
 

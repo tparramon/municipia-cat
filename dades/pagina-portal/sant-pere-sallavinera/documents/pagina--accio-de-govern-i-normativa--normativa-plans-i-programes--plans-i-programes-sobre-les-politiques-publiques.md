@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santperesallavinera/govern-obert-i-transparencia/
 data: "2026-03-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 18
+paraules: 15
 extraccio: "html"
 motor: "3"
 ---
 L'ajuntament no disposa de plans i programes destacats sobre les polítiques públiques.
-
-Disculpeu les molèsties.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/santperesallavinera/indicadors-de-transparencia)

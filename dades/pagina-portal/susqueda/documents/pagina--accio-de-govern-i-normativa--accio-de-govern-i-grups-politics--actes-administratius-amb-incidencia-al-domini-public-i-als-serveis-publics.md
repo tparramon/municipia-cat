@@ -9,22 +9,14 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/accio-de-go
 data: "2025-09-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 69
+paraules: 65
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 En aquest moment, l'Ajuntament de Susqueda no ha emès cap acte administratiu que afecti al domini públic.
-
-2024
 
 Durant aquest any, l'Ajuntament de Susqueda no va emetre cap acte administratiu que afectés al domini públic.
 
-2023
-
 L'any 2023 l'Ajuntament va aprovar definitivament l'inventai municipal de camins, [consulta'l aquí.](https://www.seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni)
-
-2022
 
 Durant aquest any, l'Ajuntament de Susqueda va deixar sense efecte l'aprovació inicial de l'inventari de camins aprovat l'any 2019.

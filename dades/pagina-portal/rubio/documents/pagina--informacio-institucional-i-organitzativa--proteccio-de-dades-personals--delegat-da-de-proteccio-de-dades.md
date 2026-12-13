@@ -9,20 +9,12 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-ins
 data: "2025-04-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 14
 extraccio: "html"
 motor: "3"
 ---
 El Delegat de protecció de dades va a consta de Diputació.
 
-Adreça: DSTSC-SAMSE. Recinte Mundet-Migjorn. Bloc B (2a planta). Pg. Vall Hebron,171
-
-Codi postal: 08035
-
-Població: Barcelona
-
 Telèfon:934726500
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

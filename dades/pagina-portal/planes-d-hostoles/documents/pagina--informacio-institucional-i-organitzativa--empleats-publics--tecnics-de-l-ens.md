@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/i
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 17
+paraules: 13
 extraccio: "html"
 motor: "3"
 ---
 Secretari-interventor: Sr. Joaquim Llorens i Clos
 
 Telèfon: 972 448 006
-
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

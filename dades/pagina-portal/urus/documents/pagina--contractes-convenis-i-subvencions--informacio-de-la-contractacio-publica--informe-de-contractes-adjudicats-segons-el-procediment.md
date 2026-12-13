@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/urus/govern-obert-i-transparencia/contractes-conv
 data: "2016-09-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 104
+paraules: 90
 extraccio: "html"
 motor: "3"
 ---
@@ -19,42 +19,21 @@ Informe de l'import adjudicat durant l'any 2015, en funció del procediment de c
 
 Tipus de procediment
 
-|
- |
-
 Import Brut
 
 Procediments oberts
 
-|
- |
-
 Procediments negociats
 
-|
- |
-
 Contractes menors
-
-|
- |
 
 122.298,11
 
 Acords marc i compra agregada
 
-|
- |
-
 Altres procediments (convenis, arrendaments,...)
 
-|
- |
-
 TOTAL
-
-|
- |
 
 122.298,11
 

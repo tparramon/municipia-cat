@@ -16,16 +16,16 @@
  "resum": {
   "total": 206,
   "pagines": 135,
-  "pagines_text": 23,
+  "pagines_text": 20,
   "documents": 71,
   "documents_text": 71,
-  "sense_text": 112,
+  "sense_text": 115,
   "errors": 0,
-  "paraules": 197659,
+  "paraules": 197078,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 41,
   "seccions_antigues": 16,
-  "pagines_pdf": 595
+  "pagines_pdf": 572
  },
  "documents": [
   {
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1317,7 +1317,7 @@
    "titol": "Plantilla d'empleats públics",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 223,
+   "paraules": 157,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1477,7 +1477,7 @@
    "titol": "Competències i funcions",
    "data": "2016-04-18",
    "font_ens": "Propi ens",
-   "paraules": 347,
+   "paraules": 29,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1877,12 +1877,12 @@
    "titol": "Xarxes socials",
    "data": "2016-04-18",
    "font_ens": "Propi ens",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--xarxes-socials.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

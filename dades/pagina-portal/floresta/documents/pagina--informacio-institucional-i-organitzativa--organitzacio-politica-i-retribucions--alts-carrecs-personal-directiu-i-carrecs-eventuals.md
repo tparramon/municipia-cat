@@ -9,17 +9,13 @@ url: "https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia/informaci
 data: "2023-11-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 34
 extraccio: "html"
 motor: "3"
 ---
 RETRIBUCIONS ALTS CÀRRECS
 
 ALCALDE Josep Ignasi Arrastia Farré
-
-Jornada: 75 %
-
-Sou brut anual (12 pagues) : 9.299,04 euros
 
 INDEMNITZACIONS per assistència a les sessions plenàries, reunions i/o gestions municipals:
 

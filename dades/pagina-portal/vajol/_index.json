@@ -16,18 +16,16 @@
  "resum": {
   "total": 136,
   "pagines": 135,
-  "pagines_text": 3,
+  "pagines_text": 2,
   "documents": 1,
   "documents_text": 1,
-  "sense_text": 132,
+  "sense_text": 133,
   "errors": 0,
-  "paraules": 3536,
+  "paraules": 3420,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 34,
   "seccions_antigues": 1,
-  "pagines_pdf": 13,
-  "antigues": 1,
-  "amb_data": 34
+  "pagines_pdf": 10
  },
  "documents": [
   {
@@ -503,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1735,7 +1733,7 @@
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2026-10-23",
    "font_ens": "Propi ens",
-   "paraules": 22,
+   "paraules": 4,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1767,7 +1765,7 @@
    "titol": "Registre de les activitats de tractament de dades personals",
    "data": "2026-08-12",
    "font_ens": "Propi ens",
-   "paraules": 88,
+   "paraules": 11,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

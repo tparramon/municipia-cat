@@ -16,16 +16,16 @@
  "resum": {
   "total": 137,
   "pagines": 135,
-  "pagines_text": 18,
+  "pagines_text": 17,
   "documents": 2,
   "documents_text": 2,
-  "sense_text": 117,
+  "sense_text": 118,
   "errors": 0,
-  "paraules": 3648,
+  "paraules": 3561,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 43,
   "seccions_antigues": 17,
-  "pagines_pdf": 19
+  "pagines_pdf": 1
  },
  "documents": [
   {
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -533,7 +533,7 @@
    "titol": "Convenis de col·laboració",
    "data": "2017-03-09",
    "font_ens": "Propi ens",
-   "paraules": 212,
+   "paraules": 185,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1349,7 +1349,7 @@
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 108,
+   "paraules": 69,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

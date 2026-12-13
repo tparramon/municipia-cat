@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/calongedesegarra/govern-obert-i-transparencia/ser
 data: "2025-06-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 85
+paraules: 80
 extraccio: "html"
 motor: "3"
 ---
@@ -26,8 +26,6 @@ Fax: 938681234
 Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#492a282526272e2c092d202b28672a283d)
 
 Lloc web: [www.calongesegarra.cat](http://www.calongesegarra.cat)
-
-Horari d'atenció al públic:
 
 Dilluns, dimarts, dimecres i divendres: de 9.30 a 13.30 h
 
@@ -50,7 +48,5 @@ Treballadora social
 Correu-e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 938680409
-
-.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/calongedesegarra/indicadors-de-transparencia)

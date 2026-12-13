@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/inf
 data: "2023-07-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 43
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Antonio Reig Torné - CM
 TINENTS D’ALCALDE
 
 Madia Dolors Caelles Baró - CM
-
-PLE
 
 Antonio Reig Torné - CM
 

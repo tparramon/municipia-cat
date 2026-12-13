@@ -9,13 +9,11 @@ url: "https://seu-e.cat/ca/web/calongedesegarra/govern-obert-i-transparencia/inf
 data: "2025-06-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 38
+paraules: 37
 extraccio: "html"
 motor: "3"
 ---
 Les retribucions que perdeben els responsables polítics d'aquest ens són:
-
--
 
 Xavier Nadal Masana: 6.974,30 € anuals (exercici 2021)
 

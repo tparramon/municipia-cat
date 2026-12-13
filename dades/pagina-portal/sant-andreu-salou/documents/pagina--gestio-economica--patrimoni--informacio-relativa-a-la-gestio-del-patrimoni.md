@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/gest
 data: "2026-07-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 35
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins al moment d'actualitzar aquesta informació, l'Ajuntament no ha comprat, venut, cedit, llogat ni posat en lloguer cap immoble.
-
-2025
 
 Durant aquest any l'Ajuntament no va comprar, vendre, cedir, llogar ni posar en lloguer cap immoble.

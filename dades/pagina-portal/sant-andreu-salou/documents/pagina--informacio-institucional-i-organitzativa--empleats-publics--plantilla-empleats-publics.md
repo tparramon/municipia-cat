@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 52
+paraules: 51
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 | Tipus de personal |
  | Número de places a la plantilla |
 | Personal funcionari |

@@ -9,17 +9,11 @@ url: "https://seu-e.cat/ca/web/fulleda/govern-obert-i-transparencia/serveis-i-tr
 data: "2016-04-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 87
+paraules: 65
 extraccio: "html"
 motor: "3"
 ---
-Els canals d'accés als serveis de l'Ajuntament són:
-
-- Accés electrònic a través d'Internet:
-
 [https://www.seu-e.cat/web/fulleda/seu-electronica](https://www.seu-e.cat/web/fulleda/seu-electronica)
-
-- Atenció presencial a les oficines de l'ajuntament:
 
 Adreça: Carrer Forn, 2 – CP 25411 – Fulleda (Lleida)
 

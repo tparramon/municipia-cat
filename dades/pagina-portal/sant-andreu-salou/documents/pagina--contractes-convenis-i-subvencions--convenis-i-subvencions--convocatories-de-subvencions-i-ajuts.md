@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/cont
 data: "2026-12-12"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 39
+paraules: 37
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins a la data d'actualització d'aquest contingut (19/05/2026), no s'ha aprovat cap convocatòria de subvencions o ajuts. La informació s'actualitzarà un cop finalitzat l'any.
-
-2025
 
 Durant aquest any l'Ajuntament no ha aprovat cap convocatòria de subvencions o ajuts.

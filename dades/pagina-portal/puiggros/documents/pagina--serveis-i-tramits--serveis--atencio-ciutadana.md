@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/serveis-i-t
 data: "2016-09-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 54
+paraules: 46
 extraccio: "html"
 motor: "3"
 ---
 Els canals d'accés als serveis de l'Ajuntament de Puiggròs són:
 
 - Accés electrònic a través d'Internet: [www.seu.cat/puiggros](http://www.seu.cat/puiggros)
-
-- Atenció presencial a les oficines de l'Ajuntament:
 
 C/Nou, s/n.
 

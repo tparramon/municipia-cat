@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/elspratsderei/govern-obert-i-transparencia/inform
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 21
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
 S'està treballant en l'actualització i aprovació del nou codi de conducta dels alts càrrecs i de bon govern.
-
-Disculpeu les molèsties.

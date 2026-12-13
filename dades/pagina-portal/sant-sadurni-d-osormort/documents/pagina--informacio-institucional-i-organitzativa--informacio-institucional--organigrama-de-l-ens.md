@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/santsadurnidosormort/govern-obert-i-transparencia
 data: "2023-11-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 164
+paraules: 132
 extraccio: "html"
 motor: "3"
 ---
 L’estructura organitzativa, a nivell administatiu, de l’ens local està conformada per una treballador que exerceix les funcions administratives sota la direcció del secretari-interventor.
-
-L'impuls de les actuacions municipals correspon a l'alcalde, d'acord amb el següent esquema:
-
-Alcalde
 
 Enric Riera Santaeulària
 
@@ -26,9 +22,6 @@ Enric Riera Santaeulària
 - Turisme.
 
 - Promoció Econòmica i Social.
-
-|
- |
 
 - Economia i Hisenda.
 
@@ -40,30 +33,15 @@ Enric Riera Santaeulària
 
 - Joventut i esports.
 
-|
- |
-
 - Medi ambient
 
 - Cultura
 
 Enric Riera Santeulària
 
-|
- |
-
 Carme Fàbregas Casanovas
 
-|
- |
-
 Joan Josep Riera Masgrau
-
-Secretaria – intervenció - tresoreria
-
-Jean-Pierre Baurier Casanovas
-
-Suport administratiu
 
 Salvador Arimany Fàbregas
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/informacio-ins
 data: "2026-03-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 42
 extraccio: "html"
 motor: "3"
 ---
@@ -24,5 +24,3 @@ Camí de la Rulla, s/n
 Telèfon: 977 62 05 32
 
 Fax: 977 62 05 32
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

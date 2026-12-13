@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 24
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Fins al moment, l'Ajuntament no ha aprovat cap codi de conducta.
-
-2025
 
 Durant aquest any l'Ajuntament no va aprovar cap codi de conducta.

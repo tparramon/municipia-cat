@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/accio-de-g
 data: "2026-03-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 34
 extraccio: "html"
 motor: "3"
 ---
-Legislatura 2023-2027
-
 L'Ajuntament de Marganell no disposa de cap acte administratiuque hagi estat revisat per ser nul, lesiu per a l'interès públic o hagi estat revocat o rectificat per error, o bé recorregut en via administrativa.

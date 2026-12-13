@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-i
 data: "2025-10-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 322
+paraules: 313
 extraccio: "html"
 motor: "3"
 ---
@@ -23,23 +23,9 @@ Organigrama polític
 
 Càrrec
 
-|
- |
-
 Nom i cognoms
 
-|
- |
-
 Partit
-
-|
- |
-
-Àrea
-
-|
- |
 
 Data nomenament
 

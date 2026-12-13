@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/i
 data: "2016-04-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 20
+paraules: 12
 extraccio: "html"
 motor: "3"
 ---
-Aquest Ajuntament no disposa de responsable de comunicació/premsa.
-
 Aquestes funcions les realitza l'Alcalde Sr. Antoni Ferré LLop.
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/lapoblademassaluca/indicadors-de-transparencia)

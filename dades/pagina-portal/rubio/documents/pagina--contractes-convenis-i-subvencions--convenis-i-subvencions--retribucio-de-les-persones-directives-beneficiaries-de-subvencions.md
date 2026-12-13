@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/contractes-con
 data: "2026-03-31"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 17
+paraules: 14
 extraccio: "html"
 motor: "3"
 ---
 L'ajuntament no disposa de retribució de les persones directives beneficiàries de subvencions.
-
-Disculpeu les molèsties.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

@@ -9,15 +9,11 @@ url: "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/
 data: "2026-06-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 43
+paraules: 41
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Durant aquest any, i fins al moment, l'Ajuntament no ha contractat de forma temporal ni de forma interina a cap treballador/a.
-
-2025
 
 Durant aquest any l'Ajuntament no va contractar de forma temporal ni de forma interina a cap treballador/a.
 

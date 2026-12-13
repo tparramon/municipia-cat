@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/pedretimarza/govern-obert-i-transparencia/informa
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 448
+paraules: 446
 extraccio: "html"
 motor: "3"
 ---
@@ -38,8 +38,6 @@ La substitució transitòria dels titulars.
 L'execució de programes de caràcter temporal
 
 L'excés o acumulació de tasques per termini màxim de sis mesos dins d'un període de dotxe mesos.
-
-Personal laboral
 
 Són aquelles persones amb un contracte laboral formalitzat per escrit que presten serveis retribuïts per les administracions públiques. Existeixen diversos tipus de personal de caràcter laboral:
 

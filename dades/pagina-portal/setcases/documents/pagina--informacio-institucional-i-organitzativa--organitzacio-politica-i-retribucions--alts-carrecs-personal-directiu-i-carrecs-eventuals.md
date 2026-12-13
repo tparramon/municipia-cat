@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 49
+paraules: 43
 extraccio: "html"
 motor: "3"
 ---
-Any 2024
-
 L'Ajuntament de Setcases, actualment, no disposa de càrrecs de confiança, ni personal eventual ni directiu.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
@@ -26,8 +24,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

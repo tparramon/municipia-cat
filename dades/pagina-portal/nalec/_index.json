@@ -16,16 +16,16 @@
  "resum": {
   "total": 137,
   "pagines": 135,
-  "pagines_text": 10,
+  "pagines_text": 7,
   "documents": 2,
   "documents_text": 0,
-  "sense_text": 125,
+  "sense_text": 128,
   "errors": 2,
-  "paraules": 681,
+  "paraules": 597,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 41,
   "seccions_antigues": 9,
-  "pagines_pdf": 10
+  "pagines_pdf": 0
  },
  "documents": [
   {
@@ -469,12 +469,12 @@
    "titol": "Normativa d'urbanisme",
    "data": "2018-12-12",
    "font_ens": "Propi ens",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -501,12 +501,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -549,12 +549,12 @@
    "titol": "Convenis urbanístics",
    "data": "2018-12-12",
    "font_ens": "Propi ens",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1557,7 +1557,7 @@
    "titol": "Organigrama de l'ens",
    "data": "2023-10-26",
    "font_ens": "Propi ens",
-   "paraules": 244,
+   "paraules": 183,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

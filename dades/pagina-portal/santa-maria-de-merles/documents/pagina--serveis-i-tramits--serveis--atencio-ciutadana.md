@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santamariademerles/govern-obert-i-transparencia/s
 data: "2026-06-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 63
+paraules: 57
 extraccio: "html"
 motor: "3"
 ---
-Ajuntament:
-
 Plaça Santa Maria, s/n. - 08517 Santa Maria de Merlès - Barcelona
 
 Nom de contacte: Montserrat Masferrer
@@ -22,10 +20,6 @@ Nom de contacte: Montserrat Masferrer
 Telèfon: 938 250 400
 
 Fax: 938 250 400
-
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
-
-Horari:
 
 - Tots el dies de 9:00h a 13:00h menys els dimecres
 

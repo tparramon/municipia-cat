@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/info
 data: "2026-02-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 22
+paraules: 20
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 L'Ajuntament no disposa de càrrecs de confiança ni personal eventual.
-
-2025
 
 L'Ajuntament no disposa de càrrecs de confiança ni personal eventual.

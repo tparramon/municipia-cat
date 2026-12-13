@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/info
 data: "2023-12-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 55
+paraules: 52
 extraccio: "html"
 motor: "3"
 ---
@@ -18,8 +18,6 @@ Les dades de contacte del Delegat de Protecció de Dades (DPD) de l'Ajuntament d
 Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection).
 
 Adreça : Servei d'Assistència Municipal i suport estratègic - DPD Ens locals.
-
-Diputació de Barcelona
 
 Recinte Mundet, Ed. Migjorn bloc B, 2a planta.
 

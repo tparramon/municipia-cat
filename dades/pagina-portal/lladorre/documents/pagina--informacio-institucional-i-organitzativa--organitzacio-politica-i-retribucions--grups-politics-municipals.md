@@ -9,37 +9,23 @@ url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/informacio-
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 63
+paraules: 56
 extraccio: "html"
 motor: "3"
 ---
 Grup municipal AM
 
--
-
 Salvador Tomàs Bosch, president
-
--
 
 Araceli Colomé Abrié
 
--
-
 Roger Colomé Ramos
-
--
 
 Juan Francisco Abrié Roca
 
--
-
 Olga Oma Jiménez
 
--
-
 Emma Rafel Babot
-
--
 
 Miquel Arilla Osuna
 

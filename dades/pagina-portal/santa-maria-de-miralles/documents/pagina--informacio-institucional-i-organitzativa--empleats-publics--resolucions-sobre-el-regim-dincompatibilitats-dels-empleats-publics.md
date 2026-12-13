@@ -9,21 +9,13 @@ url: "https://seu-e.cat/ca/web/santamariademiralles/govern-obert-i-transparencia
 data: "2025-12-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 32
 extraccio: "html"
 motor: "3"
 ---
 ANY
 
-|
- |
-
 RESOLUCIONS SOBRE INCOMPATIBILITATS
-
-2024
-
-|
- |
 
 No hi ha cap resolució sobre incompatibilitats
 

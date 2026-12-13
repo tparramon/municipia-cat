@@ -16,16 +16,16 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 7,
+  "pagines_text": 5,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 128,
+  "sense_text": 130,
   "errors": 0,
-  "paraules": 33701,
+  "paraules": 33377,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 43,
   "seccions_antigues": 0,
-  "pagines_pdf": 103
+  "pagines_pdf": 96
  },
  "documents": [
   {
@@ -1477,7 +1477,7 @@
    "titol": "Competències i funcions",
    "data": "2026-10-21",
    "font_ens": "Propi ens",
-   "paraules": 371,
+   "paraules": 221,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1749,12 +1749,12 @@
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
    "data": "2026-10-21",
    "font_ens": "Propi ens",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2101,12 +2101,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

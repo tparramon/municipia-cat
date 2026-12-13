@@ -8,7 +8,7 @@ titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 data: "2024-11-22"
 pagines: 1
-paraules: 32
+paraules: 28
 extraccio: "html"
 motor: "3"
 ---
@@ -21,8 +21,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/in
 data: "2016-11-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 51
+paraules: 43
 extraccio: "html"
 motor: "3"
 ---
@@ -17,25 +17,17 @@ PLAÇA xxxxxxxxx
 
 PLAÇA FUNCIONARI AUXILIAR AMINISTRATIU
 
-Jornada: Completa
-
 Sou brut anual (14 pagues):
 
 PLAÇA LABORAL PEÓ OFICIS VARIS
-
-Jornada: Completa
 
 Sou brut anual (14 pagues):
 
 PLAÇA LABORAL PERSONAL NETEJA
 
-Jornada: Parcial
-
 Sou brut anual (14 pagues):
 
 PLAÇA LABORAL TECNICA LLAR INFANTS
-
-Jornada: Completa
 
 Sou brut anual (14 pagues):
 

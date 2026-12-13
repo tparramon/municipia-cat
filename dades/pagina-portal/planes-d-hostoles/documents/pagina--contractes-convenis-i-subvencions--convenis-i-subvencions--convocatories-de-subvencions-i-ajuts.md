@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/c
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 231
+paraules: 229
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Les subvencions de l’ajuntament de Les Planes d’Hostoles s’atorguen direct
 Any 2025
 
 Les subvencions de l’ajuntament de Les Planes d’Hostoles s’atorguen directament, sense convocatòria, ja que estan previstes al pressupost municipal.
-
-Any 2024
 
 Les subvencions de l’ajuntament de Les Planes d’Hostoles s’atorguen directament, sense convocatòria, ja que estan previstes al pressupost municipal.
 

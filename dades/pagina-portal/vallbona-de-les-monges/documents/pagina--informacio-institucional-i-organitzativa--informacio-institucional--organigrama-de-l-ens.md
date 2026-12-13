@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/
 data: "2026-10-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 108
+paraules: 106
 extraccio: "html"
 motor: "3"
 ---
@@ -29,9 +29,6 @@ motor: "3"
  |
 
 CxVM-CP
-
-|
- |
 
 JORDI AYATS BADIA
 

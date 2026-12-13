@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/acci
 data: "2026-07-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 43
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Durant aquest any, i fins a la data d'actualització de la informació, l'Ajuntament de Sant Andreu Salou no ha aprovat cap estudi d'impacte ambiental i paisatgístic.
-
-2025
 
 Durant aquest any l'Ajuntament de Sant Andreu Salour no va aprovar cap estudi d'impacte ambiental i paisatgístic.

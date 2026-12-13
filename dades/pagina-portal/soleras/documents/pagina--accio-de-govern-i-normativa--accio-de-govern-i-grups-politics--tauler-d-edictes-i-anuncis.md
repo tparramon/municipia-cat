@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/elsoleras/govern-obert-i-transparencia/accio-de-g
 data: "2024-06-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 29
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-Per accedir al tauler d'edictes seleccionar l'enllaç següent:
-
 [Tauler d'edictes](https://soleras.eadministracio.cat/board)
 
 Per consultar els edictes amb data anterior del 19 de juny de 2024 heu de seleccionar l'enllaç següent:

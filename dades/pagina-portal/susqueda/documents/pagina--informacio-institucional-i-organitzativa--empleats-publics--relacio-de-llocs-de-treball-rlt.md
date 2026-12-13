@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 222
+paraules: 218
 extraccio: "html"
 motor: "3"
 ---
-2026
-
 Actualment la plantilla d'empleats de l'Ajuntament de Susqueda és la següent:
 
 | Personal funcionari |
@@ -23,8 +21,6 @@ Actualment la plantilla d'empleats de l'Ajuntament de Susqueda és la següent:
  | 3 |
 | Total |
  | 6 |
-
-2025
 
 [Relació de llocs de treball provisional (modificació abril 2025).](https://www.seu-e.cat/documents/5594529/13286188/RLT+2025+MODIFICACIO+ABRIL/0257cd23-abd3-405a-af56-981a91580b06)
 
@@ -37,8 +33,6 @@ Durant aquest any la plantilla d'empleats de l'Ajuntament de Susqueda va ser la 
 | Total |
  | 6 |
 
-2024
-
 Durant aquest any la plantilla d'empleats de l'Ajuntament de Susqueda va ser la següent:
 
 | Personal funcionari |
@@ -47,8 +41,6 @@ Durant aquest any la plantilla d'empleats de l'Ajuntament de Susqueda va ser la 
  | 4 |
 | Total |
  | 8 |
-
-2023
 
 Durant aquest any la plantilla d'empleats de l'Ajuntament de Susqueda va ser la següent:
 
