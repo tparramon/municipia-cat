@@ -38,6 +38,9 @@ const fitxaDe = new Map(directori.municipis.map((m) => [m.ine, m]))
 const municipis = new Map()
 // Les sessions (plens, juntes de govern) van a part: son estructura, no text.
 const plens = new Map()
+// Entrades que diuen tenir text i no el tenen. No es publiquen (seria un 404) i
+// surten a l'informe: `repara-fitxers.py` les torna a transcriure a ops.
+const forats = []
 
 for (const tipus of await readdir(DADES)) {
   const carpeta = resolve(DADES, tipus)
@@ -78,6 +81,13 @@ for (const tipus of await readdir(DADES)) {
     for (const doc of llistes.flat()) {
       if (!doc.fitxer || !doc.id) continue
       if (doc.estat === 'error' || doc.estat === 'sense-text') continue
+      // Un índex pot quedar desat amb una entrada `extret` i el `.md` encara no
+      // escrit (l'ingesta va amb diversos workers i el commit pot caure entremig).
+      // Publicar-lo seria enllaçar un 404: es deixa fora i es diu a l'informe.
+      if (!existsSync(resolve(carpeta, slug, doc.fitxer))) {
+        forats.push(`${tipus}/${slug}/${doc.id}`)
+        continue
+      }
       entrada.documents.push({
         id: doc.id,
         tipus,
@@ -313,3 +323,10 @@ console.log(
     `${resumMunicipis.length} municipis (${empremta}).` +
     (fora > 0 ? ` ${fora} documents fora del sitemap (topall de ${TOPALL} URLs).` : '')
 )
+if (forats.length) {
+  console.warn(
+    `Atenció: ${forats.length} entrades diuen tenir text i no tenen el fitxer. ` +
+      `No es publiquen; passa \`scripts/repara-fitxers.py --aplica\` a ops.`
+  )
+  for (const forat of forats.slice(0, 10)) console.warn(`  ${forat}`)
+}

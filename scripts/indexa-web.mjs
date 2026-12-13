@@ -12,7 +12,7 @@
 //
 // Els fitxers generats no es comitegen.
 
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -174,6 +174,10 @@ async function grupsDe(tipus, origen, index) {
 // demana a `/text/<ine>/<id>.md`, que el serveix la funcio de `functions/text`.
 const rutaDe = (doc, origen) => {
   if (doc.extern || !doc.fitxer || !origen) return null
+  // Una entrada `extret` pot quedar apuntant a un `.md` que no hi és (ingesta
+  // concurrent). Sense el fitxer no hi ha res a llegir: la web no ha d'oferir
+  // un enllaç que tornarà 404.
+  if (!existsSync(resolve(origen, doc.fitxer))) return null
   return relative(ARREL, resolve(origen, doc.fitxer)).split(sep).join('/')
 }
 
