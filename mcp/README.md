@@ -1,7 +1,8 @@
 # @municipia/mcp
 
-Servidor MCP en stdio que exposa el directori dels 947 municipis de Catalunya i
-els documents transcrits dels seus portals de transparència.
+Servidor MCP en stdio que exposa el directori dels 947 municipis de Catalunya,
+els documents transcrits dels seus portals de transparència i el planejament
+urbanístic del RPUC de la Generalitat.
 
 ## Executar
 
@@ -32,10 +33,10 @@ npm run mcp
 | `municipia_comarques` | Comarques amb nombre de municipis i població |
 | `municipia_font` | Font oficial i llicència, per citar |
 | `municipia_portal` | Arbre del portal de transparència: famílies, blocs, seccions i quines tenim |
-| `municipia_documents` | Documents transcrits, per tipus, amb estat, pàgines i format |
-| `municipia_document` | Text complet d'un document, amb marques de pàgina i finestra opcional |
+| `municipia_documents` | Documents transcrits (portal i planejament), per tipus, amb estat, pàgines i format |
+| `municipia_document` | Text complet d'un document, amb marques de pàgina i finestra opcional. També dona l'URL oficial i el PDF, reconstruïts si és del RPUC |
 | `municipia_taula` | Taules obertes: pressupost, plantilla, càrrecs, endeutament, PMP |
-| `municipia_cerca_documents` | Cerca text dins dels documents i retorna fragments |
+| `municipia_cerca_documents` | Cerca text dins dels documents i retorna fragments. Sense `ine` recorre el portal (el planejament, que és molt gros, només amb `ine`) |
 
 Totes són de només lectura i retornen `markdown` o `json` segons
 `response_format`.

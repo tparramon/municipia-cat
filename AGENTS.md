@@ -2,9 +2,16 @@
 
 ## Què és
 
-Directori dels 947 municipis de Catalunya i, quan estigui ingerida, la
-documentació dels seus portals de transparència en text consultable per persones
-i per agents. En català. Sense autenticació.
+Directori dels 947 municipis de Catalunya amb la documentació que publiquen els
+ajuntaments en text consultable per persones i per agents. En català. Sense
+autenticació.
+
+L'objectiu no és fer una col·lecció de webs municipals: és que **tot el que les
+administracions publiquen en PDF es pugui cercar**, que cada text estigui lligat
+a la seva font oficial i que **tots els municipis tinguin la mateixa
+estructura**. Per això el planejament urbanístic no depèn de cada ajuntament:
+surt del RPUC de la Generalitat i és igual als 947 municipis (vegeu
+«Planejament urbanístic»).
 
 ## Invariants
 
@@ -214,14 +221,17 @@ mateix que no haver-hi res, i un índex buit ho confondria.
 ### Llegibilitat
 
 El text desat és la transcripció fidel, sense retocar. Però el que es publica es
-passa per `lib/text.mjs`, que fa dues coses i només dues:
+passa per `lib/text.mjs`, que fa tres coses i només tres:
 
 1. Uneix salts de línia tous, quan la línia següent comença en minúscula i
    l'anterior no tanca frase.
 2. Separa encapçalaments legals (`Article 1`, `TÍTOL`, `CAPÍTOL`, `ANNEX`...) i
    llistes numerades, perquè el text no quedi en un sol bloc.
 3. Reconstrueix les taules que l'extracció va deixar amb punts suspensius i
-   treu marques d'estil (`<br>`, accents greus de cel·la) de les taules.
+   treu marques d'estil (`<br>`, accents greus de cel·la) de les taules. Quan
+   una taula arriba com a text pla amb `<br>` a dins (fulles de càlcul
+   exportades, RLT, retribucions), `taulaDImatge()` la torna a muntar en
+   markdown si les files són regulars; si no ho són, es queda com a text.
 
 No canvia cap paraula. Si una taula surt malament, es corregeix al fitxer font,
 no al reflow.
@@ -260,6 +270,87 @@ Els PDFs oficials no es poden incrustar (`X-Frame-Options: SAMEORIGIN`). Els
 serveix `functions/api/pdf.js` des del nostre origen, amb llista blanca d'hosts
 i sense desar res. A Vite hi ha el mateix middleware per a desenvolupament.
 
+## Planejament urbanístic: el RPUC
+
+El planejament (NNSS, POUM, plans parcials, modificacions) no el publica
+l'ajuntament al seu portal: viu al **Registre de Planejament Urbanístic de
+Catalunya** de la Generalitat. És l'única secció que no surt del portal i, alhora,
+l'única que hi ha **a tots els 947 municipis**. El crawler és
+`scripts/rpuc.mjs` al repositori d'operació.
+
+### Què hi ha a `dades/planejament-rpuc/`
+
+```
+planejament-rpuc/<municipi>/
+  _municipi.yaml            ine, nom, comarca, font: rpuc:…
+  _index.json               expedients + una entrada per document
+  documents/<id>.md         text dels documents propis del municipi
+planejament-rpuc/_compartits/documents/<id>.md
+                            text dels documents no propis o plurimunicipals,
+                            transcrit UNA sola vegada
+```
+
+Els índexs dels municipis apunten al text compartit amb
+`fitxer: "../_compartits/documents/<id>.md"`. Un pla de la Generalitat que
+afecta 400 municipis no es transcriu 400 vegades: es transcriu un cop i tots els
+índexs hi apunten. Això és també el que evita que 400 còpies del mateix text
+entrin a l'índex de cerca de cada municipi i al sitemap.
+
+Cada expedient porta `codi`, `nom`, `instrument`, `tema`, `vigent`, `registrat`,
+`data`, `municipi` (el titular, tal com el dona el registre) i `propis`. `propis`
+vol dir que el titular és aquest municipi; es compara amb `clauMunicipi()`
+(accents, apòstrof, article, entitats fusionades), no amb una igualtat de cadenes.
+
+### Les tres regles que fan que això sigui estàndard
+
+1. **Un pla plurimunicipal és vigent a tots els municipis que cobreix.** Si el
+   POUM de Biosca és el planejament vigent de Sant Guim de la Plana, compta com
+   a vigent de Sant Guim encara que el titular sigui Biosca.
+2. **Els documents s'ordenen pel títol, no per data.**
+   `classificaDocumentRpuc()` de `web/src/lib/tipus.js` els dona un grup
+   (`normativa` 0, `memòria` 1, `plànol` 3, `altre` 4). La normativa i el text
+   refós («document unitari», «DUN») van primer; els plànols, que són imatge, al
+   final. És el que fa que la secció sigui igual a tots els municipis.
+3. **La secció té sempre tres grups, en el mateix ordre**: planejament vigent,
+   planejament propi anterior i planejament supramunicipal. No s'agrupa per
+   expedient: a un municipi petit això donaria setze grups d'un sol acord.
+
+### Dues passades, i la cua d'OCR és el resultat
+
+Primer es transcriu amb text natiu (barat i diu quantes pàgines té el PDF).
+El que queda `sense-text` **amb pàgines** és un escaneig i és la cua d'OCR:
+`docs/ocr-pendents.md` la llista municipi a municipi. No es fa OCR de tot perquè
+la majoria de documents ja tenen capa de text.
+
+`--prioritari` limita la baixada a `normativa` i `memòria` (17.622 documents en
+lloc de 83.597): els acords i resolucions són mig registre i els plànols són
+imatges de 20 MB que no donen text.
+
+### Ordre de les comandes (a `municipia-cat-ops`)
+
+```bash
+node scripts/rpuc.mjs --tots --workers 4                         # metadades dels 947
+node scripts/rpuc.mjs --compartits --workers 3                   # plans de la Generalitat, un cop
+node scripts/rpuc.mjs --tots --docs --propis --prioritari --workers 2
+node scripts/rpuc.mjs --religa                                   # lliga textos sense xarxa
+node scripts/rpuc.mjs --repara-propis                            # si canvia esMateixMunicipi()
+```
+
+`--religa` és el pas barat i idempotent: recorre els 947 índexs i lliga cada
+document amb el `.md` que ja és al disc, llegint-ne la capçalera per saber
+quantes pàgines i paraules té. Sempre que s'atura i es reprèn el crawler, es
+torna a passar.
+
+L'índex derivat de la web **no desa cap URL del RPUC**: `pdfDe(doc)` i
+`fontDe(doc)`, a `web/src/lib/dades.js`, les reconstrueixen de l'id
+(`RPUC-<documentId>`) i del codi d'expedient. Són 210.000 documents i serien
+uns 40 MB de JSON repetit.
+
+El planejament **no compta com a cobertura del portal** (`nDocumentsRpuc` a
+`scripts/indexa-web.mjs`): un municipi no passa a «ingerit» perquè tingui RPUC,
+perquè el RPUC el tenen tots. Sí que compta com a document amb text del corpus i
+té un agregat propi a `estadistiques.json` (`rpuc`).
+
 ## Graf de fonts
 
 `dades/portals/<slug>.yaml` diu, per a cada municipi, on publica cada secció del
@@ -276,12 +367,13 @@ una llista global d'URLs: el graf és per municipi.
 web/        Vue 3 + Vite, directori public
             web/public/text/  catàlegs i índexs de cerca (generat; el text ve de dades/)
 mcp/        servidor MCP stdio (@municipia/mcp)
-ingest/     (no versionat aquí) el motor d'ingesta viu a municipia-cat-ops
 dades/      municipis.json i documents transcrits, versionats
-functions/  Pages Functions (proxy de PDF)
+            planejament-rpuc/_compartits/  text compartit dels plans, una sola còpia
+functions/  Pages Functions (proxy de PDF i servei de /text/)
+cataleg/    transparencia.json: 6 famílies i 135 seccions
 supabase/   schema.sql
-docs/       arquitectura i cens de plataformes
-scripts/    generadors
+docs/       arquitectura, decisions, graf de portals i cua d'OCR
+scripts/    generadors i derivadors
 tests/      tests de node
 ```
 
@@ -290,16 +382,58 @@ tests/      tests de node
 ```bash
 npm install                  # instal·la web i mcp
 npm run dev                  # Vite a http://localhost:5173
-npm run build                # build estatic a web/dist
-npm test                     # tests de dades, text i MCP
+npm run build                # build estatic a web/dist (~8 GB de heap)
+npm test                     # tests de dades, text, cerca, portal i MCP
 npm run indexa               # regenera l'arbre de la web des de dades/
-npm run publica              # publica el catàleg del corpus a web/public/text/
-npm run cerca                # índex invertit per a la cerca de la web
-npm run deploy               # build i publica a Cloudflare Pages
+npm run publica              # catàleg del corpus i text pla a web/public/
+npm run cerca                # índex invertit de cada municipi
+npm run cerca:global         # índex invertit de tot el corpus
+npm run estadistiques        # xifres de la portada i de /mcp
+npm run identitat            # logotips, icones i imatge social
+npm run deploy               # tots els derivats, build i Cloudflare Pages
 
-cd ../municipia-cat-ops     # ingesta, OCR, cua i runners
+cd ../municipia-cat-ops     # ingesta, OCR, crawler del RPUC, cua i runners
 npm run recull:estat
+npm run informa:ocr          # regenera docs/ocr-pendents.md
 ```
+
+`npm run build` encadena `indexa-web` i Vite; si s'ha interromput un `indexa`
+anterior, cal tornar-lo a executar sencer abans del build. El bundle fa un chunk
+per municipi i per taula (uns 5.000 fitxers, ~450 MB a `web/dist`), i per això el
+`Desplega` triga uns 12 minuts: no és un error, és el preu de no tenir servidor.
+
+## Com ho fa servir un agent
+
+Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
+(`dades/`). Tria la que et vagi bé:
+
+1. **MCP en stdio** (`npm run mcp`, o la configuració de `/mcp`). És la via
+   còmoda des d'un client d'agent: eines amb esquema, paginació i text retallat.
+   Ordre recomanat:
+   - `municipia_cercar` per trobar l'INE; `municipia_portal` per veure què hi ha
+     i en quin estat.
+   - `municipia_documents` per llistar; `municipia_document` per llegir (accepta
+     `pagina_inici`/`pagina_fi` en documents grans, com un POUM).
+   - `municipia_cerca_documents` per buscar dins d'un municipi.
+   - `municipia_taula` per pressupost, plantilla i càrrecs (files i columnes).
+   - `municipia_font` per citar la font i la llicència.
+2. **Text pla HTTP**, per a un agent sense MCP o per a un cercador:
+   `/text/index.json`, `/text/<ine>/index.json`, `/text/<ine>/<id>.md` i
+   `/llms.txt`. Cada entrada de catàleg porta `url` (la font oficial) i `fitxer`.
+3. **Els JSON derivats** (`web/src/dades/`), si treballes dins del repositori.
+
+Regles per a un agent que respongui amb aquest corpus:
+
+- **Cita sempre la font oficial.** El text és una transcripció; l'original és el
+  PDF enllaçat. En el planejament, `fontDe(doc)` dona el visor de l'expedient del
+  RPUC i `pdfDe(doc)` el PDF.
+- **No barregis «no publicat» amb «no llegible».** `no-publicada` vol dir que
+  s'ha buscat i no hi és; `sense-text` vol dir que hi és i no té capa de text.
+  El camp `motiu` ho explica.
+- **El planejament no és del portal.** Si una pregunta és d'urbanisme, mira
+  `planejament-rpuc` i digues que la font és el registre de la Generalitat.
+- **No inventis xifres de cobertura.** Surt de `estadistiques.json` o del `resum`
+  del municipi; el RPUC compta a part.
 
 ## Convencions
 

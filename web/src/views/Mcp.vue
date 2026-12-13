@@ -1,10 +1,12 @@
 <script setup>
 import directori from '@dades/municipis.json'
 import resums from '@/dades/resum.json'
+import estadistiques from '@/dades/estadistiques.json'
 
 const ingressats = Object.values(resums)
 const documents = ingressats.reduce((n, r) => n + (r.documents ?? 0), 0)
 const pagines = ingressats.reduce((n, r) => n + (r.pagines ?? 0), 0)
+const rpuc = estadistiques.rpuc ?? null
 
 const configuracio = JSON.stringify(
   {
@@ -42,12 +44,12 @@ const eines = [
   {
     nom: 'municipia_documents',
     descripcio:
-      'Documents transcrits d’un municipi, amb l’estat de cadascun: text complet, dins d’un anunci, no publicat o il·legible, i el motiu.',
+      'Documents transcrits d’un municipi, amb l’estat de cadascun: text complet, dins d’un anunci, no publicat o il·legible, i el motiu. Inclou el planejament urbanístic del RPUC.',
   },
   {
     nom: 'municipia_document',
     descripcio:
-      'Text pla d’un document pel seu identificador, amb la font oficial, el PDF i les pàgines.',
+      'Text pla d’un document pel seu identificador, amb la font oficial, el PDF i les pàgines. Els documents del planejament es poden demanar per finestra de pàgines.',
   },
   {
     nom: 'municipia_taula',
@@ -75,7 +77,9 @@ const eines = [
       <p class="entradeta">
         MunicipIA exposa el directori i els documents dels portals per MCP, de
         manera que un agent pot consultar-los sense navegar per cap portal: el
-        text pla de cada document, amb la font oficial al costat.
+        text pla de cada document, amb la font oficial al costat. Hi ha també el
+        planejament urbanístic, que ve del Registre de Planejament Urbanístic de
+        la Generalitat i és igual als 947 municipis.
       </p>
     </section>
 
@@ -85,6 +89,33 @@ const eines = [
         <li v-for="eina in eines" :key="eina.nom">
           <code class="nom-eina mono">{{ eina.nom }}</code>
           <p>{{ eina.descripcio }}</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="bloc">
+      <h2>Sense MCP: text pla</h2>
+      <p class="text">
+        El mateix corpus es publica com a fitxers de text, sense autenticació i
+        sense JavaScript. Serveix per a un agent que no parli MCP, per a un
+        cercador o per a una consulta a mà.
+      </p>
+      <ul class="enllacos">
+        <li>
+          <a href="/llms.txt" class="mono">/llms.txt</a> — mapa del corpus per a
+          un agent.
+        </li>
+        <li>
+          <a href="/text/index.json" class="mono">/text/index.json</a> — municipis
+          disponibles.
+        </li>
+        <li>
+          <code class="mono">/text/&lt;ine&gt;/index.json</code> — catàleg del
+          municipi, amb la URL oficial de cada document.
+        </li>
+        <li>
+          <code class="mono">/text/&lt;ine&gt;/&lt;id&gt;.md</code> — el text, en
+          markdown amb frontmatter de procedència.
         </li>
       </ul>
     </section>
@@ -108,12 +139,18 @@ const eines = [
           {{ directori.meta.organisme }}.
         </p>
         <p class="mono estat">
-          {{ documents.toLocaleString('ca') }} documents ·
+          {{ documents.toLocaleString('ca') }} documents del portal ·
           {{ pagines.toLocaleString('ca') }} pàgines ·
           {{ ingressats.length }} municipi{{ ingressats.length === 1 ? '' : 's' }}
-          ingerit{{ ingressats.length === 1 ? '' : 's' }} · font:
-          {{ directori.meta.id }}
+          ingerit{{ ingressats.length === 1 ? '' : 's' }}
         </p>
+        <p v-if="rpuc" class="mono estat">
+          Planejament del RPUC: {{ rpuc.expedients.toLocaleString('ca') }} expedients ·
+          {{ rpuc.documents.toLocaleString('ca') }} documents ·
+          {{ rpuc.amb_text.toLocaleString('ca') }} amb text ·
+          {{ rpuc.municipis }} municipis
+        </p>
+        <p class="mono estat">font: {{ directori.meta.id }}</p>
       </div>
     </section>
   </div>
@@ -157,6 +194,25 @@ const eines = [
   margin: 0.3rem 0 0;
   color: var(--ink-soft);
   max-width: 62ch;
+}
+
+.enllacos {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  max-width: 68ch;
+}
+
+.enllacos li {
+  color: var(--ink-soft);
+}
+
+.enllacos a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .text {

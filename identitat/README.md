@@ -58,12 +58,31 @@ instal·lada, com ara impressió o factures.
 | `logotip/logotip-principal.svg` | Símbol + CATALUNYA + MUNICIPIA + lema |
 | `logotip/logotip-horitzontal.svg` | Símbol + MUNICIPIA, sense lema |
 | `logotip/logotip-vertical.svg` | Símbol a sobre i MUNICIPIA a sota |
-| `icones/app-icon.svg` | Icona d'app sobre blau |
+| `logotip/logotip-horitzontal-monocrom-negre.svg` | Versió d'una tinta del logotip horitzontal, per a fons clars |
+| `logotip/logotip-horitzontal-monocrom-blanc.svg` | Versió d'una tinta del logotip horitzontal, per a fons foscos |
+| `icones/app-icon.svg` | Icona d'app: el símbol en crema sobre el negre `#14120F` |
+| `icones/maskable.svg` | Icona amb marge de seguretat per a Android |
+| `icones/apple-touch-icon.svg` | Icona per a iOS |
 | `icones/favicon.svg` | Favicon |
 | `icones/favicon.ico` | Favicon per a navegadors antics |
 | `social/og-1200x630.svg` | Imatge per compartir en xarxes |
 
-Cada SVG té el seu PNG al costat, a la mida que toca.
+Cada SVG té el seu PNG al costat, a la mida que toca (`app-icon-192/512`,
+`apple-touch-icon-180`, `favicon-16/32`, `maskable-512`, `og-1200x630`).
+
+## On s'aplica
+
+Els actius de `identitat/` són la font; `npm run identitat` els copia o els torna
+a exportar on toca. Cap superfície de la web porta un logotip dibuixat a mà.
+
+| Lloc | Què hi ha |
+|---|---|
+| `web/index.html` | `theme-color` `#14120F`, favicon `.ico`/`.svg`, `apple-touch-icon`, `manifest.webmanifest` i `og:image` 1200×630 |
+| `web/public/` | Copia dels actius que serveix el navegador (`favicon.ico`, `favicon.svg`, `icon-192/512.png`, `maskable-512.png`, `apple-touch-icon.png`, `og.png`) |
+| `web/src/styles.css` | Tokens de color i tipografia (les custom properties que fan servir totes les vistes) |
+| `web/src/components/Simbol.vue` | La marca de la capçalera |
+| `README.md` | El logotip horitzontal, amb la versió monocroma per a fons fosc |
+| `identitat/social/og-1200x630.png` | La imatge que surt quan es comparteix l'enllaç |
 
 ## Regles d'ús
 
@@ -74,8 +93,9 @@ una vora o un altre text és un error.
 **Mides mínimes.** Símbol: 16 px o 8 mm. Logotip horitzontal: 120 px o 30 mm.
 Logotip principal: 160 px o 40 mm. Per sota, passa al símbol.
 
-**Fons.** El logotip a color funciona sobre blanc, crema o blau. Sobre una
-fotografia, posa-hi abans una superfície sòlida.
+**Fons.** El logotip a color funciona sobre blanc, crema o negre. Sobre una
+fotografia, posa-hi abans una superfície sòlida. Si el fons és fosc, la versió
+monocroma blanca; si és clar, la monocroma negra o el logotip a color.
 
 ## Què no s'ha de fer
 

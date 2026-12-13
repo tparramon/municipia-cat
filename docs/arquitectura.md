@@ -10,19 +10,26 @@ persones i per agents, sempre enllaçant l'original.
 ## Peces
 
 ```
-portal de transparència (seu-e / AOC)
-        |
-        |  API de dades obertes (CKAN), mateixa font que alimenta el portal
-        v
-   ingest (Python)        sincronitza, baixa el document, extreu text, desa
-        |
-        v
-   dades/<tipus>/<municipi>/     text + metadades, versionat al repositori
-        |
-        +--> scripts/indexa-web.mjs   genera l'arbre i l'HTML de la web
-        |            |
-        |            v
-        |     web (Vue 3) en Cloudflare Pages + proxy /api/pdf
+portal de transparència (seu-e / AOC)        RPUC (Generalitat)
+        |                                          |
+        |  API de dades obertes (CKAN)             |  API REST del portal
+        v                                          v
+   ingest (Python)  ────────────────────────>  rpuc.mjs (Node)
+        |                                          |
+        v                                          v
+   dades/<tipus>/<municipi>/                 dades/planejament-rpuc/
+   text + metadades, versionat                expedients + text (_compartits
+        |                                     per als plans que afecten
+        |                                     molts municipis)
+        +------------------+-----------------------+
+                           |
+        +------------------+------------------+
+        |                  |                  |
+        v                  v                  v
+ scripts/indexa-web  scripts/publica   scripts/indexa-cerca(-global)
+        |                  |                  |
+        v                  v                  v
+   web (Vue 3) en Cloudflare Pages + proxy /api/pdf + /text/
         |
         +--> mcp (Node, stdio)   eines per a agents
 ```
@@ -65,6 +72,37 @@ i un per document (`classe: document`), cadascun amb la seva `seccio`.
 
 La deduplicació és per `sha256` del text: si un PDF ja s'havia transcrit per
 l'API, no es desa dues vegades.
+
+## El planejament: el RPUC
+
+L'urbanisme no el publica l'ajuntament: el registra la Generalitat. El
+**Registre de Planejament Urbanístic de Catalunya** té una API REST pública (la
+que fa servir el seu propi portal Angular, sense autenticació) amb els
+expedients per municipi, l'arbre de documents de cada expedient i el PDF de cada
+document.
+
+Això és el que fa possible que els 947 municipis tinguin el mateix bloc de
+planejament encara que només 263 hagin publicat al portal. `rpuc.mjs`, al
+repositori d'operació, en treu:
+
+- `dades/planejament-rpuc/<municipi>/_index.json` — els expedients (codi, nom,
+  instrument, tema, vigència, data, titular) i una entrada per document.
+- `dades/planejament-rpuc/<municipi>/documents/<id>.md` — el text dels documents
+  propis.
+- `dades/planejament-rpuc/_compartits/documents/<id>.md` — el text dels
+  documents d'expedients no propis o plurimunicipals, transcrit **una sola
+  vegada** i apuntat des de tots els índexs.
+
+La classificació dels documents és pel títol (`normativa`, `memòria`, `plànol`,
+`altre`) i la secció els ensenya en tres grups estables: planejament vigent,
+planejament propi anterior i planejament supramunicipal. Un pla plurimunicipal
+compta com a vigent a tots els municipis que cobreix. El detall de les decisions
+és a `docs/decisions.md` (entrades 25 a 30).
+
+Les URL oficials del RPUC no es desen a l'índex derivat: es reconstrueixen de
+l'id del document i del codi de l'expedient (`pdfDe` i `fontDe` a
+`web/src/lib/dades.js`). Són 210.000 documents i serien uns 40 MB de JSON
+repetit.
 
 ## Catàleg
 
@@ -118,10 +156,16 @@ Vegeu `docs/decisions.md` per a les decisions grans i el perquè.
 ## Fases
 
 1. Directori dels 947 municipis (fet).
-2. Balenyà complet: portal sencer, text transcrit i web mirall (fet).
-3. Cens de plataformes i ingesta d'una comarca sencera.
-4. Cerca híbrida entre municipis (text complet i embeddings).
-5. Escala a tots els municipis de la plataforma seu-e.
+2. Canonada genèrica per a qualsevol municipi de seu-e, amb text natiu i OCR
+   quan cal (fet; 263 municipis ingerits).
+3. Planejament urbanístic de tots els municipis des del RPUC (fet: 947
+   municipis, 14.935 expedients).
+4. Recórrer els portals propis que no són seu-e (Barcelona, Terrassa,
+   Puigcerdà) amb arengades `crawl-web`, i la resta de municipis de menys de
+   10.000 habitants.
+5. OCR de la cua: els documents que el text natiu no ha pogut llegir
+   (`docs/ocr-pendents.md`), començant pel planejament.
+6. Cerca híbrida entre municipis (text complet i embeddings) i domini propi.
 
 ## Incompatibilitats conegudes de la font
 

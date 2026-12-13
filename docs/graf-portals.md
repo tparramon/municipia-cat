@@ -84,6 +84,19 @@ catàleg ja mapeja no és una excepció: és una confirmació datada amb el reco
 del dia. Si un municipi deixa d'usar l'AOC, `base: cap` i totes les fonts han de
 ser explícites.
 
+## El planejament no és al graf, i és a posta
+
+La secció `accio-de-govern-i-normativa/urbanisme/planejament-urbanistic` no té
+arengada. No és un oblit: el planejament no el publica l'ajuntament, el registra
+la Generalitat. Surt sencer del **RPUC** (`dades/planejament-rpuc/`, crawler
+`rpuc.mjs` al repositori d'operació) i és igual als 947 municipis, tinguin o no
+portal ingerit.
+
+Si algun dia un ajuntament publica al seu portal un document de planejament que
+el RPUC no té, això sí que seria una arengada `enllac-manual` sobre aquesta
+secció. Mentre no sigui el cas, no se n'hi posa cap: una arengada aquí faria
+creure que la secció depèn del portal.
+
 ## Per què és per municipi i no global
 
 Perquè la resolució és local, encara que el catàleg sigui global.

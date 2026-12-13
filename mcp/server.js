@@ -11,6 +11,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
 import { tipusDominant } from '../web/src/lib/tipus.js'
+import { fontDe, pdfDe } from '../web/src/lib/dades.js'
 
 const SERVER_NAME = 'municipia-mcp'
 const SERVER_VERSION = '0.1.0'
@@ -582,7 +583,7 @@ server.registerTool(
   {
     title: 'Documents transcrits d un municipi',
     description:
-      'Llista les ordenances fiscals d un municipi amb el seu estat: publicada, dins dun anunci o no publicada. Les absencies tambe son registres datats. Nomes lectura.',
+      'Llista els documents transcrits d un municipi (portal i planejament) amb l estat de cadascun: amb text, dins d un anunci, no publicat o il·legible. Les absencies tambe son registres datats. Nomes lectura.',
     inputSchema: {
       ine: z.string().min(1).describe('Codi INE de 5 digits, per exemple 08017.'),
       tipus: z.string().optional().describe('Limita a un tipus, per exemple actes-de-ple.'),
@@ -612,9 +613,9 @@ server.registerTool(
         paraules: d.paraules ?? null,
         format: d.format ?? (d.pdf ? 'pdf' : null),
         finestra: d.finestra ?? null,
-        url: d.url ?? null,
-        pdf: d.pdf ?? null,
-          dins_de: d.dins_de ?? null,
+        url: fontDe(d),
+        pdf: pdfDe(d),
+        dins_de: d.dins_de ?? null,
         })),
       exercicis: exercicisDe(index),
     }))
@@ -699,11 +700,11 @@ server.registerTool(
               titol: doc.titol,
               estat: doc.estat,
               exercici: doc.exercici ?? doc.any ?? null,
-              pagines: doc.pagines,
-              format: doc.format ?? (doc.pdf ? 'pdf' : null),
+              pagines: doc.pagines ?? null,
+              format: doc.format ?? (pdfDe(doc) ? 'pdf' : null),
               finestra: doc.finestra ?? null,
-              url: doc.url ?? null,
-              pdf: doc.pdf ?? null,
+              url: fontDe(doc),
+              pdf: pdfDe(doc),
               motiu: doc.motiu ?? null,
               avis,
             },
@@ -715,12 +716,16 @@ server.registerTool(
         true
       )
     }
+    const font = fontDe(doc)
+    const pdf = pdfDe(doc)
     const capcalera =
       doc.estat === 'no-publicada'
         ? `# ${doc.id} — no publicada\n\n**Avis:** ${doc.motiu}\n\n`
         : `# ${doc.id} — ${doc.titol}\n\n> ${entrada.municipi.nom} · ${doc.exercici ?? doc.any ?? 'any desconegut'} · ${doc.pagines ?? '?'} pagines${
             doc.finestra ? ` · text de les pag. ${doc.finestra}` : ''
-          }${doc.url ? ` · original: ${doc.url}` : ''}\n\n${avis ? `**Avis:** ${avis}\n\n` : ''}`
+          }${font ? ` · original: ${font}` : ''}${
+            pdf && pdf !== font ? ` · pdf: ${pdf}` : ''
+          }\n\n${avis ? `**Avis:** ${avis}\n\n` : ''}`
     return textResult(`${capcalera}${text}`)
   })
 )
@@ -730,7 +735,7 @@ server.registerTool(
   {
     title: 'Cercar dins dels documents transcrits',
     description:
-      'Cerca text dins de les ordenances i anuncis ja transcrits i retorna els fragments que hi coincideixen, amb el document i la pagina. Nomes lectura.',
+      'Cerca text dins dels documents ja transcrits (portal i planejament) i retorna els fragments que hi coincideixen, amb el document i la pagina. Sense `ine` recorre el corpus del portal; per buscar dins del planejament d un municipi, indica l INE. Nomes lectura.',
     inputSchema: {
       consulta: z.string().min(2).max(200).describe('Text a buscar, per exemple "bonificacio fotovoltaica".'),
       ine: z.string().optional().describe('Limita la cerca a un municipi.'),
@@ -745,8 +750,18 @@ server.registerTool(
     const agulles = normalitza(args.consulta).split(/\s+/).filter(Boolean)
     if (agulles.length === 0) throw new Error('La consulta es buida.')
     const trobats = []
-    for (const entrada of entrades) {
-      for (const index of Object.values(entrada.tipus)) {
+    // Una consulta com «ordenança» encerta en desenes de milers de blocs: el
+    // recorregut sencer triga més que un timeout d'agent i només serveix per
+    // ordenar. Es recullen els primers i es diu que s'ha retallat; si cal més,
+    // es passa un `ine`.
+    const TOPALL = 3000
+    let truncat = false
+    cerca: for (const entrada of entrades) {
+      for (const [tipus, index] of Object.entries(entrada.tipus)) {
+        // Sense municipi, el planejament queda fora: són 210.000 documents i
+        // molts de centenars de pàgines, i la cerca global ha de ser ràpida.
+        // Amb `ine` sí que s'hi busca, que és quan té sentit.
+        if (!args.ine && tipus === 'planejament-rpuc') continue
         for (const meta of documentsDeTipus(index)) {
           if (meta.estat === 'no-publicada') continue
           const { cos } = textDocument(entrada, meta.id)
@@ -765,20 +780,35 @@ server.registerTool(
               encerts,
               text: bloc.trim(),
             })
+            if (trobats.length >= TOPALL) {
+              truncat = true
+              break cerca
+            }
           }
         }
       }
     }
     trobats.sort((a, b) => b.encerts - a.encerts || a.text.length - b.text.length)
     const resultats = trobats.slice(0, args.limit)
-    const output = { consulta: args.consulta, total: trobats.length, count: resultats.length, resultats }
+    const output = {
+      consulta: args.consulta,
+      total: trobats.length,
+      truncat,
+      count: resultats.length,
+      resultats,
+    }
     if (args.response_format === 'json') {
       return textResult(JSON.stringify(output, null, 2), true)
     }
     if (resultats.length === 0) {
       return textResult(`Cap fragment coincideix amb "${args.consulta}".`)
     }
-    const linies = [`# ${output.count} de ${output.total} fragments`, '']
+    const linies = [
+      `# ${output.count} de ${output.total} fragments${
+        truncat ? ' (recorregut retallat: indica un INE per acotar la cerca)' : ''
+      }`,
+      '',
+    ]
     for (const r of resultats) {
       linies.push(`## ${r.id} · ${r.titol ?? 'sense titol'}`, '', `> ${r.municipi}`, '', r.text, '')
     }

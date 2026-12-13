@@ -3,90 +3,180 @@
   <img src="identitat/logotip/logotip-horitzontal.svg" alt="MunicipIA" width="360">
 </picture>
 
-Els 947 municipis de Catalunya i, quan estigui ingerida, la documentació dels
-seus portals de transparència, en un format que una persona pot llegir i un
-agent pot consultar per MCP.
+Els 947 municipis de Catalunya amb la documentació que publiquen els seus
+ajuntaments, en text: llegible per una persona, citables per un agent i sempre
+amb l'enllaç a la font oficial al costat.
+
+## Per què existeix
+
+Les administracions publiquen en PDF. Els PDF no es poden cercar, no es poden
+copiar sense perdre la maquetació i sovint no es poden ni obrir sense navegador.
+MunicipIA en fa el que cal perquè siguin útils:
+
+1. **Tot el que es publica en PDF, en text.** Es transcriu el document, no se'n
+   fa un resum ni una fitxa: el text és el del PDF, amb les marques de pàgina per
+   poder-lo contrastar full a full amb l'original.
+2. **Cada text, lligat a la seva font.** El document transcrit no substitueix
+   l'oficial: hi porta l'enllaç i, quan es pot, el visor el mostra al costat. Aquí
+   no s'allotja cap PDF: els originals són dels ajuntaments i de la Generalitat.
+3. **La mateixa estructura a tots els municipis.** No és una col·lecció de
+   webs: és un directori transversal. Les 6 famílies i les 135 seccions del
+   portal de transparència són iguals a tots els 947, i cada municipi hi té a
+   més el **mateix bloc de planejament urbanístic** (NNSS o POUM, segons el
+   cas), tret del Registre de Planejament Urbanístic de la Generalitat.
+4. **Consultable per màquina.** Sense autenticació: MCP en stdio, text pla a
+   `/text/` i `llms.txt`. El corpus es pot reconstruir sencer des de `dades/`.
 
 ## Estat
 
-Directori dels 947 municipis amb les dades oficials (comarca, província,
-població, web, correu, partit judicial) i, per als municipis ingerits, la
-documentació del seu portal de transparència en text.
+Directori complet dels 947 municipis (comarca, província, població, web, correu,
+partit judicial) i, a més, el corpus transcrit:
 
-**Tres municipis ingerits amb la mateixa canonada:** Balenyà (08017),
-Centelles (08067) i Torà (25223). La fitxa de cada municipi reprodueix l'arbre
-del seu portal de transparència oficial — sis famílies, 135 seccions — i cada
-secció diu què hi ha i enllaça la font. Els documents transcrits es poden
-llegir en text, cercar i contrastar amb el PDF oficial al costat, pàgina a
-pàgina.
+| Què | Abast | Xifra |
+|---|---|---|
+| Municipis amb documents del portal de transparència | uns 270 de 947 | uns 60.000 documents · 415.000 pàgines |
+| Municipis amb planejament del RPUC | **947 de 947** | 14.935 expedients · 210.908 documents · 42.921 amb text |
+| Municipis amb pla propi vigent (NNSS o POUM) | 942 de 947 | els 5 restants els cobreix un pla plurimunicipal |
+| Municipis de menys de 10.000 habitants | 815 | 546 pendents d'ingerir |
 
-| Municipi | Documents | Pàgines | Seccions amb documents | Només text de la pàgina |
-|---|---|---|---|---|
-| Balenyà | 698 | 12.110 | 38 | 89 |
-| Centelles | 549 | 5.875 | 35 | 93 |
-| Torà | 282 | 3.335 | 27 | 95 |
-| **Total** | **1.929** | **21.320** | | |
+El recompte viu és a `web/src/dades/estadistiques.json`, que genera
+`npm run estadistiques` i alimenta la portada i la pàgina `/mcp`. Les xifres
+d'aquesta taula són del 13 de desembre de 2026 i es mouen cada vegada que el
+bucle d'ingesta acaba un municipi.
 
-La cerca de la web funciona sobre el corpus sencer (1910 documents publicats
-també en text pla a `/text/`), municipi a municipi.
+La fitxa de cada municipi reprodueix l'arbre del seu portal oficial — sis
+famílies, 135 seccions — i cada secció diu què hi ha i enllaça la font. Les
+seccions sense documents no són un forat: diuen què hi ha al portal i
+l'enllacen (les de contractació, per exemple, porten al perfil del contractant,
+que no es publica com a dada oberta).
 
-Les seccions sense documents no són un forat: diuen què hi ha al portal i
-l'enllacen. Les de contractació hi enllacen el perfil del contractant, que no es
-publica com a dada oberta.
+### El planejament és a tots els municipis
 
-La resta de municipis tenen fitxa i enllaç al seu portal; la ingesta s'hi anirà
-estenent amb la mateixa canonada, perquè el catàleg és genèric.
+La secció «Planejament urbanístic» no depèn de què pengi cada ajuntament: surt
+del **Registre de Planejament Urbanístic de Catalunya** (RPUC) de la
+Generalitat, que és la font oficial. Per això els 947 municipis tenen el mateix
+bloc, amb els mateixos tres grups i en el mateix ordre:
+
+1. **Planejament vigent** — el POUM o les NNSS que manen avui, amb la normativa
+   primer i la memòria després.
+2. **Planejament propi anterior** — el que el municipi va aprovar abans.
+3. **Planejament supramunicipal** — plans de la Generalitat o d'una altra
+   administració que afecten el municipi.
+
+Els documents es classifiquen pel títol (`normativa`, `memòria`, `plànol`,
+`altre`): és el que fa que el text refós surti abans que els annexos i que els
+plànols, que són imatge, no enterrin el que sí que es pot llegir. Un pla
+plurimunicipal compta com a vigent a tots els municipis que cobreix.
 
 ## Estructura
 
 ```
 web/        Aplicació Vue 3 + Vite (directori públic, sense autenticació)
 mcp/        Servidor MCP en stdio (@municipia/mcp)
-ingest/     Canonada d'ingesta en Python (dades obertes de l'AOC + PDF a markdown)
 dades/      Directori de municipis i documents transcrits, versionats
-functions/  Cloudflare Pages Functions (proxy de PDF oficials)
+functions/  Cloudflare Pages Functions (proxy de PDF oficials, /text/)
 identitat/  Logotips, icones, imatge social i normes de marca
+scripts/    Derivadors: índex web, text pla, cerca, estadístiques, identitat
+cataleg/    Catàleg de les 135 seccions del portal de transparència
 supabase/   Esquema de la base de dades (pla, encara no és dependència)
-scripts/    Generadors de dades, d'identitat i de l'índex web
-docs/       Arquitectura, decisions i cens de plataformes
+docs/       Arquitectura, decisions, graf de portals i cua d'OCR
+tests/      Tests de dades, de text, de cerca i del MCP
 ```
+
+El motor d'adquisició (ingesta, OCR, cua de municipis, crawler del RPUC) no és
+aquí: viu al repositori d'operació **`tparramon/municipia-cat-ops`**. En aquest
+repositori només hi ha el que cal per servir i construir el producte. Si una
+tasca és «aconseguir o processar dades», el codi va allà; les dades que en surten
+es comitegen aquí.
 
 ## Comandes
 
 ```bash
-npm install                 # instal·la web i mcp
+npm install                 # instal·la web, mcp i les eines de build
 npm run dev                 # http://localhost:5173
-npm run build               # build estàtic a web/dist
-npm test                    # tests de dades, de text i del MCP
-npm run indexa              # regenera l'arbre de la web des de dades/
-npm run dades               # regenera dades/municipis.json des de la Generalitat
-npm run identitat           # regenera logotips, icones i imatge social
+npm test                    # tests de dades, text, cerca, portal i MCP
+npm run build               # build estàtic a web/dist (necessita ~8 GB de heap)
 ```
 
-Ingesta d'un municipi (Python 3.13 amb `uv`):
+Derivadors (tots parteixen de `dades/` i es poden tornar a executar sempre):
 
 ```bash
-cd ingest
-uv run python -m municipia.cli cataleg        # que sap llegir, i d'on
-uv run python -m municipia.cli estat 08017    # que hi ha, ara mateix
-uv run python -m municipia.cli sincronitza 08017 --reintenta
+npm run indexa              # arbre i catàleg de la web (web/src/dades/)
+npm run publica             # text pla per a agents: /text/, llms.txt, sitemap
+npm run cerca               # índex de cerca de cada municipi
+npm run cerca:global        # índex de cerca de tot el corpus
+npm run estadistiques       # xifres de la portada i de /mcp
+npm run identitat           # logotips, icones i imatge social
+npm run dades               # regenera dades/municipis.json des de la Generalitat
 ```
+
+`npm run deploy` encadena tots els derivadors, el build i la publicació a
+Cloudflare Pages.
+
+## MCP
+
+```bash
+npm run mcp
+```
+
+Configuració per a un client MCP:
+
+```json
+{
+  "mcpServers": {
+    "municipia": {
+      "command": "node",
+      "args": ["/ruta/a/municipia-cat/mcp/server.js"]
+    }
+  }
+}
+```
+
+Nou eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
+`municipia_portal`, `municipia_documents`, `municipia_document`,
+`municipia_cerca_documents`, `municipia_taula` i `municipia_font`. El detall és
+a la pàgina `/mcp` de la web i a `AGENTS.md`.
+
+## Text pla per a agents i cercadors
+
+El mateix corpus que serveix la web es publica com a fitxers de text, sense
+autenticació i sense JavaScript. Surt de `dades/` amb `npm run publica` (el
+desplegament i el bucle d'ingesta ja el generen sols). Les URLs surten del domini
+de producció; si un dia hi ha domini propi, es canvia amb `SITE_URL=https://...`.
+
+- `https://municipia-14b.pages.dev/llms.txt` — mapa del corpus per a un agent.
+- `https://municipia-14b.pages.dev/text/index.json` — municipis disponibles.
+- `https://municipia-14b.pages.dev/text/<ine>/index.json` — catàleg del municipi:
+  una entrada per document amb títol, data, tipus, URL oficial i camí del text.
+- `https://municipia-14b.pages.dev/text/<ine>/<id>.md` — el text, en markdown amb
+  frontmatter de procedència. El serveix una Pages Function a partir dels `.md`
+  versionats a `dades/`, amb la cache d'edge al davant.
+
+Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF. El text no
+es copia dins del desplegament: Cloudflare Pages admet 20.000 fitxers per
+desplegament i el corpus en tindria molts més.
+
+La web té una **cerca** (`/cerca`) que baixa un índex invertit i resol les
+consultes al navegador, sense cap servei ni autenticació. El planejament
+compartit (els plans de la Generalitat) no es duplica a l'índex de cada
+municipi: es troba per la cerca global i el text s'obre des de la fitxa.
 
 ## Recopilació
 
-El **motor d'adquisició** (ingesta de portals, OCR, cua de municipis, índex
-d'URLs de cada municipi, runners i workflows d'ingesta) viu al repositori
-d'operació: **`tparramon/municipia-cat-ops`**. Aquí hi ha el que cal per servir
-i construir el producte: la web, el MCP, les dades i els derivadors.
+El motor d'adquisició (ingesta de portals, OCR, cua de municipis, índex d'URLs de
+cada municipi, crawler del RPUC, runners i workflows d'ingesta) viu al repositori
+d'operació: **`tparramon/municipia-cat-ops`**.
 
 ```bash
 cd ../municipia-cat-ops
-npm run recull           # escombrat en local, a mà
+npm run recull           # escombrat dels portals en local, a mà
 npm run recull:estat
 npm run recull:atura
 ```
 
-Runbook: `municipia-cat-ops/runbooks/recopilacio-local.md`.
+Runbook del planejament: `municipia-cat-ops/README.md` (secció «Runbook:
+planejament urbanístic»). La cua d'OCR, amb una fitxa per municipi, és a
+`docs/ocr-pendents.md` i es regenera amb `npm run informa:ocr` (a `ops`).
 
 ### Què fa mentre corre
 
@@ -98,8 +188,8 @@ Runbook: `municipia-cat-ops/runbooks/recopilacio-local.md`.
   `estadistiques`), fa **commit** de `dades/` i, com a molt cada 30 minuts,
   **push** a `main`. El `Desplega` d'aquest repositori publica el que arriba.
 - Si un municipi no publica res a seu-e, s'anota a `dades/ingesta-errors.json` i
-  no es reintenta sol. Un municipi que quedi a mitges es refà sencer la
-  propera vegada.
+  no es reintenta sol. Un municipi que quedi a mitges es refà sencer la propera
+  vegada.
 
 Ajustable: `WORKERS=4 npm run recull`, `PUBLICA_MINUTOS=10`, `PUSH_MINUTOS=0`.
 Logs a `.ingesta/` (no versionat): `ingesta.log` i un fitxer per municipi.
@@ -125,53 +215,6 @@ npm run deploy
 
 Projecte de Cloudflare Pages: `municipia`, publicat a
 https://municipia-14b.pages.dev
-
-## MCP
-
-```bash
-npm run mcp
-```
-
-Configuració per a un client MCP:
-
-```json
-{
-  "mcpServers": {
-    "municipia": {
-      "command": "node",
-      "args": ["/ruta/a/municipia-cat/mcp/server.js"]
-    }
-  }
-}
-```
-
-Eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
-`municipia_font`, `municipia_portal`, `municipia_documents`, `municipia_document`,
-`municipia_taula` i `municipia_cerca_documents`.
-
-## Text pla per a agents
-
-El mateix corpus que serveix la web es publica com a fitxers de text, sense
-autenticació i sense JavaScript. Surt de `dades/` amb `npm run publica` (el
-desplegament i la ingesta ja el generen sols). Les URLs surten del domini de
-producció; si un dia hi ha domini propi, es canvia amb `SITE_URL=https://...`.
-
-- `https://municipia-14b.pages.dev/llms.txt` — mapa del corpus per a un agent.
-- `https://municipia-14b.pages.dev/text/index.json` — municipis disponibles.
-- `https://municipia-14b.pages.dev/text/<ine>/index.json` — catàleg del municipi: una
-  entrada per document amb títol, data, secció del portal, URL oficial i camí
-  del text.
-- `https://municipia-14b.pages.dev/text/<ine>/<id>.md` — el text, en markdown amb
-  frontmatter de procedència. El serveix una Pages Function a partir dels `.md`
-  versionats a `dades/`, amb la cache d'edge al davant.
-
-Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF. El text no
-es copia dins del desplegament: Cloudflare Pages admet 20.000 fitxers per
-desplegament i el corpus en tindria molts més.
-
-La web té una **cerca** (`/cerca`) que baixa un índex invertit per municipi
-(generat amb `npm run cerca`) i resol les consultes al navegador, sense cap
-servei ni autenticació.
 
 ## Dades i privacitat
 
