@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-
 data: "2026-09-16"
 font_ens: "Propi organisme"
 pagines: 1
-paraules: 165
+paraules: 139
 extraccio: "html"
 motor: "3"
 ---
@@ -18,17 +18,3 @@ Actualment, a l'Ajuntament de Setcases, no hi ha personal adscrit per concession
 L'Ajuntament de Setcases es compromet a actualitzar la informació objecte de publicitat activa, donat el cas es variïn les condicions específiques.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

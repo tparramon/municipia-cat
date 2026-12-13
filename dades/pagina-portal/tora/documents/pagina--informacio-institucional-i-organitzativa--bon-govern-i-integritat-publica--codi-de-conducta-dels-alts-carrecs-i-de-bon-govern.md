@@ -11,6 +11,6 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 4
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega Codi conducta](https://seu-e.cat/documents/1604047/7096131/Codi+conducta/5ce81ebe-0035-4538-8fc8-fa5048df8795)

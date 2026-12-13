@@ -11,6 +11,6 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 17
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Actualment l'Ajuntament de Centelles no disposa de Codi de conducta dels alts càrrecs i de bon govern

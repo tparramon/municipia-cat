@@ -7,7 +7,7 @@ municipi: "17174"
 titol: "Avaluacions de les polítiques públiques"
 url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques"
 pagines: 1
-paraules: 62
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -26,5 +26,3 @@ Plaça de les Escoles, s/n.
 Horari: dilluns a divendres de 10:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 972574626
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d8b9b2adb6acb9b5bdb6ac98abb9b6acb5b1a9adbdb4bcbdbbb9b5a8b5b9b2b7aaf6bbb9ac)

@@ -9,24 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-econ
 data: "2024-11-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
 Actualment, l'Ajuntament de Setcases no disposa d'un inventari de bésn mobles de valor històric i artístic.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

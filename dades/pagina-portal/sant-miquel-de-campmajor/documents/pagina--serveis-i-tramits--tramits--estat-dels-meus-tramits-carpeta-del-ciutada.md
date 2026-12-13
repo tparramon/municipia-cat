@@ -7,7 +7,7 @@ municipi: "17174"
 titol: "El meu espai personal"
 url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada"
 pagines: 1
-paraules: 62
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -26,5 +26,3 @@ Plaça de les Escoles, s/n.
 Horari: dilluns a divendres de 10:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 972574626
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e1808b948f95808c848f95a192808f958c889094848d858482808c918c808b8e93cf828095)

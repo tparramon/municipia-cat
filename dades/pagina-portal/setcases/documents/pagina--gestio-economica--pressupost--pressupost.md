@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-econ
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 407
+paraules: 381
 extraccio: "html"
 motor: "3"
 ---
@@ -34,17 +34,3 @@ Les fases de gestió i execució del pressupost són l’autorització de la des
 Les dades del que anomenem pressupost executat són les de la fase ADO. Els percentatges que figuren a les gràfiques corresponen al pressupost executat respecte al pressupost definitiu i són sempre dades acumulades.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

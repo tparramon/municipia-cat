@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpontdebar/govern-obert-i-transparencia/serveis-
 data: "2016-04-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 28
 extraccio: "html"
 motor: "3"
 ---
@@ -20,7 +20,3 @@ Plaça Major, núm. 1
 25723 EL PONT DE BAR
 
 Tots els dimarts de 09:00 a 14:00 i de 17:00 a 19:30, excepte els dies festius.
-
-Telèfon: 973 38 40 63
-
-[[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#ea8b809f849e8b878f849eaa9a85849e888b98c4898b9e)

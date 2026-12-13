@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/serveis-i-tra
 data: "2016-05-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 17
+paraules: 13
 extraccio: "html"
 motor: "3"
 ---
@@ -22,5 +22,3 @@ motor: "3"
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
 
 oficina de Tremp
-
-Telèfon: 973 650 263

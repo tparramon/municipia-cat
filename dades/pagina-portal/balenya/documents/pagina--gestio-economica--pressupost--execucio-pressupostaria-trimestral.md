@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega 1T 2020](https://seu-e.cat/documents/1953261/12855949/1T+2020/4814bb2f-ffb5-4666-ad01-ce3540fdadbe)
 

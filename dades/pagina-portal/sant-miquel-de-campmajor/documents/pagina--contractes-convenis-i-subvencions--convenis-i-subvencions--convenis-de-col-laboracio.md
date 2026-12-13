@@ -7,7 +7,7 @@ municipi: "17174"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
 pagines: 1
-paraules: 62
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -26,5 +26,3 @@ Plaça de les Escoles, s/n.
 Horari: dilluns a divendres de 10:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 972574626
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b2d3d8c7dcc6d3dfd7dcc6f2c1d3dcc6dfdbc3c7d7ded6d7d1d3dfc2dfd3d8ddc09cd1d3c6)

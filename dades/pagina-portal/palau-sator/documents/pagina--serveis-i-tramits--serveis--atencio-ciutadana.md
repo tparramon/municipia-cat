@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia/serveis-
 data: "2023-10-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 68
+paraules: 60
 extraccio: "html"
 motor: "3"
 ---
@@ -24,5 +24,3 @@ Plaça Ajuntament, s/n.
 Horari: dilluns, dimarts i dijous de 10 a 14h.i els dimecres de 16 a 20h
 
 - Atenció telefònica a través del telèfon: 972 63 41 32
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f4acacacb4acacacda979580)

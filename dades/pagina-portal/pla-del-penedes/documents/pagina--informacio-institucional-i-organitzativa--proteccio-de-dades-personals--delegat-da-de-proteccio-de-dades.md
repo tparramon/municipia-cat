@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/info
 data: "2023-12-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 52
+paraules: 49
 extraccio: "html"
 motor: "3"
 ---
@@ -24,5 +24,3 @@ Recinte Mundet, Ed. Migjorn bloc B, 2a planta.
 Passeig de la Vall d'Hebron 171
 
 08035.- Barcelona
-
-Telèfon : 934726500

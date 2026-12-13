@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia/serveis-
 data: "2016-09-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 57
+paraules: 49
 extraccio: "html"
 motor: "3"
 ---
@@ -24,5 +24,3 @@ Horari: dilluns, dimarts, dijous i divendres de 08:00h a 14:00h.
 dimecres 10:00h a 14:00h i de 16:00h a 20:00h.
 
 - Atenció telefònica a través del telèfon: 973156031
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e6878c938892878b838892a6898b838a8a898895c8858792d99593848c838592dba5898895938a9287)

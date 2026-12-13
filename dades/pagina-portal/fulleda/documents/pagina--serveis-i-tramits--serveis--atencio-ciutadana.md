@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/fulleda/govern-obert-i-transparencia/serveis-i-tr
 data: "2016-04-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 65
+paraules: 43
 extraccio: "html"
 motor: "3"
 ---
@@ -20,7 +20,3 @@ Adreça: Carrer Forn, 2 – CP 25411 – Fulleda (Lleida)
 Horari d’atenció al públic dilluns 16:00h a 19:00h, dimarts, dijous i divendres de 09:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon/fax: 973 15 62 01 / 973 15 62 01
-
-Horari d’oficina dilluns 16:00h a 19:00h, dimarts, dijous i divendres de 09:00h a 14:00h.
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a7c6cdd2c9d3c6cac2c9d3e7c1d2cbcbc2c3c689c4c6d3)

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 196
+paraules: 170
 extraccio: "html"
 motor: "3"
 ---
@@ -28,17 +28,3 @@ Adjuntem el quadre de classificació documental que actualment està fent servei
 - [Descarrega Quadre de Classificació documental Gestor d'expedients actual](https://seu-e.cat/documents/3283976/18224586/Quadre+de+Classificaci%C3%B3+documental+Gestor+d%27expedients+actual/3f563937-d76d-4ff8-ada9-1128073d22fa)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

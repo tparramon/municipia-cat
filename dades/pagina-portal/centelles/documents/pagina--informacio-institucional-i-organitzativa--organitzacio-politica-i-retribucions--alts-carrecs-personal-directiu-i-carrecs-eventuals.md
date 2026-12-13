@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 15
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 L'Ajuntament de Centelles no té contractats directius ni càrrecs de confiança.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 122
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 El Decret d'Alcaldia és un acte administratiu resolutori que reflecteix les decisions de l'Ajuntament sobre un tema determinat i en virtut d'una potestat administrativa.
 

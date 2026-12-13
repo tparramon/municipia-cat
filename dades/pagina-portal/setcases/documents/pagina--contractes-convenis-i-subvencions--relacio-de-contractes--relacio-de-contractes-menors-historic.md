@@ -9,24 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-
 data: "2026-10-18"
 font_ens: "https://economia.gencat.cat"
 pagines: 1
-paraules: 41
+paraules: 15
 extraccio: "html"
 motor: "3"
 ---
 Relació de contractes menors (històric): [Enllaç al cercador del Registre públic de contractes](https://registrepubliccontractes.gencat.cat/rpcac/index.html)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

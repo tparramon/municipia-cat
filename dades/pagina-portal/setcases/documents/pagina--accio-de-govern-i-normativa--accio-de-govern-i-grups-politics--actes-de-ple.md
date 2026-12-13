@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2026-12-13"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
-paraules: 80
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -20,17 +20,3 @@ A través d'aquest enllaç, podreu accedir a totes les actes i convocatòries de
 Enllaç: [Convocatòries i actes dels Plens de l'Ajuntament de Setcases.](https://setcases.cat/lajuntament/plens-municipals/)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

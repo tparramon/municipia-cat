@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Descarrega't [AQUÍ ](https://drive.google.com/file/d/13dfhXJpkURB1F7WNZBurTu9WxqLXfnP4/view)la documentació relativa a la composició del consistori arran de les eleccions locals del 28 de maig de 2023.

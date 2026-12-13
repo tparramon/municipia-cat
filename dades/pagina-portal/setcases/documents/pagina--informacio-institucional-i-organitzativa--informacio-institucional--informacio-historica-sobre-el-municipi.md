@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 121
+paraules: 95
 extraccio: "html"
 motor: "3"
 ---
@@ -48,17 +48,3 @@ motor: "3"
 - [Descarrega Un passeig per la història de Setcases](https://seu-e.cat/documents/3283976/18224586/Un+passeig+per+la+hist%C3%B2ria+de+Setcases/6a06f971-68c8-4f8c-bdce-9db0f7bf3408)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

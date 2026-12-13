@@ -7,7 +7,7 @@ municipi: "17174"
 titol: "Planejament urbanístic"
 url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 pagines: 1
-paraules: 62
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -26,5 +26,3 @@ Plaça de les Escoles, s/n.
 Horari: dilluns a divendres de 10:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 972574626
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#523338273c26333f373c261221333c263f3b2327373e363731333f223f33383d207c313326)

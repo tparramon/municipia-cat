@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Rectificació inventari de béns any 2015](https://seu-e.cat/documents/2691568/3931978/inventari+any+2015.pdf/f3f7d95c-bf19-42aa-b5c0-1c106be7c3ee)
 

@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 197
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega Impost Béns Immobles](https://seu-e.cat/documents/1953261/14827760/Impost+B%C3%A9ns+Immobles/270ec687-092f-4dea-9aa0-0b217b61c674)
 

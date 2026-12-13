@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 13
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Per convocatòries de personal recents consultar la pàgina web de l'ajuntament
 

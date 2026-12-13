@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1025
+paraules: 999
 extraccio: "html"
 motor: "3"
 ---
@@ -100,17 +100,3 @@ Els governs locals de Catalunya tenen en tot cas competències pròpies sobre le
 - La Generalitat ha de determinar i fixar els mecanismes per al finançament dels nous serveis derivats de l'ampliació de l'espai competencial dels governs locals.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

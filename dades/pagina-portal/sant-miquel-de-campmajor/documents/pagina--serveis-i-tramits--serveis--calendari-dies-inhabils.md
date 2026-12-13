@@ -7,7 +7,7 @@ municipi: "17174"
 titol: "Calendari dies inhàbils"
 url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils"
 pagines: 1
-paraules: 62
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
@@ -26,5 +26,3 @@ Plaça de les Escoles, s/n.
 Horari: dilluns a divendres de 10:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 972574626
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c3a2a9b6adb7a2aea6adb783b0a2adb7aeaab2b6a6afa7a6a0a2aeb3aea2a9acb1eda0a2b7)

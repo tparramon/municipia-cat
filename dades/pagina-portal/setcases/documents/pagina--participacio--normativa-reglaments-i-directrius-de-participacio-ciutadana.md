@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/participaci
 data: "2024-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 424
+paraules: 398
 extraccio: "html"
 motor: "3"
 ---
@@ -28,17 +28,3 @@ En aquest sentit, l'Ajuntament de Setcases vol treballar amb el Reglament de Par
 El reglament hauria de recollir els diferents òrgans, processos i mecanismes de participació, que s’han d’aplicar depenent de cada circumstància específica, i, d’aquesta manera, es reflecteix la pluralitat de realitats i sensibilitats que configuren la ciutat.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

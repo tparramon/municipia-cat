@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 128
+paraules: 102
 extraccio: "html"
 motor: "3"
 ---
@@ -18,17 +18,3 @@ El dret d’accés a la informació pública permet a la ciutadania accedir a la
 Per exercir-lo cal que presentis una sol·licitud. La pots signar en nom propi o en representació de qualsevol persona jurídica constituïda legalment, i no has de justificar per què la fas (és a dir, no cal que declaris que tens un interès personal immediat en la informació que demanes ni que hi hagi una llei o regulació que t’obligui a demanar-la).
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

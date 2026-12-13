@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-
 data: "2024-11-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 100
+paraules: 74
 extraccio: "html"
 motor: "3"
 ---
@@ -18,17 +18,3 @@ Informació sobre les Retribucions de les persones directives beneficiàries de 
 Segons les dades disponibles fins a la data d'actualització d'aquest portal, l'Ajuntament de Setcases no ha concedit a cap persona jurídica una subvenció superior als 10.000 euros. Per aquest motiu, no es pot publicar cap declaració d'ingressos dels directius d'aquestes entitats, ja que no s'ha produït cap concessió d'ajudes en quantitats que requerissin la seva publicació, d'acord amb la normativa vigent.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

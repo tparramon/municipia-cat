@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 92
+paraules: 66
 extraccio: "html"
 motor: "3"
 ---
@@ -28,17 +28,3 @@ Quines són les consultes més freqüents en matèria de contractació? Consulta
 Per a més informació detallada sobre qualsevol d’aquests temes, ves a l'enllaç adjunt.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

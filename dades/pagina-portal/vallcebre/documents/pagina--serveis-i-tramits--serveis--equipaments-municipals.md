@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/serveis-i-
 data: "2022-05-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 520
+paraules: 516
 extraccio: "html"
 motor: "3"
 ---
@@ -108,7 +108,3 @@ PISTA POLIESPORTIVA
 Codi postal: 08699
 
 Municipi: Vallcebre
-
-Telèfon: 938227031
-
-Fax: 938227094

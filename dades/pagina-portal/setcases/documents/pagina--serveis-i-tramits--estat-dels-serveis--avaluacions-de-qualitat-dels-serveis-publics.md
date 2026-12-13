@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2024-11-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 113
+paraules: 87
 extraccio: "html"
 motor: "3"
 ---
@@ -34,17 +34,3 @@ Si que tenim informes dels:
 - Serveis i consultes de l'APP Natura Local per les rutes de Setcases.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

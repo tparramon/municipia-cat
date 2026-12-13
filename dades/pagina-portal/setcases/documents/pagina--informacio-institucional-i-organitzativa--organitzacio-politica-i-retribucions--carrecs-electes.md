@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 126
+paraules: 100
 extraccio: "html"
 motor: "3"
 ---
@@ -26,17 +26,3 @@ motor: "3"
 - [Descarrega MODIFICACIO DE L'ACORD DEL PLE QUE ESTABLEIX EL REGIM DE DEDICACIO I RETRIBUCIO DELS MEMBRES DE LA CORPORACIO](https://seu-e.cat/documents/3283976/18224586/MODIFICACIO+DE+L%27ACORD+DEL+PLE+QUE+ESTABLEIX+EL+REGIM+DE+DEDICACIO+I+RETRIBUCIO+DELS+MEMBRES+DE+LA+CORPORACIO/44c22e1e-035a-4793-9ef8-ab55f3a65213)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

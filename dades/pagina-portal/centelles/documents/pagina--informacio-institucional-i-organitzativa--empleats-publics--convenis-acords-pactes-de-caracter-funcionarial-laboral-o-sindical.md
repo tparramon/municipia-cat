@@ -11,7 +11,7 @@ font_ens: "https://treball.gencat.cat"
 pagines: 1
 paraules: 56
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants (2015-2017)](https://seu-e.cat/documents/2691568/7605831/Conveni+treballadors+consolidat+gener22.pdf/58281389-98f1-4051-b574-df74c475bb9f)
 

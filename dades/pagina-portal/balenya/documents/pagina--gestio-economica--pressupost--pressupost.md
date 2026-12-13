@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 20
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Bases execució del pressupost 2023](https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2023/8da10ebc-e438-4538-aa1a-32ed3d8da43e)
 

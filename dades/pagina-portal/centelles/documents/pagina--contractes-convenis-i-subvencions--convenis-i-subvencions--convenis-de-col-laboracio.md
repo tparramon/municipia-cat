@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 11
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Convenis de col·laboració vigents de l'Ajuntament de Centelles (actualització gener 2018)](http://www.centelles.cat/transparencia/convenis-collaboracio/convenis-collaboracio-vigents_gen18.pdf)

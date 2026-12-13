@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 183
+paraules: 157
 extraccio: "html"
 motor: "3"
 ---
@@ -82,17 +82,3 @@ Tècnica: Marta Ferrando
 972 71 58 39 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#55263734266115273c253a393930267b363421)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

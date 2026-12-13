@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 21
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Manual de funcions de llocs de treball de l'Ajuntament de Balenyà
 

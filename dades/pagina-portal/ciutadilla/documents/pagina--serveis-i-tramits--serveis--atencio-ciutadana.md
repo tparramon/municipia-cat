@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/serveis-i
 data: "2022-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 53
+paraules: 45
 extraccio: "html"
 motor: "3"
 ---
@@ -22,5 +22,3 @@ Els canals d'accés als serveis de Ciutadilla són:
 - Horari: De dilluns a Divendres de 09:00-15:00 h
 
 - Atenció telefònica a través del telèfon: 973303010
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cfaea5baa1bbaea2aaa1bb8faca6babbaeaba6a3a3aee1acaebb)

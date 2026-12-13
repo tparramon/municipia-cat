@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/senterada/govern-obert-i-transparencia/serveis-i-
 data: "2016-02-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 60
+paraules: 52
 extraccio: "html"
 motor: "3"
 ---
@@ -26,5 +26,3 @@ Plaça de l'Ajuntament, s/n
 Horari: dilluns a divendres de 09:00h a 15:00h. Dijous de 17:00h a 19:30h
 
 - Atenció telefònica a través del telèfon: 973661762
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#45242f302b312428202b310536202b3120372421246b262431)

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lacomailapedra/govern-obert-i-transparencia/infor
 data: "2022-04-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 95
+paraules: 82
 extraccio: "html"
 motor: "3"
 ---
@@ -18,9 +18,3 @@ El Delegat de protecció de dades (DPD) és un garant del compliment de la norma
 Les seves funcions estan recollides en l’article 39 del [Reglament (UE) 2016/679 del Parlament europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques respecte al tractament de dades personals i a la lliure circulació d’aquestes dades](https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:32016R0679&from=ES).
 
 Dades de contacte DPD Ajuntament de la Coma i la PEdra:
-
-Correu electrònic: [dpd@](https://seu-e.cat/cdn-cgi/l/email-protection#7c180c183c0c1d190e151d52190f)comapedra.cat
-
-Telèfon: 973 492378
-
-Adreça Postal: Plaça Paeria, 1. 25007 Lleida

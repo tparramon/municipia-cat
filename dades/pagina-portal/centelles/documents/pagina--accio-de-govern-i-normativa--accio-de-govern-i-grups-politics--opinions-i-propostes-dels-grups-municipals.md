@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Les opinions i propostes dels diferents grups polítics es poden consultar mitjançant els següents enllaços:
 

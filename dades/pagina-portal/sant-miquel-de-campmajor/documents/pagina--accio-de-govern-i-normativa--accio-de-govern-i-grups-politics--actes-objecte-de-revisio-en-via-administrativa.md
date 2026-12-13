@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparenci
 data: "2025-11-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 84
+paraules: 76
 extraccio: "html"
 motor: "3"
 ---
@@ -30,5 +30,3 @@ Plaça de les Escoles, s/n.
 Horari: dilluns a divendres de 10:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 972574626
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#76171c031802171b13180236051718021b1f0703131a121315171b061b171c190458151702)

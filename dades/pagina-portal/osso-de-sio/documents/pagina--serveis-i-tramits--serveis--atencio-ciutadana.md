@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ossodesio/govern-obert-i-transparencia/serveis-i-
 data: "2021-08-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 74
+paraules: 66
 extraccio: "html"
 motor: "3"
 ---
@@ -26,5 +26,3 @@ Plaça Major, s/n, 25318, Ossó de Sió
 - Atenció telefònica a través del telèfon: 973390790
 
 - Fax: 973390790
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e6878c938892878b838892a689959589958f89c882828ac8888392)

@@ -11,6 +11,6 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 7
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 BOPB 11 de Febrer de 2016: [https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&02/022016001511.pdf&1](https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&02/022016001511.pdf&1)

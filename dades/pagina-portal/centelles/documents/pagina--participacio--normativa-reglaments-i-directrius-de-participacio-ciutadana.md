@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Reglament Consell de Cooperació i Solidaritat](http://www.centelles.cat/docs/consell-cooperacio/reglament-consell-cooperacio.pdf)

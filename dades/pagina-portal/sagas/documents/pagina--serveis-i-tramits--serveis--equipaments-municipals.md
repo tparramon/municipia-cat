@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/serveis-i-tram
 data: "2022-05-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 100
+paraules: 92
 extraccio: "html"
 motor: "3"
 ---
@@ -40,7 +40,3 @@ Telèfon: 938 251 150
 Jutjat de Pau
 
 Carretera de Vic, s/n - 08517 Sagàs - Barcelona (Catalunya)
-
-Telèfon: 938 251 150
-
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#14677573756754707d76753a777560)

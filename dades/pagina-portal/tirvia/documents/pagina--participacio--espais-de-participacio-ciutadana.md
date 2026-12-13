@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/participacio/
 data: "2016-05-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
@@ -22,7 +22,3 @@ motor: "3"
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
 
 Plaça de l'Ajuntament, 1. Tírvia, Tírvia - 25595
-
-Telèfon: 973 62 20 73 Fax: 973 62 20 73
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#630209160d17020e060d1723170a11150a024d07070f4d0d0617)

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2026-12-04"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
-paraules: 79
+paraules: 53
 extraccio: "html"
 motor: "3"
 ---
@@ -20,17 +20,3 @@ Codi de conveni número: 79100015072015
 - [Descarrega ACORC COMU TREBALLADORS AJUNTAMENT DE SETCASES I ANNEX](https://seu-e.cat/documents/3283976/18224586/ACORC+COMU+TREBALLADORS+AJUNTAMENT+DE+SETCASES+I+ANNEX/bd2d5775-c788-4fab-845b-caf1b46a072f)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

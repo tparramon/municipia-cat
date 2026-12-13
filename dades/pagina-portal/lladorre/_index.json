@@ -16,17 +16,17 @@
  "resum": {
   "total": 144,
   "pagines": 135,
-  "pagines_text": 22,
+  "pagines_text": 20,
   "documents": 9,
   "documents_text": 8,
-  "sense_text": 113,
+  "sense_text": 115,
   "errors": 0,
-  "paraules": 52792,
+  "paraules": 52752,
   "actualitzat": "2026-12-12",
-  "seccions_amb_data": 22,
-  "seccions_antigues": 8,
+  "seccions_amb_data": 20,
+  "seccions_antigues": 6,
   "actualitzat_propi": "2026-11-04",
-  "seccions_propies_amb_data": 12,
+  "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-12",
   "pagines_pdf": 164
  },
@@ -1832,12 +1832,12 @@
    "titol": "Espais de participació ciutadana",
    "data": "2017-07-12",
    "font_ens": "Propi ens",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--espais-de-participacio-ciutadana.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1992,12 +1992,12 @@
    "titol": "Atenció ciutadana",
    "data": "2017-07-19",
    "font_ens": "Propi ens",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--atencio-ciutadana.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",

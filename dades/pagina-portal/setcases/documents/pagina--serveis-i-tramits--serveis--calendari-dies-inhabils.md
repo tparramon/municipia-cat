@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2025-12-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 70
+paraules: 44
 extraccio: "html"
 motor: "3"
 ---
@@ -20,17 +20,3 @@ Els tràmits es podran continuar fent online a través de la Seu Electrònica de
 - [Descarrega Dies 24 i 31 de desembre Ajuntament tancat](https://seu-e.cat/documents/3283976/20399758/Dies+24+i+31+de+desembre+Ajuntament+tancat/0b07adab-de02-4c89-9c7e-156595c5e060)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

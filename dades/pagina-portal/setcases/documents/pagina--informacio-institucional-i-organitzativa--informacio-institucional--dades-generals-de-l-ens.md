@@ -9,24 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2026-12-13"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 40
+paraules: 14
 extraccio: "html"
 motor: "3"
 ---
 Enllaç plànol dels carrers de Setcases i terme municipal: [ENLLAÇ WEB](https://setcases.cat/coneix/planols/planol-del-municipi/) WWW.SETCASES.CAT
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

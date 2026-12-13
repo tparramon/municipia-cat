@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 330
+paraules: 304
 extraccio: "html"
 motor: "3"
 ---
@@ -66,17 +66,3 @@ Altres Ordenances:
 - Ordenança reguladora de l’atorgament de llicències per a la 1a ocupació o utilització d’edificis i instal·lacions (BOPG Núm. 117, 17 de juny de 2008)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

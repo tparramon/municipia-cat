@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/serveis-i-tram
 data: "2016-03-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 69
+paraules: 51
 extraccio: "html"
 motor: "3"
 ---
@@ -26,7 +26,3 @@ Adreça: Plaça Major, 4 – CP 25164 – Els Torms (Lleida)
 Horari d’atenció al públic de dilluns a divendres de 08:00 a 9:00h i de 12:00 a 13:00h
 
 - Atenció telefònica a través del telèfon/fax: 973 128 113 / 902 60 24 43
-
-Horari d’oficina de dilluns a divendres de 08:00 a 13:00h
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#196a7c7a6b7c6d786b7078597c756a6d766b746a377a786d)

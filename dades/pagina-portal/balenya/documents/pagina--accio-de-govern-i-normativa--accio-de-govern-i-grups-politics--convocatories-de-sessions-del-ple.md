@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 419
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Convocatòries de Ple any 2022-2023-2024-2025-2026
 

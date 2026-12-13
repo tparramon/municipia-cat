@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 171
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Durant el 2017 les consultes més freqüents han estat:
 

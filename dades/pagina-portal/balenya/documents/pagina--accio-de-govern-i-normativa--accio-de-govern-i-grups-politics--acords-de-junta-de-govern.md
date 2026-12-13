@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 678
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega JGL 01 24012022 anonim.pdf](https://seu-e.cat/documents/1953261/15250967/JGL+01+24012022+anonim.pdf/054e44a2-0c2a-46ac-a337-22b47521107a)
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2024-11-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 47
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
@@ -18,17 +18,3 @@ motor: "3"
 Actualment, l'Ajuntament de Setcases no disposa d'avaluacions en l'àmbit de política pública municipal.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

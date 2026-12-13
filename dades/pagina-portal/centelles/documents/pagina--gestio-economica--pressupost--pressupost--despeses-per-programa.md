@@ -11,6 +11,6 @@ font_ens: "https://presidencia.gencat.cat/"
 pagines: 1
 paraules: 11
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Aprovat el pressupost municipal per al 2022 (Butlletí d'informació municipal Desembre2021)](https://seu-e.cat/documents/2691568/3840097/Pressupost+ajuntament+centelles+2022.pdf/885799d7-159c-4a28-a5cf-edcc504b75e4)

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2024-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 58
+paraules: 32
 extraccio: "html"
 motor: "3"
 ---
@@ -24,17 +24,3 @@ Avaluació del compliment normatiu en matèria de transparència 2024: EXCEL.
 - [Descarrega Excel transparencia 2024](https://seu-e.cat/documents/3283976/18224586/Excel+transparencia+2024/7e32410b-2e9f-4d7e-ab9c-cedc8cecf956)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.

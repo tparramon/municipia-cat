@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 582
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 # Torà: Informació general
 

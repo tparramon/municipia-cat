@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia/serveis-i
 data: "2016-11-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 46
+paraules: 38
 extraccio: "html"
 motor: "3"
 ---
@@ -20,5 +20,3 @@ Els canals d'accés als serveis de l'Ajuntament de la Floresta són:
 Horari: dimarts, dimecres i dijous de 11.00 h a 13.00 h
 
 - Atenció telefònica a través del telèfon: 973 14 10 94
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b1d0dbc4dfc5d0dcd4dfc5f1c1c4d8d6d6c3dec29fd5d5dd9fdfd4c5)

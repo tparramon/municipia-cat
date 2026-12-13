@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 22
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Els talls en el trànsit i/o afectacions a la mobilitat destacables es podran consultar a [www.centelles.cat](http://www.centelles.cat/) i també al [Facebook de l’Ajuntament](https://www.facebook.com/ajuntamentcentelles)

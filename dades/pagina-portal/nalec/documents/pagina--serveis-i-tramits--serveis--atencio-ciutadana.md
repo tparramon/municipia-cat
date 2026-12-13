@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/serveis-i-tram
 data: "2016-11-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 58
+paraules: 50
 extraccio: "html"
 motor: "3"
 ---
@@ -24,5 +24,3 @@ Plaça de l'Església, s/n
 Horari: dilluns a dijous de 09:30h a 14:00h.
 
 - Atenció telefònica a través del telèfon: 973 30 31 29
-
-- Per correu electrònic a l'adreça:[ ](https://seu-e.cat/cdn-cgi/l/email-protection#e28388978c96838f878c96a28c838e8781cc818396)[a](https://seu-e.cat/cdn-cgi/l/email-protection#6a3232322a32323244090b1e)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c4a5aeb1aab0a5a9a1aab084aaa5a8a1a7eaa7a5b0)

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [PLA LOCAL DE JOVENTUT 2022-2025](https://seu-e.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13)

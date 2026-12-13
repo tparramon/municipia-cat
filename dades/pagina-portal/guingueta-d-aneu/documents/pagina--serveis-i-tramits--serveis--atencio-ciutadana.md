@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/laguinguetadaneu/govern-obert-i-transparencia/ser
 data: "2020-02-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 48
+paraules: 38
 extraccio: "html"
 motor: "3"
 ---
@@ -24,7 +24,3 @@ Telèfon: 973 62 60 67
 Seu electrònica (tràmits i informació): [https://www.seu-e.cat/ca/web/laguinguetadaneu](https://www.seu-e.cat/ca/web/laguinguetadaneu)
 
 Arquitecte municipal
-
-Horari: Dimecres tarda previa cita.
-
-Telèfon: 973 62 60 67
