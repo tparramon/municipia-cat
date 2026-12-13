@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25179",
+  "nom": "Prullans",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "http://prullans.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 14,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-ee4421",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Prullans per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2022-12-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1504/2022_5_1504_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1504/2022_5_1504_0.pdf",
+   "fitxer": "documents/CVL-2022-ee4421.md",
+   "pagines": 6,
+   "paraules": 2701,
+   "sha256": "13f66fb063c0dc29",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-84c08d",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Prullans, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Prullans en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1211/2020_5_1211_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1211/2020_5_1211_0.pdf",
+   "fitxer": "documents/CVL-2020-84c08d.md",
+   "pagines": 8,
+   "paraules": 4204,
+   "sha256": "84d5fe554c541332",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

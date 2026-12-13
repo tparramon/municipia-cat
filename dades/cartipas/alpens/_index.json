@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08004",
+  "nom": "Alpens",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "http://alpens.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-e9159a",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-04-07",
+   "url": "https://cido.diba.cat/normativa_local/15782678",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3491690",
+   "fitxer": "documents/CT-2025-e9159a.md",
+   "pagines": 1,
+   "paraules": 358,
+   "sha256": "f39d1f6db0e45a3c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2021-a126ce",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2021-12-30",
+   "url": "https://cido.diba.cat/normativa_local/9094950",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013963.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CT-2021-a126ce.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "5e54a2c716106cc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2016-f1f16d",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2016-03-07",
+   "url": "https://cido.diba.cat/normativa_local/6125575",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015017580.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CT-2016-f1f16d.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "0af0053f23d4b3d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

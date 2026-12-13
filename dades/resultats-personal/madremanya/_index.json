@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "17097",
+  "nom": "Madremanya",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.madremanya.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/madremanya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2023-785790",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-01-13",
+   "url": "https://cido.diba.cat/oposicions/13627596",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf",
+   "fitxer": "documents/RP-2023-785790.md",
+   "pagines": 2,
+   "paraules": 472,
+   "sha256": "cebf2a1476a9f5d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

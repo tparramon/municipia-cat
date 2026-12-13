@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "17144",
+  "nom": "Regencós",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.regencos.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-5ab613",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2025-07-14",
+   "url": "https://cido.diba.cat/oposicions/13471685",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204508.pdf",
+   "fitxer": "documents/RP-2025-5ab613.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "16ae3fea9688c7ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-59166d",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-08-21",
+   "url": "https://cido.diba.cat/oposicions/13471689",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204508.pdf",
+   "fitxer": "documents/RP-2024-59166d.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "16ae3fea9688c7ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-b40a2c",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2024-07-10",
+   "url": "https://cido.diba.cat/oposicions/13471681",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204508.pdf",
+   "fitxer": "documents/RP-2024-b40a2c.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "16ae3fea9688c7ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-7fa608",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-07-10",
+   "url": "https://cido.diba.cat/oposicions/13471664",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204508.pdf",
+   "fitxer": "documents/RP-2024-7fa608.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "16ae3fea9688c7ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

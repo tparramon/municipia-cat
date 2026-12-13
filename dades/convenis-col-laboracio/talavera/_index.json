@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25216",
+  "nom": "Talavera",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://talavera.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/talavera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-1a9db9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Talavera i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Les Costes).",
+   "data": "2022-07-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0951/2022_5_0951_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0951/2022_5_0951_0.pdf",
+   "fitxer": "documents/CVL-2022-1a9db9.md",
+   "pagines": 7,
+   "paraules": 2951,
+   "sha256": "88b2999213259069",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-55dc28",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Talavera, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Talavera en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1185/2020_5_1185_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1185/2020_5_1185_0.pdf",
+   "fitxer": "documents/CVL-2020-55dc28.md",
+   "pagines": 8,
+   "paraules": 4255,
+   "sha256": "aa7035044caa4dd7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2018-9672a3",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Tàrrega i l'Ajuntament de Talavera per a la instal·lació d'una estació pluviomètrica en terreny municipal al nucli agregat de Civit dins del sistema d'alerta primerenca del risc d'inundacions a la conca del riu Ondara.",
+   "data": "2018-01-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0011/2018_11_0011_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0011/2018_11_0011_0.pdf",
+   "fitxer": "documents/CVL-2018-9672a3.md",
+   "pagines": 2,
+   "paraules": 729,
+   "sha256": "7f71993e3fc1223f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

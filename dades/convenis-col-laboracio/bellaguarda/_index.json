@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25170",
+  "nom": "Bellaguarda",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.bellaguarda.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/bellaguarda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-e09907",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament de Bellaguarda per a la itinerància de l'exposició Llum a l'ànima. Palmira Jaquetti, 1895-1963.",
+   "data": "2024-05-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1327/2024_5_1327_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1327/2024_5_1327_0.pdf",
+   "fitxer": "documents/CVL-2024-e09907.md",
+   "pagines": 3,
+   "paraules": 1278,
+   "sha256": "08a6e42c407e3a77",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}
