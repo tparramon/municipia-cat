@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08905",
+  "nom": "Palma de Cervelló",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "http://www.lapalmadecervello.cat",
+  "slug_portal": "lapalmadecervello"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lapalmadecervello/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 20,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2019-d9087a",
+   "titol": "Ajuntament de la Palma de Cervelló, empleats públics",
+   "data": "2019-09-25",
+   "url": "https://cido.diba.cat/convenis_collectius/9237605",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&09/062019000427.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CV-2019-d9087a.md",
+   "pagines": 48,
+   "paraules": 5093,
+   "sha256": "7f65d7075f054538",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (48 pàgines). S'ha transcrit el que fa referència a Palma de Cervelló (pàg. 1, 22–26, 38–39, 46–47); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 22–26, 38–39, 46–47",
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-529109",
+   "titol": "Ajuntament de la Palma de Cervelló, personal funcionari",
+   "data": "2009-10-29",
+   "url": "https://cido.diba.cat/convenis_collectius/13157",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070814_DOGC_20070814_178_182.pdf",
+   "fitxer": "documents/CV-2009-529109.md",
+   "pagines": 5,
+   "paraules": 5918,
+   "sha256": "b22ffff3413f18cd",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-256507",
+   "titol": "Ajuntament de la Palma de Cervelló, personal laboral",
+   "data": "2007-08-22",
+   "url": "https://cido.diba.cat/convenis_collectius/13219",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070822_DOGC_20070822_030_034.pdf",
+   "fitxer": "documents/CV-2007-256507.md",
+   "pagines": 5,
+   "paraules": 6234,
+   "sha256": "3e21d296c1f85997",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

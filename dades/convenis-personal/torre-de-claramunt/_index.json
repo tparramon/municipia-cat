@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08286",
+  "nom": "Torre de Claramunt",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.latorredeclaramunt.cat",
+  "slug_portal": "latorredeclaramunt"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 21,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-2f4bf2",
+   "titol": "Ajuntament de la Torre de Claramunt, empleats públics",
+   "data": "2025-03-10",
+   "url": "https://cido.diba.cat/convenis_collectius/19062506",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3739511",
+   "fitxer": "documents/CV-2025-2f4bf2.md",
+   "pagines": 14,
+   "paraules": 6770,
+   "sha256": "7bc8edbc3de9f94d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2016-bd7085",
+   "titol": "Ajuntament de la Torre de Claramunt, personal laboral",
+   "data": "2016-02-22",
+   "url": "https://cido.diba.cat/convenis_collectius/11227",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2005_09_20050912_DOGC_20050912_040_046.pdf",
+   "fitxer": "documents/CV-2016-bd7085.md",
+   "pagines": 7,
+   "paraules": 9808,
+   "sha256": "c59f6c33cbf26b26",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
