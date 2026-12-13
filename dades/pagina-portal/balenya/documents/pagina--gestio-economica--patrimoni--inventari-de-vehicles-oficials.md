@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "08017"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2016-04-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 44
 extraccio: "html"

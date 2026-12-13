@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25060"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2017-02-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 280
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/gestio-tributaria"
 municipi: "25010"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
+data: "2016-08-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 75
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organi
 municipi: "08067"
 titol: "Consultes més freqüents rebudes per la ciutadania o organitzacions"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
+data: "2017-11-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 171
 extraccio: "html"

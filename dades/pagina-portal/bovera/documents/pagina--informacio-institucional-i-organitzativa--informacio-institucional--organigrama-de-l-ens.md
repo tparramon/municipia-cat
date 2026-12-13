@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "25056"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/bovera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2017-05-30"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 136
 extraccio: "html"

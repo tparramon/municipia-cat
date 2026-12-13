@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08067"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2025-03-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 122
 extraccio: "html"

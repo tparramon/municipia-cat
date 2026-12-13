@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08004"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-06-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1104
 extraccio: "html"

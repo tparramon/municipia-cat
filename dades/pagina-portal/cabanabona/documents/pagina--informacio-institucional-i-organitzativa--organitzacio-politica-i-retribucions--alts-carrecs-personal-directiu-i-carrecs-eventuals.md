@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25060"
 titol: "Alts càrrecs, personal directiu i càrrecs eventuals"
 url: "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+data: "2017-02-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"

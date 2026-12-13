@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
 municipi: "08067"
 titol: "Indicadors de gestió econòmica"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+data: "2018-02-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"

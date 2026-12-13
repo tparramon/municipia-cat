@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17021"
 titol: "Subvencions atorgades"
 url: "https://seu-e.cat/ca/web/beuda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+data: "2025-11-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "08008"
 titol: "Relació de proveïdors, adjudicataris i/o contractistes"
 url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+data: "2026-10-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

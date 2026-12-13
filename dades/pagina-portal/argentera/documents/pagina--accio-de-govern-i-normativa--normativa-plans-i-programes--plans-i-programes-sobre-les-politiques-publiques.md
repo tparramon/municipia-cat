@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "43017"
 titol: "Plans i programes destacats sobre les polítiques públiques"
 url: "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+data: "2022-04-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 11
 extraccio: "html"

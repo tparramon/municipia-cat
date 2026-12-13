@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "25010"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+data: "2017-10-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 33
 extraccio: "html"

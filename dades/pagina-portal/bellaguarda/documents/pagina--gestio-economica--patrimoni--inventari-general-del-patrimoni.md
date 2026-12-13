@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "25170"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/bellaguarda/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2017-05-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

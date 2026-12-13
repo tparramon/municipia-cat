@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "25060"
 titol: "Òrgans de contractació"
 url: "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+data: "2021-11-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 118
 extraccio: "html"

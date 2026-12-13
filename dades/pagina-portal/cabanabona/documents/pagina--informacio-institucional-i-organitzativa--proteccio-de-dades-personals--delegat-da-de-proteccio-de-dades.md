@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/d
 municipi: "25060"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2022-04-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 91
 extraccio: "html"

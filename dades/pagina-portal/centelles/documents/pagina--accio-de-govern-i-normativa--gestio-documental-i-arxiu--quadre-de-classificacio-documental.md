@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classif
 municipi: "08067"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
+data: "2025-03-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 119
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08008"
 titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+data: "2026-10-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"

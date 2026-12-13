@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urban
 municipi: "17021"
 titol: "Convenis urbanístics"
 url: "https://seu-e.cat/ca/web/beuda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics"
+data: "2025-11-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"

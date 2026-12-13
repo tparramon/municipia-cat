@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "08067"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2016-08-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

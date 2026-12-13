@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "08017"
 titol: "Informació de les campanyes institucionals"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+data: "2016-04-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"

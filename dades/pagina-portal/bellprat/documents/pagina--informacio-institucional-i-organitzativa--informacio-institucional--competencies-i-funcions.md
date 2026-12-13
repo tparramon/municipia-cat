@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08021"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2024-12-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2021
 extraccio: "html"

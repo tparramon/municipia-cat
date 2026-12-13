@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08004"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2026-06-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "43017"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+data: "2021-12-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 15
 extraccio: "html"

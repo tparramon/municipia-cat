@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publ
 municipi: "08067"
 titol: "Avaluacions de les polítiques públiques"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques"
+data: "2018-08-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"

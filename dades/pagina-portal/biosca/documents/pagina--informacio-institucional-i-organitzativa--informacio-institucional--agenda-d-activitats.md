@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "25055"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
+data: "2016-08-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

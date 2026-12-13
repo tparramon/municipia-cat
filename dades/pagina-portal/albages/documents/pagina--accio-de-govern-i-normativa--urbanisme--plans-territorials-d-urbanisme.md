@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
 municipi: "25006"
 titol: "Plans territorials d'urbanisme"
 url: "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
+data: "2015-11-26"
 pagines: 1
 paraules: 11
 extraccio: "html"

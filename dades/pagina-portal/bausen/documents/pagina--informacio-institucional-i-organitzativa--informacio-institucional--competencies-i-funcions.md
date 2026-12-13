@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25045"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2020-01-15"
 pagines: 1
 paraules: 11
 extraccio: "html"

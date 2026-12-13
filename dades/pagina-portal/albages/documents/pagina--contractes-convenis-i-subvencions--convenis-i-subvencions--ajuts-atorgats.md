@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats
 municipi: "25006"
 titol: "Ajuts atorgats"
 url: "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+data: "2016-10-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"

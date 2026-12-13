@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17021"
 titol: "Planejament urbanístic"
 url: "https://seu-e.cat/ca/web/beuda/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+data: "2026-04-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 66
 extraccio: "html"

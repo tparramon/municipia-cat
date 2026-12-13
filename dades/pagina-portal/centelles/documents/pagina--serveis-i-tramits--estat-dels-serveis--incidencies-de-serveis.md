@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
 municipi: "08067"
 titol: "Incidències de serveis"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
+data: "2016-06-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 15
 extraccio: "html"

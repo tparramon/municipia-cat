@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "25031"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 21
 extraccio: "html"

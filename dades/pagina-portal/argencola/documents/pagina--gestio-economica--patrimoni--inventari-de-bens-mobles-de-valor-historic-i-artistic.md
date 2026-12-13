@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i
 municipi: "08008"
 titol: "Inventari de béns mobles de valor històric i artístic"
 url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
+data: "2026-09-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

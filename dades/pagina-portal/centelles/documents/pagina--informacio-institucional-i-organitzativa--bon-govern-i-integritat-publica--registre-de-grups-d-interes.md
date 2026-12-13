@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/bon-govern-i-integritat-public
 municipi: "08067"
 titol: "Registre de grups d'interès"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes"
+data: "2017-11-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 120
 extraccio: "html"

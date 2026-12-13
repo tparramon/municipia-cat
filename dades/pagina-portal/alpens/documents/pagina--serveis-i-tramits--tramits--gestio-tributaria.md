@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/gestio-tributaria"
 municipi: "08004"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
+data: "2024-08-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 90
 extraccio: "html"

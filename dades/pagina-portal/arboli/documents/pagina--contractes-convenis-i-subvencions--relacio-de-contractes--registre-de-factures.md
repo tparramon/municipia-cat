@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "43015"
 titol: "Registre de factures"
 url: "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+data: "2017-01-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

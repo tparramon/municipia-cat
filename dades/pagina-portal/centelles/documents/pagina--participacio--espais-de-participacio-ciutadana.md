@@ -6,6 +6,8 @@ seccio: "participacio/espais-de-participacio-ciutadana"
 municipi: "08067"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
+data: "2016-11-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 189
 extraccio: "html"

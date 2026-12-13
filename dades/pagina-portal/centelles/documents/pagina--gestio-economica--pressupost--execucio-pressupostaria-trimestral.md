@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2026-03-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 537
 extraccio: "html"

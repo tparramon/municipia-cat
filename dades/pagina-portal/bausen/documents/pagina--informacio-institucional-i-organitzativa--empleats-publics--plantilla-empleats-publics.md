@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-emp
 municipi: "25045"
 titol: "Plantilla d'empleats públics"
 url: "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 11
 extraccio: "html"

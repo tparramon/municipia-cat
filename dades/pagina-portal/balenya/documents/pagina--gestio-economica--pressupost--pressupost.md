@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08017"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2026-05-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 20
 extraccio: "html"

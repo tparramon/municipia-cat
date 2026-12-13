@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "08008"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2026-09-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 45
 extraccio: "html"

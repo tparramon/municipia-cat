@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classifi
 municipi: "25031"
 titol: "Despeses: classificació econòmica"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica"
+data: "2026-11-05"
+font_ens: "https://presidencia.gencat.cat/"
 pagines: 1
 paraules: 21
 extraccio: "html"

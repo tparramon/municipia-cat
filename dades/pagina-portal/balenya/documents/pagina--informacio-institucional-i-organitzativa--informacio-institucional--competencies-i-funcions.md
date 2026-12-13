@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08017"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2016-09-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 151
 extraccio: "html"

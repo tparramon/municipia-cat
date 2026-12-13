@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08008"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-11-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2948
 extraccio: "html"

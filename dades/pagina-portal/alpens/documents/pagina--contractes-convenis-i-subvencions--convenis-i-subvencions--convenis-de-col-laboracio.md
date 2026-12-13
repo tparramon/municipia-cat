@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08004"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2026-03-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

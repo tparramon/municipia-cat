@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08017"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2021-12-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"

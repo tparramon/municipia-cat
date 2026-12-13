@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-transit"
 municipi: "08067"
 titol: "Incidències de trànsit"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-transit"
+data: "2016-06-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 22
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "43017"
 titol: "Memòries i documents dels projectes normatius en curs"
 url: "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+data: "2024-10-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 11
 extraccio: "html"

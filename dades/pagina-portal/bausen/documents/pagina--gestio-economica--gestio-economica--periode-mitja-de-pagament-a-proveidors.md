@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "25045"
 titol: "Període Mitjà de Pagament a Proveïdors (PMP)"
 url: "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+data: "2026-12-02"
+font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 11
 extraccio: "html"

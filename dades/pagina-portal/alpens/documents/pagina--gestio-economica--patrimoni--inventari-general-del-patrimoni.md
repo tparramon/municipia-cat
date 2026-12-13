@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "08004"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2026-06-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

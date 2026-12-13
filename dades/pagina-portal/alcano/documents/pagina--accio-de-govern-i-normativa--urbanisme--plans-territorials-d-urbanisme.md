@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
 municipi: "25010"
 titol: "Plans territorials d'urbanisme"
 url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
+data: "2016-08-30"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

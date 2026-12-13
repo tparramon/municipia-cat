@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-elimin
 municipi: "08017"
 titol: "Registre d'eliminació de documents"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents"
+data: "2016-04-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 39
 extraccio: "html"

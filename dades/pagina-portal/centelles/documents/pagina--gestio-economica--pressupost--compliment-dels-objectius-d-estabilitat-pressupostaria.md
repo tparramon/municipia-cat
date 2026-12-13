@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Compliment dels objectius d’estabilitat pressupostària"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria"
+data: "2026-03-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 345
 extraccio: "html"

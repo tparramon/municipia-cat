@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/endeutament"
 municipi: "25031"
 titol: "Endeutament"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/gestio-economica/gestio-economica/endeutament"
+data: "2026-09-16"
+font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 21
 extraccio: "html"

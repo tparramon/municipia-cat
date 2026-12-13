@@ -6,6 +6,8 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08067"
 titol: "Processos participatius en tràmit"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit"
+data: "2017-03-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
