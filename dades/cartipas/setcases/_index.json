@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17192",
+  "nom": "Setcases",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.setcases.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-48f0db",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-07-02",
+   "url": "https://cido.diba.cat/normativa_local/15984736",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/171/202317107486.pdf",
+   "fitxer": "documents/CT-2025-48f0db.md",
+   "pagines": 2,
+   "paraules": 596,
+   "sha256": "de5a63fdef8fd5e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2022-a16efe",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2022-03-31",
+   "url": "https://cido.diba.cat/normativa_local/9163151",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/166/201916606825.pdf",
+   "fitxer": "documents/CT-2022-a16efe.md",
+   "pagines": 4,
+   "paraules": 1299,
+   "sha256": "3c47c89461702250",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2018-a07484",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2018-03-07",
+   "url": "https://cido.diba.cat/normativa_local/6160630",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/165/201516508564.pdf",
+   "fitxer": "documents/CT-2018-a07484.md",
+   "pagines": 2,
+   "paraules": 415,
+   "sha256": "aa155d568ad7fd43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

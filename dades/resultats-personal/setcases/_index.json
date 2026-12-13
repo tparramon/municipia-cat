@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17192",
+  "nom": "Setcases",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.setcases.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-5d9771",
+   "titol": "1 plaça de Personal de neteja dependències municipals",
+   "data": "2025-08-19",
+   "url": "https://cido.diba.cat/oposicions/16936103",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/38/20243801364.pdf",
+   "fitxer": "documents/RP-2025-5d9771.md",
+   "pagines": 1,
+   "paraules": 353,
+   "sha256": "33facca8acc43228",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-fd2b4b",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-04-24",
+   "url": "https://cido.diba.cat/oposicions/13311341",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204520.pdf",
+   "fitxer": "documents/RP-2023-fd2b4b.md",
+   "pagines": 2,
+   "paraules": 865,
+   "sha256": "7f0b413684989e15",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-a123b0",
+   "titol": "1 plaça de Peó de la brigada d'obres i serveis",
+   "data": "2023-04-21",
+   "url": "https://cido.diba.cat/oposicions/13311344",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204520.pdf",
+   "fitxer": "documents/RP-2023-a123b0.md",
+   "pagines": 2,
+   "paraules": 865,
+   "sha256": "7f0b413684989e15",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

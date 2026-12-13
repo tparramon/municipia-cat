@@ -12,175 +12,345 @@ font:
   pagines_text: 5
   pagines: 5
   sha256: "5836afe0cb4cdaca"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
- 
- �� 
+DOCUMENT
 
- 
+Òrgan REFERÈNCIA
+SEGURETAT CIUTADANA 2938-000020-2021
 
-� ���� & �
-'&() &)�'&)�& )�'-(( �.#.�  %$ /0&���$ 
+Codi Segur de Verificaci
 
-�3 �
- 45�..� # 1�
-*")�6**�**"&�3 �
- 45�..�$ # �3 �
- 45�%.#.� #$ #1�7&��*(�89��(:**�3 �
- 45�!.#.� # 
+Origen: Administració
 
+Identificador document origina
 
-XYZ[\Z]�_\�XYY`\abX]c�\Zda\�\e�XYZf\ee�XYgbaXbe�_hYfYZb�]�ehbijZdbg\Zd�_\� fYka\gjZd�`\a�b�eb�]g`ebZdbX]c�]�\l\XjX]c�_\e�`eb�_hbff]fdmZX]b�]�fj`Yad�\Z� gbdma]b�_\�`aYd\XX]c�X][]e�_\�eb�XYgbaXb�_hYfYZb 
+Data Impressió: 11/04/2022 12:01:57
+Pàgina 1 de 7
 
-# a\jZ]df 
+SIGNATURES
 
-nopqr�truvw�xy�zxq{|u�}|rq�~ruyxz�|upx�~rzrxryyw�xq�pryvrv�x�tuxzxqv�xy�~|qzxyy�~|rury z|qrw�px�rvpr�xq�uvpv�x�yxz�rpyvrvz�px�yxryxqv�y�rvupx�yoruvyx��xy�xv�xz�x�yr�yx x�yo|urqvr�|rury�x�~rvrypq{rw�rtu|rv�txy�nxuxv�xzyrvp�w�x��x�q|xuxw� rpyvrv�xtuxzzrxqv�txu�rpxzv�rvxw�txu�r|u�x�yr�~|zz�xurqxqv�xy�yx�x�rvr��x�xuxu x�w�rzzzvv�txy�zxuxvru�x�yoxqvvrvw�xy�zxq{|  
+1 (TCAT), 01/03/2022 13:41
 
-nx�yoryvurw�xy�zxq{|u�yxuv�xyy�ryy|qrw�ryryx�tuxzxqv�x�ypqvrxqv�x�|uxpqvw�r�zxp�r ~ry�w�r�q xu|�oxqvr�zry��¡¢£w��rpyvrv�xtuxzzrxqv�txu�rpxzv�rvx�txu r|u�xy�yx�xy�r��x�q|xux�x�w�rzzzvv�txu�yr�zxuxv¤ur�x�yr�|ut|urw�yr�zxq{|ur 
+2.- Albert Gúell Vallbona (TCAT), 01/03/2022 17:48
 
-# gbZ]¥\fd\Z 
+3 (TCAT), 05/04/2022 12:47
 
-�¦yz�|qzxyyz�|ruryz�zq�xqvvrvz�px�truvtxq�xq�yxz�vrzpxz�x�tu|vx�y�r�~rvrypq{r� §rq�x�tuxzvru�zpt|uvw�rzzzv¨qr��||txur�r�yxz�pq|qz�pqtryz�x�tu|vx�y 
+4.- Joan Carles Rodríguez Casadevall (TCAT), 06/04/2022 09:42
 
-�~|uuxzt|q�ryz�|qzxyyz�|ruryz�oxyr|uru��rtu|ru�xyz�tyrqz�orzzzv¨qr��zpt|uv�xq�rv¨ur�x tu|vx�yw�txu�ryz�pqtz�x�yypu�¤v� 
+Consell Comarcal GD d'Osona
 
-�¦y�~|qzxyy�oyryxz�x�yr�|rur�r�q|uru�r|uryxxqv�xy�©yr�ozzzv¨qr��pt|uv�xq rv¨ur�x�u|vx�~y�x�yr�~|rur�oz|qr�ª«~¬­w�uxrvrv�txyz�zxuxz�v¨qz�xy ~|qzxyy�~|rury�oz|qr�|zvxu|uxqvw�xz�r�rtu|ru�qryxqv�txy�yx�xy�~|qzxyy�~|rury�xq rvr��x�xzxux�x�®�yorqpq�ortu|r�qry�xy�yr�orzzzv¨qr��zpt|uv�xq�rv¨ur�x tu|vx�y�x�yr�|rur�oz|qr�xz�r�tpyru�ry�¯�x�¯ruxy|qr�xy�r�¢w�ry�¯�x u|qr�q ��xy�r�w�ry�n~�q �°�xy�r�w�ry�ru�|rury�¦y��±|p�xy r���ry�vrpyxu�orqpqz�purqv�xy�vxuq�x�vuxqvr�xz®�purqv�xy�vxuq�oxt|z�t yr� orp¨qr�ryz�rpqvrxqvz�x�yr�|rur�q|�xz�r�tuxzxqvru�rt�ry�yxr�|qvur�xy�yr�xzxqvrv® txu�vrqv�r�pxru�rtu|rv�xqvrxqv�r�ru¤vxu�rpv|¤v�£�xq�rvr��r�zxu §||y|rv�txy�nxtruvrxqv�o£qvxu|u�³�nux�xqxury�x�u|vx�~y 
+CONVENI DE COOPERACIÓ ENTRE EL CONSELL COMARCAL D'OSONA Il L'AJUNTAMENT DE
+SOBREMUNT PER A LA IMPLANTACIÓ Il EXECUCIÓ DEL PLA D'ASSISTÈNCIA I SUPORT EN
+MATERIA DE PROTECCIÓ CIVIL DE LA COMARCA D'OSONA
 
-�pxzv�yr�v´�|�r�|xvp�|qru�zpt|uv��rzzzv¨qr�ryz�pqtz�x�yr�|rurw�|qrqv uxzt|zvr�r�yxz�vrzpxz�x�tyrqr��tuxxqw�oxxu¨qxz��x�uxv|uq�r�yr�q|uryvrv�xqxz xq�yo¤v�x�yr�tu|vx�y� 
+REUNITS
 
-µ�xy�xzxq|yptrxqv�xy�yr�xz�uxpxux�px�zo§�r§xuxq�xyz�xuxqvz�pqtz�x�yr�|rur r�|�yoxzvryxqv�opqr�xzvupvpur�x�||txur�zpturpqtry�txurqxqv 
+D'una part, el senyor Joan Carles Rodríguez Casadevall, en qualitat de president del Consell Comarcal
+d'Osona, que actua en virtut de les facultats que legalment li atribueix l'article 183 del Text Refós de la Llei
+de l'organització comarcal de Catalunya, aprovat pel Decret Legislatiu 4/2003, de 4 de novembre, i
+facultat expressament per aquest acte, per acord de la Comissió Permanent del Ple de data 9 de febrer
+de 2022, assistit pel secretari de l'entitat, el senyo
 
-°�nor|u�r�yr�tu|t|zvr�|qvqpr�xq�xy�«~w�yoxzvupvpur�x�||txur�|rury�xz |quxvru¤�xq�yorzzqr�x�txuz|qry�tu|t�xy�~|qzxyy�r�qxyy�t|yvw��v¨q«rqzvurvp� 
+De l'altra, el senyor Albert Gúell Vallbona, alcalde president de l'Ajuntament de Sobremunt, amb seu a
+Cal Tic, amb número d'identificació fiscal P0827100I, i facultat expressament per aquest acte per
+acord del Ple del dia 23 de novembre de 2021, assistit per la secretària de la corporació, la senyora
 
-¢�¦q�xqxury�yortu|r�xy�yr��yoxzvryxqv�xy�u¨�x�||txur��xyxr�zoxqpruxq�xq�yr yx�¢w�x��x�r�x�u|vx�~y�x�~rvrypq{rw�r�|�xq�xy�nxuxv�xzyrvp�w x�¡�oruyw�txy�pry�zortu|r�xy�xv�uxz�x�yr�yx�pqtry��x�u¨�y|ry�x�~rvrypq{rw��xy
+MANIFESTEN
+
+1. Els consells comarcals són entitats que participen en les tasques de protecció civil a Catalunya i
+han de prestar suport, assistència i cooperació a les funcions municipals de protecció civil.
+
+2. Correspon als consells comarcals d'elaborar i aprovar els plans d'assistència i suport en matèria de
+protecció civil, per als municipis de llur àmbit.
+
+3. El Consell d'Alcaldes de la comarca va informar favorablement el "Pla d'Assistència i Suport en
+matèria de Protecció Civil de la Comarca d'Osona (PAS-PC)", redactat pels serveis tècnics del
+Consell Comarcal d'Osona. Posteriorment, es va aprovar inicialment pel Ple del Consell Comarcal en
+data 21 de desembre de 2011, l'anunci d'aprovació inicial del Pla d'assistència i suport en matèria de
+protecció civil de la comarca d'Osona es va publicar al BOP de Barcelona del dia 17/01/12, al BOP de
+Girona núm. 9 del dia 13/01/12, al DOGC núm. 6044 del dia 13/01/12, al diari comarcal El 9 Nou del
+dia 09/01/12 i al tauler d'anuncis durant el termini de trenta dies, durant el termini d'exposició pública i
+d'audiència als ajuntaments de la comarca no es va presentar cap al legació contra el Pla esmentat,
+per tant va quedar aprovat definitivament amb caràcter automàtic. Il en data 4/10/2012 va ser
+homologat pel Departament d'Interior — Direcció General de Protecció Civil.
+
+4. Aquest Pla té com a objectiu donar suport i assistència als municipis de la comarca, donant
+resposta a les tasques de planificació i prevenció, d'emergències i de retorn a la normalitat definides
+en l'àmbit de la protecció civil.
+
+5. Pel desenvolupament del Pla es requereix que s'hi adhereixin els diferents municipis de la comarca
+així com l'establiment d'una estructura de cooperació supramunicipal permanent.
+
+6. D'acord amb la proposta continguda en el PAS-PC, l'estructura de cooperació comarcal es
+concretarà en l'assignació de personal propi del Consell a nivell polític, i tècnic-administratiu.
+
+7. En general l'aprovació del Pla i l'establiment del règim de cooperació i delegació s'enquadren en la
+Llei 4/1997, de 20 de maig de Protecció Civil de Catalunya, així com en el Decret Legislatiu 2/2003,
+de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, el
+
+Edifici El Sucre
+
+C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
+
+08500 Vic
+Tel. 93 883 22 12
+informa(iccosona.cat
+
+Document signat digitalment per: vnnr.ccosona. cat
+
+(01/03/2022 13:41)
+
+Albert Gúell Vallbona (01/03/2022 17:48)
+
+(05/04/2022 12:47)
+
+JOAN CARLES RODRÍGUEZ Il CASADEVALL (06/04/2022 09:41)
 
 <!-- pàgina 2 -->
 
-XYZ[Y\�^Y_`abc\`d�efghhij�kY�e�kY�lmnYop[Yj�qYb�rdcb�ascq[mnc�tYu\�[Yvwa�kY�bc�^bY`�kY�bsx[_cl`\ycZ`w Zmoc[Zcb�kY�zc\cbdl{c�`�bc�^bY`�g|fgh}hj�kY�i�ksc_ma\j�kY�[~_`o�d[k`Z�`�kY�q[mZYk`oYl\�kY�bYa cko`l`a\[cZ`mla�qpb`rdYa�kY�zc\cbdl{c 
+Consell Comarcal GD d'Osona
 
-op�bc�v`lcb`\c\�ks`la\[doYl\cb`\yc[�crdYa\c�ZmmqY[cZ`w�`�kYbY_cZ`wj�bYa�Yl\`\c\a�bmZcba�c\m[_cl\a ZmlnYlYl�Yba�aY_Yl\a 
+Decret Legislatiu 4/2003, de 4 de novembre, pel qual s'aprova Text refós de la Llei de l'Organització
+comarcal de Catalunya i la Llei 26/2010, de 83 d'agost, de règim jurídic i de procediment de les
+administracions públiques de Catalunya.
 
-#  
+Amb la finalitat d'instrumentalitzar aquesta cooperació i delegació, les entitats locals atorgants
+convenen els seguents
 
-��xpYZ\Y�kYb�ZmlnYl`� 
+PACTES
 
-b�q[YaYl\�ZmlnYl`�\�qY[�mpYZ\Y�bc�ZmmqY[cZ`w�Yl�bc�`oqbcl\cZ`w�`�YuYZdZ`w�kYb�bc�ksaa`a\~lZ`c�` dqm[\�Yl�oc\~[`c�kY�[m\YZZ`w�z`n`b�kY�bc�Zmoc[Zc�ksxamlc�z 
+PRIMER.- Objecte del conveni
 
-rdYa\c�`oqbcl\cZ`w�Ya�ZmlZ[Y\c�Yl�bsYa\cpb`oYl\�ksdlc�m[_cl`\ycZ`w�bm_a\`Zc�kY�adqm[\j�caa`a\~lZ`c�` ZmmqY[cZ`w�Zmoc[Zcb�c�bYa�vdlZ`mla�odl`Z`qcba�kY�q[m\YZZ`w�Z`n`b��\cl\�Yl�bc�qbcl`v`ZcZ`w�`�q[YnYlZ`wj Zmo�Yl�bsYoY[_~lZ`c�`�Yl�bc�[Ycp`b`\cZ`w��qY[�c�bc�ZmlaYZdZ`w�kY�bYa�v`lcb`\c\a�pa`rdYa�rdY�Ya\cpbY`u bsc[\`ZbY�i�kY�bc�^bY`�kY�[m\YZZ`w�z`n`b�kY�zc\cbdl{c 
+El present conveni té per objecte la cooperació en la implantació i execució del Pla d'Assistència i
+Suport en matèria de Protecció Civil de la comarca d'Osona (PAS-PC).
 
-�zmoq[mo`ama�kY�bYa�qc[\a 
+Aquesta implantació es concreta en l'establiment d'una organització logística de suport, assistència i
+cooperació comarcal a les funcions municipals de protecció civil - tant en la planificació i prevenció,
+com en l'emergència i en la rehabilitació - per a la consecució de les finalitats bàsiques que estableix
+l'article 83 de la Llei de Protecció Civil de Catalunya.
 
-� ¡¢£�¤�£¡ ¤¤�¥¦¤�§¨¡£ 
+SEGON.- Compromisos de les parts.
 
-b�zmlaYbb�zmoc[Zcb�ksxamlc�a�bsm[_cl`aoY�[YaqmlacpbY�kY�bc�`oqbcl\cZ`w�`�YuYZdZ`w�kYb�z 
+a. Correspon al Consell Comarcal d'Osona
 
-b�zmlaYbb�zmoc[Zcb�ksxamlc�asmpb`_c�c© 
+El Consell Comarcal d'Osona és l'organisme responsable de la implantació i execució del PAS-PC.
 
-- ª «Y\bbc[�qY[�c�bc�pmlc�`oqbcl\cZ`w�`�YuYZdZ`w�kYb�z 
+El Consell Comarcal d'Osona s'obliga a:
 
-- ª aa`_lc[�cb�qY[amlcb�lYZYaac[`�aY_mla�bsYa\cpbY[\�cb�z�qYb�Zm[[YZ\Y�vdlZ`mlcoYl\�kYb oc\Y`u�`�km\c[bm�kY�bc�`lv[cYa\[dZ\d[c�kY�\[Ypcbb�lYZYaa[`cj�qmacl\�c�bc�aYnc�k`aqma`Z`w�bYa `la\cb�bcZ`mla�kYb�zmlaYbb�zmoc[Zcb�`�Yba�o`\cla�`�[YZd[ama�k`aqml`pbYa 
+Vetllar per a la bona implantació i execució del PAS-PC.
 
-- ª mac[�c�k`aqma`Z`w�kYb�z�Yba�[YZd[ama�docla�`�oc\Y[`cba�k`aqml`pbYa�Yl�Zca ksYoY[_~lZ`c 
+Assignar al personal necessari segons l'establert al PAS-PC pel correcte funcionament del
+mateix i dotar-lo de la infraestructura de treball necessària, posant a la seva disposició les
+instal lacions del Consell Comarcal i els mitjans i recursos disponibles.
 
-- ª Z\dcb`\yc[�`�[Yn`ac[�Yb�z�kscZm[k�cop�Yb�ZcbYlkc[`�q[Yn`a\�Yl�Yb�q[mq`�bc 
+Posar a disposició del PAS-PC els recursos humans i materials disponibles en cas
+d'emergència.
 
-- ª XYa`_lc[�dlc�qY[amlc�[YvY[Yl\�kYb�zmlaYbb�zmoc[Zcb�`�Yb�aYd�adqbYl\�qY[�c�bc�Zmm[k`lcZ`w�kYb z 
+Actualitzar i revisar el PAS-PC d'acord amb el calendari previst en el propi Pla.
 
-- ª zY[Zc[�cdkYa�qY[��o`bbm[c[�bscaa`a\~lZ`c�`�Yb�adqm[\�Zmoc[Zcb�cba�cdl\coYl\a�Yl�oc\~[`c�kY q[m\YZZ`w�Z`n`b 
+Designar una persona referent del Consell Comarcal i el seu suplent per a la coordinació del
+PAS-PC.
 
-- ª ­YkcZ\c[j�cZ\dcb`\yc[j�[Yn`ac[�`�kmlc[�adqm[\�Yl�bc�`oqbcl\cZ`w�kYba�XmZdoYl\a�®l`Za�kY [m\YZZ`w�z`n`b�¯dl`Z`qcb�Xdq[mZ`o 
+Cercar ajudes per millorar l'assistència i el suport comarcal als ajuntaments en matèria de
+protecció civil
 
-- ª xvY[`[�Yb�aY[nY`�kY�Zmoq[c�Zmldl\c�kY�vdlkYl\aj�oc\Y[`cb�m�cb\[Ya�`�k`a\[`pdZ`w�cba�odl`Z`q`a rdY�m�amb�b`Z`\`l 
+Redactar, actualitzar, revisar i donar suport en la implantació dels Documents Únics de
+Protecció Civil Municipal (Duprocim)
 
-- ª °Ya\`w�`�ZYaa`w�kY�bc�Zc[qc�qY[�YoY[_~lZ`Ya�c�crdYbba�odl`Z`q`a�rdY�m�amb�b`Z`\`l�l�Zcaama ksYoY[_~lZ`cj�Ya�q[`m[`\yc[�Yl�vdlZ`w�kY�bsYoY[_~lZ`c�`�kYba�aY[nY`a�ksYoY[_~lZ`c 
+Oferir el servei de compra conjunta de fundents, material o altres i distribució als municipis
+que ho sol licitin.
 
-# ±� ¡¢£��¤¨²³£´¥ £´�§ �± ¥³£´ 
+Gestió i cessió de la carpa per emergències a aquells municipis que ho sol licitin. En cassos
+d'emergència, es prioritzarà en funció de l'emergència i dels serveis d'emergència.
 
-^sckYa`w�kYb�odl`Z`q`�kY�mp[Yodl\�cb�bc�ksaa`a\~lZ`c�`�dqm[\�Yl�oc\~[`c�kY�[m\YZZ`w�z`n`b�kY�bc Zmoc[Zc�ksxamlc��b`�adqmac�bsmpb`_cZ`w�kY© 
+b. Correspon a l'Ajuntament de Sobremunt
 
-- ª mac[�c�k`aqma`Z`w�kYb�z�Yba�[YZd[ama�docla�`�oc\Y[`cba�k`aqml`pbYa�Yl�Zca�ksYoY[_~lZ`cj kscZm[k�cop�Yb�Zc\bY_�kY�o`\cla�`�[YZd[ama�Zmoc[Zcb
+L'adhesió del municipi de Sobremunt al Pla d'Assistència i Suport en matèria de Protecció Civil de la
+comarca d'Osona (PAS) li suposa l'obligació de:
+
+um. — Posar a disposició del PAS-PC els recursos humans i materials disponibles en cas d'emergència,
+d'acord amb el catàleg de mitjans i recursos comarcal.
+
+Edifici El Sucre
+
+C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
+08500 Vic
+
+Tel. 93 883 22 12
+
+informa(iccosona.cat
+
+vnnr.ccosona. cat
 
 <!-- pàgina 3 -->
 
-- X YZ[\]^]_Z[�ab�ac�d]bZbeZfab\�ga�cah�gah_ahah�gijbkZ�\l^b]^kZ��ga�_[m\a^^]n�^]o]c�^mfZ[^Zcp�giZ^m[g Zfq�ac�rja�hiah\Zqca]s�Z�ciZ_Z[\Z\�rjZ[\�giZrjah\�^mboab]t 
+Consell Comarcal GD d'Osona
 
-- X u_m[\Z[�cZ�]bdm[fZ^]n�g]h_mb]qca�ba^ahhv[]Z�_a[�Z�ciZ^\jZc]\wZ^]n�]�[ao]h]n�gac�YuxyYzt 
+mu. — Participar en el finançament de les despeses d'un/a tècnic/a de protecció civil comarcal, d'acord
+amb el que s'estableix a l'apartat quart d'aquest conveni.
 
-- X uj\m[]\wZ[�Zc�zmbhacc�zmfZ[^Zc�_a[rjl�mq\]b{j]�cZ�]bdm[fZ^]n�]�cZ�^mm_a[Z^]n�giZc\[ah Zgf]b]h\[Z^]mbh�_|qc]rjah�]p�ah_a^}d]^Zfab\p�cah�gZgah�gach�_cZbh�ga�_[m\a^^]n�^]o]c�acZqm[Z\h�_a[ cZ�~]_j\Z^]n�ga�Z[^acmbZp�]b^cmhah�cah�gZgah�_a[hmbZch�rja�ah�[arja[a]s]b�_a[�Z^\jZc]\wZ[�] [ao]hZ[�ac�YuxyYzt 
+um. — Aportar la informació disponible necessària per a l'actualització i revisió del PAS-PC.
 
-- X ~ah]{bZ[�jbZ�_a[hmbZ�[ada[ab\�gac�fjb]^]_]�]�ac�haj�hj_cab\�_a[�Z�cZ�^mm[g]bZ^]n�gac�YuxyYzt X Z�_mhh]qca�j\]c]\wZ^]n�ga�[a^j[hmh�m�f]\Zbh�rja�m^Zh]mb]�gah_ahah�a^mbf]rjah�[arja[][v�cZ ^mbdm[f]\Z\�gac�[ah_mbhZqca�ga�ciujb\Zfab\�qabad]^]Z[]p�rj]�hiZj[v�ga�da[�^v[[a^�ga�cah�gah_ahaht 
+nm Autoritzar al Consell Comarcal perquè obtingui la informació i la cooperació d'altres
+administracions públiques i, específicament, les dades dels plans de protecció civil elaborats per
+la Diputació de Barcelona, incloses les dades personals que es requereixin per actualitzar i
+revisar el PAS-PC.
 
-iZgah]n�gac�fjb]^]_]�ga�xmq[afjb\�Zc�YcZ�giuhh]h\lb^]Z�]�xj_m[\�ab�fZ\l[]Z�ga�Y[m\a^^]n�z]o]c�ga�cZ ^mfZ[^Z�gihmbZ�Yux�c]�_a[fa\�ab^mfZbZ[�\Zfqp�_[lo]Z�_a\]^]n�]bg]o]gjZc]\wZgZ�]�hjqa^\a�Zc _Z{Zfab\�gac�^m[[ah_mbab\�_[aj�_|qc]^�ah\Zqca[\�Z�cah�m[gabZb^ah�d]h^Zchp�ach�ha{ab\h�ha[oa]h 
+um. Designar una persona referent del municipi i el seu suplent per a la coordinació del PAS-PC.
 
--  Z�[agZ^^]np�_a[�_Z[\�zmbhacc�zmfZ[^Zcp�gach�YcZbh�giuj\m_[m\a^^]n�gibh\Zc�cZ^]mbh�] u^\]o]\Z\h�fjb]^]_Zch�[a^mcc]\h�ab�ciubbas��gac�~a^[a\�k�giZ^m[g�Zfq�ach�_[m^ag]fab\h ]�\Zsah�ah\Zqca[\ah�_a[�Z�ciZb�ab�^j[ht 
+um. —La possible utilització de recursos o mitjans que ocasioni despeses econòmiques requerirà la
+conformitat del responsable de l'Ajuntament beneficiari, qui s'haurà de fer càrrec de les despeses.
 
--  Z�[agZ^^]n�gach�]bdm[fah�_a[�cZ�mfmcm{Z^]n�gach�YcZbh�giuj\m_[m\a^^]n�gibh\Zc�cZ^]mbh givfq]\�cm^Zct��ciacZqm[Z^]n�giZc�ca{Z^]mbh�_a[�cZ�mfmcm{Z^]n�gach�YcZbh�giuj\m_[m\a^^]n givfq]\�Zj\mbf]^p�giZ^m[g�Zfq�ach�_[m^ag]fab\h�]�\Zsah�ah\Zqca[\ah�_a[�Z�ciZb�ab�^j[ht 
+L'adhesió del municipi de Sobremunt al Pla d'Assistència i Suport en matèria de Protecció Civil de la
+comarca d'Osona (PAS) li permet encomanar també, prèvia petició individualitzada i subjecte al
+pagament del corresponent preu públic establert a les ordenances fiscals, els segúents serveis:
 
-�zmf_c]fab\�ga�ciZ[\]^ca�t�ga�cZ�ca]�kp�ga��ga�fZ]{p�ga�Y[m\a^^]n�z]o]c�ga zZ\ZcjbZt� 
+- — La redacció, per part Consell Comarcal, dels Plans d'Autoprotecció d'Instal lacions i
+Activitats municipals recollits en l'Annex I del Decret 80/2015 d'acord amb els procediments
+i taxes establertes per a l'any en curs.
 
-iujb\Zfab\�ga�xmq[afjb\�ab�o][\j\�ga�cZ�haoZ�Zgah]n�Zc�YuxYz�dZ^jc\Z�\Zb�vf_c]Zfab\�^mf�ab g[a\�h]{j]�fabah\a[�Zc�zmbhacc�zmfZ[^Zc�gihmbZp�_ac�hj_h]\�ga�^[aZ^]np�fZb\ab]fab\�]�{ah\]n�gac zab\[a�ga�zmm[g]bZ^]n�gifa[{lb^]ah�zmfZ[^Zc�gihmbZ�zzzp�Zfq�cZ�|b]^Z�d]bZc]\Z\�ga�gmbZ[ ^mf_c]fab\�Z�Zcc�rja�_[aoaj�ciZ[\]^ca�t�ga�cZ�ca]�kp�ga��ga�fZ]{p�ga�Y[m\a^^]n�z]o]c�ga zZ\ZcjbZt� 
+- — La redacció dels informes per la homologació dels Plans d'Autoprotecció d'Instal lacions
+d'àmbit local. 1 l'elaboració d'al legacions per la homologació dels Plans d'Autoprotecció
+d'àmbit autonòmic, d'acord amb els procediments i taxes establertes per a l'any en curs.
 
-b�^Z_�^Zh�ac�ha[oa]�giZhh]h\lb^]Z�]�hj_m[\�^mfZ[^Zc�hjqh\]\j][v�ciZj\m[]\Z\�rja�cZ�ca]�ga�Y[m\a^^]n�z]o]c Z\m[{Z�Z�ciZc^Zcga�ab�ac�haj�vfq]\�fjb]^]_Zc�Z[\]^ca�p�b]�cias]f][v�ga�cah�haoah�[ah_mbhZq]c]\Z\ht 
+TERCER.- Compliment de l'article 50.8 de la Llei 4/97, de 20 de maig, de Protecció Civil de
+Catalunya.
 
-#  �¡]bZbeZfab\ 
+L'Ajuntament de Sobremunt en virtut de la seva adhesió al PAS PC faculta tan àmpliament com en
+dret sigui menester al Consell Comarcal d'Osona, pel supòsit de creació, manteniment i gestió del
+Centre de Coordinació d'Emergències Comarcal d'Osona (CCEC), amb la única finalitat de donar
+compliment a allò que preveu l'article 50.3 de la Llei 4/97, de 20 de maig, de Protecció Civil de
+Catalunya.
 
-- X iujb\Zfab\�ga�xmq[afjb\p�_Z[\]^]_Z[v�ab�ac�d]bZbeZfab\�gac�ha[oa]�ga�_[m\a^^]n�^]o]c�^mfZ[^Zct urjah\Z�_Z[\]^]_Z^]n�ah�^Zc^jcZ�Z�[Zn�gac�bmfq[a�ga�[]h^mh�fjb]^]_Zch�ga�^Z[v^\a[�mqc]{Z\m[]�_a[ fjb]^]_]p�_a[�jb�]f_m[\�d]sZ\�_a[�cZ�[agZ^^]n�]�fZb\ab]fab\�gac�gj_[m^]fp�_ac�bmfq[a�giZq]\Zb\h ^abhZ\h�Zc�fjb]^]_]�]�cZ�rjZb\]\Z\�^m[[ah_mbab\�Z�cah�gah_ahah�]bg][a^\ahp�^m[[ah_mbab\yc]�jb�]f_m[\ \m\Zc�ZbjZc�ga�p¢�aj[mhp�ha{mbh�ac�ga\Zcc�ga�cZ�\ZjcZ�ga�ciubbas�t 
+En cap cas el servei d'assistència i suport comarcal substituirà l'autoritat que la Llei de Protecció Civil
+atorga a l'alcalde en el seu àmbit municipal (article 40), ni l'eximirà de les seves responsabilitats.
 
-- X iZ_m[\Z^]n�fjb]^]_Zc�ah�dZ[v�ada^\]oZ�ZbjZcfab\�g]bh�gac�_[]fa[�\[]fah\[a�ga�ciZbp�^mb\[Z c]rj]gZ^]n�ga�cZ�\[ahm[a[]Z�^mfZ[^Zct� 
+QUART.- Finançament
 
-# £¤¥�¦]{lb^]Z 
+um. — L'Ajuntament de Sobremunt, participarà en el finançament del servei de protecció civil comarcal.
+Aquesta participació es calcula a raó del nombre de riscos municipals de caràcter obligatori per
+municipi, per un import fixat per la redacció i manteniment del duprocim, pel nombre d'habitants
+censats al municipi i la quantitat corresponent a les despeses indirectes, corresponent-li un import
+total anual de 593,6 euros, segons el detall de la taula de l'Annex I.
 
-Z�o]{lb^]Z�gac�^mboab]�ah�d]sZ�ab�rjZ\[a�Zbh�Z�^mf_\Z[�ga�cZ�gZ\Z�ga�cZ�haoZ�h]{bZ\j[Zt�urjah\ ^mboab]�ah�_[m[[m{Z[v�Zb�Z�Zb�h]�^Z_�ga�cah�_Z[\h�as_[ahhZ�ac�^mb\[Z[]t�
+um — L'aportació municipal es farà efectiva anualment dins del primer trimestre de l'any, contra
+liquidació de la tresoreria comarcal.
+
+CINQUÈ.- Vigència
+La vigència del conveni es fixa en quatre anys a comptar de la data de la seva signatura. Aquest
+
+conveni es prorrogarà any a any Si cap de les parts expressa el contrari.
+
+Edifici El Sucre
+
+C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
+
+08500 Vic
+
+Tel. 93 883 22 12
+informa(iccosona.cat
+vnnr.ccosona. cat
 
 <!-- pàgina 4 -->
 
-XYZ�\]^�_`Y�^]�aZbZZcd]�ec�\fed`f�YgYh\Yi�jkl]`Zm�nY�hco`efh]Z�^]�pc^`e\]\�nY�ec�hce\fe`]Z�^]�ZY^]hfq hcepfed`n]�]or�`e]�]e\fhfa]hfq�nY�\ZYj�oYjcj�]�^]�n]\]�nY�gfe]^f\s]hfq�nY�pfdtehf]i�u]�jfd`f�nY^�\YZofef fefhf]^�c�nY�_`]^jYpc^�nY�^Yj�aZbZZcd`Yjv 
+Consell Comarcal GD d'Osona
 
-# wxwyz{�}~~ 
+Per tal que la pròrroga no tingui efecte, s'haurà de comunicar la voluntat de no continuar la relació
+convinguda amb una anticipació de tres mesos a la data de finalització de vigència, ja sigui del termini
+inicial o de qualsevol de les pròrrogues.
 
-Yj�ocnfgfh]hfcej�nY^�aZYjYe\�hcepYef�\YeYe�h]Zmh\YZ�YhYahfce]^�f�ZY_`YZYfYe�jc^�^fhf\`n�Z]ce]n]�f nYd`n]oYe\�oc\fp]n]�aYZ�a]Z\�nY^j�XZYjfnYe\j�nY�_`]^jYpc^�nY�^Yj�n`Yj�Ye\f\]\j�jfde]e\j�nY^�aZYjYe\ hcepYefv 
+SISÈ.- Modificacions
 
-Yj�ocnfgfh]hfcej�nY^�hcepYef�ZY_`YZYfYe�^]�jYp]�aZtpf]�]aZcp]hfq�aY^j�bZd]ej�hcoaY\Ye\j�nY�^Yj a]Z\j�fi�`e�hca�]aZcp]nYji�jkl]e�nk]nu`e\]Z�hco�]�]eeY�nY^�hcepYefi�gcZo]e\�a]Z\�fe\YdZ]e\�nY^ o]\Yfv 
+Les modificacions del present conveni tenen caràcter excepcional i requereixen sol licitud raonada i
+degudament motivada per part dels Presidents de qualsevol de les dues entitats signants del present
+conveni.
 
-wyz{�]`jYj�nY�ZYjc^`hfq�nY^�hcepYef 
+Les modificacions del conveni requereixen la seva prèvia aprovació pels òrgans competents de les
+parts i, un cop aprovades, s'han d'adjuntar com a annex del conveni, formant part integrant del
+mateix.
 
-^�hcepYef�_`Yn]Zm�ZYjc^\�aYZ�^Yj�jYdYe\j�h]`jYj 
+SETÈ.- Causes de resolució del conveni
 
-- v XYZ�o`\`�]hcZn�nY�^Yj�a]Z\jv 
+El conveni quedarà resolt per les seguents causes:
 
-- v XYZ�fehcoa^foYe\�nY�^Yj�cr^fd]hfcej�Yj\]r^YZ\Yj�Ye�]_`Yj\�cepYef�aYZ�_`]^jYpc^�nY�^Yj�a]Z\jv 
+Per mutu acord de les parts.
 
-- v XYZ�foacjjfrf^f\]\�nk]hcejYd`fZ�Y^�jY`�cruYh\Y�c�^]�gfe]^f\]\�aZYpfj\]�Ye�]_`Yj\�cepYefv 
+Per incompliment de les obligacions establertes en aquest Conveni per qualsevol de les parts.
+Per impossibilitat d'aconseguir el seu objecte o la finalitat prevista en aquest Conveni.
 
-- v XYZ�o]eh]�nY�gfe]e]oYe\�j`gfhfYe\�aYZ�]�^]�aZYj\]hfq�nY�^]�hc^�^]rcZ]hfq�hcoaZcoYj]v 
+Per manca de finançament suficient per a la prestació de la col laboració compromesa.
 
-- v XYZ�_`]^jYpc^�nY�^Yj�h]`jYj�nY�ZYjc^`hfq�aZYpfj\Yj�Ye�]_`Yj\�cepYef�c�Ye�Y^�o]Zh�ecZo]\f` pfdYe\jv 
+Per qualsevol de les causes de resolució previstes en aquest Conveni o en el marc normatiu
+vigents.
 
-# xyz{�e\YZaZY\]hfq 
+CJAGCGNE
 
-cZZYjacenZm�]^j�bZd]ej�jfde]\]Zfj�nY^�aZYjYe\�cepYef�^]�jYp]�fe\YZaZY\]hfqv 
+VUITÈ.- Interpretació
+Correspondrà als òrgans signataris del present Conveni la seva interpretació.
+NOVÈ.- Naturalesa
 
-# yz{�]\`Z]^Yj] 
+El present conveni tindrà caràcter administratiu i obligarà a les entitats signatàries de conformitat amb
+les previsions acordades i ,en allò no previst específicament, es regirà per les previsions comunes de
+la Llei 26/2010, de 8 d'agost, de règim jurídic i de procediment de les administracions públiques de
+Catalunya, per la normativa en matèria de Protecció civil i la resta de normativa sectorial que sigui
+materialment aplicable a l'objecte del Conveni i, subsidiàriament, per les normes generals
+administratives que resultin d'aplicació.
 
-^�aZYjYe\�hcepYef�\fenZm�h]Zmh\YZ�]nofefj\Z]\f`�f�cr^fd]Zm�]�^Yj�Ye\f\]\j�jfde]\mZfYj�nY�hcegcZof\]\�]or ^Yj�aZYpfjfcej�]hcZn]nYj�f�iYe�]^^b�ec�aZYpfj\�YjaYhgfh]oYe\i�Yj�ZYdfZm�aYZ�^Yj�aZYpfjfcej�hco`eYj�nY ^]�^Yf�i�nY��nk]dcj\i�nY�Ztdfo�u`Znfh�f�nY�aZchYnfoYe\�nY�^Yj�]nofefj\Z]hfcej�ar^f_`Yj�nY ]\]^`e ]i�aYZ�^]�ecZo]\fp]�Ye�o]\tZf]�nY�XZc\Yhhfq�hfpf^�f�^]�ZYj\]�nY�ecZo]\fp]�jYh\cZf]^�_`Y�jfd`f o]\YZf]^oYe\�]a^fh]r^Y�]�^kcruYh\Y�nY^�cepYef�fi�j`rjfnfmZf]oYe\i�aYZ�^Yj�ecZoYj�dYeYZ]^j ]nofefj\Z]\fpYj�_`Y�ZYj`^\fe�nk]a^fh]hfqv 
+DESÈ.- Jurisdicció competent
 
-# ¡wyz{�¢`Zfjnfhhfq�hcoaY\Ye\ 
+Les questions litigioses que puguin sorgir de la interpretació i el compliment del present Conveni, es
+aquells casos en que no s'assoleix l'acord entre les parts que l'han formalitzat, seran de coneixement
+i competència de l'ordre jurisdiccional contenciós-administratiu de Barcelona, amb renúncia expressa
+de les parts al fur que els pugui correspondre.
 
-Yj�_Yj\fcej�^f\fdfcjYj�_`Y�a`d`fe�jcZdfZ�nY�^]�fe\YZaZY\]hfq�f�Y^�hcoa^foYe\�nY^�aZYjYe\�cepYefi�Yj ]_`Y^^j�h]jcj�Ye�_`Y�ec�jk]jjc^Yf�^k]hcZn�Ye\ZY�^Yj�a]Z\j�_`Y�^kl]e�gcZo]^f\s]\i�jYZ]e�nY�hceYfYoYe\ f�hcoaY\tehf]�nY�^kcZnZY�u`Zfjnfhhfce]^�hce\Yehfqj£]nofefj\Z]\f`�nY�¤]ZhY^ce]i�]or�ZYeehf]�YaZYjj] nY�^Yj�a]Z\j�]^�g`Z�_`Y�Y^j�a`d`f�hcZZYjacenZYv 
+ONZÈ.- Tramesa del conveni i publicitat.
 
-# ¥yz{�¦Z]oYj]�nY^�hcepYef�f�a`r^fhf\]\v 
+De conformitat amb allò establert a l'article 309.1 del Reglament d'Obres, Activitats i Serveis, el
+Consell Comarcal d'Osona donarà trasllat del present Conveni, així com dels acords d'aprovació, al
+registre de convenis de col laboració i cooperació de la Generalitat de Catalunya i les dades
+principals es publicaran al Portal de la Transparència.
 
-§Y�hcegcZof\]\�]or�]^^b�Yj\]r^YZ\�]�^k]Z\fh^Y�¨v�nY^�©Yd^]oYe\�nkªrZYji�«h\fpf\]\j�f�¬YZpYfji�Y^ cejY^^�co]Zh]^�nkªjce]�nce]Zm�\Z]j^^]\�nY^�aZYjYe\�cepYefi�]f�hco�nY^j�]hcZnj�nk]aZcp]hfqi�]^ ZYdfj\ZY�nY�hcepYefj�nY�hc^�^]rcZ]hfq�f�hccaYZ]hfq�nY�^]�­YeYZ]^f\]\�nY�]\]^`e ]��f�^Yj�n]nYj aZfehfa]^j�Yj�a`r^fh]Z]e�]^�XcZ\]^�nY�^]�¦Z]eja]Ztehf]v
+Edifici El Sucre
+
+C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
+08500 Vic
+
+Tel. 93 883 22 12
+
+informa(iccosona.cat
+
+vnnr.ccosona. cat
 
 <!-- pàgina 5 -->
 
-XYZ[\]^�`abcdeefg�hd�hihdj 
+Consell Comarcal GD d'Osona
 
-klmhndj�oiacj�dj�ebloabldcdp�i�hbpia�ebloqfldpc�i�cbc�iqqr�snd�djcimqdftdp�qi�uqdf�bavwpfei xyz{|}~�hd��hd�hdjdlmad~�hd�oabcdeefg�hd�hihdj�odajbpiqj�f�viaipcfi�hdqj�hadcj�hfvfciqj�f�dq�dfiq hdeadc�|z{yz{{~�hd�z|�hd�hdjdlmad~�snd�ioabi�dq�dvqildpc�hd�hdjoqdvildpc�hd�qi�uqdf�bavwpfei |y|~�hd�oabcdeefg�hd�hihdj�hd�eiawecda�odajbpiq~�dp�adqiefg�ilm�qdj�hihdj�odajbpiqj�i�qdj�sniqj cfpvnfp�ieej�hnaipc�qi�fvpefi�hdq�oadjdpc�ebpdpf 
+DOTZÈ.- Protecció de dades
 
-qj�fpjcanldpcj�djodefej�hd�ebq�qimbaiefg�hdcdalfpiaip�qdj�bmqfviefbpj�hd�qdj�oiacj�dp�adqiefg�ilm�qi oabcdeefg�hd�hihdj�odajbpiqj�f�dq�hdnad�hd�ebpfhdpefiqfcic�hd�ebpbalfcic�ilm�dq�dvqildpc� z{|y�hdq�`iaqildpc�nabodn�f�hdq�bpjdqq�hd�z�himafq�hd�z{|�hd�oabcdeefg�hd�qdj�odajbpdj jfsndj�dp�adqiefg�iq�caiecildpc�hd�hihdj�odajbpiqj�f�qi�adjci�hd�pbalicfi�ioqfeimqd 
+Ambdues parts es comprometen a donar compliment a tot allò que estableixen la Llei orgànica
+3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals i el Reial
+decret 1720/2007, de 21 de desembre, que aprova el Reglament de desplegament de la Llei orgànica
+15/1999, de protecció de dades de caràcter personal, en relació amb les dades personals a les quals
+tinguin accés durant la vigència del present conveni.
 
-�dp�oabi�hd�ebpbalfcic�jfvpdp�hfvfciqldpc�dq�ebpdpf�dp�qi�hici�ijjdpiqihi�dp�dq�ebaadjobpdpc edacffeic�dqdecarpfe
+Els instruments específics de col laboració determinaran les obligacions de les parts en relació amb la
+protecció de dades personals i el deure de confidencialitat de conformitat amb el Reglament (UE)
+2016/679 del Parlament Europeu i del Consell de 27 d'abril de 2016 de protecció de les persones
+físiques en relació al tractament de dades personals i la resta de normativa aplicable.
+
+l en prova de conformitat signen digitalment el conveni en la data assenyalada en el corresponent
+certificat electrònic.
+
+Edifici El Sucre
+
+C. de l'Historiador Ramon d'Abadal i de Vinyals, 5, 3r pis
+08500 Vic
+
+Tel. 93 883 22 12
+
+informa(iccosona.cat
+
+vnnr.ccosona. cat

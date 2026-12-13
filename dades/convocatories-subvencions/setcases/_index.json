@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "17192",
+  "nom": "Setcases",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.setcases.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2024-13d82c",
+   "titol": "Concurs d'Instagram de la Festa Major 2024",
+   "data": "2024-11-04",
+   "url": "https://cido.diba.cat/subvencions/18079991",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2024-5c1d10",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2024-02-21",
+   "url": "https://cido.diba.cat/subvencions/16930483",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/37/20243701302.pdf",
+   "fitxer": "documents/CS-2024-5c1d10.md",
+   "pagines": 1,
+   "paraules": 378,
+   "sha256": "a93fcda9a08c0b3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2023-e9a48f",
+   "titol": "4t Concurs d'engalanament Nadalenc",
+   "data": "2023-11-20",
+   "url": "https://cido.diba.cat/subvencions/16413482",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2021-fccf52",
+   "titol": "Ajuts extraordinaris dirigits a reduir els efectes econòmics derivats de l'emergència sanitària de la COVID-19 en el teixit empresarial i en els treballadors (assalariats i autònoms) del municipi",
+   "data": "2021-05-07",
+   "url": "https://cido.diba.cat/subvencions/11421984",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901958.pdf",
+   "fitxer": "documents/CS-2021-fccf52.md",
+   "pagines": 1,
+   "paraules": 342,
+   "sha256": "71783e08e50b2ebb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
