@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "43173",
+  "nom": "Vilella Alta",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.vilellaalta.altanet.org",
+  "slug_portal": "lavilellaalta"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/lavilellaalta/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 36,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-e7b132",
+   "titol": "Conveni de col·laboració per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de La Vilella Alta.",
+   "data": "2022-05-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4062/2022_11_4062_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4062/2022_11_4062_0.pdf",
+   "fitxer": "documents/CVL-2022-e7b132.md",
+   "pagines": 11,
+   "paraules": 4679,
+   "sha256": "17aaded10f68f46b",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-40a07e",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Priorat i l'Ajuntament de La Vilella Alta en matèria de serveis socials, altres programes relatius al benestar social i polítiques d'igualtat.",
+   "data": "2021-04-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4101/2021_11_4101_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4101/2021_11_4101_0.pdf",
+   "fitxer": "documents/CVL-2021-40a07e.md",
+   "pagines": 19,
+   "paraules": 8748,
+   "sha256": "2628fe391ac1a053",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "19 de 19 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2018-391058",
+   "titol": "Conveni marc de col·laboració per a l'assistència tècnica en l'àmbit urbanístic entre el Consell Comarcal del Priorat i l'Ajuntament de la Vilella Alta",
+   "data": "2018-11-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2262/2018_11_2262_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2262/2018_11_2262_0.pdf",
+   "fitxer": "documents/CVL-2018-391058.md",
+   "pagines": 6,
+   "paraules": 3072,
+   "sha256": "5edd6bcd3a049bde",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}

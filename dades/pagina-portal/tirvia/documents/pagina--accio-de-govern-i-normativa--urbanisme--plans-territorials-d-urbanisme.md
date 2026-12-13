@@ -8,7 +8,7 @@ titol: "Plans territorials d'urbanisme"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
 data: "2015-11-26"
 pagines: 1
-paraules: 10
+paraules: 31
 extraccio: "html"
 motor: "3"
 ---
@@ -19,3 +19,7 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
+
+| Descripció | Enllaç | Prioritat |
+|---|---|---|
+| Plans territorials: general, parcials, sectorials i directors | http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/ [http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/](http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/) |  |

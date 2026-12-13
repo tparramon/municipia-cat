@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-in
 data: "2016-05-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 75
 extraccio: "html"
 motor: "3"
 ---
@@ -31,3 +31,9 @@ motor: "3"
  | 990 m |
 | Habitants |
  | 125 |
+
+| Partit judicial | Tremp |
+| Comarca | Pallars Sobirà |
+| Extensió en km2 | 8 |
+| Altitud | 990 m |
+| Habitants | 125 |

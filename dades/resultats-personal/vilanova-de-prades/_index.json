@@ -1,0 +1,120 @@
+{
+ "municipi": {
+  "ine": "43168",
+  "nom": "Vilanova de Prades",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.vprades.altanet.org",
+  "slug_portal": "vilanovadeprades"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vilanovadeprades/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-57395a",
+   "titol": "1 plaça de Tècnic general de manteniment",
+   "data": "2025-12-04",
+   "url": "https://cido.diba.cat/oposicions/18902028",
+   "pdf": "https://www.boe.es/boe/dias/2025/05/21/pdfs/BOE-A-2025-10005.pdf",
+   "fitxer": "documents/RP-2025-57395a.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "226d6548ee1f7769",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-25d608",
+   "titol": "1 plaça d'Operari de serveis",
+   "data": "2024-07-01",
+   "url": "https://cido.diba.cat/oposicions/17693151",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-641dd7",
+   "titol": "Borsa de treball de places de Vigilant de piscina",
+   "data": "2024-06-26",
+   "url": "https://cido.diba.cat/oposicions/17342941",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/17342941 (http://www.vilanovadeprades.cat/sites/vilanovadeprades/files/recursos/Noticies/Socorrista2024/model_instancia.docx: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-0f8678",
+   "titol": "1 plaça d'Operari de serveis",
+   "data": "2022-11-02",
+   "url": "https://cido.diba.cat/oposicions/13349981",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13349981 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928767&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-23339a",
+   "titol": "Borsa de treball de places de Vigilant de piscina",
+   "data": "2022-06-21",
+   "url": "https://cido.diba.cat/oposicions/13311092",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13311092 (http://www.vilanovadeprades.cat/sites/vilanovadeprades/files/recursos/Noticies/Socorrista2022/model_instancia.docx: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

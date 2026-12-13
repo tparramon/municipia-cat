@@ -1,0 +1,14 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge"
+municipi: "08207"
+titol: "Relació de contractes temporals i d'interinatge"
+url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge"
+pagines: 1
+paraules: 3
+extraccio: "html"
+motor: "3"
+---
+[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)

@@ -1,0 +1,24 @@
+---
+id: "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental"
+municipi: "08207"
+titol: "Calendari de conservació i règim d'accés documental"
+url: "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental"
+data: "2025-11-19"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 75
+extraccio: "html"
+motor: "3"
+---
+Calendari de conservació: Tots els documents del fons són de titularitat pública i, per tant, estan sotmesos a al normativa d'avaluació, sobre la base de la qual se'n determina la conservació, per raó del valor cultural, informatiu o jurídic, o bé l’eliminació.
+
+[https://www.diba.cat/documents/99058/249188075/Calendari+de+conseraci%C3%B3+i+eliminaci%C3%B3+v.2.0.pdf/db6b0c11-fe70-4bc3-9163-499bb2e97a59](https://www.diba.cat/documents/99058/249188075/Calendari+de+conseraci%C3%B3+i+eliminaci%C3%B3+v.2.0.pdf/db6b0c11-fe70-4bc3-9163-499bb2e97a59)
+
+Calendari d’accés documental: La documentació és de lliure accés, seguint els procediments organitzativament establerts, llevat d'algunes sèries que contenen dades considerades sensibles d'especial protecció segons la legislació vigent.
+
+[https://www.diba.cat/documents/99058/249188075/Calendari+d%27Acc%C3%A9s+v.2.0.pdf/c61980e0-cf60-435b-a0c6-67635d92d6e0](https://www.diba.cat/documents/99058/249188075/Calendari+d%27Acc%C3%A9s+v.2.0.pdf/c61980e0-cf60-435b-a0c6-67635d92d6e0)
+
+[Indicadors de transparència](https://seu-e.cat/ca/web/santestevedepalautordera/indicadors-de-transparencia)
