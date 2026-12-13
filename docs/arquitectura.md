@@ -74,6 +74,26 @@ i un per document (`classe: document`), cadascun amb la seva `seccio`.
 La deduplicació és per `sha256` del text: si un PDF ja s'havia transcrit per
 l'API, no es desa dues vegades.
 
+Dins del contingut hi ha dues coses que no són text de l'ens i que el parser
+descarta abans de decidir si la pàgina diu res: el peu de navegació
+(`#prefooter`, el mapa web amb els enllaços destacats) i el bloc de contacte que
+el portal repeteix a totes les pàgines (`accessdirecte_element`: adreça,
+telèfon, horari). Amb ells a dins, una secció sense res semblava plena.
+
+Les taules també són contingut. Una graella del portal (el calendari de
+conservació, els ajuts atorgats, l'ordre del dia d'un ple) es desa com a **taula
+markdown** —capçalera, fila de guions i files—, no com una cel·la per paràgraf.
+Els títols de secció que l'ens escriu dins de la graella (`colspan` de tota
+l'amplada) surten com a paràgraf, i una taula d'una sola columna es tracta com a
+maquetació. `MOTOR_PAGINA` (a `portal.py`) diu amb quin parser es va transcriure
+cada pàgina: quan canvia el parser, `scripts/refes-pagines.sh` les torna a
+llegir. Vegeu les decisions 40 i 41.
+
+Un document pot ser enllaçat des de més d'una pàgina del mateix municipi (els
+PDFs de patrimoni surten a l'inventari general, al de béns mobles i al de
+vehicles). Es transcriu una vegada i la seva entrada porta `seccions` amb totes
+les que l'enllacen, perquè cada secció el pugui ensenyar.
+
 ## El planejament: el RPUC
 
 L'urbanisme no el publica l'ajuntament: el registra la Generalitat. El
