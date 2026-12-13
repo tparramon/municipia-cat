@@ -345,6 +345,7 @@ node scripts/rpuc.mjs --compartits --workers 3                   # plans de la G
 node scripts/rpuc.mjs --tots --docs --propis --prioritari --workers 2
 node scripts/rpuc.mjs --religa                                   # lliga textos sense xarxa
 node scripts/rpuc.mjs --ocr --limit 20 --max-pagines 120 --workers 2   # segona onada: Tesseract
+node scripts/rpuc.mjs --ocr --tots --compartits --workers 2      # la cua dels plans compartits
 node scripts/rpuc.mjs --repara-propis                            # si canvia esMateixMunicipi()
 ```
 
