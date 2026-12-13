@@ -138,7 +138,11 @@ Configuració per a un client MCP:
 Nou eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
 `municipia_portal`, `municipia_documents`, `municipia_document`,
 `municipia_cerca_documents`, `municipia_taula` i `municipia_font`. El detall és
-a la pàgina `/mcp` de la web i a `AGENTS.md`.
+a la pàgina `/mcp` de la web.
+
+Si ets un agent i has de treballar amb aquest corpus, comença per `AGENTS.md`:
+hi ha l'ordre de les eines, què vol dir cada estat d'un document, com es cita la
+font i què és del portal i què és del registre de planejament.
 
 ## Text pla per a agents i cercadors
 
@@ -231,6 +235,14 @@ llista blanca d'hosts.
 
 Els documents poden contenir noms de persones (actes de ple, càrrecs electes).
 Són documents públics; no s'hi afegeix cap dada que no hi sigui.
+
+## Identitat
+
+L'arc de mig punt és el portal; a dins, la senyera amb el camp groc i les quatre
+barres. Paleta tancada —negre `#14120F`, groc `#FFCD00`, vermell `#DA121A`,
+crema `#F7F3EA` i blanc—, Archivo a tot, `MUNICIPIA` al logotip i `MunicipIA`
+en prosa. Els SVG i els PNG es generen amb `npm run identitat` i no s'editen a
+mà; les normes d'ús (marge, mides mínimes, fons) són a `identitat/README.md`.
 
 ## Llicències
 
