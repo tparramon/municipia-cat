@@ -31,18 +31,36 @@ cada ajuntament, i no per embellir la cobertura.
 
 ## Cobertura (13 de desembre de 2026)
 
-- **273** municipis amb el portal ingerit.
-- **238** tenen alguna pàgina amb text i data; **228** tenen data pròpia.
-- **3.221** seccions amb data, de les quals **2.365** són pròpies.
-- **36** municipis no tenen cap data perquè no tenen cap pàgina amb text: el
+- **277** municipis amb el portal ingerit.
+- **246** tenen alguna pàgina amb text i data; **234** tenen data pròpia.
+- **3.390** seccions amb data, de les quals **2.481** són pròpies.
+- **31** municipis no tenen cap data perquè no tenen cap pàgina amb text: el
   portal els dona buit (Cistella, Fontanilles, Gombrèn, Juià, Madremanya…).
   No és una fallada d'extracció; és el que hi ha.
 - Els documents dels tipus (actes, decrets, contractes, ordenances…) tenen
-  data al **100%** dels 45.618 documents transcrits.
+  data al **100%** de les 54.564 entrades transcrites. Les 4.300 entrades
+  sense data són del planejament (RPUC), on la data la dona el registre i no
+  sempre hi és.
 
-Any de l'última actualització pròpia: 100 municipis el 2026, 30 el 2025, 19 el
-2024, 12 el 2023 i 51 abans del 2023 (24 encara són al 2016). La corba surt de
+Any de l'última actualització pròpia: 107 municipis el 2026, 30 el 2025, 19 el
+2024, 12 el 2023 i 66 abans del 2023 (24 encara són al 2016). La corba surt de
 `manteniment.per_any` d'`estadistiques.json`.
+
+## Què vol dir «omplert»
+
+La cobertura compta una secció quan té documents transcrits (`amb-dades`) o
+quan la pàgina té text propi (`amb-pagina`). **No** compta quan la pàgina només
+porta una frase de plantilla, un enllaç a un altre lloc o el peu de contacte que
+el portal repeteix a totes les seccions: aquests casos són `pagina-buida` amb el
+seu `motiu` (vegeu la decisió 39). Amb aquest criteri, cap municipi passa del
+67% i la mitjana és del 23,5%: el 90% de cobertura que ensenyaven alguns
+portals era, en bona part, plantilla.
+
+Es pot comprovar al corpus: de les 3.418 pàgines en estat `extret`, cap no és
+només un enllaç ni una referència segons `portal.es_nomes_un_enllac` i
+`portal.es_nomes_una_referencia`. Les que queden curtes (<25 paraules) són
+respostes reals («L'Ajuntament no disposa de cap normativa…») o llistes de
+documents enllaçats, que compten com a documents, no com a text de pàgina.
 
 ## Què pot llegir la gràfica
 
