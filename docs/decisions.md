@@ -570,3 +570,48 @@ i `sense-document` vol dir de veritat que la fitxa no té cap publicació, no qu
 no hàgim sabut seguir l'enllaç. El cost és que els identificadors dels documents
 del CIDO canvien (abans penjaven de la fitxa, ara de l'anunci): és un canvi de
 transcripció, i va en un commit propi.
+
+## 28. Un enllaç a un butlletí oficial és un document, encara que la URL no ho digui
+
+**El problema.** El motor decidia si un enllaç era un document mirant la URL:
+extensió (`.pdf`, `.docx`...) o `/documents/` del portal. Però mitja Catalunya
+no penja el PDF: penja l'anunci. `bop.diba.cat/anunci/4003270`,
+`bop.diputaciolleida.cat/faces/.../donarEdicte/?id=2019_114_4170`,
+`portaldogc.gencat.cat/.../PdfProviderServlet?documentId=...`: cap no té
+extensió, tots porten el document a dins. Aquells documents no entraven mai al
+corpus.
+
+**Decisió.** A més del fitxer, compta com a document qualsevol enllaç a una font
+oficial on viu el document: el BOP de cada diputació, el DOGC i el CIDO
+(`FONTS_OFICIALS` a `extraccio.py`). Qui decideix si la URL és el document és el
+contingut: si respon un PDF, és el document; si respon HTML, se segueixen els
+seus enllaços fins al PDF.
+
+**Què en queda fora, i per què.** El `boe.es`, perquè la llei de bases del règim
+local i companyia són normativa de l'Estat: transcriure-les ompliria els 947
+municipis amb la mateixa llei. I la closca del DOGC (`document-del-dogc`) i
+l'eTauler, perquè són JavaScript i no s'hi pot llegir res; l'eTauler es queda
+com a `sense-document` amb el motiu, que és informació.
+
+**Conseqüències.** Un enllaç de més a un butlletí ja no és un forat; i una pàgina
+que només enllaca l'anunci oficial deixa de comptar com a pàgina que «només
+remet a un altre lloc», perquè el document és a dins. El cost és que el corpus
+depèn d'un llistat de dominis: si una diputació canvia de domini, s'hi afegeix
+una línia i es torna a passar.
+
+## 29. Quan el dataset porta una fila per publicació, cada fila es queda la seva
+
+**El problema.** L'expansió de les fitxes del CIDO donava per fet que el dataset
+porta una fila per norma. Però hi ha ens que en porten una per publicació, totes
+apuntant a la mateixa fitxa. Amb aquell supòsit, la fila de l'aprovació
+definitiva es quedava el text de la inicial, amb la data de la definitiva: el
+pitjor error possible, perquè el text és fidel i la data menteix.
+
+**Decisió.** Cada fila tria la publicació amb la data més propera a la seva i
+conserva el títol del dataset. Les altres publicacions de la fitxa s'afegeixen
+amb la data i el títol del butlletí, i es deduplica per URL perquè les
+expansions de les files següents no tornin a afegir el que ja hi és.
+
+**Conseqüències.** Tres files del dataset que apunten a una fitxa de tres
+publicacions donen tres documents, no nou. I el títol que llegeix una persona
+(resum de l'ens) i el text que es transcriu parlen de la mateixa publicació.

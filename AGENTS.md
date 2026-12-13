@@ -143,10 +143,27 @@ l'anunci del BOP o del DOGC). El motor desplega aquestes fitxes:
   enllaçada en una pàgina del portal es llegeix i els seus anuncis passen a ser
   documents de la secció.
 - **Als tipus de `documents`**: una fila que apunta a una fitxa es desplega en
-  una fila per publicació. La primera conserva el títol i la data del dataset;
-  la resta porten la data i la descripció del butlletí.
+  una fila per publicació. Quan el dataset ja porta una fila per publicació
+  (totes a la mateixa fitxa), cada fila es queda la publicació del seu dia i
+  conserva el títol del dataset; les altres porten la data i la descripció del
+  butlletí. Així no es transcriu mai el text d'una aprovació inicial amb la
+  data d'una de definitiva.
 - **Als `exercicis`**: cada any té el seu `## Publicacions al butlletí` i els
   anuncis es transcriuen a `documents/`.
+
+No cal cap fitxa al mig per transcriure un anunci. Qualsevol enllaç d'una
+pàgina o d'una taula a una font oficial on viu el document compta com a
+document: el BOP de Barcelona (`bop.diba.cat/anunci/<id>`), el de Lleida
+(`bop.diputaciolleida.cat/.../donarEdicte`) i l'`ebop`, el de Girona
+(`ssl4.ddgi.cat`), el DOGC (`PdfProviderServlet`) i el CIDO. La llista és
+`FONTS_OFICIALS` a `extraccio.py`, i qui decideix si la URL és el document és el
+contingut, no el nom del fitxer.
+
+Dues coses queden fora a posta: la normativa de l'Estat al `boe.es` (la llei de
+bases del règim local no és un document de l'ajuntament i ompliria cada
+municipi amb la mateixa llei) i la closca del DOGC i l'eTauler, que són
+JavaScript i no es poden llegir. L'eTauler sí que es reconeix com a
+`sense-document` amb el motiu, perquè consti que hi és i que no s'hi pot entrar.
 
 L'anunci pot ser un PDF, un PDF sense extensió a la URL (el BOP de Lleida el
 serveix així) o una pàgina HTML que enllaca el PDF (el BOP de Barcelona). Tot
