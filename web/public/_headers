@@ -9,6 +9,15 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+
+# Cap codi de tercers, i el que ve del corpus es text: la web només carrega els
+# seus propis fitxers. `style-src` necessita `unsafe-inline` pels estils en
+# línia que genera Vue (amplades de barra), i `frame-src 'self'` és el visor de
+# PDF, que passa pel nostre proxy. Si algun dia cal una font o un domini de
+# dades nou, s'afegeix aquí i es prova: si falta, el navegador ho diu a la
+# consola i el desplegament queda trencat en silenci.
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'
 
 # El proxy de PDF només serveix documents oficials i no desa res.
 /api/pdf/*

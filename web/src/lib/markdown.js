@@ -11,16 +11,33 @@ import { reflueix } from './text.js'
 
 marked.use({ gfm: true, renderer: { html: () => '' } })
 
+// Els enllaços i les imatges surten del text dels documents, que ve de PDFs i
+// portals de tercers. `marked` ja no deixa passar HTML cru, però un enllaç
+// `javascript:` o `data:` sí que el generaria, i el document es pinta amb
+// `v-html`: seria codi de tercers corrent al nostre domini. Si l'esquema és
+// perillós, l'atribut queda neutre.
+const ATRIBUT_URL = /\b(href|src)="([^"]*)"/g
+const ESQUEMA_PERILLOS = /^(?:javascript|data|vbscript|file):/i
+
+function netaEnllacos(html) {
+  return html.replace(ATRIBUT_URL, (sencer, atribut, valor) => {
+    // Els navegadors ignoren espais i caràcters de control dins de l'esquema:
+    // `java\tscript:` també és javascript.
+    const net = valor.replace(/[\u0000-\u0020\u007f]/g, '').toLowerCase()
+    return ESQUEMA_PERILLOS.test(net) ? `${atribut}="#"` : sencer
+  })
+}
+
 const MARCAPAGINA =
   /\*\*\[[A-Z0-9-]+ · p\. (\d+)\]\*\*|<!--\s*pàgina(?: de l'escaneig)?\s+(\d+)[^>]*-->/g
 
 export function renderitza(text) {
   const cos = String(text ?? '').replace(/^---\n[\s\S]*?\n---\n/, '')
   const ambMarques = cos.replace(MARCAPAGINA, (_, a, b) => `§§PAGINA:${a ?? b}§§`)
-  return marked
+  return netaEnllacos(marked
     .parse(reflueix(ambMarques))
     .replace(
       /§§PAGINA:(\d+)§§/g,
       (_, p) => `<span class="marca-pagina" id="p${p}" data-pagina="${p}">pàg. ${p}</span>`
-    )
+    ))
 }

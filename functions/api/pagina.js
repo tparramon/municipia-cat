@@ -8,13 +8,14 @@
 // Només serveix pàgines dels portals de transparència i de les seus
 // electròniques que tinguem a la llista; no és un proxy obert. No es desa res:
 // es retorna l'HTML tal com arriba i prou.
+//
+// Es retorna com a `text/plain` i no com a `text/html` a posta: el consumidor
+// és la ingesta, que només vol el text, i així una pàgina dels portals no es
+// pot executar mai dins del nostre domini (seria un XSS al nostre origen).
 
-const HOSTS = [
-  'seu-e.cat',
-  'eadministracio.cat',
-  'eadministracio.cat',
-  'ajuntament.cat',
-]
+const HOSTS = ['seu-e.cat', 'eadministracio.cat', 'ajuntament.cat']
+
+const MAX_BYTES = 8 * 1024 * 1024
 
 function permes(url) {
   let desti
@@ -45,13 +46,24 @@ export async function onRequestGet({ request }) {
   if (!resposta.ok) {
     return new Response(`El portal ha respost ${resposta.status}`, { status: 502 })
   }
+  // `fetch` segueix les redireccions: cal comprovar on ha acabat, o un portal
+  // de la llista podria fer-nos servir qualsevol altre lloc.
+  if (!permes(resposta.url)) {
+    return new Response('Redirecció a un origen no permès', { status: 502 })
+  }
+
+  const mida = Number(resposta.headers.get('content-length') ?? 0)
+  if (mida > MAX_BYTES) {
+    return new Response('La pàgina supera els 8 MB', { status: 413 })
+  }
 
   const html = await resposta.text()
   return new Response(html, {
     headers: {
-      'content-type': 'text/html; charset=utf-8',
+      'content-type': 'text/plain; charset=utf-8',
       'cache-control': 'public, max-age=600',
       'access-control-allow-origin': '*',
+      'x-content-type-options': 'nosniff',
       'x-municipia-origen': resposta.url,
     },
   })
