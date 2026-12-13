@@ -262,7 +262,9 @@ transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
 El `resum` de cada municipi porta també el que necessita un agent per
 orientar-se sense llegir el corpus: `per_tipus` (documents amb text de cada
 tipus), `tipus_dominant` (el que en publica més), `actualitzat`,
-`seccions_amb_data` i `seccions_antigues`. `scripts/estadistiques.mjs` els
+`seccions_amb_data`, `seccions_antigues`, `actualitzat_propi` (la data que
+declara l'ajuntament, sense les seccions que s'omplen soles des d'un dataset) i
+`seccions_propies_amb_data`. `scripts/estadistiques.mjs` els
 agrega a `web/src/dades/estadistiques.json` per a la portada. L'informe d'OCR
 pendent, amb una fitxa per municipi, viu a `docs/ocr-pendents.md` i el genera
 `npm run informa:ocr` al repositori d'operació.

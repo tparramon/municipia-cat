@@ -286,9 +286,8 @@ function externUrl(d) {
             <a :href="seccio.url" target="_blank" rel="noopener">la font oficial ↗</a>.
           </template>
           <template v-else-if="seccio.estat === 'pagina-buida'">
-            La pàgina d'aquesta secció existeix al portal, però l'ajuntament no
-            hi ha publicat cap document ni cap text: només hi ha la descripció
-            de la plantilla. No comptem com a informació el que encara no hi és.
+            {{ seccio.motiu || 'La pàgina d\'aquesta secció existeix al portal, però no hi ha res publicat.' }}
+            No comptem com a informació el que encara no hi és.
             <a :href="seccio.url" target="_blank" rel="noopener">Comprova-ho al portal ↗</a>
           </template>
           <template v-else>

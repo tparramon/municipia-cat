@@ -319,8 +319,13 @@ for (const [ine, dadesMunicipi] of municipis) {
   let seccionsAmbPagina = 0
   let seccionsPaginaBuida = 0
   let seccionsTotals = 0
-  // Dates d'actualitzacio que declara el portal, una per seccio.
+  // Dates d'actualitzacio que declara el portal, una per seccio. Nomes de les
+  // pagines que tenen text: una pagina buida tambe porta data al peu (el
+  // portal la imprimeix amb la frase de plantilla) i, comptada, faria que un
+  // portal abandonat sembles actualitzat avui. Les propies (l'ajuntament) es
+  // guarden a part de les que posen les plataformes que li publiquen dades.
   const datesPortal = []
+  const datesPropies = []
   let documentsTotals = 0
   let paginesTotals = 0
   // Quants tipus de document diferents tenen contingut: la "varietat" d'un
@@ -520,7 +525,11 @@ for (const [ine, dadesMunicipi] of municipis) {
         // Data de la darrera actualitzacio que declara el portal. Es l'unic
         // senyal de manteniment: una seccio de 2017 diu mes que cap text.
         const actualitzat = pagina?.pagina?.data ?? null
-        if (actualitzat) datesPortal.push(actualitzat)
+        if (actualitzat && tePagina) {
+          datesPortal.push(actualitzat)
+          const font = pagina?.pagina?.font_ens ?? null
+          if (font && /^\s*propi/i.test(font)) datesPropies.push(actualitzat)
+        }
 
         seccions.push({
           id: seccio.id,
@@ -529,6 +538,10 @@ for (const [ine, dadesMunicipi] of municipis) {
           url: seccio.url.replace('{slug}', dadesMunicipi.slug),
           estat,
           actualitzat,
+          // Per que una pagina esta en blanc: el portal nomes te la frase de
+          // plantilla, o nomes remet a un altre lloc. La web ho diu amb les
+          // paraules del motiu, que es desa al document.
+          motiu: paginaBuida ? (pagina?.pagina?.motiu ?? null) : null,
           mode,
           n: nDocuments + nPortal,
           nPortal,
@@ -558,6 +571,25 @@ for (const [ine, dadesMunicipi] of municipis) {
     })
   }
 
+  // Paraules del municipi tal com les publica la web: cada text una vegada
+  // (un PDF que surt a dues seccions no compta doble). Es el numero que
+  // ensenya la portada; abans estava fixat a zero.
+  const vistos = new Set()
+  let paraulesTotals = 0
+  for (const familia of families) {
+    for (const bloc of familia.blocs) {
+      for (const seccio of bloc.seccions) {
+        for (const grup of seccio.grups) {
+          for (const doc of grup.documents) {
+            if (!doc.paraules || !doc.ruta || vistos.has(doc.ruta)) continue
+            vistos.add(doc.ruta)
+            paraulesTotals += doc.paraules
+          }
+        }
+      }
+    }
+  }
+
   const datesOrdenades = datesPortal.sort()
   const sortida = {
     slug: dadesMunicipi.slug,
@@ -575,6 +607,7 @@ for (const [ine, dadesMunicipi] of municipis) {
       pagina_buida: seccionsPaginaBuida,
       documents: documentsTotals,
       pagines: paginesTotals,
+      paraules: paraulesTotals,
       tipus: tipusAmbContingut.size,
       rpuc_documents: rpucDocuments,
       rpuc_expedients: rpucExpedients,
@@ -584,6 +617,10 @@ for (const [ine, dadesMunicipi] of municipis) {
       actualitzat: datesOrdenades.at(-1) ?? null,
       seccions_amb_data: datesOrdenades.length,
       seccions_antigues: datesOrdenades.filter((d) => d < '2019-01-01').length,
+      // El que declara el propi ajuntament, sense les pagines que s'omplen
+      // soles des d'un dataset (actes de la Generalitat, CIDO, Hisenda).
+      actualitzat_propi: [...datesPropies].sort().at(-1) ?? null,
+      seccions_propies_amb_data: datesPropies.length,
       // Repartiment per tipus (nomes compten documents amb text) i el tipus
       // que aquest ajuntament publica més, que es el que diu de que va el seu
       // portal. Es calcula aqui perque NOMS_TIPUS viu en aquest fitxer.

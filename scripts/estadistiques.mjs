@@ -61,6 +61,13 @@ const municipis = Object.entries(resum)
     actualitzat: r.actualitzat ?? null,
     anys_sense_actualitzar: anysDesDe(r.actualitzat),
     seccions_amb_data: r.seccions_amb_data ?? 0,
+    // L'activitat que depèn de l'ajuntament: les seccions que alimenta una
+    // plataforma (el dataset d'actes de la Generalitat, el CIDO, Hisenda) es
+    // refresquen totes soles i no diuen si el portal es manté.
+    actualitzat_propi: r.actualitzat_propi ?? null,
+    anys_sense_actualitzar_propi: anysDesDe(r.actualitzat_propi),
+    seccions_propies_amb_data: r.seccions_propies_amb_data ?? 0,
+    paraules: r.paraules ?? 0,
     seccions_antigues: r.seccions_antigues ?? 0,
     pct_antigues: r.seccions_amb_data
       ? Math.round(((r.seccions_antigues ?? 0) / r.seccions_amb_data) * 100)
@@ -98,7 +105,7 @@ const sortida = {
   totals: {
     documents: municipis.reduce((n, m) => n + m.documents, 0),
     pagines: municipis.reduce((n, m) => n + m.pagines, 0),
-    paraules: 0,
+    paraules: municipis.reduce((n, m) => n + m.paraules, 0),
     pagina_buida: municipis.reduce((n, m) => n + m.pagina_buida, 0),
     seccions: municipis.reduce((n, m) => n + m.seccions, 0),
   },
@@ -169,9 +176,21 @@ const sortida = {
       { etiqueta: '1/5 a la meitat', min: 21, max: 51 },
       { etiqueta: 'més de la meitat', min: 51, max: 101 },
     ]
+    // Per a la gràfica d'activitat: quants ajuntaments es van tocar per última
+    // vegada cada any, comptant només el que mantenen ells.
+    const perAny = new Map()
+    for (const m of municipis) {
+      if (!m.actualitzat_propi) continue
+      const any = m.actualitzat_propi.slice(0, 4)
+      perAny.set(any, (perAny.get(any) ?? 0) + 1)
+    }
     return {
       amb_data: ambData.length,
       sense_data: municipis.length - ambData.length,
+      amb_data_propia: municipis.filter((m) => m.actualitzat_propi).length,
+      per_any: [...perAny.entries()]
+        .map(([any, n]) => ({ any, municipis: n }))
+        .sort((a, b) => a.any.localeCompare(b.any)),
       franges: talls.map((t) => ({
         etiqueta: t.etiqueta,
         n: ambData.filter((m) => m.pct_antigues >= t.min && m.pct_antigues < t.max).length,
@@ -183,6 +202,14 @@ const sortida = {
   mes_parats: [...municipis]
     .filter((m) => m.pct_antigues !== null && m.seccions_amb_data >= 20)
     .sort((a, b) => b.pct_antigues - a.pct_antigues || b.seccions_antigues - a.seccions_antigues),
+  // Els que han tocat el portal més recentment, i els que fa més temps: la
+  // gràfica d'activitat municipal surt d'aquí.
+  mes_actius: [...municipis]
+    .filter((m) => m.actualitzat_propi && m.seccions_propies_amb_data >= 5)
+    .sort((a, b) => b.actualitzat_propi.localeCompare(a.actualitzat_propi)),
+  menys_actius: [...municipis]
+    .filter((m) => m.actualitzat_propi && m.seccions_propies_amb_data >= 5)
+    .sort((a, b) => a.actualitzat_propi.localeCompare(b.actualitzat_propi)),
   mes_portal_en_blanc: [...municipis].sort(
     (a, b) => b.portal_en_blanc - a.portal_en_blanc || b.pagina_buida - a.pagina_buida
   ),

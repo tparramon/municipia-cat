@@ -856,3 +856,35 @@ Tipografia única, Archivo (800 al wordmark, 700 als títols, 400 al text).
 no s'editen a mà; `npm run identitat` els torna a exportar i la CI comprova que
 no quedin desfasats. Les normes d'ús (marge, mides mínimes, fons) són a
 `identitat/README.md`, i qualsevol superfície nova ha de sortir d'aquí.
+
+## 39. Una pàgina en blanc no és activitat, encara que porti data
+
+**El problema.** La cobertura sortia alta en ajuntaments que no publiquen res:
+el portal escriu una descripció fixa a cada secció (la mateixa a tots els
+ajuntaments), i molts hi deixen només una frase de punter, una URL escrita tal
+qual o el botó d'indicadors. Com que el peu «Actualització: dd/mm/aaaa | Font:
+…» també hi és, aquelles pàgines comptaven com a text **i** com a manteniment.
+
+**Decisió.** Tres regles, a `ingest/municipia/portal.py`:
+
+1. **Navegació no és contingut.** Els paràgrafs que només són un enllaç o una
+   URL es descarten abans de decidir. Les frases de plantilla de l'AOC
+   («Les diverses formes de contactar…», «Dades que evaluen aspectes…») entren a
+   la llista de punters genèrics.
+2. **Una pàgina buida no compta com a data.** `resum_dates` mira només les
+   pàgines amb `estat: extret`. Sense això, un portal abandonat sortia
+   «actualitzat avui» perquè la pàgina buida d'actes de ple la refresca el
+   dataset de la Generalitat.
+3. **La data pròpia va separada de l'externa.** El peu diu qui alimenta la
+   secció: `Propi ens` o una URL (CIDO, presidència, Hisenda, AOC). El resum
+   desa `actualitzat_propi` i `seccions_propies_amb_data` a part d'
+   `actualitzat`/`actualitzat_extern`: les pàgines que s'omplen soles des d'un
+   dataset no diuen si l'ajuntament treballa.
+
+**Conseqüències.** `estadistiques.json` té el rànquing `mes_actius` /
+`menys_actius` i l'histograma `manteniment.per_any` (quants municipis van tocar
+el portal per última vegada cada any, comptant només el que mantenen ells), que
+és la base de la gràfica d'activitat. Les pàgines en blanc passen a
+`pagina-buida` amb el `motiu` (punter o plantilla) visible a la fitxa de la
+secció, i no compten a la cobertura. Al corpus: 863 pàgines més marcades com a
+buides, 543.451 → 531.722 paraules de pàgina.
