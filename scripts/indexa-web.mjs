@@ -323,6 +323,9 @@ for (const [ine, dadesMunicipi] of municipis) {
   const rpucExpedients = dadesMunicipi.tipus
     .filter((t) => t.id === 'planejament-rpuc')
     .reduce((n, t) => n + (t.resum?.expedients ?? 0), 0)
+  const rpucAmbText = dadesMunicipi.tipus
+    .filter((t) => t.id === 'planejament-rpuc')
+    .reduce((n, t) => n + (t.resum?.amb_text ?? 0), 0)
   for (const tipus of dadesMunicipi.tipus) {
     if (tipus.id === 'pagina-portal' || tipus.taula || tipus.mode === 'taula') continue
     // El RPUC tampoc no compta a `per_tipus`: la portada diu «què publica més
@@ -514,6 +517,7 @@ for (const [ine, dadesMunicipi] of municipis) {
       tipus: tipusAmbContingut.size,
       rpuc_documents: rpucDocuments,
       rpuc_expedients: rpucExpedients,
+      rpuc_amb_text: rpucAmbText,
       // Manteniment del portal: la data mes recent que declara, quantes
       // seccions en declaren una i quantes no s'han tocat des de 2019.
       actualitzat: datesOrdenades.at(-1) ?? null,

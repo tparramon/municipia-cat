@@ -90,6 +90,9 @@ const sortida = {
     municipis: ambRpuc.length,
     expedients: ambRpuc.reduce((n, [, r]) => n + (r.rpuc_expedients ?? 0), 0),
     documents: ambRpuc.reduce((n, [, r]) => n + (r.rpuc_documents ?? 0), 0),
+    // Quants dels documents del registre ja tenen el text transcrit. És la
+    // mesura honesta del que queda per fer: la resta són escaneigs.
+    amb_text: ambRpuc.reduce((n, [, r]) => n + (r.rpuc_amb_text ?? 0), 0),
   },
   pendents: totalPetits - municipis.filter((m) => (m.poblacio ?? 0) < 10000).length,
   totals: {

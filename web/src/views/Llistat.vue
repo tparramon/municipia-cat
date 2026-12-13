@@ -233,6 +233,12 @@ const maximDominant = computed(() => dominant.value[0]?.municipis ?? 0)
 // manteniment, amb noms i cognoms, que és el que fa clicar.
 const parats = computed(() => (estadistiques.mes_parats ?? []).slice(0, 8))
 
+// El planejament no ve del portal de l'ajuntament sinó del registre de la
+// Generalitat, i el tenen tots els municipis: és l'única cosa que es pot dir
+// dels 947 alhora. Es mostra a part perquè no es confongui amb el que publica
+// cada ajuntament.
+const rpuc = computed(() => estadistiques.rpuc ?? null)
+
 const manteniment = computed(() => estadistiques.manteniment ?? null)
 const maximManteniment = computed(() =>
   Math.max(...(manteniment.value?.franges ?? []).map((f) => f.n), 1)
@@ -422,6 +428,39 @@ function neteja() {
           contingut propi ({{ seccions.percent }}%). I
           {{ formataNombre(seccions.paginaBuida) }} ({{ seccions.percentBuida }}%)
           tenen la pàgina en blanc.
+        </p>
+      </article>
+
+      <article v-if="rpuc" class="visual ample">
+        <h2 class="subtitular">El planejament urbanístic de tots els municipis</h2>
+        <p class="visual-nota">
+          El POUM o les normes subsidiàries no els publica l'ajuntament: són al
+          Registre de Planejament Urbanístic de Catalunya, que és de la
+          Generalitat. Els hem indexat municipi a municipi, de manera que cada
+          fitxa en té el bloc, en tingui o no portal propi.
+        </p>
+        <ul class="xifres">
+          <li>
+            <span class="xifra mono">{{ formataNombre(rpuc.municipis) }}</span>
+            <span class="xifra-nom">municipis amb expedients al registre</span>
+          </li>
+          <li>
+            <span class="xifra mono">{{ formataNombre(rpuc.expedients) }}</span>
+            <span class="xifra-nom">expedients (plans, modificacions, PDU)</span>
+          </li>
+          <li>
+            <span class="xifra mono">{{ formataNombre(rpuc.documents) }}</span>
+            <span class="xifra-nom">documents enllistats, un a un</span>
+          </li>
+          <li>
+            <span class="xifra mono">{{ formataNombre(rpuc.amb_text ?? 0) }}</span>
+            <span class="xifra-nom">amb el text ja transcrit</span>
+          </li>
+        </ul>
+        <p class="visual-peu mono">
+          El planejament municipal és on hi ha els escaneigs: les NNSS dels
+          vuitanta no tenen capa de text. La transcripció hi va per tandes, i el
+          que queda pendent s'apunta a l'informe d'OCR.
         </p>
       </article>
 
@@ -1025,6 +1064,40 @@ function neteja() {
 .barra-valor {
   text-align: right;
   font-size: 0.78rem;
+}
+
+/* Quatre xifres grans: el planejament és igual a tots els municipis i el que
+   val la pena ensenyar és l'abast, no el rànquing. */
+.xifres {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1px;
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+
+.xifres li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.9rem 1rem;
+  background: var(--paper);
+}
+
+.xifra {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.xifra-nom {
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+  line-height: 1.35;
 }
 
 .visual-peu {
