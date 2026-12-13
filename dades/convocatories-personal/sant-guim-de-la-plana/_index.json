@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "25197",
+  "nom": "Sant Guim de la Plana",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://santguimplana.ddl.net",
+  "slug_portal": "santguimplana"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-ba351f",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-11-24",
+   "url": "https://cido.diba.cat/oposicions/13534059",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/202/202320208631.pdf",
+   "fitxer": "documents/CP-2023-ba351f.md",
+   "pagines": 2,
+   "paraules": 567,
+   "sha256": "d7ff880946b045f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-2865bf",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2023-02-17",
+   "url": "https://cido.diba.cat/oposicions/13534062",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13534062 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929541&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

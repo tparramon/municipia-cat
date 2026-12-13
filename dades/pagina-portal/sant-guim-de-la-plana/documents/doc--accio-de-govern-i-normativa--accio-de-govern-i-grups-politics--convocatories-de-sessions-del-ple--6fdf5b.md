@@ -1,0 +1,72 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6fdf5b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25197"
+titol: "CONVOCATÒRIA PLE SIGNADA 04032021.pdf"
+url: "https://seu-e.cat/documents/4938647/0/CONVOCAT%C3%92RIA+PLE+SIGNADA+04032021.pdf/a15ecb5c-1413-481d-b445-bc291e7f7217"
+data: "2021-03-04"
+pdf: "https://seu-e.cat/documents/4938647/0/CONVOCAT%C3%92RIA+PLE+SIGNADA+04032021.pdf/a15ecb5c-1413-481d-b445-bc291e7f7217"
+pagines: 1
+paraules: 292
+extraccio: "ocr"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+i
+
+AJUNTAMENT DE SANT GUIM DE LA PLANA
+la Segarra
+
+CONVOCATÒRIA
+
+Us convoco a la sessió ordinària del Ple de l'ajuntament de Sant Guim de la Plana que
+tindrà lloc el proper
+
+DIA: 4 de març de 2021
+
+HORA: 13.00
+LLOC: Sala de Plens de l'ajuntament de Sant Guim de la Plana
+
+ORDRE DEL DIA:
+
+A- PART RESOLUTIVA
+1.- APROVACIÓ DE LES ACTES ANTERIORS
+2.- ADJUDICACIÓ, SI S'ESCAU, DE L'ADJUDICACIÓ PER CONTRACTE MENOR
+D'OBRES PER LA MEMÒRIA TITULADA "PAVIMENTACIÓ DE DOS CARRER DEL
+MUNICIPI DE SANT GUIM DE LA PLANA"
+3.-APROVACIÓ —INICIAL DE 0—LA —ò MEMÒRIA —VALORADA —TITULADA
+"ARRANJAMENT Il AMPLIACIÓ DEL CARRER RAVAL DEL NUCLI DE SANT GUIM
+DE LA PLANA'.
+4.-APROVACIÓ INICIAL DE LA MEMÒRIA VALORADA TITULADA "PAVIMENTS A
+DIFERENTS INDRETS DEL NUCLI DE COMABELLA".
+5.-APROVACIÓ INICIAL DE LA MEMÒRIA TITULADA "PAVIMENTACIÓ DE
+L'ESPAI DEL CENTRE RECREATIU MUNICIPAL DE SANT GUIM DE LA PLANA"
+6.- APROVACIÓ INICIAL MEMÒRIA VALORADA TITULADA "RENOVACIÓ
+INSTAL.LACIONS ENLLUMENAT, TM SANT GUIM DE LA PLANA".
+7.- APROVACIÓ, SI S'ESCAU, DE LA DELEGACIÓ A LA DIPUTACIÓ DE LLEIDA
+DE LES FACULTATS QUE AQUEST AJUNTAMENT TÉ ATRIBUÍDES EN MATÈRIA
+DE RECAPTACIÓ EN VIA EXECUTIVA DE DETERMINATS INGRESSOS DE DRET
+PÚBLIC.
+8.- APROVACIÓ, SI S'ESCAU DE L'ACCEPTACIÓ DE L'HERÈNCIA L'ADQUISICIÓ
+GRATUITA AMB CONDICIÓ ONEROSA DE DOS BENS.
+
+B-PART DE CONTROL I INFORMES
+9.- DONAR COMPTE DELS DECRETS D'ALCALDIA
+10.-INFORMES D'ALCALDIA ::
+11.-PRECS I PREGUNTES
+
+L'alcalde 7
+dl —
+
+Josep Llobet Condal
+Sant Guim de la Plana, a la data de la signatura
+
+Ctra. De Guissona, 1 25211 SANT GUIM DE LA PLANA
+Tel. / Fax: 973 55 05 86
+
+ajuntament Qsantguimplana.ddl.net
+http://santguimplana.ddl.net
+

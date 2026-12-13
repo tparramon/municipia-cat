@@ -1,0 +1,72 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5c4fb3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25197"
+titol: "CONVOCATÒRIA PLE 25062021.pdf"
+url: "https://seu-e.cat/documents/4938647/0/CONVOCAT%C3%92RIA+PLE+25062021.pdf/4ae4167c-bc92-4e77-b685-0d7cd82cba6f"
+data: "2021-06-25"
+pdf: "https://seu-e.cat/documents/4938647/0/CONVOCAT%C3%92RIA+PLE+25062021.pdf/4ae4167c-bc92-4e77-b685-0d7cd82cba6f"
+pagines: 1
+paraules: 256
+extraccio: "ocr"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+ds"
+
+AJUNTAMENT DE SANT GUIM DE LA PLANA
+la Segarra
+
+CONVOCATÒRIA
+
+Us convoco a la sessió ordinària del Ple de l'ajuntament de Sant Guim de la Plana que
+tindrà lloc el proper
+
+DIA: 25 de juny de 2021
+HORA: 09.30
+LLOC: Sala de Plens de l'ajuntament de Sant Guim de la Plana
+
+ORDRE DEL DIA:
+
+A- PART RESOLUTIVA
+
+1.- APROVACIÓ DE L'ACTA ANTERIOR
+
+2.- APROVACIÓ INICIAL MEMÒRIA VALORADA TITULADA "ARRANJAMENT I
+AMPLIACIÓ DEL CARRER RAVAL DEL NUCLI DE SANT GUIM DE LA PLANA".
+
+3.- APROVACIÓ INICIAL MEMÒRIA VALORADA TITULADA "RENOVACIÓ
+INSTAL.LACIONS ENLLUMENAT, TM SANT GUIM DE LA PLANA".
+
+4.- APROVACIÓ DEL CONVENI CESSIÓ TERRENY.
+
+5.- APROVACIÓ DEL CONVENI DE COL-LABORACIÓ ENTRE EL DEPARTAMENT
+D'INTERIOR DE LA GENERALITAT DE CATALUNYA Il L'AJUNTAMENT DE SANT
+GUIM DE LA PLAN PER A LA SEVA ADHESIÓ A LA XARXA DE
+RADIOCOMUNICACIONS D'EMERGÈNCIES l SEGURETAT DE CATALUNYA
+(RESCAT) PER A LA COORDINACIÓ EN MATÈRIA DE PROTECCIÓ CIVIL
+
+6.- APROVACIÓ MODIFICACIÓ DE PRESSUPOST. EXPEDIENT DE MODIFICACIÓ
+DE CRÈDITS NÚM. 2/2021, EN LA MODALITAT DE SUPLEMENT DE CRÈDITS,
+FINANÇAT AMB CÀRREC AL ROMANENT LÍQUID DE TRESORERIA
+
+7 -DONAR COMPTE DEL DECRET D'ALCALDIA D'APROVACIÓ DE LA
+LIQUIDACIÓ DEL PRESSUPOST DE L'EXERCICI 2020.
+
+B-PART DE CONTROL I INFORMES
+
+8.- DONAR COMPTE DELS DECRETS D'ALCALDIA
+9.-INFORMES D'ALCALDIA
+10.-PRECS I PREGUNTES
+
+4
+
+Ctra. De Guissona, 1 25211 SANT GUIM DE LA PLANA
+Tel. / Fax: 9/3 55 05 86
+
+ajuntament QAsantguimplana.ddl.net
+http://santguimplana.ddi.net
+

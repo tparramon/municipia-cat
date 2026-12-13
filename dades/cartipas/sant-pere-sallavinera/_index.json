@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "08189",
+  "nom": "Sant Pere Sallavinera",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.sallavinera.cat",
+  "slug_portal": "santperesallavinera"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/santperesallavinera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-abcf96",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-07-07",
+   "url": "https://cido.diba.cat/normativa_local/15758738",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3487995",
+   "fitxer": "documents/CT-2025-abcf96.md",
+   "pagines": 3,
+   "paraules": 1245,
+   "sha256": "3a638dce41ef6c50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2019-c0c8d9",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-09-27",
+   "url": "https://cido.diba.cat/normativa_local/9204310",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&09/022019016128.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CT-2019-c0c8d9.md",
+   "pagines": 3,
+   "paraules": 1106,
+   "sha256": "edd09dc5231a5f1f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}

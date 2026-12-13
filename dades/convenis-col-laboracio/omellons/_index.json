@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "25153",
+  "nom": "Omellons",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.omellons.cat",
+  "slug_portal": "elsomellons"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/elsomellons/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2021-e9b483",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament dels Omellons, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Els Omellons en un context de control dels rebrots de la malaltia.",
+   "data": "2021-01-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1678/2021_5_1678_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1678/2021_5_1678_0.pdf",
+   "fitxer": "documents/CVL-2021-e9b483.md",
+   "pagines": 8,
+   "paraules": 4243,
+   "sha256": "57a65dfe823416c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

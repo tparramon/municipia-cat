@@ -1,0 +1,18 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+municipi: "25197"
+titol: "Òrgans de contractació"
+url: "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+data: "2017-04-06"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 86
+extraccio: "html"
+motor: "3"
+---
+PLE
+
+Les contractacions i les concessions de tota mena quan el seu import superi el 10% dels recursos ordinaris del pressupost i, en qualsevol cas, els 6.010.121,04 euros, i també els contractes i les concessions plurianuals quan la seva durada sigui superior a quatre anys i els plurianuals de menor durada quan l'import acumulat de totes les seves anualitats superi el percentatge indicat, referit als recursos ordinaris del pressupost del primer exercici i, en tot cas, quan sigui superior a la quantia assenyalada en aquesta lletra

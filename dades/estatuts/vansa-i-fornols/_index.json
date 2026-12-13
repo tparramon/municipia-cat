@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "25909",
+  "nom": "Vansa i Fórnols",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "http://vansafornols.ddl.net",
+  "slug_portal": "lavansaifornols"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/lavansaifornols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2005-3d3967",
+   "titol": "Estatuts d'Iniciatives i Serveis la Vansa i Fórnols, SL",
+   "data": "2005-02-22",
+   "url": "https://cido.diba.cat/normativa_local/130263",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2004_11_20041118_BOPL_20041118_037_037.pdf",
+   "fitxer": "documents/ET-2005-3d3967.md",
+   "pagines": 1,
+   "paraules": 1123,
+   "sha256": "1f43340adcbeff8b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
