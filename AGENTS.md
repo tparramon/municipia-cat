@@ -129,8 +129,30 @@ npm run exercicis
 ```
 
 Cada fitxer guarda la data de publicacio, si el portal el marca com a vigent i
-l'enllac a la fitxa oficial del CIDO. Aixo es el que fa que l'estructura accepti
-el pas del temps.
+l'enllac a la fitxa oficial del CIDO, i la llista de publicacions al butlletí
+amb el seu enllaç. Aixo es el que fa que l'estructura accepti el pas del temps.
+
+### Fonts enllaçades: el CIDO i els butlletins
+
+Molts ajuntaments no pengen la normativa al portal: pengen l'enllaç a una fitxa
+del CIDO (el cercador de la Diputació de Barcelona) i dins de la fitxa hi ha la
+taula de publicacions oficials (data, butlletí, número, descripció i enllaç a
+l'anunci del BOP o del DOGC). El motor desplega aquestes fitxes:
+
+- **A `pagina-portal`**: qualsevol fitxa `cido.diba.cat/normativa_local/<id>`
+  enllaçada en una pàgina del portal es llegeix i els seus anuncis passen a ser
+  documents de la secció.
+- **Als tipus de `documents`**: una fila que apunta a una fitxa es desplega en
+  una fila per publicació. La primera conserva el títol i la data del dataset;
+  la resta porten la data i la descripció del butlletí.
+- **Als `exercicis`**: cada any té el seu `## Publicacions al butlletí` i els
+  anuncis es transcriuen a `documents/`.
+
+L'anunci pot ser un PDF, un PDF sense extensió a la URL (el BOP de Lleida el
+serveix així) o una pàgina HTML que enllaca el PDF (el BOP de Barcelona). Tot
+ho resol `extraccio.documents_de`; no cal cap adaptador per butlletí. El camp
+`font.fitxa` de cada document guarda des de quina fitxa s'hi ha arribat, perquè
+la cadena portal → CIDO → butlletí sigui auditable.
 
 ### Llegibilitat
 

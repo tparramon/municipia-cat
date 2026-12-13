@@ -494,3 +494,79 @@ puja un commit, el `git push` del bucle es rebota i, com que el bucle no torna
 a llegir mai, es quedaria rebotat per sempre. Ara `publica()` reintenta un sol
 cop amb `git pull --rebase --autostash` i, si el rebase no va, l'avorta i ho
 deixa per a la tanda següent.
+
+## 26. El planejament urbanístic no és de l'ajuntament: és del RPUC, i hi va a tots
+
+**El problema.** La secció «Planejament urbanístic» del catàleg existeix a tots
+els 947 municipis i és buida a gairebé tots: l'ajuntament no hi penja el POUM ni
+les NNSS, perquè el planejament vigent es registra a la Generalitat, al Registre
+de Planejament Urbanístic de Catalunya (RPUC). Sense això, la secció que més
+distingeix un municipi d'un altre —què s'hi pot construir— no es pot ni llegir ni
+cercar.
+
+**Decisió.** S'ingereix el RPUC sencer, per municipi, i es desa com un tipus propi
+(`planejament-rpuc`) que penja de la secció estàndard
+`accio-de-govern-i-normativa/urbanisme/planejament-urbanistic`. Així tots els
+municipis tenen el mateix bloc, amb contingut o sense, i no cal inventar una
+secció nova per a uns quants.
+
+L'API és la del propi portal (Angular), sense autenticació:
+
+```
+/RPUC-portal/rest/consulta/basica?municipi=<INE>      expedients que l'afecten
+/RPUC-portal/rest/consulta/arbre?codiExpedient=<codi>  arbre de documents
+/RPUC-portal/rest/consulta/documents?documentId=<id>   el PDF
+```
+
+**Què es desa.** Metadades de cada expedient (instrument, tema, rang, vigència,
+data) i de cada document (nom, branca, enllaç al visor oficial del RPUC), i el
+text del PDF quan en té capa de text. Els PDFs no es guarden mai (invariant 1).
+
+**Dos detalls que estalvien molt d'espai i de feina:**
+
+1. **Els plans supramunicipals es transcreuen un sol cop.** Un pla territorial
+   afecta centenars de municipis; si es desés a cada carpeta, el mateix text
+   pesaria 400 vegades. Els documents d'expedients que no són del municipi van a
+   `dades/planejament-rpuc/_compartits/` i tots els índexs hi apunten.
+2. **Primer metadades, després text.** La metadada és barata (tres peticions per
+   municipi) i dona la base estructurada a tots els 947 de cop. El text és car
+   (desenes de milers de PDFs, alguns de centenars de pàgines) i es fa per tandes,
+   començant pels municipis ja ingerits. L'ordre és el que demana el producto:
+   primer saber què hi ha, després poder-lo cercar.
+
+**Conseqüències.** La fitxa de cada municipi ensenya els expedients que
+l'afecten, quins són seus i quins són supramunicipals, i enllaça al visor del
+RPUC, que és la font oficial. Quan el text s'ha pogut extreure, el document es
+llegeix i es cerca com qualsevol altre. L'endpoint del RPUC és intern del seu
+front-end: si canvia, es notarà perquè el crawler deixa d'escriure expedients.
+
+## 27. Una norma no és un document: és una fitxa amb les seves publicacions
+
+**El problema.** Mitja Catalunya penja la normativa al CIDO, el cercador de la
+Diputació de Barcelona. La pàgina del portal diu «Ordenances fiscals per a
+l'any 2026» i enllaca la fitxa; el text aprovat, però, no és a la fitxa: és a
+l'anunci del butlletí, i la fitxa n'apunta set (aprovació inicial, definitiva,
+correcció d'errades, modificació d'un preu públic...). Llegint només el portal,
+aquell municipi semblava que no publiqués res.
+
+**Decisió.** El motor desplega les fitxes del CIDO. Quan una pàgina del portal
+o una fila d'un dataset apunten a `cido.diba.cat/normativa_local/<id>`, es
+llegeix la taula d'adjunts de la fitxa i cada publicació (BOP de Barcelona, de
+Lleida, de Girona, DOGC o tauler electrònic) passa a ser un document del
+municipi, amb la seva data, el seu butlletí i la seva descripció. El text
+s'extreu amb el mateix motor que la resta: si l'anunci és un PDF amb capa de
+text, es llegeix; si és un escaneig, va a OCR.
+
+**Per què així i no d'una altra manera.** La fitxa és el mapa, no el destí: no
+es desa cap HTML del CIDO, només l'enllaç a la publicació oficial i el text
+transcrit (invariant 1). I no s'inventa cap jerarquia nova: la publicació és un
+document com qualsevol altre, de manera que la web, la cerca, el MCP i les
+estadístiques la tracten igual que un PDF penjat al portal.
+
+**Conseqüències.** Tres coses que abans no passaven: les ordenances fiscals tenen
+una entrada per any i butlletí (el 2026 de Santa Maria de Palautordera en té set,
+no una); les pàgines del portal que només eren un enllaç deixen de ser un forat;
+i `sense-document` vol dir de veritat que la fitxa no té cap publicació, no que
+no hàgim sabut seguir l'enllaç. El cost és que els identificadors dels documents
+del CIDO canvien (abans penjaven de la fitxa, ara de l'anunci): és un canvi de
+transcripció, i va en un commit propi.
