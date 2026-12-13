@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/laquar/govern-obert-i-transparencia/informacio-in
 data: "2025-04-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 331
+paraules: 207
 extraccio: "html"
 motor: "3"
 ---
@@ -23,16 +23,6 @@ Servei d'Assistència Municipal i Suport Estratègic - DPD ENS LOCALS
 
 Recinte Mundet. Ed Migjorn, bloc B, 2a. planta
 
-L’Ajuntament, mitjançant diferents sistemes de recollida d'informació en paper o format electrònic (instàncies, formularis, etc.), sol·licita als usuaris dades de caràcter personal, amb la finalitat de gestionar la seva sol·licitud d'acord amb la normativa de protecció de dades vigent.
-
 - Dret de ser informada: Informar de manera concisa, transparent, intel·ligible i de fàcil accés, amb un llenguatge clar i senzill.
 
 - Es requereix complimentar un model d'instància genèrica, per mitjà de la seu electrònica [http://www.laquar.cat/serveis-i-tramits/tramits-i-gestions/](http://www.laquar.cat/serveis-i-tramits/tramits-i-gestions/) o presencialment o per correu a l'Ajuntament de la Quar i caldrà acreditar-ne la identitat de la persona interessada.
-
-L’Ajuntament denegarà, motivadament, peticions d’exercicis de drets de cancel·lació o oposició, en algun dels supòsits següents:
-
-A l’hora d’exercir un d’aquests drets sobre fotografies o imatges captades per càmeres cal tenir en compte el següent:
-
-- Per tal d’aclarir possibles dubtes es recomana indicar un telèfon o adreça electrònica de contacte.
-
-- En alguns casos pot ser impossible materialment satisfer el dret d’accés. Per exemple, càmeres que visualitzen imatges, però no les graven, imatges ja eliminades o plànols on la identificació física no és possible

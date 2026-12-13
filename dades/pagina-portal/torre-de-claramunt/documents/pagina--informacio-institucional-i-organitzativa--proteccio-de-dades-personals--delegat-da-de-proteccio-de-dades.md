@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia/i
 data: "2026-01-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 524
+paraules: 513
 extraccio: "html"
 motor: "5"
 ---
-## Protecció de dades personals
-
 En diverses pàgines del web institucional de l’Ajuntament de La Torre de Claramunt, es sol·licita als usuaris dades de caràcter personal: nom, cognoms, adreça, etcètera, per tal de dur a terme la gestió o servei que han sol·licitat, i amb el compliment de les condicions de seguretat i confidencialitat que exigeix la legislació vigent en cada cas.
 
 Aquestes dades s’integren en els corresponents [fitxers de l’](http://www.apd.cat/ca/registre_resultats_public.php?registre%5Btipus_administracio%5D=-1&registre%5Bresponsable%5D=torre+de+claramunt&registre%5Bnif%5D=&registre%5Bnom%5D=&registre%5Baddr%5D=&registre%5Blocalitat%5D=&registre%5Bcp%5D=&registre%5Bprovincia%5D=-1&registre%5Bnom_fitxer%5D=&registre%5Bfinalitat%5D=&registre%5Btipus_diari%5D=-1&registre%5Bbutlleti%5D=&registre%5Bdata_pub%5D=&registre%5Blliure%5D=)Ajuntament de La Torre de Claramunt, d’acord amb la legislació o la normativa vigent en cada cas.
@@ -34,8 +32,6 @@ Respecte l’exercici d’aquests drets:
 • Dret de cancel·lació: Eliminar unes dades de la persona interessada
 
 • Dret d’oposició: Demanar que es deixin de tractar unes dades de la persona interessada
-
-Indicacions per a l’exercici d’aquests drets:
 
 • Es requereix omplir un model general de sol·licitud o instància i lliurar-lo presencialment a qualsevol oficina d’atenció ciutadana de l’ajuntament conjuntament amb una fotocòpia del DNI.
 

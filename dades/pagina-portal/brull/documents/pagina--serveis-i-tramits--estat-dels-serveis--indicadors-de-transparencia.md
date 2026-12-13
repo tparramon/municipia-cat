@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/serveis-i-tr
 data: "2026-11-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 131
+paraules: 125
 extraccio: "html"
 motor: "3"
 ---
-Com s'avalua la transparència d'aquesta administració?
-
 Portal de transparència de l’AOC
 
 Recurs “Gestió de la transparència municipal” de la Diputació de Barcelona.

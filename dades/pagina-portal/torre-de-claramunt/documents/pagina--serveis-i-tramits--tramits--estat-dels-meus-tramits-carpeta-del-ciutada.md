@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia/s
 data: "2023-12-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 121
+paraules: 120
 extraccio: "html"
 motor: "5"
 ---
@@ -28,5 +28,3 @@ El meu espai té com a objectiu donar resposta als següents objectius:
 - [Detall dels tràmits](https://suport-elmeuespai.aoc.cat/hc/ca/articles/5735329812509-Detall-dels-tr%C3%A0mits)
 
 - [Com puc editar els filtres per cercar una activitat en concret?](https://suport-elmeuespai.aoc.cat/hc/ca/articles/5735327538461-Com-puc-editar-els-filtres-per-cercar-una-activitat-en-concret-)
-
--

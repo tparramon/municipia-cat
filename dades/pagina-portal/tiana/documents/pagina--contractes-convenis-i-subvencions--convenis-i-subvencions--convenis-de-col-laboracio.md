@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tiana/govern-obert-i-transparencia/contractes-con
 data: "2026-11-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 2277
+paraules: 2234
 extraccio: "html"
 motor: "5"
 ---
@@ -58,8 +58,6 @@ motor: "5"
 - [Conveni regulador amb l'ACIST en matèria de promoció econòmica i del comerç local, any 2026. (Exp. 2165/2026)](https://seu-e.cat/documents/2558596/22061387/2165-2026.pdf/920a28d7-4cd3-497d-9753-6ac6df0dc91b)
 
 - [Conveni de col·laboració entre l'Àrea Metropolitana de Barcelona i l'Ajuntament de Tiana per a la instal·lació, l'explotació i el manteniment de punts de recàrrega per a vehicles elèctrics al seu municipi. Fotolineres (FEDER-AMB). (Exp. 2180/2020)](https://seu-e.cat/documents/2558596/22061387/2180-2023.pdf/533d3a68-7be5-44ae-99ba-bbdf711dd930)
-
-####
 
 #### 2025
 
@@ -139,170 +137,86 @@ motor: "5"
 
 - [Conveni de col·laboració entre l’Ajuntament de Tiana i l’Entitat Tiana Club de Petanca per a la promoció de l’esport de la petanca. (Exp. 4155/2025)](https://seu-e.cat/documents/2558596/20507883/4155_25.pdf/5f7b44e7-22bd-4cf0-8307-f8a9d364eb49)
 
-####
-
 #### 2024
-
--
 
 [Convenis de col·laboració entre l'Ajuntament de Tiana i les AFA del municipi. (Exp. 155/2024)](https://seu-e.cat/documents/2558596/18216156/155+conveni+signat+afas.zip/ed912574-3d2e-4d18-a92c-6d635a31eea4)
 
--
-
 [Conveni de col·laboració entre l'Ajuntament de Tiana i la Fundació Privada Món Clínic de Barcelona. (Exp. 177/2024)](https://seu-e.cat/documents/2558596/18216156/177+Conveni+Ajuntament+de+Tiana+i+Mo+n+Clinic.pdf/1e3235ff-799c-4233-b22e-16c735eafd66)
-
--
 
 [Conveni de delegació parcial de competències de l'Ajuntament de Tiana a favor del Consell Comarcal del Maresme, per la prestació del projecte "suport a l'area d'urbanisme sostenible" en el marc de la política activa d'ocupació, programa treball i formació per la convocatoria 2024 de les línies panp, prgc, mg52, dona i trans. (Exp. 220/2024)](https://seu-e.cat/documents/2558596/18216156/220+conveni+amb+consell+comarcal+programa+treball+i+formaci%C3%B3+2024.pdf/7c602ce4-2e80-4b53-a5dc-dd9cd1feb5cf)
 
--
-
 [Conveni de col·laboració entre l'Ajuntament de Tiana i el Consell Comarcal del Maresme per a l'execució/implementació del projecte Maresme EuroVelo 8. (Exp. 255/2024)](https://seu-e.cat/documents/2558596/18216156/255+conveni+Consell+Comarcal+Maresme+Eurovelo.pdf/cbd6219b-f079-46c7-b821-ba11a53d9d66)
-
--
 
 [Conveni de col·laboració entre l'Ajuntament de Tiana i l'entitat Penya Barcelonista de Tiana per l'autorització de l'ús de la Sala Sant Jordi i del Casal de Tiana. (Exp. 284/2024)](https://seu-e.cat/documents/2558596/18216156/284+Conveni+amb+la+penya+barcelonista%2C+utilitzaci%C3%B3+Sala+Sant+Jordi.pdf/a97728ae-9957-4ef4-9c09-1be3c949d21f)
 
--
-
 [Conveni per a la mutació demanial subjectiva de la finca de nova configuració situada al Camí els Frares propietat de l'Ajuntament de Tiana a favor de l'Àrea Metropolitana de Barcelona per a la promoció d’allotjaments dotacionals. (Exp. 468/2024)](https://seu-e.cat/documents/2558596/18216156/468+conveni+amb+l%27AMB+mutacio+Cami+dels+Frares+Tianapdf.pdf/6d27609a-df2b-45c7-93fc-a40052a0fb72)
-
--
 
 [Conveni entre l'Ajuntament de Tiana i Sociedad General de Aguas de Barcelona SAU (AGBAR) per a l'execució de les obres del pla operatiu de sequera. (Exp. 578/2024)](https://seu-e.cat/documents/2558596/18216156/578+Conveni+entre+l%E2%80%99Ajuntament+de+Tiana+i+SGAB%2C+SAU+per+a+l%E2%80%99execuci%C3%B3+d%E2%80%99obres+del+Pla+Operatiu+de+Sequera+reguladores+de+pressi%C3%B3.pdf/5f43cd52-5a10-4ec7-87f7-5c22b9710bd6)
 
--
-
 [Conveni de col·laboració i d’encàrrecs de gestió entre els ajuntaments de Cabrils, el Masnou, Montgat, Tiana, Tordera i Vilassar de Mar per a l’organització del Maresmúsic 2024, plataforma de suport de grups de música emergents i/o novells (20a edició). (Exp. 608/2024)](https://seu-e.cat/documents/2558596/18216156/608+Conveni+Maresmusic+2024.pdf/6c138a50-1fb6-4168-8441-325659761f75)
-
--
 
 [Conveni regulador de la col·laboració de l'Ajuntament de Tiana amb l'Associació de gent gran, jubilats i pensionistes de Tiana l'any 2024. (Exp. 671/2024)](https://seu-e.cat/documents/2558596/18216156/671+CONVENI+DE+COL%C2%B7LABORACI%C3%93+AMB+ENTITAT+ASSOCIACI%C3%93+DE+GENT+GRAN+ESPLAI+TIANA+ANY+2024.pdf/6385c538-6485-4ca3-96d2-30de75d9eb05)
 
--
-
 [Conveni de col·laboració amb l'entitat La Festa dels Racons per a l'organització de l'activitat de l'any 2024. (Exp. 880/2024)](https://seu-e.cat/documents/2558596/18216156/880+Conveni+de+col%C2%B7laboraci%C3%B3+amb+l%27Associaci%C3%B3+Festa+dels+Racons+2024.pdf/be7cee1c-1e5f-46a3-b8d5-11c976e43d67)
-
--
 
 [Conveni de col·laboració amb l'entitat Visigòdia per a l'organització del Festival Tiana Antica de l'any 2024. (Exp. 881/2024)](https://seu-e.cat/documents/2558596/18216156/881+Conveni+visigodia+2024.pdf/f19bb7c6-6404-49ac-99cd-585b999c872d)
 
--
-
 [Conveni de col·laboració amb l'entitat Colla de Diables Trempera Nostramo per l'any 2024. (Exp. 1101/2024)](https://seu-e.cat/documents/2558596/18216156/1101+Colla+de+Diables+Trempera+Nostramo+de+Tiana+2024.pdf/71646a09-895e-4c4e-bc49-fa84196c836b)
-
--
 
 [Conveni de col·laboració entre l'Ajuntament de Tiana i el col·lectiu Tiana Solidària. (Exp. 1175/2024)](https://seu-e.cat/documents/2558596/18216156/1175CONVENI+TIANA+SOLID%C3%80RIA+SIGNAT+2024.pdf/1403a01c-d3cc-464e-8336-a9e622b62336)
 
--
-
 [Conveni de col·laboració amb la Societat Coral Joventut Tianenca per l'any 2024 (Exp. 1179/2024)](https://seu-e.cat/documents/2558596/18216156/1179+conveni+amb+Societat+Coral+Joventut+Tianenca.pdf/a23d24f9-6aa5-4a5f-ba0b-d75ebfdad6c9)
-
--
 
 [Conveni de col·laboració entre l'Ajuntament de Tiana i les AFA de les escoles de primària per col·laborar en un casal d'estiu per a les famílies del municipi. (Exp. 1345/2024)](https://seu-e.cat/documents/2558596/18216156/1345+conveni+Casal+Estiu+2024.pdf/e6703e28-76c2-4e1b-b4bf-d6af2cfd0d5e)
 
--
-
 [Conveni entre el Consell Comarcal del Bages i l'Ajuntament de Tiana per a la cessió de l'ús del projecte GESCEM. (Exp. 1355/2024)](https://seu-e.cat/documents/2558596/18216156/1355+conveni+Consell+Comarcal+del+Bages.pdf/b8b42bc9-7560-4920-98f4-ebea4ba13e13)
-
--
 
 [Conveni de col·laboració entre l'Ajuntament de Tiana i l'Agrupament Escolta i Guia Roger de Flor. (Exp. 1801/2024)](https://seu-e.cat/documents/2558596/18216156/1801CONVEN+Agrupaci%C3%B3+Escolta+Roger+de+Flor.pdf/a5105acd-1a48-437a-80dc-ae4830e3b877)
 
--
-
 [Conveni de col·laboració amb l'entitat Agrupació Amics de la Sardana de Tiana per l'organització del festival d'estiu de cobles i compositors de l'any 2024. (Exp. 1847/2024)](https://seu-e.cat/documents/2558596/18216156/1847+conveni+amb+Agrupaci%C3%B3+amics+de+la+sardana+de+Tiana.pdf/efa7570b-6dcf-44ac-8fb2-643ce09751c7)
-
--
 
 [Conveni de col·laboració entre l'Ajuntament de Tiana i l'Associació Tiana Remeira per a l'autorització de l'ús d'una part de l'hort de l'escola Tiziana. (Exp. 2347/2024)](https://seu-e.cat/documents/2558596/18216156/2347+conveni+amb+Tiana+Remeiera.pdf/770e15b2-8715-463f-b418-10a92efa47a3)
 
--
-
 [Conveni de col·laboració entre l'Ajuntament de Tiana i la fundació Gresol Projecte Home. (Exp. 2350/2024)](https://seu-e.cat/documents/2558596/18216156/2350+conveni+fundaci%C3%B3+gresol.pdf/33c59c90-f13f-4347-a7c6-bd582e352421)
-
--
 
 [Conveni de col·laboració entre l'Ajuntament de Tiana i Escola Lola Anglada per al curs 2024-2025. (Exp. 2803/2024)](https://seu-e.cat/documents/2558596/18216156/2803+conveni+amb+escola+Lola+Anglada+utilitzaci%C3%B3+espais+esportius.pdf/51ec7fb5-e856-41bf-9aca-f441baaad0e4)
 
--
-
 [Conveni de col·laboració entre l'Ajuntament de Tiana i la Síndica Defensora de la Ciutadania. (Exp. 2867/2024)](https://seu-e.cat/documents/2558596/18216156/2867+conveni+amb+S%C3%ADndica+defensora+de+la+ciutadania.pdf/68fd3e9a-6fc6-40ec-9b4a-b0ee404dcd92)
-
--
 
 [Conveni de col·laboració amb l’entitat col·lectiu Tiana Solidària per l’organització del festival solitari de l’any 2024. (Exp. 3102/2024)](https://seu-e.cat/documents/2558596/18216156/3102+conveni+amb+Tiana+Solid%C3%A0ria+FESTIVAL.pdf/b4b9d5c0-a7ed-4073-bc09-0eb2edc8f653)
 
-####
-
 #### 2023
-
--
 
 [Conveni de col·laboració entre l'Ajuntament de Tiana i el Consell Comarcar del Maresme relatiu al programa Temps de Cures. (Exp. 3228/2023)](https://seu-e.cat/documents/2558596/18216151/3228-2023+conveni+amb+consell+comarcal+temps+de+cures+2024.pdf/4f7ade36-6e69-4078-baa1-a68015516a91)
 
--
-
 [Conveni bilateral entre l'Associació 'Pobles que Cuiden' i l'Ajuntament de Tiana. (Exp. 3417/2023) ](https://seu-e.cat/documents/2558596/18216151/3417+Conveni+bilateral+amb+l%27Associaci%C3%B3+Pobles+que+Cuiden.pdf/e8b8ff1f-e036-406f-947c-a8754b3f22d6)
-
-####
 
 #### 2022
 
--
-
 [Conveni entre l'Ajuntament de Tiana i AGBAR (Sorea) per a l'execució d'obres de millora. (Exp. 3188/2022) ](https://seu-e.cat/documents/2558596/18216146/3188-22+CONVENI+24-02-23+ENTRE+L%E2%80%99AJUNTAMENT+DE+TIANA+I+SOCIEDAD+GENERAL+DE+AGUAS.pdf/f5e44dc6-6699-4d5e-805b-eba8a53ed3bc)
-
-####
 
 #### 2021
 
--
-
 [Relació de convenis signats durant l'any 2021.](https://seu-e.cat/documents/2558596/18263855/convenis_2021.pdf/5b119025-256b-4b04-af2f-b549e0a5f088)
-
-####
 
 #### 2019
 
--
-
 [Relació de convenis signats durant l'any 2019.](https://seu-e.cat/documents/2558596/18263862/convenis_2019.pdf/51f1b153-93ee-4e36-bcc0-3f9d64a5ae7f)
-
-####
 
 #### 2017
 
--
-
 [Conveni de col·laboració entre l'Àrea Metropolitana de Barcelona i l'Ajuntament de Tiana per la millora de la seguretat i accessibilitat de la parada de bus del poliesportiu de Tiana.](https://seu-e.cat/documents/2558596/18216141/1446_Conveni+de+col%C2%B7laboraci%C3%B3+entre+l%27%C3%80rea+Metropolitana+de+Barcelona+i+l%27Ajuntament+de+Tiana.pdf/f00a57fa-20b2-44b2-92f1-61290d858de9)
-
--
 
 [Conveni de cooperació entre el Consell Comarcal del Maresme i l'Ajuntament de Tiana per a la realització de tractaments amb sabó fosfòric i oli de parafina enfront la mosca blanca (Dactylopius opuntiae) al municipi de Tiana.](https://seu-e.cat/documents/2558596/18216141/1089_Conveni+de+cooperaci%C3%B3+entre+el+Consell+Comarcal+del+Maresme+i+l%27Ajuntament+de+Tiana.pdf/e696bb2e-631f-46a1-a28d-094b8f00a111)
 
-####
-
 #### 2016
-
--
 
 [Conveni intermunicipal entre l'Ajuntament de Montgat i l'Ajuntament de Tiana per a l'organització de cursos de català per a adults.](https://seu-e.cat/documents/2558596/18216136/162_Conveni+intermunicipal+entre+l%27Ajuntament+de+Montgat+i+l%27Ajuntament+de+Tiana+per+a+l%27organitzaci%C3%B3+de+cursos+de+catal%C3%A0+per+a+adults.pdf/95e70ec1-be55-412a-8b42-2ce50d91440a)
 
--
-
 [Conveni de col·laboració entre l'Àrea Metropolitana de Barcelona i l'Ajuntament de Tiana per a la instal·lació i gestió de les marquesines a les parades d'autobús.](https://seu-e.cat/documents/2558596/18216136/184_Conveni+de+col%C2%B7laboraci%C3%B3+entre+l%27%C3%80rea+Metropolitana+de+Barcelona+i+l%27Ajuntament+de+Tiana+per+a+la+instal%C2%B7laci%C3%B3+i+gesti%C3%B3+de+les+marquesines+a+les+parades+d%27autob%C3%BAs.pdf/8d68e9e8-b287-41ed-98cb-28508000ad51)
-
--
 
 [Conveni de col·laboració entre la Diputació de Barcelona, els ajuntaments d'Alella, Argentona, Cabrera de Mar, Cabrils, Martorelles, Montornès del Vallès, Òrrius, Premià de Dalt, la Roca del Vallès, Santa Maria de Martorelles, Teià, Tiana, Vallromanes, Vilanova del Vallès i Vilassar de Dalt, el Consorci del Parc de la Serralada Litoral i l'Associació de Propietaris Forestals de la Serralada Litoral Central, per a l'aprovació i execució del Pla Marc de Restauració i Millora Forestal per a la prevenció d'incendis forestals.](https://seu-e.cat/documents/2558596/18216136/243_Conveni+de+col%C2%B7laboraci%C3%B3+entre+la+Diputaci%C3%B3+de+Barcelona%2C+els+ajuntaments.pdf/50d8ade0-eb58-45b3-873c-f1b42da7de71)
 
-####
-
 #### Altres
-
--
 
 [Conveni de col·laboració entre els ajuntaments de Tiana i Montgat regulador de diverses mesures de reciprocitat entre ambdós municipis.](https://seu-e.cat/documents/2558596/18263871/mesures_reciprocitat_ajuntaments_montgat_i_tiana.pdf/d6ce1821-ddd4-488d-b82c-966273ae5326)

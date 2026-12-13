@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-t
 data: "2025-08-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 177
+paraules: 175
 extraccio: "html"
 motor: "3"
 ---
 #### Dades d'emplenament del portal de transparència
 
 [Dades d'emplenament ](https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia)
-
-####
 
 #### Avaluació Infoparticipa
 
@@ -30,8 +28,6 @@ I aquí les notícies publicades a la web municipal:
 [Segell Infoparticipa - Web Oficial de l'Ajuntament de Susqueda](https://susqueda.cat/segell-infoparticipa/)
 
 [Distintiu Infoparticipa per quart any consecutiu (2024) - Web Oficial de l'Ajuntament de Susqueda](https://susqueda.cat/distintiu-infoparticipa-per-quart-any-consecutiu-2024/)
-
-####
 
 Síndic de Greuges
 

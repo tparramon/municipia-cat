@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elbrull/govern-obert-i-transparencia/informacio-i
 data: "2026-10-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 115
+paraules: 114
 extraccio: "html"
 motor: "3"
 ---
@@ -34,8 +34,6 @@ Codi comarca
 8102490004
 
 Província
-
-Barcelona
 
 Codi província
 

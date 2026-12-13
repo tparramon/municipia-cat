@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/informacio-in
 data: "2026-06-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 454
+paraules: 453
 extraccio: "html"
 motor: "5"
 ---
-Alcalde
-
 L'alcalde desenvolupa el seu càrrec d’alcalde de l’Ajuntament d’Abrera sense un règim de dedicació específic i, en conseqüència, sense percepció de retribucions ni alta a la Seguretat Social, però amb dret a percebre les indemnitzacions per assistència a sessions d’òrgans col·legiats municipals.
 
 Regidors i regidores

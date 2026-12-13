@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i
 data: "2026-08-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 527
+paraules: 522
 extraccio: "html"
 motor: "5"
 ---
@@ -21,23 +21,13 @@ Qui està considerat com a subjecte obligat?
 
 Estan obligats a relacionar-se a través de mitjans electrònics amb les administracions públiques:
 
--
-
 Les persones jurídiques.
-
--
 
 Les entitats sense personalitat jurídica.
 
--
-
 Els qui exerceixin una activitat professional per a la qual es requereix la col.legiació obligatòria, per als tràmits i actuacions que portin a terme amb les administracions públiques en l´exercici de l´activitat professional esmentada. En tot cas, dins d´aquest col.lectiu s´hi entenen inclosos els notaris i registradors de la propietat i mercantils.
 
--
-
 Els qui representin un interessat que estigui obligat a relacionar-se electrònicament amb l´Administració.
-
--
 
 Els empleats de les administracions públiques per als tràmits i actuacions que efectuïn amb elles per la seva condició d´empleat públic, tal com determini reglamentàriament cada Administració.
 

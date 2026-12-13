@@ -9,13 +9,11 @@ url: "https://seu-e.cat/ca/web/esplugacalba/govern-obert-i-transparencia/informa
 data: "2016-10-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 134
+paraules: 132
 extraccio: "html"
 motor: "3"
 ---
 D’acord amb l’acord de ple data 18 de juny de 2015, el Ple de l'Ajuntament celebrarà les sessions ordinàries amb una periodicitat trimestral
-
-Tinents d'alcalde
 
 Forme part del Ple
 

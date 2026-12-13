@@ -9,13 +9,11 @@ url: "https://seu-e.cat/ca/web/salasdepallars/govern-obert-i-transparencia/accio
 data: "2025-05-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 354
+paraules: 347
 extraccio: "html"
 motor: "5"
 ---
 ACORDS JUNTA DE GOVERN
-
-2018
 
 - Sessió 1: [8 de febrer de 2018](https://seu-e.cat/documents/3605136/19366990/ActaJG+01+08_febrer_2018_ordin.pdf/cf7e599a-ff45-4fb7-87a2-9fa1e47f6448)
 
@@ -35,8 +33,6 @@ ACORDS JUNTA DE GOVERN
 
 - Sessió 9: [27 de desembre de 2018](https://seu-e.cat/documents/3605136/19366990/ActaJG+09+27_desembre_2018_extraordin.pdf/9611ed55-a973-499f-b19f-58f8f37e7c81)
 
-2019
-
 - Sessió 1: [29 de gener de 2019](https://seu-e.cat/documents/3605136/19367009/ActaJG+01+29_gener_2019_extraordin.pdf/4cfa4957-7c58-465a-9c00-402dba90720b)
 
 - Sessió 2: [12 de març de 2019](https://seu-e.cat/documents/3605136/19367009/ActaJG+02+12_mar%C3%A7_2019_ordin.pdf/f93a1cb1-0e17-47f6-869c-9773f66464fe)
@@ -55,8 +51,6 @@ ACORDS JUNTA DE GOVERN
 
 - Sessió 9: [10 de desembre de 2019](https://seu-e.cat/documents/3605136/19367009/ActaJG+09+10_desembre_2019_extraordin.pdf/4ea978ca-fd2a-4b5f-9ed0-ba230b4a6095)
 
-2020
-
 - Sessió 1: [23 de gener de 2020](https://seu-e.cat/documents/3605136/19367014/ActaJG+01+23_gener_2020_extraordin.pdf/2a08bd62-ea03-48d2-b176-0811ba23b6dd)
 
 - Sessió 2: [19 de maig de 2020](https://seu-e.cat/documents/3605136/19367014/ActaJG+02+19_maig_2020_ordin.pdf/f02b579b-8cd6-424d-b863-70b8764f1b0d)
@@ -66,8 +60,6 @@ ACORDS JUNTA DE GOVERN
 - Sessió 4: [29 de setembre de 2020](https://seu-e.cat/documents/3605136/19367014/ActaJG+04+29_setembre_2020_ordin.pdf/570f4368-de59-4ed2-af33-7baabc97dba6)
 
 - Sessió 5: [26 de novembre de 2020](https://seu-e.cat/documents/3605136/19367014/ActaJG+05+26_novembre_2020_ordin.pdf/a24c1e28-a69c-4caf-91c6-e70dc81dc35a)
-
-2021
 
 - Sessió 1: [29 de gener de 2021](https://seu-e.cat/documents/3605136/19367019/ActaJG+01+29_gener_2021_ordin.pdf/c2520167-732c-428f-b85b-a32a49320340)
 
@@ -80,8 +72,6 @@ ACORDS JUNTA DE GOVERN
 - Sessió 5: [30 de juliol de 2021](https://seu-e.cat/documents/3605136/19367019/ActaJG+05+30_juliol_2021_ordin.pdf/a6a6b61c-cf5d-4cf6-b17d-49104db373fb)
 
 - Sessió 6: [5 d'octubre de 2021](https://seu-e.cat/documents/3605136/19367019/ActaJG+06+05_octubre2021_ordin.pdf/63b0757a-a07b-4d31-a5bb-17884bd5cd61)
-
-2022
 
 - Sessió 1: [20 de gener de 2022](https://seu-e.cat/documents/3605136/19367024/ActaJG+01+20_gener2022_ordin.pdf/2ba617c6-9ed9-43c2-ac32-628360d4d364)
 
@@ -97,8 +87,6 @@ ACORDS JUNTA DE GOVERN
 
 - Sessió 7: [20 de desembre de 2022](https://seu-e.cat/documents/3605136/19367024/ActaJG+07+20_desembre_ordin.pdf/22155910-ff65-43cf-8e3f-32764865495d)
 
-2023
-
 - Sessió 1: [25 d'abril de 2023](https://seu-e.cat/documents/3605136/19367029/ActaJG+01+25_abril2023_ordin.pdf/8ab50de4-107e-4cab-b48d-a381fc2d5727)
 
 - Sessió 2: [09 de maig de 2023](https://seu-e.cat/documents/3605136/19367029/ActaJG+02+09_maig2023_extraordin.pdf/7e85da39-35e9-45f5-937f-5d467849519c)
@@ -108,8 +96,6 @@ ACORDS JUNTA DE GOVERN
 - Sessió 4: [08 d'agost de 2023](https://seu-e.cat/documents/3605136/19367029/ActaJG+04+08_agost2023_ordin.pdf/9f8833aa-c862-46b5-ab9a-bc6dbc40d2e4)
 
 - Sessió 5: [5 de desembre de 202](https://seu-e.cat/documents/3605136/19367029/ActaJG+05+05_desembre2023_ordin.pdf/d85c6ae4-e45d-4253-adac-d76c20a8632b)3
-
-2024
 
 - Sessió 1: [18 de gener de 2024](https://seu-e.cat/documents/3605136/19367034/ActaJG+01+18_gener2024_extraordin.pdf/aceb13e3-b970-4779-b56b-8d386ea1eed0)
 

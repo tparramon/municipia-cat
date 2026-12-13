@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lapobladeclaramunt/govern-obert-i-transparencia/g
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 79
+paraules: 78
 extraccio: "html"
 motor: "5"
 ---
-.
-
 - [Descarrega Modificació de crèdit núm 1 2021](https://seu-e.cat/documents/2190725/0/Modificaci%C3%B3+de+cr%C3%A8dit+n%C3%BAm+1+2021/a2897e2d-7747-4277-aaf0-b5e962873a28)
 
 - [Descarrega Modificació de crèdit núm 2 2021](https://seu-e.cat/documents/2190725/0/Modificaci%C3%B3+de+cr%C3%A8dit+n%C3%BAm+2+2021/c7478284-bac6-4129-b767-9cb8126e2d42)

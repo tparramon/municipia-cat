@@ -9,13 +9,11 @@ url: "https://seu-e.cat/ca/web/tiana/govern-obert-i-transparencia/gestio-economi
 data: "2026-11-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 948
+paraules: 917
 extraccio: "html"
 motor: "5"
 ---
 ## 2026
-
--
 
 #### 1r Trimestre
 
@@ -29,8 +27,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/21847546/1t_2026_morositat.pdf/e9e8be3a-df12-42fd-8c3e-5de52b121606)
 
--
-
 #### 2n Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/21847546/2t_2026_capitols.pdf/d2a373b6-6a80-4912-bfdc-532270524e52)
@@ -42,8 +38,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/21847546/2t_2026_pmp.pdf/e752c14a-bfdf-4807-b183-c2cbcc8c07c2)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/21847546/2t_2026_morositat.pdf/4ab62f45-e450-4f34-abd0-dc744c146334)
-
--
 
 #### 3r Trimestre
 
@@ -61,8 +55,6 @@ motor: "5"
 
 ## 2025
 
--
-
 #### 1r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/19367809/1t_2025_capitols.pdf/0de6c119-d134-4d72-a691-d6c47067fce9)
@@ -74,8 +66,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/19367809/1t_2025_pmp.pdf/e958e6d1-e6ce-41cd-96aa-199e833f7c17)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/19367809/1t_2025_morositat.pdf/f46533c3-65f8-4e85-bff3-03f186448715)
-
--
 
 #### 2n Trimestre
 
@@ -89,8 +79,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/19367809/2t_2025_morositat.pdf/d041b0dd-4604-4446-bd9e-08e0df8dc326)
 
--
-
 #### 3r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/19367809/3t_2025_capitols.pdf/80020696-7ebd-44d8-a228-fa4dcbb7b5e2)
@@ -102,8 +90,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/19367809/3t_2025_pmp.pdf/7c202ed0-1735-4eff-82e2-f98cc98a5767)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/19367809/3t_2025_morositat.pdf/2230d8e3-49fb-492d-81d1-893a65d5091c)
-
--
 
 #### 4t Trimestre
 
@@ -121,8 +107,6 @@ motor: "5"
 
 ## 2024
 
--
-
 #### 1r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/17520281/1t_2024_capitols.pdf/681625f7-8668-4803-a956-503253fad1b5)
@@ -134,8 +118,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/17520281/1t_2024_pmp.pdf/e0b87e05-1c4d-43a8-a1b8-9b82006b1af6)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/17520281/1t_2024_morositat.pdf/04768137-2e2d-40e2-a50d-7095150f048b)
-
--
 
 #### 2n Trimestre
 
@@ -149,8 +131,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/17520281/2t_2024_morositat.pdf/e4ab638b-003e-4177-ac7a-eb2f2d4c2d9d)
 
--
-
 #### 3r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/17520281/3t_2024_capitols.pdf/ac5a0f64-b7b5-4dde-97e5-9825bd6d334d)
@@ -162,8 +142,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/17520281/3t_2024_pmp.pdf/563dfc55-69eb-4811-af13-493927af1445)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/17520281/3t_2024_morositat.pdf/4a655679-8ce7-4a67-a15e-e8c5cbf95693)
-
--
 
 #### 4t Trimestre
 
@@ -181,8 +159,6 @@ motor: "5"
 
 ## 2023
 
--
-
 #### 1r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782567/1t_2023_capitols.pdf/d489ae85-012a-4a69-b222-4c3c29909de0)
@@ -194,8 +170,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782567/1t_2023_pmp.pdf/cd2897a5-ad67-4d0b-b427-15e92c60e888)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782567/1t_2023_morositat.pdf/529e0d03-9ddb-4cf4-ba65-67d5e383b804)
-
--
 
 #### 2n Trimestre
 
@@ -209,8 +183,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782567/2t_2023_morositat.pdf/b088a9c1-9211-4658-b72d-f3e27bb2f33a)
 
--
-
 #### 3n Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782567/3t_2023_capitols.pdf/786de438-834c-435b-826d-62e4cfc62ded)
@@ -222,8 +194,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782567/3t_2023_pmp.pdf/9d501148-a556-4660-b0b3-5b88f906510c)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782567/3t_2023_morositat.pdf/c28c3429-6a9e-4f25-8204-972bd6fdfb7a)
-
--
 
 #### 4t Trimestre
 
@@ -241,8 +211,6 @@ motor: "5"
 
 ## 2022
 
--
-
 #### 1r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782562/1t_2022_capitols.pdf/5dd6781a-e06b-4872-8ac8-88955d5279e3)
@@ -254,8 +222,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782562/1t_2022_pmp.pdf/6ee963a5-6cd0-44c4-98fd-ca33656fa142)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782562/1t_2022_morositat.pdf/c35d311a-76d8-439d-b20c-a1e2894c41bc)
-
--
 
 #### 2n Trimestre
 
@@ -269,8 +235,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782562/2t_2022_morositat.pdf/9661436f-23ea-4b35-bd8b-8bca07d2deda)
 
--
-
 #### 3n Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782562/3t_2022_capitols.pdf/e0b0cfb8-ff6c-4f8b-a921-a44db34072b9)
@@ -282,8 +246,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782562/3t_2022_pmp.pdf/a50a70b7-2d45-4ca4-9248-f2c64208220e)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782562/3t_2022_morositat.pdf/2e87b6a8-2117-425b-a8eb-a03ac9111956)
-
--
 
 #### 4t Trimestre
 
@@ -301,8 +263,6 @@ motor: "5"
 
 ## 2021
 
--
-
 #### 1r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782557/1t_2021_capitols.pdf/c886893f-a055-4ef2-854c-ad2f2e3102be)
@@ -314,8 +274,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782557/1t_2021_pmp.pdf/dc32f14c-a013-4496-964d-5caf1195793f)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782557/1t_2021_morositat.pdf/5e85b43f-c585-40fe-b410-a355faf1aec5)
-
--
 
 #### 2n Trimestre
 
@@ -329,8 +287,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782557/2t_2021_morositat.pdf/cc031249-b014-40a7-b82d-7c74253e3700)
 
--
-
 #### 3n Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782557/3t_2021_capitols.pdf/6f76c829-d824-4823-8558-ac31f8e8b8f5)
@@ -342,8 +298,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782557/3t_2021_pmp.pdf/3e93289d-c7d6-4628-91d9-25db7fc0bacf)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782557/3t_2021_morositat.pdf/9d7017b3-8cb1-4a43-891e-9deb52c23837)
-
--
 
 #### 4t Trimestre
 
@@ -361,8 +315,6 @@ motor: "5"
 
 ## 2020
 
--
-
 #### 1r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782552/1t_2020_capitols.pdf/03078907-d12d-4fad-acc5-e0de93940754)
@@ -374,8 +326,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782552/1t_2020_pmp.pdf/fe410ce2-be28-4261-8dec-9058bc8d4151)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782552/1t_2020_morositat.pdf/c04ddbe7-7564-4f17-b338-e38010320ba2)
-
--
 
 #### 2n Trimestre
 
@@ -389,8 +339,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782552/2t_2020_morositat.pdf/4a9ce6e6-45e9-4c35-b5a5-5cfa30f8ecb9)
 
--
-
 #### 3n Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782552/3t_20_capitols.pdf/af6034e6-54a6-442d-a2ec-8eaada435799)
@@ -402,8 +350,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782552/3t_2020_pmp.pdf/9bc7c2ae-64ff-439a-8223-04e85c1e9ddb)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782552/3t_2020_morositat.pdf/8754743d-e3e4-48b6-be52-db768a4b863c)
-
--
 
 #### 4t Trimestre
 
@@ -421,8 +367,6 @@ motor: "5"
 
 ## 2019
 
--
-
 #### 1r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782547/execucio_capitols_2019_1t.pdf/1cc408ce-26a4-49ac-b681-a915b159ac76)
@@ -434,8 +378,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782547/pmp_2019_1t.pdf/b51fe1dd-6d1a-4ae4-b609-c0745eb35db7)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782547/informe_morositat_2019_1t.pdf/c7937823-017d-444a-8c2f-b907f81a72c1)
-
--
 
 #### 2n Trimestre
 
@@ -449,8 +391,6 @@ motor: "5"
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782547/informe_morositat_2019_2t.pdf/3cf95d13-c382-4c37-a369-ee4bb1b1b9b7)
 
--
-
 #### 3r Trimestre
 
 - [Estat d'execució de despeses i ingressos per capítols](https://seu-e.cat/documents/2558596/16782547/execucio_capitols_2019_3t.pdf/b959686f-de3d-4ad3-9682-32ff07b6d797)
@@ -462,8 +402,6 @@ motor: "5"
 - [Termini de pagament a proveïdors](https://seu-e.cat/documents/2558596/16782547/pmp_2019_3t.pdf/6341255c-310c-4ef1-917a-30321153dfc0)
 
 - [Informe de morositat](https://seu-e.cat/documents/2558596/16782547/informe_morositat_2019_3t.pdf/cc166898-8ccf-4b48-bbe9-a7ad25da1a90)
-
--
 
 #### 4t Trimestre
 

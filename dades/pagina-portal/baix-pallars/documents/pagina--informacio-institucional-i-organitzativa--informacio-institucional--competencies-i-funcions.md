@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/informac
 data: "2019-03-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 466
+paraules: 388
 extraccio: "html"
 motor: "3"
 ---
@@ -25,19 +25,9 @@ L'article 84.2 de l'Estatut d'Autonomia de Catalunya de 2006 estableix que els g
 
 - L'ordenacií i la gestió del territori, l'urbanisme i la disciplina urbanística i la conservació i el manteniment dels béns de domini públic local.
 
-- L'ordenació i la prestació de serveis bàsics a la comunitat.
-
-- La protecció civil i la prevenció d'incendis.
-
 - La circulació i els serveis de mobilitat i la gestió del transport de viatgers municipals.
 
 - La regulació de l'establiment d'autoritzacions i promocions de tot tipus d'activitats económiques, especialment de caràcter comercial, artesanal i turístic i foment de l'ocupació.
-
-- La formulació i la gestió de polítiques per a la protecció del medi ambient i el desenvolupament sostenible.
-
-- La regulació i la prestació dels serveis d'atenció a les persones, dels serveis socials públics d'assistència primària i foment de les polítiques d'acolliment dels immigrants.
-
-- La regulació de l'establiment d'infraestructures de telecomunicacions i prestació de serveis de telecomunicacions.
 
 - ... entre d'altres.
 

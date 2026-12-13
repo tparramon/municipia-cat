@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i
 data: "2022-11-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 167
+paraules: 142
 extraccio: "html"
 motor: "5"
 ---
@@ -17,12 +17,8 @@ L'Ajuntament posa a disposició de les empreses el servei de facturació electr�
 
 Podeu accedir-hi mitjançant la plataforma E-FACT, que posa a disposició de les administracions públiques catalanes i dels seus proveïdors sistemes d'emissió, recepció i intercanvi de factures electròniques.
 
-Beneficis per a les empreses:
-
 - Intercanvi de la informació sense error entre l’Administració i proveïdors (les dades originals arriben a destí per mitjans electrònics sense cap tipus d’entrada manual).
 
 - Registre d’entrada de les factures electròniques per part de les administracions en un termini màxim de 24h des del seu lliurament, així com la reducció dels temps de tramitació.
 
 - Com a proveïdors disposareu de totes les garanties en la recepció i registre de les factures i podreu agilitzar l’inici de còmput dels terminis de cobrament.
-
-- Estalvi de costos en la generació i emissió de factures en format electrònic enlloc de la factura en paper.

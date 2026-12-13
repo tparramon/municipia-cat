@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/informacio-inst
 data: "2026-02-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 579
+paraules: 574
 extraccio: "html"
 motor: "3"
 ---
-## Protecció de dades personals
-
 En diverses pàgines del web institucional de l’Ajuntament de Gaià, es sol·licita als usuaris dades de caràcter personal: nom, cognoms, adreça, etcètera, per tal de dur a terme la gestió o servei que han sol·licitat, i amb el compliment de les condicions de seguretat i confidencialitat que exigeix la legislació vigent en cada cas.
 
 Aquestes dades s’integren en els corresponents fitxers de l’Ajuntament de Gaià, d’acord amb la legislació o la normativa vigent en cada cas.

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/informacio
 data: "2026-11-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 2726
+paraules: 2712
 extraccio: "html"
 motor: "3"
 ---
@@ -28,8 +28,6 @@ Normativa sectorial.
 El municipi, per a la gestió dels seus interessos i en l'àmbit de les seves competències, pot promoure activitats i prestar els serveis públics que contribueixin a satisfer les necessitats i les aspiracions de la comunitat veïnal.
 
 Aquestes competències municipals i locals estan regulades per la Llei orgànica 6/2006, de 19 de juliol, per la qual s'aprova l'Estatut d'autonomia de Catalunya; per la Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local; i pel Reial decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya.
-
-Competències pròpies
 
 Competències impròpies
 
@@ -80,8 +78,6 @@ Les competències locals es determinen d'acord amb el que disposen els articles 
 ## Llei de bases del règim local (7/1985)
 
 ### Article 7
-
-Les competències de les entitats locals són pròpies o atribuïdes per delegació.
 
 Les competències pròpies dels municipis, les províncies, les illes i altres entitats locals territorials només poden ser determinades per llei, i s'exerceixen en règim d'autonomia i sota la responsabilitat d'aquestes, atenent sempre la coordinació en la seva programació i execució amb les altres administracions públiques.
 

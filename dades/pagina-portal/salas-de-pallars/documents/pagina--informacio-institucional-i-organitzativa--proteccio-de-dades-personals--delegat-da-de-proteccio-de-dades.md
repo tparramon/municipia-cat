@@ -9,38 +9,22 @@ url: "https://seu-e.cat/ca/web/salasdepallars/govern-obert-i-transparencia/infor
 data: "2025-05-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 87
+paraules: 68
 extraccio: "html"
 motor: "5"
 ---
-Nom de l'ens
-
 Ajuntament de Salàs de Pallars
-
-Unitat encarregada
 
 Ajuntament
 
-Correu electrònic
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
-
-Telèfon
-
 973676003
 
-Adreça postal
-
 Carrer Bon Jesús,47, 25693
-
-Observacions
 
 - Informar i assessorar el responsable o l'encarregat i els treballadors de l'Ajuntament sobre les obligacions que imposa la normativa de protecció de dades.
 
 - Supervisar que es compleix la normativa.
 
 - Assessorar respecte de l'avaluació d'impacte de la normativa de protecció de dades.
-
-- Cooperar amb l'autoritat de control.
 
 - Actuar com a punt de contacte per a qüestions relatives al tractament.

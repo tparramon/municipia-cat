@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i
 data: "2026-12-13"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 54
+paraules: 52
 extraccio: "html"
 motor: "5"
 ---
@@ -22,8 +22,6 @@ Ajuntament de Tavèrnoles
 Plaça de l'Església, 1
 
 08519 Tavèrnoles
-
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 938887308
 

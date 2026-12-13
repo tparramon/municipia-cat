@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/s
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 66
+paraules: 60
 extraccio: "html"
 motor: "3"
 ---
-Com s'avalua la transparència d'aquesta administració?
-
 [Portal de transparència de l’AOC.](https://public.tableau.com/app/profile/seu.e/viz/SEU-E-Emplenament/Estadstiquesdetalladesemplenament)
 
 [Informe d'autoavaluació del compliment normatiu en matèria de transparència - Fase 5 a 04/08/2026](https://seu-e.cat/documents/1455031/21664379/AutoavaluacioTransparencia_260804+Les+Planes.pdf/519d9d58-7303-4a9e-88ba-8d8ab6cc7080)

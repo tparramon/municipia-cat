@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santmartisesgueioles/govern-obert-i-transparencia
 data: "2026-03-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 17
+paraules: 14
 extraccio: "html"
 motor: "5"
 ---
 L'ajuntament no disposa d'actes administratius amb incidència al domini public i als serveis públics.
-
-Disculpeu les molèsties.

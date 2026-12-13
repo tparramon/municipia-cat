@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santafedelpenedes/govern-obert-i-transparencia/ac
 data: "2026-11-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 288
+paraules: 284
 extraccio: "html"
 motor: "5"
 ---
-2026
-
 - [2 de novembre (Sorteig mesa electoral Eleccions Generals)](https://seu-e.cat/documents/9554567/20652003/ORDRE+del+dia+PLE+%2810%29.pdf/e9b853c2-91ea-49b4-a32f-d6b24d069e09)
 
 - [26 d'octubre (Ple ordinari)](https://seu-e.cat/documents/9554567/20652003/ORDRE+del+dia+PLE+%289%29.pdf/37994c75-864d-4c26-b809-8786bf9b060e)
@@ -35,8 +33,6 @@ motor: "5"
 
 - [2 de febrer (Ple ordinari)](https://seu-e.cat/documents/9554567/20652003/ORDRE+del+dia+PLE+%281%29.pdf/f15b519d-0219-4205-8463-f623c9d38b23)
 
-2025
-
 - [15 de desembre (Ple ordinari)](https://seu-e.cat/documents/9554567/20651263/ORDRE+del+dia+PLE+%289%29.pdf/0503f159-e06e-484a-988b-b40c40a9c04c)
 
 - [22 d'octubre (Ple ordinari)](https://seu-e.cat/documents/9554567/20651263/ORDRE+del+dia+PLE+%288%29.pdf/f4bf8a75-df52-4123-a18e-355500f64ec0)
@@ -54,8 +50,6 @@ motor: "5"
 - [10 de febrer (Ple ordinari)](https://seu-e.cat/documents/9554567/20651263/ORDRE+del+dia+PLE+%282%29.pdf/038e3e48-f548-42a6-8536-357e6ea41e91)
 
 - [27 de gener (Ple extraordinari)](https://seu-e.cat/documents/9554567/20651263/ORDRE+del+dia+PLE+%281%29.pdf/6b39551c-35da-4162-b188-6d496e738445)
-
-2024
 
 - [23 de desembre (Ple ordinari)](https://www.seu-e.cat/documents/9554567/19326269/ORDRE+del+dia+PLE%2812%29.pdf/cbde6661-e6f0-437a-8e3f-032ab6e6c552)
 
@@ -80,8 +74,6 @@ motor: "5"
 - [19 de febrer (Ple ordinari)](https://www.seu-e.cat/documents/9554567/19326269/ORDRE+del+dia+PLE%282%29.pdf/5e5cd3ba-a440-42ea-b4fd-32ef3ebfb522)
 
 - [22 de gener (Ple extraordinari)](https://www.seu-e.cat/documents/9554567/19326269/ORDRE+del+dia+PLE%281%29.pdf/de61917d-54ac-43c0-b46f-c27d46685c8f)
-
-2023
 
 - [13 de desembre (Ple extraordinari)](https://seu-e.cat/documents/9554567/20656760/ORDRE+del+dia+PLE+%2815%29.pdf/dd537119-a113-44c2-856d-9aff018fac4b)
 

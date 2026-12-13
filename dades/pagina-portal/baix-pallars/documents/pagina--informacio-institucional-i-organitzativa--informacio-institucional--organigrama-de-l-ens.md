@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/informac
 data: "2023-06-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 316
+paraules: 310
 extraccio: "html"
 motor: "3"
 ---
 Alcaldessa
 
 Anna Sentinella Amengual
-
-Tinents d'alcalde
 
 1r. Tinent d'alcalde: David Saro Arroyo
 
@@ -66,8 +64,6 @@ Elisabet Creus Bellmunt
 Regidoria d'acció rural i medi ambient
 
 Elisabet Creus Bellemunt
-
-Comissió Especial de Comptes
 
 Presidenta: Alcaldessa Anna Sentinella Amengual
 

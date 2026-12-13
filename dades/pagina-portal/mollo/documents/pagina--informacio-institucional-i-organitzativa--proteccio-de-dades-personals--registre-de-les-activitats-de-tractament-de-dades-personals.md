@@ -9,15 +9,13 @@ url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/informacio-ins
 data: "2022-09-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 4248
+paraules: 4103
 extraccio: "html"
 motor: "5"
 ---
 Consulta el Registre d'Activitats de Tractament a l'arxiu adjunt.
 
 Registre d’activitats de tractament – Ajuntament de Molló
-
-Compliment de l’article 30 del Reglament (UE) 2016/679 del Parlament Europeu i del Consell , de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades i de l’article 31 de la Llei Orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals.
 
 Data creació: Setembre 2022
 
@@ -29,8 +27,6 @@ Data creació: Setembre 2022
 | Dades de contacte |  |
 | Delegat de protecció de dades | Servei d’Assistència i Cooperació als Municipis de la Diputació de Girona |
 | Dades de contacte | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-
-ÒRGANS DE GOVERN
 
 |  |  |
 | --- | --- |
@@ -456,12 +452,3 @@ REGISTRE I SERVEIS ALS USUARIS DE LA BIBLIOTECA
 | Transferències internacionals | No es preveuen |
 
 - [Descarrega Registre de les activitats de tractament de dades](https://seu-e.cat/documents/609853/0/Registre+de+les+activitats+de+tractament+de+dades/dcbf3c68-2b49-4a58-b4e1-84b6662c827d)
-
-|  |  |
-| --- | --- |
-| Responsable del tractament | Ajuntament de Molló |
-| Dades de contacte | C/ Sant Sebastià, 2 Telèfon: 972 740 387 a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Representant del responsable | Josep Coma Guitart |
-| Dades de contacte |  |
-| Delegat de protecció de dades | Servei d’Assistència i Cooperació als Municipis de la Diputació de Girona |
-| Dades de contacte | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |

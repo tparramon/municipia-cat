@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/informacio
 data: "2026-12-13"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 74
+paraules: 73
 extraccio: "html"
 motor: "3"
 ---
@@ -38,8 +38,6 @@ Codi comarca
 8100750006
 
 Província
-
-Barcelona
 
 Codi província
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lapobladeclaramunt/govern-obert-i-transparencia/s
 data: "2024-03-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 347
+paraules: 346
 extraccio: "html"
 motor: "5"
 ---
@@ -46,8 +46,6 @@ La sol·licitud pot ser no admessa en els supòsits següents:
 - Informació en fase d’elaboració i no publicada.
 
 - Les consultes jurídiques o peticions d’informes o dictàmens, sens perjudici dels supòsits de consulta o orientació.
-
-Normativa
 
 [Llei 19/2014, de 29 de desembre, de Transparència, accés a la informació pública i bon govern.](https://portaljuridic.gencat.cat/ca/document-del-pjur/?documentId=680124)
 

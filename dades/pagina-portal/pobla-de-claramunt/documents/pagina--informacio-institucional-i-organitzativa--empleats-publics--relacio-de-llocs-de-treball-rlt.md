@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/lapobladeclaramunt/govern-obert-i-transparencia/i
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 5
+paraules: 4
 extraccio: "html"
 motor: "5"
 ---
-.
-
 - [Descarrega RLT 2019.pdf](https://seu-e.cat/documents/2190725/4563154/RLT+2019.pdf/8ed3de65-f0e2-4ef3-a8cb-9451255d68a8)

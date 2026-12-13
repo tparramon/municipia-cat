@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-eco
 data: "2026-03-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 350
+paraules: 342
 extraccio: "html"
 motor: "5"
 ---
@@ -17,19 +17,11 @@ En aquest apartat s'informa del compliment dels objectius derivats de la normati
 
 A continuació podeu consultar els informes trimestrals d’intervenció emesos al Ministeri d’Hisenda i Administracions Públiques (MINHAP).
 
-2025
-
 - [Informe intervenció amb relació al compliment d'estabilitat pressupostària 2024](https://seu-e.cat/documents/2691568/5458560/2025-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/90a573d8-7c8c-40e1-9c5f-1e391768b064)
-
-2024
 
 - [Informe intervenció amb relació al compliment d'estabilitat pressupostària 2024](https://seu-e.cat/documents/2691568/5458560/informe-compliment-estabilitat-pressupostaria-2024.pdf/df2752fc-f136-4375-908e-1899f2be1a16)
 
-2023
-
 - [Informe intervenció amb relació al compliment d'estabilitat pressupostària 2023](https://seu-e.cat/documents/2691568/5458560/informe-compliment-estabilitat-pressupostaria-2023.pdf/0746c9b4-9c19-4fb7-98c9-0a330b5e8a38)
-
-2022
 
 - [Execucions 4t trimestre 2022](https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2022.pdf/26f07da2-392b-4cfe-a4f7-066e16fb992d)
 
@@ -38,8 +30,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 - [Execucions 2n trimestre 2022](https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2022.pdf/40c56b0b-eb7a-4c86-8daa-e4f5d02c14d1)
 
 - [Execucions 1r trimestre 2022](https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2022.pdf/7cbb57ef-b8fb-4879-a94f-3b2cb446e81f)
-
-2021
 
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2021](https://seu-e.cat/documents/2691568/5458560/2021-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/d1d65bfd-e6b3-4540-8acb-b31fd524cd60)
 
@@ -51,8 +41,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 
 - [Execucions 1r trimestre 2021](https://seu-e.cat/documents/2691568/5458560/1trimestre2021-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/15d19443-c1c9-42cf-96c6-b5396e7c46b3)
 
-2020
-
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2020](https://seu-e.cat/documents/2691568/5458560/2020-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/966f04b2-40b0-4a27-bcc5-b0f578b2ae00)
 
 - [Execucions 4t trimestre 2020](https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2020.pdf/ac157e26-cc92-481b-8e6c-efe955651f5a)
@@ -63,8 +51,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 
 - [Execucions 1r trimestre 2020](https://seu-e.cat/documents/2691568/5458560/1trimestre2020-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/8262d47f-3f37-44d8-8bb5-de9ad80b1279)
 
-2019
-
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2019](https://seu-e.cat/documents/2691568/5458560/2019-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/52148970-9428-42a8-b2a2-37aba3d0050f)
 
 - [Execucions 4t trimestre 2019](https://seu-e.cat/documents/2691568/5458560/4trimestre2019-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/3115d433-5a90-468d-b57b-f45e79c8eaf2)
@@ -74,8 +60,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 - [Execucions 2n trimestre 2019](https://seu-e.cat/documents/2691568/5458560/2trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/7a8b0ca3-c541-434a-b6be-10c92e409a60)
 
 - [Execucions 1r trimestre 2019](https://seu-e.cat/documents/2691568/5458560/1trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/8a7f776f-d28f-4925-ba82-2b7e7bf5998e)
-
-2018
 
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2018](https://seu-e.cat/documents/2691568/5458560/2018-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/10070098-e628-463f-8ee5-3615152e93a1)
 
