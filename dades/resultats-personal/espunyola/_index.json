@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08078",
+  "nom": "Espunyola",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.diba.es/municipis/munview.asp?Ine=08078&Vista=1"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-3b6525",
+   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2024",
+   "data": "2025-01-21",
+   "url": "https://cido.diba.cat/oposicions/18682150",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3718048",
+   "fitxer": "documents/RP-2025-3b6525.md",
+   "pagines": 8,
+   "paraules": 3170,
+   "sha256": "770743eb4bccde00",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-abb235",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-05-02",
+   "url": "https://cido.diba.cat/oposicions/13573120",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3245442",
+   "fitxer": "documents/RP-2023-abb235.md",
+   "pagines": 3,
+   "paraules": 1133,
+   "sha256": "f961f15cdc7ac56b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-125d79",
+   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2022",
+   "data": "2022-06-28",
+   "url": "https://cido.diba.cat/oposicions/13515536",
+   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2939/Inst%C3%A0ncia_al_Espunyola.pdf",
+   "fitxer": "documents/RP-2022-125d79.md",
+   "pagines": 1,
+   "paraules": 327,
+   "sha256": "ad62abc8321f45e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

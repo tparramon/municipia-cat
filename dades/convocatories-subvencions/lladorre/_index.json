@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25123",
+  "nom": "Lladorre",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://ajuntament-lladorre.tavascan.net"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-80f828",
+   "titol": "Ordenança reguladora de concessió de subvencions",
+   "data": "2025-03-10",
+   "url": "https://cido.diba.cat/subvencions/14208",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_03_20030329_L901_20030329_027_035.pdf",
+   "fitxer": "documents/CS-2025-80f828.md",
+   "pagines": 9,
+   "paraules": 10947,
+   "sha256": "66d13a5c614b3f27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2020-d8b168",
+   "titol": "Ajuts per a les famílies usuàries de llars d'infants de Llavorsí, Rialp, Esterri d'Àneu, Sort i/o aquelles llars d'infants municipals de la comarca del Pallars Sobirà, anualitat 2020",
+   "data": "2020-08-20",
+   "url": "https://cido.diba.cat/subvencions/10559785",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

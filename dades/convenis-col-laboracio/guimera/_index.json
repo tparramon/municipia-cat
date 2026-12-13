@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25109",
+  "nom": "Guimerà",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://guimera.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-947a72",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Urgell i l'Ajuntament de Guimerà per al finançament de polítiques de joventut recollit en el Contracte Programa per als exercicis 2024-2025.",
+   "data": "2024-12-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2570/2024_11_2570_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2570/2024_11_2570_0.pdf",
+   "fitxer": "documents/CVL-2024-947a72.md",
+   "pagines": 5,
+   "paraules": 2021,
+   "sha256": "cd0e47f40c64599b",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2016-07d324",
+   "titol": "Conveni de col·laboració per a l'organització de la trobada joves de la comarca.",
+   "data": "2016-11-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0195/2016_11_0195_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0195/2016_11_0195_0.pdf",
+   "fitxer": "documents/CVL-2016-07d324.md",
+   "pagines": 7,
+   "paraules": 2327,
+   "sha256": "281acf4ce37a26ee",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}

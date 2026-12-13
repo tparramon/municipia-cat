@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "08078",
+  "nom": "Espunyola",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.diba.es/municipis/munview.asp?Ine=08078&Vista=1"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2023-efbed1",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-07-06",
+   "url": "https://cido.diba.cat/normativa_local/15722382",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3483823",
+   "fitxer": "documents/CT-2023-efbed1.md",
+   "pagines": 2,
+   "paraules": 599,
+   "sha256": "2d4d60dfcd02dfea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2020-022bdc",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2020-12-02",
+   "url": "https://cido.diba.cat/normativa_local/9002991",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011711.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CT-2020-022bdc.md",
+   "pagines": 2,
+   "paraules": 571,
+   "sha256": "09bf65010e021407",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

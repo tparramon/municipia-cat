@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08293",
+  "nom": "Vallcebre",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.vallcebre.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2023-08c45d",
+   "titol": "Estatuts de l'Agrupació de Municipis de Vallcebre, Castellar del Riu i Gósol",
+   "data": "2023-11-30",
+   "url": "https://cido.diba.cat/normativa_local/16478675",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3557217",
+   "fitxer": "documents/ET-2023-08c45d.md",
+   "pagines": 1,
+   "paraules": 140,
+   "sha256": "ea1f32a727b01ae3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

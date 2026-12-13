@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08078",
+  "nom": "Espunyola",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.diba.es/municipis/munview.asp?Ine=08078&Vista=1"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-431576",
+   "titol": "Ajuts individuals de mobilitat adreçats a l'alumnat d'ensenyament postobligatori de centres públics i/o privats dins o fora de la comarca del Berguedà durant el curs 2026-2027",
+   "data": "2026-10-29",
+   "url": "https://cido.diba.cat/subvencions/22402060",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4006668",
+   "fitxer": "documents/CS-2026-431576.md",
+   "pagines": 9,
+   "paraules": 3146,
+   "sha256": "3a84b3de1f2887d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2026-9bc300",
+   "titol": "Ordenança general de subvencions",
+   "data": "2026-07-24",
+   "url": "https://cido.diba.cat/subvencions/8312345",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3948234",
+   "fitxer": "documents/CS-2026-9bc300.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "1c08e5cf85e5be5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2015-d97de7",
+   "titol": "Ajuts per a material i llibres corresponents al curs 2015-2016",
+   "data": "2015-09-29",
+   "url": "https://cido.diba.cat/subvencions/6178580",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/022015021952.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2015-d97de7.md",
+   "pagines": 1,
+   "paraules": 237,
+   "sha256": "b324e04246f5a4d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

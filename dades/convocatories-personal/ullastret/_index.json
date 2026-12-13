@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "17205",
+  "nom": "Ullastret",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.ullastret.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ullastret/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 29,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2026-4e0c84",
+   "titol": "1 plaça de Secretari de classe tercera",
+   "data": "2026-09-21",
+   "url": "https://cido.diba.cat/oposicions/22047333",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3980352",
+   "fitxer": "documents/CP-2026-4e0c84.md",
+   "pagines": 14,
+   "paraules": 6896,
+   "sha256": "920a90cf437e8c9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-6ed001",
+   "titol": "1 plaça de Peó",
+   "data": "2022-05-31",
+   "url": "https://cido.diba.cat/oposicions/13482208",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004530.pdf",
+   "fitxer": "documents/CP-2022-6ed001.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "6655c3e1d991a1b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-93f550",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2022-05-31",
+   "url": "https://cido.diba.cat/oposicions/13482195",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004530.pdf",
+   "fitxer": "documents/CP-2022-93f550.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "6655c3e1d991a1b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2021-d32fa6",
+   "titol": "1 plaça d'Arquitecte",
+   "data": "2021-06-09",
+   "url": "https://cido.diba.cat/oposicions/11230809",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/38/20213801337.pdf",
+   "fitxer": "documents/CP-2021-d32fa6.md",
+   "pagines": 12,
+   "paraules": 5800,
+   "sha256": "3214e29a2fa007b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2018-b9061b",
+   "titol": "1 plaça de Tècnic d'administració general",
+   "data": "2018-02-15",
+   "url": "https://cido.diba.cat/oposicions/7581083",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101062.pdf",
+   "fitxer": "documents/CP-2018-b9061b.md",
+   "pagines": 1,
+   "paraules": 93,
+   "sha256": "b61de867243237c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

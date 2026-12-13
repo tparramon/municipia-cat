@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "25123",
+  "nom": "Lladorre",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://ajuntament-lladorre.tavascan.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 24,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-942a42",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Lladorre i la Comissió Central de Subministraments, en què s'estableixen les condicions de participació en el sistema central d'adquisicions de béns i serveis de la Generalitat de Catalunya.",
+   "data": "2025-03-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0095/2025_5_0095_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0095/2025_5_0095_0.pdf",
+   "fitxer": "documents/CVL-2025-942a42.md",
+   "pagines": 3,
+   "paraules": 1243,
+   "sha256": "cab4127c3031f715",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-5fb487",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Lladorre i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Aineto).",
+   "data": "2022-07-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0945/2022_5_0945_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0945/2022_5_0945_0.pdf",
+   "fitxer": "documents/CVL-2022-5fb487.md",
+   "pagines": 7,
+   "paraules": 2783,
+   "sha256": "3e4dc8f658f3889e",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-711563",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Pallars Sobirà i l'Ajuntament de Lladorre en matèria de serveis socials i altres programes relatius al benestar social i polítiques d'igualtat 2020.",
+   "data": "2021-01-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0390/2021_11_0390_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0390/2021_11_0390_0.pdf",
+   "fitxer": "documents/CVL-2021-711563.md",
+   "pagines": 6,
+   "paraules": 1003,
+   "sha256": "ce707852889b391e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-1e62dd",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Lladorre, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Lladorre en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1187/2020_5_1187_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1187/2020_5_1187_0.pdf",
+   "fitxer": "documents/CVL-2020-1e62dd.md",
+   "pagines": 8,
+   "paraules": 4306,
+   "sha256": "73cc7e3edb5235df",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "5 de 8 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}
