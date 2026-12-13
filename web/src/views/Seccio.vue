@@ -16,6 +16,13 @@ const taules = ref([])
 const carregantTaula = ref(false)
 
 const seccio = computed(() => seccioDe(dades.value, props.slug))
+// La data pot venir d'un dataset que refresca sol (presidència, Hisenda, AOC).
+// En aquest cas no diu quan va tocar la secció l'ajuntament, i la fitxa no ho
+// ha de fer semblar: es diu de qui és la data.
+const fontExterna = computed(() => {
+  const font = seccio.value?.fontEns
+  return Boolean(font) && !/^\s*propi/i.test(font)
+})
 const documents = computed(() => documentsDeSeccio(seccio.value))
 const mode = computed(() => seccio.value?.mode ?? (seccio.value?.taules?.length ? 'taula' : 'documents'))
 
@@ -171,6 +178,7 @@ function externUrl(d) {
             class="actualitzat"
           >
             actualitzada el {{ formataData(seccio.actualitzat) }}
+            <template v-if="fontExterna"> (la data la posa la font oficial, no l'ajuntament)</template>
           </span>
           <a :href="seccio.url" target="_blank" rel="noopener">Secció al portal oficial ↗</a>
         </p>

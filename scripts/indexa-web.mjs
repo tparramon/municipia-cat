@@ -600,6 +600,10 @@ for (const [ine, dadesMunicipi] of municipis) {
           // plantilla, o nomes remet a un altre lloc. La web ho diu amb les
           // paraules del motiu, que es desa al document.
           motiu: paginaBuida ? (pagina?.pagina?.motiu ?? null) : null,
+          // Qui alimenta la secció segons el peu del portal (`Propi ens` o una
+          // URL). La data d'una secció que refresca un dataset no diu res de
+          // l'ajuntament, i la fitxa de la secció ho ha de poder dir.
+          fontEns: actualitzat ? (pagina?.pagina?.font_ens ?? null) : null,
           mode,
           n: nDocuments + nPortal,
           nPortal,
