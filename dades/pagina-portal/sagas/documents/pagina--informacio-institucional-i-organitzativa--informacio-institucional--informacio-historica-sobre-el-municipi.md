@@ -9,11 +9,13 @@ url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-ins
 data: "2022-05-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 622
+paraules: 623
 extraccio: "html"
 motor: "3"
 ---
 # Història i cultura
+
+##
 
 Durant la dominació franca, Sagàs formà part del comtat d'Osona. Després de Guifré el Pilós, en temps del comte Oliva, pertanyé al comtat de Berga, el qual s'integrà més tard al de la Cerdanya. L'acta de consagració de la Seu d'Urgell fa esment que l'any 839 ja existia la parròquia de Sagàs, així com també la de Biure, la Quar o Merlès.
 

@@ -1,0 +1,120 @@
+{
+ "municipi": {
+  "ine": "25219",
+  "nom": "Tarroja de Segarra",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://tarroja.ddl.net",
+  "slug_portal": "tarrojadesegarra"
+ },
+ "font": {
+  "datasets": [
+   "agn-ag-actes-de-ple"
+  ],
+  "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+  "portal": "https://seu-e.cat/ca/web/tarrojadesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "AP-2017-74ad85",
+   "titol": "Acta del Ple ordinària del 28 de desembre de 2017",
+   "data": "2017-12-28",
+   "url": "https://media.seu-e.cat/acteca/2521920002/2017/a8a544c9-f478-48d1-bf28-5648bcb0d25f/TA171228.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2521920002/2017/a8a544c9-f478-48d1-bf28-5648bcb0d25f/TA171228.doc",
+   "fitxer": "documents/AP-2017-74ad85.md",
+   "pagines": null,
+   "paraules": 2914,
+   "sha256": "91cda183dfef6b7d",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2017-a2a347",
+   "titol": "Acta del Ple extraordinària del 23 de novembre de 2017",
+   "data": "2017-11-23",
+   "url": "https://media.seu-e.cat/acteca/2521920002/2017/0fe1e137-0b17-4e8e-b4fb-87c90be0d7da/TA171123%20(2).doc",
+   "pdf": "https://media.seu-e.cat/acteca/2521920002/2017/0fe1e137-0b17-4e8e-b4fb-87c90be0d7da/TA171123%20(2).doc",
+   "fitxer": "documents/AP-2017-a2a347.md",
+   "pagines": null,
+   "paraules": 250,
+   "sha256": "06ab8ffd34d90662",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2017-26e7a5",
+   "titol": "Acta del Ple extraordinària del 26 de octubre de 2017",
+   "data": "2017-10-26",
+   "url": "https://media.seu-e.cat/acteca/2521920002/2017/02ab0cfd-753f-4615-9dfd-b2c5c68f51ce/TA171026.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2521920002/2017/02ab0cfd-753f-4615-9dfd-b2c5c68f51ce/TA171026.doc",
+   "fitxer": "documents/AP-2017-26e7a5.md",
+   "pagines": null,
+   "paraules": 1295,
+   "sha256": "162e6d73ec693d20",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2017-50f76e",
+   "titol": "Acta del Ple ordinària del 21 de setembre de 2017",
+   "data": "2017-09-21",
+   "url": "https://media.seu-e.cat/acteca/2521920002/2017/4803e8de-fdf7-4c8e-95b4-dbb1e0f8fcc7/TA170921.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2521920002/2017/4803e8de-fdf7-4c8e-95b4-dbb1e0f8fcc7/TA170921.doc",
+   "fitxer": "documents/AP-2017-50f76e.md",
+   "pagines": null,
+   "paraules": 2028,
+   "sha256": "e48e7d6465d53e80",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2017-6545ec",
+   "titol": "Acta del Ple ordinària del 13 de juliol de 2017",
+   "data": "2017-07-13",
+   "url": "https://media.seu-e.cat/acteca/2521920002/2017/dce12ab3-99f9-4ced-b39c-b2bd034cfd7c/TA170713.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2521920002/2017/dce12ab3-99f9-4ced-b39c-b2bd034cfd7c/TA170713.doc",
+   "fitxer": "documents/AP-2017-6545ec.md",
+   "pagines": null,
+   "paraules": 3077,
+   "sha256": "4e19b56d0f97d09e",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

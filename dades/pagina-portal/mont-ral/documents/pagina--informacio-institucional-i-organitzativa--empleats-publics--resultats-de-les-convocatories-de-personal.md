@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/informacio-
 data: "2026-12-12"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 809
+paraules: 1021
 extraccio: "html"
 motor: "3"
 ---
@@ -55,21 +55,36 @@ A les 11.05 finalitza la prova de coneixements teòrics. El Tribunal es reuneix 
 
 Aspirants
 
+|
+ |
+
 Puntuació
 
 Ribé Canyellas, Meritxell
+
+|
+ |
 
 6,5
 
 Conde Juncosa, Maria Rosa
 
+|
+ |
+
 5,0
 
 Medina Carmona, Francesca
 
+|
+ |
+
 NO APTE
 
 De la Peña Manjón, Juan Antonio
+
+|
+ |
 
 NO APTE
 
@@ -87,13 +102,22 @@ A les 13.15h finalitza la prova de coneixements pràctics. El Tribunal es reunei
 
 Aspirants
 
+|
+ |
+
 Puntuació
 
 Ribé Canyellas, Meritxell
 
+|
+ |
+
 5,32
 
 Conde Juncosa, Maria Rosa
+
+|
+ |
 
 6,78
 
@@ -101,13 +125,22 @@ L’òrgan tècnic de selecció acorda aprovar i fer públiques les qualificacio
 
 Aspirants
 
+|
+ |
+
 Puntuació total fase d’oposició
 
 Ribé Canyellas, Meritxell
 
+|
+ |
+
 11,82
 
 Conde Juncosa, Maria Rosa
+
+|
+ |
 
 11,78
 
@@ -121,25 +154,82 @@ El resultat total, de la fase de concurs, és el següent:
 
 Aspirants
 
+|
+ |
+
 Entrevista
+
+|
+ |
 
 Experiència laboral
 
+|
+ |
+
 Formació
+
+|
+ |
 
 Titulació superior
 
+|
+ |
+
+TOTAL
+
 Conde Juncosa, Maria Rosa
 
+|
+ |
+
 1,75
+
+|
+ |
+
+0
+
+|
+ |
+
+0
+
+|
+ |
+
+0
+
+|
+ |
 
 1,75
 
 Ribé Canyellas, Meritxell
 
+|
+ |
+
 2,25
 
+|
+ |
+
+0
+
+|
+ |
+
 0,40
+
+|
+ |
+
+0
+
+|
+ |
 
 2,65
 
@@ -151,13 +241,22 @@ Atesa la puntuació global obtinguda pels aspirants en el procés selectiu, el T
 
 Aspirants
 
+|
+ |
+
 Puntuació
 
 Ribé Canyellas, Meritxell
 
+|
+ |
+
 14,47
 
 Conde Juncosa, Maria Rosa
+
+|
+ |
 
 13,53
 
@@ -170,3 +269,25 @@ Règim de recursos:
 Si es vol impugnar la present resolució, que no posa fi a la via administrativa, procedeix interposar recurs d'alçada davant del superior jeràrquic de l'òrgan que l'ha dictat, en el termini d'un mes, a comptar des de l'endemà de la seva notificació.
 
 #
+
+| Aspirants | Puntuació |
+| Ribé Canyellas, Meritxell | 6,5 |
+| Conde Juncosa, Maria Rosa | 5,0 |
+| Medina Carmona, Francesca | NO APTE |
+| De la Peña Manjón, Juan Antonio | NO APTE |
+
+| Aspirants | Puntuació |
+| Ribé Canyellas, Meritxell | 5,32 |
+| Conde Juncosa, Maria Rosa | 6,78 |
+
+| Aspirants | Puntuació total fase d’oposició |
+| Ribé Canyellas, Meritxell | 11,82 |
+| Conde Juncosa, Maria Rosa | 11,78 |
+
+| Aspirants | Entrevista | Experiència laboral | Formació | Titulació superior | TOTAL |
+| Conde Juncosa, Maria Rosa | 1,75 | 0 | 0 | 0 | 1,75 |
+| Ribé Canyellas, Meritxell | 2,25 | 0 | 0,40 | 0 | 2,65 |
+
+| Aspirants | Puntuació |
+| Ribé Canyellas, Meritxell | 14,47 |
+| Conde Juncosa, Maria Rosa | 13,53 |

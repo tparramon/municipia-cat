@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/campelles/govern-obert-i-transparencia/informacio
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 92
+paraules: 158
 extraccio: "html"
 motor: "3"
 ---
@@ -42,3 +42,11 @@ motor: "3"
  | 1 |
  | 1 |
  | AP |
+
+|  | NOMBRE PLACES | NOMBRE VACANTS | GRUP |
+| I. ESCALA D'ADMINISTRACIÓ GENERAL ADMINISTRATIU/VA | 1 | 0 | C1 |
+
+| IV. PERSONAL D'OFICIS | NOMBRE PLACES | NOMBRE VACANTS | GRUP |
+| AUXILIAR ADMINISTRATIU | 1 | 1 | C2 |
+| PEÓ MANTENIMENT | 1 | 0 | AP |
+| PERSONAL NETEJA | 1 | 1 | AP |

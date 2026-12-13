@@ -23,7 +23,7 @@ Pl. de la Vila 1
 
 Tel. 938479620
 
-c/e. [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bedfd4cbd0dfd3dbd0cafecdd3cedfd2dfcbcad1ccdadbccdf90dddfca)
+c/e. [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ea8b809f848b878f849eaa99879a8b868b9f9e85988e8f988bc4898b9e)
 
 Òrgans de contractació (disposició addicional 2a del TRLCSP)
 

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/informac
 data: "2017-02-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 148
+paraules: 157
 extraccio: "html"
 motor: "3"
 ---
@@ -74,3 +74,5 @@ Personal laboral
  | 9.688,8 Euros |
  | |
  | |
+
+| TOTAL CAPÍTOL | 9.688,8 Euros |  |  |

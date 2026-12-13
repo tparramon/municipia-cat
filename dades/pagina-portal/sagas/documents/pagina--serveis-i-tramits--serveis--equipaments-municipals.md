@@ -19,7 +19,7 @@ Carretera de Vic, s/n - 08517 Sagàs - Barcelona (Catalunya)
 
 Telèfon: 938 251 150
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1e6d7f797f6d5e7a777c7f307d7f6a)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#384b595f594b785c515a59165b594c)
 
 Lloc web: [www.sagas.cat/](http://www.sagas.cat/)
 
@@ -43,4 +43,4 @@ Carretera de Vic, s/n - 08517 Sagàs - Barcelona (Catalunya)
 
 Telèfon: 938 251 150
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a2d1c3c5c3d1e2c6cbc0c38cc1c3d6)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#14677573756754707d76753a777560)

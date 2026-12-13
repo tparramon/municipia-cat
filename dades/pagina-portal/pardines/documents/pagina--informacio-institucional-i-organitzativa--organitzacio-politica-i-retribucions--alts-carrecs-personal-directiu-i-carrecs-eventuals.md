@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/informacio-
 data: "2017-07-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 175
+paraules: 334
 extraccio: "html"
 motor: "3"
 ---
@@ -23,25 +23,32 @@ Alts càrrecs
 | Núria Pérez Desel |
  | Alcaldessa |
  | Llicenciada en ADE |
- | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2749574255425d67574655434e49425409444653) |
+ | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7618061304130c36061704121f18130558151702) |
  | dedicació parcial retribuïda. Dedicació el 75% de la jornada |
 | Jordi Perpinyà Perpinyà |
  | Tinent d'Alcalde |
  | |
- | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#741e041106041d1a0d1534041506101d1a11075a171500) |
+ | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1973697c6b69707760785969786b7d70777c6a377a786d) |
  | indeminitzacions per assistència a reunions de treball períodiques de l'equip de govern i assistència a plens |
 | Marta Desel Serra |
  | Regidora equip de govern |
  | |
- | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b3ded7d6c0d6dff3c3d2c1d7daddd6c09dd0d2c7) |
+ | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1578717066707955657467717c7b70663b767461) |
  | indeminitzacions per assistència a reunions de treball períodiques de l'equip de govern i assistència a plens |
 | Joan Garrido Panicello |
  | Regidor equip de govern |
  | |
- | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#650f020417170c010a25150417010c0b00164b060411) |
+ | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bad0dddbc8c8d3ded5facadbc8ded3d4dfc994d9dbce) |
  | indeminitzacions per assistència a reunions de treball períodiques de l'equip de govern i assistència a plens |
 | Pere Subirana Perpinyà |
  | Oposició |
  | |
- | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9aeae9eff8f3e8fbf4fbdaeafbe8fef3f4ffe9b4f9fbee) |
+ | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0f7f7c7a6d667d6e616e4f7f6e7d6b66616a7c216c6e7b) |
  | indemnitzacions per assistència a plens |
+
+| Nom i cognoms | càrrec | perfil | dades de contacte | dedicació / remuneracions |
+| Núria Pérez Desel | Alcaldessa | Llicenciada en ADE | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7618061304130c36061704121f18130558151702) | dedicació parcial retribuïda. Dedicació el 75% de la jornada |
+| Jordi Perpinyà Perpinyà | Tinent d'Alcalde |  | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1973697c6b69707760785969786b7d70777c6a377a786d) | indeminitzacions per assistència a reunions de treball períodiques de l'equip de govern i assistència a plens |
+| Marta Desel Serra | Regidora equip de govern |  | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1578717066707955657467717c7b70663b767461) | indeminitzacions per assistència a reunions de treball períodiques de l'equip de govern i assistència a plens |
+| Joan Garrido Panicello | Regidor equip de govern |  | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bad0dddbc8c8d3ded5facadbc8ded3d4dfc994d9dbce) | indeminitzacions per assistència a reunions de treball períodiques de l'equip de govern i assistència a plens |
+| Pere Subirana Perpinyà | Oposició |  | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0f7f7c7a6d667d6e616e4f7f6e7d6b66616a7c216c6e7b) | indemnitzacions per assistència a plens |

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/serveis-i-tr
 data: "2016-02-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 56
+paraules: 64
 extraccio: "html"
 motor: "3"
 ---
@@ -24,6 +24,8 @@ Horari: Dimarts i Dijous de 10:00h a 14:30h.
 - Atenció telefònica de l'Ajuntament: 973 64 07 39
 
 - Fax: 973 64 24 48
+
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 

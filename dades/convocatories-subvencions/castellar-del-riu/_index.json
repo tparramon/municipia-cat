@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "08050",
+  "nom": "Castellar del Riu",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.castellardelriu.cat",
+  "slug_portal": "castellardelriu"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/castellardelriu/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CS-2026-0e7379",
+   "titol": "Ajuts de mobilitat a alumnat d'ensenyament postobligatori, curs 2025-2026",
+   "data": "2026-11-11",
+   "url": "https://cido.diba.cat/subvencions/22483685",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4014288",
+   "fitxer": "documents/CS-2026-0e7379.md",
+   "pagines": 1,
+   "paraules": 215,
+   "sha256": "aceb1885db7adcbd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2021-11230c",
+   "titol": "Ajuts per a despeses en material i llibres escolars, curs 2021-2022",
+   "data": "2021-10-18",
+   "url": "https://cido.diba.cat/subvencions/12376102",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3133862",
+   "fitxer": "documents/CS-2021-11230c.md",
+   "pagines": 5,
+   "paraules": 1302,
+   "sha256": "1f160e465bf4be0b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2020-16c717",
+   "titol": "Ajuts per a despeses en material i llibres escolars, curs 2020-2021",
+   "data": "2020-11-12",
+   "url": "https://cido.diba.cat/subvencions/10887971",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020017506.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2020-16c717.md",
+   "pagines": 5,
+   "paraules": 1564,
+   "sha256": "04d4c5e32d20c361",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}
