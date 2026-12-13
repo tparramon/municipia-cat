@@ -2,8 +2,8 @@
 
 Generat per `npm run informa:ocr` (municipia-cat-ops). No s'edita a mà.
 
-**652 documents** de **64 municipis** tenen fulls sense
-llegir: **110015 pàgines** en total. La resta del corpus ja té text.
+**669 documents** de **66 municipis** tenen fulls sense
+llegir: **113107 pàgines** en total. La resta del corpus ja té text.
 
 Només compten els documents on falta mitja part del text o tres fulls: una
 pàgina solta sense llegir sol ser la coberta o un full en blanc.
@@ -36,6 +36,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 | Centelles | 08067 | 17 | 3087 | 70 |
 | Argençola | 08008 | 16 | 3085 | 2 |
 | Bellprat | 08021 | 16 | 3085 | 0 |
+| Castellar del Riu | 08050 | 16 | 3085 | 23 |
 | Copons | 08071 | 16 | 3085 | 45 |
 | Espunyola | 08078 | 16 | 3085 | 16 |
 | Gaià | 08090 | 16 | 3085 | 25 |
@@ -71,6 +72,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 | Torms | 25224 | 1 | 11 | 11 |
 | Peramola | 25165 | 2 | 9 | 20 |
 | Senterada | 25202 | 8 | 8 | 24 |
+| Morera de Montsant | 43096 | 1 | 7 | 8 |
 | Savallà del Comtat | 43143 | 7 | 7 | 1 |
 | Bassella | 25044 | 1 | 6 | 19 |
 | Cabanabona | 25060 | 1 | 6 | 57 |
@@ -273,6 +275,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2015-f2a9e8` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
 - … i 4 més a `dades/ocr-pendents.json`
 
+### Castellar del Riu (08050)
+
+16 documents pendents · 3085 pàgines · 23 ja llegits amb OCR de 162 documents.
+
+- `calendaris-padrons/CF-2026-c5c48b` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2025-d7090e` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2024-25f7ec` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2022-3417ec` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2021-9a562c` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-4f7cc8` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-7f5a77` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-eb905a` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-5b571b` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-7a9b03` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-0f9b67` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2014-346152` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 4 més a `dades/ocr-pendents.json`
+
 ### Copons (08071)
 
 16 documents pendents · 3085 pàgines · 45 ja llegits amb OCR de 315 documents.
@@ -473,7 +493,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Santa Maria de Miralles (08257)
 
-16 documents pendents · 3085 pàgines · 1 ja llegits amb OCR de 229 documents.
+16 documents pendents · 3085 pàgines · 1 ja llegits amb OCR de 239 documents.
 
 - `calendaris-padrons/CF-2026-d51d2d` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2025-445c91` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -812,6 +832,12 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `pagina-portal/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--deebf9` — I-3.6 CERVOLES · cap text · https://seu-e.cat/documents/1915173/0/I-3.6+CERVOLES/7ea82b72-d624-4f61-9f1a-43c96ad35283
 - `pagina-portal/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b1467` — I-3.7 BURGUET · cap text · https://seu-e.cat/documents/1915173/0/I-3.7+BURGUET/38157df2-2d38-446a-bf47-c35e9c6d265a
 
+### Morera de Montsant (43096)
+
+1 documents pendents · 7 pàgines · 8 ja llegits amb OCR de 235 documents.
+
+- `actes-de-ple/AP-2021-b8f957` — Acta del Ple ordinària del 17 de desembre de 2021 · 70/77 pàg. · https://media.seu-e.cat/acteca/4309600000/2021/34d831e4-8feb-4759-a184-fb901a29fb3d/2021-12-17%20Ordinari.pdf
+
 ### Savallà del Comtat (43143)
 
 7 documents pendents · 7 pàgines · 1 ja llegits amb OCR de 159 documents.
@@ -954,6 +980,9 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 Una línia per municipi: portal, documents amb text per tipus i estat de l'OCR.
 El detall complet és a `dades/<tipus>/<slug>/_index.json`.
 
+- **Abella de la Conca** (25001) · https://seu-e.cat/ca/web/abelladelaconca/govern-obert-i-transparencia
+  0 documents, 0 amb text, 0 per OCR
+  portal: la data més recent és 2026-12-13, però 1 de 30 seccions amb data són d'abans del 2019
 - **Albagés** (25006) · https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia
   201 documents, 104 amb text, 1 per OCR · actes-de-ple 51, ordenances-reguladores 18, pressupost 18, calendaris-padrons 14, convenis-col-laboracio 2
   portal: la data més recent és 2026-12-13, però 10 de 40 seccions amb data són d'abans del 2019
@@ -1053,9 +1082,18 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
 - **Castell de l'Areny** (08057) · https://seu-e.cat/ca/web/castelldelareny/govern-obert-i-transparencia
   0 documents, 0 amb text, 0 per OCR
   portal: la data més recent és 2026-12-13, però 1 de 90 seccions amb data són d'abans del 2019
+- **Castell de Mur** (25904) · https://seu-e.cat/ca/web/castelldemur/govern-obert-i-transparencia
+  0 documents, 0 amb text, 0 per OCR
+  portal: la data més recent és 2026-12-13, però 1 de 33 seccions amb data són d'abans del 2019
 - **Castellar de la Ribera** (25064) · https://seu-e.cat/ca/web/castellardelaribera/govern-obert-i-transparencia
   0 documents, 0 amb text, 0 per OCR
   portal: la data més recent és 2026-12-13, però 2 de 35 seccions amb data són d'abans del 2019
+- **Castellar del Riu** (08050) · https://seu-e.cat/ca/web/castellardelriu/govern-obert-i-transparencia
+  162 documents, 159 amb text, 23 per OCR, **3085 pàgines pendents** · actes-de-ple 60, pressupost 27, convenis-col-laboracio 23, calendaris-padrons 22, convocatories-personal 11
+  portal: cap secció no declara data d'actualització
+- **Castellfollit de Riubregós** (08060) · https://seu-e.cat/ca/web/castellfollitderiubregos/govern-obert-i-transparencia
+  17 documents, 17 amb text, 3 per OCR · actes-de-ple 17
+  portal: cap secció no declara data d'actualització
 - **Cava** (25071) · https://seu-e.cat/ca/web/cava/govern-obert-i-transparencia
   121 documents, 100 amb text, 13 per OCR, **4 pàgines pendents** · actes-de-ple 44, convenis-col-laboracio 23, pressupost 17, calendaris-padrons 9, ordenances-reguladores 6
   portal: la data més recent és 2026-12-13, però 7 de 34 seccions amb data són d'abans del 2019
@@ -1068,8 +1106,11 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
 - **Ciutadilla** (25074) · https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia
   218 documents, 179 amb text, 8 per OCR · actes-de-ple 133, pressupost 15, calendaris-padrons 12, convenis-col-laboracio 6, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 9 de 45 seccions amb data són d'abans del 2019
+- **Clariana de Cardener** (25075) · https://seu-e.cat/ca/web/clarianadecardener/govern-obert-i-transparencia
+  0 documents, 0 amb text, 0 per OCR
+  portal: la data més recent és 2026-12-13, però 1 de 34 seccions amb data són d'abans del 2019
 - **Colldejou** (43045) · https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia
-  244 documents, 190 amb text, 3 per OCR · actes-de-ple 153, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6, ordenances-reguladores 2
+  255 documents, 201 amb text, 3 per OCR · actes-de-ple 153, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6, ordenances-reguladores 2
   portal: la data més recent és 2026-12-13, però 5 de 46 seccions amb data són d'abans del 2019
 - **Colomers** (17055) · https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia
   398 documents, 267 amb text, 27 per OCR · actes-de-ple 62, pressupost 25, calendaris-padrons 16, ordenances-reguladores 11, convenis-col-laboracio 7
@@ -1119,6 +1160,9 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
 - **Figuera** (43058) · https://seu-e.cat/ca/web/lafiguera/govern-obert-i-transparencia
   51 documents, 50 amb text, 1 per OCR
   portal: la data més recent és 2026-12-13, però 1 de 63 seccions amb data són d'abans del 2019
+- **Floresta** (25092) · https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia
+  3 documents, 3 amb text, 0 per OCR
+  portal: la data més recent és 2026-12-13, però 11 de 45 seccions amb data són d'abans del 2019
 - **Foixà** (17068) · https://seu-e.cat/ca/web/foixa/govern-obert-i-transparencia
   202 documents, 198 amb text, 0 per OCR · actes-de-ple 129, pressupost 25, calendaris-padrons 21, ordenances-reguladores 10, convenis-col-laboracio 5
   portal: la data més recent és 2026-12-13, però 1 de 45 seccions amb data són d'abans del 2019
@@ -1251,6 +1295,9 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
 - **Montornès de Segarra** (25143) · https://seu-e.cat/ca/web/montornesdesegarra/govern-obert-i-transparencia
   125 documents, 98 amb text, 5 per OCR · actes-de-ple 36, pressupost 16, calendaris-padrons 9, ordenances-reguladores 6, convocatories-personal 2
   portal: la data més recent és 2026-12-13, però 5 de 39 seccions amb data són d'abans del 2019
+- **Morera de Montsant** (43096) · https://seu-e.cat/ca/web/lamorerademontsant/govern-obert-i-transparencia
+  235 documents, 170 amb text, 8 per OCR, **7 pàgines pendents** · actes-de-ple 98, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6, ordenances-reguladores 5
+  portal: la data més recent és 2026-12-13, però 4 de 68 seccions amb data són d'abans del 2019
 - **Mura** (08139) · https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia
   287 documents, 257 amb text, 24 per OCR, **3085 pàgines pendents** · actes-de-ple 103, convenis-col-laboracio 47, pressupost 25, ordenances-reguladores 23, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 0 de 96 seccions amb data són d'abans del 2019
@@ -1288,8 +1335,8 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   217 documents, 216 amb text, 39 per OCR · actes-de-ple 99, convenis-col-laboracio 39, pressupost 27, calendaris-padrons 17, ordenances-reguladores 13
   portal: la data més recent és 2026-12-13, però 3 de 67 seccions amb data són d'abans del 2019
 - **Passanant i Belltall** (43101) · https://seu-e.cat/ca/web/passanantibelltall/govern-obert-i-transparencia
-  202 documents, 143 amb text, 2 per OCR · actes-de-ple 113, pressupost 11, convenis-col-laboracio 7, calendaris-padrons 6, ordenances-reguladores 4
-  portal: cap secció no declara data d'actualització
+  314 documents, 252 amb text, 7 per OCR · actes-de-ple 113, pressupost 11, convenis-col-laboracio 7, calendaris-padrons 6, ordenances-reguladores 4
+  portal: la data més recent és 2026-12-13, però 14 de 43 seccions amb data són d'abans del 2019
 - **Pera** (17130) · https://seu-e.cat/ca/web/lapera/govern-obert-i-transparencia
   240 documents, 239 amb text, 16 per OCR, **1 pàgines pendents** · actes-de-ple 144, pressupost 26, calendaris-padrons 24, ordenances-reguladores 14, convenis-col-laboracio 10
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
@@ -1375,8 +1422,8 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   26 documents, 9 amb text, 4 per OCR
   portal: la data més recent és 2026-12-13, però 18 de 93 seccions amb data són d'abans del 2019
 - **Santa Maria de Miralles** (08257) · https://seu-e.cat/ca/web/santamariademiralles/govern-obert-i-transparencia
-  229 documents, 224 amb text, 1 per OCR, **3085 pàgines pendents** · actes-de-ple 139, pressupost 25, calendaris-padrons 23, ordenances-reguladores 15, convenis-col-laboracio 11
-  portal: cap secció no declara data d'actualització
+  239 documents, 234 amb text, 1 per OCR, **3085 pàgines pendents** · actes-de-ple 139, pressupost 25, calendaris-padrons 23, ordenances-reguladores 15, convenis-col-laboracio 11
+  portal: la data més recent és 2026-12-13, però 0 de 95 seccions amb data són d'abans del 2019
 - **Santa Maria de Palautordera** (08259) · https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transparencia
   207 documents, 207 amb text, 2 per OCR · actes-de-ple 207
   portal: cap secció no declara data d'actualització
@@ -1432,7 +1479,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   104 documents, 103 amb text, 3 per OCR · actes-de-ple 37, pressupost 23, calendaris-padrons 18, ordenances-reguladores 12, convenis-col-laboracio 5
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Tírvia** (25221) · https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia
-  147 documents, 121 amb text, 0 per OCR · actes-de-ple 75, pressupost 17, calendaris-padrons 15, convocatories-personal 5, ordenances-reguladores 5
+  159 documents, 131 amb text, 0 per OCR · actes-de-ple 75, pressupost 17, calendaris-padrons 15, convocatories-personal 5, ordenances-reguladores 5
   portal: la data més recent és 2026-12-13, però 20 de 51 seccions amb data són d'abans del 2019
 - **Tiurana** (25222) · https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia
   153 documents, 125 amb text, 13 per OCR · actes-de-ple 83, pressupost 17, calendaris-padrons 8, ordenances-reguladores 5, convenis-col-laboracio 3
