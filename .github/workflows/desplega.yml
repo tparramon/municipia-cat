@@ -17,11 +17,16 @@ permissions:
 
 concurrency:
   group: desplega-${{ github.ref }}
-  cancel-in-progress: true
+  # No es cancel·la el desplegament que ja corre. Amb el bucle d'ingesta fent
+  # push cada 20-30 minuts i un desplegament de ~12, `cancel-in-progress: true`
+  # el matava sempre abans d'arribar a Cloudflare i el web no s'actualitzava
+  # mai. Millor que s'encuin: l'últim publica l'estat més nou.
+  cancel-in-progress: false
 
 jobs:
   desplega:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
