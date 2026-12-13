@@ -150,7 +150,7 @@ const sortida = {
       { etiqueta: 'cap de parada', min: 0, max: 1 },
       { etiqueta: 'fins a 1/5', min: 1, max: 21 },
       { etiqueta: '1/5 a la meitat', min: 21, max: 51 },
-      { etiqueta: 'mes de la meitat', min: 51, max: 101 },
+      { etiqueta: 'més de la meitat', min: 51, max: 101 },
     ]
     return {
       amb_data: ambData.length,
