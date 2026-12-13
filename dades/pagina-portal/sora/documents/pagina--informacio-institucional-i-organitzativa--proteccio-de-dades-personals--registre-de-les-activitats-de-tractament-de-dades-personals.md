@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/r
 municipi: "08272"
 titol: "Registre de les activitats de tractament de dades personals"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals"
+data: "2025-06-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08275"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2026-08-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1679
 extraccio: "html"

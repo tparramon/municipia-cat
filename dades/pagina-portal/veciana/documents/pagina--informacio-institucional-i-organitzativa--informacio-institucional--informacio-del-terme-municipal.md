@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08297"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2024-12-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 167
 extraccio: "html"

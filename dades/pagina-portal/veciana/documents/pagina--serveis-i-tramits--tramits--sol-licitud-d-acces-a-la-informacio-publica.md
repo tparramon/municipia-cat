@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 municipi: "08297"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+data: "2024-12-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 747
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "08272"
 titol: "Registre de factures"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+data: "2025-03-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"

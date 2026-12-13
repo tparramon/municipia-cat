@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "25022",
+  "nom": "Alòs de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.alosbalaguer.cat",
+  "slug_portal": "alosdebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/alosdebalaguer/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-714779",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament d'Alòs de Balaguer i el Centre de Telecomunicacions i Tecnologies de la Informació (CTTI) de la Generalitat de Catalunya relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 28 de maig de 2021 (n. conveni: 04221C101).",
+   "data": "2024-10-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0785/2024_5_0785_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0785/2024_5_0785_0.pdf",
+   "fitxer": "documents/CVL-2024-714779.md",
+   "pagines": 2,
+   "paraules": 689,
+   "sha256": "abe5d23beab33b4c",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-bd6661",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Alòs de Balaguer i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE ALÒS DE BALAGUER).",
+   "data": "2021-05-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1021/2021_5_1021_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1021/2021_5_1021_0.pdf",
+   "fitxer": "documents/CVL-2021-bd6661.md",
+   "pagines": 7,
+   "paraules": 2789,
+   "sha256": "23fb01d0220da807",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-385454",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament d'Alòs de Balaguer, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Alòs de Balaguer en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1220/2020_5_1220_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1220/2020_5_1220_0.pdf",
+   "fitxer": "documents/CVL-2020-385454.md",
+   "pagines": 8,
+   "paraules": 4286,
+   "sha256": "17d8dbef80658536",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

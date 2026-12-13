@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08272"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2025-06-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 14
 extraccio: "html"

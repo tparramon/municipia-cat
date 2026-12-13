@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08272"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2025-03-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 138
 extraccio: "html"

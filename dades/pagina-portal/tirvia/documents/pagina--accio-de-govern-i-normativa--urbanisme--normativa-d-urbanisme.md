@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "25221"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+data: "2026-06-25"
 pagines: 1
 paraules: 10
 extraccio: "html"

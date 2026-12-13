@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-cons
 municipi: "08275"
 titol: "Calendari de conservació i règim d'accés documental"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental"
+data: "2026-08-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 247
 extraccio: "html"

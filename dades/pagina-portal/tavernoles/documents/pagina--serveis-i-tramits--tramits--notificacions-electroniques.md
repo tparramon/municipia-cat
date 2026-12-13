@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/notificacions-electroniques"
 municipi: "08275"
 titol: "Notificacions electròniques"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/tramits/notificacions-electroniques"
+data: "2026-08-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 527
 extraccio: "html"

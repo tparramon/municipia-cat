@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08277"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
+data: "2026-05-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 157
 extraccio: "html"

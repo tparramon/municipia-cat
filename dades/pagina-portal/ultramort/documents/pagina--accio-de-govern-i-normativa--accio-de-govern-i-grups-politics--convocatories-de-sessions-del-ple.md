@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17203"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+data: "2026-08-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 340
 extraccio: "html"

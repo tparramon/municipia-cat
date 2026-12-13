@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
 municipi: "08272"
 titol: "Catàleg i cartes de serveis"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
+data: "2025-07-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"

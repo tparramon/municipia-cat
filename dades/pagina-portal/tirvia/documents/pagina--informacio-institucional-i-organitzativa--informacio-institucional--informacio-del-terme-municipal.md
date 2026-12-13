@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25221"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2016-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 45
 extraccio: "html"

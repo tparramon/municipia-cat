@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-emp
 municipi: "25221"
 titol: "Plantilla d'empleats públics"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+data: "2016-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

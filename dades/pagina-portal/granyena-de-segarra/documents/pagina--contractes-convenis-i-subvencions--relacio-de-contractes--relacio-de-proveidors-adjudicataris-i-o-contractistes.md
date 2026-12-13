@@ -1,0 +1,41 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "25104"
+titol: "Relació de proveïdors, adjudicataris i/o contractistes"
+url: "https://seu-e.cat/ca/web/granyenadesegarra/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+data: "2017-02-23"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 190
+extraccio: "html"
+motor: "3"
+---
+| 40856663S 00 IMPREMTA MINERVA-M.CANAL CANTO |
+| 43701968J 00 SXINFORMATICA -JOSEP M SANCHEZ RUBIO |
+| 78057627C 00 ELVIRA COLOM ROSICH-PASTISERIA |
+| 78070060X 25200 JOAN NOGUERA VILALTA AV CATALUNYA,17 |
+| A26106013 00 SEGURITAS DIRECT SA |
+| A39000013 00 BANC SANTANDER CENTRAL HISPANO |
+| A81646564 00 DTS DISTRIBUIDORA TV DIGITAL |
+| A81948077 00 ENDESA ENERGIA SA |
+| A82018474 00 TELEFONICA ESPAÑA SA |
+| B-25275926 00 DIARI SEGRE |
+| B25280454 00 TONI PAMPALONA SL |
+| B-25308818 00 EMPRESA MUNICIPAL AIGUES CERVERA SL |
+| B25541202 00 SERVEI ANALISIS PLA, SLU |
+| B28846825 00 ENDESA ENERGIA XXI SL |
+| B60019239 COLOM BERMEJO ASOCIADOS COMBAT |
+| B62724562 00 SISTEMAS DIGITALES CATALUNYA SL |
+| B82846817 00 ENDESA DISTRIBUCION ELECTRICA SL |
+| B82846825 00 ENERGIA ELECTRICA XXI,SLU |
+| B83998740 00 AUDIFILM ABI SL |
+| P2500057A 00 GESTIO DAIGÜES DE LA SEGARRA |
+| P-7500007-E CONSELL COMARCAL DE LA SEGARRA COMBAT |
+| P7500015H 00 ORGANISME AUT.GESTIO RECAPT TRIBUTS LOCALS |
+| Q2827003A 00 REGIMENT GENERAL SEGURITAT SOCIAL |
+| W0013547E 00 BNP PARIBAS LEASE GROUP |
+
+[Indicadors de transparència](https://seu-e.cat/ca/web/granyenadesegarra/indicadors-de-transparencia)

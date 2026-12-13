@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "08272"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"

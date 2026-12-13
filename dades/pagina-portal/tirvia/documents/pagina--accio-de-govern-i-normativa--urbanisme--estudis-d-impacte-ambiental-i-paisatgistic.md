@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-pai
 municipi: "25221"
 titol: "Estudis d'impacte ambiental i paisatgístic"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic"
+data: "2016-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

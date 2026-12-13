@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08272"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2026-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/gestio-tributaria"
 municipi: "08277"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
+data: "2026-06-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 127
 extraccio: "html"

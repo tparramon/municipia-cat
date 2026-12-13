@@ -608,9 +608,9 @@
     "resultats-personal": 2
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 42,
+   "pagines_antigues": 1
   },
   {
    "ine": "08004",
@@ -1000,8 +1000,8 @@
     "resultats-personal": 15
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 101,
    "pagines_antigues": 0
   },
   {
@@ -1388,9 +1388,9 @@
     "resultats-personal": 1
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 90,
+   "pagines_antigues": 1
   },
   {
    "ine": "08067",
@@ -2703,8 +2703,8 @@
     "resultats-personal": 1
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 69,
    "pagines_antigues": 0
   },
   {
@@ -3256,9 +3256,9 @@
     "resultats-personal": 5
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 105,
+   "pagines_antigues": 1
   },
   {
    "ine": "08139",
@@ -3442,8 +3442,8 @@
     "resultats-personal": 11
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 96,
    "pagines_antigues": 0
   },
   {
@@ -3629,9 +3629,9 @@
     "resultats-personal": 7
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 91,
+   "pagines_antigues": 1
   },
   {
    "ine": "08176",
@@ -3813,8 +3813,8 @@
     "pressupost": 24
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 107,
    "pagines_antigues": 0
   },
   {
@@ -4006,8 +4006,8 @@
    "ine": "08280",
    "nom": "Tavertet",
    "poblacio": 128,
-   "documents": 199,
-   "amb_text": 197,
+   "documents": 205,
+   "amb_text": 203,
    "amb_ocr": 31,
    "pendents": [
     {
@@ -4184,9 +4184,9 @@
     "resultats-personal": 4
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 35,
+   "pagines_antigues": 1
   },
   {
    "ine": "08293",
@@ -4371,9 +4371,9 @@
     "resultats-personal": 7
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 96,
+   "pagines_antigues": 1
   },
   {
    "ine": "08297",
@@ -4556,8 +4556,8 @@
     "resultats-personal": 1
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 73,
    "pagines_antigues": 0
   },
   {
@@ -4747,11 +4747,197 @@
    "pagines_antigues": 1
   },
   {
+   "ine": "08150",
+   "nom": "Orís",
+   "poblacio": 355,
+   "documents": 345,
+   "amb_text": 308,
+   "amb_ocr": 21,
+   "pendents": [
+    {
+     "id": "CF-2026-bf3458",
+     "titol": "Calendari i padrons fiscals per a l'any 2026",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 271,
+     "pagines_text": 4,
+     "pendents": 267,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3872372"
+    },
+    {
+     "id": "CF-2025-275914",
+     "titol": "Calendari i padrons fiscals per a l'any 2025",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 334,
+     "pagines_text": 4,
+     "pendents": 330,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3710750"
+    },
+    {
+     "id": "CF-2024-e3c485",
+     "titol": "Calendari i padrons fiscals per a l'any 2024",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 284,
+     "pagines_text": 3,
+     "pendents": 281,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3561744"
+    },
+    {
+     "id": "CF-2023-a249f0",
+     "titol": "Calendari i padrons fiscals per a l'any 2023",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 264,
+     "pagines_text": 4,
+     "pendents": 260,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3350410"
+    },
+    {
+     "id": "CF-2022-471c2e",
+     "titol": "Calendari i padrons fiscals per a l'any 2022",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 271,
+     "pagines_text": 4,
+     "pendents": 267,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3160123"
+    },
+    {
+     "id": "CF-2021-9ad63a",
+     "titol": "Calendari i padrons fiscals per a l'any 2021",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 266,
+     "pagines_text": 4,
+     "pendents": 262,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2020-e54082",
+     "titol": "Calendari i padrons fiscals per a l'any 2020",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 262,
+     "pagines_text": 3,
+     "pendents": 259,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2019-8132e8",
+     "titol": "Calendari i padrons fiscals per a l'any 2019",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 247,
+     "pagines_text": 4,
+     "pendents": 243,
+     "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2018-a7f035",
+     "titol": "Calendari i padrons fiscals per a l'any 2018",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 184,
+     "pagines_text": 3,
+     "pendents": 181,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2017-0a5e75",
+     "titol": "Calendari i padrons fiscals per a l'any 2017",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 234,
+     "pagines_text": 4,
+     "pendents": 230,
+     "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2016-82968c",
+     "titol": "Calendari i padrons fiscals per a l'any 2016",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 98,
+     "pagines_text": 3,
+     "pendents": 95,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2015-55739a",
+     "titol": "Calendari i padrons fiscals per a l'any 2015",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 72,
+     "pagines_text": 3,
+     "pendents": 69,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2014-ea1ffb",
+     "titol": "Calendari i padrons fiscals per a l'any 2014",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 91,
+     "pagines_text": 2,
+     "pendents": 89,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030087.pdf&ca3006f6cf4a0bab663b9dff9837a5d59ee28872ee8a03dc58b385ec892f2221"
+    },
+    {
+     "id": "CF-2013-cc021d",
+     "titol": "Calendari i padrons fiscals per a l'any 2013",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 84,
+     "pagines_text": 3,
+     "pendents": 81,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&3e4f2bb5f039b49193cd2801f8702dbc4235c22bff609acf891ca838c26ef66e"
+    },
+    {
+     "id": "CF-2012-5e6717",
+     "titol": "Calendari i padrons fiscals per a l'any 2012",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 69,
+     "pagines_text": 3,
+     "pendents": 66,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011029517.pdf&2ad398005e7e7bbcff3ca4be13976d61ffa5d8c60c0c0d4f3fb9c004493027dc"
+    },
+    {
+     "id": "CF-2010-1dcffb",
+     "titol": "Calendari i padrons fiscals per a l'any 2011",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 86,
+     "pagines_text": 2,
+     "pendents": 84,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035643.pdf&5acd425b8a9c44d1cdf4075f4f6e97daf88983594641a651ddedbde49ac45c5c"
+    }
+   ],
+   "pagines_pendents": 3064,
+   "per_tipus": {
+    "actes-de-ple": 110,
+    "calendaris-padrons": 22,
+    "cartipas": 3,
+    "convenis-col-laboracio": 20,
+    "convocatories-personal": 5,
+    "convocatories-subvencions": 99,
+    "ordenances-reguladores": 19,
+    "pressupost": 25,
+    "resultats-personal": 4
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 51,
+   "pagines_antigues": 1
+  },
+  {
    "ine": "08045",
    "nom": "Capolat",
    "poblacio": 93,
-   "documents": 236,
-   "amb_text": 226,
+   "documents": 246,
+   "amb_text": 235,
    "amb_ocr": 37,
    "pendents": [
     {
@@ -4937,8 +5123,8 @@
    "ine": "08095",
    "nom": "Granera",
    "poblacio": 84,
-   "documents": 240,
-   "amb_text": 227,
+   "documents": 246,
+   "amb_text": 232,
    "amb_ocr": 11,
    "pendents": [
     {
@@ -5146,8 +5332,8 @@
     "resultats-personal": 2
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 97,
    "pagines_antigues": 0
   },
   {
@@ -5333,8 +5519,8 @@
     "resultats-personal": 8
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 54,
    "pagines_antigues": 0
   },
   {
@@ -5509,8 +5695,8 @@
     "resultats-personal": 6
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 102,
    "pagines_antigues": 0
   },
   {
@@ -5695,9 +5881,184 @@
     "resultats-personal": 3
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 113,
    "pagines_antigues": 0
+  },
+  {
+   "ine": "08195",
+   "nom": "Sant Agustí de Lluçanès",
+   "poblacio": 106,
+   "documents": 244,
+   "amb_text": 235,
+   "amb_ocr": 61,
+   "pendents": [
+    {
+     "id": "AP-2015-6ebb0c",
+     "titol": "Acta del Ple extraordinària del 2 de setembre de 2015",
+     "tipus": "actes-de-ple",
+     "estat": "extret",
+     "pagines": 2,
+     "pagines_text": 1,
+     "pendents": 1,
+     "url": "https://media.seu-e.cat/acteca/819570005/2015/2bd4b154-88e4-44b4-aa01-5f06041d858f/09_2015.pdf"
+    },
+    {
+     "id": "CF-2026-ddab6c",
+     "titol": "Calendari i padrons fiscals per a l'any 2026",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 271,
+     "pagines_text": 2,
+     "pendents": 269,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3872372"
+    },
+    {
+     "id": "CF-2025-a2b9b0",
+     "titol": "Calendari i padrons fiscals per a l'any 2025",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 334,
+     "pagines_text": 2,
+     "pendents": 332,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3710750"
+    },
+    {
+     "id": "CF-2024-b59480",
+     "titol": "Calendari i padrons fiscals per a l'any 2024",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 284,
+     "pagines_text": 2,
+     "pendents": 282,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3561744"
+    },
+    {
+     "id": "CF-2023-0a8c6d",
+     "titol": "Calendari i padrons fiscals per a l'any 2023",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 264,
+     "pagines_text": 2,
+     "pendents": 262,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3350410"
+    },
+    {
+     "id": "CF-2022-bf2810",
+     "titol": "Calendari i padrons fiscals per a l'any 2022",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 271,
+     "pagines_text": 2,
+     "pendents": 269,
+     "url": "https://bop.diba.cat/anunci/descarrega-pdf/3160123"
+    },
+    {
+     "id": "CF-2021-39780b",
+     "titol": "Calendari i padrons fiscals per a l'any 2021",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 266,
+     "pagines_text": 2,
+     "pendents": 264,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2020-e16c3e",
+     "titol": "Calendari i padrons fiscals per a l'any 2020",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 262,
+     "pagines_text": 2,
+     "pendents": 260,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2019-4e651b",
+     "titol": "Calendari i padrons fiscals per a l'any 2019",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 247,
+     "pagines_text": 2,
+     "pendents": 245,
+     "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2018-d608f4",
+     "titol": "Calendari i padrons fiscals per a l'any 2018",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 184,
+     "pagines_text": 2,
+     "pendents": 182,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2017-f9a37b",
+     "titol": "Calendari i padrons fiscals per a l'any 2017",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 234,
+     "pagines_text": 2,
+     "pendents": 232,
+     "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2016-ba4c8b",
+     "titol": "Calendari i padrons fiscals per a l'any 2016",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 98,
+     "pagines_text": 2,
+     "pendents": 96,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119"
+    },
+    {
+     "id": "CF-2014-7f5525",
+     "titol": "Calendari i padrons fiscals per a l'any 2014",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 91,
+     "pagines_text": 2,
+     "pendents": 89,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030087.pdf&ca3006f6cf4a0bab663b9dff9837a5d59ee28872ee8a03dc58b385ec892f2221"
+    },
+    {
+     "id": "CF-2013-423e9a",
+     "titol": "Calendari i padrons fiscals per a l'any 2013",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 84,
+     "pagines_text": 2,
+     "pendents": 82,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&3e4f2bb5f039b49193cd2801f8702dbc4235c22bff609acf891ca838c26ef66e"
+    },
+    {
+     "id": "CF-2012-b8f4e8",
+     "titol": "Calendari i padrons fiscals per a l'any 2012",
+     "tipus": "calendaris-padrons",
+     "estat": "extret",
+     "pagines": 69,
+     "pagines_text": 2,
+     "pendents": 67,
+     "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011029517.pdf&2ad398005e7e7bbcff3ca4be13976d61ffa5d8c60c0c0d4f3fb9c004493027dc"
+    }
+   ],
+   "pagines_pendents": 2932,
+   "per_tipus": {
+    "actes-de-ple": 121,
+    "calendaris-padrons": 21,
+    "cartipas": 3,
+    "convenis-col-laboracio": 37,
+    "convocatories-personal": 4,
+    "ordenances-reguladores": 13,
+    "pressupost": 25,
+    "resultats-personal": 4
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 101,
+   "pagines_antigues": 1
   },
   {
    "ine": "08276",
@@ -5882,9 +6243,9 @@
     "resultats-personal": 2
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 34,
+   "pagines_antigues": 1
   },
   {
    "ine": "08277",
@@ -6059,9 +6420,9 @@
     "resultats-personal": 3
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 95,
+   "pagines_antigues": 1
   },
   {
    "ine": "08185",
@@ -6235,9 +6596,9 @@
     "resultats-personal": 2
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 98,
+   "pagines_antigues": 1
   },
   {
    "ine": "17051",
@@ -6339,9 +6700,9 @@
     "pressupost": 18
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 37,
+   "pagines_antigues": 2
   },
   {
    "ine": "25132",
@@ -6413,9 +6774,9 @@
     "resultats-personal": 1
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 38,
+   "pagines_antigues": 6
   },
   {
    "ine": "25010",
@@ -6500,9 +6861,9 @@
    "ine": "25224",
    "nom": "Torms",
    "poblacio": 135,
-   "documents": 169,
-   "amb_text": 139,
-   "amb_ocr": 0,
+   "documents": 181,
+   "amb_text": 151,
+   "amb_ocr": 11,
    "pendents": [
     {
      "id": "AP-2018-012c42",
@@ -6525,9 +6886,9 @@
     "pressupost": 17
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 41,
+   "pagines_antigues": 10
   },
   {
    "ine": "25165",
@@ -6569,9 +6930,9 @@
     "pressupost": 17
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 37,
+   "pagines_antigues": 7
   },
   {
    "ine": "25202",
@@ -6674,9 +7035,101 @@
     "resultats-personal": 1
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 36,
+   "pagines_antigues": 8
+  },
+  {
+   "ine": "43143",
+   "nom": "Savallà del Comtat",
+   "poblacio": 49,
+   "documents": 159,
+   "amb_text": 103,
+   "amb_ocr": 1,
+   "pendents": [
+    {
+     "id": "AP-2016-d0bd6d",
+     "titol": "Acta del Ple ordinària del 22 de abril de 2016",
+     "tipus": "actes-de-ple",
+     "estat": "extret",
+     "pagines": 2,
+     "pagines_text": 1,
+     "pendents": 1,
+     "url": "https://media.seu-e.cat/acteca/4314390004/2016/5efd55db-cd9f-40b8-b431-6af83680052b/Acta%2022.04.2016.-.pdf"
+    },
+    {
+     "id": "AP-2014-ab91dc",
+     "titol": "Acta del Ple ordinària del 26 de setembre de 2014",
+     "tipus": "actes-de-ple",
+     "estat": "extret",
+     "pagines": 2,
+     "pagines_text": 1,
+     "pendents": 1,
+     "url": "https://media.seu-e.cat/acteca/4314390004/2014/ee9ae798-480b-472e-ba82-6f5fe8a12ead/Acta%2026.09.2014.pdf"
+    },
+    {
+     "id": "AP-2013-63922d",
+     "titol": "Acta del Ple ordinària del 24 de maig de 2013",
+     "tipus": "actes-de-ple",
+     "estat": "extret",
+     "pagines": 2,
+     "pagines_text": 1,
+     "pendents": 1,
+     "url": "https://media.seu-e.cat/acteca/4314390004/2013/a27a6a82-43a5-452d-b455-1c3a5e2ac844/Acta%2024.05.2013.pdf"
+    },
+    {
+     "id": "AP-2013-c5c16b",
+     "titol": "Acta del Ple ordinària del 25 de gener de 2013",
+     "tipus": "actes-de-ple",
+     "estat": "extret",
+     "pagines": 2,
+     "pagines_text": 1,
+     "pendents": 1,
+     "url": "https://media.seu-e.cat/acteca/4314390004/2013/80b83f6d-60fb-4498-9adf-aaa7e7a7c528/Acta%2025.01.2013.pdf"
+    },
+    {
+     "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--17c5c3",
+     "titol": "2022 Organismes dependents o vinculats",
+     "tipus": "pagina-portal",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "url": "https://seu-e.cat/documents/2629576/4914516/2022+Organismes+dependents+o+vinculats.pdf/6248e68f-420a-4659-9b99-f032574944fe"
+    },
+    {
+     "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--aa39c2",
+     "titol": "2021 Organismes dependents o vinculats",
+     "tipus": "pagina-portal",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "url": "https://seu-e.cat/documents/2629576/4914516/2021+Organismes+dependents+o+vinculats.pdf/57f94362-b312-4247-935c-37e01613544d"
+    },
+    {
+     "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--a95315",
+     "titol": "2020 Organismes dependents o vinculats",
+     "tipus": "pagina-portal",
+     "estat": "sense-text",
+     "pagines": 1,
+     "pagines_text": null,
+     "pendents": 1,
+     "url": "https://seu-e.cat/documents/2629576/4914516/2020+Organismes+dependents+o+vinculats.pdf/64a0538c-f3c3-41f8-aef3-24194fe30c05"
+    }
+   ],
+   "pagines_pendents": 7,
+   "per_tipus": {
+    "actes-de-ple": 68,
+    "calendaris-padrons": 6,
+    "convenis-col-laboracio": 1,
+    "ordenances-reguladores": 5,
+    "pressupost": 10
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 54,
+   "pagines_antigues": 4
   },
   {
    "ine": "25044",
@@ -6750,8 +7203,8 @@
    "ine": "43046",
    "nom": "Conesa",
    "poblacio": 111,
-   "documents": 212,
-   "amb_text": 152,
+   "documents": 232,
+   "amb_text": 171,
    "amb_ocr": 10,
    "pendents": [
     {
@@ -6832,8 +7285,8 @@
    "ine": "43141",
    "nom": "Pontils",
    "poblacio": 124,
-   "documents": 206,
-   "amb_text": 152,
+   "documents": 212,
+   "amb_text": 158,
    "amb_ocr": 7,
    "pendents": [
     {
@@ -6906,9 +7359,9 @@
     "pressupost": 10
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 61,
+   "pagines_antigues": 4
   },
   {
    "ine": "43146",
@@ -7005,9 +7458,9 @@
     "resultats-personal": 2
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 42,
+   "pagines_antigues": 9
   },
   {
    "ine": "25094",
@@ -7075,9 +7528,9 @@
     "resultats-personal": 1
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 41,
+   "pagines_antigues": 9
   },
   {
    "ine": "25071",
@@ -7142,67 +7595,9 @@
     "resultats-personal": 1
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
-  },
-  {
-   "ine": "43143",
-   "nom": "Savallà del Comtat",
-   "poblacio": 49,
-   "documents": 69,
-   "amb_text": 68,
-   "amb_ocr": 0,
-   "pendents": [
-    {
-     "id": "AP-2016-d0bd6d",
-     "titol": "Acta del Ple ordinària del 22 de abril de 2016",
-     "tipus": "actes-de-ple",
-     "estat": "extret",
-     "pagines": 2,
-     "pagines_text": 1,
-     "pendents": 1,
-     "url": "https://media.seu-e.cat/acteca/4314390004/2016/5efd55db-cd9f-40b8-b431-6af83680052b/Acta%2022.04.2016.-.pdf"
-    },
-    {
-     "id": "AP-2014-ab91dc",
-     "titol": "Acta del Ple ordinària del 26 de setembre de 2014",
-     "tipus": "actes-de-ple",
-     "estat": "extret",
-     "pagines": 2,
-     "pagines_text": 1,
-     "pendents": 1,
-     "url": "https://media.seu-e.cat/acteca/4314390004/2014/ee9ae798-480b-472e-ba82-6f5fe8a12ead/Acta%2026.09.2014.pdf"
-    },
-    {
-     "id": "AP-2013-63922d",
-     "titol": "Acta del Ple ordinària del 24 de maig de 2013",
-     "tipus": "actes-de-ple",
-     "estat": "extret",
-     "pagines": 2,
-     "pagines_text": 1,
-     "pendents": 1,
-     "url": "https://media.seu-e.cat/acteca/4314390004/2013/a27a6a82-43a5-452d-b455-1c3a5e2ac844/Acta%2024.05.2013.pdf"
-    },
-    {
-     "id": "AP-2013-c5c16b",
-     "titol": "Acta del Ple ordinària del 25 de gener de 2013",
-     "tipus": "actes-de-ple",
-     "estat": "extret",
-     "pagines": 2,
-     "pagines_text": 1,
-     "pendents": 1,
-     "url": "https://media.seu-e.cat/acteca/4314390004/2013/80b83f6d-60fb-4498-9adf-aaa7e7a7c528/Acta%2025.01.2013.pdf"
-    }
-   ],
-   "pagines_pendents": 4,
-   "per_tipus": {
-    "actes-de-ple": 68
-   },
-   "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 53,
+   "pagines_antigues": 5
   },
   {
    "ine": "25109",
@@ -7252,9 +7647,9 @@
     "pressupost": 18
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 44,
+   "pagines_antigues": 10
   },
   {
    "ine": "25114",
@@ -7285,9 +7680,44 @@
     "pressupost": 16
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 40,
+   "pagines_antigues": 8
+  },
+  {
+   "ine": "25201",
+   "nom": "Sarroca de Bellera",
+   "poblacio": 111,
+   "documents": 196,
+   "amb_text": 171,
+   "amb_ocr": 49,
+   "pendents": [
+    {
+     "id": "AP-2015-d93a6d",
+     "titol": "Acta del Ple ordinària del 30 de setembre de 2015",
+     "tipus": "actes-de-ple",
+     "estat": "extret",
+     "pagines": 18,
+     "pagines_text": 15,
+     "pendents": 3,
+     "url": "https://media.seu-e.cat/acteca/2520170005/2015/b0f1f3ed-cfab-4395-a9ea-acc29f601d3d/30%20de%20setembre%20de%202015.pdf"
+    }
+   ],
+   "pagines_pendents": 3,
+   "per_tipus": {
+    "actes-de-ple": 122,
+    "calendaris-padrons": 15,
+    "cartipas": 1,
+    "convenis-col-laboracio": 10,
+    "convocatories-personal": 1,
+    "ordenances-reguladores": 4,
+    "pressupost": 17,
+    "resultats-personal": 1
+   },
+   "portal": null,
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 30,
+   "pagines_antigues": 2
   },
   {
    "ine": "43122",
@@ -7327,9 +7757,9 @@
     "pressupost": 11
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 80,
+   "pagines_antigues": 1
   },
   {
    "ine": "43057",
@@ -7433,9 +7863,9 @@
     "resultats-personal": 6
    },
    "portal": null,
-   "actualitzat": null,
-   "pagines_amb_data": 0,
-   "pagines_antigues": 0
+   "actualitzat": "2026-12-13",
+   "pagines_amb_data": 56,
+   "pagines_antigues": 15
   }
  ]
 }

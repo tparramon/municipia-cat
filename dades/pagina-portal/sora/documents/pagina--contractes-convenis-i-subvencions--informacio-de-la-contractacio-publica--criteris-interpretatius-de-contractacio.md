@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "08272"
 titol: "Criteris interpretatius de contractació"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 64
 extraccio: "html"

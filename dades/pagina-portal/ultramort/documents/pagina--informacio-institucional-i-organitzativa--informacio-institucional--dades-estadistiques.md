@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/dades
 municipi: "17203"
 titol: "Dades estadístiques"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques"
+data: "2020-01-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17203"
 titol: "Planejament urbanístic"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+data: "2017-02-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

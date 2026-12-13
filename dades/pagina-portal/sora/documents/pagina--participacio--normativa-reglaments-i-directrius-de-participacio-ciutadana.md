@@ -6,6 +6,8 @@ seccio: "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadan
 municipi: "08272"
 titol: "Normativa, reglaments i directrius de participació ciutadana"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 41
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08272"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 103
 extraccio: "html"

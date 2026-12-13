@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08272"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2026-04-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 89
 extraccio: "html"

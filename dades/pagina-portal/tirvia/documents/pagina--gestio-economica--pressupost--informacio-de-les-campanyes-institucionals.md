@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "25221"
 titol: "Informació de les campanyes institucionals"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+data: "2016-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

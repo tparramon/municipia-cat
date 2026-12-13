@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08272"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+data: "2025-05-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"

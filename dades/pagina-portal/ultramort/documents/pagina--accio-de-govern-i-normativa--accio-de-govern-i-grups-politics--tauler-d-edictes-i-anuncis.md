@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "17203"
 titol: "Tauler d'edictes i anuncis"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+data: "2020-12-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 56
 extraccio: "html"

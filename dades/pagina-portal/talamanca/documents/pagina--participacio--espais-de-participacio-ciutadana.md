@@ -6,6 +6,8 @@ seccio: "participacio/espais-de-participacio-ciutadana"
 municipi: "08277"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
+data: "2026-05-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 71
 extraccio: "html"

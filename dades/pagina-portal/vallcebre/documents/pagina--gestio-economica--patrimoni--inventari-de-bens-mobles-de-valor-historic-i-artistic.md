@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i
 municipi: "08293"
 titol: "Inventari de béns mobles de valor històric i artístic"
 url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
+data: "2026-06-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

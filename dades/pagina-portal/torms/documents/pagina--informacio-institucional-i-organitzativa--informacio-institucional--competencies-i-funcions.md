@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "25224"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2016-03-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 77
 extraccio: "html"

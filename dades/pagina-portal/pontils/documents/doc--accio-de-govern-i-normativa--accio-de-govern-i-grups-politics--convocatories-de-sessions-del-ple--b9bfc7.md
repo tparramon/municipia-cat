@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b9bfc7"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43141"
+titol: "CONVOCATORIA PLE 7 D'ABRIL 2017"
+url: "https://seu-e.cat/documents/1277457/5137851/CONVOCATORIA+PLE+7+D%27ABRIL+2017/d94ab1b9-37b0-4231-aa2c-f442288f8b2d"
+data: "2017-04-07"
+pdf: "https://seu-e.cat/documents/1277457/5137851/CONVOCATORIA+PLE+7+D%27ABRIL+2017/d94ab1b9-37b0-4231-aa2c-f442288f8b2d"
+pagines: 1
+paraules: 124
+extraccio: "docx"
+motor: "3"
+---
+DIA 7 D’ABRIL DE 2017 – 20:00 HORES
+
+Ordre del dia
+
+PROPOSTA PER APROVAR L’ ACTA ORDINÀRIA 22/012/2016
+
+PROPOSTA PER APROVAR L’ ACTA EXTRAORDINÀRIA 16/02/2017
+
+DONAR COMPTE DELS DECRETS D’ALCALDIA.
+
+PROPOSTA PER APROVAR UN CONVENI ENTRE EL CONSELL COMARCAL DE LA CONCA DE BARBERÀ I L’AJUNTAMENT DE PONTILS PER LA PRESTACIÓ DELS SERVEIS TÈCNICS URBANÍSTICS.
+
+PROPOSTA PER APROVAR INICI EXPEDIENT PER LA CREACIÓ D’UNA PLAÇA LABORAL TEMPORAL DE PEÓ ESPECIALISTA.
+
+DONAR COMPTE DE L’APROVACIÓ DEL PLA PRESSUPOSTARI A MIG TERMINI PER EL PERIODE 2018-2020
+
+PROPOSTA PER APROVAR UN PLA ECONÒMIC FINANCER
+
+PROPOSTA PER APROVAR LA REVISIÓ DEL PADRÓ MUNICIPAL.
+
+9. PRECS I PREGUNTES.
+
+Pontils, 3 D’ABRIL DE 2017
+
+L’ALCALDEssa
+
+Sara Janer Ferrando

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-g
 data: "2021-12-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 15
+paraules: 40
 extraccio: "html"
 motor: "3"
 ---
@@ -22,3 +22,7 @@ Modificació Poum 2021
 - [Descarrega ARG_2021_informes_03_necessitat_MP1_signat.pdf](https://seu-e.cat/documents/3121306/12854204/ARG_2021_informes_03_necessitat_MP1_signat.pdf/410d9e6b-c1f8-4525-90b8-46f1e54ec2e0)
 
 - [Descarrega ARG_2021_informes_04_necessitat_MP2_ETAP_signat.pdf](https://seu-e.cat/documents/3121306/12854204/ARG_2021_informes_04_necessitat_MP2_ETAP_signat.pdf/1915ffc7-ccd7-4c0c-b57e-579dded0d77b)
+
+| Normativa | Data de publicació | Enllaç | Documents | Més informació |
+|---|---|---|---|---|
+| POUM | 07-04-2008 | https://dtes.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=222218&fromPage=load [https://dtes.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=222218&fromPage=load](https://dtes.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=veure&codintExp=222218&fromPage=load) |  |  |

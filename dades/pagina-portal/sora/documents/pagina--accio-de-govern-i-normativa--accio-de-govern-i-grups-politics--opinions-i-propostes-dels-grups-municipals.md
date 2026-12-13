@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i
 municipi: "08272"
 titol: "Opinions i propostes dels grups municipals"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 108
 extraccio: "html"

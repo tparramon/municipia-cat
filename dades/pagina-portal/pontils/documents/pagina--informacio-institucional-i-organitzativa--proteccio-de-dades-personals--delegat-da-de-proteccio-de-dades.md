@@ -9,14 +9,22 @@ url: "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/informacio-i
 data: "2022-07-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 82
 extraccio: "html"
 motor: "3"
 ---
+Per donar compliment a l’article 37.7 del RGPD i a l’article 31 de la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals, tot seguit trobareu les dades de contacte del DPD:
+
 Nom: Diputació de Tarragona. Subunitat de Protecció de dades i Transparència
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#acdfcdc182dcdec3d8c9cfcfc5c3c8cdc8c9dfecc8c5dcd8cd82cfcdd8)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2d5e4c40035d5f4259484e4e4442494c49485e6d49445d594c034e4c59)
+
+Telèfon: 977.29.66.99
+
+Adreça: C/ Pere Martell, núm. 2. C.P 43001 Tarragona
 
 Número identificador: REGDPD-0000693
 
 Per allò referent als Drets ARCO podeu clicar en el següent enllaç:
+
+[https://apdcat.gencat.cat/ca/drets_i_obligacions/drets/drets_habeas_data/](https://apdcat.gencat.cat/ca/drets_i_obligacions/drets/drets_habeas_data/)

@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-cont
 municipi: "08277"
 titol: "Relació de contractes menors (històric)"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+data: "2026-10-18"
+font_ens: "https://economia.gencat.cat"
 pagines: 1
 paraules: 14
 extraccio: "html"

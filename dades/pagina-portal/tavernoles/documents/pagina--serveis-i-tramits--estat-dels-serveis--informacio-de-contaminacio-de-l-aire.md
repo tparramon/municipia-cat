@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/informacio-de-contaminacio-de-l-ai
 municipi: "08275"
 titol: "Informació de la contaminació de l'aire"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/informacio-de-contaminacio-de-l-aire"
+data: "2026-10-19"
+font_ens: "https://mediambient.gencat.cat"
 pagines: 1
 paraules: 169
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/r
 municipi: "17201"
 titol: "Registre de les activitats de tractament de dades personals"
 url: "https://seu-e.cat/ca/web/toses/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals"
+data: "2021-05-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"

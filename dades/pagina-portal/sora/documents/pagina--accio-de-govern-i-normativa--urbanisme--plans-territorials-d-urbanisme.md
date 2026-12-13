@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
 municipi: "08272"
 titol: "Plans territorials d'urbanisme"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
+data: "2026-08-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 482
 extraccio: "html"

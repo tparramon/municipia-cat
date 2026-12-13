@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/finestreta-unica-empresarial-fue"
 municipi: "08275"
 titol: "Finestreta Única Empresarial (FUE)"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/tramits/finestreta-unica-empresarial-fue"
+data: "2026-08-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 173
 extraccio: "html"

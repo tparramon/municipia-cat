@@ -1,0 +1,16 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+municipi: "25064"
+titol: "Relació de llocs de treball (RLT)"
+url: "https://seu-e.cat/ca/web/castellardelaribera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
+pagines: 1
+paraules: 3
+extraccio: "html"
+motor: "3"
+---
+[Indicadors de transparència](https://seu-e.cat/ca/web/castellardelaribera/indicadors-de-transparencia)

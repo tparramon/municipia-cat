@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-pad
 municipi: "25221"
 titol: "Calendari i padrons fiscals"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+data: "2026-12-11"
+font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
 paraules: 10
 extraccio: "html"

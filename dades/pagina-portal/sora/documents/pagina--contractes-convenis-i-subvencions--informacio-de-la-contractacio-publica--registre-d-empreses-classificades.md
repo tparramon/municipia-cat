@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "08272"
 titol: "Registre d'empreses classificades"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-d-empreses-classificades"
+data: "2025-03-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 33
 extraccio: "html"

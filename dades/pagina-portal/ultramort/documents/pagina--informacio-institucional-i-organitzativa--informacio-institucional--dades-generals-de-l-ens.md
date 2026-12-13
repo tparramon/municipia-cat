@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/dades
 municipi: "17203"
 titol: "Dades generals de l'ens"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-generals-de-l-ens"
+data: "2026-12-13"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 5
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08272"
 titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 82
 extraccio: "html"

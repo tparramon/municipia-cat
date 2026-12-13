@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urban
 municipi: "08272"
 titol: "Convenis urbanístics"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 234
 extraccio: "html"

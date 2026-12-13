@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17206"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/urus/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+data: "2025-01-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 43
 extraccio: "html"

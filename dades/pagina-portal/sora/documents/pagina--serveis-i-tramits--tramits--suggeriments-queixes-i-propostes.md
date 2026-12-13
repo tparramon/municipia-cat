@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
 municipi: "08272"
 titol: "Suggeriments, queixes i propostes"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
+data: "2025-02-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"

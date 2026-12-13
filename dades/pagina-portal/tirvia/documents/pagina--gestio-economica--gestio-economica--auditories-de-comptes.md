@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/auditories-de-comptes"
 municipi: "25221"
 titol: "Auditories de comptes"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes"
+data: "2016-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

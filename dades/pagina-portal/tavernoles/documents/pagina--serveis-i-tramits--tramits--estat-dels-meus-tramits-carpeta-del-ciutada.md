@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada"
 municipi: "08275"
 titol: "El meu espai personal"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada"
+data: "2022-11-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"

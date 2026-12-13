@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "08272"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2025-03-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 101
 extraccio: "html"

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25221"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+data: "2016-05-04"
 pagines: 1
 paraules: 10
 extraccio: "html"

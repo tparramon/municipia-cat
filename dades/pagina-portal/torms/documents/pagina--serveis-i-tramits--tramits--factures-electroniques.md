@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/factures-electroniques"
 municipi: "25224"
 titol: "Factures electròniques"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques"
+data: "2016-03-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 19
 extraccio: "html"

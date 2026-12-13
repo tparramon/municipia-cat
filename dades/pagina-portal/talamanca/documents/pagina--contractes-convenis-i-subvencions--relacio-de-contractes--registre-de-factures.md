@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "08277"
 titol: "Registre de factures"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+data: "2026-11-03"
+font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 11
 extraccio: "html"

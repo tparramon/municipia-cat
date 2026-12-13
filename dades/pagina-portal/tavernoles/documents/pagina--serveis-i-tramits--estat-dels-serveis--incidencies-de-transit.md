@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-transit"
 municipi: "08275"
 titol: "Incidències de trànsit"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-transit"
+data: "2026-08-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 23
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/gestio-tributaria"
 municipi: "17203"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
+data: "2017-02-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 64
 extraccio: "html"

@@ -6,8 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "25224"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2016-11-14"
+font_ens: "Propi ens"
 pagines: 1
-paraules: 89
+paraules: 94
 extraccio: "html"
 motor: "3"
 ---
@@ -18,6 +20,8 @@ motor: "3"
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
 
 JOSEP BARDIA PREIXENS
+
+Alcalde President
 
 Nomenament: 13-06-2015
 
@@ -33,17 +37,23 @@ Redidor de: Festes. Infància, Cultura i Ensenyament. Esports i Joventut. Noves 
 
 JOSEP MASIP FLIX
 
+Regidor
+
 Nomenament: 13-06-2015
 
 Redidor de: Agricultura, Medi Ambient i Coto de caça. Festes.Turisme.
 
 JOSEP GUIU CLARIMON
 
+Regidor
+
 Nomenament: 13-06-2015
 
 Àrea: Agricultura, Medi Ambient i Coto de caça. Esports i Joventut. Festes. Turisme.Nom:
 
 NÚRIA FARRÚS OLIVA
+
+Regidora
 
 Nomenament: 13-06-2015
 

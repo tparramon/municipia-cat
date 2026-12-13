@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/d
 municipi: "17227"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/vilamaniscle/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2026-09-16"
 pagines: 1
 paraules: 4
 extraccio: "html"

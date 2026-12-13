@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "08272"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2025-02-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"

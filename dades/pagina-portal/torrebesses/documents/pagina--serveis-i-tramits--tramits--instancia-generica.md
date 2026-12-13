@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "25226"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/torrebesses/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
+data: "2018-10-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2
 extraccio: "html"

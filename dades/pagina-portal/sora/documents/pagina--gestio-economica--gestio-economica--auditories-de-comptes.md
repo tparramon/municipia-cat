@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/auditories-de-comptes"
 municipi: "08272"
 titol: "Auditories de comptes"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 156
 extraccio: "html"

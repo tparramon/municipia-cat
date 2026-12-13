@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "17232"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/vilopriu/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
+data: "2026-11-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2
 extraccio: "html"

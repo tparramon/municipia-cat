@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "25226"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/torrebesses/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2019-07-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 122
 extraccio: "html"

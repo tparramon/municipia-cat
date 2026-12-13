@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "25221"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+data: "2026-12-12"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 10
 extraccio: "html"

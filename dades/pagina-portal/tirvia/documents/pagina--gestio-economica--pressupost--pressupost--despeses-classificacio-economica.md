@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost/despeses-classificacio-economica
 municipi: "25221"
 titol: "Despeses: classificació econòmica"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica"
+data: "2026-11-06"
+font_ens: "https://presidencia.gencat.cat/"
 pagines: 1
 paraules: 10
 extraccio: "html"

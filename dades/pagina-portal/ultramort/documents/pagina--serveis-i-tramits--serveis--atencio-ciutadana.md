@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17203"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2017-01-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 39
 extraccio: "html"

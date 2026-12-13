@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/factures-electroniques"
 municipi: "08275"
 titol: "Factures electròniques"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques"
+data: "2022-11-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 167
 extraccio: "html"

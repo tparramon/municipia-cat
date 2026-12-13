@@ -6,6 +6,8 @@ seccio: "participacio/directori-d-associacions-i-entitats"
 municipi: "08272"
 titol: "Directori d'associacions i entitats"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"

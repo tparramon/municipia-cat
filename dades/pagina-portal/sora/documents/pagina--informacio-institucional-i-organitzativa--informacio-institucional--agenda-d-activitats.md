@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "08272"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
+data: "2025-03-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"

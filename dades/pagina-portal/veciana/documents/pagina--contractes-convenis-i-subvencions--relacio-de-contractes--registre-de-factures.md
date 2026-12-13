@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "08297"
 titol: "Registre de factures"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+data: "2026-11-03"
+font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 103
 extraccio: "html"

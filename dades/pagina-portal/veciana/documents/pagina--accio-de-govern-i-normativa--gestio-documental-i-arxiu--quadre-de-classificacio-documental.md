@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classif
 municipi: "08297"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
+data: "2024-12-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"

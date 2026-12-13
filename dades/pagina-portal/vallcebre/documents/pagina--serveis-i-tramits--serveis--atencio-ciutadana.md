@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08293"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2022-05-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"

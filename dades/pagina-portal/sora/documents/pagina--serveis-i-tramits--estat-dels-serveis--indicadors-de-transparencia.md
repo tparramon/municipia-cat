@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08272"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
+data: "2025-03-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

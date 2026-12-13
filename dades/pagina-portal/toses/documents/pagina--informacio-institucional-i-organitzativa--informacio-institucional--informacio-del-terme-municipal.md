@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "17201"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/toses/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2016-04-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 216
 extraccio: "html"

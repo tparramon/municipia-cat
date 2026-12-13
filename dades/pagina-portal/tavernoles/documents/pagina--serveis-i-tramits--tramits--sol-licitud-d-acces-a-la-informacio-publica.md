@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 municipi: "08275"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+data: "2026-08-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"

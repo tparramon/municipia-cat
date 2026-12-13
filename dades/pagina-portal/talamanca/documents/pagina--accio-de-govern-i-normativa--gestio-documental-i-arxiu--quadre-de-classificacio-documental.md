@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classif
 municipi: "08277"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
+data: "2026-06-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 13
 extraccio: "html"

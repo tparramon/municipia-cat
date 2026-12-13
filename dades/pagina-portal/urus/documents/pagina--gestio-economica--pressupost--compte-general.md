@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "17206"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/urus/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
+data: "2024-01-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"

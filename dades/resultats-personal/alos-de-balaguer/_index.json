@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "25022",
+  "nom": "Alòs de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.alosbalaguer.cat",
+  "slug_portal": "alosdebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/alosdebalaguer/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 75,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-f2a79f",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2026-12-03",
+   "url": "https://cido.diba.cat/oposicions/22526834",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-870251",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-07-25",
+   "url": "https://cido.diba.cat/oposicions/13445465",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/222/202422209432.pdf",
+   "fitxer": "documents/RP-2025-870251.md",
+   "pagines": 26,
+   "paraules": 8608,
+   "sha256": "784207fc8d7923cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-90106d",
+   "titol": "1 plaça d'Agutzil - oficial 1a",
+   "data": "2025-07-25",
+   "url": "https://cido.diba.cat/oposicions/13445473",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/221/202422109433.pdf",
+   "fitxer": "documents/RP-2025-90106d.md",
+   "pagines": 24,
+   "paraules": 8193,
+   "sha256": "600d83897421046d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-1e3b62",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2025-07-25",
+   "url": "https://cido.diba.cat/oposicions/13445450",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/221/202422109431.pdf",
+   "fitxer": "documents/RP-2025-1e3b62.md",
+   "pagines": 25,
+   "paraules": 8113,
+   "sha256": "5e4419517b645a03",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3"
+  }
+ ]
+}

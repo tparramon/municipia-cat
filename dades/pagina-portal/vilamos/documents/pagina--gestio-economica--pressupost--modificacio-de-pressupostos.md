@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "25247"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 11
 extraccio: "html"

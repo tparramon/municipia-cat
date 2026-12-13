@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25221"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2016-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 116
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/calendari-dies-inhabils"
 municipi: "08275"
 titol: "Calendari dies inhàbils"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils"
+data: "2026-01-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

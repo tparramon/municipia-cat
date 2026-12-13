@@ -6,6 +6,8 @@ seccio: "participacio/espais-de-participacio-ciutadana"
 municipi: "08272"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
+data: "2026-04-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 59
 extraccio: "html"

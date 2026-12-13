@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08272"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2026-04-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1076
 extraccio: "html"

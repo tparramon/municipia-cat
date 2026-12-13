@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "08275"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
+data: "2023-08-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

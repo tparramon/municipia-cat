@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "08277"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
+data: "2026-11-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 107
 extraccio: "html"

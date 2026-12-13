@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "25216"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/talavera/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+data: "2016-09-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 70
 extraccio: "html"

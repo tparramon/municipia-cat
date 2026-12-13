@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08275"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2025-11-07"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 700
 extraccio: "html"

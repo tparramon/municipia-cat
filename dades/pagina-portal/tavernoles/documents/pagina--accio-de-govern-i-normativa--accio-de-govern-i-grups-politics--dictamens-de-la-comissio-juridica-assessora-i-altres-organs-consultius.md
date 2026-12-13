@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-
 municipi: "08275"
 titol: "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius"
 url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius"
+data: "2026-08-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"
