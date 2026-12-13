@@ -10,6 +10,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
+import { tipusDominant } from '../web/src/lib/tipus.js'
 
 const SERVER_NAME = 'municipia-mcp'
 const SERVER_VERSION = '0.1.0'
@@ -185,6 +186,24 @@ function portalDe(entrada) {
     })),
   }))
   const seccions = families.flatMap((f) => f.blocs.flatMap((b) => b.seccions))
+
+  // Que publica aquest ajuntament, per tipus: es el que un agent necessita
+  // abans de decidir que mirar, i el que la web ensenya a la fitxa.
+  const perTipus = {}
+  for (const [tipus, index] of Object.entries(entrada.tipus)) {
+    if (tipus === 'pagina-portal') continue
+    const n = index.resum?.amb_text ?? index.resum?.total ?? 0
+    if (n) perTipus[tipus] = n
+  }
+
+  // Manteniment: la data que declara cada pagina del portal. La maxima no diu
+  // gran cosa (l'AOC refresca sol les seccions de dades obertes), pero la
+  // proporcio de seccions d'abans del 2019 si que diu si algú el manté.
+  const datesPortal = documentsDeTipus(entrada.tipus['pagina-portal'] ?? {})
+    .filter((doc) => doc.classe === 'pagina' && doc.data)
+    .map((doc) => doc.data)
+    .sort()
+
   return {
     portal,
     plataforma,
@@ -195,6 +214,12 @@ function portalDe(entrada) {
       amb_pagina: seccions.filter((s) => s.estat === 'amb-pagina').length,
       // Pagina oficial que existeix pero esta en blanc: no es informacio.
       pagina_buida: seccions.filter((s) => s.estat === 'pagina-buida').length,
+      // Que publica mes i com esta de mantingut el portal.
+      per_tipus: perTipus,
+      tipus_dominant: tipusDominant(perTipus),
+      actualitzat: datesPortal.at(-1) ?? null,
+      seccions_amb_data: datesPortal.length,
+      seccions_antigues: datesPortal.filter((d) => d < '2019-01-01').length,
     },
     families,
   }

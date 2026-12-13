@@ -16,47 +16,12 @@ import { readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { NOMS_TIPUS, tipusDominant } from '../web/src/lib/tipus.js'
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
 const DESTI = resolve(ARREL, 'web/src/dades')
 
-const NOMS_TIPUS = {
-  'ordenances-fiscals': 'Ordenances fiscals',
-  'planejament-urbanistic': 'Planejament urbanístic',
-  'actes-de-ple': 'Actes de Ple',
-  'ordenances-reguladores': 'Ordenances reguladores i reglaments',
-  'convocatories-personal': 'Convocatòries de personal',
-  'resultats-personal': 'Resultats de les convocatòries',
-  'convocatories-subvencions': 'Convocatòries de subvencions i ajuts',
-  'calendaris-padrons': 'Calendaris i padrons fiscals',
-  cartipas: 'Cartipàs',
-  estatuts: 'Estatuts',
-  'plecs-clausules': 'Plecs de clàusules generals',
-  'convenis-personal': 'Convenis de personal',
-  'tipus-impositius': 'Tipus impositius',
-  pressupost: 'Pressupost',
-  'pressupost-despeses': 'Pressupost: despeses per programa',
-  'pressupost-despeses-economica': 'Pressupost: despeses per capítol',
-  'liquidacio-despeses': 'Liquidació: despeses per programa',
-  'liquidacio-despeses-economica': 'Liquidació: despeses per capítol',
-  'liquidacio-capitols': 'Liquidació: execució per capítols',
-  'convenis-col-laboracio': 'Convenis de col·laboració',
-  'tipus-impositius': 'Tipus impositius',
-  'dades-generals': "Dades generals de l'ens",
-  'dades-administracio': "Dades d'e-Administració",
-  'padro-habitants': 'Padró municipal d’habitants',
-  organismes: 'Organismes',
-  'carrecs-electes': 'Càrrecs electes',
-  'cost-efectiu': 'Cost efectiu dels serveis',
-  endeutament: 'Endeutament',
-  'indicadors-economics': 'Indicadors de gestió econòmica',
-  pmp: 'Període mitjà de pagament',
-  estabilitat: 'Estabilitat pressupostària',
-  'pressupost-ingressos': 'Pressupost: ingressos',
-  'liquidacio-ingressos': 'Liquidació: ingressos',
-  'subvencions-atorgades': 'Subvencions atorgades',
-}
 
 // El nom visible d'un tipus surt de NOMS_TIPUS; si no hi es, del nom de la
 // seccio del cataleg (no del slug, que no es llegible).
@@ -450,8 +415,13 @@ for (const [ine, dadesMunicipi] of municipis) {
       actualitzat: datesOrdenades.at(-1) ?? null,
       seccions_amb_data: datesOrdenades.length,
       seccions_antigues: datesOrdenades.filter((d) => d < '2019-01-01').length,
-      // Repartiment per tipus (nomes compten documents amb text).
+      // Repartiment per tipus (nomes compten documents amb text) i el tipus
+      // que aquest ajuntament publica més, que es el que diu de que va el seu
+      // portal. Es calcula aqui perque NOMS_TIPUS viu en aquest fitxer.
       per_tipus: perTipus,
+      // El tipus que publica més aquest ajuntament: el portal d'un ajuntament
+      // petit pot ser sobretot actes de ple, i el d'un altre, ordenances.
+      tipus_dominant: tipusDominant(perTipus),
       // Sessions estandarditzades (plens, juntes de govern) i quants PDFs
       // seus tenen el text transcrit.
       sessions: plens.get(ine)?.sessions ?? 0,

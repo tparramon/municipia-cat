@@ -437,3 +437,35 @@ camps lliures (la gràcia és que tots els municipis responguin el mateix).
 municipis ja ingerits es repassen amb `npm run repassa` (o
 `refes-pagines.sh`, `SALTA_FETS=plens ORDRE=poblacio`), que a més descobreix els
 PDFs de les taules que abans no es veien.
+
+## 24. Què publica cada ajuntament, i el manteniment mesurat per proporció
+
+**Decisió.** Cada municipi desa `per_tipus` (documents amb text de cada tipus) i
+`tipus_dominant` (el tipus que en publica més, amb nom). Les estadístiques en
+treuen dos blocs de portada: el volum per tipus a tot el corpus i **quants
+ajuntaments tenen cada tipus com el més publicat**. La fitxa del municipi
+ensenya el mateix repartiment en barres.
+
+**Per què.** «Publiquen més actes de ple o ordenances fiscals?» té dues
+respostes diferents i totes dues són útils: en volum guanyen els actes de ple
+(13.819 documents en 144 municipis), però el tipus que quasi tots pengen és un
+altre (les ordenances fiscals arriben al 92% dels portals amb dos o tres
+documents). La segona pregunta és la que fa parlar un veí: el seu ajuntament
+penja plens o només el mínim legal.
+
+**El manteniment no es pot mesurar amb la data més recent.** El portal de l'AOC
+refresca sol les seccions que venen de dades obertes: quan el recull acaba de
+passar, tots els municipis amb data en declaren una d'avui. La data màxima diu
+«actualitzat» de tothom i no distingeix res. El que sí que distingeix és
+**quantes seccions amb data són anteriors a 2019**, que és el que l'ajuntament
+ha de tocar a mà. Per això la portada reparteix els municipis per aquesta
+proporció (cap de parada, fins a 1/5, d'1/5 a la meitat, més de la meitat) i no
+per anys des de la data màxima.
+La fitxa continua ensenyant la data concreta, perquè una secció de 2017 és una
+prova que es pot citar.
+
+**Conseqüència.** `NOMS_TIPUS` viu en un sol lloc, `web/src/lib/tipus.js`, i el
+fan servir `indexa-web.mjs`, `estadistiques.mjs` i la web. Abans hi havia tres
+mapes que divergien: un tipus nou sortia amb nom a una pàgina i amb
+l'identificador a una altra. Un test comprova que cada carpeta de `dades/` té
+nom visible.

@@ -218,6 +218,20 @@ const maximDocuments = computed(() => topDocuments.value[0]?.documents ?? 0)
 // document. Respon a «publiquen més actes de ple o ordenances fiscals?».
 const tipus = computed(() => (estadistiques.per_tipus ?? []).slice(0, 8))
 const maximTipus = computed(() => tipus.value[0]?.documents ?? 0)
+// El tipus que arriba a més portals encara que no sigui el que té més volum:
+// és una altra cosa (cobertura) i val la pena dir-ho a part.
+const tipusMesEstes = computed(
+  () => [...(estadistiques.per_tipus ?? [])].sort((a, b) => b.cobertura - a.cobertura)[0]
+)
+
+// De què va cada portal: quants ajuntaments tenen cada tipus com el més
+// publicat. Un municipi compta un sol cop.
+const dominant = computed(() => (estadistiques.tipus_dominant ?? []).slice(0, 6))
+const maximDominant = computed(() => dominant.value[0]?.municipis ?? 0)
+
+// Els portals amb més proporció de seccions parades: la cara concreta del
+// manteniment, amb noms i cognoms, que és el que fa clicar.
+const parats = computed(() => (estadistiques.mes_parats ?? []).slice(0, 8))
 
 const manteniment = computed(() => estadistiques.manteniment ?? null)
 const maximManteniment = computed(() =>
@@ -435,18 +449,56 @@ function neteja() {
           </li>
         </ol>
         <p class="visual-peu mono">
-          Actes de Ple és el tipus que més es publica; les ordenances fiscals hi
-          són gairebé a tots els portals però amb pocs documents cadascun.
+          <template v-if="tipus.length">
+            {{ tipus[0].nom }} encapçala el volum
+            ({{ formataNombre(tipus[0].documents) }} documents a
+            {{ formataNombre(tipus[0].municipis) }} municipis).
+          </template>
+          <template v-if="tipusMesEstes">
+            {{ tipusMesEstes.nom }} és el que arriba a més portals
+            ({{ tipusMesEstes.cobertura }}%), però amb pocs documents cadascun.
+          </template>
+        </p>
+      </article>
+
+      <article v-if="dominant.length" class="visual">
+        <h2 class="subtitular">De què va cada portal</h2>
+        <p class="visual-nota">
+          El tipus de document que cada ajuntament publica més, explicat en
+          municipis. Cada portal compta un sol cop, pel seu tipus més nombrós.
+        </p>
+        <ol class="barres dominant" aria-label="Tipus de document més publicat per municipi">
+          <li v-for="(t, i) in dominant" :key="t.id">
+            <span class="barra-fila">
+              <span class="barra-posicio mono">{{ i + 1 }}</span>
+              <span class="barra-nom">{{ t.nom }}</span>
+              <span class="barra-pista" aria-hidden="true">
+                <span class="barra" :style="{ width: amplada(t.municipis, maximDominant) }"></span>
+              </span>
+              <span class="barra-valor mono">{{ formataNombre(t.municipis) }}</span>
+            </span>
+            <span class="barra-secundari mono">
+              {{ t.percentatge }}% dels portals · {{ t.mitjana }} documents de
+              mitjana
+            </span>
+          </li>
+        </ol>
+        <p class="visual-peu mono">
+          {{ formataNombre(dominant[0].municipis) }} de
+          {{ formataNombre(estadistiques.ingerits) }} municipis revisats tenen
+          {{ dominant[0].nom.toLowerCase() }} com a document més publicat. La
+          resta es reparteixen entre els altres tipus.
         </p>
       </article>
 
       <article v-if="manteniment && manteniment.amb_data > 20" class="visual">
-        <h2 class="subtitular">Portals que no es toquen</h2>
+        <h2 class="subtitular">Portals que no es mantenen</h2>
         <p class="visual-nota">
-          Anys des de la darrera actualització que declara el portal, en els
-          {{ formataNombre(manteniment.amb_data) }} municipis que en declaren una.
+          De les seccions que declaren data, quantes no s'han tocat des de 2019.
+          Només compten els {{ formataNombre(manteniment.amb_data) }} municipis
+          que en declaren alguna.
         </p>
-        <ul class="histograma" aria-label="Municipis per anys sense actualitzar el portal">
+        <ul class="histograma" aria-label="Municipis per proporció de seccions parades">
           <li v-for="f in manteniment.franges" :key="f.etiqueta">
             <span class="histograma-xifra mono">{{ formataNombre(f.n) }}</span>
             <span class="histograma-pista" aria-hidden="true">
@@ -456,8 +508,37 @@ function neteja() {
           </li>
         </ul>
         <p class="visual-peu mono">
-          {{ formataNombre(manteniment.sense_data) }} municipis no declaren cap
-          data: no es pot afirmar res del seu manteniment.
+          La data més recent no serveix per a això: el portal refresca sol les
+          seccions de dades obertes. I {{ formataNombre(manteniment.sense_data) }}
+          municipis no declaren cap data: no se'n pot dir res.
+        </p>
+      </article>
+
+      <article v-if="parats.length" class="visual ample">
+        <h2 class="subtitular">Els portals més parats</h2>
+        <p class="visual-nota">
+          Municipis amb més proporció de seccions amb data anterior al 2019,
+          entre els que tenen almenys vint seccions datades.
+        </p>
+        <ol class="barres" aria-label="Municipis amb més seccions parades">
+          <li v-for="(m, i) in parats" :key="m.ine">
+            <RouterLink class="barra-fila" :to="`/municipi/${m.ine}`">
+              <span class="barra-posicio mono">{{ i + 1 }}</span>
+              <span class="barra-nom">{{ m.nom }}</span>
+              <span class="barra-pista" aria-hidden="true">
+                <span class="barra" :style="{ width: amplada(m.pct_antigues, 100) }"></span>
+              </span>
+              <span class="barra-valor mono">{{ m.pct_antigues }}%</span>
+            </RouterLink>
+            <span class="barra-secundari mono">
+              {{ m.seccions_antigues }} de {{ m.seccions_amb_data }} seccions amb
+              data són d'abans del 2019
+            </span>
+          </li>
+        </ol>
+        <p class="visual-peu mono">
+          Una secció de 2017 vol dir que el document que hi ha penjat és el que
+          hi havia fa vuit anys: a la fitxa del municipi s'hi pot anar i citar.
         </p>
       </article>
 
@@ -899,6 +980,17 @@ function neteja() {
 
 .barres.tipus .barra-fila {
   grid-template-columns: 1.5rem minmax(0, 18rem) minmax(0, 1fr) 5rem;
+}
+
+/* Els noms dels tipus són llargs («Ordenances reguladores i reglaments»): en
+   una columna estreta, millor dues línies que un títol tallat. */
+.barres.dominant .barra-fila {
+  grid-template-columns: 1.5rem minmax(0, 11rem) minmax(0, 1fr) 4.5rem;
+}
+
+.barres.dominant .barra-nom {
+  white-space: normal;
+  line-height: 1.25;
 }
 
 .barres li .barra-secundari {

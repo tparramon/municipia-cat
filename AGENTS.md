@@ -69,7 +69,8 @@ dades/
 ```
 
 Els tipus surten de `ingest/municipia/cataleg.py` (dataset de l'AOC → tipus) i
-el nom visible de `NOMS_TIPUS` a `scripts/indexa-web.mjs`. Els tipus de mode
+el nom visible de `NOMS_TIPUS` a `web/src/lib/tipus.js`, que comparteixen
+l'índex, les estadístiques i la web. Els tipus de mode
 `taula` (pressupost, plantilla, càrrecs) no tenen documents: tenen files.
 
 Compatibilitat enrere: les carpetes antigues `dades/<municipi>/` (ordenances
@@ -167,6 +168,14 @@ transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
   renderitza (`web/src/lib/markdown.js`).
 - `taules/<tipus>.json` amb les taules grans, carregades només en obrir la
   secció.
+
+El `resum` de cada municipi porta també el que necessita un agent per
+orientar-se sense llegir el corpus: `per_tipus` (documents amb text de cada
+tipus), `tipus_dominant` (el que en publica més), `actualitzat`,
+`seccions_amb_data` i `seccions_antigues`. `scripts/estadistiques.mjs` els
+agrega a `web/src/dades/estadistiques.json` per a la portada. L'informe d'OCR
+pendent, amb una fitxa per municipi, viu a `docs/ocr-pendents.md` i el genera
+`npm run informa:ocr` al repositori d'operació.
 
 Els PDFs oficials no es poden incrustar (`X-Frame-Options: SAMEORIGIN`). Els
 serveix `functions/api/pdf.js` des del nostre origen, amb llista blanca d'hosts

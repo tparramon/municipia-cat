@@ -4,6 +4,7 @@ import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
 import { formataData, formataNombre } from '@/lib/dades.js'
 import { documentsDe } from '@/lib/ooff.js'
+import { nomTipus } from '@/lib/tipus.js'
 import { nivellCobertura } from '@/lib/cobertura.js'
 
 const props = defineProps({
@@ -37,6 +38,15 @@ const pctAntigues = computed(() => {
   if (!ambData) return null
   return Math.round(((resum.value.seccions_antigues ?? 0) / ambData) * 100)
 })
+
+// Que hi ha publicat: els documents amb text de cada tipus, de mes a menys.
+// Es la manera mes rapida de veure de que va aquest portal abans d'obrir res.
+const perTipus = computed(() =>
+  Object.entries(resum.value?.per_tipus ?? {})
+    .map(([id, n]) => ({ id, nom: nomTipus(id), n }))
+    .sort((a, b) => b.n - a.n)
+)
+const maximPerTipus = computed(() => perTipus.value[0]?.n ?? 0)
 
 // Mateixa vara que a la portada: cap municipi té tracte especial.
 const nivell = computed(() => (resum.value ? nivellCobertura(resum.value) : null))
@@ -174,6 +184,33 @@ async function copia() {
         <p class="peu-cobertura mono">
           revisat {{ dades.revisat }} · les seccions sense dades s'enllacen al portal oficial
         </p>
+      </section>
+
+      <section v-if="perTipus.length" class="publica" aria-labelledby="publica-titol">
+        <div class="publica-cap">
+          <h2 id="publica-titol">Què hi ha publicat</h2>
+          <p class="publica-nota">
+            Documents amb text per tipus.
+            <template v-if="resum.tipus_dominant">
+              El més nombrós: <strong>{{ resum.tipus_dominant.nom }}</strong>
+              ({{ formataNombre(resum.tipus_dominant.documents) }}).
+            </template>
+          </p>
+        </div>
+        <ol class="barres">
+          <li v-for="t in perTipus" :key="t.id">
+            <span class="barra-fila">
+              <span class="barra-nom">{{ t.nom }}</span>
+              <span class="barra-pista" aria-hidden="true">
+                <span
+                  class="barra"
+                  :style="{ width: `${percent(t.n, maximPerTipus)}%` }"
+                ></span>
+              </span>
+              <span class="barra-valor mono">{{ formataNombre(t.n) }}</span>
+            </span>
+          </li>
+        </ol>
       </section>
 
       <section v-if="dades" class="portal">
@@ -502,6 +539,82 @@ async function copia() {
   margin: 0;
   font-size: 0.72rem;
   color: var(--ink-faint);
+}
+
+/* ---- Que hi ha publicat ---- */
+
+.publica {
+  padding: 1.75rem 0 2rem;
+  border-bottom: var(--vora);
+}
+
+.publica-cap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 2rem;
+  margin-bottom: 1rem;
+}
+
+.publica-cap h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.publica-nota {
+  margin: 0;
+  max-width: 46ch;
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+}
+
+.publica .barres {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+
+.publica .barra-fila {
+  display: grid;
+  grid-template-columns: minmax(0, 16rem) minmax(0, 1fr) 4rem;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.32rem 0.2rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
+}
+
+.publica .barra-nom {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.publica .barra-pista {
+  display: block;
+  height: 0.8rem;
+  background: color-mix(in srgb, var(--rule) 45%, transparent);
+}
+
+.publica .barra {
+  display: block;
+  height: 100%;
+  min-width: 1px;
+  /* `.barra` també és la barra de cobertura d'aquesta pàgina, que porta marge:
+     aquí la barra ha d'omplir la pista i res més. */
+  margin: 0;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.publica li:first-child .barra {
+  background: var(--vermell);
+}
+
+.publica .barra-valor {
+  text-align: right;
+  font-size: 0.78rem;
 }
 
 .portal {

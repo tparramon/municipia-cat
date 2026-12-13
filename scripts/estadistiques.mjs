@@ -8,34 +8,12 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { nomTipus, tipusDominant } from '../web/src/lib/tipus.js'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const DESTI = resolve(ARREL, 'web/src/dades/estadistiques.json')
 
-// Nom visible dels tipus de document (el mateix mapa que la web).
-const NOMS_TIPUS = {
-  'ordenances-fiscals': 'Ordenances fiscals',
-  'planejament-urbanistic': 'Planejament urbanístic',
-  'actes-de-ple': 'Actes de Ple',
-  'ordenances-reguladores': 'Ordenances reguladores i reglaments',
-  'convocatories-personal': 'Convocatòries de personal',
-  'resultats-personal': 'Resultats de les convocatòries',
-  'convocatories-subvencions': 'Convocatòries de subvencions i ajuts',
-  'calendaris-padrons': 'Calendaris i padrons fiscals',
-  cartipas: 'Cartipàs',
-  estatuts: 'Estatuts',
-  'plecs-clausules': 'Plecs de clàusules generals',
-  'convenis-personal': 'Convenis de personal',
-  'tipus-impositius': 'Tipus impositius',
-  pressupost: 'Pressupost',
-  'pressupost-despeses': 'Pressupost: despeses per programa',
-  'pressupost-despeses-economica': 'Pressupost: despeses per capítol',
-  'liquidacio-despeses': 'Liquidació: despeses per programa',
-  'liquidacio-despeses-economica': 'Liquidació: despeses per capítol',
-  'liquidacio-capitols': 'Liquidació: execució per capítols',
-  'convenis-col-laboracio': 'Convenis de col·laboració',
-}
 
 const directori = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))
 const resum = JSON.parse(await readFile(resolve(ARREL, 'web/src/dades/resum.json'), 'utf8'))
@@ -88,6 +66,7 @@ const municipis = Object.entries(resum).map(([ine, r]) => {
     revisat: r.revisat ?? null,
     // Que publica mes aquest ajuntament, en documents amb text.
     per_tipus: r.per_tipus ?? {},
+    tipus_dominant: r.tipus_dominant ?? tipusDominant(r.per_tipus),
   }
 })
 
@@ -122,13 +101,36 @@ const sortida = {
   )
     .map(([, v]) => ({
       id: v.id,
-      nom: NOMS_TIPUS[v.id] ?? v.id,
+      nom: nomTipus(v.id),
       documents: v.documents,
       municipis: v.municipis,
       cobertura: municipis.length ? Math.round((v.municipis / municipis.length) * 100) : 0,
       mitjana: v.municipis ? Math.round((v.documents / v.municipis) * 10) / 10 : 0,
     }))
     .sort((a, b) => b.documents - a.documents),
+  // De què va cada portal: el tipus que cada municipi publica més, comptat. És
+  // la resposta municipal a «publiquen més actes de ple o ordenances fiscals?»:
+  // no quants documents hi ha en total, sinó quants ajuntaments van sobrats
+  // d'una cosa o de l'altra.
+  tipus_dominant: (() => {
+    const comptes = new Map()
+    for (const m of municipis) {
+      const d = m.tipus_dominant
+      if (!d) continue
+      const entrada = comptes.get(d.id) ?? { id: d.id, nom: d.nom, municipis: 0, documents: 0 }
+      entrada.municipis += 1
+      entrada.documents += d.documents
+      comptes.set(d.id, entrada)
+    }
+    const ambTipus = [...comptes.values()].reduce((n, e) => n + e.municipis, 0)
+    return [...comptes.values()]
+      .map((e) => ({
+        ...e,
+        percentatge: ambTipus ? Math.round((e.municipis / ambTipus) * 100) : 0,
+        mitjana: e.municipis ? Math.round((e.documents / e.municipis) * 10) / 10 : 0,
+      }))
+      .sort((a, b) => b.municipis - a.municipis)
+  })(),
   // Rànquings: el que publica més i el que publica menys, en absolut i per
   // habitant (que és on es veu l'esforç real d'un ajuntament petit).
   mes_documents: [...municipis].sort((a, b) => b.documents - a.documents),
@@ -137,30 +139,33 @@ const sortida = {
   mes_per_habitant: [...municipis]
     .filter((m) => m.documents_per_mil !== null)
     .sort((a, b) => b.documents_per_mil - a.documents_per_mil),
-  // On el portal te la pagina pero no hi ha pujat res: es el forat mes clar.
-  // Quants anys fa que cada portal no es toca, en franges. Nomes compta els
-  // municipis que declaren data: la resta no es pot afirmar.
+  // Manteniment del portal: de les seccions que declaren data, quantes fa anys
+  // que no es toquen. La data mes recent no serveix per a aixo: l'AOC refresca
+  // sol les seccions de dades obertes i casi tots els portals sortirien
+  // "actualitzats avui". La proporcio de seccions parades, en canvi, diu si hi
+  // ha algu mantenint el portal o si el van omplir un cop i no hi han tornat.
   manteniment: (() => {
-    const ambData = municipis.filter((m) => m.actualitzat)
+    const ambData = municipis.filter((m) => m.pct_antigues !== null)
     const talls = [
-      { etiqueta: '0-1 any', min: 0, max: 1 },
-      { etiqueta: '1-2 anys', min: 1, max: 3 },
-      { etiqueta: '3-5 anys', min: 3, max: 6 },
-      { etiqueta: '+5 anys', min: 6, max: 999 },
+      { etiqueta: 'cap de parada', min: 0, max: 1 },
+      { etiqueta: 'fins a 1/5', min: 1, max: 21 },
+      { etiqueta: '1/5 a la meitat', min: 21, max: 51 },
+      { etiqueta: 'mes de la meitat', min: 51, max: 101 },
     ]
     return {
       amb_data: ambData.length,
       sense_data: municipis.length - ambData.length,
       franges: talls.map((t) => ({
         etiqueta: t.etiqueta,
-        n: ambData.filter((m) => (m.anys_sense_actualitzar ?? 0) >= t.min && (m.anys_sense_actualitzar ?? 0) < t.max).length,
+        n: ambData.filter((m) => m.pct_antigues >= t.min && m.pct_antigues < t.max).length,
       })),
     }
   })(),
-  // Els portals que fa mes temps que no es toquen (nomes els que declaren data).
-  mes_oblidats: [...municipis]
-    .filter((m) => m.actualitzat)
-    .sort((a, b) => (b.anys_sense_actualitzar ?? 0) - (a.anys_sense_actualitzar ?? 0)),
+  // Els portals mes parats: moltes seccions amb data anterior a 2019. Es demana
+  // un minim de seccions amb data perque una seccio sola no faci un 100%.
+  mes_parats: [...municipis]
+    .filter((m) => m.pct_antigues !== null && m.seccions_amb_data >= 20)
+    .sort((a, b) => b.pct_antigues - a.pct_antigues || b.seccions_antigues - a.seccions_antigues),
   mes_portal_en_blanc: [...municipis].sort(
     (a, b) => b.portal_en_blanc - a.portal_en_blanc || b.pagina_buida - a.pagina_buida
   ),
