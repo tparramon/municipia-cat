@@ -4,7 +4,8 @@
   "nom": "Margalef",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.margalef.altanet.org"
+  "web": "http://www.margalef.altanet.org",
+  "slug_portal": "margalef"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 12,
   "amb_text": 0,
   "sense_document": 8,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 4,
   "pagines": 0,
   "ocr": 0

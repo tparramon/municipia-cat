@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "17096",
+  "nom": "Llosses",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.lesllosses.cat",
+  "slug_portal": "lesllosses"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/lesllosses/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-a43cf0",
+   "titol": "Subvencions a mares i pares o tutors legals d'alumnes per al servei de la llar d'infants, curs escolar 2023-2024",
+   "data": "2025-02-10",
+   "url": "https://cido.diba.cat/subvencions/18535141",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/233/2024233010423.pdf",
+   "fitxer": "documents/CS-2025-a43cf0.md",
+   "pagines": 5,
+   "paraules": 1615,
+   "sha256": "ce69d6535181bd34",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2020-771acd",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2020-06-05",
+   "url": "https://cido.diba.cat/subvencions/6983990",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/79/20177903239.pdf",
+   "fitxer": "documents/CS-2020-771acd.md",
+   "pagines": 5,
+   "paraules": 3181,
+   "sha256": "149f3a11f5be521e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2017-ad625c",
+   "titol": "Subvencions per a la cobertura d'activitats escolars de les famílies del municipi amb nens a les llars d'infants",
+   "data": "2017-05-04",
+   "url": "https://cido.diba.cat/subvencions/6984010",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/79/20177903239.pdf",
+   "fitxer": "documents/CS-2017-ad625c.md",
+   "pagines": 5,
+   "paraules": 3181,
+   "sha256": "149f3a11f5be521e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}

@@ -4,7 +4,8 @@
   "nom": "Gallifa",
   "comarca": "Vallès Occidental",
   "provincia": "Barcelona",
-  "web": "http://www.gallifa.cat"
+  "web": "http://www.gallifa.cat",
+  "slug_portal": "gallifa"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,16 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 24,
   "amb_text": 24,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 195,
-  "ocr": 5,
-  "paraules": 68355
+  "ocr": 8
  },
  "documents": [
   {

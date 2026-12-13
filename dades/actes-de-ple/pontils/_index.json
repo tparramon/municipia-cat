@@ -4,7 +4,8 @@
   "nom": "Pontils",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.pontils.altanet.org"
+  "web": "http://www.pontils.altanet.org",
+  "slug_portal": "pontils"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 109,
   "amb_text": 108,
   "sense_document": 1,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1870,
   "ocr": 4
@@ -295,24 +297,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2024-315d33",
-   "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
-   "data": "2024-04-15",
-   "url": "https://media.seu-e.cat/acteca/4314180001/2024/11c98564-1a7f-4606-afb9-d6e4e95d6772/actamesesparlamentpontils.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/4314180001/2024/11c98564-1a7f-4606-afb9-d6e4e95d6772/actamesesparlamentpontils.pdf",
-   "fitxer": "documents/AP-2024-315d33.md",
-   "pagines": 4,
-   "paraules": 1473,
-   "sha256": "08ccf8a917a8660e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3"
-  },
-  {
    "id": "AP-2024-4748e0",
    "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
    "data": "2024-04-15",
@@ -328,6 +312,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 32,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2024-315d33",
+   "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
+   "data": "2024-04-15",
+   "url": "https://media.seu-e.cat/acteca/4314180001/2024/11c98564-1a7f-4606-afb9-d6e4e95d6772/actamesesparlamentpontils.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4314180001/2024/11c98564-1a7f-4606-afb9-d6e4e95d6772/actamesesparlamentpontils.pdf",
+   "fitxer": "documents/AP-2024-315d33.md",
+   "pagines": 4,
+   "paraules": 1473,
+   "sha256": "08ccf8a917a8660e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3"
   },
   {

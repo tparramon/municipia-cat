@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2026-12-13"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 40
+paraules: 44
 extraccio: "html"
 motor: "3"
 ---
@@ -24,6 +24,8 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

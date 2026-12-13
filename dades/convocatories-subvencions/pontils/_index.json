@@ -4,7 +4,8 @@
   "nom": "Pontils",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.pontils.altanet.org"
+  "web": "http://www.pontils.altanet.org",
+  "slug_portal": "pontils"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 5,
   "amb_text": 0,
   "sense_document": 5,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
   "ocr": 0

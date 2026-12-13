@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 63
+paraules: 218
 extraccio: "html"
 motor: "3"
 ---
@@ -29,8 +29,19 @@ Adreça: Pl. Major, 1
 
 (Girona)
 
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 Telèfon: 972 13 60 89
 
 Horari: de 9 h a 14 h
 
 De dilluns a divendres.
+
+| Any | Grup | Nivell | Descripció | Retribucions anuals | Indemnitzacions anuals | Dietes anuals | Prioritat |
+|---|---|---|---|---|---|---|---|
+| 2024 | C1 - C2 - E | 17 - 14 - 12 | COMPLEMENT ESPECÍFIC | 33970.4 |  |  |  |
+| 2024 | C1 - C2 - E | 17 - 14 - 12 | INCENTIU DE PRODUCTIVITAT | 4000.0 |  |  |  |
+| 2024 | C1 - C2 - E | 17 - 14 - 12 | SOU BASE PERSONAL LABORAL | 21280.73 |  |  |  |
+| 2024 | C1 - C2 - E | 17- 14- 12 | COMPLEMENT DE DESTÍ | 18596.1 |  |  |  |
+| 2024 | C1 - C2 | 17 - 14 | TRIENNIS | 5739.88 |  |  |  |
+| 2024 | C1 | 17 | RETRIBUCIONS BASIQUES FUNCIONARIS GRUP C1 | 10087.83 |  |  |  |

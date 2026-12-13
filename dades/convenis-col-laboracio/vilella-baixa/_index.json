@@ -1,0 +1,120 @@
+{
+ "municipi": {
+  "ine": "43174",
+  "nom": "Vilella Baixa",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.vilellabaixa.altanet.org",
+  "slug_portal": "lavilellabaixa"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/lavilellabaixa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 38,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-d320f0",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament de Vilella Baixa per a l'execució del Pla ImpulsDipta 2024-2027 al municipi.",
+   "data": "2024-08-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2407/2024_11_2407_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2407/2024_11_2407_0.pdf",
+   "fitxer": "documents/CVL-2024-d320f0.md",
+   "pagines": 10,
+   "paraules": 5846,
+   "sha256": "1ca1c0247861f33e",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2024-a95f8b",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Vilella Baixa per a la implantació del primer cicle de l'educació infantil a l'escola rural Serra Major - ZER l'Aglà.",
+   "data": "2024-03-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0587/2024_5_0587_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0587/2024_5_0587_0.pdf",
+   "fitxer": "documents/CVL-2024-a95f8b.md",
+   "pagines": 5,
+   "paraules": 2297,
+   "sha256": "db6960319f0a93a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-5e71ba",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de La Vilella Baixa.",
+   "data": "2022-05-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3974/2022_11_3974_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3974/2022_11_3974_0.pdf",
+   "fitxer": "documents/CVL-2022-5e71ba.md",
+   "pagines": 11,
+   "paraules": 5041,
+   "sha256": "d8588a0e445071d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-9dba3a",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de la Vilella Baixa i l'Agència Catalana de l'Aigua (ACA) per a la redacció de l'«Estudi per a la localització i eliminació de les aigües blanques al clavegueram de la Vilella Baixa». CV21000818.",
+   "data": "2021-12-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_0553/2021_5_0553_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_0553/2021_5_0553_0.pdf",
+   "fitxer": "documents/CVL-2021-9dba3a.md",
+   "pagines": 6,
+   "paraules": 3009,
+   "sha256": "7a3281c53909806c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2017-1dc113",
+   "titol": "Conveni marc col·laboració per l'assistència tècnica en l'àmbit urbanístic entre el Consell Comarcal del Priorat i l'Ajuntament de la Vilella Baixa.",
+   "data": "2017-06-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0181/2017_11_0181_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0181/2017_11_0181_0.pdf",
+   "fitxer": "documents/CVL-2017-1dc113.md",
+   "pagines": 6,
+   "paraules": 3173,
+   "sha256": "1841a19014f36b89",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}

@@ -4,7 +4,8 @@
   "nom": "Gallifa",
   "comarca": "Vallès Occidental",
   "provincia": "Barcelona",
-  "web": "http://www.gallifa.cat"
+  "web": "http://www.gallifa.cat",
+  "slug_portal": "gallifa"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,16 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 23,
   "amb_text": 23,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 109,
-  "ocr": 0,
-  "paraules": 231075
+  "ocr": 0
  },
  "documents": [
   {

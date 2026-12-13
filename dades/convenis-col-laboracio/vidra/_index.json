@@ -4,7 +4,8 @@
   "nom": "Vidrà",
   "comarca": "Osona",
   "provincia": "Girona",
-  "web": "http://www.vidra.cat"
+  "web": "http://www.vidra.cat",
+  "slug_portal": "vidra"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,16 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/vidra/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 12,
-  "amb_text": 11,
+  "amb_text": 12,
   "sense_document": 0,
-  "sense_text": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 107,
-  "ocr": 4,
-  "paraules": 41256
+  "ocr": 8
  },
  "documents": [
   {
@@ -141,11 +142,11 @@
    "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1417/2022_11_1417_0.pdf",
    "fitxer": "documents/CVL-2022-36c1e5.md",
    "pagines": 6,
-   "paraules": 12,
+   "paraules": 2778,
    "sha256": "02943d267d9912aa",
-   "extraccio": "text-natiu",
-   "estat": "sense-text",
-   "error": "El document no te text llegible ni per OCR.",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,

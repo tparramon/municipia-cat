@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "25166",
+  "nom": "Pinell de Solsonès",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "http://www.pinelldesolsones.cat",
+  "slug_portal": "pinelldesolsones"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/pinelldesolsones/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-514557",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-05-05",
+   "url": "https://cido.diba.cat/oposicions/13543687",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13543687 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929586&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

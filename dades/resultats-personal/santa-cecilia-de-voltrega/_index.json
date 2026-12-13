@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "08243",
+  "nom": "Santa Cecília de Voltregà",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.santacecilia.cat",
+  "slug_portal": "santaceciliadevoltrega"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2023-33aa19",
+   "titol": "1 plaça d'Auxiliar Administratiu",
+   "data": "2023-03-06",
+   "url": "https://cido.diba.cat/oposicions/13518329",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/13/pdfs/BOE-A-2023-880.pdf",
+   "fitxer": "documents/RP-2023-33aa19.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "8ffdc9b63b35a87f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

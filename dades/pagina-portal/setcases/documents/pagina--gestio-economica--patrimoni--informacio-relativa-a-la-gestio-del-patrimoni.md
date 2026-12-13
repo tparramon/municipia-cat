@@ -8,7 +8,7 @@ titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
 data: "2024-11-25"
 pagines: 1
-paraules: 28
+paraules: 70
 extraccio: "html"
 motor: "3"
 ---
@@ -22,8 +22,14 @@ Adreça: Pl. Major, 1
 
 (Girona)
 
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 Telèfon: 972 13 60 89
 
 Horari: de 9 h a 14 h
 
 De dilluns a divendres.
+
+| Bé | Classificació del bé | Operació | Import | Prioritat |
+|---|---|---|---|---|
+| El viver | Terreny rústic | Arrendament a tercer. Import trimestral. Arrendament com a zona de residus i aparcament. | 544.5 |  |

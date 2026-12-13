@@ -4,7 +4,8 @@
   "nom": "Margalef",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.margalef.altanet.org"
+  "web": "http://www.margalef.altanet.org",
+  "slug_portal": "margalef"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 66,
   "amb_text": 63,
   "sense_document": 3,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 344,
   "ocr": 30
@@ -241,12 +243,12 @@
    "motor": "3"
   },
   {
-   "id": "AP-2015-2fa611",
+   "id": "AP-2015-9b7ec4",
    "titol": "Acta del Ple extraordinària del 24 de setembre de 2015",
    "data": "2015-09-24",
-   "url": "https://media.seu-e.cat/acteca/4307510007/2015/16b017e1-be38-4c16-a2f7-d1578aadff54/acta%20sessio%2024092015.doc",
-   "pdf": "https://media.seu-e.cat/acteca/4307510007/2015/16b017e1-be38-4c16-a2f7-d1578aadff54/acta%20sessio%2024092015.doc",
-   "fitxer": "documents/AP-2015-2fa611.md",
+   "url": "https://media.seu-e.cat/acteca/4307510007/2015/8ef15512-a835-499c-961c-d726f44eca01/acta%20sessio%2024092015.doc",
+   "pdf": "https://media.seu-e.cat/acteca/4307510007/2015/8ef15512-a835-499c-961c-d726f44eca01/acta%20sessio%2024092015.doc",
+   "fitxer": "documents/AP-2015-9b7ec4.md",
    "pagines": null,
    "paraules": 1638,
    "sha256": "70bb5a934afba5d7",
@@ -259,12 +261,12 @@
    "motor": "3"
   },
   {
-   "id": "AP-2015-9b7ec4",
+   "id": "AP-2015-2fa611",
    "titol": "Acta del Ple extraordinària del 24 de setembre de 2015",
    "data": "2015-09-24",
-   "url": "https://media.seu-e.cat/acteca/4307510007/2015/8ef15512-a835-499c-961c-d726f44eca01/acta%20sessio%2024092015.doc",
-   "pdf": "https://media.seu-e.cat/acteca/4307510007/2015/8ef15512-a835-499c-961c-d726f44eca01/acta%20sessio%2024092015.doc",
-   "fitxer": "documents/AP-2015-9b7ec4.md",
+   "url": "https://media.seu-e.cat/acteca/4307510007/2015/16b017e1-be38-4c16-a2f7-d1578aadff54/acta%20sessio%2024092015.doc",
+   "pdf": "https://media.seu-e.cat/acteca/4307510007/2015/16b017e1-be38-4c16-a2f7-d1578aadff54/acta%20sessio%2024092015.doc",
+   "fitxer": "documents/AP-2015-2fa611.md",
    "pagines": null,
    "paraules": 1638,
    "sha256": "70bb5a934afba5d7",

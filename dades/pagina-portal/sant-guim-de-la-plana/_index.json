@@ -19,11 +19,11 @@
   "pagines_text": 13,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 119,
-  "errors": 3,
+  "sense_text": 122,
+  "errors": 0,
   "paraules": 4211,
   "actualitzat": "2026-12-13",
-  "seccions_amb_data": 39,
+  "seccions_amb_data": 42,
   "seccions_antigues": 8,
   "pagines_pdf": 3
  },
@@ -1091,9 +1091,14 @@
    "url": "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
-   "estat": "error",
+   "data": "2026-11-05",
+   "font_ens": "https://presidencia.gencat.cat/",
    "paraules": 0,
-   "motiu": "TimeoutError: The read operation timed out"
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1102,9 +1107,14 @@
    "url": "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
-   "estat": "error",
+   "data": "2026-11-05",
+   "font_ens": "https://presidencia.gencat.cat/",
    "paraules": 0,
-   "motiu": "TimeoutError: The read operation timed out"
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1113,9 +1123,14 @@
    "url": "https://seu-e.cat/ca/web/santguimplana/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
-   "estat": "error",
+   "data": "2026-11-05",
+   "font_ens": "https://presidencia.gencat.cat/",
    "paraules": 0,
-   "motiu": "TimeoutError: The read operation timed out"
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

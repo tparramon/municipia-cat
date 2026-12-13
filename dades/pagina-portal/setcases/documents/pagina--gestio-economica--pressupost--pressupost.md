@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-econ
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1148
+paraules: 1189
 extraccio: "html"
 motor: "3"
 ---
@@ -23,11 +23,15 @@ Tal i com estableix l'article 169 del Reial Decret Legislatiu 2/2004, de 5 de ma
 
 Equilibri pressupostari
 
+Cal aplicar el principi d’equilibri pressupostari, havent de quadrar les despeses i els ingressos.
+
 A fi de mantenir el principi d’equilibri pressupostari, tota minoració en les previsions d’ingressos haurà de ser compensada en les despeses en el mateix acte en què s’acordi. Només als casos previstos per llei es podrà desequilibrar el pressupost, sempre amb més ingressos que despeses.
 
 Els crèdits autoritzats tenen caràcter limitatiu i vinculant. A diferència dels ingressos que són una mera previsió, els crèdits de despeses tenen un caràcter limitatiu, la qual cosa comporta la nul·litat de les despeses que excedeixin dels crèdits pressupostaris. Aquest caràcter limitatiu està lligat amb el principi d’especialitat quantitativa, segons el qual els imports consignats als crèdits pressupostaris per despeses són màxims i per tant no es podrà contraure obligacions que els ultrapassin, sent nuls de ple dret els acords, resolucions i actes administratius que infringeixin aquesta norma.
 
 Quina estructura té un pressupost?
+
+El pressupost s’estructura seguint tres classificacions:
 
 - Orgànica o per àrees. Ens indica l’assignació de recursos a les diferents àrees en que està organitzat l’Ajuntament.
 
@@ -53,6 +57,8 @@ La classificació per programes del pressupost de despeses informa sobre la fina
 
 Quins són els capítols d'un pressupost?
 
+La classificació econòmica dels ingressos és la següent:
+
 - Capítol 1. Impostos directes: són els que graven la font de la renda, els fruits del patrimoni o d'una activitat econòmica. Per exemple, l’Impost de Béns Immobles (IBI).
 
 - Capítol 2. Impostos indirectes: són els que recullen els ingressos derivats de la recaptació d’impostos per a la realització, dins del terme municipal, de qualsevol construcció, instal·lació i obra.
@@ -70,6 +76,8 @@ Quins són els capítols d'un pressupost?
 - Capítol 8. Actius financers: Són fiances o dipòsits.
 
 - Capítol 9. Passius financers: Crèdits sol·licitats a bancs o a altres entitats privades.
+
+La classificació econòmica de les despeses és la següent:
 
 - Capítol 1. Despeses de personal: són les despeses derivades dels sous de funcionaris/àries, personal laboral, òrgans de govern, personal directiu i eventual, així com les cotitzacions a la Seguretat Social i les despeses de formació.
 
@@ -102,6 +110,8 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

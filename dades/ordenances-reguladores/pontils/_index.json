@@ -4,7 +4,8 @@
   "nom": "Pontils",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.pontils.altanet.org"
+  "web": "http://www.pontils.altanet.org",
+  "slug_portal": "pontils"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 10,
   "amb_text": 5,
   "sense_document": 4,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 14,
   "ocr": 0

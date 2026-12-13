@@ -27,4 +27,4 @@ dimecres 10:00h a 14:00h i de 16:00h a 20:00h.
 
 - Atenció telefònica a través del telèfon: 973156031
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bddcd7c8d3c9dcd0d8d3c9fdd2d0d8d1d1d2d3ce93dedcc982cec8dfd7d8dec980fed2d3cec8d1c9dc)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e6878c938892878b838892a6898b838a8a898895c8858792d99593848c838592dba5898895938a9287)

@@ -4,7 +4,8 @@
   "nom": "Vidrà",
   "comarca": "Osona",
   "provincia": "Girona",
-  "web": "http://www.vidra.cat"
+  "web": "http://www.vidra.cat",
+  "slug_portal": "vidra"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/vidra/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 25,
   "amb_text": 25,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 45,
   "ocr": 0

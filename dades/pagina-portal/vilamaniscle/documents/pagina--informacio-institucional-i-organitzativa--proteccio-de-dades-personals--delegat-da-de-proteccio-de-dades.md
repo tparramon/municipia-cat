@@ -8,8 +8,14 @@ titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/vilamaniscle/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 data: "2026-09-16"
 pagines: 1
-paraules: 4
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8dfdffe2f9e8eeeee4e2e9e8e9ece9e8fecde9e9eae4a3eeecf9)
+Nom: Servei d'Assistència i Cooperació als Municipis
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bececcd1cadbddddd7d1dadbdadfdadbcdfedadad9d790dddfca)
+
+Telèfon: 972.18.52.05
+
+Adreça: Pujada de Sant Martí, 4-5 CP 17004 Girona

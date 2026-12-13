@@ -4,7 +4,8 @@
   "nom": "Gallifa",
   "comarca": "Vallès Occidental",
   "provincia": "Barcelona",
-  "web": "http://www.gallifa.cat"
+  "web": "http://www.gallifa.cat",
+  "slug_portal": "gallifa"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 90,
   "amb_text": 90,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 813,
   "ocr": 0
@@ -457,24 +459,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2017-e800b3",
-   "titol": "Acta del Ple extraordinària del 9 de agost de 2017",
-   "data": "2017-08-09",
-   "url": "https://media.seu-e.cat/acteca/808790004/2017/b8c16850-d3ab-4004-bfb1-e7d2d261b2ec/ACTA%2020170809.1.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/808790004/2017/b8c16850-d3ab-4004-bfb1-e7d2d261b2ec/ACTA%2020170809.1.pdf",
-   "fitxer": "documents/AP-2017-e800b3.md",
-   "pagines": 1,
-   "paraules": 316,
-   "sha256": "0bbc548218f9cb0a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3"
-  },
-  {
    "id": "AP-2017-b42049",
    "titol": "Acta del Ple extraordinària del 9 de agost de 2017",
    "data": "2017-08-09",
@@ -490,6 +474,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2017-e800b3",
+   "titol": "Acta del Ple extraordinària del 9 de agost de 2017",
+   "data": "2017-08-09",
+   "url": "https://media.seu-e.cat/acteca/808790004/2017/b8c16850-d3ab-4004-bfb1-e7d2d261b2ec/ACTA%2020170809.1.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/808790004/2017/b8c16850-d3ab-4004-bfb1-e7d2d261b2ec/ACTA%2020170809.1.pdf",
+   "fitxer": "documents/AP-2017-e800b3.md",
+   "pagines": 1,
+   "paraules": 316,
+   "sha256": "0bbc548218f9cb0a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3"
   },
   {

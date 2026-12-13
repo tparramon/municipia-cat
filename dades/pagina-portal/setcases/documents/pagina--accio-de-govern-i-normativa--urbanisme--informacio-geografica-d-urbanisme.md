@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 110
+paraules: 139
 extraccio: "html"
 motor: "3"
 ---
@@ -29,8 +29,14 @@ Adreça: Pl. Major, 1
 
 (Girona)
 
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 Telèfon: 972 13 60 89
 
 Horari: de 9 h a 14 h
 
 De dilluns a divendres.
+
+| Descripció | Enllaç | Prioritat |
+|---|---|---|
+| Informació Cartografiada de Setcases – SITMUN de la Diputació de Girona | https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70 [https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70](https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70) |  |

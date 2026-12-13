@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 915
+paraules: 1062
 extraccio: "html"
 motor: "3"
 ---
@@ -17,29 +17,67 @@ L'Ajuntament de Setcases, d'acord amb la normativa de règim local, pot promoure
 
 El municipi exerceix com a competències pròpies, de conformitat amb la legislació de l'Estat i de les comunitats autònomes, les següents matèries:
 
+-
+
 Urbanisme: planejament, gestió, execució i disciplina urbanística. Protecció i gestió del Patrimoni històric. Promoció i gestió de l'habitatge de protecció pública amb criteris de sostenibilitat financera. Conservació i rehabilitació de l'edificació.
+
+-
 
 Medi ambient urbà: en particular, parcs i jardins públics, gestió dels residus sòlids urbans i protecció contra la contaminació acústica, lumínica i atmosfèrica a les zones urbanes.
 
+-
+
 Abastament d'aigua potable a domicili i evacuació i tractament d'aigües residuals. Infraestructura viària i altres equipaments de la seva titularitat.
+
+-
 
 Avaluació i informació de situacions de necessitat social i l'atenció immediata a persones en situació o risc d'exclusió social.
 
+-
+
+Policia local, protecció civil, prevenció i extinció d'incendis.
+
+-
+
 Trànsit, estacionament de vehicles i mobilitat. Transport col·lectiu urbà.
+
+-
 
 Informació i promoció de l'activitat turística d'interès i àmbit local.
 
+-
+
 Fires, proveïments, mercats, llotges i comerç ambulant.
+
+-
+
+Protecció de la salubritat pública.
+
+-
+
+Cementiris i activitats funeràries.
+
+-
 
 Promoció de l'esport i instal·lacions esportives i d'ocupació del temps lliure.
 
+-
+
 Promoció de la cultura i equipaments culturals.
+
+-
 
 Participar en la vigilància del compliment de l'escolaritat obligatòria i cooperar amb les administracions educatives corresponents en l'obtenció dels solars necessaris per a la construcció de nous centres docents. La conservació, manteniment i vigilància dels edificis de titularitat local destinats a centres públics d'educació infantil, d'educació primària o d'educació especial.
 
+-
+
 Promoció en el seu terme municipal de la participació dels ciutadans en l'ús eficient i sostenible de les tecnologies de la informació i les comunicacions.
 
+-
+
 Els municipis, independentment o associats, han de prestar, com a mínim, els serveis següents:
+
+-
 
 En tots els municipis: enllumenat públic, cementiri, recollida de residus, neteja viària, abastament domiciliari d'aigua potable, clavegueres, accés als nuclis de població, pavimentació i conservació de les vies públiques i control d'aliments i begudes.
 
@@ -73,17 +111,27 @@ Els governs locals de Catalunya tenen en tot cas competències pròpies sobre le
 
 - L'ordenació i la prestació de serveis bàsics a la comunitat.
 
+- La regulació i la gestió dels equipaments municipals.
+
+- La regulació de les condicions de seguretat en les activitats organitzades en espais públics i en locals de concurrència pública. La coordinació mitjançant la Junta de Seguretat dels diversos cossos i forces presents al municipi.
+
 - La protecció civil i la prevenció d'incendis.
 
 - La planificació, l'ordenació i la gestió de l'educació infantil i la participació en el procés de matriculació en els centres públics i concertats del terme municipal, el manteniment i l'aprofitament, fora de l'horari escolar, dels centres públics i el calendari escolar.
 
+- La circulació i els serveis de mobilitat i la gestió del transport de viatgers municipal.
+
 - La regulació de l'establiment d'autoritzacions i promocions de tot tipus d'activitats econòmiques, especialment les de caràcter comercial, artesanal i turístic i foment de l'ocupació.
+
+- La formulació i la gestió de polítiques per a la protecció del medi ambient i el desenvolupament sostenible.
 
 - La regulació i la gestió dels equipaments esportius i de lleure i promoció d'activitats.
 
 - La regulació de l'establiment d'infraestructures de telecomunicacions i prestació de serveis de telecomunicacions.
 
 - La regulació i la prestació dels serveis d'atenció a les persones, dels serveis socials públics d'assistència primària i foment de les polítiques d'acolliment dels immigrants.
+
+- La regulació, la gestió i la vigilància de les activitats i els usos que es porten a terme a les platges, als rius, als llacs i a la muntanya.
 
 - La distribució de les responsabilitats administratives en les matèries a què fa referència l'apartat 2 entre les diverses administracions locals ha de tenir en compte llur capacitat de gestió i es regeix per les lleis aprovades pel Parlament, pel principi de subsidiarietat, d'acord amb el que estableix la Carta europea de l'autonomia local, pel principi de diferenciació, d'acord amb les característiques que presenta la realitat municipal, i pel principi de suficiència financera.
 
@@ -98,6 +146,8 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

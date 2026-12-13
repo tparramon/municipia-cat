@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia/informacio-in
 data: "2018-01-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 80
 extraccio: "html"
 motor: "3"
 ---
@@ -25,3 +25,8 @@ motor: "3"
 | Peó |
  | |
  | 13.332,00 euros |
+
+| LLOC DE TREBALL | GRUP | TOTAL BRUT |
+| Administrativa - funcions secretària interventora | C1 | 22.184,95 euros |
+| Tècnic |  | 4.685,59 euros |
+| Peó |  | 13.332,00 euros |

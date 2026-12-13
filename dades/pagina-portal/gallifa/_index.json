@@ -16,16 +16,16 @@
  "resum": {
   "total": 140,
   "pagines": 135,
-  "pagines_text": 17,
+  "pagines_text": 16,
   "documents": 5,
   "documents_text": 4,
-  "sense_text": 118,
+  "sense_text": 119,
   "errors": 1,
-  "paraules": 174853,
+  "paraules": 174852,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 69,
   "seccions_antigues": 0,
-  "pagines_pdf": 470
+  "pagines_pdf": 453
  },
  "documents": [
   {
@@ -2133,12 +2133,12 @@
    "titol": "Instància genèrica",
    "data": "2019-05-26",
    "font_ens": "Propi ens",
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--instancia-generica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",

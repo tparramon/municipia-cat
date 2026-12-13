@@ -9,13 +9,17 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 183
+paraules: 190
 extraccio: "html"
 motor: "3"
 ---
 ## ALCALDIA
 
+ALCALDE
+
 JOAN CASADEVALL CASTELLÀ
+
+Alcalde President
 
 Membre d'equip de govern
 
@@ -49,37 +53,37 @@ Secretaria-Intervenció
 
 Secretària-interventora: Lluís Muñoz LLoret
 
-972 13 60 89 | [l](https://seu-e.cat/cdn-cgi/l/email-protection#4b21393e22310b332a2724282c223924252a65282a3f)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+972 13 60 89 | [l](https://seu-e.cat/cdn-cgi/l/email-protection#88e2fafde1f2c8f0e9e4e7ebefe1fae7e6e9a6ebe9fc)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Atenció Ciutadana / Padró d'Habitants / Registre Civil / Serveis de secretaria
 
 Pilar Palomeras
 
-972 13 60 89 |[info@s](https://seu-e.cat/cdn-cgi/l/email-protection#92fbfcf4fdd2fffdfefefdbcf1f3e6)etcases.cat
+972 13 60 89 |[info@s](https://seu-e.cat/cdn-cgi/l/email-protection#325b5c545d725f5d5e5e5d1c515346)etcases.cat
 
 Atenció Ciutadana / Padró d'Habitants / Comptabilitat / Subvencions / Àrea cultural
 
 Meritxell Coll
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#10797e767f507d7f7c7c7f3e737164)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#472e292128072a282b2b2869242633)@setcses.cat
 
 Àrea d’Urbanisme, Planejament i Habitatge:
 
 Tècnic: Joan Alonso
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#91f8fff7fed1fcfefdfdfebff2f0e5)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#d1b8bfb7be91bcbebdbdbeffb2b0a5)@setcses.cat
 
 Àrea de Brigada Municipal
 
 Brigada: Ioan Heres / David
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#99f0f7fff6d9f4f6f5f5f6b7faf8ed)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#6801060e07280507040407460b091c)@setcses.cat
 
 Àrea de Serveis Socials
 
 Tècnica: Marta Ferrando
 
-972 71 58 39 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2d5e4f4c5e196d5f445d424141485e034e4c59)
+972 71 58 39 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d1a2b3b0a2e591a3b8a1bebdbdb4a2ffb2b0a5)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
 
@@ -90,6 +94,8 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

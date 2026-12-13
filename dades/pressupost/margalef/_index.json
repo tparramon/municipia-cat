@@ -4,7 +4,8 @@
   "nom": "Margalef",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.margalef.altanet.org"
+  "web": "http://www.margalef.altanet.org",
+  "slug_portal": "margalef"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 27,
   "amb_text": 11,
   "sense_document": 16,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 14,
   "ocr": 0

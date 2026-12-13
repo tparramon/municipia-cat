@@ -4,7 +4,8 @@
   "nom": "Margalef",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.margalef.altanet.org"
+  "web": "http://www.margalef.altanet.org",
+  "slug_portal": "margalef"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 19,
   "amb_text": 6,
   "sense_document": 13,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 102,
   "ocr": 0

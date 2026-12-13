@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "43027",
+  "nom": "Bisbal de Montsant",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://labisbaldemontsant.altanet.org/",
+  "slug_portal": "labisbaldemontsant"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/labisbaldemontsant/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 16,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-f7277a",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de la Bisbal de Falset, per a la implantació del primer cicle de l'educació infantil a l'escola rural Escola Montsant - ZER Montsant, amb codi 43005339.",
+   "data": "2023-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0788/2023_5_0788_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0788/2023_5_0788_0.pdf",
+   "fitxer": "documents/CVL-2023-f7277a.md",
+   "pagines": 5,
+   "paraules": 2305,
+   "sha256": "c95447728d4ebb98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-803339",
+   "titol": "Conveni per a la gestió informatitzada del padró habitants entre la Diputació de Tarragona i l'Ajuntament de La Bisbal de Falset.",
+   "data": "2022-10-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3871/2022_11_3871_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3871/2022_11_3871_0.pdf",
+   "fitxer": "documents/CVL-2022-803339.md",
+   "pagines": 11,
+   "paraules": 5083,
+   "sha256": "f4e790852dcea584",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}

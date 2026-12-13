@@ -4,7 +4,8 @@
   "nom": "Vidrà",
   "comarca": "Osona",
   "provincia": "Girona",
-  "web": "http://www.vidra.cat"
+  "web": "http://www.vidra.cat",
+  "slug_portal": "vidra"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,25 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/vidra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 190,
   "amb_text": 189,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 1260,
   "ocr": 5
  },
  "documents": [
   {
-   "id": "AP-2026-7b9810",
+   "id": "AP-2026-a4ea59",
    "titol": "Acta del Ple ordinària del 17 de setembre de 2026",
    "data": "2026-09-17",
-   "url": "https://media.seu-e.cat/acteca/1721210007/2026/bb8b9d00-90af-4b8d-acfa-1b10b8f8c1ab/Acta20260917.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1721210007/2026/bb8b9d00-90af-4b8d-acfa-1b10b8f8c1ab/Acta20260917.pdf",
-   "fitxer": "documents/AP-2026-7b9810.md",
+   "url": "https://media.seu-e.cat/acteca/1721210007/2026/d64f82a2-ac11-4579-9819-ff3cef69bdee/Acta20260917.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721210007/2026/d64f82a2-ac11-4579-9819-ff3cef69bdee/Acta20260917.pdf",
+   "fitxer": "documents/AP-2026-a4ea59.md",
    "pagines": 5,
    "paraules": 2115,
    "sha256": "f81d57e0aa203b95",
@@ -43,12 +45,12 @@
    "motor": "3"
   },
   {
-   "id": "AP-2026-a4ea59",
+   "id": "AP-2026-7b9810",
    "titol": "Acta del Ple ordinària del 17 de setembre de 2026",
    "data": "2026-09-17",
-   "url": "https://media.seu-e.cat/acteca/1721210007/2026/d64f82a2-ac11-4579-9819-ff3cef69bdee/Acta20260917.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1721210007/2026/d64f82a2-ac11-4579-9819-ff3cef69bdee/Acta20260917.pdf",
-   "fitxer": "documents/AP-2026-a4ea59.md",
+   "url": "https://media.seu-e.cat/acteca/1721210007/2026/bb8b9d00-90af-4b8d-acfa-1b10b8f8c1ab/Acta20260917.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721210007/2026/bb8b9d00-90af-4b8d-acfa-1b10b8f8c1ab/Acta20260917.pdf",
+   "fitxer": "documents/AP-2026-7b9810.md",
    "pagines": 5,
    "paraules": 2115,
    "sha256": "f81d57e0aa203b95",
@@ -2887,24 +2889,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2013-0fc88b",
-   "titol": "Acta del Ple ordinària del 29 de abril de 2013",
-   "data": "2013-04-29",
-   "url": "https://media.seu-e.cat/acteca/1721210007/2013/cbacd1b2-3415-4ddc-b0c4-9af9a17b48ef/Ple2013_04_29.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1721210007/2013/cbacd1b2-3415-4ddc-b0c4-9af9a17b48ef/Ple2013_04_29.pdf",
-   "fitxer": "documents/AP-2013-0fc88b.md",
-   "pagines": 2,
-   "paraules": 603,
-   "sha256": "735b068a904daa17",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3"
-  },
-  {
    "id": "AP-2013-c2cb3a",
    "titol": "Acta del Ple ordinària del 29 de abril de 2013",
    "data": "2013-04-29",
@@ -2920,6 +2904,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2013-0fc88b",
+   "titol": "Acta del Ple ordinària del 29 de abril de 2013",
+   "data": "2013-04-29",
+   "url": "https://media.seu-e.cat/acteca/1721210007/2013/cbacd1b2-3415-4ddc-b0c4-9af9a17b48ef/Ple2013_04_29.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721210007/2013/cbacd1b2-3415-4ddc-b0c4-9af9a17b48ef/Ple2013_04_29.pdf",
+   "fitxer": "documents/AP-2013-0fc88b.md",
+   "pagines": 2,
+   "paraules": 603,
+   "sha256": "735b068a904daa17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3"
   },
   {
