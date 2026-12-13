@@ -16,15 +16,18 @@
  "resum": {
   "total": 171,
   "pagines": 135,
-  "pagines_text": 14,
+  "pagines_text": 13,
   "documents": 36,
   "documents_text": 33,
-  "sense_text": 121,
+  "sense_text": 122,
   "errors": 1,
-  "paraules": 62481,
-  "actualitzat": "2026-12-13",
-  "seccions_amb_data": 56,
+  "paraules": 62466,
+  "actualitzat": "2026-12-11",
+  "seccions_amb_data": 13,
   "seccions_antigues": 1,
+  "actualitzat_propi": "2026-11-13",
+  "seccions_propies_amb_data": 10,
+  "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 215
  },
  "documents": [
@@ -2085,12 +2088,12 @@
    "titol": "Factures electròniques",
    "data": "2025-11-17",
    "font_ens": "Propi ens",
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--factures-electroniques.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
