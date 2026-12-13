@@ -164,7 +164,12 @@ function externUrl(d) {
         <p class="meta mono">
           <span v-if="compteSeccio">{{ compteSeccio }}</span>
           <span v-if="seccio.resum?.pagines">{{ formataNombre(seccio.resum.pagines) }} pàgines</span>
-          <span v-if="seccio.actualitzat" class="actualitzat">
+          <!-- Nomes si la secció té contingut: la data del peu del portal
+               també surt a les pàgines en blanc i allà no vol dir res. -->
+          <span
+            v-if="seccio.actualitzat && seccio.estat !== 'pagina-buida'"
+            class="actualitzat"
+          >
             actualitzada el {{ formataData(seccio.actualitzat) }}
           </span>
           <a :href="seccio.url" target="_blank" rel="noopener">Secció al portal oficial ↗</a>
