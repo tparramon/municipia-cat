@@ -1006,3 +1006,26 @@ paraules. La clau ho resol sense haver de purgar res a mà.
 `data` o `motor`, la versió s'empobreix i el text pot quedar-se vell fins que
 caduca la cache. `tests/` no ho pot veure: és una propietat del catàleg, no del
 codi de la funció.
+
+## 44. Les files d'una taula del PDF es tornen a juntar en llegir, no al fitxer
+
+**El problema.** El text de les actes de ple, dels calendaris de padrons i dels
+pressupostos no ve d'una taula HTML: ve d'un PDF on cada fila és un paràgraf.
+El que es desa al `.md`, doncs, té una línia en blanc entre fila i fila —i
+markdown talla la taula a cada línia en blanc—, i el visor pintava una pila de
+taules d'una fila. Són 1.713 fitxers amb 36.632 talls, i només se n'havia vist
+un.
+
+**Decisió.** `reflueix()` reagrupa els blocs que comencen amb una fila de taula
+abans de netejar-los: si tenen les mateixes columnes i el bloc següent no torna
+a obrir capçalera amb separador, és la mateixa taula. Es fa en llegir i no al
+fitxer perquè aquí no hi ha cap error a la font: al PDF no hi ha taula, hi ha
+frases. Amb la decisió 40 (una taula HTML del portal és una taula i es desa com
+a taula) no es contradiuen: allà la taula existeix a l'origen i es desa; aquí no
+existeix enlloc i es reconstrueix.
+
+**Cost de canviar-ho.** El `.md` continua tenint les files separades, així que
+qualsevol lector que no passi per `reflueix()` —el MCP, per exemple— veu les
+files com a paràgrafs. Si algun dia molesta, es pot fer la unió al `publica` i
+desar el text pla ja unit, però llavors el fitxer versionat deixa de ser la
+transcripció literal del PDF.

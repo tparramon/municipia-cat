@@ -86,3 +86,30 @@ test('si el text d imatge no és una taula, les paraules no s enganxen', () => {
   assert.ok(!/sessióHi/.test(sortida), 'dues línies no poden quedar en una paraula')
   assert.match(sortida, /Acta de la sessió Hi assisteixen tots els regidors/)
 })
+
+test('les files d una taula separades per linia en blanc tornen a ser una taula', () => {
+  // Es com arriba el text de les actes i de les meses de contractació: cada
+  // fila és un paràgraf del PDF. Sense tornar-les a juntar, markdown en fa una
+  // taula d'una fila per fila i el visor les apila.
+  const entrada = [
+    '| Partida | Nom | Import |',
+    '',
+    '| --- | --- | --- |',
+    '',
+    '| 01 13100 | Retribucions | 30.400,00 |',
+    '',
+    '| 01 21002 | Conservació | 2.200,00 |',
+  ].join('\n')
+  const sortida = reflueix(entrada)
+  assert.equal(sortida.split('\n\n').length, 1)
+  const linies = sortida.split('\n')
+  assert.equal(linies.length, 4)
+  assert.match(linies[1], /^\| --- \| --- \| --- \|$/)
+  assert.match(linies[3], /Conservació/)
+})
+
+test('dues taules seguides amb columnes diferents no s ajunten', () => {
+  const entrada = ['| A | B |', '| --- | --- |', '| 1 | 2 |', '', '| X |', '| --- |', '| 9 |'].join('\n')
+  const sortida = reflueix(entrada)
+  assert.equal(sortida.split('\n\n').length, 2)
+})

@@ -153,9 +153,52 @@ function comATitol(bloc) {
   return `#### ${net}`
 }
 
+// Una taula amb una linia en blanc entre fila i fila no es una taula: son
+// tantes taules d'una fila com files. Passa al text de les actes i de les
+// meses de contractacio, on cada fila ve d'un paragraf del PDF. Com que
+// `reflueix` parteix el text per linies en blanc, les files d'una mateixa
+// taula arriben com a blocs separats i cal tornar-les a juntar abans de res.
+const ES_SEPARADOR = /^\|?[\s:|-]*-[\s:|-]*\|?$/
+const ampleDe = (linia) => String(linia).split('|').length
+
+function agrupaTaules(blocs) {
+  const sortida = []
+  let actual = null
+  const tanca = () => {
+    if (!actual) return
+    sortida.push(actual.linies.join('\n'))
+    actual = null
+  }
+  for (const bloc of blocs) {
+    const net = bloc.trim()
+    if (!net || !ES_TAULA.test(net)) {
+      tanca()
+      sortida.push(bloc)
+      continue
+    }
+    const linies = net
+      .split('\n')
+      .map((linia) => linia.trim())
+      .filter(Boolean)
+    const ample = ampleDe(linies[0])
+    const teSeparador = linies.some((linia) => ES_SEPARADOR.test(linia))
+    // Dues taules seguides es queden separades si no tenen les mateixes
+    // columnes o si la que ve torna a portar capcalera i separador.
+    const encaixa = actual && actual.ample === ample && !(teSeparador && actual.separador)
+    if (encaixa) {
+      actual.linies.push(...linies)
+      actual.separador = actual.separador || teSeparador
+      continue
+    }
+    tanca()
+    actual = { linies, ample, separador: teSeparador }
+  }
+  tanca()
+  return sortida
+}
+
 export function reflueix(text) {
-  const refluixat = String(text)
-    .split(/\n{2,}/)
+  const refluixat = agrupaTaules(String(text).split(/\n{2,}/))
     .map((bloc) => {
       let net = bloc.trim()
       if (!net) return ''
