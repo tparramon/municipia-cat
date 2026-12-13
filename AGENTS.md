@@ -314,7 +314,10 @@ vol dir que el titular és aquest municipi; es compara amb `clauMunicipi()`
    final. És el que fa que la secció sigui igual a tots els municipis.
 3. **La secció té sempre tres grups, en el mateix ordre**: planejament vigent,
    planejament propi anterior i planejament supramunicipal. No s'agrupa per
-   expedient: a un municipi petit això donaria setze grups d'un sol acord.
+   expedient: a un municipi petit això donaria setze grups d'un sol acord. Si
+   l'ajuntament publica al portal un pla que el registre no té, hi ha un quart
+   grup al final, «Planejament que només és al portal»: és l'única cosa
+   d'aquesta secció que no ve del RPUC i ha de quedar clar.
 
 ### Dues passades, i la cua d'OCR és el resultat
 
@@ -474,7 +477,8 @@ Regles per a un agent que respongui amb aquest corpus:
 
 ## Dades
 
-`dades/municipis.json` es genera amb `npm run dades` a partir del dataset
+`dades/municipis.json` es genera amb `npm run dades` a `municipia-cat-ops`
+(aquí el script no hi és: el codi que baixa dades viu a ops) a partir del dataset
 `6nei-4b44` de dades obertes de la Generalitat. No s'edita a mà.
 
 El camp `superficie` té valors inconsistents a la font i no es mostra a la

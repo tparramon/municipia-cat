@@ -68,6 +68,10 @@ Els documents es classifiquen pel títol (`normativa`, `memòria`, `plànol`,
 plànols, que són imatge, no enterrin el que sí que es pot llegir. Un pla
 plurimunicipal compta com a vigent a tots els municipis que cobreix.
 
+Si un ajuntament publica al seu portal un pla que el registre encara no té,
+apareix al final un quart grup, «Planejament que només és al portal», perquè
+no es confongui amb el que diu la Generalitat.
+
 ## Estructura
 
 ```
@@ -107,7 +111,6 @@ npm run cerca               # índex de cerca de cada municipi
 npm run cerca:global        # índex de cerca de tot el corpus
 npm run estadistiques       # xifres de la portada i de /mcp
 npm run identitat           # logotips, icones i imatge social
-npm run dades               # regenera dades/municipis.json des de la Generalitat
 ```
 
 `npm run deploy` encadena tots els derivadors, el build i la publicació a

@@ -156,7 +156,15 @@ async function grupsDe(tipus, origen, index) {
     grups.push({ nom: 'Ordenances', documents: index.ooff.map((d) => ({ ...d })) })
     if (index.anuncis?.length) grups.push({ nom: 'Anuncis de modificació', documents: index.anuncis })
   } else if (Array.isArray(index.documents) && index.documents.length > 0) {
-    grups.push({ nom: NOMS_TIPUS[tipus] ?? 'Documents', documents: index.documents })
+    // El planejament propi que l'ajuntament publica al portal i que el registre
+    // no té (per exemple, un pla especial aprovat després de l'ultima
+    // actualitzacio del RPUC) no es pot dir com els altres: va en un quart grup
+    // amb el seu propi nom, perque no es confongui amb la seccio del registre.
+    const nom =
+      tipus === 'planejament-urbanistic'
+        ? 'Planejament que només és al portal'
+        : (NOMS_TIPUS[tipus] ?? 'Documents')
+    grups.push({ nom, documents: index.documents })
   }
   if (exercicis.length > 0) grups.push({ nom: 'Resums per exercici', documents: exercicis })
   return grups
