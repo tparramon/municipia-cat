@@ -1,0 +1,120 @@
+{
+ "municipi": {
+  "ine": "08257",
+  "nom": "Santa Maria de Miralles",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.santamariademiralles.cat",
+  "slug_portal": "santamariademiralles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santamariademiralles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 1,
+  "sense_document": 3,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 24,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2026-789b49",
+   "titol": "1 plaça de Peó de brigada. Pla Local d'Ocupació 2026",
+   "data": "2026-05-07",
+   "url": "https://cido.diba.cat/oposicions/21464599",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2025-bf7f09",
+   "titol": "1 plaça de Peó de brigada - Plans Locals d'Ocupació 2025",
+   "data": "2025-05-26",
+   "url": "https://cido.diba.cat/oposicions/19427376",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-53b864",
+   "titol": "1 plaça de Peó de brigada. Pla Local Ocupació 2024",
+   "data": "2024-04-29",
+   "url": "https://cido.diba.cat/oposicions/17341727",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-80289b",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-03-20",
+   "url": "https://cido.diba.cat/oposicions/13535214",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3348367",
+   "fitxer": "documents/CP-2023-80289b.md",
+   "pagines": 24,
+   "paraules": 11619,
+   "sha256": "60a26af1ad026fe9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2020-06c553",
+   "titol": "1 plaça de Peó de brigada (PFO)",
+   "data": "2020-05-22",
+   "url": "https://cido.diba.cat/oposicions/10176541",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/10176541 (http://www.santamariademiralles.cat/documents/cat/1423-model_instancia.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

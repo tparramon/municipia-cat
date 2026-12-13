@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25104",
+  "nom": "Granyena de Segarra",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://granyenasegarra.ddl.net",
+  "slug_portal": "granyenadesegarra"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "actes"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "sessions": 3,
+  "amb_documents": 3,
+  "documents": 3,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2011": 3
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-08",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 8 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/2510440003/2011/87f41723-948b-4851-81a0-1472f538f0d6/4.08-06-2011%20Extraordin%E0ria[1].doc",
+     "id": "AP-2011-332c27"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-08--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-07",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 7 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/2510440003/2011/9117dfc6-f2ff-4542-8e67-e431821438ab/3.07-06-2011[1].doc",
+     "id": "AP-2011-3f57c3"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-07--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-04-05",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 5 de abril de 2011",
+     "url": "https://media.seu-e.cat/acteca/2510440003/2011/c711d0f9-433a-4713-aaf2-098e3019b03a/2.05-04-2011%20acta%20granyena.doc",
+     "id": "AP-2011-64bb56"
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-04-05--ple"
+  }
+ ]
+}

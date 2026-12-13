@@ -1,0 +1,516 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--9414cd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08257"
+titol: "Llibre A inventari 31 12 2022"
+url: "https://seu-e.cat/documents/1016182/19346930/Llibre+A+inventari+31+12+2022/024a5a66-db98-4e5c-874b-fba5e8fe34e5"
+data: "2022"
+pdf: "https://seu-e.cat/documents/1016182/19346930/Llibre+A+inventari+31+12+2022/024a5a66-db98-4e5c-874b-fba5e8fe34e5"
+pagines: 27
+paraules: 12563
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES SIGNATURES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 1 de 27** 
+
+|38 822|22 753<br>120104<br>13|84 610<br>120104<br>12|58 812<br>120104<br>11|1<br>120104<br>8<br>1<br>120104<br>9<br>7 241<br>120104<br>10|**TOTAL Epígraf:**|**TOTAL Subepígraf:**|8 787<br>330108<br>159|**N. BÉ**<br>**CLASSIFICAC**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**A**<br>**LLIBRE**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|
+|CAMÍ DE LA COSTA<br>2500|6500<br>INSPECCIÓ FÍSICA O<br>INVENTARI|5700<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ D'IGUALADA|6500<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CARRETERA ANTIGA A SANTA<br>COLOMA DE QUERALT|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE BELLPRAT<br>0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE L'AUBEREDA<br>0700<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL CEMENTIRI|**116**<br>**BÉNS I DRETS REVERTIBLES**||4500<br>COMPRA<br>SENYALITZACIÓ DEL PEIN 2015|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**<br>**116**<br>**BÉNS I DRETS REVERTIBLES**<br>|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**|**ment de Santa Maria de Miralles**|
+|01/01/2000<br>144 20<br>0|3 21 6<br>0<br>0|11 85 04<br>0<br>0<br>01/01/2000|16 11<br>0<br>0<br>01/01/2000|0<br>0<br>01/01/2000<br>0<br>0<br>01/01/2000<br>1 991 8<br>0<br>0<br>01/01/2000|C. Adq.:<br>**9.105,58**<br>Dot.:<br>F.A.:|C. Adq.:<br>**9.105,58**<br>Dot.:<br>F.A.:|1 138 19<br>0<br>9.105,58<br>13/04/2015|**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**|**NTE LOCAL**||
+|3.217,67<br>00|00<br>48.300,44|00<br>177.956,53<br>11.857,04|00<br>59.018,33<br>16,11|00<br>1,00<br>0<br>00<br>1,00<br>0<br>00<br>30.277,34<br>1.991,87|**1.138,19**<br>V.B.C.:<br>**9.105,58**<br>**8.787,45**<br>V.C.<br>**318,13**|**318,13**<br>**8.787,45**<br>**1.138,19**<br>**9.105,58**<br>V.B.C.:<br>V.C.|00<br>9.105,58<br>1.138,19|**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:<br>1<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|25.546,79|22.753,65|84.610,57<br>93.345,96|58.812,65<br>205,68|1,00<br>0<br>1,00<br>0<br>7.241,07<br>23.036,27|||8.787,45<br>318,13|**F.A.**<br>**V.C.**||02|
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+ALTRES DADES 
+
+**NO REQUEREIX SIGNATURES** 
+
+Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 2 de 27** 
+
+|120104|120104||120104||120104||120104||120104|120104|120104|120104||**CLASSIFICA**|||**LLIBRE**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|23 703 9<br>22|1 0<br>21||6 578 0<br>20||1 0<br>19||121 083 3<br>18||15 032 2<br>17|50 217 8<br>16|10 553 0<br>15|14<br>||**N. BÉ**<br>**C**|**SUBEPÍGRAF:**|**EPÍGRAF:**|**A**||
+|800<br>INSPECCIÓ FÍSICA O<br>INVENTARI|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL COLL DE LA SALVA|CAMÍ DE CAL PUÇA A CA L'ADZET|300<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CAMÍ DE CAL PUÇA|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CAMÍ DE MAS RETOU|900<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CAMÍ DE LES PLANES DE CA L'ADZET|300<br>INSPECCIÓ FÍSICA O<br>INVENTARI|100<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE MAS FRANÇOLA|200<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL RASPALL|INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE ROFES (ABANS DEL PLA DE<br>FONTS)<br>|**DESCRIPCIÓ**<br>**C. COST**|**QUANT.**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.1.C**<br>**VIALS NO URBANS**|**I.1**<br>**ÚS PÚBLIC**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**||
+|2 106 1<br>0|0<br>01/01/2000|01/01/2000|0|01/01/2000|0|01/01/2000|1 892 4<br>0|01/01/2000|1 201 84<br>0|144 08<br>0<br>01/01/2000|1 3 5 04<br>0<br>01/01/2000|0<br>01/01/2000<br>|**D- ALTA**|**COST ADQUI.**|||**NTE LOCAL**||
+|0 00|0 00||0 00||0 00||0 00||0 00|0 00|0 00||**UBICACIÓ**|**CENTRE**|||||
+||||||||||||||**ESPAI**|**PLANTA**||||Pàg.<br>Data obten|
+|31.601,87|1,00<br>0|0|6.578,03|0|1,00|17.892,74|268.569,06|1.201,84|18.028,69|52.149,50<br>144,08|20.626,62<br>1.375,04|107.271,55<br>7.144,20|**DOT. AMORT**|**V.B.C.**||||19:<br>2<br>07/07/2023<br>ció|
+|23.703,98|1,00<br>0|0|6.578,03|0|1,00|147.485,67|121.083,39|2.996,46|15.032,23|50.217,81<br>1.931,69|10.553,02<br>10.073,60|38.822,25<br>68.449,30|**V.C.**|**F.A.**||||02|
+
+<!-- pàgina 3 -->
+
+|**DOCUMENT**|IDENTIFICADORS||
+|---|---|---|
+|ADJUNT (TD99):**ADJUNT_LLIBRE A_INVENTARI 31**<br>**12 22_13072023**|||
+|ALTRES DADES<br>Codi per a validació:**K5TEW-A9TSJ-A90X7**|SIGNATURES|ESTAT<br>**NO REQUEREIX SIGNATURES**|
+|Data d'emissió:**30 de Abril de 2025 a les 13:53:12**<br>**Pàgina 3 de 27**|||
+
+
+||120104|120104|120104||120104|120104|120104<br>120104|120104||**CLASSIFICA**||**LLIBRE**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1 0|1 0<br>30|55 214 5<br>29|2 076 3<br>28||11 699 1<br>27|1 0<br>26|1 0<br>24<br>25 755 3<br>25|30 221 3<br>23||**N. BÉ**<br>**C**|**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**A**||
+|CAMÍ COLL D'ORPI<br>000|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|600<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL MORGADES|800<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL SORD|CAMÍ DEL CASTELL|900<br>INSPECCIÓ FÍSICA O<br>INVENTARI|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL GARRACURT|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL QUINTANA<br>600<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL FELIP|500<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE LES COLOMINES|CAMÍ DELS SEGARRESSOS A SANT<br>MAGÍ<br>|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**||
+|01/01/2000<br>0 00|0 00<br>0|4 032 28<br>0 00<br>0<br>01/01/2000|645 8<br>0 00<br>0<br>01/01/2000|01/01/2000|2 939 9<br>0 00<br>0|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000<br>1 69 31<br>0 00<br>0<br>01/01/2000|2 196 20<br>0 00<br>0<br>01/01/2000|01/01/2000<br> <br>|**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**||**NTE LOCAL**||
+|0|1,00|60.485,38<br>4.032,28|9.697,76<br>645,78|2.939,97|44.144,97|1,00<br>0|1,00<br>0<br>26.540,68<br>1.769,31|32.944,05<br>2.196,20|2.106,17|**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|||19:<br>3<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|0|1,00|55.214,56<br>5.270,82|2.076,38<br>7.621,38|32.445,78|11.699,19|1,00<br>0|1,00<br>0<br>25.755,36<br>785,32|30.221,35<br>2.722,70|7.897,89|**F.A.**<br>**V.C.**|||02|
+
+<!-- pàgina 4 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 4 de 27** 
+
+|120104|120104|120104|120104|120104|120104|120104||120104|120104|**CLASSIFICA**||**LLIBRE**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|2 183 9<br>39|1 0<br>38|1 0<br>37|1 0<br>36|1 0<br>35|1 0<br>34|1 0<br>33||1 0<br>32|31|**N. BÉ**<br>**C**|**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**A**||
+|800<br>INSPECCIÓ FÍSICA O<br>INVENTARI|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL TURÓ DEL CASTELL|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ LA FONT DE CAL GOL|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE L'OBAGA D'AGULLA GROSSA|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ PARAL.LEL AL CAMÍ DEL COLL<br>DE SALA|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL COLL DE LA SALA I DE CA<br>L'ESCOLÀ|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL BOSC COBERT|CAMÍ DE SANT ROMÀ FINS A LA<br>PLAÇA DE L'ESGLESIA<br>|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE FONTFREGONA|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**||
+|6 3 56<br>0|0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|01/01/2000|0|0<br>01/01/2000|**COST ADQUI.**<br>**D- ALTA**||**NTE LOCAL**||
+|0 00|0 00|0 00|0 00|0 00|0 00|0 00||0 00||**CENTRE**<br>**UBICACIÓ**||||
+|10.114,64|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|0|1,00|1,00<br>0|**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|||19:02<br>4<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|2.183,98|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|0|1,00|1,00<br>0|**F.A.**<br>**V.C.**||||
+
+<!-- pàgina 5 -->
+
+|**DOCUMENT**<br>ALTRES DADES<br>ADJUNT (TD99):**A**<br>**12 22_13072023**<br>Codi per a validació<br>Data d'emissió:**30 d**<br>**Pàgina 5 de 27**|120104<br>**DJUNT_LLIBRE**<br>:**K5TEW-A9T**<br>**e Abril de 2025 a**|120104<br>**A_INVENTAR**<br>**SJ-A90X7**<br>**les 13:53:12**|**I 3**|120104<br>**1**|IDENTIFICADOR<br>SIGNATURES<br>120104|S||120104|120104|120104|120104|120104|**CLASSIFICA**|**S**|ESTAT<br>**LLIBRE**<br>**E**<br>**NO R**|**2570-**<br>**EQUEREIX SIGNATURES**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+||10 211<br>48|5 179<br>47||1<br>46|54 332<br>45<br>|||1<br>44|1<br>43|37<br>42|1<br>41|35 386<br>40<br>|**N. BÉ**<br>**C**|**UBEPÍGRAF:**|**A**<br>**PÍGRAF:**|**Ajunta**|
+|plicació informàtica Firmadoc. El document no requereix signatures. Mitjançant el codi de<br>miralles|6100<br>INSPECCIÓ FÍSICA O<br>INVENTARI|8900<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL MAURA A MAS RETOU|CAMÍ DE MAS SOLER|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>|0600<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL DOMENECH<br>||CAMÍ DE LA PLANA DE MAS RETOU|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CA L'ABET|3200<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DELS SOLANS|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CA L'ALEIX|CAMÍ DE CAL PILOT<br>2300<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DELS PLANS DE CAL PALAU<br>|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.1.C**<br>**VIALS NO URBANS**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.1**<br>**ÚS PÚBLIC**|**ment de Santa Maria de Miralles**|
+|òpia impresa del document electrònic (Ref.: 24870902 K5TEW-A9TSJ-A90X7 E7ED2D063FBA32BD0D524EEEA1DECF77C8E8A842) generada amb l'a<br>mprovar la validesa de la signatura electrònica dels documents signats en l'adreça web: https://accede.diba.cat/verificador.jsp?codigo_entidad=santamaria|1 041 4<br>0 00<br>15.631,78<br>10.211,61<br>0|0 00<br>5.179,89<br>5.179,89<br>0<br>0<br>01/01/2000<br>0|0<br>01/01/2000<br>0|0 00<br>1,00<br>1,00<br>0<br><br><br>|0 00<br>54.332,06<br>54.332,06<br>0<br>0<br>01/01/2000<br>0<br>|01/01/2000<br>|0<br><br>0|0 00<br>1,00<br>1,00<br>0|0 00<br>1,00<br>1,00<br>0<br>0<br>01/01/2000<br>0|16 11<br>0 00<br>243,00<br>37,32<br>0<br>16,11<br>01/01/2000<br>205,68|0 00<br>1,00<br>1,00<br>0<br>0<br>01/01/2000<br>0|673,56<br>01/01/2000<br>7.930,66<br>0 00<br>35.386,23<br>35.386,23<br>0<br>0<br>01/01/2000<br>0<br>|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**<br>**PLANTA**<br>**ESPAI**||**NTE LOCAL**|19:02<br>5<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 6 -->
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+IDENTIFICADORS 
+
+ALTRES DADES 
+
+Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 6 de 27** 
+
+**NO REQUEREIX SIGNATURES** 
+
+||120104|120104|120104|120104|120104|120104|120104|120104|**CLASSIFICA**|**LLIBRE**<br>|**2570-**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|1<br>56|1<br>55<br>|1<br>54|1<br>53|1<br>52|798<br>51|12 025<br>50|20 299<br>49|**N. BÉ**<br>**C**|**A**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**Ajunta**|
+|CAMÍ DE CAL FLABIOL<br>0000|0000|0000<br>CAMÍ DE CAL GÓMEZ<br>|0000<br>CAMÍ DE LA COSTA|0000<br>CAMÍ DE LA PLANA|0000<br>CAMÍ DE MAS D'EN TORRES (LA<br>LLACUNA)|6900<br>CAMÍ DE CAL TORROSSOLLA|9600<br>CAMÍ DE CAL CURT|CAMÍ DE CAL MATEU (MAS FORMICH)<br>A CAL SORD<br>1300<br>CAMÍ DE CAL PAU DE MAS VILAR|**QUANT.**<br>**DESCRIPCIÓ**|**LIBRO A: BIENES, DERE**<br>**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**<br>|**ment de Santa Maria**|
+||INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**CHOS Y OBLIGACIONES DEL E**|**de Miralles**|
+|01/01/2000<br>0 00|0 00<br>0|0 00<br>0<br>01/01/2000<br>|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|522 1<br>0 00<br>0<br>01/01/2000|961 4<br>0 00<br>0<br>01/01/2000|01/01/2000<br>2 18 50<br>0 00<br>0<br>01/01/2000|**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**|**NTE LOCAL**||
+|0<br>0|1,00<br>1,00|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|7.849,91<br>798,69<br>522,71<br>7.051,22|14.423,15<br>12.025,96<br>961,47<br>2.397,19|1.041,74<br>5.420,17<br>32.832,56<br>20.299,13<br>2.187,50<br>12.533,43|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>6<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 7 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 7 de 27** 
+
+|120104|120104|120104||120104||120104||120104|120104|120104|120104|**CLASSIFICA**||**LLIBRE**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|68 3<br>65|1 0<br>64|1 0<br>63||14 831 8<br>62||31 650 8<br>61||11 031 6<br>60|1 0<br>59|1 0<br>58|57|**N. BÉ**<br>**C**|**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**A**||
+|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL PILOT NOU|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL CAMÍ DE CAL QUINTANA AL<br>CAMÍ D'IGUALADA|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL TORRENT DE CA L'ESCUNA|CAMÍ DE DE CAL PALLERS|700<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CAMÍ DE CAL RUBIÓ|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CAMÍ DE CAL JAUMET RAMONET|700<br>INSPECCIÓ FÍSICA O<br>INVENTARI|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE MAS FAIXET|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL BOSC DEL SERRAL|INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL BON PORTELL|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**||
+|33 4<br>0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|01/01/2000|1 185 82<br>0|01/01/2000|294 1<br>0|01/01/2000|0|0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|**COST ADQUI.**<br>**D- ALTA**||**NTE LOCAL**||
+|0 00|0 00|0 00||0 00||0 00||0 00|0 00|0 00||**CENTRE**<br>**UBICACIÓ**||||
+|503,67<br>68,30<br>33,47<br>435,37|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1.185,82<br>2.956,45|17.788,32<br>14.831,87|294,71<br>3.963,63|35.614,43<br>31.650,80|0<br>0|11.031,67<br>11.031,67|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|||19:02<br>7<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 8 -->
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+|**DOCUMENT**<br>IDENTIFICADORS|
+|---|
+|SIGNATURES<br>ALTRES DADES<br>ADJUNT (TD99):**ADJUNT_LLIBRE A_INVENTARI 31**<br>**12 22_13072023**|
+|Codi per a validació:**K5TEW-A9TSJ-A90X7**<br>Data d'emissió:**30 de Abril de 2025 a les 13:53:12**<br>**Pàgina 8 de 27**|
+
+
+|120104|120104|120104|120104|120104|120104|120104|120104||120104|**CLASSIFICA**|**LLIBRE**<br>|**2570-**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1<br>129|493<br>128|1<br>127|1<br>126|1<br>125|1<br>124|1<br>123|1<br>122||1<br>66|**N. BÉ**<br>**C**|**A**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**Ajunta**|
+|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE LES COVES|1200<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>RIERA DE MIRALLES|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE CA L'ESCOLA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE CAL COCA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DELS CUPS|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE CAL PILOT|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE LA COMA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT D'AUBAREDA|CAMÍ DEL PLA DE FONTS|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**<br>|**ment de Santa Maria de Miralles**|
+|0 00<br>0<br>01/01/2000|54 68<br>0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|01/01/2000|0 00<br>0|**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**|**NTE LOCAL**||
+|1,00<br>0|821,34<br>54,68|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|0|1,00|**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>8<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|1,00<br>0|493,12<br>328,22|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|0|1,00|**F.A.**<br>**V.C.**|||
+
+<!-- pàgina 9 -->
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 9 de 27** 
+
+|120104|120104|120104|120104|120104|120104|120104|120104||120104|**CLASSIFICA**|**LLIBRE**<br>|**2570-**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1<br>138|1<br>137|1<br>136|1<br>135|1<br>134|1<br>133|1<br>132|1<br>131||1<br>130|**N. BÉ**<br>**C**|**A**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**Ajunta**|
+|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE FONTANILLES|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>REC DEL MOLINS|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE MAS FRANCOLA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE LA FASSINA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE LA FONT DE CAL GOL|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE CAL PUÇA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE CAL QUINTANA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE CAL PALAU|TORRENT DE MAS FRANÇOLA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**<br>|**ment de Santa Maria de Miralles**|
+|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|01/01/2000|0 00<br>0|**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**|**NTE LOCAL**||
+|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|0<br>0|1,00<br>1,00|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>9<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 10 -->
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+|**DOCUMENT**<br>IDENTIFICADORS|
+|---|
+|SIGNATURES<br>ALTRES DADES<br>ADJUNT (TD99):**ADJUNT_LLIBRE A_INVENTARI 31**<br>**12 22_13072023**|
+|Codi per a validació:**K5TEW-A9TSJ-A90X7**<br>Data d'emissió:**30 de Abril de 2025 a les 13:53:12**<br>**Pàgina 10 de 27**|
+
+
+|120104||120104|120104||120104||120104|120104|120104|120104|120104|**CLASSIFICA**||**LLIBRE**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1 0<br>147||1 0<br>146|1 0<br>145||1 0<br>144||1 0<br>143|1 0<br>142|1 0<br>141|1 0<br>140|1 0<br>139|**N. BÉ**<br>**C**|**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**A**||
+|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|TORRENT DE MAS D'EN REURE|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE CAL JAUMET|TORRENT SUD DE CAN<br>SEGARRESSOS|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|TORRENT NORD  DE CAN<br>SEGARRESSOS|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>TORRENT DE LA VINYA|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>RASA DEL SERRAL|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>RASA DE CA L'AGUSTÍ|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>RASA DE LA CASA NOVA|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**||
+|0|01/01/2000|0|0<br>01/01/2000|01/01/2000|0|01/01/2000|0|0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|0<br>01/01/2000|**COST ADQUI.**<br>**D- ALTA**||**NTE LOCAL**||
+|0 00||0 00|0 00||0 00||0 00|0 00|0 00|0 00|0 00|**CENTRE**<br>**UBICACIÓ**||||
+|1,00|0|1,00|1,00<br>0|0|1,00|0|1,00|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|||19:02<br>10<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|1,00|0|1,00|1,00<br>0|0|1,00|0|1,00|1,00<br>0|1,00<br>0|1,00<br>0|1,00<br>0|**F.A.**<br>**V.C.**||||
+
+<!-- pàgina 11 -->
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES SIGNATURES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 11 de 27** 
+
+||120104|120104||120104||120104|120104|120104|120104|120104|**LLIBRE**<br>**CLASSIFICA**<br>||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+||343|1 0<br>154||1 0<br>153||13 420 4<br>152|320 9<br>151|1 0<br>150|1 0<br>149|1 0<br>148|**A**<br>**N. BÉ**<br>**C**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**||
+|ARRANJAMENT CAMINS|ALTA PER OBRA EN<br>CURS|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL PLA DELS FRARES|CAMÍ DELS CAMPS DE LA COMA|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CAMÍ DE L'ALMUNIA|700<br>INSPECCIÓ FÍSICA O<br>INVENTARI|800<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL CAMPIS|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>RASA DE CAL GENET|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DE CAL GENET|RIERA DE LES COLOMINES<br>000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAMÍ DEL TORRENT DE CA L'ESCOLÀ|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**<br>**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**||
+|01/01/2022|0 00<br>36.404,35|0 00<br>0<br>01/01/2000|01/01/2000|0 00<br>0|01/01/2000|921 91<br>0 00<br>0|98 31<br>0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|0 00<br>0<br>01/01/2000|01/01/2000<br>0 00<br>0<br>01/01/2000|**NTE LOCAL**<br>**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**||
+|0<br>36.404,35|36.404,35<br>0|1,00<br>1,00<br>0<br>0|0<br>0|1,00<br>1,00|921,91<br>409,30|13.829,77<br>13.420,47|1.477,20<br>320,98<br>98,31<br>1.156,22|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|0<br>0<br>1,00<br>1,00<br>0<br>0|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|19:02<br>11<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 12 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+ALTRES DADES 
+
+**NO REQUEREIX SIGNATURES** 
+
+Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 12 de 27** 
+
+|76 472<br>110101<br>7|8 422<br>110101<br>6|22 368<br>110102<br>5|100101<br>4|100102<br>3|**TOTAL Epígraf:**|**TOTAL Subepígraf:**|3 887<br>120101<br>342|**TOTAL Subepígraf:**|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|6100<br>COMPRA<br>LOCAL SOCIAL|5000<br>COMPRA<br>AJUNTAMENT|0300<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>CEMENTIRI MUNICIPAL|COMPRA<br>TERRENY AJUNTAMENT I LOCAL<br>SOCIALS (ANTIGUES ESCOLES)|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>TERRENYS CEMENTIRI|**I.1**<br>**ÚS PÚBLIC**|**I.1.D**<br>**ALTRES BÉNS D'ÚS PÚBLIC**|0300<br>ALTA PER OBRA EN<br>CURS<br>RIERA DE MIRALLES|**I.1.C**<br>**VIALS NO URBANS**|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.1**<br>**ÚS PÚBLIC**<br>**I.1.C**<br>**VIALS NO URBANS**<br>|**ment de Santa Maria de Miralles**|
+|5 130 0<br>1,00<br>09/04/1943|69 50<br>1,00<br>09/04/1943|1 564 45<br>0<br>15/01/1990|30,05<br>09/04/1943|0<br>15/01/1990|C. Adq.:<br>**94.709,89**|C. Adq.:<br>**58.305,54**|3 88 03<br>58.305,54<br>01/01/2022|C. Adq.:<br>**36.404,35**|**COST ADQUI.**<br>**D- ALTA**|**NTE LOCAL**||
+|0<br>LOCAL SOCIAL|0<br>AJUNTAMENT|0<br>CEMENTIRI|0|0|Dot.:<br>F.A.:|Dot.:<br>F.A.:|0|Dot.:<br>F.A.:|**CENTRE**<br>**UBICACIÓ**|||
+|00|00|00|00|00|**70.409,32**<br>**780.594,60**|**3.887,03**<br>**3.887,03**|00|**776.707,57**<br>**66.522,29**||||
+||||||V.B.C.:<br>V.C.|V.B.C.:<br>V.C.||V.B.C.:<br>V.C.|**PLANTA**<br>**ESPAI**||Pàg.<br>Data obten|
+|256.506,93<br>5.130,07|34.876,85<br>697,50|78.223,54<br>1.564,45|30,05<br>0|979,12<br>0|**1.346.020,31**<br>**565.425,71**|**54.418,51**<br>**58.305,54**|58.305,54<br>3.887,03|**511.007,20**<br>**1.287.714,77**|**V.B.C.**<br>**DOT. AMORT**||19:<br>12<br>07/07/2023<br>ció|
+|76.472,61<br>180.034,32|8.422,50<br>26.454,35|22.368,03<br>55.855,51|0<br>30,05|0<br>979,12|||3.887,03<br>54.418,51||**F.A.**<br>**V.C.**||02|
+
+<!-- pàgina 13 -->
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES SIGNATURES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 13 de 27** 
+
+|<br>340102<br>69<br>4 263<br>340102<br>70|1<br>340102<br>68<br>1|**TOTAL Subepígraf:**||110101<br>341||100101<br>332||1 837<br>110105<br>297||7 283<br>110101<br>292||6 244<br>110101<br>268|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|<br>CARRO TRANSPORT CADIRES<br>PLEGABLES<br>0000|0000<br>CARRO TRASPORT CADIRES<br>PLEGABLES<br>0000|**I.2.A**<br>**IMMOBLES**|RECINTE SOBIRÀ CASTELL DE<br>MIRALLES||TERRENY FINCA 361 - MAGATZEM<br>AJUNTAMENT||ÀREES TANCADES RECOLLIDA<br>RESIDUS (4)|4500|EDIFICIS RECINTE SOBIRÀ DEL<br>CASTELL DE MIRALLES|0400|EDIFICACIONS DEL RECINTE JUSSÀ<br>DEL CASTELL DE MIRALLES<br>|5400|**QUANT.**<br>**DESCRIPCIÓ**|**LIBRO A: BIENES, DERE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**<br>|**ment de Santa Maria**|
+|COMPRA<br>COMPRA|COMPRA|||ALTA PER OBRA EN<br>CURS||COMPRA||ALTA PER OBRA EN<br>CURS||INSPECCIÓ FÍSICA O<br>INVENTARI||COMPRA|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**CHOS Y OBLIGACIONES DEL E**|**de Miralles**|
+|<br>1,00<br>1,00<br>0<br>18/02/2009<br>0 00<br>4.263,00<br>4.263,00|0 00<br>1,00<br>1,00<br>0<br>18/02/2009<br>0 00|**524.907,03**<br>**122.628,17**<br>**12.705,09**<br>**647.535,20**<br>C. Adq.:<br>**30.364,57**<br>Dot.:<br>V.B.C.:<br>F.A.:<br>V.C.|0<br>01/01/2022|0 00<br>18.089,50<br>18.089,50|0<br>15/07/2022|0 00<br>9.589,72<br>4.724,00|469,00<br>31/01/2019|469 00<br>0 00<br>7.035,02<br>TERME MUNICIPAL<br>7.035,02|3.636,54<br>01/08/2019|3 636 54<br>0 00<br>181.827,27<br>0|1.207,53<br>15/02/2017<br> <br>|1 20 53<br>0 00<br>60.377,20<br>484,00|**V.B.C.**<br>**DOT. AMORT**<br>**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**<br>**PLANTA**<br>**ESPAI**|**NTE LOCAL**|19:<br>13<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|1,00<br>0<br>4.263,00|1,00<br>0||18.089,50|0|9.589,72|0|5.197,57|1.837,45|174.544,23|7.283,04|54.132,66|6.244,54|**F.A.**<br>**V.C.**||02|
+
+<!-- pàgina 14 -->
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES SIGNATURES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 14 de 27** 
+
+|340101||320101||320101|340102|340102||330102|320201|340102|340102|**CLASSIFICA**|**LLIBRE**<br>|**2570-**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1<br>82||1<br>81||1<br>80|1<br>78|1<br>77||413<br>76|962<br>74|616<br>72|5 872<br>71|**N. BÉ**<br>**C**|**A**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**Ajunta**|
+|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CALDERA|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|DIPÓSIT GASOIL|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAVALLETS|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>CAPS GROSSOS|MODULS ESTANTERIES<br>METAL.LIQUES|4200<br>COMPRA<br>18|0000<br>COMPRA<br>ANTENA WIFI MUNICIPAL|6100<br>COMPRA<br>PLAFONS D'EXPOSICIÓ|TAULES PLEGABLES<br>5000<br>COMPRA<br>CADIRES PLEGABLES|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria de Miralles**|
+|0|01/01/2000|0|01/01/2000|0|0<br>01/01/2000|0<br>01/01/2008|02/12/2009|413,42|81 94<br>1.025,20<br>31/03/2011|616,61<br>12/04/2006|18/02/2009<br>870,00<br>18/10/2007|**COST ADQUI.**<br>**D- ALTA**|**NTE LOCAL**||
+|0 00<br>LOCAL SOCIAL|MAGATZEM MUNICIPAL|0 00<br>LOCAL SOCIAL|MAGATZEM MUNICIPAL|0 00<br>LOCAL SOCIAL|0 00|0 00|LOCAL SOCIAL|0 00<br>LOCAL SOCIAL|0 00|0 00|0 00|**CENTRE**<br>**UBICACIÓ**|||
+|1,00<br>1,00|0<br>0|1,00<br>1,00|0<br>0|1,00<br>1,00|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|0<br>0|413,42<br>413,42|1.229,34<br>962,00<br>81,94<br>267,34|616,61<br>616,61<br>0<br>0|0<br>0<br>5.872,50<br>5.872,50<br>0<br>0|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>14<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 15 -->
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+|**DOCUMENT**<br>IDENTIFICADORS|
+|---|
+|SIGNATURES<br>ALTRES DADES<br>ADJUNT (TD99):**ADJUNT_LLIBRE A_INVENTARI 31**<br>**12 22_13072023**|
+|Codi per a validació:**K5TEW-A9TSJ-A90X7**<br>Data d'emissió:**30 de Abril de 2025 a les 13:53:12**<br>**Pàgina 15 de 27**|
+
+
+|105|680<br>330102<br>92|7 561<br>330102<br>91<br>|444<br>330105<br>90<br>||4 966<br>320103<br>89|199<br>330105<br>88<br>|65<br>330202<br>87<br>|723<br>330105<br>85<br>|1 751<br>330105<br>84<br>|1<br>340102<br>83<br>|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARMARI PLASTIC<br>7500|2900<br>COMPRA|7300<br>COMPRA<br>33<br>BUSTIES COMUNITARIES<br>|0000<br>COMPRA<br>1<br>TAULA PING-PONG<br>|ALARMA PERIMETRAL TERRENY<br>AJUNTAMENT I ESCOLA<br>|6200<br>COMPRA|5100<br>COMPRA<br>15<br>PESES VINIL<br>|0000<br>COMPRA<br>EQUIP DE MÚSICA CD RADIO<br>|7000<br>COMPRA<br>12<br>STEPS AMB SUPORT<br>|0000<br>COMPRA<br>1<br>FUTBOLÍ<br>|FOCUS IL.LUMINACIÓ<br>0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>ESCALA FUSTA PER ESCENARI<br>MÒBIL<br>|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria de Miralles**|
+|24/07/2006|230,50|7.561,73<br>31/05/2010|444,00<br>28/12/2005|10/05/2011|4.966,62|199,51<br>30/10/2008|65,00<br>31/12/2007|723,70<br>15/12/2008|1.751,00<br>01/10/2007|01/01/2000<br> <br>0<br>01/01/2000|**COST ADQUI.**<br>**D- ALTA**|**ENTE LOCAL**||
+|LOCAL SOCIAL<br>0 00|0 00<br>LOCAL SOCIAL|0 00<br>AJUNTAMENT<br>AJUNTAMENT<br>|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL<br>|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL<br>|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL<br>|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL<br>|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL<br>|LOCAL SOCIAL<br>0 00<br>|**CENTRE**<br>**UBICACIÓ**|||
+|0<br>0|680,29<br>680,29|7.561,73<br>7.561,73<br>0<br>0|444,00<br>444,00<br>0<br>0|0<br>0|4.966,62<br>4.966,62|199,51<br>199,51<br>0<br>0|65,00<br>65,00<br>0<br>0|723,70<br>723,70<br>0<br>0|1.751,00<br>1.751,00<br>0<br>0|0<br>0<br>1,00<br>1,00<br>0<br>0|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>15<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 16 -->
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES SIGNATURES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 16 de 27** 
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+|2 132 8<br>340101<br>101||4 203 7<br>340101<br>100|138 9<br>330202<br>99||1 0<br>330202<br>98||1 839 3<br>330102<br>97||1 0<br>330102<br>96||464 4<br>330102<br>95||511 4<br>330102<br>94|330102<br>93|**N. BÉ**<br>**CLASSIFICAC**|**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**A**<br>**LLIBRE**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|300<br>COMPRA<br>EQUIP DE PROJECCIÓ|EQUIP DE SO PROFESSIONAL<br>(1000W)|600<br>COMPRA|500<br>COMPRA<br>CAMARA DE FOTOS|INVENTARI<br>BOMBA DE CALOR|000<br>INSPECCIÓ FÍSICA O<br>|ARMARIS|900<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|TAULA PLENS|000<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>1|TAULES|200<br>INSPECCIÓ FÍSICA O<br>INVENTARI|CADIRES|000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|COMPRA<br>1<br>BAUL PLÀSTIC|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**||
+|2.132,83<br>15/05/2009|15/05/2009|4.203,76|138,95<br>15/12/2009|01/01/2002|0|01/01/2000|0|01/01/2000|0|01/01/2000|0|01/01/2000|0|105,75<br>24/07/2006|**COST ADQUI.**<br>**D- ALTA**||**NTE LOCAL**||
+|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL|LOCAL SOCIAL|0 00<br>LOCAL SOCIAL|0 00<br>AJUNTAMENT<br>AJUNTAMENT|AJUNTAMENT|0 00<br>AJUNTAMENT|AJUNTAMENT|0 00<br>AJUNTAMENT|AJUNTAMENT|0 00<br>AJUNTAMENT|LOCAL SOCIAL|0 00<br>LOCAL SOCIAL|LOCAL SOCIAL|0 00<br>LOCAL SOCIAL|LOCAL SOCIAL<br>LOCAL SOCIAL|**CENTRE**<br>**UBICACIÓ**||||
+|2.132,83<br>2.132,83<br>0<br>0|0<br>0|4.203,76<br>4.203,76|138,95<br>138,95<br>0<br>0,00|0<br>0|1,00<br>1,00|0<br>0|1.839,39<br>1.839,39|0<br>0|1,00<br>1,00|0<br>0|464,42<br>464,42|0<br>0|511,40<br>511,40|105,75<br>105,75<br>0<br>0|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|||19:02<br>16<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 17 -->
+
+IDENTIFICADORS SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 17 de 27** 
+
+|330201||330102|330102||330102|330102|330102|340101|340101|340101|**CLASSIFICA**|**LLIBRE**<br>|**2570-**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1<br>112||935<br>109|397<br>108<br>||1<br>107|344<br>106|216<br>105|337<br>104|689<br>103|2 159<br>102<br>|**N. BÉ**<br>**C**|**A**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**Ajunta**|
+|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|ESTANTERIES METAL.LIQUES|2400<br>COMPRA<br>40|1500<br>COMPRA<br>TAULA AUXILIAR<br>|DONACIÓ<br>TAULA MOSTRADOR RECEPCIÓ<br>|0000<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br><br>1|1200<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>TAULA|4900<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>ARMARI-BUCK|5600<br>COMPRA<br>MICROFON COLL DE SIGNE|5500<br>COMPRA<br>MICORFON SENSE CABLE|9200<br>COMPRA<br>ALTAVEUS<br>|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria de Miralles**|
+|0|15/12/2011|935,24|29 04<br>135,72<br>26/11/2009|01/01/2000<br>|0|0<br>01/01/2000|0<br>01/01/2000|337,56<br>19/05/2009|689,55<br>19/05/2009|2.159,92<br>19/05/2009|**COST ADQUI.**<br>**D- ALTA**|**NTE LOCAL**||
+|0 00<br>AJUNTAMENT|AJUNTAMENT|0 00<br>AJUNTAMENT|0 00<br>AJUNTAMENT<br>AJUNTAMENT<br>|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|0 00<br>AJUNTAMENT<br>AJUNTAMENT|0 00<br>AJUNTAMENT<br>AJUNTAMENT|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL<br>|**CENTRE**<br>**UBICACIÓ**|||
+|1,00<br>1,00|0<br>0|935,24<br>935,24|426,12<br>397,15<br>29,04<br>28,97|0<br>0|1,00<br>1,00|344,12<br>344,12<br>0<br>0|216,49<br>216,49<br>0<br>0|337,56<br>337,56<br>0<br>0|689,55<br>689,55<br>0<br>0|2.159,92<br>2.159,92<br>0<br>0|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>17<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 18 -->
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+|**DOCUMENT**<br>IDENTIFICADORS|
+|---|
+|SIGNATURES<br>ALTRES DADES<br>ADJUNT (TD99):**ADJUNT_LLIBRE A_INVENTARI 31**<br>**12 22_13072023**|
+|Codi per a validació:**K5TEW-A9TSJ-A90X7**<br>Data d'emissió:**30 de Abril de 2025 a les 13:53:12**<br>**Pàgina 18 de 27**|
+
+
+|464|133<br>330201<br>120|837<br>300101<br>119<br>|716<br>300101<br>118<br>|1<br>300101<br>117<br>|1<br>300101<br>116<br>|1<br>300101<br>115||1<br>340101<br>114|1<br>330201<br>113|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|DESTRUCTORA DE PAPER<br>4200|4000<br>COMPRA|9100<br>COMPRA<br>ORDINADOR ASUS VENTOC<br>|0400<br>COMPRA<br>PC VENTOC<br>|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>ORDINADOR COMPAQ<br>|0000<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>ORDINADOR COMPAQ<br>|0000<br>CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>ORDINADOR COMPAQ|MICROFON PORTATIL AMB<br>ALTAVEUS|0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI|IMPRESSORA<br>0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>FAX|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria de Miralles**|
+|24/03/2005|133,40|837,91<br>05/05/2011|716,04<br>25/11/2009|0<br>01/01/2005|0<br>10/10/2013|0<br>10/10/2013|01/01/2000|0|01/01/2005<br>0<br>01/01/2005|**COST ADQUI.**<br>**D- ALTA**|**NTE LOCAL**||
+|AJUNTAMENT<br>0 00|0 00<br>AJUNTAMENT|0 00<br>AJUNTAMENT<br>AJUNTAMENT<br>|0 00<br>AJUNTAMENT<br>AJUNTAMENT<br>|0 00<br>AJUNTAMENT<br>AJUNTAMENT<br>|0 00<br>AJUNTAMENT<br>AJUNTAMENT<br>|0 00<br>AJUNTAMENT<br>AJUNTAMENT|LOCAL SOCIAL|0 00<br>LOCAL SOCIAL|AJUNTAMENT<br>0 00<br>AJUNTAMENT<br>AJUNTAMENT|**CENTRE**<br>**UBICACIÓ**|||
+|0<br>0|133,40<br>133,40|837,91<br>837,91<br>0<br>0|716,04<br>716,04<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|0<br>0|1,00<br>1,00|0<br>0<br>1,00<br>1,00<br>0<br>0|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>18<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 19 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 19 de 27** 
+
+||340101||340201||330202||330201|320201|320201|330108|320201|330102|**CLASSIFICA**|**LLIBRE**<br>||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|333 6|1 576 7<br>258||1 379 3<br>255||1 460 8<br>254||3 721 6<br>253|1 390 3<br>158|5 610 4<br>157|5 757 9<br>156<br>|72 310 4<br>155|121<br>|**N. BÉ**<br>**C**|**A**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**||
+|EQUIP DE SO - CAIXES ACUSTIQUES<br>200|700<br>COMPRA|DESFIBRIL.LADOR DEA SAMARITAN<br>PAD 350P|700<br>COMPRA|2 APARELLS CLIMATITZADORS<br>DESPAIG SECRETÀRIA I SALA DE<br>|200<br>COMPRA|EQUIP MULTIFUNCIÓ IRC3580NR|700<br>COMPRA|100<br>ALTA PER OBRA EN<br>CURS<br>XARXA ENLLUMENAT|200<br>COMPRA<br>CABLEJAT ELÈCTRIC|600<br>COMPRA<br>MOBILIARI URBÀ 2014 - PARADA BUS<br>CA L'ALBET<br>|700<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>XARXA D'AIGUA|INSPECCIÓ FÍSICA O<br>INVENTARI<br>CADIRA<br>|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||
+|27/07/2016<br>54 29|25 38<br>1.488,30|13/10/2015|191 0<br>2.292,95|20/08/2015<br>|198 29<br>1.982,90|07/07/2015|49 04<br>3.976,36|1 3 3<br>2.606,09<br>31/12/2014|623 38<br>421,26<br>01/01/2014|3 5 10<br>1.999,96<br>30/06/2014<br>|14 230 69<br>0<br>01/01/2000|0<br>01/01/2000<br>|**COST ADQUI.**<br>**D- ALTA**|**NTE LOCAL**||
+|LOCAL SOCIAL<br>0 00|0 00<br>LOCAL SOCIAL|AJUNTAMENT|0 00<br>AJUNTAMENT|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|AJUNTAMENT|0 00<br>AJUNTAMENT|0 00|0 00|0 00<br>|0 00|AJUNTAMENT<br>AJUNTAMENT<br>|**CENTRE**<br>**UBICACIÓ**|||
+|257,38|3.088,95|191,07|2.292,95|198,29|1.982,90|497,04|3.976,36|2.606,09<br>173,73|9.350,91<br>623,38|5.757,96<br>375,10|244.998,26<br>14.230,69|464,42<br>0|**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:<br>19<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|1.512,18|1.576,77|913,58|1.379,37|522,08|1.460,82|254,69|3.721,67|1.390,31<br>1.215,78|5.610,42<br>3.740,49|5.757,96<br>0|72.310,47<br>172.687,79|464,42<br>0|**F.A.**<br>**V.C.**||02|
+
+<!-- pàgina 20 -->
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES SIGNATURES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 20 de 27** 
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+|292|964<br>300101<br>277||748<br>300101<br>276||659<br>340201<br>275|157<br>300102<br>267|505<br>320301<br>266|26<br>330102<br>263|366<br>330102<br>261|<br>300101<br>260<br>|330201<br>259<br>1 000|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|ORDINADOR DELL MONITOR LG<br>OPTIPLEX 3050 SFF<br>0600|8000|PORTÀTIL LENOVO , CABLES I<br>MALETÍ<br>|7500|DESFIBRIL.LADOR DEA SAMARITAN<br>PAD 350P I VITRINA<br>|3800|1100<br>SAI ALTERVAC 1000 VA SERIE VESTA|COMPTADORS XARXA AIGUA<br>8900<br>BUFADOR BR600 MAGNUM|9600|0600<br>3<br>CORTINES ENROTLLABLES|<br>EQUIP EMMAGATZEMATGE DE<br>DADES  EXTERN<br>|IMPRESSORA REGISTRE<br>D'ENTRADES I SORTIDES DE<br>0000|**QUANT.**<br>**DESCRIPCIÓ**|**LIBRO A: BIENES, DERE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria**|
+||COMPRA||COMPRA||COMPRA|COMPRA|COMPRA|INSPECCIÓ FÍSICA O<br>INVENTARI|COMPRA|COMPRA|COMPRA|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**CHOS Y OBLIGACIONES DEL**|**de Miralles**|
+|20/08/2018<br>66 42|152 65<br>964,80|20/08/2018<br>|118 49<br>748,75|07/06/2018<br>|144 29<br>1.731,51|157,11<br>25/11/2016|31/01/2016<br>83 44<br>584,09<br>09/12/2016|5 30<br> <br>0|59 9<br>599,71<br>24/11/2016|1.000,00<br>15/11/2016<br>|434,39<br>09/11/2016|**COST ADQUI.**<br>**D- ALTA**|**ENTE LOCAL**||
+|AJUNTAMENT<br>0 00|0 00<br>AJUNTAMENT|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|0 00<br>AJUNTAMENT<br>AJUNTAMENT|TERME MUNICIPAL<br>0 00|0 00<br>TERME MUNICIPAL|0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL|<br>AJUNTAMENT<br>AJUNTAMENT<br>|AJUNTAMENT<br>AJUNTAMENT<br>0 00|**CENTRE**<br>**UBICACIÓ**|||
+|152,65<br>0|964,80<br>964,80|118,49<br>0|748,75<br>748,75|144,29<br>1.072,13|1.731,51<br>659,38|157,11<br>157,11<br>0<br>0|5,30<br>26,04<br>584,09<br>505,89<br>83,44<br>78,20|53,00<br>26,96|599,71<br>366,06<br>59,97<br>233,65|1.000,00<br>1.000,00<br>0<br>0|434,39<br>333,62<br>54,29<br>100,77|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>20<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 21 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 21 de 27** 
+
+|162|71<br>320103<br>288||314<br>320103<br>287||439<br>330102<br>286|5 085<br>330102<br>285|856<br>320201<br>282|139<br>320201<br>280<br>60<br>330202<br>281||278<br>330105<br>279|330102<br>278<br>|**A**<br>**LLIBRE**<br>**N. BÉ**<br>**CLASSIFICAC**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|INSTAL.LACIONS XARXA INTERNET<br>9700|8500|CENTRALETA I TELEFONS<br>ASSOCIATS<br>|2000|CONTENIDOR D'EMMAGATZEMATGE<br>|4700|7400<br>COMPTADORS AIGUA DIGITALS TPL|9300<br>6 FANALS FOTOVOLTAICS|0400<br>ANTENA RECPTOR TDT<br>4900<br>APARELL TDT HD|ESTANTERIA I BANC DE RESINA<br>LLEUGERA<br>|3500<br>2|3<br>CADIRES GIRATÒRIES BRAÇOS<br>|**LIBRO A: BIENES, DERE**<br>**QUANT.**<br>**DESCRIPCIÓ**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria**|
+||COMPRA||COMPRA|DONACIÓ|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>|COMPRA|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ|COMPRA<br>COMPRA||COMPRA|COMPRA|**CHOS Y OBLIGACIONES DEL E**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**de Miralles**|
+|07/03/2019<br>43 90|18 80<br>131,60|30/01/2019<br>|80 14<br>561,04|01/01/2019<br>|120 99<br>0|1 2 2 04<br>12.569,92<br>31/12/2018|214 95<br>0<br>14/12/2018|34 43<br>516,52<br>18/12/2018<br>14 98<br>149,80<br>18/12/2018|25/09/2018<br>|65 21<br>652,18|664,29<br>09/08/2018<br>|**NTE LOCAL**<br>**COST ADQUI.**<br>**D- ALTA**||
+|AJUNTAMENT<br>0 00|0 00<br>AJUNTAMENT|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|TERME MUNICIPAL<br>|0 00<br>TERME MUNICIPAL|0 00<br>TERME MUNICIPAL<br>TERME MUNICIPAL|0 00|0 00<br>0 00<br>LOCAL SOCIAL<br>LOCAL SOCIAL|LOCAL SOCIAL<br>|0 00<br>LOCAL SOCIAL|AJUNTAMENT<br>AJUNTAMENT<br>|**CENTRE**<br>**UBICACIÓ**||
+|18,80<br>59,75|131,60<br>71,85|80,14<br>246,84|561,04<br>314,20|120,99<br>770,53|1.210,00<br>439,47|12.720,42<br>5.085,74<br>1.272,04<br>7.634,68|3.224,53<br>856,93<br>214,95<br>2.367,60|516,52<br>139,04<br>34,43<br>377,48<br>149,80<br>60,49<br>14,98<br>89,31|65,21<br>373,83|652,18<br>278,35|664,29<br>292,06<br>66,42<br>372,23|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|19:02<br>21<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 22 -->
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 22 de 27** 
+
+|22|664<br>330105<br>299||413<br>330102<br>298||646<br>300101<br>296|23<br>320301<br>295||353<br>330102<br>294|266<br>330102<br>293||124<br>330105<br>291|188<br>330105<br>290|320103<br>289|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|ELELMENTS INDIVIDUALS DE<br>FITNESS<br>9600|6700|CARROS PER TAULES I CADIRES<br>PLEGABLES<br>|0000<br>4|ESCÀNER FUJITSU FI 7160 REGISTRE<br>ENTRADA I SORTIDA<br>|0600|1600<br>DESBROSSADORA GASOLINA|SENYALS DE TRÀNSIT CAMINS<br>(PERILL, VELOCITAT, MIRALLS,<br>|7700<br>14|1100<br>1<br>CONTENIDOR MAGATZEM MATERIAL<br>FESTA MAJOR|CARRO PORTA TANQUES DE<br>PLÀSTIC|5300<br>1|3900<br>10<br>TANQUES COLOR GROC|ROUTERS INTERNET|**QUANT.**<br>**DESCRIPCIÓ**|**LIBRO A: BIENES, DERE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria**|
+||COMPRA||COMPRA||COMPRA|COMPRA||COMPRA|COMPRA||COMPRA|COMPRA|COMPRA|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**CHOS Y OBLIGACIONES DEL**|**de Miralles**|
+|28/08/2020<br>9 49|283 5<br>2.582,14|10/03/2020<br>|146 8<br>1.467,88|03/12/2019<br>|209 80<br>839,20|4 32<br>520,30<br>07/11/2019|17/10/2019<br>|110 2<br>1.102,76|8 65<br>786,50<br>14/08/2019|30/06/2019|35 51<br>355,14|53 2<br>537,24<br>30/06/2019|307,36<br>16/04/2019<br>|**COST ADQUI.**<br>**D- ALTA**|**ENTE LOCAL**||
+|TERME MUNICIPAL<br>0 00|0 00<br>TERME MUNICIPAL|MAGATZEM EXTERN<br>|0 00<br>MAGATZEM EXTERN|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|0 00|TERME MUNICIPAL<br>|0 00<br>TERME MUNICIPAL|0 00<br>MAGATZEM EXTERN<br>MAGATZEM EXTERN|MAGATZEM EXTERN|0 00<br>MAGATZEM EXTERN|0 00<br>MAGATZEM EXTERN<br>MAGATZEM EXTERN|AJUNTAMENT<br>AJUNTAMENT|**CENTRE**<br>**UBICACIÓ**|||
+|283,75<br>2.172,90|2.837,57<br>664,67|146,78<br>1.054,88|1.467,88<br>413,00|209,80<br>193,14|839,20<br>646,06|520,30<br>234,16<br>74,32<br>286,14|110,27<br>748,99|1.102,76<br>353,77|786,50<br>266,11<br>78,65<br>520,39|35,51<br>230,61|355,14<br>124,53|537,24<br>188,39<br>53,72<br>348,85|307,36<br>162,97<br>43,90<br>144,39|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>22<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 23 -->
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+ALTRES DADES 
+
+**NO REQUEREIX SIGNATURES** 
+
+Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 23 de 27** 
+
+||4 659<br>310101<br>311|21 543<br>330108<br>308<br>|40<br>320101<br>307|310101<br>306||493<br>300101<br>305||506<br>300101<br>304||56<br>320301<br>302<br>303<br>320103<br>303|330202<br>301|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|NISSAN NAVARA KING PICK UP 3928<br>LRZ|6000|2300<br>4 MARQUESINES PARADES BUS<br>|7300<br>TREPANT PERCUTOR BOSCH|BICICLETA ELÈCTRICA|ORDINADOR LENOVO OAC|3100|ORDINADOR LENOVO SECRETARIA<br>|1700|VIDEOCAMARA HDCVI GRVADORA<br>AREA TANADA SANT ROMA<br>|9500<br>EINES PEÓ OBRES<br>0600|BLU RAY|**QUANT.**<br>**DESCRIPCIÓ**|**LIBRO A: BIENES, DERE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria**|
+||COMPRA|ALTA PER OBRA EN<br>CURS|COMPRA|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ||COMPRA||COMPRA||COMPRA<br>COMPRA|COMPRA|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**CHOS Y OBLIGACIONES DEL E**|**de Miralles**|
+|17/08/2021|3 38 96<br>27.103,75|10 56 88<br>86.055,07<br>31/12/2020<br>|20 34<br>244,10<br>31/12/2020|0<br>01/06/2020|04/11/2020|251 1<br>831,70|04/11/2020<br>|263 0<br>831,69|17/10/2020<br>|25 26<br>176,87<br>30/09/2020<br>19 00<br>538,28|94,99<br>01/08/2020|**COST ADQUI.**<br>**D- ALTA**|**NTE LOCAL**||
+|TERME MUNICIPAL<br>0 00|0 00<br>TERME MUNICIPAL|0 00<br>|0 00<br>LOCAL SOCIAL<br>MAGATZEM MUNICIPAL|0 00|AJUNTAMENT|0 00<br>AJUNTAMENT|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|TERME MUNICIPAL<br>|0 00<br>0 00<br>TERME MUNICIPAL|LOCAL SOCIAL<br>LOCAL SOCIAL|**CENTRE**<br>**UBICACIÓ**|||
+|3.387,96<br>22.444,15|27.103,75<br>4.659,60|86.055,07<br>21.543,23<br>10.756,88<br>64.511,84|244,10<br>40,73<br>20,34<br>203,37|0<br>0<br>0<br>0|251,17<br>511,42|1.004,73<br>493,31|263,70<br>548,64|1.054,81<br>506,17|197,00<br>1.076,05|176,87<br>56,95<br>25,26<br>119,92<br>1.379,11<br>303,06|94,99<br>22,96<br>9,49<br>72,03|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>23<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 24 -->
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+|**DOCUMENT**<br>IDENTIFICADORS|
+|---|
+|SIGNATURES<br>ALTRES DADES<br>ADJUNT (TD99):**ADJUNT_LLIBRE A_INVENTARI 31**<br>**12 22_13072023**|
+|Codi per a validació:**K5TEW-A9TSJ-A90X7**<br>Data d'emissió:**30 de Abril de 2025 a les 13:53:12**<br>**Pàgina 24 de 27**|
+
+
+|320101||320101||340101|330108||320101||330105|300101|300103||300101|330202|**CLASSIFICA**||**LLIBRE**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|7 0<br>334||10 9<br>333||141 6<br>326|376 5<br>325||11 9<br>319||221 7<br>318|25 5<br>317|49 5<br>315||345 3<br>314|313|**N. BÉ**<br>**C**|**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**A**||
+|200<br>COMPRA|LIJADORA EXENTRICA|100<br>COMPRA|PROJECTOR NEC PRO M403UL HDMI|000<br>COMPRA|900<br>COMPRA<br>TOTEM BENVINGUDA|AMOLADORA BOSCH|400<br>COMPRA|CISTELLA I PORTERIA|500<br>COMPRA<br>1|700<br>COMPRA<br>SAI RIELLO UPS NET POWER|500<br>COMPRA<br>3 WEBCAM HD|PORTATIL LENOVO THINKBOOK 15,<br>LECTOR, RATOLÍ I FUNDA<br>|500<br>COMPRA|CESSIÓ GRATUÏTA<br>DE LA PROPIETAT O<br>DONACIÓ<br>NEVERA - BOTELLER|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**||
+|02<br>238,65|25/07/2022|10 91<br>298,69|01/05/2022|141 60<br>2.531,47|3 6 59<br>2.698,30<br>01/02/2022|19/02/2022|11 94<br>165,50|20/12/2021|214 0<br>2.147,02|24 89<br>99,58<br>22/12/2021|40 83<br>163,35<br>15/10/2021|12/08/2021<br>|260 08<br>864,40|0<br>15/08/2021|**COST ADQUI.**<br>**D- ALTA**||**NTE LOCAL**||
+|0 00<br>LOCAL SOCIAL|MAGATZEM MUNICIPAL|0 00<br>LOCAL SOCIAL|LOCAL SOCIAL|0 00<br>LOCAL SOCIAL|0 00|AJUNTAMENT|0 00<br>AJUNTAMENT|TERME MUNICIPAL|0 00<br>TERME MUNICIPAL|0 00<br>AJUNTAMENT<br>AJUNTAMENT|0 00|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|LOCAL SOCIAL<br>MAGATZEM MUNICIPAL|**CENTRE**<br>**UBICACIÓ**||||
+|238,65|10,91|298,69|141,60|2.531,47|4.167,71<br>376,59|11,94|165,50|214,70|2.147,02|99,58<br>24,89|163,35<br>40,83|260,08|1.040,35|0<br>0|**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|||19:02<br>24<br>07/07/2023<br>Pàg.<br>Data obtenció|
+|7,02|287,78|10,91|2.389,87|141,60|376,59<br>3.791,12|153,56|11,94|1.925,27|221,75|25,57<br>74,01|49,55<br>113,80|695,00|345,35|0<br>0|**F.A.**<br>**V.C.**||||
+
+<!-- pàgina 25 -->
+
+ESTAT **NO REQUEREIX SIGNATURES** 
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** ALTRES DADES SIGNATURES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 25 de 27** 
+
+||3<br>320201<br>348||303<br>320103<br>345|1 039<br>330108<br>344||3<br>300102<br>339|1<br>300102<br>338|1<br>300102<br>337||7<br>300101<br>336|37<br>330108<br>335<br>|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajunta**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|BATERIES PLAQUES<br>FOTOVOLTAIQUES|2000|CAMERES I VIDEOGRAVADOR DE<br>SEGURETAT<br>|7400|4300<br>FANALS|SAI APC BACK UPS PRO 1500 -<br>SERVIDOR|5700|1300<br>SAI APC UPS OAC|1300<br>SAI APC EASY UPS BVX -<br>SECRETARIA|IPAD APLLE 10.9 AIR WI-FI 5A<br>GENERACIO TULETA 10.9" AMB<br>|6700|MANGUERA I CARRO MANGUERA<br>1700<br>ANIMALS DE LA RIERA DE MIRALLES<br>|**QUANT.**<br>**DESCRIPCIÓ**|**LIBRO A: BIENES, DERE**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**<br>|**ment de Santa Maria**|
+||ALTA PER OBRA EN<br>CURS||ALTA PER OBRA EN<br>CURS|ALTA PER OBRA EN<br>CURS||COMPRA|COMPRA|COMPRA||COMPRA|COMPRA|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**CHOS Y OBLIGACIONES DEL E**|**de Miralles**|
+|31/12/2022|3 20<br>17.525,02|01/01/2022<br>|303 4<br>2.126,21|1 039 43<br>8.315,45<br>01/01/2022|21/12/2022|3 5<br>474,57|1 13<br>150,01<br>21/12/2022|1 13<br>150,01<br>21/12/2022|21/12/2022<br>|6<br>1.019,03|25/08/2022<br>3 1<br>1.391,50<br>15/10/2022<br>|**COST ADQUI.**<br>**D- ALTA**|**NTE LOCAL**||
+||0 00|LOCAL SOCIAL<br>|0 00<br>LOCAL SOCIAL|0 00|AJUNTAMENT|0 00<br>AJUNTAMENT|0 00<br>AJUNTAMENT<br>AJUNTAMENT|0 00<br>AJUNTAMENT<br>AJUNTAMENT|AJUNTAMENT<br>|0 00<br>AJUNTAMENT|MAGATZEM MUNICIPAL<br>0 00<br>|**CENTRE**<br>**UBICACIÓ**|||
+|3,20<br>17.521,82|17.525,02<br>3,20|303,74<br>1.822,47|2.126,21<br>303,74|8.315,45<br>1.039,43<br>1.039,43<br>7.276,02|3,57<br>471,00|474,57<br>3,57|150,01<br>1,13<br>1,13<br>148,88|150,01<br>1,13<br>1,13<br>148,88|7,67<br>1.011,36|1.019,03<br>7,67|7,02<br>231,63<br>1.391,50<br>37,17<br>37,17<br>1.354,33|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**||19:02<br>25<br>07/07/2023<br>Pàg.<br>Data obtenció|
+
+<!-- pàgina 26 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+ALTRES DADES 
+
+**NO REQUEREIX SIGNATURES** 
+
+Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 26 de 27** 
+
+||100102<br>2|100102<br>1|**TOTAL Epígraf:**|**TOTAL Subepígraf:**|7 0<br>400101<br>324|7<br>400101<br>323<br>||51 5<br>400101<br>322|**TOTAL Subepígraf:**<br>3 639 4<br>400101<br>310|**N. BÉ**<br>**CLASSIFICAC**|**A**<br>**LLIBRE**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|TERRENY CASTELL DE MIRALLES<br>POLÍGON 4 PARCEL.LA 77|INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI<br>TERRENY CASTELL DE MIRALLES<br>POLIGON 4 PARCEL.LA 74|**I.2**<br>**SERVEI PÚBLIC**|**I.2.D**<br>**DRETS DE PROPIETAT IMMATERIAL**|300<br>COMPRA<br>AIXECAMENT TOPOGRAFIC ZONA<br>NOU DIPÒSIT|300<br>COMPRA<br>AIXECAMENT TOPOGRAFIC ZONA<br>POU<br>|AIXECAMENT TOPOGRAFIC ZONA<br>DAVANT AJUNTAMENT<br>|900<br>COMPRA|**I.2.C**<br>**MOBLES**<br>300<br>COMPRA<br>SONDEIG INVESTIGACIÓ POU|**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.C**<br>**MOBLES**||
+|01/01/2000|0<br>0|0<br>0<br>01/01/2000<br>|C. Adq.:<br>**278.909,75**<br>Dot.:<br>F.A.:|C. Adq.:<br>**11.919,00**<br>Dot.:<br>F.A.:|03<br>0<br>90,75<br>24/03/2022|03<br>0<br>90,75<br>24/03/2022<br><br>|24/03/2022<br><br>|51 59<br>0<br>665,50|C. Adq.:<br>**236.626,18**<br>Dot.:<br>F.A.:<br>2 008 90<br>0<br>11.072,00<br>28/01/2021|**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**|**NTE LOCAL**||
+||00|00<br>|**52.377,79**<br>V.B.C.:<br>**310.273,41**<br>V.C.|**3.705,08**<br>**2.074,55**<br>V.B.C.:<br>V.C.|00|00<br>||00|**183.940,16**<br>**37.598,15**<br>V.B.C.:<br>V.C.<br>00|**PLANTA**<br>**ESPAI**||Pàg.<br>Data obten|
+|0|2,79|4,83<br>0|**1.181.961,81**<br>**871.688,40**|**17.230,92**<br>**20.936,00**|90,75<br>7,03|90,75<br>7,03|51,59|665,50|**329.550,45**<br>**513.490,61**<br>20.089,00<br>2.008,90|**V.B.C.**<br>**DOT. AMORT**||19:02<br>26<br>07/07/2023<br>ció|
+|2,79|0|0<br>4,83|||7,03<br>83,72|7,03<br>83,72|613,91|51,59|3.639,43<br>16.449,57|**F.A.**<br>**V.C.**|||
+
+<!-- pàgina 27 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LLIBRE A_INVENTARI 31 12 22_13072023** 
+
+SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES Codi per a validació: **K5TEW-A9TSJ-A90X7** Data d'emissió: **30 de Abril de 2025 a les 13:53:12 Pàgina 27 de 27** 
+
+|**TOTAL LLIBRE:**<br>**A**<br>**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENT**|**TOTAL Epígraf:**<br>**III.3**<br>**MOBLES**|**TOTAL Subepígraf:**|1 0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>330201<br>86<br>MÀQUINA D'ESCRIURE|1 0000<br>INSPECCIÓ FÍSICA O<br>INVENTARI<br>330102<br>1<br>75<br>PISSARRA ESCOLA|158 0800<br>COMPRA<br>320101<br>73<br>TERMO|**TOTAL Epígraf:**<br>**III.1**<br>**IMMOBLES**|**TOTAL Subepígraf:**|EXPROPIACIÓ<br>100102<br>340<br>TERRENY MURALLA CASTELL<br>POLIGON 4 PARCEL.LA 67|**N. BÉ**<br>**QUANT.**<br>**DESCRIPCIÓ**<br>**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**<br>**CLASSIFICAC**|**A**<br>**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL E**<br>**LLIBRE**<br>**III.1**<br>**IMMOBLES**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**2570-Ajuntament de Santa Maria de Miralles**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|C. Adq.:<br>Dot.:<br>F.A.:<br>**391.883,30**|C. Adq.:<br>**158,08**<br>Dot.:<br>F.A.:|C. Adq.:<br>**158,08**<br>Dot.:<br>F.A.:|0<br>LOCAL SOCIAL<br>0<br>01/01/2000<br>LOCAL SOCIAL|0<br>LOCAL SOCIAL<br>0<br>01/01/2000<br>LOCAL SOCIAL|8 20<br>0<br>LOCAL SOCIAL<br>158,08<br>15/08/2010<br>MAGATZEM MUN|C. Adq.:<br>**9.000,00**<br>Dot.:<br>F.A.:|C. Adq.:<br>**9.000,00**<br>Dot.:<br>F.A.:|0<br>9.000,00<br>05/12/2022|**COST ADQUI.**<br>**D- ALTA**<br>**CENTRE**<br>**UBICACIÓ**|**NTE LOCAL**||
+|**1.099.815,54**<br>**123.933,50**|**8,20**<br>**160,08**|**160,08**<br>**8,20**|00|00|00<br>ICIPAL|**0**<br>**0**|**0**<br>**0**|00|**PLANTA**<br>**ESPAI**|||
+|V.B.C.:<br>V.C.|V.B.C.:<br>V.C.|V.B.C.:<br>V.C.||||V.B.C.:<br>V.C.|V.B.C.:<br>V.C.||||Pàg.<br>Data obten|
+|**2.546.255,40**<br>**1.446.439,86**|**160,08**<br>**0**|**0**<br>**160,08**|1,00<br>1,00<br>0<br>0|1,00<br>1,00<br>0<br>0|158,08<br>158,08<br>8,20<br>0|**9.007,62**<br>**9.007,62**|**9.007,62**<br>**9.007,62**|9.000,00<br>0<br>0<br>9.000,00|**F.A.**<br>**V.C.**<br>**V.B.C.**<br>**DOT. AMORT**||19:02<br>27<br>07/07/2023<br>ció|
+

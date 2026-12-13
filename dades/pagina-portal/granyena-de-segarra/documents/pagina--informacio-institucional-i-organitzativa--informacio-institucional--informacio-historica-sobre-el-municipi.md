@@ -35,7 +35,7 @@ Tel. 973 530 899
 
 Fas. 973 530 264
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#74151e011a001519111a00341306151a0d111a15071113150606155a1010185a1a1100)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ddbcb7a8b3a9bcb0b8b3a99dbaafbcb3a4b8b3bcaeb8babcafafbcf3b9b9b1f3b3b8a9)
 
 [http://franyenasegarra.ddl.net](http://franyenasegarra.ddl.net)
 

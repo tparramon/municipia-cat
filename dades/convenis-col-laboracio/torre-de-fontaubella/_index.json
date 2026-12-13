@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "43151",
+  "nom": "Torre de Fontaubella",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.tfontaubella.altanet.org",
+  "slug_portal": "latorredefontaubella"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/latorredefontaubella/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 36,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-1f2917",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de La Torre de Fontaubella.",
+   "data": "2022-02-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3962/2022_11_3962_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3962/2022_11_3962_0.pdf",
+   "fitxer": "documents/CVL-2022-1f2917.md",
+   "pagines": 11,
+   "paraules": 5143,
+   "sha256": "e437cb44164307dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-f99dcf",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Priorat i l'Ajuntament de La Torre de Fontaubella en matèria de serveis socials, altres programes relatius al benestar social i polítiques d'igualtat.",
+   "data": "2021-04-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4102/2021_11_4102_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4102/2021_11_4102_0.pdf",
+   "fitxer": "documents/CVL-2021-f99dcf.md",
+   "pagines": 19,
+   "paraules": 8699,
+   "sha256": "bf44437edef638b3",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "19 de 19 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2017-d68461",
+   "titol": "Conveni Marc de col·laboració per a l'assistència tècnica en l'àmbit urbanístic entre el Consell Comarcal del Priorat i els ajuntaments de la comarca.",
+   "data": "2017-10-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0957/2017_11_0957_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0957/2017_11_0957_0.pdf",
+   "fitxer": "documents/CVL-2017-d68461.md",
+   "pagines": 6,
+   "paraules": 3281,
+   "sha256": "88822155c15ef9ca",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}
