@@ -1,0 +1,18 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--empleats-publics--alliberats-sindicals"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals"
+municipi: "17157"
+titol: "Alliberats/ades sindicals"
+url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals"
+data: "2025-12-04"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 26
+extraccio: "html"
+motor: "3"
+---
+2025
+
+Fins al moment l'Ajuntament no té cap persona alliberada de realitzar una part de la seva jornada laboral per a fer funcions de representació sindical.

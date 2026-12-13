@@ -1,0 +1,22 @@
+---
+id: "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
+municipi: "17157"
+titol: "Directives, instruccions, circulars i respostes a consultes sobre les normes"
+url: "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
+data: "2026-06-25"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 35
+extraccio: "html"
+motor: "3"
+---
+2026
+
+Fins a aquest moment, l'Ajuntament no ha aprovat cap directiva, instrucció, circular i/o resposta sobre alguna norma.
+
+2025
+
+Durant aquell any l'Ajuntament no va aprovar cap directiva, instrucció, circular i/o resposta sobre alguna norma.

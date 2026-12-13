@@ -9,18 +9,26 @@ url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/informacio-inst
 data: "2026-07-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 69
+paraules: 86
 extraccio: "html"
 motor: "3"
 ---
 El delegat de protecció de dades (DPD) és el garant del compliment de la normativa de protecció de dades a l'Ajuntament que s'encarrega de supervisar, de manera independent, l'aplicació del compliment de la normativa de protecció de dades.
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6602160248070c0914160f26020f040748050712)
+Hi podeu contactar mitjançant:
+
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c9adb9ade7a8a3a6bbb9a089ada0aba8e7aaa8bd)
 
 - Adreça de contacte:
 
 Servei d'Assistència Municipal i Suport Estratègic – DPD ENS LOCALS
 
+Diputació de Barcelona
+
+Recinte Mundet. Ed Migjorn, bloc B, 2a planta
+
 Passeig de la Vall d'Hebron, 171
+
+08035 Barcelona
 
 - Telèfon: 93 472 65 00

@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "08259",
+  "nom": "Santa Maria de Palautordera",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.smpalautordera.cat",
+  "slug_portal": "santamariadepalautordera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2007-f5fd41",
+   "titol": "Estatuts del Consell Municipal de Joventut",
+   "data": "2007-06-20",
+   "url": "https://cido.diba.cat/normativa_local/258754",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_04_20070412_BOPB_20070412_091_091.pdf",
+   "fitxer": "documents/ET-2007-f5fd41.md",
+   "pagines": 1,
+   "paraules": 982,
+   "sha256": "e846bfb31ca75a02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "ET-2007-90f9c5",
+   "titol": "Estatuts de la Comissió de Seguiment de l'Abocador Controlat de Les Valls",
+   "data": "2007-04-18",
+   "url": "https://cido.diba.cat/normativa_local/245434",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_02_20070207_BOPB_20070207_043_044.pdf",
+   "fitxer": "documents/ET-2007-90f9c5.md",
+   "pagines": 2,
+   "paraules": 2467,
+   "sha256": "2621c6b55411697b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

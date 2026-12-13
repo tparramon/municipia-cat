@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/informacio-inst
 data: "2025-04-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 42
+paraules: 44
 extraccio: "html"
 motor: "3"
 ---
@@ -22,3 +22,5 @@ Plaça Sant Jordi, 4
 08787 Orpí (Can Bou)
 
 Tel. 808 01 39 / Fax. 93 808 01 06
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

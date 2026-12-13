@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "25253",
+  "nom": "Vilosell",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.vilosell.cat",
+  "slug_portal": "elvilosell"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-569046",
+   "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals",
+   "data": "2024-06-27",
+   "url": "https://cido.diba.cat/oposicions/17465270",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/124/202412405255.pdf",
+   "fitxer": "documents/RP-2024-569046.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "9e2fbaf5da7dca38",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

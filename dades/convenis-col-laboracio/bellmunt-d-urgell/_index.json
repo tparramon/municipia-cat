@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "25049",
+  "nom": "Bellmunt d'Urgell",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://bellmunt.ddl.net",
+  "slug_portal": "bellmuntdurgell"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/bellmuntdurgell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-189b7a",
+   "titol": "Conveni entre el Bisbat d'Urgell i l'Ajuntament de Bellmunt d'Urgell per a la cessió d'ús del jardí de darrera de l'església de Sant Josep de Bellmunt d'Urgell.",
+   "data": "2022-03-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1163/2022_11_1163_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1163/2022_11_1163_0.pdf",
+   "fitxer": "documents/CVL-2022-189b7a.md",
+   "pagines": 2,
+   "paraules": 668,
+   "sha256": "a1d6d33f25762824",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-7c42a2",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Bellmunt d'Urgell, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Bellmunt d'Urgell en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1148/2020_5_1148_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1148/2020_5_1148_0.pdf",
+   "fitxer": "documents/CVL-2020-7c42a2.md",
+   "pagines": 8,
+   "paraules": 4276,
+   "sha256": "cfb92d181ecf06ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "17157",
+  "nom": "Sant Andreu Salou",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.santandreusalou.cat",
+  "slug_portal": "santandreusalou"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santandreusalou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 30,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-4c4526",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2025-11-19",
+   "url": "https://cido.diba.cat/oposicions/17206441",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/70/20247002836.pdf",
+   "fitxer": "documents/RP-2025-4c4526.md",
+   "pagines": 1,
+   "paraules": 412,
+   "sha256": "180657e49b135a7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-8d98eb",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-03-09",
+   "url": "https://cido.diba.cat/oposicions/12641874",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/239/2021239010475.pdf",
+   "fitxer": "documents/RP-2023-8d98eb.md",
+   "pagines": 1,
+   "paraules": 397,
+   "sha256": "a126d0579f2f5032",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-b5612d",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2021-07-19",
+   "url": "https://cido.diba.cat/oposicions/11662509",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/84/20218403533.pdf",
+   "fitxer": "documents/RP-2021-b5612d.md",
+   "pagines": 28,
+   "paraules": 10090,
+   "sha256": "bc9b98e2fe635240",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3"
+  }
+ ]
+}

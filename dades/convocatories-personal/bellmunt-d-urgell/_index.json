@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "25049",
+  "nom": "Bellmunt d'Urgell",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://bellmunt.ddl.net",
+  "slug_portal": "bellmuntdurgell"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/bellmuntdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2025-dc7463",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2025-09-17",
+   "url": "https://cido.diba.cat/oposicions/20050905",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/173/202517307460.pdf",
+   "fitxer": "documents/CP-2025-dc7463.md",
+   "pagines": 1,
+   "paraules": 1324,
+   "sha256": "5ba8e9e5b3756645",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-57cac6",
+   "titol": "1 plaça de Personal de neteja",
+   "data": "2024-11-19",
+   "url": "https://cido.diba.cat/oposicions/13417594",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/223/202422309417.pdf",
+   "fitxer": "documents/CP-2024-57cac6.md",
+   "pagines": 2,
+   "paraules": 577,
+   "sha256": "53d9242706ff34d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-dc0883",
+   "titol": "1 plaça de Peó d'oficis varis - agutzil",
+   "data": "2024-04-26",
+   "url": "https://cido.diba.cat/oposicions/13417591",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/15/2024150385.pdf",
+   "fitxer": "documents/CP-2024-dc0883.md",
+   "pagines": 2,
+   "paraules": 499,
+   "sha256": "03db9fa3faade583",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-93aadb",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2022-12-15",
+   "url": "https://cido.diba.cat/oposicions/13417588",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13417588 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928653&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}
