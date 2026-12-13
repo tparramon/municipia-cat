@@ -8,8 +8,8 @@ titol: "2n trimestre 2021"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2021.pdf/01fd5c2f-0a08-472f-9c62-3981123399bc"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2021.pdf/01fd5c2f-0a08-472f-9c62-3981123399bc"
 pagines: 30
-paraules: 12188
-extraccio: "text-natiu"
+paraules: 12193
+extraccio: "mixt"
 motor: "3"
 ---
 <!-- pàgina 1 -->
@@ -1183,184 +1183,225 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Rem
 
 <!-- pàgina 23 -->
 
-20/1/22 13:33 
+20/1/22 13:33
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-**Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+Entidad Local: /09-08-067-AV-001/ (F. Pca. Res. San Gabriel
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.4.1.110.34.251.71 
+10.34.251.71
 
-#### **F.1.1.9 Calendario y Presupuesto de Tesoreria** 
+(18623). vai
 
-En este formulario los datos se envían automáticamente. 
+F.1.1.9 Calendario y Presupuesto de Tesoreria
 
+En este formulario los datos se envían automàticamente.
 
-(Importes en EUROS) 
+(Importes en EUROS)
 
-|||**T������**<br>**C��������**|**�� �������**<br>**�� ����� ���**|**R����������/**<br>**��������� ��**<br>|**R�����**<br>**P���� ������**<br>**����� (2)**<br>**C�������**|**�����/P���**<br>**���**|**� ������ � ��**|**�������**<br>**P��**<br>**P�������� R**<br>**�**|**�������� T�**<br>**����������**<br>**��� ���(3)**|**������� �� �**<br>**/P���� ��**|**����**|**P��������**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**C�������**|**N�**<br>**���������**<br>**�� ���**<br>**�������� ���**<br>**�������**<br>**����� ��**<br>**���� �**<br>**�����������**<br> <br>|**I��������**<br>**�� ���**<br>**�������� ���**<br>**�������**<br>**����� ��**<br>**���� �**<br>**�����������**|**TOTAL**<br> <br>|**N�**<br>**���������**<br>**�� ���**<br>**�������� ���**<br>**�������**<br>**����� ��**<br>**���� �**<br>**�����������**<br> <br>|**I��������**<br>**�� ���**<br>**�������� ���**<br>**�������**<br>**����� ��**<br>**���� �**<br>**�����������**|**TOTAL**|**T����**|**�����**|**������**|**R**<br><br>**����������**|**P��������**<br>**�����./P����**<br>**�� ��**<br>**���������(4)**|<br>**R�����./P����**<br>**RESTO ���**<br>**��������� (5)**<br>|
-|**Fondos líquidos**<br>**al inicio del**<br>**periodo(1)**|||||||**52.028,93-**|**141.825,99 **|**168.974,01 **|**179.774,01**|**-141.825,99**|**190.574,01**|
-|**Cobros**<br>**presupuestarios**|||**740.570,73**|||**0,00 **|**740.570,73 **|**432.800,00 **|**132.800,00 **|**132.800,00**|**698.400,00**|**403.200,00**|
-|1. Impuestos<br>directos|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|2. Impuestos<br>indirectos|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|3. Tasas y otros<br>ingresos|||466.612,32|||0,00|466.612,32|98.000,00|98.000,00|98.000,00|294.000,00|300.000,00|
-|4.<br>Transferencias<br>corrientes|||269.006,25|||0,00|269.006,25|334.000,00|34.000,00|34.000,00|402.000,00|102.000,00|
-|5. Ingresos<br>patrimoniales|||4.952,16|||0,00|4.952,16|800,00|800,00|800,00|2.400,00|1.200,00|
-|6. Enajenación<br>de inversiones<br>reales|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|7.<br>Transferencias de<br>capital|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|8. Activos<br>financieros|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|9. Pasivos<br>financieros|||0,00|||0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Cobros no**<br>**presupuestarios**|||**305.986,10**|||**0,00 **|**305.986,10**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Cobros**<br>**lid**|||||||||||||
-|**reazaos**<br>**pendientes de**<br>|||**0,00**|||**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**aplicación**<br>**definitiva**|||||||||||||
-|**Pagos**<br>**Presupuestarios**|**786.949,57**|**163.022,56 **|**949.972,13**|**0,00**|**35.179,92**|**35.179,92 **|**985.152,05 **|**122.000,00 **|**122.000,00 **|**122.000,00**|**366.000,00**|**467.000,00**|
-|1. Gastos de<br>personal|786.949,57|0,00|786.949,57|0,00|0,00|0,00|786.949,57|101.000,00|101.000,00|101.000,00|303.000,00|382.000,00|
-|2. Gastos en<br>bienes corrientes<br>yservicios|0,00|163.022,56|163.022,56|0,00|35.179,92|35.179,92|198.202,48|21.000,00|21.000,00|21.000,00|63.000,00|85.000,00|
-|<br>3. Gastos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|4.<br>Transferencias<br>corrientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|5. Fondo de<br>contingencia y<br>Otros imprevistos|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|6. Inversiones<br>reales|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|7.<br>Transferencias de<br>capital|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|8. Activos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|9. Pasivos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Pagos no**<br>**presupuestarios**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Pagos**<br>|||||||||||||
-|**realizados**<br>**pendientes de**<br>|**255.259,70**|**0,00 **|**255.259,70**|**0,00**|**0,00**|**0,00 **|**255.259,70**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**aplicación**<br>**definitiva**|||||||||||||
-|**Fondos líquidos**<br>**al final del**<br>**periodo**||||||**-**|**141.825,99 **|**168.974,01 **|**179.774,01 **|**190.574,01**|**190.574,01**|**126.774,01**|
+RECAUDACION/ PAGOS REALES Y ESTIMADOS
+P PREVISIONES TRIMESTRE EN CURSO
+TRIMESTRE CERRADO RECAUDACIÓN / PAGOS ACUMULADA —
+AL FINAL DEL TRIMESTRE VENCIDO (2) PREVISION DIES tt EN
+CORRIENTE CERRADOS
+No I No I PREVISIÓN PREVISIÓN
+C .
+A A EN EL
+MEDro DE MEDIO DE mera Dr MEDIO DE
+PAGO A PAGO A PAGO A PAGO A
+PROV tl PROVEEDORESI" FOV
 
+Fondos líquidos
+al inicio del 52.028,931141.825,99 168.974,01 179.774,01 — à—141.825,99 190.574,01
+periodo (1)
+Somausuestarios 740.570,73 0,00) 740.570,73, 432.800,001132.800,00 132.800,00 698.400,00— 403.200,00
+dis Impuestos 0,00 0,00 0,00/ 0,00/ 0,00) 0,00) 0,00 0,00
+irectos 4 . T
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_9_CalendarioPresupuestoTesoreria.aspx 
+2. Impuestos 1 1 i DC 000)
+dire a 0,00 0,00 0,00Í 0,00) 0,00) 0,00) 0,00 LD 00)
+gre y otros 466.612,32 0,00) 466.612,32J. 98.000,00/ 98.000,00/ 98.000,00J).— 294.000,00/. 300.000,00
 
-1/2
+a. i i i
+Transferencias 269.006,25 0,00) 269.006,25/334.000,00/ 34.000,00/ 34.000,00J).— 402.000,00/.102.000,00
+corrientes i i 1
+
+5. Ingresos 4.952,16 0,00) 4.952,16)— 800,00). 800,00). 800,00) 2.400,00 1.200,00
+patrimoniales d J .
+
+6. Enajenación I I I
+de inversiones 0,00 0,00 0,00/ 0,00/ 0,00) 0,00) oo OO 0,00)
+reales i i 1
+
+7. I
+Transferencias de 0,00 0,00 0,00Í 0,00/ 0,00/ 0,00) oo OO 0,00)
+capital I I I
+Hi 8. Activos 0,00 0,00 0,00Í 0,00) 0,00 0,00/ 0,00
+inancieros 4 J Ç
+RirasivO 0,00 0,00 0,00/ 0,00) 0,00) 0,00) 0,00 Lo 009
+oeauatestarios 305.986,10 0,00/305.986,10/ 0,00) 0,00) 0,00) 0,00 LD 00)
+Cobros I I I
+realizados
+pendientes de 0,00 0,00 0,00Í 0,00/ 0,00/ 0,00) 0,00 0,00
+aplicación
+definitiva
+Pagos : 786.949,57 163.022,56 949.972,13 0,00) —35.179,92 35.179,92) 985.152,05 122.000,00 122.000,00 122.000,00 366.000,00I.— 467.000,00
+
+resupuestarios
+persona de — ( 786.949,57Í 0,00) 786.949,57Í 0,00/ 0,00/ 0,001 786.949,57/101.000,00)101.000,04101.000,0C).— 303.000,00/. 382.000,00
+
+2. Gastos en i i i i i
+bienes corrientes 0,00) 163.022,56) 163.022,56Í 0,00). 35.179,92) 35.179,92I 198.202,48/ 21.000,00Í 21.000,00Í 21.000,00J).— 63.000,00J.—85.000,00
+y servicios I I I i I i I
+ie gastos 0,001 0,00) 0,00Í 0,001 0,00) 0,00 0,00Í 0,001 0,00Í 0,00) 0,00
+
+4. i i
+Transferencias.— Í 0,001 0,00) 0,00Í 0,001 0,00) 0,00 0,00Í 0,001 0,00Í 0,00) 0,00
+corrientes i i I i i I T
+
+5. Fondo de i L I I I I L
+contingencia y 0,00/ 0,00) 0,00 0,00/ 0,00) 0,00 0,00/ 0,00/ 0,00) 0,00) oo OO 0,00)
+Otros imprevistos 1 1 i i i i 1
+ro anversiones / 0,001 0,00) 0,00Í 0,001 0,00) 0,00 0,00Í 0,001 0,001 0,00) 0,00
+
+7. i i i i i
+Transferencias de Í 0,00/ 0,001 0,00Í 0,00Í 0,00) 0,00 0,00/ 0,00/ 0,00) 0,001 cf)
+capital i 1 i
+actives J 0,00) 0,00) 0,00Í 0,00) 0,00) 0,00 0,00/ 0,00) 0,00) 0,00) 0,00
+a asivO 0,00) 9,00) 0,00Í 0,00) 9,00) 0,00 0,00Í 0,00) 0,00) 0,00) 0,00 LD 00)
+Pagar mestariosh 0,001 0,00) 0,00Í 0,001 0,00).— 0,00 0,00Í 0,001 0,00Í 0,00) 0,00
+Pages l l I I l
+pendientes de. ( 255.259,70) 0,001255.259,70Í 0,00/ 0,00) 0,001 255.259,70Í 0,00/ 0,00) 0,00) 0,00 0,00
+aplicación
+definitiva
+Fondos líquidos
+al final del -141.825,99) 168.974,01/179.774,01 190.574,01 190.574,01 126.774,01
+periodo
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF. 1 1 9 CalendarioPresupuestoTesoreria.aspx 1/2
 
 <!-- pàgina 24 -->
 
-20/1/22 13:33 
+20/1/22 13:33 Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+I Pe) IONE
 
-**O������������** 
+(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejarà el importe existente al comienzo del ejercicio 2021 (a 01-01-2021).
 
-(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejará el importe existente al comienzo del ejercicio 2021 (a 01-01-2021). 
+4 En las columnas de "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" el importe del Fondo liquido previsto al comienzo de cada mes.
+a En la columna de "Previsión Trimestre en curso - Prevision Recaud./Pagos en el trimestre" el importe del Fondo liquido existente al COMIENZO DEL TRIMESTRE EN CURSO.
 
-En las columnas de "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" el importe del Fondo liquido previsto al comienzo de cada mes. 
+(2) Los importes de Recaudación/Pagos en las columnas "Trimestre cerrado Recaudacion/Pagos acumulada al final del trimestre vencido" se corresponden con el TOTAL de Recaudación/Pagos ACUMULADOS realizados en el
+ejercicio hasta el final del trimestre vencido.
 
-En la columna de "Previsión Trimestre en curso - Prevision Recaud./Pagos en el trimestre" el importe del Fondo liquido existente al COMIENZO DEL TRIMESTRE EN CURSO. 
+(3) Los importes de Recaudación/Pagos en las columnas "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" se corresponden con los importes de Recaudación/Pagos previsto realizar en el MES
+correspondiente con independencia de que se trate de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados.
 
-(2) Los importes de Recaudación/Pagos en las columnas "Trimestre cerrado Recaudacion/Pagos acumulada al final del trimestre vencido" se corresponden con el TOTAL de Recaudación/Pagos ACUMULADOS realizados en el ejercicio hasta el final del trimestre vencido. 
+(4) Los Cobros/Pagos en la columna "Prevision Recaud/Pagos en el trimestre" se corresponden con el total de Recaudación/Pagos previsto realizar en el trimestre en curso.
 
-(3) Los importes de Recaudación/Pagos en las columnas "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" se corresponden con los importes de Recaudación/Pagos previsto realizar en el MES correspondiente con independencia de que se trate de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados. 
+(5) Los importes de Recaudación/Pagos en las columnas "Prevision Recaud./Pagos RESTO Ejercicio" se corresponden con el TOTAL de Recaudación/Pagos previsto realizar en el resto de ejercicio con independencia de que
+se trate de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados.
 
-(4) Los Cobros/Pagos en la columna "Prevision Recaud/Pagos en el trimestre" se corresponden con el total de Recaudación/Pagos previsto realizar en el trimestre en curso. 
+En este formulario los datos se envían automàticamente.
 
-(5) Los importes de Recaudación/Pagos en las columnas "Prevision Recaud./Pagos RESTO Ejercicio" se corresponden con el TOTAL de Recaudación/Pagos previsto realizar en el resto de ejercicio con independencia de que se trate de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados. 
-
-En este formulario los datos se envían automáticamente. 
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_9_CalendarioPresupuestoTesoreria.aspx 
-
-2/2
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF. 1 1 9 CalendarioPresupuestoTesoreria.aspx 2/2
 
 <!-- pàgina 25 -->
 
-20/1/22 13:33 
+20/1/22 13:33
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** 
+09-08-067-AV-0011 (F. Pca. Res. San Gabriel
 
-_(13623)_ v.4.1.1- 
+l (13623). vana-
 
-10.34.251.71 
+10.34.251.71
 
-### **F1.1.12 - Dotación de plantillas y retribuciones** 
+F1.1.12 - Dotación de plantillas y retribuciones
 
+Se cumplimentarà un cuadro para cada uno de los sectores de actividad de la Entidad
 
-Se cumplimentará un cuadro para cada uno de los sectores de actividad de la Entidad 
+Sectores a considerar (X — con datos)
 
-##### **<u>Sectores a considerar (X = con datos)</u>** 
+X - Administracion General de la Entidad Local y resto de sectores
+- Policia Local (personal que presta servicios en la Policía Local)
+- Sector Asistencia social y de dependencia
 
-X - Administracion General de la Entidad Local y resto de sectores 
+- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud
 
-- Policia Local (personal que presta servicios en la Policía Local) 
+- Educativo Universitario (personal que presta servicio en las Universidades)
 
-- Sector Asistencia social y de dependencia 
+- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria
 
-- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud 
+- Administracion de Justicia (personal que presta servicio en juzgados y tribunales)
 
-- Educativo Universitario (personal que presta servicio en las Universidades) 
+Datos de Plantillas y retribuciones de un determinado sector
 
-- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria 
+l Administracion General de la Entidad Local y resto de sectores
 
-- Administracion de Justicia (personal que presta servicio en juzgados y tribunales) 
+vl
 
-##### **<u>Datos de Plantillas y retribuciones de un determinado sector</u>** 
+Número total de efectivos)
 
-<mark>Administracion General de la Entidad Local y resto de sectores</mark> 
+Importe total de Gastos
 
-|Número total de efectivos|61|
-|---|---|
-|Importe total de Gastos|787482,76|
+Modelo para cada sector de actividad
 
+61
 
-|**Modelo para cada sector de actividad**|
-|---|
+787482,76)
 
+(importe en EUROS)
 
-(importe en EUROS) 
+DOTACIÓN DE OBLIGACIONES RECONOCIDAS A FIN DE TRIMESTRE VENCIDO (ARTÍCULOS: .
+PLANTILLAS A 10,11,12,13,14,15) ASISTENCIAS A ORGANOS
+GRUPO DE PERSONAL FIN DE I P T. DE GOBIERNO (CAPÍTULO
+TRIMESTRE NCENTIVOS AL / PLANES DE OTAL 2
+VENCIDO BASICAS (COMPLEMENTARIAS RENDIMIENTO PENSIONES RETRIBUCIONES )
+Titulares de los
+Organos de Gobierno 0 0,00 0,00 0,00 0,00 0,00 0,00
+Personal Directivo 1 11.024,97 15.794,10 0,00 0,00 26.819,07 0,00
+Personal eventual 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios de 0 0,00 0,00 0,00 0,00 0,00 0,00
+carrera
+Funcionarios interinos 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios en
+pràcticas 0 0,00 0,00 0,00 0,00 0,00 0,00
+Laboral fijo 42) 323.802,82 107.934,27 0,00 0,00 431.737,09 0,00
+Laboral temporal 18) 105.365,72 35.121,90 0,00 0,00 140.487,62 0,00
+Otro personal 0 0,00 0,00 0,00 0,00 0,00 0,00
+Total 61 440.193,51 158.850,27 0,00 0,00 599,043,78 0,00
 
-||**D������� ��**|**O�������**|**���� R����������**|**� ��� �� �������**|**�� V������**|**���������:**||
-|---|---|---|---|---|---|---|---|
-||**���������� �**<br>||<br>**10,1**|<br>**1,12,13,14,15)**|||**A���������� � Ó������**<br>|
-|**G���� �� ��������**|**��� ��**||||||**�� G������� (C�������**|
-||**���������**<br>**�������**|**B������**|**C��������������**|<sup>**I��������� ��**</sup><br>**�����������**|**P����� ��**<br>**P��������**<br>|**T����**<br>**�������������**|<br>**2)**|
-|Titulares de los<br>Organos de Gobierno|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Personal Directivo|1|11.024,97|15.794,10|0,00|0,00|26.819,07|0,00|
-|Personal eventual|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios de<br>carrera|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios interinos|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios en<br>prácticas|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Laboral fijo|42|323.802,82|107.934,27|0,00|0,00|431.737,09|0,00|
-|Laboral temporal|18|105.365,72|35.121,90|0,00|0,00|140.487,62|0,00|
-|Otropersonal|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Total**|**61 **|**440.193,51**|**158.850,27**|**0,00**|**0,00**|**599.043,78**|**0,00**|
+Gastos Comunes sin distribuir por tipos de personal
 
+ri z OBLIGACIONES RECONOCIDAS NETAS A FIN DE TRIMESTRE
+RETRIBUCIÓN (ARTÍCULO 16)
+VENCIDO
 
-##### **<u>Gastos Comunes sin distribuir por tipos de personal</u>** 
+Acción social 4.562,73
+Seguridad Social 183.876,25
+Resto del artículo 16 — Resto de Cuotas, prestaciones y gastos sociales a cargo del 0,00
 
-|**R���������� (�������� 16)**|**O����������� R���������� N���� � ��� �� ���������**<br>**V������**|
-|---|---|
-|Acción social|4.562,73|
-|Seguridad Social|183.876,25|
-|Resto del artículo 16 = Resto de Cuotas, prestaciones y gastos sociales a cargo del<br>empleador|0,00|
-|**Totalgastos comunes**|**188.438,98**|
+empleador "
+Total gastos comunes 188.438,98
+Í I
 
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-1/2
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF. 1 1 A3DotacionPlantillasRetribuciones.aspx 1/2
 
 <!-- pàgina 26 -->
 
-20/1/22 13:33 
+20/1/22 13:33 Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+I OBSERVACIONES
 
-**O������������** 
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-2/2
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF. 1 1 A3DotacionPlantillasRetribuciones.aspx 2/2
 
 <!-- pàgina 27 -->
 
@@ -1465,72 +1506,93 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 <!-- pàgina 29 -->
 
-20/1/22 13:34 
+20/1/22 13:34 Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Entidad Local:
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+09-08-067-AV-0011 /F. Pca. Res. San Gabriel
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.4.1.1- 
+10.34.251.71
 
-10.34.251.71 
+(18623) vaua-
 
-### **ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)** 
+ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)
 
-|Importes en euros.|||
-|---|---|---|
-||**O����������� �����������**<br>**�����**|**I��������**<br>**����������**|
-|1. Intereses de deudapública(conceptos 300y320)|0,00|0,00|
-|2. Intereses depréstamosyotras operaciones financieras(conceptos 310y330)|0,00|0,00|
-|3. Intereses de depósitos,fianzas(conceptos 340y341)|0,00|0,00|
-|4a. Otros intereses(conceptos 352,358)|0,00|0,00|
-|4b. Ejecución de avales(concepto 357)|0,00|0,00|
-|4. Otros intereses(conceptos 352,357,358)|0,00|0,00|
-|5.Operaciones de intercambio financiero(concepto 353)|0,00|0,00|
-|6. Gastos de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321,<br>331)|0,00||
-|7. Diferencias de cambio(conceptos 322y332)|0,00||
-|8. Otrosgastos financieros(conceptos 309,319,329,339y359)|0,00||
-|**TOTAL**|**0,00**|**0,00**|
+Importes en euros.
 
+OBLIGACIONES RECONOCIDAS INTERESES
+NETAS DEVENGADOS
 
-En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos indicados. 
+1. Intereses de deuda pública (conceptos 300 y 320) 0,00 0,00
 
-En la columna de Intereses devengados se consignará para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS más los "intereses diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignará. 
+2. Intereses de préstamos y otras operaciones financieras (conceptos 310 y 330) 0,00 0,00
 
-En la primera columna (obligaciones reconocidas) los gastos por intereses se consignarán en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas que puedan darse en las diferentes operaciones financieras y que serán consignados íntegramente en la casilla número 6; ni tampoco las diferencias de cambio que puedan tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberán registrarse íntegramente en la casilla número 7. 
+3. Intereses de depósitos, fianzas (conceptos 340 y 341) 0,00 0,00
 
+4a. Otros intereses (conceptos 352, 358) 0,00 0,00
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoA1InteresesRendimientosDevengados.aspx 
+4b. Ejecución de avales (concepto 357) 0,00 0,00
+
+4. Otros intereses (conceptos 352, 357, 358) 0,00 0,00
+
+5.Operaciones de intercambio financiero (concepto 353) 0,00 0,00
+sa estos de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321, 0,00
+7. Diferencias de cambio (conceptos 322 y 332) 0,00
+8. Otros gastos financieros (conceptos 309, 319, 329, 339 y 359) 0,00
+
+TOTAL 0,00 0,00
+
+En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos
+
+indicados.
+
+En la columna de Intereses devengados se consignarà para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS més los "intereses
+diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de
+
+devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignarà.
+
+En la primera columna (obligaciones reconocidas) los gastos por intereses se consignaràn en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas
+que puedan darse en las diferentes operaciones financieras y que seràn consignados íntegramente en la casilla número 6, ni tampoco las diferencias de cambio que puedan
+tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberàn registrarse íntegramente en la casilla número 7.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoA 1InteresesRendimientosDevengados.aspx
 
 1/1
 
 <!-- pàgina 30 -->
 
-20/1/22 13:35 
+20/1/22 13:35
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.4.1.1- 
+09-08-067-AV-0011 /F. Pca. Res. San Gabriel
 
-10.34.251.71 
+10.34.251.71
 
-### **ANEXO IA5. FLUJOS INTERNOS Obligaciones Reconocidas por la Entidad Local a favor de unidades del sector público** 
+(18623) vaua-
 
-|||Imp|ortes en euros.|||||
-|---|---|---|---|---|---|---|---|
-|**E�������� ����������**|**NIF**|**C������� 1**|**C������� 2**|**C������� 4**|**C������� 6**|**C������� 7**|**C������� 8**|
-|**MERITXELL VILAMITJANA**<br>**MASRAMON**|**47847911E**|**0,00**|**1.033,60**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**VENEGAS EDUARDO, DESIREE**|**47814849B**|**9.579,09**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+ANEXO IA5. FLUJOS INTERNOS
+Obligaciones Reconocidas por la Entidad Local a favor de unidades del sector público
 
+Importes en euros.
 
-En este cuestionario se deben especificar las obligaciones reconocidas netas por la Entidad Local a favor de las distintas unidades integrantes del sector público (Local, Autonómico o Estatal) por los distintos capítulos presupuestarios indicados. Por tanto, se debe especificar el desglose de las obligaciones reconocidas netas a favor de los organismos, entes y empresas públicas dependientes de la propia Entidad Local, así como a favor de unidades públicas dependientes de otras administraciones (ya se trate de organismos, entes y empresas públicas). Asímismo, se deben especificar las obligaciones reconocidas netas a favor de Fundaciones y de Consorcios en los que participe la Entidad Local. 
+ENTIDADES RECEPTORAS NIF CAPITULO 1 CAPITULO 2 CAPITULO 4 CAPITULO 6 CAPITULO 7 CAPITULO 8
+MERITXELL VILAMITJANA
+MASRAMON 47847911E 0,00 1.033,60 0,00 0,00 0,00 0,00
+VENEGAS EDUARDO, DESIREE 47814849B 9.579,09 0,00 0,00 0,00 0,00 0,00
 
+En este cuestionario se deben especificar las obligaciones reconocidas netas por la Entidad Local a favor de las distintas unidades integrantes del sector público (Local, Autonómico
+o Estatal) por los distintos capítulos presupuestarios indicados. Por tanto, se debe especificar el desglose de las obligaciones reconocidas netas a favor de los organismos, entes y
+empresas públicas dependientes de la propia Entidad Local, así como a favor de unidades públicas dependientes de otras administraciones (ya se trate de organismos, entes y
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoA5FlujosInternos.aspx 
+empresas públicas). Asímismo, se deben especificar las obligaciones reconocidas netas a favor de Fundaciones y de Consorcios en los que participe la Entidad Local.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoA5Flujosinternos.aspx
 
 1/1
-

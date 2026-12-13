@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 19,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 15107
  },
  "documents": [
   {
@@ -283,15 +284,15 @@
    "url": "https://cido.diba.cat/normativa_local/428071",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2013_03_20130307_BOPL_20130307_015_015.pdf",
    "fitxer": "documents/PR-2014-4741f6.md",
-   "pagines": 1,
-   "paraules": 236,
-   "sha256": "d424268b43220edd",
-   "extraccio": "text-natiu",
+   "pagines": 2,
+   "paraules": 172,
+   "sha256": "b39d288b2155e034",
+   "extraccio": "mixt",
    "estat": "extret",
-   "error": null,
+   "error": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": 2,
    "motor": "3"
   },
   {

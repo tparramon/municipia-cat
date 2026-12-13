@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25132",
+  "nom": "Massoteres",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://massoteres.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/massoteres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-de275e",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-01-18",
+   "url": "https://cido.diba.cat/oposicions/13491152",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/11/pdfs/BOE-A-2023-655.pdf",
+   "fitxer": "documents/RP-2024-de275e.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "345ee6260a218666",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2018-695939",
+   "titol": "1 plaça d'Administratiu, Programa de Garantia Juvenil",
+   "data": "2018-10-25",
+   "url": "https://cido.diba.cat/oposicions/8141873",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 96,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 34774
  },
  "documents": [
   {
@@ -50,11 +51,11 @@
    "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0896/2022_11_0896_0.pdf",
    "fitxer": "documents/CVL-2022-ac88d3.md",
    "pagines": 9,
-   "paraules": 83,
+   "paraules": 2962,
    "sha256": "919de0485ec63e67",
-   "extraccio": "text-natiu",
+   "extraccio": "ocr",
    "estat": "extret",
-   "error": null,
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,

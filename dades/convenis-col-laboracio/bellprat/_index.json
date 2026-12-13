@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 64,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 23841
  },
  "documents": [
   {
@@ -32,11 +33,11 @@
    "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0702/2025_11_0702_0.pdf",
    "fitxer": "documents/CVL-2025-579d80.md",
    "pagines": 11,
-   "paraules": 1033,
+   "paraules": 3901,
    "sha256": "337d94ef4cd4e350",
-   "extraccio": "text-natiu",
+   "extraccio": "mixt",
    "estat": "extret",
-   "error": null,
+   "error": "10 de 11 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,

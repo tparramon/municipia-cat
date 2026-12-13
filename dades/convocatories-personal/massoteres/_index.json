@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "25132",
+  "nom": "Massoteres",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "http://massoteres.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/massoteres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 1,
+  "sense_document": 4,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-de275e",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-01-18",
+   "url": "https://cido.diba.cat/oposicions/13491152",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/11/pdfs/BOE-A-2023-655.pdf",
+   "fitxer": "documents/CP-2024-de275e.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "345ee6260a218666",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-51f2b8",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-03-08",
+   "url": "https://cido.diba.cat/oposicions/15047402",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2021-f5e594",
+   "titol": "1 plaça d'Administratiu de suport a les àrees jurídica, econòmica i de serveis generals de l'Ajuntament. Programa de Garantia Juvenil (PFO)",
+   "data": "2021-08-11",
+   "url": "https://cido.diba.cat/oposicions/12143672",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2020-442832",
+   "titol": "1 plaça d'Administratiu de suport a l'àrea jurídica, econòmica i administrativa. Programa de Garantia Juvenil (PFO)",
+   "data": "2020-11-13",
+   "url": "https://cido.diba.cat/oposicions/10892681",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2018-695939",
+   "titol": "1 plaça d'Administratiu, Programa de Garantia Juvenil",
+   "data": "2018-10-25",
+   "url": "https://cido.diba.cat/oposicions/8141873",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

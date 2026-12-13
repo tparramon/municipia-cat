@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08277",
+  "nom": "Talamanca",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.talamanca.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2019-961dec",
+   "titol": "Subvencions per a l'organització del Casal d'Estiu 2019",
+   "data": "2019-05-10",
+   "url": "https://cido.diba.cat/subvencions/8835778",
+   "pdf": "https://www.talamanca.cat/media/repository/noticies/fitxa_sol.licitud.pdf",
+   "fitxer": "documents/CS-2019-961dec.md",
+   "pagines": 1,
+   "paraules": 251,
+   "sha256": "414dac3b7d4c7530",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

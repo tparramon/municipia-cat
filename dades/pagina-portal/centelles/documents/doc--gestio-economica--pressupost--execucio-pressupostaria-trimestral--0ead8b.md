@@ -8,8 +8,8 @@ titol: "2n trimestre 2021"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2021.pdf/0f55f290-cd49-4263-9b55-cb132545cadc"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2021.pdf/0f55f290-cd49-4263-9b55-cb132545cadc"
 pagines: 34
-paraules: 16457
-extraccio: "text-natiu"
+paraules: 16471
+extraccio: "mixt"
 motor: "3"
 ---
 <!-- pàgina 1 -->
@@ -1216,158 +1216,160 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Rem
 
 <!-- pàgina 23 -->
 
-20/1/22 13:27 
+20/1/22 13:27 Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Entidad Local:
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+09-08-067-AA-000/ (Centelles (18620). vai.
 
-**Entidad Local: 09-08-067-AA-000 Centelles** 
+10.34.251.71
 
-_(13620)_ v.4.1.1- 
+F1.1.12 - Dotación de plantillas y retribuciones
 
-10.34.251.71 
+Se cumplimentarà un cuadro para cada uno de los sectores de actividad de la Entidad
 
-### **F1.1.12 - Dotación de plantillas y retribuciones** 
+Sectores a considerar (X — con datos)
 
+X - Administracion General de la Entidad Local y resto de sectores
 
-Se cumplimentará un cuadro para cada uno de los sectores de actividad de la Entidad 
+- Policia Local (personal que presta servicios en la Policía Local)
 
-##### **<u>Sectores a considerar (X = con datos)</u>** 
+- Sector Asistencia social y de dependencia
 
-X - Administracion General de la Entidad Local y resto de sectores 
+- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud
+- Educativo Universitario (personal que presta servicio en las Universidades)
 
-- Policia Local (personal que presta servicios en la Policía Local) 
+- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria
+- Administracion de Justicia (personal que presta servicio en juzgados y tribunales)
 
-- Sector Asistencia social y de dependencia 
+Datos de Plantillas y retribuciones de un determinado sector
 
-- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud 
+l Administracion General de la Entidad Local y resto de sectores vi
+Número total de efectivos) 68)
+Importe total de Gastos 855444,95)
 
-- Educativo Universitario (personal que presta servicio en las Universidades) 
+Modelo para cada sector de actividad
+(importe en EUROS)
 
-- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria 
+DOTACIÓN DE OBLIGACIONES RECONOCIDAS A FIN DE TRIMESTRE VENCIDO (ARTÍCULOS: .
+PLANTILLAS A 10,11,12,13,14,15) ASISTENCIAS A ORGANOS
+GRUPO DE PERSONAL FIN DE I P T. DE GOBIERNO (CAPÍTULO
+TRIMESTRE NCENTIVOS AL / PLANES DE OTAL 2
+VENCIDO BASICAS (COMPLEMENTARIAS RENDIMIENTO PENSIONES RETRIBUCIONES )
+Titulares de los
+Organos de Gobierno 13 61.594,68 0,00 0,00 0,00 61.594,68 0,00
+Personal Directivo 0 0,00 0,00 0,00 0,00 0,00 0,00
+Personal eventual 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios de 15( 108.259,24 92.589,83 0,00 0,00) —/200.849,07 0,00
+carrera
+Funcionarios interinos 8 71.167,82 97.391,40 0,00 0,00 168.559,22 0,00
+Funcionarios en
+pràcticas 0 0,00 0,00 0,00 0,00 0,00 0,00
+Laboral fijo 5 35.067,96 6.239,21 0,00 0,00 41.307,17 0,00
+Laboral temporal 271 161.860,88 91.823,74 0,00 0,00 253.684,62 0,00
+Otro personal 0 0,00 0,00 0,00 0,00 0,00 0,00
+Total 68) 437.950,58 288.044,18 0,00 0,00 725.994,76 0,00
 
-- Administracion de Justicia (personal que presta servicio en juzgados y tribunales) 
+Gastos Comunes sin distribuir por tipos de personal
 
-##### **<u>Datos de Plantillas y retribuciones de un determinado sector</u>** 
+. . OBLIGACIONES RECONOCIDAS NETAS A FIN DE TRIMESTRE
+RETRIBUCIÓN (ARTÍCULO 16)
+VENCIDO
 
-<mark>Administracion General de la Entidad Local y resto de sectores</mark> 
+Acción social 0,00
+Seguridad Social 127.897,76
+Resto del artículo 16 — Resto de Cuotas, prestaciones y gastos sociales a cargo del 1.552,43
 
-|Número total de efectivos|68|
-|---|---|
-|Importe total de Gastos|855444,95|
+empleador art
+Total gastos comunes 129.450,19
 
-
-##### **<u>Modelo para cada sector de actividad</u>** 
-
-(importe en EUROS) 
-
-||**D������� ��**|**O��������**|**��� R����������**|**� ��� �� �������**|**�� V������**|**(���������:**||
-|---|---|---|---|---|---|---|---|
-||**���������� �**<br>||<br>**10,1**|<br>**1,12,13,14,15)**|||**A���������� � Ó������**<br>|
-|**G���� �� ��������**|**��� ��**||||||**�� G������� (C�������**|
-||**���������**<br>**�������**|**B������**|**C��������������**|<sup>**I��������� ��**</sup><br>**�����������**|**P����� ��**<br>**P��������**<br>|**T����**<br>**�������������**|<br>**2)**|
-|Titulares de los<br>Organos de Gobierno|13|61.594,68|0,00|0,00|0,00|61.594,68|0,00|
-|Personal Directivo|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Personal eventual|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios de<br>carrera|15|108.259,24|92.589,83|0,00|0,00|200.849,07|0,00|
-|Funcionarios interinos|8|71.167,82|97.391,40|0,00|0,00|168.559,22|0,00|
-|Funcionarios en<br>prácticas|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Laboral fijo|5|35.067,96|6.239,21|0,00|0,00|41.307,17|0,00|
-|Laboral temporal|27|161.860,88|91.823,74|0,00|0,00|253.684,62|0,00|
-|Otropersonal|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Total**|**68 **|**437.950,58**|**288.044,18**|**0,00**|**0,00**|**725.994,76**|**0,00**|
-
-
-##### **<u>Gastos Comunes sin distribuir por tipos de personal</u>** 
-
-|**R���������� (�������� 16)**|**O����������� R���������� N���� � ��� �� ���������**<br>**V������**|
-|---|---|
-|Acción social|0,00|
-|Seguridad Social|127.897,76|
-|Resto del artículo 16 = Resto de Cuotas, prestaciones y gastos sociales a cargo del<br>empleador|1.552,43|
-|**Totalgastos comunes**|**129.450,19**|
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-1/2
+Í
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF. 1 1 A3DotacionPlantillasRetribuciones.aspx 1/2
 
 <!-- pàgina 24 -->
 
-20/1/22 13:27 
+20/1/22 13:27 Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+I OBSERVACIONES
 
-**O������������** 
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-2/2
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF. 1 1 A3DotacionPlantillasRetribuciones.aspx 2/2
 
 <!-- pàgina 25 -->
 
-20/1/22 13:27 
+20/1/22 13:27
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-**Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.4.1.1- 
+09-08-067-AA-0001 iCentelles
 
-10.34.251.71 
+l (13620): vana-
 
-### **F.1.1.13 Deuda viva y vencimiento mensual previsto en próximo trimestre** 
+10.34.251.71
 
-(Importes en EUROS) 
+F.1.1.13 Deuda viva y vencimiento mensual previsto en próximo trimestre
 
-|**C�������**|**D���� ���� �����**<br>**���������**|**V���**|**������� ��������**||
-|---|---|---|---|---|
-||**�������**|**J����**|**A�����**|**S���������**|
-|**Deuda a corto plazo (operaciones de tesorería)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Deuda a largo plazo**|**492.096,14**|**0,00**|**0,00**|**15.026,62**|
-|Emisiones de deuda|0,00|0,00|0,00|0,00|
-|Operaciones con entidades de crédito|480.556,68|0,00|0,00|15.026,62|
-|Factoring sin recurso|0,00|0,00|0,00|0,00|
-|Deuda con Administraciones publicas (exclusivamente FFEL)(1)|0,00|0,00|0,00|0,00|
-|Arrendamiento financiero|0,00|0,00|0,00|0,00|
-|Asociaciones público-privadas|0,00|0,00|0,00|0,00|
-|Pagos aplazados por operaciones con terceros|0,00|0,00|0,00|0,00|
-|Otras operaciones de crédito|11.539,46|0,00|0,00|0,00|
-|**Total deuda viva PDE**|**492.096,14**|**0,00**|**0,00**|**15.026,62**|
-|**Stock de avales al inicio delperiodo(valor nominal) (1)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales concedidos en elperiodo(valor nominal)(2)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales ejecutados en elperiodo(valor nominal) (3)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales vencidosy no ejecutados en elperiodo(valor nominal)(4)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Stock de avales al final delperiodo(valor nominal) (1)+(2)-(3)-(4)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Riesgo deducido de los avales (capital vivo de las operaciones**<br>**avaladas)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales reintegrados**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
+(Importes en EUROS)
 
+DEUDA VIVA FINAL
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF_1_1_E6_DeudaViva.aspx 
+VENCIMIENTO PREVISTO
+
+CONCEPTO TRIMESTRE
+VENCIDO Jutro I AGOSsTO I SEPTIEMBRE
+Deuda a corto plazo (operaciones de tesorería) I 0,00) 0,001 0,001 0,00)
+Deuda a largo plazo 492.096,141 0,001 0,001 15.026,62)
+Emisiones de deuda 0,00 0,00 0,00 0,00)
+Operaciones con entidades de crédito 480.556,68 0,00 0,00 15.026,621
+Factoring sin recurso 0,00 0,00 0,00 0,001
+Deuda con Administraciones publicas (exclusivamente FFEL)(1) 0,00 0,00 0,00 0,001
+Arrendamiento financiero 0,00 0,00 0,00 0,001
+Asociaciones público-privadas 0,00 0,00 0,00 0,00)
+Pagos aplazados por operaciones con terceros 0,00 0,00 0,00 0,00/
+Otras operaciones de crédito 11.539,46 0,00 0,00 0,001
+Total deuda viva PDE 492.096,14 0,00 0,00 15.026,62
+Stocic de avales al inicio del periodo (valor nominal) (1) 0,00 0,00 0,00 0,00
+Entidades dependientes de la corporación local (clasificadas como Admin I 0 001 0 001 0 00) 0 00)
+Pub) - 1 : l : l : 1
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00)
+Entidades no dependientes 0,00 0,00 0,00 0,001
+Avales concedidos en el periodo (valor nominal)(2) 0,00) 0,001 0,001 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin 0 00) 0 00) 0 00) 0 00)
+Pub) — — — —
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00)
+Entidades no dependientes 0,00 0,00 0,00 0,00)
+Avales ejecutados en el periodo (valor nominal) (3) 0,001 0,001 0,001 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin 0 00) 0 00) 0 00) 0 00
+Pub) Ds — — —
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00/
+Entidades no dependientes 0,00 0,00 0,00 0,00/
+Avales vencidos y no ejecutados en el periodo (valor nominal)(4) 0,001 0,001 0,001 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin I 0 00) 0 00) 0 00) 0 001
+Pub) : l : l : l - 1
+Resto de Entidades dependientes 0,00 0,00 0,00 0,001
+Entidades no dependientes 0,00 0,00 0,00 0,001
+Stocic de avales al final del periodo (valor nominal) (1)--(2)-(3)-(4) 0,00 0,00 0,00 0,00
+Entidades dependientes de la corporación local (clasificadas como Admin
+Pub) 0,00 0,00 0,00 0,00
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00
+Riesgo deducido de los avales (capital vivo de las operaciones 0,00 0,00 0,00 0,00
+avaladas) 7 7 7 7
+Entidades dependientes de la corporación local (clasificadas como Admin I 0 00) 0 00) 0 00) 0 00)
+Pub) — — — —
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00
+Avales reintegrados 0,001 0,001 0,00) 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin 0 00) 0 00) 0 00) 0 00)
+Pub) - 1 : I : I : T
+Resto de Entidades dependientes I 0,001 0,001 0,001 0,001
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoF. 1 1 E6 DeudaViva.aspx
 
 1/2
 
@@ -1406,64 +1408,91 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 <!-- pàgina 27 -->
 
-20/1/22 13:28 
+20/1/22 13:28
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-**Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.4.1.1- 
+09-08-067-AA-0001 iCentelles
 
-10.34.251.71 
+l (13620)
 
-**F.1.1.14 Perfil de vencimiento de la deuda en los proximos 10 años (operaciones contratadas y/o previsto realizar hasta 31/12/2021)** 
+10.34.251.71
 
-Unidades: euros 
+v.4.1.1-
 
-|**C�������**|**V������**|**����� �����**|**���� �� ��**|**E��������**|**(���������**<br>**31/12/202**|**� ��� ����**<br>**1)**|**������� �**|**������� ��**|**������ �**|**����**|
-|---|---|---|---|---|---|---|---|---|---|---|
-||**2022**|**2023**|**2024**|**2025**|**2026**|**2027**|**2028**|**2029**|**2030**|**2031**|
-|**Emisiones de deuda**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Operaciones con entidades de crédito **|**60.042,78 **|**60.042,78 6**|**0.042,78 6**|**0.042,78 6**|**0.042,78 6**|**0.042,78 6**|**0.042,78 3**|**0.251,08**|**0,00**|**0,00**|
-|**Factoring sin recurso**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Deuda con Administraciones publicas**<br>**(exclusivamente FFEL)(1)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Arrendamiento financiero**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Asociacionespúblico-privadas**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Pagos aplazados por operaciones con**<br>**terceros**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Otras operaciones de crédito**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Total vencimiento**<br>|**60.042,78**<br>|**60.042,78**<br>**6**|**0.042,78**<br>**6**|**0.042,78**<br>**6**|**0.042,78**<br>**6**|**0.042,78**<br>**6**|**0.042,78**<br>**3**|**0.251,08**|**0,00**|**0,00**|
-|**Stock de avales al inicio del periodo**<br>**(valor nominal) (1)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales concedidos en el periodo**<br>**(valor nominal)(2)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales ejecutados en el periodo (valor**<br>**nominal) (3)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales vencidos y no ejecutados en el**<br>**periodo(valor nominal)(4)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Stock de avales al final del periodo**<br>**(valor nominal) (1)+(2)-(3)-(4)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Riesgo deducido de los avales (capital**<br>**vivo de las operaciones avaladas)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales reintegrados**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>|||||||||||
-|corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+previsto realizar hasta 31/12/2021)
 
+F.1.1.14 Perfil de vencimiento de la deuda en los proximos 10 afios (operaciones contratadas y/o
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/F1_1_E7.aspx 
+Unidades: euros
+
+VENCIMIENTOS PREVISTOS EN EL EJERCICIO (INCLUYENDO LAS OPERACIONES PREVISTO REALIZAR HASTA
+CONCEPTO 31/12/2021)
+2022 2023 2024 2025 2026 2027 2028 2029 2030 2031
+Emisiones de deuda 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Operaciones con entidades de crédito 160.042,78/60.042,78/60.042,78/60.042,78/60.042,78/60.042,7860.042,78130.251,08 0,00 0,00
+Factoring sin recurso 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Deuda con Administraciones publicas
+(exclusivamente FFEL)(1) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Arrendamiento financiero 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Asociaciones público-privadas 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pagos aplazados por operaciones con 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00) 0,001 0,00
+terceros Ll r Ll Ld r Ld r Ld r r
+Otras operaciones de crédito 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Total vencimiento 60.042,78160.042,78160.042,78160.042,78/60.042,78160.042,78/60.042,78130.251,08 0,00 0,00
+Stocic de avales al inicio del periodo
+(valor nominal) (1) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como Admin 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales concedidos en el periodo
+(valor nominal)(2) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como Admin 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales ejecutados en el periodo (valor
+nominal) (3) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como Admin 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales vencidos y no ejecutados en el
+periodo (valor nominal)(4) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como Admin 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Stocic de avales al final del periodo
+(valor nominal) (1)4-(2)-(3)-(4) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como Admin 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Riesgo deducido de los avales (capital 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00) 0,00) 0,00
+vivo de las operaciones avaladas)
+Entidades dependientes de la
+corporación local (clasificadas como Admin 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales reintegrados 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como Admin 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/F1 1 E7.aspx
 
 1/2
 
@@ -1500,62 +1529,79 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/F1_
 
 <!-- pàgina 29 -->
 
-20/1/22 13:28 
+20/1/22 13:28
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.4.1.1- 
+09-08-067-AA-0001 iCentelles
 
-10.34.251.71 
+10.34.251.71
 
-### **F.1.1.17 - Beneficios fiscales y su impacto en la recaudación** 
+l (13620): vana-
 
-(Importes en EUROS) 
+F.1.1.17 - Beneficios fiscales y su impacto en la recaudación
 
-|**TRIBUTOS**<br>|**DRN ���**<br>**����������**<br>**��������**|**E���������**<br>**����������**<br>**��������**<br>**�����������**<br>|**I������**<br>**����������**<br>**��������**<br>**������������**<br>|**I������**<br>**����������**<br>**��������**<br>**�����������**|**I������**<br>**����������**<br>**��������**<br>**�����������**<br>**��� �� AGE**<br>|**DRN ���**<br>**����������**<br>**��������**|**R����������**<br>|**I�����**<br>**�����**<br>**%**<br>**R����������**<br>**���������**<br>**������/DRN**<br>**���**<br>**����������**<br>**��������**|**� �� ��**<br>**������**<br>**%**<br>**R����������**<br>**���������**<br>**������/DRN**<br>**���**<br>**����������**<br>**��������**|
-|---|---|---|---|---|---|---|---|---|---|
-|**IMPUESTOS**|**0,00**||**0,00**|**0,00**|**0,00**|**0,00 **|**1.225.593,39**|**0,00**|**0,00**|
-|112: Impuesto sobre<br>Bienes Inmuebles.<br>Bienes Inmubles de<br>Naturaleza Rústica.|0,00|no|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|113: Impuesto sobre<br>Bienes Inmuebles.<br>Bienes inmuebles de<br>Naturaleza Urbana.|0,00|no|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|114: Impuesto sobre<br>Bienes Inmuebles.<br>Bienes Inmuebles de<br>características<br>especiales.|0,00|no|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|115: Impuesto sobre<br>Vehículos de Tracción<br>Mecánica|0,00|no|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|116: Impuesto sobre<br>Incremento del Valor<br>de los Terrenos de<br>Naturaleza Urbana|0,00|no|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|130: Impuesto sobre<br>Actividades Económicas|0,00|no|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|290: Impuesto sobre<br>construcciones,<br>instalacionesyobras|0,00|no|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**TASAS**|**0,00**|**no**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**CONTRIBUCIONES**<br>**ESPECIALES**|**0,00**|**no**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+(Importes en EUROS)
 
-
-|**E���������� �� ���������� �������� �� ���������**|**I������ �����**|
-|---|---|
-|**Impuesto sobre Bienes Inmuebles**|**0,00**|
-|Bonificaciónpor empresas de urbanización(art. 73.1 TRLRHL)|0,00|
-|Bonificaciónpor viviendas deprotección oficial(art. 73.2 TRLRHL)|0,00|
-|Bonificaciónpor bienes rústicos de cooperativas agrarias(art. 73.3 TRLRHL)|0,00|
-|Bonificaciónpor bienes inmuebles en asentamientos depoblación singulares(art. 74.1 TRLRHL)|0,00|
-|Bonificaciónpor cultivos,aprovechamientos o uso de construcciones(art. 74.2 TRLRHL)|0,00|
-|Bonificaciónpor inmuebles de organismos de investigaciónyuniversidades(art. 74.2 bis TRLRHL)|0,00|
-|Bonificaciónpor BICEs atendiendo a lo diferentesgrupos de estos bienes(art. 74.3 TRLRHL)|0,00|
-|Bonificaciónpor familia numerosa(art. 74.4 TRLRHL)|0,00|
-|Bonificaciónpor instalaciones de sistemas de aprovechamiento energético(art. 74.5 TRLRHL)|0,00|
-|Exención a favor de centros educativos concertados(art. 7.1 Ley22/1993)|0,00|
-|Otros beneficios fiscales no incluidos anteriormente|0,00|
-|**Impuesto sobre Vehículos Tracción Mecánica**|**0,00**|
-|Exención a favor de vehículos oficiales(art. 93.1 a)TRLRHL)|0,00|
-|Exención a favor de vehículos de representación diplomática(art. 93.1 b)TRLRHL)|0,00|
-|Exención a favor de vehículospor aplicación de tratados internacionales(art. 93.1 c)TRLRHL)|0,00|
-|Exención a favor de ambulanciasyvehículos de assitencia sanitaria(art. 93.1 d)TRLRHL)|0,00|
-|Exención a favor de vehículosparapersonas de movilidad reducida(art. 93.1 e)TRLRHL)|0,00|
-|Exención a favor de vehículos destinados al transportepúblico urbano(art. 93.1 f)TRLRHL)|0,00|
-|Exención a favor de tractoresyremolques con Cartilla de Inspección Agrícola(art. 93.1g)TRLRHL)|0,00|
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/F1_1_17_BeneficiosFiscales.aspx 
-
-1/2
+IMPACTO EN LA
+RECAUDACIÓN
+o, o,
+DRN SIN EXISTENCIA IMPORTE IMPORTE sPORTE DRN coN Recau ACIÓN Recau ACIÓN
+TRIBUTOS BENEFICIOS as Es EE FISCALES BENEFICIOS RECAUDACIÓN—EJERCICIO EJERCICIO
+FISCALES (VOLUNTARIOSIOBLIGATORIOSIVOLUNTARIOS Tn ra ACE FISCALES ACTUAL/ DRN ACTUAL/ DRN
+BENEFICIOS / BENEFICIOS
+FISCALES FISCALES
+IMPUESTOS 0,00 0,00 0,00 0,00 0,00/1.225.593,39 0,00 0,00
+112: Impuesto sobre
+Bienes moles 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Naturaleza Rústica.
+113: Impuesto sobre
+Bones molles 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Naturaleza Urbana.
+114: Impuesto sobre
+Bienes Inmuebles.
+Bienes Inmuebles de 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+características
+especiales.
+115: Impuesto sobre
+Vehículos de Tracción 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Mecànica
+116: Impuesto sobre
+increment del Valor 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Naturaleza Urbana
+130: Impuesto sobre 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Actividades Económicas 7 7 7 7 7 7 7 7
+290: Impuesto sobre
+construcciones, 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+instalaciones y obras
+TASAS 0,00 no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+CO cIONES 0,00— no 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+EXPLICACIÓN DE BENEFICIOS FISCALES EN IMPUESTOS IMPORTE TOTAL
+Impuesto sobre Bienes Inmuebles 0,00
+Bonificación por empresas de urbanización (art. 73.1 TRLRHL) 0,00
+Bonificación por viviendas de protección oficial (art. 73.2 TRLRHL) 0,00
+Bonificación por bienes rústicos de cooperativas agrarias (art. 73.3 TRLRHL) 0,00
+Bonificación por bienes inmuebles en asentamientos de población singulares (art. 74.1 TRLRHL) 0,00
+Bonificación por cultivos, aprovechamientos o uso de construcciones (art. 74.2 TRLRHL) 0,00
+Bonificación por inmuebles de organismos de investigación y universidades (art. 74.2 bis TRLRHL) 0,00
+Bonificación por BICEs atendiendo a lo diferentes grupos de estos bienes (art. 74.3 TRLRHL) 0,00
+Bonificación por familia numerosa (art. 74.4 TRLRHL) 0,00
+Bonificación por instalaciones de sistemas de aprovechamiento energético (art. 74.5 TRLRHL) 0,00
+Exención a favor de centros educativos concertados (art. 7.1 Ley 22/1993) 0,00
+Otros beneficios fiscales no incluidos anteriormente 0,00
+Impuesto sobre Vehículos Tracción Mecànica 0,00
+Exención a favor de vehiculos oficiales (art. 93.1 a) TRLRHL) 0,00
+Exención a favor de vehículos de representación diplomàtica (art. 93.1 b) TRLRHL) 0,00
+Exención a favor de vehículos por aplicación de tratados internacionales (art. 93.1 c) TRLRHL) 0,00
+Exención a favor de ambulancias y vehículos de assitencia sanitaria (art. 93.1 d) TRLRHL) 0,00
+Exención a favor de vehiculos para personas de movilidad reducida (art. 93.1 e) TRLRHL) 0,00
+Exención a favor de vehículos destinados al transporte público urbano (art. 93.1 f) TRLRHL) 0,00
+Exención a favor de tractores y remolques con Cartilla de Inspección Agrícola (art. 93.1 g) TRLRHL) 0,00
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/F1 1 17 BeneficiosFiscales.aspx 1/2
 
 <!-- pàgina 30 -->
 
@@ -1700,78 +1746,91 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/Ane
 
 <!-- pàgina 33 -->
 
-20/1/22 13:29 
+20/1/22 13:29 Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Entidad Local:
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+09-08-067-AA-000) (Centelles
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.4.1.1- 
+10.34.251.71
 
-10.34.251.71 
+(18620): vaua-
 
-### **ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)** 
+ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)
 
-|Importes en euros.|||
-|---|---|---|
-||**O����������� �����������**<br>**�����**|**I��������**<br>**����������**|
-|1. Intereses de deudapública(conceptos 300y320)|0,00|0,00|
-|2. Intereses depréstamosyotras operaciones financieras(conceptos 310y330)|0,00|0,00|
-|3. Intereses de depósitos,fianzas(conceptos 340y341)|0,00|0,00|
-|4a. Otros intereses(conceptos 352,358)|0,00|0,00|
-|4b. Ejecución de avales(concepto 357)|0,00|0,00|
-|4. Otros intereses(conceptos 352,357,358)|0,00|0,00|
-|5.Operaciones de intercambio financiero(concepto 353)|0,00|0,00|
-|6. Gastos de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321,<br>331)|0,00||
-|7. Diferencias de cambio(conceptos 322y332)|0,00||
-|8. Otrosgastos financieros(conceptos 309,319,329,339y359)|0,00||
-|**TOTAL**|**0,00**|**0,00**|
+Importes en euros.
 
+OBLIGACIONES RECONOCIDAS INTERESES
+NETAS DEVENGADOS
 
-En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos indicados. 
+1. Intereses de deuda pública (conceptos 300 y 320) 0,00 0,00
 
-En la columna de Intereses devengados se consignará para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS más los "intereses diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignará. 
+2. Intereses de préstamos y otras operaciones financieras (conceptos 310 y 330) 0,00 0,00
 
-En la primera columna (obligaciones reconocidas) los gastos por intereses se consignarán en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas que puedan darse en las diferentes operaciones financieras y que serán consignados íntegramente en la casilla número 6; ni tampoco las diferencias de cambio que puedan tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberán registrarse íntegramente en la casilla número 7. 
+3. Intereses de depósitos, fianzas (conceptos 340 y 341) 0,00 0,00
 
+4a. Otros intereses (conceptos 352, 358) 0,00 0,00
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoA1InteresesRendimientosDevengados.aspx 
+4b. Ejecución de avales (concepto 357) 0,00 0,00
+
+4. Otros intereses (conceptos 352, 357, 358) 0,00 0,00
+
+5.Operaciones de intercambio financiero (concepto 353) 0,00 0,00
+sa estos de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321, 0,00
+7. Diferencias de cambio (conceptos 322 y 332) 0,00
+8. Otros gastos financieros (conceptos 309, 319, 329, 339 y 359) 0,00
+
+TOTAL 0,00 0,00
+
+En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos
+
+indicados.
+
+En la columna de Intereses devengados se consignarà para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS més los "intereses
+diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de
+
+devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignarà.
+
+En la primera columna (obligaciones reconocidas) los gastos por intereses se consignaràn en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas
+que puedan darse en las diferentes operaciones financieras y que seràn consignados íntegramente en la casilla número 6, ni tampoco las diferencias de cambio que puedan
+tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberàn registrarse íntegramente en la casilla número 7.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoA 1InteresesRendimientosDevengados.aspx
 
 1/1
 
 <!-- pàgina 34 -->
 
-20/1/22 13:29 
+20/1/22 13:29 Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021
 
+Entidad Local:
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2021** 
+10.34.251.71
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.4.1.1- 
+09-08-067-AA-000/ iCentelles 18620): vena
 
-10.34.251.71 
+ANEXO IB10. INTERESES Y RENDIMIENTOS DEVENGADOS (INGRESOS)
 
-### **ANEXO IB10. INTERESES Y RENDIMIENTOS DEVENGADOS (INGRESOS)** 
+Unidades: euros
 
-Unidades: euros 
+EJERCICIO DERECHOS INTERESES
+RECONOCIDOS NETOS DEVENGADOS
+1. Intereses de demora (concepto 393-cuenta 769) 4.654,64 4.654,64
+2. Intereses de títulos y valores (artículo 50-cuenta 761) 0,00 0,00
+3. Intereses de anticipos y préstamos concedidos (artículo 51-cuentas 762/763) 0,00 0,00
+4. Intereses de depósitos (artículo 52-cuenta 769) 0,00 0,00
+TOTAL 4.654,64 4.654,64
 
-|**E��������**|**D�������**<br>**����������� �����**|**I��������**<br>**����������**|
-|---|---|---|
-|1. Intereses de demora(concepto 393-cuenta 769)|4.654,64|4.654,64|
-|2. Intereses de títulosyvalores(artículo 50-cuenta 761)|0,00|0,00|
-|3. Intereses de anticiposy préstamos concedidos(artículo 51-cuentas 762/763)|0,00|0,00|
-|4. Intereses de depósitos(artículo 52-cuenta 769)|0,00|0,00|
-|**TOTAL**|**4.654,64**|**4.654,64**|
+En la columna Derechos reconocidos netos se recoge el importe que figure en la columna DERECHOS RECONOCIDOS NETOS incluyendo en cada apartado los conceptos o
+artículos indicados.
 
+En la columna de Intereses devengados se consignarà el saldo de las cuentas de ingresos correspondientes. En el caso de intereses de demora e intereses de depositos el
+importe a consignar serà la parte del saldo de la cuenta 769 que corresponda a cada uno de estos ingresos.
 
-En la columna **Derechos reconocidos netos** se recoge el importe que figure en la columna DERECHOS RECONOCIDOS NETOS incluyendo en cada apartado los conceptos o artículos indicados. 
-
-En la columna de **Intereses devengados** se consignará el saldo de las cuentas de ingresos correspondientes. En el caso de intereses de demora e intereses de depositos el importe a consignar será la parte del saldo de la cuenta 769 que corresponda a cada uno de estos ingresos. 
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoB10InteresesRendimientosDevengados.aspx 
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021/aspx/AnexoB 10InteresesRendimientosDevengados.aspx
 
 1/1
-

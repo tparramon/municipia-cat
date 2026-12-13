@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 1,
   "pagines": 18,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 10939
  },
  "documents": [
   {
@@ -355,15 +356,15 @@
    "url": "https://cido.diba.cat/normativa_local/340329",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_09_20090926_BOPL_20090926_036_036.pdf",
    "fitxer": "documents/PR-2011-57b9a1.md",
-   "pagines": 1,
-   "paraules": 941,
-   "sha256": "3d67c91d6c988b77",
-   "extraccio": "text-natiu",
+   "pagines": 2,
+   "paraules": 176,
+   "sha256": "0818b2be8a183427",
+   "extraccio": "mixt",
    "estat": "extret",
-   "error": null,
+   "error": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": 2,
    "motor": "3"
   },
   {
@@ -374,11 +375,11 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_09_20090926_BOPL_20090926_036_037.pdf",
    "fitxer": "documents/PR-2010-e2f80e.md",
    "pagines": 2,
-   "paraules": 1996,
-   "sha256": "8139f4a81de83c96",
-   "extraccio": "text-natiu",
+   "paraules": 159,
+   "sha256": "6691ae18c4e8d672",
+   "extraccio": "mixt",
    "estat": "extret",
-   "error": null,
+   "error": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,

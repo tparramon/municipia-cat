@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "43066",
+  "nom": "Garidells",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.elsgaridells.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 1,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-39c141",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2026-06-22",
+   "url": "https://cido.diba.cat/oposicions/19790542",
+   "pdf": "https://www.boe.es/boe/dias/2026/01/24/pdfs/BOE-A-2026-1704.pdf",
+   "fitxer": "documents/RP-2026-39c141.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "fd433a2a15a7eaee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-df8090",
+   "titol": "1 plaça de Peó de serveis",
+   "data": "2024-11-22",
+   "url": "https://cido.diba.cat/oposicions/16615765",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/16615765 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=974821&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-22d9ac",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-01-31",
+   "url": "https://cido.diba.cat/oposicions/13490292",
+   "pdf": "https://www.boe.es/boe/dias/2023/10/09/pdfs/BOE-A-2023-20834.pdf",
+   "fitxer": "documents/RP-2024-22d9ac.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "77b321198678a06d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

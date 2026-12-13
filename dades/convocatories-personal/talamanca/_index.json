@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "08277",
+  "nom": "Talamanca",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.talamanca.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 5,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 46,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2026-45fe8e",
+   "titol": "1 plaça d'Operari de brigada de manteniment polivalent. Pla local d'ocupació 2026",
+   "data": "2026-07-15",
+   "url": "https://cido.diba.cat/oposicions/21758833",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3957822",
+   "fitxer": "documents/CP-2026-45fe8e.md",
+   "pagines": 10,
+   "paraules": 3418,
+   "sha256": "e368f87a2f9ecccd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2026-b867ad",
+   "titol": "1 plaça d'Operari de brigada polivalent",
+   "data": "2026-06-16",
+   "url": "https://cido.diba.cat/oposicions/20719319",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3869138",
+   "fitxer": "documents/CP-2026-b867ad.md",
+   "pagines": 2,
+   "paraules": 561,
+   "sha256": "f105ee70c75a1450",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2026-448b07",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2026-04-22",
+   "url": "https://cido.diba.cat/oposicions/21455523",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3928492",
+   "fitxer": "documents/CP-2026-448b07.md",
+   "pagines": 2,
+   "paraules": 489,
+   "sha256": "77337ffefebca4d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2025-23c6e9",
+   "titol": "1 plaça d'Operari de brigada. Pla Local d'Ocupació 2025",
+   "data": "2025-07-08",
+   "url": "https://cido.diba.cat/oposicions/19588373",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780045",
+   "fitxer": "documents/CP-2025-23c6e9.md",
+   "pagines": 10,
+   "paraules": 3085,
+   "sha256": "6e15fea7b0884b0f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-d4449f",
+   "titol": "1 plaça de Tècnic mitjà",
+   "data": "2024-02-08",
+   "url": "https://cido.diba.cat/oposicions/13626935",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3362136",
+   "fitxer": "documents/CP-2024-d4449f.md",
+   "pagines": 22,
+   "paraules": 9431,
+   "sha256": "7d08b1108ef1148a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3"
+  }
+ ]
+}

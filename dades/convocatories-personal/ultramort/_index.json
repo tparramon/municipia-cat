@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17203",
+  "nom": "Ultramort",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.ultramort.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 27,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-0257e8",
+   "titol": "1 plaça d'Oficial de serveis múltiples",
+   "data": "2024-04-24",
+   "url": "https://cido.diba.cat/oposicions/16854814",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/28/2024280863.pdf",
+   "fitxer": "documents/CP-2024-0257e8.md",
+   "pagines": 14,
+   "paraules": 7607,
+   "sha256": "1a859dfe08de50a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-50c9f0",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2022-12-09",
+   "url": "https://cido.diba.cat/oposicions/14400446",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010629.pdf",
+   "fitxer": "documents/CP-2022-50c9f0.md",
+   "pagines": 12,
+   "paraules": 5072,
+   "sha256": "3774fc90dacc2351",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-947b45",
+   "titol": "2 places d'Auxiliar administratiu",
+   "data": "2022-05-24",
+   "url": "https://cido.diba.cat/oposicions/13187145",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/72/20227202861.pdf",
+   "fitxer": "documents/CP-2022-947b45.md",
+   "pagines": 1,
+   "paraules": 356,
+   "sha256": "b9fd99994f848e73",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

@@ -8,7 +8,7 @@ titol: "Informe dels resultats 2022"
 url: "https://www.sindic.cat/site/unitFiles/8537/Informe%20de%20transparencia_cat_mar%C3%A72022_def.pdf"
 pdf: "https://www.sindic.cat/site/unitFiles/8537/Informe%20de%20transparencia_cat_mar%C3%A72022_def.pdf"
 pagines: 168
-paraules: 51022
+paraules: 54579
 extraccio: "mixt"
 motor: "3"
 ---
@@ -4413,501 +4413,892 @@ S’informa de les incidències que s’han produït durant el treball de camp a
 
 <!-- pàgina 108 -->
 
-<u>�� ���� ��� !� �"#$"</u> <u><mark>%�&�'�($"�)"*"��$�+$,$*')�)-.��$�/+01�2#$�)"�)"$ +*$�)"�*3�$�"'�"$"*4�+�"$�$$+�5"#�+6</mark> 7*"</u> <mark>8�9 �:;� :�9�<�<;��=� ;� ���>?=��:�  :@��� �AB</mark> <u>C+0*(</u> ~~�~~ <mark>D$"�EF
-G3�)"$�
-E�)"�)""0#"3�)"�*3�.��$�/+01�2#$��#+H+("</mark> ~~� �~~ I*$"�
-J�K�L �� � M � JNO � M � ����:P?� �:�: �:�9 �QR=�   �A =� :�9�:�S� R� �9  ��9@��@��TUB <mark>JN
-O � M �:  �:�Q �A � <��:��?�P �� ;�A=�:�QR���A� V��R�  ?�9��L� �W :@�<��: �� : � � =��:�9 ��QR�9�  ?S :�;B</mark> <u>X-&�")*�$�/+0'$�)"�+$,$*')�)-.��$�/+01�2#$�"�0"Y )"�Z'*"�$6</u> <mark>7*" 8 ��: �9� �:;�V�� M� ����:P?��[��\  �:��  ?B</mark>
+Transparència 2021 :
+Informe d'avaluació del dret d'accés a la informació SINDIC
+
+EL DEFENSOR
+DE LES
+PERSONES
+
+Una administració accessible
+
+Hi ha un vincle directe a la sol-licitud d'accés a la informació pública des del
+portal de transparència, la seu electrònica o el lloc vveb propi2
+
+Criteris
+
+En aquesta pregunta s'accepta que hi hagi un vincle, sigui des del lloc vveb, el portal de
+transparència o la seu electrònica.
+
+Normativa
+
+B
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+govern
+
+Article 27 - Presentació de les sol-licituds
+
+27.1 Les sol-licituds d'accés a la informació pública es poden presentar per qualsevol mitjà, inclosos
+els electrònics, sempre que permetin deixar constància dels requisits a què fa referència l'article 26.
+
+27.2 Les sollicituds presentades per mitjans electrònics s'han de poder tramitar amb l'ús de la
+signatura electrònica, per mitjà d'un formulari electrònic senzill i fàcilment accessible que el Portal de
+la Transparència ha de posar a disposició dels ciutadans, o per qualsevol altre mitjà que s'estableixi
+per reglament.
+
+S'ha accedit al formulari de sol-licitud d'accés a la informació pública en menys
+de quatre clics2
+
+Criteris
+eo
+
+Es valora positivament que es pugui localitzar la sol-licitud d'accés a la informació pública de O a 3
+clics per fomentar l'accessibilitat.
 
 <!-- pàgina 109 -->
 
-<u>�� 
-�� � ��� </u> <mark>����� �!�"#$��$�%�!$&'��()!*$�+,($�)! !$&'��$-$�"#$.�/)�$�$01�(�2� �*�$-$�"#$�)�%�)!3* +#�!)*� 4�()!*$�$()!� *�!$$�+�)* � ��!)�(��) 4&��*�)!$5��!#$� �+#$.</mark> <u>67 </u> <mark>��89:;<8=>��;9��7?>�� @>�A���B7C�D?��?</mark> ~~�~~ <mark>E</mark> ~~� �~~ F �;G�H�I$J� �*�)*K*$$ � ;GL8M�)*K*$$ � 4%��*�$()!$J�+23*$��+) �+�+�*5)*�!$&-�$*)) *�*1$�!+��+!$� $0�)-$� *�$$��#�(�(#$�*4$*�NO. <mark>;GL;M�)*K*$$ �+ �+�!$&�*1$�4P� �+) �!$�!3�*42� �* $"�*1$�+�!$&-� 4�()!*$�*1$�Q$**�$�(-$*!�$3*��*�I)*�  *�/+#$�P� �+)�� $+)$$J� *�$ �)�+�*5)*�*�!$&-��43*$0$ +�"*!.</mark> <u>R�S�
-�B7
-�� 
-�TA���B7C�D?�UVFWXY ZB</u> <mark>�5*)�+)$$5!��*4[ !$$$J�$"$��()!*$� �)*K*$$ � 4%��*�$()!$J +23*$.</mark> <u>67 </u> <mark>��89:;<8=>��;9��7?>�� @>�A���B7C�D?��?</mark> ~~�~~ <mark>E</mark> ~~� �~~ F �;G�H�I$J� �*�)*K*$$ � ;GL;M�)*K*$$ �+ �+�!$&�*1$�4P� �+) �!$�!3�*42� �* $"�*1$�+�!$&-� 4�()!*$�*1$�Q$**�$�(-$*!�$3*��*�I)*�  *�/+#$�P� �+)�� $+)$$J� *�$ �)�+�*5)*�*�!$&-��43*$0$ +�"*!.
+2) La sol-licitud es pot presentar per via electrònica2
+
+Criteris
+
+En aquest cas, es tracta de manera genèrica, tant si és mitjançant un formulari específic com
+mitjançant una instància genèrica. Tot i això, fer ús de la instància genèrica no és recomanable
+perquè molts d'aquests formularis informen del termini per resoldre de tres mesos, fet que no
+s'ajusta a la normativa en matèria de transparència.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 27 - Presentació de les sol-licituds
+
+27.1 Les sol-licituds d'accés a la informació pública es poden presentar per qualsevol mitjà, inclosos
+els electrònics, sempre que permetin deixar constància dels requisits a què fa referència l'article 26.
+
+27.2 Les sollicituds presentades per mitjans electrònics s'han de poder tramitar amb l'ús de la
+signatura electrònica, per mitjà d'un formulari electrònic senzill i fàcilment accessible que el Portal de
+la Transparència ha de posar a disposició dels ciutadans, o per qualsevol altre mitjà que s'estableixi
+per reglament.
+
+Hi ha un formulari de sol-licitud d'accés a la informació pública (SAIP)
+específic2
+
+Criteris
+
+Es valora positivament que l'Administració tingui un formulari de sol-licitud d'accés a la informació
+pública.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 27 - Presentació de les sol-licituds
+
+27.2 Les sollicituds presentades per mitjans electrònics s'han de poder tramitar amb l'ús de la
+signatura electrònica, per mitjà d'un formulari electrònic senzill i fàcilment accessible que el Portal de
+la Transparència ha de posar a disposició dels ciutadans, o per qualsevol altre mitjà que s'estableixi
+per reglament.
 
 <!-- pàgina 110 -->
 
-<u>�� 
-������� � ��</u> <mark>� �!"#"$%&#�'(%�%�$"#)*�%%+# ,&"+-�##�"�% �%�! %.% %&#-�&�"/("�01&"+-�"�'(%�0"&. $" 2%�$"#)&�! %%&+"�!% �!2% �. $( �%�# *$"#3</mark> <u>�� �4�
-��5
-  �4���67
- ��5
-  </u> <mark>80%&#%&%&�+$��$%( %�20"2%&#"."++"9�2%�&"%�:";<�=�0>2?@A�B,:"�$:� %/"# %�#%%$*#"+�:# %&��2#�2%�+2(+"##�2%�CD>�"�&1$% �2%�# /%#�&"#* "E�%�"#%$�2%�?F%�G>D�2%�&"% :*"+-�$:� %/"# %�:#�%&�0%&"$%&#�20(&�+2"�!% �+  %(�!#��2$"+""�2%��!% & ((* "-�"�##�%�"#%$%�! %"#�20+ 2�$:�%�'(%�%!%+"."+�%�+!H#�>>�2%�I%/$%&# JKLMNLKO-�20"2%&#"."++"9�"�% %"�2%�+&."&P3</mark> <u>Q R</u> <mark>S �TUVWVXY��Z��Y��� [��� ����</mark> ~~� � �~~ \ �]^�_�I%'(""#�2%��`"+"#(2�20++a� ]^bXbc�G%�'(%�.��0! ##�=�2%�0 #"+%�Nd3K�2%��e%"�KJMNLKO-�2%�NJ�2%�2%%$: %-��`"+"#(2 f�2%�+&#%&" ��"2%&#"##�2%��!% &�`"+"#&#3�e%�`"+"#(2�&,&"$%�&�+$!%";%&�'(%# %'(""#3 \ �]]�_�>2%&#"##�2%��!% &�`"+"#&#�20"&. $+"9� ]]bge�"2%&#"##�2%��!% &�`"+"#&#�'(%�! %%&#"��`"+"#(2�20++a��# a�2%�$"#)& %%+# ,&"+�0+ %2"#-�%&# %�20# %-�$"#)&P&#�%�$%+&"$%�20"2%&#"."++"9�'(%�0f/"&�!#� 2"!"+"9�!% ���# $"#+"9�2%�%�`"+"#(2��+$(&"++"&�2%�! +%2"$%&#-�%%&#�(."+"%&# 02$""9�2%�$%+&"$%�20"2%&#"."++"9�:#�%&�(&� %/"# %� 2"& "�20(( "��'(%�! %%";%&�% (( "�20(&%�+ %2%&+"�2%�&"%�2%�%/( %##�:";-�20+ 2�$:�%�+ "#% "�%#:% #��0'(%$ D+"&�2%�8%/( %##3
+La sol-licitud d'accés a la informació pública es pot presentar de manera
+presencial2
+
+Criteris
+
+Es valora positivament que el mitjà electrònic, tot i ser el preferent, no sigui l'únic, i que s'informi
+dels mitjans presencials per poder formular el tràmit.
+
+La identificació compleix mesures de seguretat baixa d'acord amb l'Esquema
+nacional de seguretat2
+
+Criteris
+
+S'entenen com a mesures d'identificació de nivell baix: a) l'IdCAT Mòbil amb registre telemàtic basat
+en la data de caducitat del DNI i número de targeta sanitària, el sistema de CIiQve PIN de nivell
+bàsic, amb registre basat en l'enviament d'un codi per correu postal al domicili de la persona
+usuària, i tots els sistemes previstos d'acord amb el que especifica el capítol II del Reglament
+910/2014, d'identificació i serveis de confiança.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 54 - Requisits de la sol-licitud d'accés
+
+54.1.a) Pel que fa a l'apartat a) de l'article 26.1 de la Llei 19/2014, del 29 de desembre, la sol-licitud
+ha de contenir la identitat de la persona sol:licitant. Les sol-licituds anònimes no compleixen aquest
+requisit.
+
+Article 55 - Identitat de la persona sol-licitant d'informació
+
+55.3 La identitat de la persona sol:licitant que presenti la sol-licitud d'accés a través de mitjans
+electrònics s'acredita, entre d'altres, mitjançant els mecanismes d'identificació que s'hagin posat a
+disposició per a la tramitació de les sol-licituds o comunicacions del procediment, essent suficient
+l'admissió de mecanismes d'identificació basats en un registre ordinari d'usuaris o que proveeixen els
+usuaris d'unes credencials de nivell de seguretat baix, d'acord amb els criteris establerts a l'Esquema
+Nacional de Seguretat.
 
 <!-- pàgina 111 -->
 
-<u>��� �
-���
-</u> <mark>���� !�"�#��$�%&$'</mark> ~~<u>(
-)</u>~~ <mark>*  �+,-.-/0� �1� �2  0� �
-�
-34
-53
-�� � �6
-�
-�
-�32
-7</mark> ~~�~~ <mark>48</mark> ~~� �~~ 9 �:;�<�=>��� !�?!!@� :;ABAC�D� !�?!!@���"E$!F�GH%!�"�IG�"�J!F�>�KE>�?"$L� E$�%�?%"!F���"E$!F� !M�"�E""�K$N!"��J�G$"F'�O %"�IPM��"�� !�?!!@��$"��G$!"��$!F��G$"� !"�E !"$��J!F���KE!!F���E"��?!!@���"E$!F�GH%!M�?P$&" !G"M�"��$!F�>�GM�#��J$��J�G"$!F�%�$�$� "$�!"!$$"M��!'
+2) El motiu de la sol-licitud és obligatori2
+
+Criteris
+El motiu de la sol-licitud no ha de ser obligatori.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+
+pública
+
+Article 54 - Requisits de la sol-licitud d'accés
+
+54.3.c) La sol/licitud d'accés a la informació pública no exposi una motivació que justifiqui l'interès a
+satisfer amb l'obtenció de la informació sol-licitada, ni fonamenti jurídicament la seva pretensió. No
+obstant això, si en la sol-licitud d'accés o durant el procediment de tramitació la persona sollicitant fa
+constar la motivació o la justificació de la finalitat de l'accés a la informació pública, l'òrgan
+competent, en la resolució que adopti, ha de motivar la seva ponderació amb altres drets o
+interessos concurrents, Si escau.
 
 <!-- pàgina 112 -->
 
-<u>�� 
-���</u> <u><mark>���������</mark> !</u> <mark>"�#$
+Una administració eficaç i resolutiva
 
-�%� %
-%&
-�'�(
-)#* %�)��%� %
-%&
-+�,-*%�$# 
-�#�.�%
-%/ � %� %#)�%�%)�01�%�'/2)�%34%5�&% 6�&#�% �
-#&)%%/ +</mark> <u>78</u> <mark>�9:;<=9>?��<:��8@?��A?����8�B@��@</mark> ~~�~~ <mark>C</mark> ~~� �~~ D�<E�F�G %%
-�%�)%�#)H)
-*� <EIJ��K%3�& %%�)�#)H)
-*5�('�%�#$
- �)�#)H)
-�)� %
-%&
-�%�)�#)H)
-* 
-�%)��%� %
-%&
-5�)(6 3� %&#2)%�%� %#) %L)5�)��/M�&% �� %#) %��) &% #� %&#2)%�%�)� 
-+ �N�O;<=<9?��:��@?�@��A����P���8 B@� � D�JQ�F�R%
-%&
-�%�)�#)H)
-*� JQI9"�*�($# 
-�'�%�#$
- �)� %
-%&
-�%�)�#)H)
-*��-*S�$� %$% S
-�)( 
-)%�TU+V %�)�")%�0WXT10Y5�%)�TW�%�%%2 %5��%)�%*�%�'/2)�%34%��)��%�-*S�) #)H)
-*�'3�3*�% �%�%)� %3 %�%)%
- 6
-�%�)( 
-�&Z2)
-�#�# 3% #&%%�&% �  L)5� %�-*%�)� %#)*
-�%�)�#)H)
-*�(
+2) La notificació de recepció conté el dia de la recepció2
 
-.�%�
-�2�%)� 
-*  (-*%�% �%�%*�%�'/2)+ JQI<"�#$
+Criteris
 
-�%� %
-%&
-�'�%�
-#% �)��%�-*S�)�#)H)
-*�'�3*�% �%�%) %3 %�%)%
- 6
-�%�)( 
-�&Z2)
-�#�# 3%�
-#&%%�&% �  L)5�)(6 3 #&%%�&% � %#) %5�)��/M�&% � %#) %��#$
- �)� %#)*
-5�)�*��)�&% # %&#2)%�%�)� 
-5�M[�
-#�%)�%$%
-%�-*%�&*3*�& #* �%)�)%
-� *��) $# 
-� %)K�)� %
-* #�-*%�%
-3*�
-# �*�%K%*)�
-%�& %*&%5�(
-# �2�%)�-*% &#�)( 
-)%�U0+Y+2\�(-*%�%
- %+
+La notificació de recepció ha d'incloure la data de recepció. Aquesta informació no és necessària si
+es resol en els 10 dies hàbils seguents, però pot ser complementària.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 27 - Presentació de les sol-licituds
+
+27.5 Una vegada presentada la sol-licitud, s'ha de notificar al sol-licitant la recepció de la sol-licitud
+indicant el dia de recepció, l'òrgan responsable de resoldre-la, la data màxima per a resoldre i la
+persona responsable de la tramitació.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 56 - Recepció de la sol-licitud
+
+56.1 La unitat d'informació ha de notificar la recepció de la sol-licitud a què fa referència l'article 27.5
+de la Llei 19/2014, del 29 de desembre, dins dels deu dies hàbils seguents a la data en què la
+sol-licitud hagi tingut entrada en el registre electrònic de l'administració pública o organisme
+competent per tramitar-la, tret que la resolució de la sol-licitud d'accés es dicti abans del transcurs
+d'aquest termini de deu dies hàbils.
+
+56.2 La notificació de recepció ha de contenir la data en què la sol-licitud ha tingut entrada en el
+registre electrònic de l'administració pública o organisme competent per tramitar-la, l'òrgan
+competent per resoldre, la data màxima per resoldre i notificar la resolució, la unitat i la persona
+responsable de la tramitació, així com els efectes que pugui produir el silenci administratiu i la
+informació relativa als recursos que escaiguin contra un eventual acte presumpte, d'acord amb el que
+disposa l'article 71.4.b) d'aquest decret.
 
 <!-- pàgina 113 -->
 
-<u>�� �
-� ����
-�
-</u> <mark>� �!"�#""$ �%�!&'(#"�'&)#*�#"+$+,'"�!"�#"+'!#"-�./("+�#0 ��1+ ""++2#�+�"+�#"+'�"�"'+�34�!"+�%2,'+�+"*5"+6�$"#)�$�+"#�0$'"0"2#-</mark> <u>789</u> <mark>��:;<=>:?@�
-�=;�
-�
-8@�
-�A@����8 �B��</mark> ~~�~~ <mark>9</mark> ~~� �~~ C�=D�E�F#"+" �!"�'"+�+'G'(!+� =DHIJ�K"*!�$#"+"!�'�+'G'(!6�+&%�!"�#�'�+'G'�'�#""$ �!"�'�+'G'(! !�"'�!�!"�#""$ 6�'&)#*�#"+$+,'"�!"�#"+'!#"L'6�'�!�02M0�$"#��#"+'!#"��' $"#+�#"+$+,'"�!"�'�#0 - �N�O<=>=:@�
-�;�
-�@���A���
-�
-���8 B� � C�IP�E�Q""$ �!"�'�+'G'(!� IPH:�(�!&#0 �%�!"�#�'�#""$ �!"�'�+'G'(!��/(R��#""#R�'&#'"�ST-U !"�'�'"�3VWS43X6�!"'�SV�!"�!"+"0,#"6�!+�!"'+�!"(�!"+�%2,'+�+"*5"+��'�!�"�/(R�' +'G'(!�%*�*(�"#!�"�"'�#"*+#"�"'"#)�!"�'&!0+# �$Y,'��#*+0" 0$""�$"#�#0#L'6�#"�/("�'�#"+'( �!"�'�+'G'(!�!&1+�"+�!�,+�!"'�#+(#+ !&/("+�"#0�!"�!"(�!"+�%2,'+IPH=� �!"�#""$ �%�!"�"#�'�!�"�/(R�'�+'G'(!�%�*(�"#!�"�"' #"*+#"�"'"#)�!"�'&!0+# �$Y,'��#*+0"�0$""�$"#�#0#L'6�'&)#* 0$""�$"#�#"+'!#"6�'�!�02M0�$"#�#"+'!#"��#�'�#"+'( 6�'�(��'�$"#+ #"+$+,'"�!"�'�#0 6�MZ�0�"'+�"""+�/("�$(*(�$#!(#�"'�+'"�!0+#(��' #0 �#"'K�'+�#"(#++�/("�"+*(�#�(�"K"('�"�$#"+(0$"6�!&#!�0,�"'�/(" !+$+�'&#'"�T3-X-,[�!&/("+�!"#"-
+2) La notificació de recepció conté l'Òrgan responsable de resoldre2
+
+Criteris
+
+La notificació de recepció ha d'incloure l'òrgan responsable de resoldre. Aquesta informació no és
+necessària si es resol en els 10 dies hàbils seguents, però pot ser complementària.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 27 - Presentació de les sol-licituds
+
+27.5 Una vegada presentada la sol-licitud, s'ha de notificar al sol-licitant la recepció de la sol-licitud
+indicant el dia de recepció, l'òrgan responsable de resoldre-la, la data màxima per a resoldre i la
+persona responsable de la tramitació.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 56 - Recepció de la sol-licitud
+
+56.1 La unitat d'informació ha de notificar la recepció de la sol-licitud a què fa referència l'article 27.5
+de la Llei 19/2014, del 29 de desembre, dins dels deu dies hàbils seguents a la data en què la
+sol-licitud hagi tingut entrada en el registre electrònic de l'administració pública o organisme
+competent per tramitar-la, tret que la resolució de la sol-licitud d'accés es dicti abans del transcurs
+d'aquest termini de deu dies hàbils.
+
+56.2 La notificació de recepció ha de contenir la data en què la sol-licitud ha tingut entrada en el
+registre electrònic de l'administració pública o organisme competent per tramitar-la, l'òrgan
+competent per resoldre, la data màxima per resoldre i notificar la resolució, la unitat i la persona
+responsable de la tramitació, així com els efectes que pugui produir el silenci administratiu i la
+informació relativa als recursos que escaiguin contra un eventual acte presumpte, d'acord amb el que
+disposa l'article 71.4.b) d'aquest decret.
 
 <!-- pàgina 114 -->
 
-<u>�� �
-� ���
-���
-</u> <mark>�� !�"!!#�$� %&'"!�&� �()*(�#!"�"!+& "!,�-.'!+�"(��/+ !!++)"�+�!+�"!+&�!�!&+�01� !+�$)2&+�+!34!+5�#!"6�#�+!"�(#&!(!)",</mark> <u>78</u> <mark>��9:;<=9>?�
-�<:�
-�
-@?�
-�A?���� �B@��@</mark> ~~�~~ <mark>C8</mark> ~~� �~~ D�<E�F�G"!+!� !�&!+�+&H&' +� <EIJK�L!3 �#"!+! �&�+&H&' 5�+%$� !�"�&�+&H&�&�"!!#� !�&�+&H&'  �!&� � !�"!!#5�&%6"3�"!+#+2&!� !�"!+& "!M&5�&� �()*(�#!"��"!+& "!��& #!"+�"!+#+2&!� !�&�"(, �N�O;<=<9?�
-�:�
-�@?�@��A���
-�
-P��� B@� � D�JQ�F�R!!#� !�&�+&H&' � JQI9�'� %"(�$� !�"�&�"!!#� !�&�+&H&' ��.'S��"!!"S�&%"&!�TU,V !�&�&!�0WXT10Y5� !&�TW� !� !+!(2"!5� +� !&+� !'� !+�$)2&+�+!34!+��&� �!�.'S�& +&H&' �$3�3'�!" �!�!&�"!3+"!�!&!"6� !�&% (+"�#Z2&��"3+(! (#!!�#!"�"("M&5�"!�.'!�&�"!+&'� !�&�+&H&' � %/+�!+� �2+� !&�"+'"+ %.'!+�!"(� !� !'� !+�$)2&+, JQI<�� !�"!!#�$� !�!"�&� �!�.'S�&�+&H&' �$�3'�!" �!�!& "!3+"!�!&!"6� !�&% (+"�#Z2&��"3+(!�(#!!�#!"�"("M&5�&%6"3 (#!!�#!"�"!+& "!5�&� �()*(�#!"�"!+& "!��"�&�"!+&'5�&�'��&�#!"+ "!+#+2&!� !�&�"(5�*[�(�!&+�!!!+�.'!�#'3'�#" '"�!&�+&!� (+"'��& "(�"!&L�&+�"!'"++�.'!�!+3'�"�'�!L!'&�!�#"!+'(#!5� %" �(2�!&�.'! +#+�&%"&!�U0,Y,2\� %.'!+� !"!,
+2) La notificació de recepció conté la data màxima per resoldre2
+
+Criteris
+
+La notificació de recepció ha d'incloure la data màxima per resoldre. Aquesta informació no és
+necessària si es resol en els 10 dies hàbils seguents, però pot ser complementària.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 27 - Presentació de les sol-licituds
+
+27.5 Una vegada presentada la sol-licitud, s'ha de notificar al sol-licitant la recepció de la sol-licitud
+indicant el dia de recepció, l'òrgan responsable de resoldre-la, la data màxima per a resoldre i la
+persona responsable de la tramitació.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 56 - Recepció de la sol-licitud
+
+56.1 La unitat d'informació ha de notificar la recepció de la sol-licitud a què fa referència l'article 27.5
+de la Llei 19/2014, del 29 de desembre, dins dels deu dies hàbils seguents a la data en què la
+sol-licitud hagi tingut entrada en el registre electrònic de l'administració pública o organisme
+competent per tramitar-la, tret que la resolució de la sol-licitud d'accés es dicti abans del transcurs
+d'aquest termini de deu dies hàbils.
+
+56.2 La notificació de recepció ha de contenir la data en què la sol-licitud ha tingut entrada en el
+registre electrònic de l'administració pública o organisme competent per tramitar-la, l'òrgan
+competent per resoldre, la data màxima per resoldre i notificar la resolució, la unitat i la persona
+responsable de la tramitació, així com els efectes que pugui produir el silenci administratiu i la
+informació relativa als recursos que escaiguin contra un eventual acte presumpte, d'acord amb el que
+disposa l'article 71.4.b) d'aquest decret.
 
 <!-- pàgina 115 -->
 
-<u>�� �
-� ����
-��
-</u> <mark>�� �!  "�#�$%&! � %�' �(� %�'% �)'!&*�+,& '�!) �-'�  ''.!�'� '�! '%� � %'�' /0 '�12� '�#.3%'4�" !5�"�' !�)"% ) .!*</mark> <u>67</u> <mark>8�9:;<;=>�
-�?�
-�@>�@��A���
-�
-B���</mark> ~~�~~ <mark>C@</mark> ~~� �~~ D�EF�G�H  "� �%�'%I%&� EFJ=�&�$!)�#� �!�%�!  "� �%�'%I%&��,&K��!  !K�%$!% �LM*N �%�% �1OPL21Q4� %�LO� � ' )3! 4�'� %'� &� '�#.3%'�' /0 '��%�� �,&K�% '%I%&�#/�/&� !� � %�! /'! � % !5� �%$)'!�"R3%��!/') )"  �" !�!)!S%4�! �,& �%�! '%&� �%�'%I%&�$-'� '��3'� %�!'&!' $,& '� !)� � &� '�#.3%'* EFJ;�� �!  "�#� � !�%�� �,&K�%�'%I%&�#�/&� !� � % ! /'! � % !5� �%$)'!�"R3%��!/') �)"  �" !�!)!S%4�%$5!/ )"  �" !�! '%! 4�%��).T)�" !�! '%! ��!�%�! '%&4�%�&��%�" !' ! '"'3% � �%�!)4�TU�)� %'�   '�,& �"&/&�"!&!� %�'% �)'!&��% !)�! %(�%'�! &!''�,& � '/&�!�&� ( &%� �"! '&)" 4�$!�)3� %�,& '"'�%$!% �M1*Q*3V�$,& '� ! *
+2) La notificació de recepció conté el sentit del silenci administratiu2
+
+Criteris
+
+La notificació de recepció ha d'incloure el sentit davant del silenci administratiu. Aquesta informació
+no és necessària si es resol en els seguents 10 dies hàbils, però pot ser complementària.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+
+pública
+
+Article 56 - Recepció de la sol-licitud
+
+56.1 La unitat d'informació ha de notificar la recepció de la sol-licitud a què fa referència l'article 27.5
+de la Llei 19/2014, del 29 de desembre, dins dels deu dies hàbils seguents a la data en què la
+sol-licitud hagi tingut entrada en el registre electrònic de l'administració pública o organisme
+competent per tramitar-la, tret que la resolució de la sol-licitud d'accés es dicti abans del transcurs
+d'aquest termini de deu dies hàbils.
+
+56.2 La notificació de recepció ha de contenir la data en què la sol-licitud ha tingut entrada en el
+registre electrònic de l'administració pública o organisme competent per tramitar-la, l'òrgan
+competent per resoldre, la data màxima per resoldre i notificar la resolució, la unitat i la persona
+responsable de la tramitació, així com els efectes que pugui produir el silenci administratiu i la
+informació relativa als recursos que escaiguin contra un eventual acte presumpte, d'acord amb el que
+disposa l'article 71.4.b) d'aquest decret.
 
 <!-- pàgina 116 -->
 
-<u>�� �
-� �����
-�</u> <mark>�� !"#$�%�&$�'"!$�"'!$(&�$�$�$$�'"!$��% )$%$�)!# $��% )$(&�*'+�,+-�"'!$(&�%�&$�$�.,./+</mark> <u>01</u> <mark>��23456278�
-�53�
-�
-8�
-�98���� �:��</mark> ~~�~~ <mark>;1</mark> ~~� �~~ <�5=�>�?"$)@�%�&�!&A&)%� 5=BCD$�EF$%$�'"$%$�&$�!&A&)%G�H$�%�! )$"�$&�!&A&)$�&$�")')@�%�&$�!&A&)% %)$�&�%$�%�")')@G�&I"F$�"'!$(&�%�"!&%"J&$G�&$�%$$�#K,#$�'"�$�"!&%"��&$ '"!$�"'!$(&�%�&$�"$#$)@+ �L�M456528�
-�3�
-�8���9���
-�
-N��� :� � <�CO�>�P)')@�%�&$�!&A&)%� COB2Q$�$�% !"#$)@�H$�%�! )$"�&$�")')@�%�&$�!&A&)%�$�R� $�" "R)$�&$")&�ST+U %�&$�Q&�VWXSYVZG�%&�SW�%�%#("G�%�%&�%�%�HK(&�F[�$�&$�%$$��R�&$ !&A&)%�H$F�F�"$%$��&�"F"�&)"I)�%�&$%#"$)@�'\(&)$�!�!"F$# )!#'�'"�"$#$"J&$G�"��&$�"!&)@�%�&$�!&A&)%�%$))��%)�$($�%&�"$)" %$�"#�%�%�%�HK(&+ COB5Q$�! )$)@�%�")')@�H$�%�)!"�&$�%$$��R�&$�!&A&)%�H$�F�"$%$��& "F"�&)"I)�%�&$%#"$)@�'\(&)$�!�!"F$#�)!#'�'"�"$#$"J&$G�&I"F$ )!#'�'"�"!&%"G�&$�%$$�#K,#$�'"�"!&%"��! )$"�&$�"!&)@G�&$�$��&$�'"!$ "'!$(&�%�&$�"$#$)@G�$,]�)!#�&� )��'F�'"!%"�&�&)�$%#"$��&$  !"#$)@�"&$E$�$&�")"!��)$F�)!"$��E$&�$)�'"#'G�%$)!"%�$#(�&� %'!$�&$")&�TV+Z+(/�%$�%)"+
+2) La notificació de recepció conté la persona responsable de tramitar2
+
+Criteris
+
+S'entén que s'informa de la persona responsable tant quan aquesta persona és identificada com
+quan és identificable (p. ex.: responsable de la unitat "x").
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 27 - Presentació de les sol-licituds
+
+27.5 Una vegada presentada la sol-licitud, s'ha de notificar al sol-licitant la recepció de la sol-licitud
+indicant el dia de recepció, l'òrgan responsable de resoldre-la, la data màxima per a resoldre i la
+persona responsable de la tramitació.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 56 - Recepció de la sol-licitud
+
+56.1 La unitat d'informació ha de notificar la recepció de la sol-licitud a què fa referència l'article 27.5
+de la Llei 19/2014, del 29 de desembre, dins dels deu dies hàbils seguents a la data en què la
+sol-licitud hagi tingut entrada en el registre electrònic de l'administració pública o organisme
+competent per tramitar-la, tret que la resolució de la sol-licitud d'accés es dicti abans del transcurs
+d'aquest termini de deu dies hàbils.
+
+56.2 La notificació de recepció ha de contenir la data en què la sol-licitud ha tingut entrada en el
+registre electrònic de l'administració pública o organisme competent per tramitar-la, l'òrgan
+competent per resoldre, la data màxima per resoldre i notificar la resolució, la unitat i la persona
+responsable de la tramitació, així com els efectes que pugui produir el silenci administratiu i la
+informació relativa als recursos que escaiguin contra un eventual acte presumpte, d'acord amb el que
+disposa l'article 71.4.b) d'aquest decret.
 
 <!-- pàgina 117 -->
 
-<u>�� �
-� ��� ��</u> <mark>�� !�"!!#�$� !�!"�"%�&'"!�!(&�"!)"&&�*)!�!&�# !�"%)("+</mark> ~~<u>,-</u>~~ <mark>.�/012134�
-�5�
-�4���6���
-�
-7���</mark> ~~�~~ <mark>8</mark> ~~� �~~ 9�:;�<�=!!#� !�(�&(>() � :;?3�)� @"%�$� !�"�(�"!!#� !�(�&(>() ��*)A��"!!"A�(@"(!�BC+D !�(�(!�EFGBHEIJ� !(�BF� !� !&!%'"!J� &� !(&� !)� !&�$K'(&�&!LM!&��(� �!�*)A�( &(>() �$L�L)�!" �!�!(�"!L&"!�!(!"N� !�(@ %&"�#O'(��"L&%! %#!!�#!"�"%"P(J�"!�*)!�(�"!&()� !�(�&(>() � @Q&�!&� �'&� !(�"&)"& @*)!&�!"%� !� !)� !&�$K'(&+ :;?1�� !�"!!#�$� !�!"�(� �!�*)A�(�&(>() �$�L)�!" �!�!( "!L&"!�!(!"N� !�(@ %&"�#O'(��"L&%!�%#!!�#!"�"%"P(J�(@N"L %#!!�#!"�"!&( "!J�(� �%KR%�#!"�"!&( "!��"�(�"!&()J�(�)��(�#!"& "!&#&'(!� !�(�"%J�RS�%�!(&�!!!&�*)!�#)L)�#" )"�!(�&(!� %&")��( "%�"!(T�(&�"!)"&&�*)!�!&L)�"�)�!T!)(�!�#"!&)%#!J� @" �%'�!(�*)! &#&�(@"(!�CE+I+'U� @*)!&� !"!+
+2) La notificació de recepció conté la informació sobre recursos2
+
+Criteris
+La notificació de recepció ha de contenir informació sobre els recursos que es poden formular.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+
+pública
+
+Article 56 - Recepció de la sol-licitud
+
+56.1 La unitat d'informació ha de notificar la recepció de la sol-licitud a què fa referència l'article 27.5
+de la Llei 19/2014, del 29 de desembre, dins dels deu dies hàbils seguents a la data en què la
+sol-licitud hagi tingut entrada en el registre electrònic de l'administració pública o organisme
+competent per tramitar-la, tret que la resolució de la sol-licitud d'accés es dicti abans del transcurs
+d'aquest termini de deu dies hàbils.
+
+56.2 La notificació de recepció ha de contenir la data en què la sol-licitud ha tingut entrada en el
+registre electrònic de l'administració pública o organisme competent per tramitar-la, l'òrgan
+competent per resoldre, la data màxima per resoldre i notificar la resolució, la unitat i la persona
+responsable de la tramitació, així com els efectes que pugui produir el silenci administratiu i la
+informació relativa als recursos que escaiguin contra un eventual acte presumpte, d'acord amb el que
+disposa l'article 71.4.b) d'aquest decret.
 
 <!-- pàgina 118 -->
 
-<u>���� 
-�� 
-� ��
+2) S'ajusta a la llei la resolució de la informació sol:licitada2
 
-�
+Criteris
 
-</u> <mark>� !�"#$%#&!�'&(")!*�!#!'"�!��&#!+'),�!'!���#����"+)& #!-#&�#�.'#!!�"&&#&!�/!�%#&��01234�5�.'#!�!#*�!#�6+&#�+�+78!�#! !%#)#!�9+&7!*�!,�#!�7#&!4�:'�#!�&7#�'�&#!+'),�"#!#!7;&�+�' "7!!,*�#!�6#&9)�.'#�#!<'�7+6"�#�#!�(7!�+�#!�)'!#!�""7!!,*�#&%&#"#! &#!&)67#4�3#&�)+&*�+�#!�6+&�!��&#!+'),�!'!�#!&)7#�!�)&#&!�"#��0123� #!�&-'!�#�%)),�"#!�(7!��#!�)'!#!�""7!!,*��.'#�#$)#"&��9'),�"6'), "#�)+7%7#�"#��=#4</mark> <u>>
-?</u> <mark>@ 
-�ABCDEAFG� �DB� �  H G� �IJ
-G�K���
+Mitjançant l'anàlisi d'experts jurídics, s'estudia si la resolució s'ajusta a la llei i a la doctrina
+establerta en aquests darrers anys per la GAIP. En aquest sentit, se'n valoren no només els
+aspectes formals, sinó els materials. Quan es tramet una resolució desestimatòria o una
+inadmissió, es verifica que estigui motivada en els límits o les causes d'inadmissió, interpretades
+restrictivament. Per contra, no es valora Si la resolució s'ajusta estrictament als criteris de la GAIP i
+els tribunals en l'aplicació dels límits i les causes d'inadmissió, ja que excediria la funció d'avaluació
+de compliment de la Llei.
 
-�ILH
-�
-�H</mark> ~~�~~ <mark>M? </mark> ~~� �~~ N
- �DE�O�3&)%!�<##&!� DEPA5�"&#�"Q))8!���9+&7),�%R-)�#!�<&#$��+#!�#!�%#&!+#!*�"Q)+&"�7-�#�.'# #!-#$�.'#!�#4�5�"&#�"Q))8!���9+&7),�%R-)�+78!�%+�8!!#&�"##<�+�&#!&<�%#& #!�)'!#!�#$%&#!!7#�#!-#&#!�%#&�#!�#!4 DEPD=#!�7)+!�#<!��"&#�"Q))8!���9+&7),�%R-)�S�"Q8!!#&�%)"#!�"Q)+&"�7'&�9*�#�#�)+7%#�#!�)&)'7! )#!�"#�)"�)!�)+)&#*�!QS�"Q#&%&#&�!#7%&# &#!&)67#�#�-##9)�"Q.'#!�"&#��+�#!�%+"#�7%&�%#&�+<4 DEPT3#&��%)&�(7!��"&#�"Q))8!���9+&7),�%R-)*�Q1"7!&),�+�"!%+!�"#�%+#! "!)&#)+��S�"Q")&�#�)"�)!�#!�7+'!�.'#�S+�'!9.'#4�5��7+6),�)�#$%)&�# (7�.'#�!Q%)��&+&�"#<'"7#�#!�)'!#!�.'#�#�9+7##�Q%)),4 DEPF5!�(7!��"&#�"Q))8!���9+&7),�%R-)�!QS�"Q%)&�"Q)+&"�7-�#!�%&)%! "Q<'��"Q#&")),�"#�Q&-&&#4 DEPU5�"&#�"Q))8!���9+&7),�%R-)�#!�<&#$�"Q)+&"�7-�#�.'#�#!-#$�.'#!�#*� #!%#)(9)7#�%#&�7 �"#!�!&'7#!�.'#�#!-#$�#�)%(+�2V�"Q.'#!�(+4 N
- �DB�O�2"7!!,�"#�!+W)'"!� DBPT=�"7!!,�"#�!+W)'"!�S�"Q8!!#&�7+6"��)+7')"��!+W)4 N
- �TF�O�X#!+'),� TFPFPY=#!�.'#�"#!#!7#�+7#�+�%&)7#��!+W)'"4
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 20 - Principis generals
+
+20.1 El dret d'accés a la informació pública es garanteix a totes les persones, d'acord amb el que
+estableix aquesta llei. El dret d'accés a la informació pública només pot ésser denegat o restringit per
+les causes expressament establertes per les lleis.
+
+20.2 Les limitacions legals al dret d'accés a la informació pública han d'ésser aplicades d'acord amb
+llur finalitat, tenint en compte les circumstàncies de cada cas concret, s'han d'interpretar sempre
+restrictivament en benefici d'aquest dret i no es poden ampliar per analogia.
+
+20.3 Per a aplicar límits al dret d'accés a la informació pública, l'Administració no disposa de potestat
+discrecional i ha d'indicar en cada cas els motius que ho justifiquen. En la motivació cal explicitar el
+límit que s'aplica i raonar degudament les causes que en fonamenten l'aplicació.
+
+20.4 Els límits al dret d'accés a la informació pública s'han d'aplicar d'acord amb els principis
+d'igualtat i d'interdicció de l'arbitrarietat.
+
+20.5 El dret d'accés a la informació pública es garanteix d'acord amb el que estableix aquesta llei, i
+específicament per mitjà dels instruments que estableix el capítol IV d'aquest títol.
+
+Article 29 - Inadmissió de sol-licituds
+29.3 La inadmissió de sol-licituds ha d'ésser motivada i comunicada al sol.licitant.
+Article 34 - Resolució
+
+34.4.a) Les que desestimen totalment o parcialment la sol-licitud.
 
 <!-- pàgina 119 -->
 
-<u>����� 
+Es resol en el termini d'un mes a comptar des de l'endemà de la data d'entrada
+en el registre electrònic de l'administració pública competent2
 
-�� �� ��� ���� ��
-�
-�� 
+Criteris
 
+Càlcul automatitzat. El còmput de termini s'inicia l'endemà de la data de recepció i és un mes (dies
+naturals).
 
-�
-� </u> <mark>� !" # $ %�&�'"( �)*� *+"#,#�-.#,##�.*,)*"�)*��) �)*�+**(#/�#�0-�,�"*-�1)#*, +-2%</mark> <u>3 
-4</u> <mark>5
-�6789:6;<��97�� <��=
-<�>���
-? 
-�
-�
-�</mark> ~~�~~ <mark>4</mark> ~~� �~~ @
-�AA�B�C*+"#,#�(*+��+*-!)+*� AAD6E*-�-!F## )-�)G0-���#,H!+"#/�(IJ#�-GK,�)*�+*-!)+*�*,�*� *+"#,#�)G,�"*-L� !"( +�)*�)#�-*MN*, ���+**(#/�)*��-!F## )% � O�P89:96<��7��?<���=
-�
-���>���
-? 
- � � @
-�Q6�B�R*-!#/�)*�*-�-!F## )-�).0-� Q6D9S-�*H* *-�)*�T*�(+*U*�.+ #*�VV%W�)*��E*#�WXYZ[W\L�)*�ZX�)*�)*-*"J+*L�*� *+"#,#�)., "*-�(*+�+*-!)+*�*-�-!F## )-�).0-�!"*,]��!"( +�)*-�)*��) �).*, +)�)*��-!F## ) ).0-�*,�*�+*M#- +*�** +',#�)*�.)"#,#- +#/�(IJ#�!"(* *, �(*+� +"# +��-!F## )%
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+govern
+Article 33 - Termini per a resoldre
+
+33.1 Les sol-licituds d'accés a la informació pública s'han de resoldre en el termini d'un mes, a
+comptar del dia seguent a la recepció de la sol-licitud.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 71 - Resolució de les sol-licituds d'accés
+
+71.2 Als efectes del que preveu l'article 33.1 de la Llei 19/2014, del 29 de desembre, el termini d'un
+mes per resoldre les sol-licituds d'accés comença a comptar des de la data d'entrada de la sol-licitud
+d'accés en el registre electrònic de l'administració pública competent per tramitar la sol-licitud.
 
 <!-- pàgina 120 -->
 
-<u>� 
-� �� 
-��� � � �� </u> <mark>� !"#�$�%�&'!(!!�')(%) �%)��%�)(�*+�)&�%!��,)&!-�)&! .,!/  )(��0,! )(#�1�. 0�%)�), !(!�2&�34�%!)&�56!&#</mark> <u>7 </u> <mark>��89:;<8=>��;9�� >��  ?
->�
+2) L'administració lliura la informació en el termini establert per la normativa2
 
-@��� 
-�A
-��</mark> ~~�~~ <mark>B </mark> ~~� �~~ C 
-�DE�F�G2&���!(H, !-� DEI8J!�(�&K!!%�2&�)&! %� )(��0,! )(/�L.,M(� 0))(�5�%)�&6 !(!&,,� !(H, !-��L!(),)&&/�)(�)�H, �)(�*+�L5M!�%) (%/�)(�)�), !(!�%)�,)(�%!)&# � N
- �O:;<;8>��9��  >� ��  ?
-��� �
+Criteris
 
-@��� 
- A
-� � C 
-�P;�F�G2&���!(H, !-� P;I8G&�)H))&�%)�*)�0,)Q)�',!)�3R#S�%)��$)!�STUV4SW/�%)�VT�%)�%)&) 6,)/�)�. 0�%) ), !(!�%)�,)(�%!)&�56!&�0),�&6 !(!&,,��!(H, !-�6X))�%'(�&K!!%�)&! %/  )(��0,! )(/�&'!(!!�%)&�%)�')(%) �%)��%�)(�*+�)&�%!��,)&!-�)&! .,!/ )Q�*)�� )!Y�,)&!-�)&! .,!�X�&6 !(!&,!�%!�!(H, !-#
+Càlcul automatitzat. La data s'inicia l'endemà de la data en què es dicta la resolució estimatòria,
+totalment o parcialment. El còmput de termini és 30 dies hàbils.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 36 - Accés a la informació
+
+36.1 Si una sol-licitud és estimada totalment o parcialment, l'òrgan competent ha de subministrar la
+informació a l'interessat, en el format en què l'hagi demanada, en el termini de trenta dies.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 72 - Accés a la informació
+
+72.1 Als efectes del que preveu l'article 36.1 de la Llei 19/2014, del 29 de desembre, el còmput del
+termini de trenta dies hàbils per subministrar la informació objecte d'una sol-licitud estimada,
+totalment o parcialment, s'inicia des de l'endemà de la data en què es dicta la resolució estimatòria,
+llevat que la mateixa resolució estimatòria ja subministri dita informació.
 
 <!-- pàgina 121 -->
 
-<u>�� 
-�</u> <u><mark>����� �!��"�!��# $%</mark> &</u> <mark>'�()*�+*,�-.) �,�/�*�-.) 
-�)�(, ),�+*,�(),�) �*() ��/ *�(, �.) */ �,/�01234</mark> <u>5</u> <mark>6�78"9:7;<�!�98�!�!<�!�=<� ����>��</mark> ~~�~~ <mark>?</mark> ~~� �~~ @�7:�A�B ( C
-�,�/,�,
-)��
-*
-)�,� ,//,DE
-�F* G
-� 7:H7HIJ/�
-E/,K�
-*/L�,�)�,/�( )
-,,� *M�N�/�
+Una administració comprensible
 
-�,/�+*, ,�()N/,�,�.) �,/,
- O
-M�,/�,�,/�/,
-� *��,/� ,
-* )�+*,�,�(), , () �N� ,/
-��/,� ,)/*
-)�+*,�P�(),�.4 �Q�R"9:97<�!�8�!�<���=���!�! ��� >� � @�ST�A�UE/,K�
-*/L�,�( )
-,,� *� STH71/�,.,
-,�,�/�//, �,V�,�/- 
-/,�WX4W�,�/�Y/,�WZ[\XW]M�,/�\Z�,�,,N ,M�,/�
-E/,K 
-*/L�,�)�,/�( )
-,,� *�P�-
- �+*� E�,K ,�* ( )
-,,M�/�)
-*,
-�+*,�-P�-()  �,�
-� EM�+*�^�,/�,�,/�/,
-M�/ .) 
-�)N ,�+*��,/� ,
-* )�+*,�,�(),�, () M�,/�, �(, �, () _/)� /-O K�
-)(,,�(, � ,)/ ,-/4 STH9Y,�,�,/�,
-) �(`N/
-�,�/,� 
-)�(`N/+*,�P�,�) �
-)(/,� +*,�)N/K
-�,�
-�+*,� �( )
-,,� *�
-�-).
-�)��E
-�,�/, (, ),�, ,,4
+S'ofereix informació i assessorament a través del portal / de la seu
+electrònica2
+
+Criteris
+
+És positiu que s'informi de la unitat d'informació o persones que poden donar suport a la
+ciutadania per formular el SAIP.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 10 - Transparència en les decisions i actuacions de rellevància jurídica
+
+10.1.e) El catàleg actualitzat de tots els procediments administratius, amb la indicació dels que
+estan disponibles en format electrònic, el sentit del silenci administratiu i els recursos que es poden
+interposar amb relació a les resolucions que hi posen fi.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+
+pública
+
+Article 35 - Catàleg actualitzat de procediments administratius
+
+35.1 Als efectes de la lletra e) de l'article 10.1 de la Llei 19/2014, del 29 de desembre, el catàleg
+actualitzat de tots els procediments administratius ha d'indicar quins tràmits integren un
+procediment, la documentació que s'ha d'aportar en cada tràmit, quin és el sentit del silenci, la
+informació sobre quins són els recursos que es poden interposar, el termini per interposar-los i
+l'òrgan competent per resoldre'ls.
+
+35.2 Les entitats del sector públic de les administracions públiques han de donar compliment a
+aquesta obligació en cas que tramitin procediments administratius iniciats d'ofici o a instància de les
+persones interessades.
 
 <!-- pàgina 122 -->
 
-<u>�� 
-����</u> <mark>���� !��"#$%&�'(!�!� #� !�)$�!�# �"!��#*%( ���!� ! )$� !�#%+,</mark> <u>-.</u> <mark>/ �0123245��6��75�7��89 ����:  ��� </mark> ~~�~~ <mark>8;7 </mark> ~~� �~~ < �=>�?�@)!A�%(� !�#%! $!� $(� <mark>=>B4C�!"!%!� !��!�!D� !�%!�EF,E� !��G!�EHIJFEKL� !�JH� !� !!$M!L�!�%)!A %(� !�#�!�#%! $!� $(�N�  %�'(�)$�!A!�( #%! $!L�� #%($!%&�'(!�N� #�!�% �)$L�'(�+�!�!� !�!%L� "#$%&�#M!�'(�&�!�!%(#�'(!�!�# !�!#L�!�!$�!�!#O#� PA�%#$!!�!�!# !,</mark> <u>��Q 
-�� 871�.�Q�RQR�</u> <mark>S�T#�#T$!�'(!�C $%&�"%�!T�(�!A(A!�%#$!M!�!��%#U(� ! �%( ,</mark> <u>�� 
-�Q��.�Q�RQR�</u> <mark>S�T#�#T$!�'(!�C $%&�"%�!T�(�!A(A!�%#$!M!�!��%#U(� ! �%( ,</mark> <u><mark>-.</mark></u> <mark>��461234V5��26��75��89 5�  ��� 
-�8;7 ��7� R.� �</mark> < �W�?�XMA%#� !�Y% <mark>�</mark> WB4B ZXA��"#$%&� !�$!�'(!�A(�")%$!�%%!M!��%#$!M!�!��! !#!��'(!�!�"%�(�%#(�)A��) �!�$U)� [($!� !�%!%� #� !�! %%!\'(!�Y%'(!�'(!�N#�A!],
+2) La informació del tràmit és entenedora2
+
+Criteris
+
+S'analitza si a partir de la informació que es dona del tràmit es podria fer la sol-licitud i la resta de
+tràmits del procés.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 35 - Catàleg actualitzat de procediments administratius
+
+35.1 Als efectes de la lletra e) de l'article 10.1 de la Llei 19/2014, del 29 de desembre, el catàleg
+actualitzat de tots els procediments administratius ha d'indicar quins tràmits integren un
+procediment, la documentació que s'ha d'aportar en cada tràmit, quin és el sentit del silenci, la
+informació sobre quins són els recursos que es poden interposar, el termini per interposar-los i
+l'òrgan competent per resoldre'ls.
+
+2) La resolució és comprensible/fa servir un llenguatge entenedor2
+
+Criteris
+
+Es valora positivament que l'Administració faci servir un llenguatge comprensible per al conjunt de
+la ciutadania.
+
+2) La informació lliurada fa servir un llenguatge entenedor2
+
+Criteris
+
+Es valora positivament que l'Administració faci servir un llenguatge comprensible per al conjunt de
+la ciutadania.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 6 - Obligacions de transparència
+
+6.1.c) Organitzar la informació de manera que sigui fàcilment accessible i comprensible per a les
+persones i que en faciliti una consulta àgil i ràpida per mitjà d'instruments de cerca dotats de les
+característiques tècniques que ho garanteixin.
 
 <!-- pàgina 123 -->
 
-<u>�� 
-�</u> <u><mark>��������� ��! !���"#</mark> $"</u> <mark>%�&'()(* ��+��! �!��,-����.���</mark> ~~�~~ <mark>,/!</mark> ~~� �~~ 0�12�3�4 5
-66�789
-� 12:*;<
-5 �=�8< 
-86�>?@A�6�8�B86�CDEFGC?H�68�FD�6�66= 6H�IJ�6�8� 
-�6�8 <mark>58K8
-J�<
+Una administració garantista
 
-L�5�<7 6
-M�8�
-5
-J  N
-�6�8O��8<
+S'utilitza un model de resolució formal o una comunicació formal, d'acord amb
+l'establert a la normativa2
 
-L��5�<69IJ�6 
-6 6�76 56 96
-6�76 �8<
+Normativa
 
-L�5H�5��PQ6 R6�69
-�6 
-6 6�76 56�96
-6H�5�
-5�6 8<6S766�8�6Q�575
-��8<
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
 
-LH�8�J�<95 
-H��68�6 �76 � 658 6�8�58K8
-JH 75� 6T ��8�76 5�58K8
-H�76 �IJ86Q58�UVH�J�
-5J
+pública
 
-�IJ6�J=J6S�68�6J 6�6 
- ��59
- �J� 658J
-�6W �6�8�58K8
-J@</mark> <u>X�������Y�Z����# X</u> <mark>[�P�6�
-5 ��8�\J �
-5�8<W \�IJ6� 658@</mark> ~~<u>$"</u>~~ <mark>]�*+'()*^ ��(+��! ��,- �.����,/!��!</mark> ~~�~~ <mark>"</mark> ~~� �~~ 0�2(�3�_576N
-�76 �� 658 6� B�
-576N
-�76 �� 658 6�86�58K8
-J�`
+Article 73 - Procediment simplificat
 
-L��8�95 
-�7a=8
-�
-5  675b 2(:cd�68�
-�6�86�58K8
-J� 6T6��8`e 
-�6�8�f66 8H�8�W \�J76 5  U6 V IJ
-�68�6 Q6�5�86�J�IJ6�756�6�8�95 
-H�`
-5 �=�68�IJ6�6=86S6�86 5 6� 6\J85 6�6�8`5 \g
-� Q@ 2(:!cd�68�
-�6�86�58K8
-J� 6T6��8`e 
-�85
-8H�8�W \�IJ6�66 6�86 5 6�5 \gQ6�7 W76�H��5�`P�PH��8`8
-86�5�68�7 66H�5�8`W \�6�IJN�IJ6 686\J@ 2(:cd�68�
-�6�86�58K8
-J� 6T6��5 \6�JW5H�6�6� 6�7a=8
-H 5
-6��9J
-5�7a=8IJ6H�
-55 
-��JQ6 �7a=8IJ6H�8�6J�W \�6� 6
+73.1 D'acord amb l'article 34.8 de la Llei 19/2014, del 29 de desembre, quan en la tramitació de la
+sol-licitud d'accés no s'aprecii la concurrència de límits a l'accés i no s'identifiquin terceres persones
+afectades per l'accés o, tot i haver-se identificat terceres persones afectades, no consti en
+l'expedient la seva oposició a l'accés, la unitat d'informació, dins del termini per resoldre la sol-licitud,
+pot adreçar a la persona sol-licitant, per qualsevol mitjà, una comunicació que substitueix el deure de
+dictar i notificar una resolució estimatòria de la sol-licitud.
 
-��6 \5Q6 @ 2(:cd�68�
-�6�86�58K8
-J� 6T6��8 6�J
-5��5 \6��IJN�9� 696 N
- 8` 
-86�>@CH�8�6J�W \�6� 67 66
-�5� 6
+Q Consten la signatura i la identificació de l'Òrgan que resol a la resolució2
 
-@
+Criteris
+Hi ha de constar tant la signatura com l'òrgan que resol.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 32 - Competència per a resoldre
+La competència per a resoldre les sol-licituds d'accés a la informació pública correspon:
+
+32.a) En el cas de les sol-licituds adreçades a l'Administració de la Generalitat, als Òrgans superiors
+jeràrquics dels serveis o les unitats que disposen de la informació, d'acord amb el que estableixen les
+normes reguladores de l'organització administrativa.
+
+32.b) En el cas de les sol-licituds adreçades a l'Administració local, als Òrgans que determinen les
+normes organitzatives pròpies i, Si no n'hi ha, a l'alcalde o el president, o l'òrgan en què aquests
+deleguin.
+
+32.c) En el cas de les sollicituds adreçades a organismes autònoms, entitats de dret públic,
+societats i fundacions públiques, consorcis i universitats públiques, al seu òrgan de direcció i de
+govern.
+
+32.d) En el cas de les sol-licituds adreçades a altres institucions i organismes a què fa referència
+l'article 3.1, als seus òrgans de representació o direcció.
 
 <!-- pàgina 124 -->
 
-<u>�� 
-� ���� </u> <mark>�� !�"�#�!$��%&$$�#�'(�!!$�$!$�� %$$$�#�%(��)*+���!�,�!$!�# !$$,-</mark> <u>./
-0</u> <mark>�
-�12345167��42��/87��9 
-7�  ���
-:/ 
-�;8
- �
-�8</mark> ~~�~~ <mark><0</mark> ~~� �~~ =
- �>?�@�A�# !$$� B�!�C%��% %$�#$#�#D#� &��E�#%�E$�$F$�%#! G�&H$�#��%$$$�#�%�#,!$�D'I!�E��"�#$#=
- �>2�@�J �#�)!$�#�K$�#LG���*!M � >2N1B�!�C%��% %$�!� $O�#DG���!M �%P&�(��( �E�I!���#�%�%#!�G�&H$�#� �I$Q$��,!$R #,!$��J �#�)!$�#�K$�#DG���*!M �+P&(�!I#�#�,$�%  % !$���I!$�#�#$�#DG���!M �%P&�E�I�E$�$F$-
+2) La resolució conté el peu de recurs2
+
+Criteris
+
+A la resolució/comunicació ha de constar la possibilitat de recòrrer, incloent tant el recurs
+potestatiu de reposició, la GAIP o recurs en via contenciosa administrativa.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 38 - Recurs administratiu
+
+Les resolucions expresses o presumptes dictades d'acord amb el que disposa aquest títol poden
+ésser objecte de recurs potestatiu de reposició davant l'òrgan que les ha dictades.
+
+Article 39 - Comissió de Garantia del Dret d'Accés a la Informació
+
+39.1 Les resolucions expresses o presumptes en matèria d'accés a la informació pública i, si escau,
+les que resolguin el recurs de reposició poden ésser objecte de reclamació gratuita i voluntària
+davant la Comissió de Garantia del Dret d'Accés a la Informació Pública, encarregada de vetllar pel
+compliment i les garanties del dret d'accés a la informació pública que regula aquest títol.
 
 <!-- pàgina 125 -->
 
-<u>���� �
-�
-��
-�</u> <mark>���� !�"�#�$�%$��&� $#'�#()*��%$�(�(+ �#� �&�#'��(#,</mark> <u>-
-./0/</u> <mark>1�23456278��53�� .98��/ /:/8�/ �/�/�;
-./<�=9/��9</mark> ~~�~~ <mark>
-0</mark> ~~� �~~ >�?7�@�A#$!� ?7BCD�!��#�#$!��E�#�F�&G%$��$��# !�"# &�%$�##, � H�I456528��3��;98� 
-9�/�/ /:/����J/ �/�/�;
-./< =9/� � >�C2�@�A#$!��#�#K#$�(L� C2B7B9MN�&$��$��%$O�(%$�%$�#�#$!�&���#�F� F'�PG� �# $�%$�$'�#()*�F�#�%$#���&Q��#� �&�&Q#,�R# %$���#� !�#F�#�$�%$�$'� "�S�*#�(�(�# &"#�(&�$�$�&$��&!'�$�# !�F�#�T !� U�#�V�(WL��#�X !�RY"#��$�$��F�� F,�Z�# ��#�#$��&��&Y"#%$'�$�#��&Y"#��'�# &$��$��(�#�&"#�(&�$�# !�F�#�T !��U #�V�(WL��#�X !�RY"#��$�$�F�#�[$!�� F,
+2) El peu de recurs conté tot el contingut preceptiu2
+
+Criteris
+
+Hi ha de constar informació sobre els recursos que es poden formular, l'òrgan a qui s'han d'adreçar
+o el termini per resoldre, entre d'altres.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 34 - Resolució
+
+34.7 La notificació de la resolució ha d'indicar les vies específiques de recurs i reclamació establertes
+per aquesta llei.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+
+pública
+
+Article 71 - Resolució de les sol-licituds d'accés
+
+71.4.b) Un peu de recurs en què s'indiqui que la resolució posa fi a la via administrativa, així com els
+recursos que escauen, l'òrgan davant del qual han de presentar-se i el termini per interposar-los. Pel
+que fa a la informació relativa als recursos que escauen, amb caràcter general s'ha d'indicar la
+possibilitat d'interposar un recurs potestatiu de reposició, una reclamació davant la Comissió de
+Garantia del Dret d'Accés a la Informació Pública o un recurs en via contenciosa administrativa. En el
+cas de les resolucions dictades per societats públiques, fundacions del sector públic i consorcis, el
+peu de recurs ha d'indicar la possibilitat d'interposar una reclamació davant la Comissió de Garantia
+del Dret d'Accés a la Informació Pública o un recurs davant la jurisdicció contenciosa administrativa.
 
 <!-- pàgina 126 -->
 
-<u>�� 
-����</u> <u><mark>��� �!"���#�$��!#�! ������%&��'���#(</mark> )</u> <mark>*+��,-.�/�.0.
-.�1,-.�2 .3-�4�56/�-�+2
-�+�-�/ 7�/�0+ �0� .0. 8
-�/ -2+ �9./.
- :
-7�22. 7�.
-;<��./�0+ 7�/�0. .�..�.�
-+0
+Li Una administració actualitzada, reutilitzable i interoperable
 
-�.�. ./.
- :,-.;</mark> <u>='</u> <mark>>�?@ABAC��D�����&����!"���#</mark> ~~�~~ <mark>$</mark> ~~�~~ ~~<u>�</u>~~ E�FG�H�I.,-�.�/�+/J/
--�1
+Va
+El formulari de sol-licitud d'accés a la informació pública inclou l'opció d'indicar
+la forma o el format en què es vol rebre la informació2
 
-4� <mark>FGKCKLM./�,-.�0��/12 �
-<�.�/1 
-/.�NO;P�.�/�Q/.�PRSNTPU7�./�NR�.�..V .7�
-/�,-.�/.  
-+�2WV/,-.�0
-/��/�
--�0+ -/ �,-.�2. .�
- �/�0+ �+�./�0+  .�,-8�/�2. +�+/J/
-�2 .0. .X�. �/�0+ 
-;</mark> <u>Y�#� ��������� ( )</u> <mark>*+��,-.�+�.�//- � .
-.�/�0+ 
-�.�./�0+ �.07��/1.�//- �/�0+ 
- Z[�-�.//[�,-.� .[��-�.+ �+�,-.�0+ 
-�.� +V�.�./�0+ �+/J/
- 1.4�,-.�4�3-/.�56/;</mark> <u>='</u> <mark>>�?@ABAC��D�����&����!"���#</mark> ~~�~~ <mark>$</mark> ~~� �~~ E�\C�H�I.+/-
-�.�/.�+/J/
--�1
+Criteris
+Tot i que als efectes d'aquesta pregunta és vàlida una opció o una altra, la forma fa referència al
+suport (electrònic, paper, etc.) i el format, als diferents sistemes de codificació de dades
+electròniques.
 
-4� \CKGK]L^�.
--7�/�
-+. 
-�+V .�,-.�/�0+ 
-�2+�. �-V �.�-�0+  0. .�./�.7�+�
-�./�0+ �/. -; E�\_�H�M +
-..�2/0
-� \_KFQ.� 
-+�2WV/,-.�+�2+.�  �/.�+/J/
--�1
+Normativa
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+Article 54 - Requisits de la sol-licitud d'accés
+54.1.c) Pel que fa a l'apartat c) de l'article 26.1 de la Llei 19/2014, del 29 de desembre, cal que les
+administracions públiques facilitin a la ciutadania formularis que permetin indicar la forma o el format
+en què la persona sol-licitant prefereix tenir la informació.
 
-4�1
-+ �V�./ 2 +
-..�2/0
-�2 .5�.�,-.� 
-/.��/�0+ 
-�,-.�.�
-+-
-�+�06 +2/..��..� . 
+-
 
-+�/�+/J/
--�1
+Va
 
-4�+�.�//- �.�-�0+ �0. .�./�+/J/
-;
+La informació sol:licitada es lliura en el format definit per la persona
+interessada2
+
+Criteris
+
+Tot i que no es lliuri directament la informació en el format definit, si l'ens lliura la informació
+mitjançant un enllaç que adreça a un entorn on aquesta informació es troba en el format sol-licitat
+s'entén que és igualment vàlid.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+Article 71 - Resolució de les sol-licituds d'accés
+
+71.4.g) Si escau, la consideració sobre que la informació pot ser subministrada en un format
+diferent del demanat, tot indicant el format alternatiu.
+
+Article 73 - Procediment simplificat
+
+73.5 Les administracions públiques no poden tramitar les sol-licituds d'accés d'acord amb el
+procediment simplificat previst en aquest article si la informació que es comunica no satisfà
+completament i sense restriccions la sol-licitud d'accés o es lliura en un format diferent del sol-licitat.
 
 <!-- pàgina 127 -->
 
-<u>�� 
-�������</u> <mark>�� �!"#"$ %#�!� �&!'! (�%�"�)!���" "&(�'�!�*+� !�,-./��� �%� )!##�##"!�0�&"''"&�#1 #&�"�'2")!&�03&/�4#&�'& 0 )!& �1! (�&"�&�##"! �# �" '"5�� �%�6 �&�'&"0 7�'� �87#"0 /</mark> <u>9:</u> <mark>; �<=>?>@A�B�C�B�A���DE ���B�BF  G��� </mark> ~~�~~ <mark>DH </mark> ~~�~~ ~~<u>�</u>~~ I �JK�L�M  "&�03&�0�# �" '"5�3%#"' �!"#"$ %#� <mark>JKN@.&� 0""& '"&�3%#")!&�O �0� �#3&�0�##"'P'"&� %�#&�Q"&�&"''"& &&"%#&�&%�# �!"#"$ '"5�0�# �" '"5/�*� �1# �1 #(�# �!"#"$ '"5�0�# �" '"5 )!0 �&!%6' � �# �.#"'P'" �% �03&�0" '"5�R�*  #!S �� �#&�##"'P'"&�0�* "8 *&�)!�'#"T"�#&�'0"'"&�& %#&� �#   �&1U/</mark> <u>VF�B�� B �B� 
-�B�� 
-�D B</u> <mark>W�# � "T �  �)!��!%#"'" (�&�&""!�)!(��0'(�&""�0�#&�'0"'"&�0 !"#"$ '"5� %��#�0�0 ''&� �# �" '"5�3%#"' (�)!P��&�!1!"��!�3& " 0)! �)!�8!#"�#&�"'""&(�#&�8 #&�"�#P"' �3%#"' /</mark> <u>9:</u> <mark>; �<=>?>@A�B�C�B�A���DE ���B�BF  G��� </mark> ~~�~~ <mark>DH </mark> ~~� �~~ I �J@�L�X&#!'"5�0�#&�&#Y#"'"!0&�0 ''&� J@NZN [.&�'0"'"&�"�1  "&�03&� #"' %#&� �# �" '"5�3%#"' �!"#"$ %#(�0 '0� %�# )!�0"&& �# "'#�\]�0 )!&�0'/ J@NZNB[^� 08"�)!�""�0�#%#"1 '"5�0� ' �# �" '"5�0 '0� %�# � "8 0�''"5�0�0 0&(�&"�&' !(�"�)!�'!")!"�0! �  �'#  �"�'"& �#&�%#"1 '"&�)! 0)!""T�# �& �&#Y#"'" ��# '"5� %�#&�0 0&�& #&�)!�'"1!"�# �" '"5�"�#& #"" '"&�''&�0�0"!&"5�)!�0"8�0�# � "8 �0�''"5�0�0 0&/ I �JK�L�M  "&�03&�0�# �" '"5�3%#"' �!"#"$ %#� JKN<.&�'0"'"&�03&�)!�"1!"� �#&�##"'P'"&�0�!"#"$ '"5�8"'!#�#&�&& !"#"$ 0&�#�&#��0%"�# �" '"5�� ''0"RO"/�. �!"#"$ '"5�0�# �" '"5�&'! & �# �&& %"#" �T'#!&"8 �0�# �& �!"#"$ 0 /
+2) La informació es lliura en format obert i reutilitzable2
+
+Criteris
+
+S'entén per format reutilitzable un format estructurat, obert i que no té propietaris, com un CSV o
+un XML. S'entén per format obert aquell lliure de restriccions legals i econòmiques d'ús. Als efectes
+d'aquesta pregunta, si es lliura la informació en format obert ja es considerarà com a vàlida.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+
+pública
+
+Article 75 - Garanties d'ús de la informació pública reutilitzable
+
+75.1 Les administracions públiques han de fomentar l'ús de llicències amb les mínimes restriccions
+possibles sobre la reutilització de la informació. Com a regla general, la reutilització de la informació
+queda subjecta a la Llicència oberta d'ús d'informació - Catalunya o a les llicències de Creative
+Commons que compleixin les condicions establertes a l'apartat seguent.
+
+2) S'informa de les condicions de reutilització de la informació publicada2
+
+Criteris
+
+De la mateixa manera que en publicitat, és positiu que, per defecte, s'informi de les condicions de
+reutilització també en el dret d'accés a la informació pública, perquè no se'n pugui fer un ús
+inadequat que vulneri els principis, els valors i l'ètica pública.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+
+pública
+
+Article 71 - Resolució de les sol-licituds d'accés
+
+71.4.c) Les condicions i garanties d'ús aplicables a la informació pública reutilitzable, d'acord amb el
+que disposa l'article 7/5 d'aquest decret.
+
+71.4.d) Un advertiment que informi de l'obligació de tractar la informació d'acord amb la normativa
+de protecció de dades, si escau, i que comuniqui d'una manera clara i precisa les obligacions que
+adquireix la persona sol:licitant en relació amb les dades personals que contingui la informació i les
+limitacions concretes de difusió que deriven de la normativa de protecció de dades.
+
+Article 75 - Garanties d'ús de la informació pública reutilitzable
+
+75.8 Les condicions d'ús que figurin a les llicències de reutilització vinculen les persones
+reutilitzadores pel sol fet d'obtenir la informació o accedir-hi. La reutilització de la informació s'efectua
+sota la responsabilitat exclusiva de la persona reutilitzadora.
 
 <!-- pàgina 128 -->
 
-<u>�� 
- ����� ���  � ���� �����</u> <mark>�"#$%&#&'�(% )*)"#+,-*�*#-*�./#-�, �*&#0*)�1,�(&%+%0)2�1,�$34 �1,�$#� %$5$)0)*/1�13#006 �#�$# )-7%&+#0)2�(48$)0#�0%+�./#$ ,"%$�#$*&,�# (,0*,�./,�#7,0*)�$#�-%&+#*)"#�,-�+#*9&)#�1,�*&#- (#&9-0)#:</mark> <u>���� �� ;������ ����  � ���</u> <mark><%*�)�./,�$#�($#*#7%&+#�./,�, �7#0)� ,&")&�,-�,$�(%&*#$�1,�*&#- (#&9-0)#�=%�=#8)$)*)>� )�-%�=)�=# )-7%&+#0)2�)�-%� 3)-1)0#�$#�1#&&,&#�1#*#�13#0*/#$)*?#0)2�, �0%- )1,&#&'�./,�-%� 3, *'�)-7%&+#-*:</mark> <u>@ A</u> <mark>B�CDEFGCHI��FD��I�� ;I�������</mark> ~~�~~ <mark>A</mark> ~~� �~~  �J�K�L-7%&+#0)2� /8M,0*#�#$�&9N)+�1,�*&#- (#&9-0)#� JOCOPQ/#$ ,"%$�+#*9&)#�1R)-*,&9 �(48$)0>�)�$, �)-7%&+#0)%- �./,� )N/)-�1,+#-#1, �#+8�+6 7&,.S9-0)#�(,&�")#�1,�$R,T,&0)0)�1,$�1&,*�1R#006 �#�$#�)-7%&+#0)2�(48$)0#: � U �JEFGFCI��D��I��� ;��� ���� � �  �VC�K�W/8$)0#0)2�1,�$#�)-7%&+#0)2�(48$)0#� %$5$)0)*#1#�#+8�+6 �7&,.S9-0)#� VCOCX$ �,7,0*, �1,�$#�$$,*&#�+Y�1,�$3#&*)0$,�Z:[�1,�$#�\$,)�[]^_`[a>�1,$�_]�1,�1, ,+8&,>�$, �/-)*#* 13)-7%&+#0)2�1,�$, �#1+)-) *&#0)%- �(48$)./, �=#-�1,�(/8$)0#&�$#�)-7%&+#0)2�(48$)0#�1,+#-#1#�1, +#-,&#�7&,.S,-*: VCOFb3,-*6->�,-�*%*�0# >�./,�/-#�)-7%&+#0)2�6 � %$5$)0)*#1#�1,�+#-,&#�7&,.S,-*�./#-�$#�+#*,)T# )-7%&+#0)2>�#�$#�./#$� 3=#N)�&,0%-,N/*�*,-)&�1&,*�#�#00,1)&>�=#N)�, *#*� %$5$)0)*#1#�*&, �%�+6 �",N#1, ,-�/-�(,&c%1,�13/-�#-d�-#*/&#$�(,&�(,& %-, � %$5$)0)*#-* �1)7,&,-* :
+S'ha localitzat en el vveb de l'Administració alguna campanya institucional per
+promoure l'ús de la sol-licitud d'accés a la informació pública2
+
+Criteris
+
+Es valorarà positivament tant quan es tracti de promoció de l'ús de la sol-licitud d'accés a la
+informació pública com qualsevol altre aspecte que afecti la normativa en matèria de transparència.
+
+S'informa en el portal de transparència de les resolucions d'accés a la
+informació pública rebudes i tramitades durant l'any en curs2
+
+Criteris
+
+Tot i que la plataforma que es faci servir en el portal de transparència ho habiliti, si no hi ha
+informació i no s'indica la darrera data d'actualització es considerarà que no s'està informant.
+
+Normativa
+
+Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon
+
+govern
+
+Article 8 - Informació subjecta al règim de transparència
+
+8.1.m) Qualsevol matèria d'interès públic, i les informacions que siguin demanades amb més
+frequència per via de l'exercici del dret d'accés a la informació pública.
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 51 - Publicació de la informació pública sol-licitada amb més frequència
+
+51.1 Als efectes de la lletra m) de l'article 8.1 de la Llei 19/2014, del 29 de desembre, les unitats
+d'informació de les administracions públiques han de publicar la informació pública demanada de
+manera frequent.
+
+51.2 S'entén, en tot cas, que una informació és sol-licitada de manera frequent quan la mateixa
+informació, a la qual s'hagi reconegut tenir dret a accedir, hagi estat sol-licitada tres o més vegades
+en un període d'un any natural per persones sol-licitants diferents.
 
 <!-- pàgina 129 -->
 
-<u>�� 
-���� </u> <mark>�!"�#$%&'()%�(�*+,!-%�.&%�(/+",%�0�-+12*�0-�"3,(4�0-'�!%''+'�%�'5&("4�0-' (,!"'+'4�-%�+",%()%�"-%*(+%0%�(�-'�)('�0�"*&"'6�7�*%'�.&�-%�(/+",%*(8�0-�"3,(�+ '(5&(�%*&%-(9%0%�%,1�-�:*"�;<=>=?�'�*+'(0"%"3�+�#$%&'()%�+�*+,!-%6</mark> <u>@</u> <mark>A �BCDCEF��G��HF�H��I ����J  ��� </mark> ~~�~~ <mark>KH </mark> ~~� �~~ L �MN�O�P%3-5�%*&%-(9%�0�!"+*0(,'�%0,(('"%(&'� <mark>MNQER-'�/*'�0�-%�--"%�S�0�-%"(*-�?>6?�0�-%�T-(�?U<=>?V4�0-�=U�0�0',1"4�-�*%3-5 %*&%-(9%�0�+'�-'�!"+*0(,'�%0,(('"%(&'�$%�0(0(*%"�.&('�"3,('�(5"�& !"+*0(,4�-%�0+*&,%*(8�.&�'$%�0%!+"%"��*%0%�"3,(4�.&(�'�-�'(�0-�'(-*(4�-% (/+",%*(8�'+1"�.&('�'8�-'�"*&"'+'�.&�'�!+0�("!+'%"4�-�",((�!"�("!+'%"W-+'�( -X"5%�*+,!�!"�"'+-0"-'6</mark> <u>�JL 
-�������H���</u> <mark>7'�*+,!�?Y�0('�%&"%-'�0'�0�-0,3�0�-%�0%%�0�"*!*(8�0�-%�'+-Z-(*(&06</mark> <u>�JL 
-��� 
-������H��</u> <mark>7'�*+,!�?Y�0('�$31(-'�0'�0�-0,3�0�-%�0%%�0�-%�"'+-&*(86�7�*%'�.&�'�--(&"(�%,1�-% "'+-&*(84�-�)%-+"�'�%/(",%(&6</mark>
+Q La informació del tràmit és exhaustiva/complerta2
+
+Criteris
+
+S'entén per exhaustiva i completa quan informa de l'objecte del tràmit, dels passos a seguir, dels
+impresos, la normativa relacionada i les vies de recurs. En cas que la informació del tràmit no
+estigui actualitzada amb el Decret 8/2021 es considerarà no exhaustiva o completa.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 35 - Catàleg actualitzat de procediments administratius
+
+35.1 Als efectes de la lletra e) de l'article 10.1 de la Llei 19/2014, del 29 de desembre, el catàleg
+actualitzat de tots els procediments administratius ha d'indicar quins tràmits integren un
+procediment, la documentació que s'ha d'aportar en cada tràmit, quin és el sentit del silenci, la
+informació sobre quins són els recursos que es poden interposar, el termini per interposar-los i
+l'òrgan competent per resoldre'ls.
+
+Q L'Administració resol en la meitat del termini establert per la normativa2
+
+Criteris
+
+Es compten 15 dies naturals des de l'endemà de la data de recepció de la sol-licitud.
+
+L'Administració lliura la informació en la meitat del termini establert per la
+normativa2
+
+Criteris
+
+Es compten 15 dies hàbils des de l'endemà de la data de la resolució. En cas que es lliuri amb la
+resolució, el valor és afirmatiu.
 
 <!-- pàgina 130 -->
 
-<u>��
-���
-�
-���
-��
-�</u> <mark>� !"#$%&��'"�("%()#� � �(� !"#$%&�*�#+$,�%"$� �(�"(-(%*,�( #"(%&�"�(�%#'�%* .</mark> <u>/0</u> <mark>1�2345467�
-�8�
-�7���9���
-�
-:���</mark> ~~�~~ <mark>;</mark> ~~� �~~ <�=>�?�@# �*AB�*�(� !"#$%&�'BC(%�#()C(� <mark>=>D65E�'#" �"(-(% �*A !"#$%&�'"�*$ #� �%#!%�*�(�%" *%" �*�#()%& �#F �'#�� � !"#$%&�'BC(%� � �$"$ �*#$ .�E�%#!%%&�AG�*AH'*#�  �#$ �$+H$�*� )�*�G+C(,��%"$'#�*�(�#%'%&�*�(�"(-(%*� �(�#F# (%#I %�*�(A*$ #%&�'BC(%.��"(-(%*�AG �*�*#F#��(AI#F �%"$' ,��J (��*'"�*�(� !"#$%&�'BC(%�"(-(%*.</mark> <u>���0�
-���K<LM����</u> <mark>N�O("#�'"O$ �'"#� � ((P�*�(�@QR,�'#� !"#$#� �"�$"$ ��(�%* �* (�O�*�#%#��'"� #'"#,�S�F�*�(�'#I'�*$ #%&�"�H# .�� ((P '"�#� �(�'"#(�*�# '#T %,��(%#I %,�(("%�UC,�%+(F�*�'#"%*$ ,�%.</mark>
+S'informa de la possibilitat de demanar un certificat de les condicions de
+reutilització2
+
+Criteris
+
+Aquesta informació es pot localitzar tant en la informació de tràmit, com en la sol-licitud, la
+resolució o la carpeta ciutadana.
+
+Normativa
+
+Decret 8/2021, de 9 de febrer, sobre la transparència i el dret d'accés a la informació
+pública
+
+Article 75 - Garanties d'ús de la informació pública reutilitzable
+
+75.10 La persona sol-licitant d'informació pot demanar un certificat de les condicions de reutilització
+que regien per a una informació pública en un moment determinat. La certificació s'ha d'expedir en
+un termini màxim de quinze dies hàbils, a comptar de la recepció de la sol-licitud en el registre
+electrònic de l'administració pública. Aquestes sol-licituds s'han de dirigir a l'òrgan competent, que és
+el que disposa de la informació pública sol-licitada.
+
+2) S'incorpora un vincle directe a la GAIP per formular un recurs2
+
+Criteris
+
+Es valora positivament posar un enllaç de la GAIP, per informar en tot moment a la ciutadania de
+les vies de recurs que pot interposar, ja sigui de la pròpia Administració o externes. Aquest enllaç
+pot estar en el portal de transparència, seu electrònica, lloc vveb, catàleg de procediments, etc.
 
 <!-- pàgina 131 -->
 
@@ -6283,4 +6674,3 @@ reactivació badalona, s.A.
 <!-- pàgina 168 -->
 
 **Síndic de Greuges de Catalunya** Passeig Lluís Companys, 7 08003 barcelona Tel 933 018 075  fax 933 013 187 sindic@sindic.cat www.sindic.cat
-

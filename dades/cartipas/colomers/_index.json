@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17055",
+  "nom": "Colomers",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.colomers.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2023-4108d5",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-07-14",
+   "url": "https://cido.diba.cat/normativa_local/15777532",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/137/202313705959.pdf",
+   "fitxer": "documents/CT-2023-4108d5.md",
+   "pagines": 5,
+   "paraules": 1315,
+   "sha256": "d3c6263819a3e733",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2019-843c41",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-07-29",
+   "url": "https://cido.diba.cat/normativa_local/9086849",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/144/201914405962.pdf",
+   "fitxer": "documents/CT-2019-843c41.md",
+   "pagines": 3,
+   "paraules": 1282,
+   "sha256": "305f67bc823422c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2015-c24153",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2015-08-07",
+   "url": "https://cido.diba.cat/normativa_local/6147000",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/152/201515208084.pdf",
+   "fitxer": "documents/CT-2015-c24153.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "feb6454c6befd43f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

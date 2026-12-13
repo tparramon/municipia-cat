@@ -8,8 +8,8 @@ titol: "4t trimestre 2019"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2019.pdf/87038d91-1944-4b8c-a2c8-d0a58d05b94c"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2019.pdf/87038d91-1944-4b8c-a2c8-d0a58d05b94c"
 pagines: 29
-paraules: 11972
-extraccio: "text-natiu"
+paraules: 11994
+extraccio: "mixt"
 motor: "3"
 ---
 <!-- pàgina 1 -->
@@ -1076,137 +1076,153 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Rem
 
 <!-- pàgina 21 -->
 
-11/8/2020 
+11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-**Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.0.20- 
+09-08-067-AV-001 (F. Pca. Res. San Gabriel
 
-10.34.251.73 
+l (18623). va0.20-
 
-### **F.1.1.9 Calendario y Presupuesto de Tesoreria** 
+10.34.251.73
 
-En este formulario los datos se envían automáticamente. 
+F.1.1.9 Calendario y Presupuesto de Tesoreria
 
+En este formulario los datos se envían automàticamente.
 
-(Importes en EUROS) 
+(Importes en EUROS)
 
-||**R��**|**��������/P���� ������**||
-|---|---|---|---|
-|**C�������**|**R����������/P�**|**��� ��������� ����� �� 31/12**|**/2019**|
-||**C��������**|**C�������**|**T����(1)**|
-|**Fondos líquidos al inicio del periodo (1)**|||**498.955,45**|
-|**Cobrospresupuestarios**|**1.739.289,90**|**0,00**|**1.739.289,90**|
-|1. Impuestos directos|0,00|0,00|0,00|
-|2. Impuestos indirectos|0,00|0,00|0,00|
-|3. Tasasyotros ingresos|1.404.278,80|0,00|1.404.278,80|
-|4. Transferencias corrientes|324.447,44|0,00|324.447,44|
-|5. Ingresospatrimoniales|10.563,66|0,00|10.563,66|
-|6. Enajenación de inversiones reales|0,00|0,00|0,00|
-|7. Transferencias de capital|0,00|0,00|0,00|
-|8. Activos financieros|0,00|0,00|0,00|
-|9. Pasivos financieros|0,00|0,00|0,00|
-|**Cobros no presupuestarios**|**434.413,71**|**0,00**|**434.413,71**|
-|**Cobros realizados pendientes de aplicación**<br>**definitiva**|**0,00**|**0,00**|**0,00**|
-|**Pagos Presupuestarios**|**1.859.780,09**|**0,00**|**1.859.780,09**|
-|1. Gastos depersonal|1.316.092,91|0,00|1.316.092,91|
-|2. Gastos en bienes corrientesyservicios|508.113,13|0,00|508.113,13|
-|3. Gastos financieros|0,00|0,00|0,00|
-|4. Transferencias corrientes|0,00|0,00|0,00|
-|5. Fondo de contingenciayOtros imprevistos|0,00|0,00|0,00|
-|6. Inversiones reales|35.574,05|0,00|35.574,05|
-|7. Transferencias de capital|0,00|0,00|0,00|
-|8. Activos financieros|0,00|0,00|0,00|
-|9. Pasivos financieros|0,00|0,00|0,00|
-|**Pagos no presupuestarios**|**386.350,10**|**0,00**|**386.350,10**|
-|**Pagos realizados pendientes de aplicación**<br>**definitiva**|**0,00**|**0,00**|**0,00**|
-|**Fondos líquidos al final delperiodo**|||**426.528,87**|
+RECAUDACION / PAGOS REALES
+CONCEPTO RECAUDACIÓN / PAGOS ACUMULADA HASTA EL 31/12/2019
+CORRIENTE CERRADOS TOTAL (1)
+Fondos líquidos al inicio del periodo (1) 498.955,45)
+Cobros presupuestarios 1.739.289,90 0,00 1.739.289,90
+1. Impuestos directos 0,00 0,00 0,00
+2. Impuestos indirectos 0,00 0,00 0,00
+3. Tasas y otros ingresos 1.404.278,80 0,00 1.404.278,80
+4. Transferencias corrientes 324.447,44 0,00 324.447,44
+5. Ingresos patrimoniales 10.563,66 0,00 10.563,66
+6. Enajenación de inversiones reales 0,00 0,00 0,00
+7. Transferencias de capital 0,00 0,00 0,00
+8. Activos financieros 0,00 0,00 0,00
+9. Pasivos financieros 0,00 0,00 0,00
+Cobros no presupuestarios I 434.413,71Í 0,00) 434.413,71
+Cobros realizados pendientes de aplicación I 0,00) 0,00) 0,00
+definitiva
+Pagos Presupuestarios 1.859.780,09 0,00 1.859.780,09
+1. Gastos de personal 1.316.092,91 0,00 1.316.092,91
+2. Gastos en bienes corrientes y servicios 508.113,13 0,00 508.113,13
+3. Gastos financieros 0,00 0,00 0,00
+4. Transferencias corrientes 0,00 0,00 0,00
+5. Fondo de contingencia y Otros imprevistos 0,00 0,00 0,00
+6. Inversiones reales 35.574,05 0,00 35.574,05
+7. Transferencias de capital 0,00 0,00 0,00
+8. Activos financieros 0,00 0,00 0,00
+9. Pasivos financieros 0,00 0,00 0,00
+Pagos no presupuestarios 386.350,101 0,00) 386.350,10
+Pagos realizados pendientes de aplicación I 0,00) 0,00) 0,00
+definitiva I :
+Fondos líquidos al final del periodo 426.528,87
+I OBSERVACIONES
 
+(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejarà:
 
-**O������������** 
+hu En la columna "Trimestre cerrado Recaudación/Pagos acumulada al final del trimestre vencido" el importe del Fondo liquido existente al
+COMIENZO DEL EJERCICIO 2019 (a 01-01-2019).
 
-(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejará: 
+En este formulario los datos se envían automàticamente.
 
-En la columna "Trimestre cerrado Recaudación/Pagos acumulada al final del trimestre vencido" el importe del Fondo liquido existente al COMIENZO DEL EJERCICIO 2019 (a 01-01-2019). 
-
-En este formulario los datos se envían automáticamente. 
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_9_CalendarioPresupuestoTesoreria.aspx 
-
-1/1
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoF. 1 1 9 CalendarioPresupuestoTesoreria.aspx 1/1
 
 <!-- pàgina 22 -->
 
-11/8/2020 
+11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-**Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.0.20- 
+09-08-067-AV-0011 (F. Pca. Res. San Gabriel
 
-10.34.251.73 
+(18623). v1020-
 
-**F1.1.10 - Resumen de Estado de ejecución del presupuesto** 
+10.34.251.73
 
-(Importes en EUROS) 
+F1.1.10 - Resumen de Estado de ejecución del presupuesto
 
-###### **Los datos se envían automáticamente** 
+Los datos se envían automàticamente
 
+(Importes en
 
-||**D�������**|**D�������**|**R����������**<br>**�**|**R����������**<br>**�**<br>|**D������� ���������� �� ���**|**�� �� 31/12/**|**2019**|
-|---|---|---|---|---|---|---|---|
-|**I�������**|**���������� ��**<br>**����� � 31/12/2018**<br>**(����������**<br>**��������)**|**�����������**<br>**����� ����� �� ���**<br>**���**<br>**��� (���������)**<br>|**������ ���**<br>**���������**<br>**���������**<br>**����� �� ����� ���**<br>**���������(����)**|**������ ���**<br>**����������**<br>**��������**<br>**����� �� ����� ���**<br>**���������(����)**|**D� ���������**<br>**��������**|**D�**<br>**���������**<br>**����������**<br>|**T����**|
-|**Total Ingresos**|**0,00**|**1.739.289,90**|**1.739.289,90**|**0,00**|**0,00**|**0,00**|**0,00**|
-|1<br>Impuestos directos|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|2<br>Impuestos indirectos|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|3<br>Tasas y otros ingresos|0,00|1.404.278,80|1.404.278,80|0,00|0,00|0,00|0,00|
-|4<br>Transferencias corrientes|0,00|324.447,44|324.447,44|0,00|0,00|0,00|0,00|
-|5<br>Ingresos patrimoniales|0,00|10.563,66|10.563,66|0,00|0,00|0,00|0,00|
-|6<br>Enajenación de inversiones<br>reales|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|7<br>Transferencias de capital|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|8<br>Activos financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|9<br>Pasivos financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
+EUROS)
 
-
-**C������� Derechos pendientes de cobro no presupuestarios Cobros realizados pendientes de aplicación definitiva** 
-
-**� 31/12/2018** 
-
-**� 31/12/2019 1,40 3.487,77 0,00 0,00** 
-
-|**G�����**|**O�����������**<br>**����������**<br>**�� ����**<br>**�**<br>|**O�����������**<br>**�����������**<br>**�����**<br>**����� �� ���**|**P���� ��**|**������ ��� ��**<br>**���������**|**�������**|**P����**<br>**��������**<br>**��**||**O��������**|**��� ���**|**������� �**|**� ���� �� 3**|**1/12/2019**||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||**31/12/2018**<br>**(��������)**<br>**T����**|<br>**��� ���**<br>**(���������)**<br>**T����**|**N�**<br>**��������� ��**<br>**��������**<br>**�������**<br>**����� ����**<br>**������.**<br>|**I��������**<br>**��**<br>**��������**<br>**�������**<br>**����� ����**<br>**������.**|**T����**|**����������**<br>**��������**<br>**T����**<br>|**D� ������**<br>**N�**<br>**���������**<br>**��**<br>**��������**<br>**�������**<br>**�����**<br>**����**<br>**������.**<br>|**���� �����**<br>**I��������**<br>**��**<br>**��������**<br>**�������**<br>**�����**<br>**����**<br>**������.**<br>|**���**<br>**T����**<br>**�**<br>|**D� ����**<br>**N�**<br>**��������**<br>**��**<br>**��������**<br>**�������**<br>**�����**<br>**����**<br>**������.**<br>|**������ ���**<br>**I��������**<br>**��**<br>**��������**<br>**�������**<br>**�����**<br>**����**<br>**������.**|**�������**<br>**T����**|**T����**<br>**T����**|
-|**Total Gastos**|**0,00 **|**1.893.799,12 **|**1.316.092,91 **|**543.687,18 **|**1.859.780,09**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00 **|**34.019,03**|**34.019,03**|**34.019,03**|
-|1<br>Gastos de<br>personal|0,00|1.316.092,91|1.316.092,91|0,00<br>|1.316.092,91|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Gastos en<br>||||||||||||||
-|2<br>bienes<br>corrientes y<br>servicios|0,00|542.132,16|0,00|508.113,13|508.113,13|0,00|0,00|0,00|0,00|0,00|34.019,03|34.019,03|34.019,03|
-|3<br>Gastos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|4<br>Transferencias<br>corrientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Fondo de<br>||||||||||||||
-|5<br>contingencia y<br>Otros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|imprevistos||||||||||||||
-|6<br>Inversiones<br>reales|0,00|35.574,05|0,00|35.574,05|35.574,05|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|7<br>Transferencias<br>de capital|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|8<br>Activos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|9<br>Pasivos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-
-
-**� 31/12/2018 � 31/12/2019 28.540,41 53.764,82** 
-
-**C�������** 
-
-**Obligaciones pendientes de pago no presupuestarias** 
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_10_ResumenEstadoPresupuesto.aspx 
-
-1/2
+DERECHOS DERECHOS RECAUDACIÓN RECAUDACIÓN DERECHOS PENDIENTES DE COBRO AL 31/12/2019
+PENDIENTES DE RECONOCIDOS LÍQUIDA DEL LÍQUIDA DEL
+INGRESOS COBRO A 31/12/2018 NETOS HASTA EL FIN EJERCICIO EJERCICIOS DE
+(EJERCIcIos DEL CORRIENTE CERRADOS DE EJERCICOS EJERCICOS I TOTAL
+CERRADOS) ANO (ACUMULADO) HASTA EL FINAL DEL HASTA EL FINAL DEL CERRADOS CORRIENTES
+TRIMESTRE (ACDA) ) TRIMESTRE (ACDO)
+Total Ingresos 0,00 1.739.289,90 1.739.289,90 0,00 0,00 0,00/ 0,00
+1/ Impuestos directos 0,00 0,00 0,00 0,00 0,00 0,00) 0,00
+2 Impuestos indirectos 0,00 0,00 0,00 0,00 0,00 0,00) 0,00
+3l Tasas y otros ingresos 0,00 1.404.278,80 1.404.278,80 0,00 0,00 0,00) 0,00
+4l Transferencias corrientes 0,00 324.447,44 324.447,44 0,00 0,00 0,00) 0,00
+5l Ingresos patrimoniales 0,00 10.563,66 10.563,66 0,00 0,00 0,00) 0,00
+6 Enajenación de inversiones 0,00 0,00 0,00 0,00 0,00 0,001 0,00
+reales i d
+7l Transferencias de capital 0,00 0,00 0,00 0,00 0,00 0,00) 0,00
+8) Activos financieros 0,00 0,00 0,00 0,00 0,00 0,00) 0,00
+9/ Pasivos financieros 0,00 0,00 0,00 0,00 0,00 0,00) 0,00
+CONCEPTO A 31/12/2018 A 31/12/2019
+Derechos pendientes de cobro no presupuestarios 1,40 3.487,77
+Cobros realizados pendientes de aplicación definitiva 0,00 0,00
+OBLIGACIONES OBLIGACIONES P
+PENDIENTES jRECONOCIDOS - 'AGOS OBLIGACIONES PENDIENTES DE PAGO AL 31/12/2019
+Gasros DE PAGO NETOS PAGOS LÍQUIDOS DEL EJERCICIO Lreurpos
+A HASTA EL FIN CORRIENTE EJERCICIOS
+31/12/2018 DEL ANO CERRADOS DE EJERCICIOS CERRADOS DE EJERCICIOS CORRIENTES TOTAL
+(CERRADOS) / (ACUMULADO)
+No I No
+NCLUIDOS INCLUIDOS
+No INCLUIDOS INCLUIDOS EN INCLUIDOS EN
+INCLUIDOS EN EN EN CÀLCULOS EN CÀLCULOs
+CÀLCULOS CÀLCULOS CÀLCULOS CÀLCULOS
+TOTAL TOTAL TOTAL TOTAL PERIODO (TOTAL PERIODO TOTAL TOTAL
+PERIODO PERIODO PERIODO /— mEDIO PERIODO /— mEDIO
+MEDIO PAGO (MEDIO PAGO MEDIO PAGO MEDIO PAGO
+PROVEE. PROVEE. PAGO PAGO
+PROVEE. PROVEE.
+PROVEE. PROVEE.
+Total Gastos 0,00) 1.893.799,12/1.316.092,91/543.687,18) 1.859.780,09 0,00 0,00 0,00) 0,00 0,00134.019,03 34.019,03) 34.019,03
+personal de 0,00J 1.316.092,9111.316.092,91 0,00) 1.316.092,91 0,001 0,00/ 0,00) 0,001 0,00Í 0,00) 0,00 0,00
+1 T 1 T T T
+Gastos en I I l I
+denes — y po 0,00) sa2.132,16l 0,001508.113,13).—/508.113,13 o0of 0,00). 0,00) 0,00 —0,00134.019,03) 34.019,031 34.019,03
+servicios I
+i eastos 0,001 0.00/ 0,00) 0,00 o00f 000). 0,00) o00f.— 000) 000) 0,00 0,00
+inancieros J À d I 1 T
+Transferencias 0,001 0,00/ 0,00) 0,00 0,001 0,00/ 0,00) 0,001 0,00/ 0,00) 0,00 0,00
+corrientes 1 - 1 - - —
+Fondo de I Í l
+Sangenciay p.— 0,00) 0,001 0,00/ 0,00) 0,00 oo 0,00) 0,00) 000 000). 0,00) 0,00 0,00
+imprevistos I Í I I
+reriversiones 35.574,05Í 0,00Í 35.574,05).— 35.574,05 0,001 0,00/ 0,00) 0,00/ 0,00/ 0,00) 0,00 0,00
+T T T T T T
+Transferenciasp —— 90,00) 0,001 0,00/ 0,001 0,00 oo 0,00) 0,00) o00E 000). 0,00) 0,00 0,00
+de capital i : Í : i :
+qi ctvos 0,001 0,00) 0,00) 0,00 oo 0,00) 0,00) ol. 000).— 0,00) 0,00 0,00
+inancieros - - 4 - - -
+i asivoS 0,001 0.001 0,00) 0,00 o00f 0,00). 0,00) o00f— 000) 000) 0,00 0,00
+inancieros J 4 d 4 4 T
+CONCEPTO A 31/12/2018 A 31/12/2019
+Obligaciones p es de pago no presupuestarias 28.540,41 53.764,82
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 10 ResumenEstadoPresupuesto.aspx 1/2
 
 <!-- pàgina 23 -->
 
@@ -1234,94 +1250,96 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 <!-- pàgina 24 -->
 
-11/8/2020 
+11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** 
+09-08-067-AV-001 (F. Pca. Res. San Gabriel
 
-_(13623)_ v.1.0.20- 
+l (18623). va0.20-
 
-10.34.251.73 
+10.34.251.73
 
-### **F1.1.12 - Dotación de plantillas y retribuciones** 
+F1.1.12 - Dotación de plantillas y retribuciones
 
+Se cumplimentarà un cuadro para cada uno de los sectores de actividad de la Entidad
 
-Se cumplimentará un cuadro para cada uno de los sectores de actividad de la Entidad 
+Sectores a considerar (X — con datos)
 
-##### **<u>Sectores a considerar (X = con datos)</u>** 
+X - Administracion General de la Entidad Local y resto de sectores
+- Policia Local (personal que presta servicios en la Policía Local)
+- Sector Asistencia social y de dependencia
 
-X - Administracion General de la Entidad Local y resto de sectores 
+- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud
 
-- Policia Local (personal que presta servicios en la Policía Local) 
+- Educativo Universitario (personal que presta servicio en las Universidades)
 
-- Sector Asistencia social y de dependencia 
+- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria
 
-- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud 
+- Administracion de Justicia (personal que presta servicio en juzgados y tribunales)
 
-- Educativo Universitario (personal que presta servicio en las Universidades) 
+Datos de Plantillas y retribuciones de un determinado sector
 
-- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria 
+l Administracion General de la Entidad Local y resto de sectores
 
-- Administracion de Justicia (personal que presta servicio en juzgados y tribunales) 
+vl
 
-##### **<u>Datos de Plantillas y retribuciones de un determinado sector</u>** 
+Número total de efectivos)
 
-<mark>Administracion General de la Entidad Local y resto de sectores</mark> 
+Importe total de Gastos
 
-|Número total de efectivos|58|
-|---|---|
-|Importe total de Gastos|1316092,91|
+Modelo para cada sector de actividad
 
+58)
 
-##### **<u>Modelo para cada sector de actividad</u>** 
+1316092,91)
 
-(importe en EUROS) 
+(importe en EUROS)
 
-||**D������� ��**|**O�������**|**���� R����������**|**� ��� �� �������**|**�� V������**|**(���������:**||
-|---|---|---|---|---|---|---|---|
-||**���������� �**<br>||<br>**10,1**|<br>**1,12,13,14,15)**|||**A���������� � Ó������**<br>|
-|**G���� �� ��������**|**��� ��**||||||**�� G������� (C�������**|
-||**���������**<br>**�������**|**B������**|**C��������������**|<sup>**I��������� ��**</sup><br>**�����������**|**P����� ��**<br>**P��������**<br>|**T����**<br>**�������������**|<br>**2)**|
-|Titulares de los<br>Organos de Gobierno|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Personal Directivo|1|22.031,77|29.587,13|0,00|0,00|51.618,90|0,00|
-|Personal eventual|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios de<br>carrera|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios interinos|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios en<br>prácticas|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Laboral fijo|41|507.721,38|212.775,03|0,00|0,00|720.496,41|0,00|
-|Laboral temporal|16|230.229,21|84.465,80|0,00|0,00|314.695,01|0,00|
-|Otropersonal|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Total**|**58 **|**759.982,36**|**326.827,96**|**0,00**|**0,00**|**1.086.810,32**|**0,00**|
+DOTACIÓN DE OBLIGACIONES RECONOCIDAS A FIN DE TRIMESTRE VENCIDO (ARTÍCULOS: .
+PLANTILLAS A 10,11,12,13,14,15) ASISTENCIAS A ORGANOS
+GRUPO DE PERSONAL FIN DE I P T. DE GOBIERNO (CAPÍTULO
+TRIMESTRE NCENTIVOS AL / PLANES DE OTAL 2
+VENCIDO BASICAS (COMPLEMENTARIAS RENDIMIENTO PENSIONES RETRIBUCIONES )
+Titulares de los
+Organos de Gobierno 0 0,00 0,00 0,00 0,00 0,00 0,00
+Personal Directivo 1 22.031,77 29.587,13 0,00 0,00 51.618,90 0,00
+Personal eventual 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios de 0 0,00 0,00 0,00 0,00 0,00 0,00
+carrera
+Funcionarios interinos 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios en
+pràcticas 0 0,00 0,00 0,00 0,00 0,00 0,00
+Laboral fijo 41) 507.721,38 212.775,03 0,00 0,00 720.496,41 0,00
+Laboral temporal 16) 230.229,21 84.465,80 0,00 0,00 314.695,01 0,00
+Otro personal 0 0,00 0,00 0,00 0,00 0,00 0,00
+Total 58) 759.982,36 326.827,96 0,00 0,00) 1.086.810,32 0,00
 
+Gastos Comunes sin distribuir por tipos de personal
 
-##### **<u>Gastos Comunes sin distribuir por tipos de personal</u>** 
-
-|**R���������� (�������� 16)**|**O����������� R���������� N���� � ��� �� ���������**<br>**V������**|
-|---|---|
-|Acción social|0,00|
-|Seguridad Social|226.244,85|
-|Resto del artículo 16 = Resto de Cuotas, prestaciones y gastos sociales a cargo del<br>empleador|3.037,74|
-|**Totalgastos comunes**|**229.282,59**|
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-1/2
+H . OBLIGACIONES RECONOCIDAS NETAS A FIN DE TRIMESTRE
+RETRIBUCIÓN (ARTÍCULO 16)
+VENCIDO
+Acción social 0,00
+Seguridad Social 226.244,85
+Resto del artículo 16 — Resto de Cuotas, prestaciones y gastos sociales a cargo del
+3.037,74
+empleador
+Total gastos comunes 229.282,59
+Í I
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 A3DotacionPlantillasRetribuciones.aspx 1/2
 
 <!-- pàgina 25 -->
 
-11/8/2020 
+11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 **O������������** 
+I OBSERVACIONES
 
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-2/2
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 A3DotacionPlantillasRetribuciones.aspx 2/2
 
 <!-- pàgina 26 -->
 
@@ -1492,33 +1510,39 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 <!-- pàgina 29 -->
 
-11/8/2020 
+11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AV-001 F. Pca. Res. San Gabriel** _(13623)_ v.1.0.20- 
+09-08-067-AV-0011 (F. Pca. Res. San Gabriel
 
-10.34.251.73 
+10.34.251.73
 
-### **ANEXO IA5. FLUJOS INTERNOS** 
+(18623). va.0.20-
 
-### **Obligaciones Reconocidas por la Entidad Local a favor de unidades del sector público** 
+ANEXO IA5. FLUJOS INTERNOS
 
-|||Importe|s en euros.|||||
-|---|---|---|---|---|---|---|---|
-|**E�������� ����������**|**NIF**|**C������� 1**|**C������� 2**|**C������� 4**|**C������� 6**|**C������� 7**|**C������� 8**|
-|**GENERALITAT, DEPARTAMENT DE**<br>**SALUT**|**S-00811001-G**|**0,00**|**119,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**MERITXELL VILAMITJANA**<br>**MASRAMON**|**47847911E**|**0,00**|**2.151,75**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**VENEGAS EDUARDO, DESIREE**|**47814849B**|**16.438,04**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+Obligaciones Reconocidas por la Entidad Local a favor de unidades del sector público
 
+Importes en euros.
 
-En este cuestionario se deben especificar las obligaciones reconocidas netas por la Entidad Local a favor de las distintas unidades integrantes del sector público (Local, Autonómico o Estatal) por los distintos capítulos presupuestarios indicados. Por tanto, se debe especificar el desglose de las obligaciones reconocidas netas a favor de los organismos, entes y empresas públicas dependientes de la propia Entidad Local, así como a favor de unidades públicas dependientes de otras administraciones (ya se trate de organismos, entes y empresas públicas). Asímismo, se deben especificar las obligaciones reconocidas netas a favor de Fundaciones y de Consorcios en los que participe la Entidad Local. 
+ENTIDADES RECEPTORAS NIF CAPITULO 1 CAPITULO 2 CAPITULO 4 CAPITULO 6 CAPITULO 7 CAPITULO 8
+SENGRALITAT, DEPARTAMENT DE 5 00811001-G 0,00 119,00 0,00 0,00 0,00 0,00
+MERITXELL VILAMITJANA
+MASRAMON 47847911E 0,00 2.151,75 0,00 0,00 0,00 0,00
+VENEGAS EDUARDO, DESIREE 47814849B 16.438,04 0,00 0,00 0,00 0,00 0,00
 
+En este cuestionario se deben especificar las obligaciones reconocidas netas por la Entidad Local a favor de las distintas unidades integrantes del sector público (Local,
+Autonómico o Estatal) por los distintos capítulos presupuestarios indicados. Por tanto, se debe especificar el desglose de las obligaciones reconocidas netas a favor de los
+organismos, entes y empresas públicas dependientes de la propia Entidad Local, así como a favor de unidades públicas dependientes de otras administraciones (ya se trate de
+organismos, entes y empresas públicas). Asímismo, se deben especificar las obligaciones reconocidas netas a favor de Fundaciones y de Consorcios en los que participe la Entidad
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoA5FlujosInternos.aspx 
+Local.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoA5Flujosinternos.aspx
 
 1/1
-

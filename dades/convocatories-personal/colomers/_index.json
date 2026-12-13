@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "17055",
+  "nom": "Colomers",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.colomers.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-5e2363",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-05-20",
+   "url": "https://cido.diba.cat/oposicions/17458505",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/97/20249704275.pdf",
+   "fitxer": "documents/CP-2024-5e2363.md",
+   "pagines": 1,
+   "paraules": 208,
+   "sha256": "f6ac7dbc60cc9d4c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-944136",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-09-22",
+   "url": "https://cido.diba.cat/oposicions/13629867",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404758.pdf",
+   "fitxer": "documents/CP-2023-944136.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "d78584cb8092d329",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-d81497",
+   "titol": "1 plaça de Peó de brigada municipal",
+   "data": "2022-01-13",
+   "url": "https://cido.diba.cat/oposicions/12033204",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/137/202113706224.pdf",
+   "fitxer": "documents/CP-2022-d81497.md",
+   "pagines": 11,
+   "paraules": 3991,
+   "sha256": "171f9ee4a681c708",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2018-8f0a7a",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2018-08-20",
+   "url": "https://cido.diba.cat/oposicions/7893947",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/116/201811605247.pdf",
+   "fitxer": "documents/CP-2018-8f0a7a.md",
+   "pagines": 5,
+   "paraules": 2547,
+   "sha256": "4a17f97dadc4cbcf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}

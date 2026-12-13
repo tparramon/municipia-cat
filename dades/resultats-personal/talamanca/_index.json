@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08277",
+  "nom": "Talamanca",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "http://www.talamanca.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 34,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-45fe8e",
+   "titol": "1 plaça d'Operari de brigada de manteniment polivalent. Pla local d'ocupació 2026",
+   "data": "2026-07-15",
+   "url": "https://cido.diba.cat/oposicions/21758833",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3957822",
+   "fitxer": "documents/RP-2026-45fe8e.md",
+   "pagines": 10,
+   "paraules": 3418,
+   "sha256": "e368f87a2f9ecccd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2026-b867ad",
+   "titol": "1 plaça d'Operari de brigada polivalent",
+   "data": "2026-06-16",
+   "url": "https://cido.diba.cat/oposicions/20719319",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3869138",
+   "fitxer": "documents/RP-2026-b867ad.md",
+   "pagines": 2,
+   "paraules": 561,
+   "sha256": "f105ee70c75a1450",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-d4449f",
+   "titol": "1 plaça de Tècnic mitjà",
+   "data": "2024-02-08",
+   "url": "https://cido.diba.cat/oposicions/13626935",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3362136",
+   "fitxer": "documents/RP-2024-d4449f.md",
+   "pagines": 22,
+   "paraules": 9431,
+   "sha256": "7d08b1108ef1148a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3"
+  }
+ ]
+}

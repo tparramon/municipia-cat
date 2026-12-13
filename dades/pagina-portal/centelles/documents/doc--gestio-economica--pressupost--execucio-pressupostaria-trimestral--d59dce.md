@@ -8,8 +8,8 @@ titol: "4t trimestre 2019"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2019.pdf/61bf33f3-24b0-44d9-9bad-e81eb1f91e48"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2019.pdf/61bf33f3-24b0-44d9-9bad-e81eb1f91e48"
 pagines: 38
-paraules: 18286
-extraccio: "text-natiu"
+paraules: 18087
+extraccio: "mixt"
 motor: "3"
 ---
 <!-- pàgina 1 -->
@@ -1137,141 +1137,147 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Rem
 
 <!-- pàgina 21 -->
 
-11/8/2020 
+11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Entidad Local:
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-**Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+09-08-067-AA-000  iCentelles
 
-10.34.251.73 
+l (18620): va0.20-
 
-### **F.1.1.9 Calendario y Presupuesto de Tesoreria** 
+10.34.251.73
 
-En este formulario los datos se envían automáticamente. 
+F.1.1.9 Calendario y Presupuesto de Tesoreria
 
+En este formulario los datos se envían automàticamente.
 
-(Importes en EUROS) 
+(Importes en EUROS)
 
-||**R��**|**��������/P���� ������**||
-|---|---|---|---|
-|**C�������**|**R����������/P�**|**��� ��������� ����� �� 31/12**|**/2019**|
-||**C��������**|**C�������**|**T����(1)**|
-|**Fondos líquidos al inicio del periodo (1)**|||**5.752.349,79**|
-|**Cobrospresupuestarios**|**6.839.059,17**|**193.005,96**|**7.032.065,13**|
-|1. Impuestos directos|2.492.996,66|131.915,96|2.624.912,62|
-|2. Impuestos indirectos|51.624,32|0,00|51.624,32|
-|3. Tasasyotros ingresos|1.081.282,47|61.090,00|1.142.372,47|
-|4. Transferencias corrientes|1.865.233,57|0,00|1.865.233,57|
-|5. Ingresospatrimoniales|203.685,82|0,00|203.685,82|
-|6. Enajenación de inversiones reales|0,00|0,00|0,00|
-|7. Transferencias de capital|544.236,33|0,00|544.236,33|
-|8. Activos financieros|0,00|0,00|0,00|
-|9. Pasivos financieros|600.000,00|0,00|600.000,00|
-|**Cobros no presupuestarios**|**7.873.575,91**|**0,00**|**7.873.575,91**|
-|**Cobros realizados pendientes de aplicación**<br>**definitiva**|**0,00**|**818,35**|**818,35**|
-|**Pagos Presupuestarios**|**9.108.872,91**|**428.849,24**|**9.537.722,15**|
-|1. Gastos depersonal|1.844.016,07|4.850,24|1.848.866,31|
-|2. Gastos en bienes corrientesyservicios|3.596.366,94|282.508,36|3.878.875,30|
-|3. Gastos financieros|572,00|0,00|572,00|
-|4. Transferencias corrientes|817.704,38|29.439,18|847.143,56|
-|5. Fondo de contingenciayOtros imprevistos|0,00|0,00|0,00|
-|6. Inversiones reales|2.808.368,04|112.051,46|2.920.419,50|
-|7. Transferencias de capital|0,00|0,00|0,00|
-|8. Activos financieros|0,00|0,00|0,00|
-|9. Pasivos financieros|41.845,48|0,00|41.845,48|
-|**Pagos no presupuestarios**|**7.927.428,63**|**0,00**|**7.927.428,63**|
-|**Pagos realizados pendientes de aplicación**<br>**definitiva**|**0,00**|**0,00**|**0,00**|
-|**Fondos líquidos al final delperiodo**|||**3.193.658,40**|
+RECAUDACION / PAGOS REALES
 
-
-**O������������** 
-
-(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejará: 
-
-En la columna "Trimestre cerrado Recaudación/Pagos acumulada al final del trimestre vencido" el importe del Fondo liquido existente al COMIENZO DEL EJERCICIO 2019 (a 01-01-2019). 
-
-En este formulario los datos se envían automáticamente. 
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_9_CalendarioPresupuestoTesoreria.aspx 
+CONCEPTO RECAUDACIÓN / PAGOS ACUMULADA HASTA EL 31/12/2019
+CORRIENTE CERRADOS TOTAL (1)
+Fondos líquidos al inicio del periodo (1) 5.752.349,79)
+Cobros presupuestarios 6.839.059,17 193.005,96 7.032.065,13
+1. Impuestos directos 2.492.996,66 131.915,96 2.624,912,62
+2. Impuestos indirectos 51.624,32 0,00 51.624,32
+3. Tasas y otros ingresos 1.081.282,47 61.090,00 1.142.372,47
+4. Transferencias corrientes 1.865.233,57 0,00 1.865.233,57
+5. Ingresos patrimoniales 203.685,82 0,00 203.685,82
+6. Enajenación de inversiones reales 0,00 0,00 0,00
+7. Transferencias de capital 544.236,33 0,00 544.236,33
+8. Activos financieros 0,00 0,00 0,00
+9. Pasivos financieros 600.000,00 0,00 600.000,00
+Cobros no presupuestarios I 7.873.575,91) 0,00) 7.873.575,91
+Cobros realizados pendientes de aplicación I 0 00) 818 35) 818,35
+definitiva 7 L L
+Pagos Presupuestarios 9.108.872,91 428.849,24 9.537.722,15
+1. Gastos de personal 1.844.016,07 4.850,24 1.848.866,31
+2. Gastos en bienes corrientes y servicios 3.596.366,94 282.508,36 3.878.875,30
+3. Gastos financieros 572,00 0,00 572,00
+4. Transferencias corrientes 817.704,38 29.439,18 847.143,56
+5. Fondo de contingencia y Otros imprevistos 0,00 0,00 0,00
+6. Inversiones reales 2.808.368,04 112.051,46 2.920.419,50
+7. Transferencias de capital 0,00 0,00 0,00
+8. Activos financieros 0,00 0,00 0,00
+9. Pasivos financieros 41.845,48 0,00 41.845,48
+Pagos no presupuestarios 7.927.428,63) 0,00) 7.927.428,63
+Pagos realizados pendientes de aplicación I 0 00 0 00) 0,00
+definitiva ade uU ,
+Fondos líquidos al final del periodo 3.193.658,40
+I OBSERVACIONES
+(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejarà:
+hu En la columna "Trimestre cerrado Recaudación/Pagos acumulada al final del trimestre vencido" el importe del Fondo liquido existente al
+COMIENZO DEL EJERCICIO 2019 (a 01-01-2019).
+En este formulario los datos se envían automàticamente.
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoF. 1 1 9 CalendarioPresupuestoTesoreria.aspx
 
 1/1
 
 <!-- pàgina 22 -->
 
-11/8/2020 
+11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Entidad Local:
 
-#### **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+09-08-067-AA-000) (Centelles (18620): vaoz2o-
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+10.34.251.73
 
-10.34.251.73 
+F1.1.10 - Resumen de Estado de ejecución del presupuesto
 
-##### **F1.1.10 - Resumen de Estado de ejecución del presupuesto** 
+(Importes en EUROS)
 
-(Importes en EUROS) 
+Los datos se envían automàticamente
 
-**Los datos se envían automáticamente** 
+DERECHOS DERECHOS RECAUDACIÓN RECAUDACIÓN DERECHOS PENDIENTES DE COBRO AL 31/12/2019
+LÍQUIDA DEL LÍQUIDA DEL
+PENDIENTES DE RECONOCIDOS E o z D
+INGRESOS COBRO A 31/12/2018 NETOS HASTA EL FIN DE EJERCICOS E
+(EsERCIcros DEL CORRIENTE CERRADOS E DEReIec EJERCICOS TOTAL
+HI HASTA EL FINAL DEL / HASTA EL FINAL DEL
+CERRADOS) ANO (ACUMULADO) CORRIENTES
+TRIMESTRE (ACDA) / TRIMESTRE (ACDO)
+Total Ingresos 1.122.369,04 7.102.766,05 6.839.059,17 193.005,96 193.005,96. 263.706,88) 456.712,84
+1/ Impuestos directos 0,00 2.654.772,72 2.492.996,66 131.915,96 131.915,96) 161.776,06. 293.692,02
+2l Impuestos indirectos 0,00 51.624,32 51.624,32 0,00 0,00 0,00 0,00
+3l Tasas y otros ingresos 0,00 1.148.478,78 1.081.282,47 61.090,00 61.090,00Í. — 67.196,31/ 128.286,31
+4) Transferencias corrientes 0,00 1.899.968,08 1.865.233,57 0,00 0,00 34.734,51 34.734,51
+5I Ingresos patrimoniales 0,00 203.685,82 203.685,82 0,00 0,00 0,00 0,00
+6 Enajenación de inversiones 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+reales 1
+71 Transferencias de capital 0,00 544.236,33 544.236,33 0,00 0,00 0,00 0,00
+8/ Activos financieros 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+9) Pasivos financieros 0,00 600.000,00 600.000,00 0,00 0,00 0,00 0,00
+CONCEPTO A 31/12/2018 A 31/12/2019
+Derechos p i es de cobro no presupuestarios 17,50 17,50
+Cobros ri dos p es de aplicación definitiva 500,00 23.481,37
+OBLIGACIONES OBLIGACIONES
+TES PAGOSs OBLIGACIONES PENDIENTES DE PAGO AL 31/12/2019
+GAsTos DE PAGO NETOS PAGOS LÍQUIDOS DEL EJERCICIO CORRIENTE l" fe DE
+A HASTA EL FIN xi EJERCICIOS
+31/12/2018 DEL ANO CERRADOS DE EJERCICIOS CERRADOS DE EJERCICIOS CORRIENTES TOTAL
+(CERRADOS)  (ACUMULADO)
+No No
+No INCLUIDOS EN INCLUIDOSI INCLUIDOS INCLUIDOSI INCLUIDOS
+INCLUIDOS EN Fi EN EN EN EN
+Fi CÀLCULOS A . H .
+CÀLCULOS CÀLCULOS / CÀLCULOS CÀLCULOS / CÀLCULOS
+TOTAL TOTAL PERIODO TOTAL TOTAL TOTAL TOTAL TOTAL
+PERIODO MEDIO PAGO PERIODO —/ PERIODO PERIODO // PERIODO
+MEDIO PAGO PROVEE MEDIO (MEDIO PAGO MEDIO (MEDIO PAGO
+PROVEE. 7 PAGO PROVEE. PAGO PROVEE.
+PROVEE. PROVEE.
+Total 491.982,19 9.355.328,93 1.886.433,55/7.222.439,36 9.108.872,91 428.849,24 4.850,24 423.999,00) 428.849,24 1.992,081244.463,94) 246.456,02) 675.305,26
+poeta ge 0,00) 1.845.008,15/1.844.016,01 0,00) 1.844.016,07/.— 4.850,241 4.850,24 0,00). — 4.850,24Í 1.992,08 0,00). — 1.992,08).— 6.842,32
+1 T
+Gastos en
+drrientes y 3.783.321,961 0,00/3.596.366,94) 3.596.366,94) 282.508,36)——0,001282.508,3€) 282.508,36J.—0,001186.955,0Z) 186.955,02. 469.463,38
+servicios
+Lo rr ansrer L'009 830.568,59/ 0,00) 817.704 38) 817.704,381— 29.439,18J) 0,00) 29.439,18) 29.439,18). — 0,00) 12.864,21) 12.864,21l—42.303,39
+Fondo de
+El 0,00/ 0,001 0,00) 0,00 o00l 0,00) o00l 0,00) 0,00 0,00
+imprevistos
+rere L'o09 2.853.012,75Í 0,00/2.808.368,04 2.808.368,04/. 112.051,46(—0,001112.051,48) 112.051,46J— 0,00) 44.644,71)./44.644,71/. 156.696,17
+financieros L'009) 0,00// 0,00) 0,00) 0,00 0,00 0,00 0,00 0,00
+CONCEPTO A 31/12/2018 (A 31/12/2019
+Obligaciones pendientes de pago no pr arias 187.183,48 325.740,90
+Pagos r dos p i es de aplicación definitiva 13.637,54 229.029,05
+Saldo de obli: i P i res de aplicar al Pr o 19.965,53 0,00
+Saldo de acreedores por devolución de ingresos a final de periodo 0,00 0,00
+Saldos de cobro 545.160,95 455.460,03
+Exceso de financiación afectada 347.834,09 0,00
+RT generales 5.315.713,16 3.477.026,62
+RT generales ajustado 5.295.747,63 —3.477.026,62
+Saldos de cobro/ Derechos pendi de cobro 0,48 0,38
 
-
-|**I�������**|**D�������**<br>**���������� ��**<br>**����� � 31/12/2018**<br>**(����������**<br>**��������)**|**D�������**<br>**�����������**<br>**����� ����� �� ���**<br>**���**<br>**��� (���������)**|**R����������**<br>**������� ���**<br>**���������**<br>**���������**<br>**����� �� ����� ���**<br>**���������(����)**|**R����������**<br>**������� ���**<br>**����������**<br>**��������**<br>**����� �� ����� ���**<br>**���������(����)**|**D������� ���������� �� �**<br>**D� ���������**<br>**��������**|**���� �� 31/1**<br>**D�**<br>**���������**<br>**����������**|**2/2019**<br>**T����**|
-|---|---|---|---|---|---|---|---|
-|**Total Ingresos**|**1.122.369,04**|**7.102.766,05**|**6.839.059,17**|**193.005,96**|**193.005,96**|**263.706,88 **|**456.712,84**|
-|1<br>Impuestos directos|0,00|2.654.772,72|2.492.996,66|131.915,96|131.915,96|161.776,06|293.692,02|
-|2<br>Impuestos indirectos|0,00|51.624,32|51.624,32|0,00|0,00|0,00|0,00|
-|3<br>Tasas y otros ingresos|0,00|1.148.478,78|1.081.282,47|61.090,00|61.090,00|67.196,31|128.286,31|
-|4<br>Transferencias corrientes|0,00|1.899.968,08|1.865.233,57|0,00|0,00|34.734,51|34.734,51|
-|5<br>Ingresos patrimoniales|0,00|203.685,82|203.685,82|0,00|0,00|0,00|0,00|
-|6<br>Enajenación de inversiones<br>reales|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|7<br>Transferencias de capital|0,00|544.236,33|544.236,33|0,00|0,00|0,00|0,00|
-|8<br>Activos financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|9<br>Pasivos financieros|0,00|600.000,00|600.000,00|0,00|0,00|0,00|0,00|
-
-
-<!-- Start of picture text -->
-C������� � 31/12/2018 � 31/12/2019<br>Derechos pendientes de cobro no presupuestarios 17,50 17,50<br>Cobros realizados pendientes de aplicación definitiva 500,00 23.481,37<br><!-- End of picture text -->
-
-|**G�����**|**O�����������**<br>**����������**<br>**�� ����**<br>**�**<br>|**O�����������**<br>**�����������**<br>**�����**<br>**����� �� ���**|**P���� ������**|**�� ��� ��������**|**� ���������**|**P����**<br>**�������� ��**<br>**����������**||**O�����**|**������ ����**|**������ ��**|**���� �� 31/1**|**2/2019**||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||**31/12/2018**<br>**(��������)**<br>**T����**|**��� ���**<br>**(���������)**<br>**T����**|**N�**<br>**��������� ��**<br>**��������**<br>**�������**<br>**����� ����**<br>**������.**<br>|**I�������� ��**<br>**��������**<br>**�������**<br>**����� ����**<br>**������.**|**T����**|**��������**<br>**T����**|**D� ��**<br>**N�**<br>**���������**<br>**��**<br>**��������**<br>**�������**<br>**�����**<br>**����**<br>**������.**<br>|**�������� ���**<br>**I��������**<br>**��**<br>**��������**<br>**�������**<br>**����� ����**<br>**������.**|**�����**<br>**T����**<br>|**D� ���**<br>**N�**<br>**���������**<br>**��**<br>**��������**<br>**�������**<br>**�����**<br>**����**<br>**������.**|**������� ���**<br>**I��������**<br>**��**<br>**��������**<br>**�������**<br>**����� ����**<br>**������.**|**�������**<br>**T����**|**T����**<br>**T����**|
-|**Total Gastos**|**491.982,19 **|**9.355.328,93 **|**1.886.433,55 **|**7.222.439,36 **|**9.108.872,91 **|**428.849,24**|**4.850,24 **|**423.999,00 **|**428.849,24**|**1.992,08 **|**244.463,94 **|**246.456,02 **|**675.305,26**|
-|1<br>Gastos de<br>personal|0,00|1.846.008,15|1.844.016,07|0,00<br>|1.844.016,07|4.850,24|4.850,24|0,00|4.850,24|1.992,08|0,00|1.992,08|6.842,32|
-|Gastos en<br>||||||||||||||
-|2<br>bienes<br>corrientes y|0,00|3.783.321,96|0,00|3.596.366,94|3.596.366,94|282.508,36|0,00|282.508,36|282.508,36|0,00|186.955,02|186.955,02|469.463,38|
-|<br>servicios||||||||||||||
-|3<br>Gastos<br>financieros|0,00|572,00|572,00|0,00|572,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|4<br>Transferencias<br>corrientes|0,00|830.568,59|0,00|817.704,38|817.704,38|29.439,18|0,00|29.439,18|29.439,18|0,00|12.864,21|12.864,21|42.303,39|
-|Fondo de<br>||||||||||||||
-|5<br>contingencia y<br>Otros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|imprevistos||||||||||||||
-|6<br>Inversiones<br>reales|0,00|2.853.012,75|0,00|2.808.368,04|2.808.368,04|112.051,46|0,00|112.051,46|112.051,46|0,00|44.644,71|44.644,71|156.696,17|
-|7<br>Transferencias<br>de capital|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|8<br>Activos<br>financieros|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|9<br>Pasivos<br>financieros|0,00|41.845,48|41.845,48|0,00|41.845,48|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-
-
-|**C�������**|**� 31/12/2018**<br>|**� 31/12/2019**|
-|---|---|---|
-|**Obligacionespendientes depago nopresupuestarias**|**187.183,48**|**325.740,90**|
-|**Pagos realizadospendientes de aplicación definitiva**|**13.637,54**|**229.029,05**|
-|**Saldo de obligacionespendientres de aplicar al Presupuesto**|**19.965,53**|**0,00**|
-|**Saldo de acreedorespor devolución de ingresos a final deperiodo**|**0,00**|**0,00**|
-|**Saldos de dudoso cobro**|**545.160,95**|**455.460,03**|
-|**Exceso de financiación afectada**|**347.834,09**|**0,00**|
-|**RTgastosgenerales**|**5.315.713,16**|**3.477.026,62**|
-|**RTgastosgenerales ajustado**|**5.295.747,63**|**3.477.026,62**|
-|**Saldos de dudoso cobro/Derechospendientes de cobro**|**0,48**|**0,38**|
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_10_ResumenEstadoPresupuesto.aspx 
-
-1/2
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 10 ResumenEstadoPresupuesto.aspx 1/2
 
 <!-- pàgina 23 -->
 
@@ -1294,150 +1300,160 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 <!-- pàgina 24 -->
 
-11/8/2020 
+11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Entidad Local:
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+09-08-067-AA-000) (Centelles 18620). va020-
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+10.34.251.73
 
-10.34.251.73 
+F1.1.12 - Dotación de plantillas y retribuciones
 
-### **F1.1.12 - Dotación de plantillas y retribuciones** 
+Se cumplimentarà un cuadro para cada uno de los sectores de actividad de la Entidad
 
+Sectores a considerar (X — con datos)
 
-Se cumplimentará un cuadro para cada uno de los sectores de actividad de la Entidad 
+X - Administracion General de la Entidad Local y resto de sectores
 
-##### **<u>Sectores a considerar (X = con datos)</u>** 
+- Policia Local (personal que presta servicios en la Policía Local)
 
-X - Administracion General de la Entidad Local y resto de sectores 
+- Sector Asistencia social y de dependencia
 
-- Policia Local (personal que presta servicios en la Policía Local) 
+- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud
+- Educativo Universitario (personal que presta servicio en las Universidades)
 
-- Sector Asistencia social y de dependencia 
+- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria
+- Administracion de Justicia (personal que presta servicio en juzgados y tribunales)
 
-- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud 
+Datos de Plantillas y retribuciones de un determinado sector
 
-- Educativo Universitario (personal que presta servicio en las Universidades) 
+l Administracion General de la Entidad Local y resto de sectores vi
+Número total de efectivos) 68)
+Importe total de Gastos / 1846008, 15)
 
-- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria 
+Modelo para cada sector de actividad
+(importe en EUROS)
 
-- Administracion de Justicia (personal que presta servicio en juzgados y tribunales) 
+DOTACIÓN DE OBLIGACIONES RECONOCIDAS A FIN DE TRIMESTRE VENCIDO (ARTÍCULOS: .
+PLANTILLAS A 10,11,12,13,14,15) ASISTENCIAS A ORGANOS
+GRUPO DE PERSONAL FIN DE I P T. DE GOBIERNO (CAPÍTULO
+TRIMESTRE NCENTIVOS AL / PLANES DE OTAL 2
+VENCIDO BASICAS (COMPLEMENTARIAS RENDIMIENTO PENSIONES RETRIBUCIONES )
+Titulares de los
+Organos de Gobierno 13 98.913,35 0,00 0,00 0,00 98.913,35 0,00
+Personal Directivo 0 0,00 0,00 0,00 0,00 0,00 0,00
+Personal eventual 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios de 15 225.578,03 227.233,22 0,00 0,00) —/452.811,25 0,00
+carrera
+Funcionarios interinos 8 79.847,10 174.883,62 0,00 0,00 254.730,72 0,00
+Funcionarios en
+pràcticas 0 0,00 0,00 0,00 0,00 0,00 0,00
+Laboral fijo 5 91.396,52 27.650,45 0,00 0,00 119.046,97 0,00
+Laboral temporal 271 325.648,05 175.020,88 0,00 0,00 500.668,93 0,00
+Otro personal 0 0,00 0,00 0,00 0,00 0,00 0,00
+Total 68 821.383,05 604.788,17 0,00 0,00 1.426.171,22 0,00
 
-##### **<u>Datos de Plantillas y retribuciones de un determinado sector</u>** 
+Gastos Comunes sin distribuir por tipos de personal
 
-<mark>Administracion General de la Entidad Local y resto de sectores</mark> 
+H . OBLIGACIONES RECONOCIDAS NETAS A FIN DE TRIMESTRE
+RETRIBUCIÓN (ARTÍCULO 16)
+VENCIDO
 
-|||||N|úmero total d|e efectivos|68|
-|---|---|---|---|---|---|---|---|
-|**Modelo para cada secto**|**r de actividad**|||I|mporte total|de Gastos|(importe en EUROS)<br>1846008,15|
-||**D������� ��**<br>**���������� �**|**O�������**|**���� R����������**<br>**10,1**|**� ��� �� �������**<br>**1,12,13,14,15)**|**�� V������**|**(���������:**|**A���������� � Ó������**<br>|
-|**G���� �� ��������**|**��� ��**||||||**�� G������� (C�������**|
-||**���������**<br>**�������**|**B������**|**C��������������**|<sup>**I��������� ��**</sup><br>**�����������**|**P����� ��**<br>**P��������**<br>|**T����**<br>**�������������**|<br>**2)**|
-|Titulares de los<br>Organos de Gobierno|13|98.913,35|0,00|0,00|0,00|98.913,35|0,00|
-|Personal Directivo|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Personal eventual|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Funcionarios de<br>carrera|15|225.578,03|227.233,22|0,00|0,00|452.811,25|0,00|
-|Funcionarios interinos|8|79.847,10|174.883,62|0,00|0,00|254.730,72|0,00|
-|Funcionarios en<br>prácticas|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|Laboral fijo|5|91.396,52|27.650,45|0,00|0,00|119.046,97|0,00|
-|Laboral temporal|27|325.648,05|175.020,88|0,00|0,00|500.668,93|0,00|
-|Otropersonal|0|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Total**|**68 **|**821.383,05**|**604.788,17**|**0,00**|**0,00**|**1.426.171,22**|**0,00**|
+Acción social 4.686,97
+Seguridad Social 415.149,96
+Resto del artículo 16 — Resto de Cuotas, prestaciones y gastos sociales a cargo del 0.00
 
+empleador "
+Total gastos comunes 419.836,93
 
-##### **<u>Modelo para cada sector de actividad</u>** 
-
-(importe en EUROS) 
-
-##### **<u>Gastos Comunes sin distribuir por tipos de personal</u>** 
-
-|**R���������� (�������� 16)**|**O����������� R���������� N���� � ��� �� ���������**<br>**V������**|
-|---|---|
-|Acción social|4.686,97|
-|Seguridad Social|415.149,96|
-|Resto del artículo 16 = Resto de Cuotas, prestaciones y gastos sociales a cargo del<br>empleador|0,00|
-|**Totalgastos comunes**|**419.836,93**|
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-1/2
+Í I
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1. 1 A3DotacionPlantillasRetribuciones.aspx 1/2
 
 <!-- pàgina 25 -->
 
-11/8/2020 
+11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 **O������������** 
+I OBSERVACIONES
 
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_A3DotacionPlantillasRetribuciones.aspx 
-
-2/2
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 A3DotacionPlantillasRetribuciones.aspx 2/2
 
 <!-- pàgina 26 -->
 
-11/8/2020 
+11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+Entidad Local:
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+09-08-067-AA-000  iCentelles
 
-10.34.251.73 
+l (18620): va0.20-
 
-### **F.1.1.13 Deuda viva y vencimiento mensual previsto en próximo trimestre** 
+10.34.251.73
 
-(Importes en EUROS) 
+F.1.1.13 Deuda viva y vencimiento mensual previsto en próximo trimestre
 
-|**C�������**|**D���� ���� �����**<br>**���������**|**V���**|**������� ��������**||
-|---|---|---|---|---|
-||**�������**|**E����**|**F������**|**M����**|
-|**Deuda a corto plazo (operaciones de tesorería)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Deuda a largo plazo**|**596.807,13**|**0,00**|**0,00**|**14.896,28**|
-|Emisiones de deuda|0,00|0,00|0,00|0,00|
-|Operaciones con entidades de crédito|596.807,13|0,00|0,00|14.896,28|
-|Factoring sin recurso|0,00|0,00|0,00|0,00|
-|Deuda con Administraciones publicas (exclusivamente FFEL)(1)|0,00|0,00|0,00|0,00|
-|Arrendamiento financiero|0,00|0,00|0,00|0,00|
-|Asociaciones público-privadas|0,00|0,00|0,00|0,00|
-|Pagos aplazados por operaciones con terceros|0,00|0,00|0,00|0,00|
-|Otras operaciones de crédito|0,00|0,00|0,00|0,00|
-|**Total deuda viva PDE**|**596.807,13**|**0,00**|**0,00**|**14.896,28**|
-|**Stock de avales al inicio delperiodo(valor nominal) (1)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales concedidos en elperiodo(valor nominal)(2)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales ejecutados en elperiodo(valor nominal) (3)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales vencidosy no ejecutados en elperiodo(valor nominal)(4)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Stock de avales al final delperiodo(valor nominal) (1)+(2)-(3)-(4)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Riesgo deducido de los avales (capital vivo de las operaciones**<br>**avaladas)**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|
-|**Avales reintegrados**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la corporación local (clasificadas como Admin<br>Pub)|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|
+(Importes en EUROS)
 
+DEUDA VIVA FINAL
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF_1_1_E6_DeudaViva.aspx 
+VENCIMIENTO PREVISTO
+
+CONCEPTO TRIMESTRE
+VENCIDO ENERO I FEBRERO I MARZO
+Deuda a corto plazo (operaciones de tesorería) I 0,001 0,001 0,00) 0,00)
+Deuda a largo plazo 596.807,13Í 0,00) 0,00) 14.896,28)
+Emisiones de deuda 0,00 0,00 0,00 0,00)
+Operaciones con entidades de crédito 596.807,13 0,00 0,00 14.896,281
+Factoring sin recurso 0,00 0,00 0,00 0,001
+Deuda con Administraciones publicas (exclusivamente FFEL)(1) 0,00 0,00 0,00 0,001
+Arrendamiento financiero 0,00 0,00 0,00 0,001
+Asociaciones público-privadas 0,00 0,00 0,00 0,00)
+Pagos aplazados por operaciones con terceros 0,00 0,00 0,00 0,00/
+Otras operaciones de crédito 0,00 0,00 0,00 0,001
+Total deuda viva PDE 596.807,13 0,00 0,00 14.896,28
+Stocic de avales al inicio del periodo (valor nominal) (1) 0,00 0,00 0,00 0,00
+Entidades dependientes de la corporación local (clasificadas como Admin 0 00) 0 00) 0 00) 0 00)
+Pub) : T - T : I : I
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00)
+Entidades no dependientes 0,00 0,00 0,00 0,001
+Avales concedidos en el periodo (valor nominal)(2) 0,001 0,001 0,001 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin 0 00) 0 00) 0 00) 0 00)
+Pub) — — — —
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00)
+Entidades no dependientes 0,00 0,00 0,00 0,00)
+Avales ejecutados en el periodo (valor nominal) (3) 0,00) 0,001 0,00) 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin 0 00) 0 00) 0 00) 0 00)
+Pub) — — — —
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00/
+Entidades no dependientes 0,00 0,00 0,00 0,00/
+Avales vencidos y no ejecutados en el periodo (valor nominal)(4) 0,00) 0,00) 0,00) 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin I 0 00) 0 00) 0 00) 0 00)
+Pub) : l : l : l - 1
+Resto de Entidades dependientes 0,00 0,00 0,00 0,001
+Entidades no dependientes 0,00 0,00 0,00 0,001
+Stocic de avales al final del periodo (valor nominal) (1)--(2)-(3)-(4) 0,00 0,00 0,00 0,00
+Entidades dependientes de la corporación local (clasificadas como Admin 0.00 0.00 0,00 0.00
+Pub) ' , ' ,
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00
+Riesgo deducido de los avales (capital vivo de las operaciones 0,00 0,00 0,00 0,00
+avaladas) ú 7 ú 7
+Entidades dependientes de la corporación local (clasificadas como Admin I 0 00) 0 00) 0 00) 0 00)
+Pub) — — — —
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00
+Avales reintegrados 0,00) 0,001 0,001 0,001
+Entidades dependientes de la corporación local (clasificadas como Admin I 0 00) 0 00) 0 00) 0 00)
+Pub) : 1 : I : 1 : T
+Resto de Entidades dependientes I 0,001 0,001 0,001 0,001
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 E6 DeudaViva.aspx
 
 1/2
 
@@ -1477,63 +1493,84 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 <!-- pàgina 28 -->
 
-11/8/2020 
+11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Entidad Local:
 
-**Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+10.34.251.73
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+09-08-067-AA-000) (Centelles 18620). va020-
 
-10.34.251.73 
+F.1.1.14 Perfil de vencimiento de la deuda en los proximos 10 afios (operaciones contratadas y/o
+previsto realizar hasta 31/12/2019)
 
-**F.1.1.14 Perfil de vencimiento de la deuda en los proximos 10 años (operaciones contratadas y/o previsto realizar hasta 31/12/2019)** 
+Unidades: euros
 
-Unidades: euros 
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/F1 1 E7.aspx
 
-|**C�������**|**V����**|**������� ��**|**������� ��**|**�� E������**|**�� (�������**<br>**31/12/**|**��� ��� �**<br>**2019)**|**����������**|**��������**|**�������� �**|**����**|
-|---|---|---|---|---|---|---|---|---|---|---|
-||**2020**|**2021**|**2022**|**2023**|**2024**|**2025**|**2026**|**2027**|**2028**|**2029**|
-|**Emisiones de deuda**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Operaciones con entidades de**<br>**crédito**|**60.740,88 6**|**0.740,88 **|**60.740,88 6**|**0.740,88 6**|**0.740,88 6**|**0.740,88 6**|**0.740,88 6**|**0.740,88 **|**60.740,88 **|**30.370,44**|
-|**Factoring sin recurso**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Deuda con Administraciones**|||||||||||
-|**publicas (exclusivamente FFEL)**<br>**(1)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Arrendamiento financiero**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Asociacionespúblico-privadas**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Pagos aplazados por operaciones**<br>**con terceros**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Otras operaciones de crédito**|**15.000,00 1**|**1.539,43**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|**Total vencimiento**|**75.740,88**<br>**7**|**2.280,31**<br>|**60.740,88**<br>**6**|**0.740,88**<br>**6**|**0.740,88**<br>**6**|**0.740,88**<br>**6**|**0.740,88**<br>**6**|**0.740,88**<br>|**60.740,88**<br>|**30.370,44**|
-|**Stock de avales al inicio del**<br>**periodo(valor nominal) (1)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como<br>Admin Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales concedidos en el periodo**<br>**(valor nominal)(2)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como<br>Admin Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales ejecutados en el periodo**<br>**(valor nominal) (3)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como<br>Admin Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales vencidos y no ejecutados**<br>**en elperiodo(valor nominal)(4)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como<br>Admin Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Stock de avales al final del**<br>**periodo (valor nominal) (1)+(2)-**<br>**(3)-(4)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como<br>Admin Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Riesgo deducido de los avales**<br>**(capital vivo de las operaciones**<br>**avaladas)**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
-|Entidades dependientes de la<br>corporación local (clasificadas como<br>Admin Pub)|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Resto de Entidades dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|Entidades no dependientes|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|0,00|
-|**Avales reintegrados**|**000**|**000**|**000**|**000**|**000**|**000**|**000**|**000**|**000**|**000**|
-|<br>Entidades dependientes de la|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|**,**<br>0,00|
-
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/F1_1_E7.aspx 
+VENCIMIENTOS PREVISTOS EN EL EJERCICIO (INCLUYENDO LAS OPERACIONES PREVISTO REALIZAR HASTA
+CONCEPTO 31/12/2019)
+2020 2021 2022 2023 2024 2025 2026 2027 2028 2029
+Emisiones de deuda 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Operaciones con entidades de. — /69.740,88160.740,88160.740,88/60.740,88160.740,88/60.740,88160.740,88/60.740,88/60.740,88/30.370,44
+Factoring sin recurso 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Deuda con Administraciones
+publicas (exclusivamente FFEL) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+(1)
+Arrendamiento financiero 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Asociaciones público-privadas 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Pagos aplazados por operaciones
+Cor terra POT OP 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Otras operaciones de crédito 15.000,00 11.539,43 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Total vencimiento 75.740,88172.280,31160.740,88160.740,88160.740,88160.740,88160.740,88160.740,88160.740,88130.370,44
+Stocie de avales al inicio del
+periodo (valor nominal) (1) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Admin Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales concedidos en el periodo
+(valor nominal) (2) P 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Admin Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales ejecutados en el periodo
+(valor nominal) G) Li 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Admin Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales vencidos y no ejecutados
+en el periodo (valor nominal)(4) 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la
+corporación local (clasificadas como 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Admin Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Stocte de avales al final del
+periodo (valor nominal) (1)--(2)- 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+(3)-(4)
+Entidades dependientes de la
+corporación local (clasificadas como 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Admin Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Riesgo deducido de los avales
+(capital vivo de las operaciones 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+avaladas)
+Entidades dependientes de la
+corporación local (clasificadas como 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Admin Pub)
+Resto de Entidades dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades no dependientes 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Avales reintegrados 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+Entidades dependientes de la 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
 
 1/2
 
@@ -1743,141 +1780,160 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 <!-- pàgina 33 -->
 
-11/8/2020 
+11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Entidad Local:
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+09-08-067-AA-0001 (Centelles
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+(18620). va.0.20-
 
-10.34.251.73 
+10.34.251.73
 
-### **ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)** 
+ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)
 
-|Importes en euros.|||
-|---|---|---|
-||**O����������� �����������**<br>**�����**|**I��������**<br>**����������**|
-|1. Intereses de deudapública(conceptos 300y320)|0,00|0,00|
-|2. Intereses depréstamosyotras operaciones financieras(conceptos 310y330)|572,00|927,10|
-|3. Intereses de depósitos,fianzas(conceptos 340y341)|0,00|0,00|
-|4a. Otros intereses(conceptos 352,358)|0,00|0,00|
-|4b. Ejecución de avales(concepto 357)|0,00|0,00|
-|4. Otros intereses(conceptos 352,357,358)|0,00|0,00|
-|5.Operaciones de intercambio financiero(concepto 353)|0,00|0,00|
-|6. Gastos de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321,<br>331)|0,00||
-|7. Diferencias de cambio(conceptos 322y332)|0,00||
-|8. Otrosgastos financieros(conceptos 309,319,329,339y359)|0,00||
-|**TOTAL**|**572,00**|**927,10**|
+Importes en euros.
 
+OBLIGACIONES RECONOCIDAS INTERESES
+NETAS DEVENGADOS
 
-En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos indicados. 
+1. Intereses de deuda pública (conceptos 300 y 320) 0,00 0,00
 
-En la columna de Intereses devengados se consignará para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS más los "intereses diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignará. 
+2. Intereses de préstamos y otras operaciones financieras (conceptos 310 y 330) 572,00 927,10
 
-En la primera columna (obligaciones reconocidas) los gastos por intereses se consignarán en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas que puedan darse en las diferentes operaciones financieras y que serán consignados íntegramente en la casilla número 6; ni tampoco las diferencias de cambio que puedan tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberán registrarse íntegramente en la casilla número 7. 
+3. Intereses de depósitos, fianzas (conceptos 340 y 341) 0,00 0,00
 
+4a. Otros intereses (conceptos 352, 358) 0,00 0,00
 
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoA1InteresesRendimientosDevengados.aspx 
+4b. Ejecución de avales (concepto 357) 0,00 0,00
+
+4. Otros intereses (conceptos 352, 357, 358) 0,00 0,00
+
+5.Operaciones de intercambio financiero (concepto 353) 0,00 0,00
+sa estos de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321, 0,00
+7. Diferencias de cambio (conceptos 322 y 332) 0,00
+8. Otros gastos financieros (conceptos 309, 319, 329, 339 y 359) 0,00
+
+TOTAL 572,00 927,10
+
+En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos
+
+indicados.
+
+En la columna de Intereses devengados se consignarà para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS més los "intereses
+diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de
+
+devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignarà.
+
+En la primera columna (obligaciones reconocidas) los gastos por intereses se consignaràn en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas
+que puedan darse en las diferentes operaciones financieras y que seràn consignados íntegramente en la casilla número 6, ni tampoco las diferencias de cambio que puedan
+tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberàn registrarse íntegramente en la casilla número 7.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoA 1InteresesRendimientosDevengados.aspx
 
 1/1
 
 <!-- pàgina 34 -->
 
-11/8/2020 
+11/8/2020 Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Entidad Local: /09-08-067-AA-000) (Centelles
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+10.34.251.73
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+(18620). va.0.20-
 
-10.34.251.73 
+ANEXO IB10. INTERESES Y RENDIMIENTOS DEVENGADOS (INGRESOS)
 
-### **ANEXO IB10. INTERESES Y RENDIMIENTOS DEVENGADOS (INGRESOS)** 
+Unidades: euros
 
-Unidades: euros 
+EJERCICIO DERECHOS INTERESES
+RECONOCIDOS NETOS DEVENGADOS
+1. Intereses de demora (concepto 393-cuenta 769) 6.645,54 6.645,54
+2. Intereses de títulos y valores (artículo 50-cuenta 761) 0,00 0,00
+3. Intereses de anticipos y préstamos concedidos (artículo 51-cuentas 762/763) 0,00 0,00
+4. Intereses de depósitos (artículo 52-cuenta 769) 0,00 0,00
+TOTAL 6.645,54 6.645,54
 
-|**E��������**|**D�������**<br>**����������� �����**|**I��������**<br>**����������**|
-|---|---|---|
-|1. Intereses de demora(concepto 393-cuenta 769)|6.645,54|6.645,54|
-|2. Intereses de títulosyvalores(artículo 50-cuenta 761)|0,00|0,00|
-|3. Intereses de anticiposy préstamos concedidos(artículo 51-cuentas 762/763)|0,00|0,00|
-|4. Intereses de depósitos(artículo 52-cuenta 769)|0,00|0,00|
-|**TOTAL**|**6.645,54**|**6.645,54**|
+En la columna Derechos reconocidos netos se recoge el importe que figure en la columna DERECHOS RECONOCIDOS NETOS incluyendo en cada apartado los conceptos o
 
+artículos indicados.
 
-En la columna **Derechos reconocidos netos** se recoge el importe que figure en la columna DERECHOS RECONOCIDOS NETOS incluyendo en cada apartado los conceptos o artículos indicados. 
+En la columna de Intereses devengados se consignarà el saldo de las cuentas de ingresos correspondientes. En el caso de intereses de demora e intereses de depositos el
 
-En la columna de **Intereses devengados** se consignará el saldo de las cuentas de ingresos correspondientes. En el caso de intereses de demora e intereses de depositos el importe a consignar será la parte del saldo de la cuenta 769 que corresponda a cada uno de estos ingresos. 
+importe a consignar serà la parte del saldo de la cuenta 769 que corresponda a cada uno de estos ingresos.
 
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoB10InteresesRendimientosDevengados.aspx 
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales20 1 9/aspx/AnexoB 10InteresesRendimientosDevengados.aspx
 
 1/1
 
 <!-- pàgina 35 -->
 
-11/8/2020 
+11/8/2020
 
-Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019
 
-# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2019** 
+Entidad Local: /09-08-067-AA-000/) (Centelles
 
-**Entidad Local: 09-08-067-AA-000 Centelles** _(13620)_ v.1.0.20- 
+l (18620): va0.20-
 
-10.34.251.73 
+10.34.251.73
 
-### **ANEXO IB12: DETALLE DE GASTOS FINANCIADOS CON FONDOS DE LA UNIÓN EUROPEA O DE OTRAS ADMINISTRACIONES PÚBLICAS (GASTOS CON FINANCIACIÓN AFECTADA). Regla de gasto** 
+ANEXO IB12: DETALLE DE GASTOS FINANCIADOS CON FONDOS DE LA UNIÓN EUROPEA O DE OTRAS
+ADMINISTRACIONES PUBLICAS (GASTOS CON FINANCIACION AFECTADA). Regla de gasto
 
-|||**G����**|**�**|||**I������**|**�**|||
-|---|---|---|---|---|---|---|---|---|---|
-|**C�����**<br>**��� �����**|**D����������**<br>**��� �����**|**G�����**|**����������**<br>|**A���������**<br>**P�������������**|**UE /**<br>**A�������������**<br>**������� ���**<br>|**I������� ����**<br>**UE � ��**<br>**A��������**<br>**P������**|**����� �� ��**<br>**�����**<br>**�������**<br>**�(7)**|**A���������**<br>**��������������**||
-|**(1)**|**(2)**|**G���� ���**<br>**��� (3)**|**C����������**<br>**��**<br>**������������**<br>**(4)**|**(5)**|**�������� �� �����**<br>**(6)**|**E��������**|**I������**|**(8)**||
-|**2018/2/IN**|**VSUBST.PUN**|**57.862,65**|**0,75**<br>|**165-62300**|**GENERALITAT DE**|**2.019**|**43.396,99**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VAPLIACIÓ**|**P38.064,76**|**0,75**<br>|**323-61900**|**GENERALITAT DE**|**2.019**|**28.548,57**|**75006**|**Eliminar**|
-|**2019/2/IN**|**VSUBSTI.EN**|**8.571,06**|**0,75**|**323-62301**|**GENERALITAT DE**|**2.019**|**6.428,30**|**75006**|**Eliminar**|
-|**2018/2/IN**|**VELIM.BARR**|**11.332,95**|**0,75**<br>|**333-61900**|**GENERALITAT  DE**|**2.019**<br>|**8.499,71**|**75006**|**Eliminar**|
-|**2018/2/IN**|**VRENOVACI**|**O49.911,43**|**1,00**<br>|**333-61903**|**DIPUTACIÓ DE BA**|**2.019**<br>|**49.911,43**|**76104**|**Eliminar**|
-|**2018/2/IN**|**VRAMPES P **|**289.392,2**|**0,75**<br>|**333-61904**|**GENERALITAT DE**|**2.019**<br>|**217.044,21**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VPORTES S**|**O19.203,00**|**0,75**<br>|**333-61905**|**GENERALITAT DE**|**2.019**|**14.402,25**|**75006**|**Eliminar**|
-|**2019/2/IN**|**VRENOVACI**|**O53.200,00**|**0,75**<br>|**33-61906**|**GENERALITAT DE**|**2.019**|**39.900,00**|**75006**|**Eliminar**|
-|**2018/2/IN**|**VMILLORA E**|**21.193,74**|**0,75**<br>|**333-62301**|**GENERALITAT DE**|**2.019**|**15.895,31**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VREHABILIT**|**54.066,93**|**0,75**<br>|**336-61900**|**GENERALITAT DE**|**2.019**|**40.550,20**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VSUBSTITU**|**C24.316,35**|**1,00**<br>|**342-62303**|**DIPUTACIO DE BA**|**2.019**<br>|**24.316,35**|**76105**|**Eliminar**|
-|**2019/2/IN**|**VMOBILIARI**|**2.942,36**<br>|**1,00**|**342-62306**|**DIPUTACIO DE BA**|**2.019**<br>|**2.942,36**|**76100**|**Eliminar**|
-|**2019/2/IN**|**VPALAU DEL**|**1.110.577**|**0,75**<br>|**920-60901**|**GENERALITAT DE**|**2.019**<br>|**832.933,45**|**75006**|**Eliminar**|
-|**2018/2/IN**|**VMILLORA E**|**26.897,06**|**0,75**<br>|**920-61903**|**GENERALITAT DE**|**2.019**|**20.172,80**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VMILLORA E**|**7.481,97**<br>|**0,75**|**920-61904**|**GENERALITAT DE**|**2.019**|**5.611,48**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VBOMBA DE**|**8.643,03**<br>|**0,75**|**920-62305**|**GENERALITAT DE**|**2.019**|**6.482,27**|**75006**|**Eliminar**|
-|**2018/2/IN**|**VMILLORA E**|**24.709,24**|**0,75**<br>|**920-62306**|**GENERALITAT DE**|**2.019**|**18.531,93**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VORDINADO**|**4.200,00**<br>|**0,75**|**920-62607**|**GENERALITAT DE**|**2.019**|**3.150,00**|**75006**|**Eliminar**|
-|**2018/2/IN**|**VAMPLIACIO**|**25.974,10**|**0,75**<br>|**920-62608**|**GENERALITAT DE**|**2.019**|**19.480,58**|**75006**|**Eliminar**|
-|**2018/2/IN**|**VPAVIMENTA**|**37.343,60**|**0,75**<br>|**1532-61904**|**GENERALITAT DE**|**2.019**|**28.007,70**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VRENOVACI**|**O358.214,1**|**0,75**<br>|**1532-61906**|**GENERALITAT DE**|**2.019**<br>|**268.660,64**|**75005**|**Eliminar**|
-|**2018/2/IN**|**VURB.DE LA**|**30.024,73**|**0,75**<br>|**1533-61903**|**GENERALITAT DE**|**2.019**|**22.518,55**|**75005**|**Eliminar**|
-|**2019/2/IN**|**VURBANITZ**|**A45.810,95**|**0,75**<br>|**1533-61904**|**GENERALITAT DE**|**2.019**|**34.358,21**|**75006**|**Eliminar**|
-|**2019/2/IN**|**VCOBRIR TR**|**117.098,2**|**0,75**<br>|**1533-61906**|**GENERALITAT DE**|**2.019**|**87.823,68**|**75006**|**Eliminar**|
-|**2019/2/IN**|**VMILLORA A**|**16.865,88**|**0,75**<br>|**1533-61907**|**GENERALITAT DE**|**2.019**|**12.649,41**|**76104**|**Eliminar**|
-|**2019/2/IN**|**VPLA ESTRA**|**7.898,71**<br>|**0,75**|**1533-61909**|**GENERALITAT DE**|**2.019**|**5.924,03**|**75006**|**Eliminar**|
+GASTOS INGRESOS
+INGRESOS RECIBIDOS DE LA
+GASTOS REALIZADOS UE / ADE ora
+CóDIGo DESCRIPCIÓN APLICACIÓN ADMINISTRACIÓN PúBLcas (7) APLICACIÓN
+DEL GAsTo DEL GasTo COEFICIENTE PRESUPUESTARIA rn etICA QUE (aprTARIA
+GASTO DEL DE — (6) EJERCICIO IMPORTE
+ANO (3) FINANCIACIÓN
+(4)
+2018/2/INISUBST.PUN57.862,65 0,75)165-62300 GENERALITAT DE 2.019) 43.396,99/75005 Eliminar
+2018/2/INIAPLIACIÓ 138.064,7€ 0,75)/323-61900 GENERALITAT DE 2.019) 28.548,57175006 Eliminar
+2019/2/INISUBSTI.EN 8.571,06 0,75/323-62301 GENERALITAT DE 2.019) 6.428,30/75006 Eliminar
+2018/2/INJELIM.BARA 11.332,95 0,751333-61900 GENERALITAT Di 2.019). 8.499,71/75006 Eliminar
+2018/2/INIRENOVACII49.911,43 1,001333-61903 DIPUTACIÓ DE B/ 2.019) 49.911,43/76104 Eliminar
+2018/2/INIRAMPES P/289.392,2 0,751333-61904 GENERALITAT DE 2.0191217.044,21/75005 Eliminar
+2018/2/INIPORTES S(19.203,00 0,751333-61905 GENERALITAT DE 2.019) 14.402,25/75006 Eliminar
+2019/2/INIRENOVACII53.200,00 0,75133-61906 GENERALITAT DE 2.019) 39.900,00/75006 Eliminar
+2018/2/INIMILLORA El21.193,74 0,751333-62301 GENERALITAT DE 2.019) 15.895,31/75005 Eliminar
+2018/2/INIREHABILITI54.066,93 0,751336-61900 GENERALITAT DE 2.019) 40.550,20/75005 Eliminar
+2018/2/INISUBSTITU(24.316,35 1,001342-62303 DIPUTACIO DE B/ 2.019) 24.316,35/76105 Eliminar
+2019/2/INIMOBILIARI) 2.942,36 1,001342-62306 DIPUTACIO DE B/ 2.019) 2.942,36/76100 Eliminar
+2019/2/INIPALAU DEI1.110.577 0,75/920-60901 GENERALITAT DE 2.019/832.933,45/75006 Eliminar
+2018/2/INIMILLORA El 26.897,06 0,75/920-61903 GENERALITAT DE 2.019) 20.172,80/75005 Eliminar
+2018/2/INIMILLORA El 7.481,97 0,75/920-61904 GENERALITAT DE 2.019) —5.611,48/75005 Eliminar
+2018/2/INIBOMBA DE) 8.643,03 0,75/920-62305 GENERALITAT DE 2.019) 6.482,27175006 Eliminar
+24.709,24 0,75/920-62306.IGENERALITAT DE  18.531,93175005.—— / Eliminarl
+0,75/920-62607.—IGENERALITAT DE LD 3.150,00175006.——/ Eliminar
+2018/2/INJAMPLIACIC25.974,10 0,75/920-62608 GENERALITAT DE 2.019) 19.480,58/75006 Eliminar
+2018/2/INIPAVIMENTA37.343,60 0,75/1532-61904 IGENERALITAT DE 2.019) 28.007,70/75005 Eliminar
+2018/2/INIRENOVACII358.214,1 0,75)/1532-61906 IGENERALITAT DE 2.0191268.660,64/75005 Eliminar
+2018/2/INIURB.DE LA30.024,73 0,75/1533-61903 IGENERALITAT DE 2.019) 22.518,55/75005 Eliminar
+2019/2/INIJURBANITZ/45.810,95 0,75)/1533-61904 IGENERALITAT DE 2.019) 34.358,21/75006 Eliminar
+2019/2/INICOBRIR TR 117.098,2 0,75)/1533-61906 IGENERALITAT DE 2.019) 87.823,68/75006 Eliminar
+2019/2/INIMILLORA 416.865,88 0,75)1533-61907 IGENERALITAT DE 2.019) 12.649,41/76104 Eliminar
+2019/2/INIPLA ESTRA 7.898,71 0,75)1533-61909 IGENERALITAT DE 2.019) —5.924,03/75006 Eliminar
+NOTAS
 
+Gastos:
 
-NOTAS 
+(1) Código del gasto: es el codigo identificativo que en el sistema contable tenga asignado el gasto.
+(2) Descripción del gasto: se realizarà una breve descripción del proyecto del gasto realizado.
 
-Gastos: 
+(3) Gasto total del afio: se indicarà el importe total de las obligaciones reconocidas netas durante el ejercicio correspondientes al proyecto de gasto descrito en la
+columna anterior.
+(4) Coeficiente de financiación obtenido como cociente entre los ingresos presupuestarios reconocidos y pendientes de reconocer por cada uno de los ingresos afectados
 
-(1) Código del gasto: es el codigo identificativo que en el sistema contable tenga asignado el gasto. 
-
-> (2) Descripción del gasto: se realizará una breve descripción del proyecto del gasto realizado. 
-
-> (3) Gasto total del año: se indicará el importe total de las obligaciones reconocidas netas durante el ejercicio correspondientes al proyecto de gasto descrito en la columna anterior. 
-
-> (4) Coeficiente de financiación obtenido como cociente entre los ingresos presupuestarios reconocidos y pendientes de reconocer por cada uno de los ingresos afectados 
-
-https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoB12.aspx 
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoB 12.aspx
 
 1/2
 
@@ -1967,4 +2023,3 @@ No
 https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/MedidasRacionalizacion.aspx 
 
 2/2
-

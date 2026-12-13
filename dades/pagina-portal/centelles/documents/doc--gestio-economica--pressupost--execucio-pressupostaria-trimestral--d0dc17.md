@@ -8,803 +8,2541 @@ titol: "3r trimestre 2019"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2019.pdf/8d5e5b4f-6fb8-4a30-933e-4355c22336c0"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2019.pdf/8d5e5b4f-6fb8-4a30-933e-4355c22336c0"
 pagines: 28
-paraules: 20300
-extraccio: "text-natiu"
+paraules: 11309
+extraccio: "mixt"
 motor: "3"
 ---
 <!-- pàgina 1 -->
 
-�� 
+24/10/2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-<!-- Start of picture text -->
-��<br> 
- ����� ����  ��<br>NOPOQOPRS<br>PQOTUOVRPOWU<br>#$%&'&()*%+,-.(/%+-.01%+,2%,10+,#*-(202%+,3)&01%+4,5.(/%+-.%,6,7,#$%.&(&(),89:;<br>B4,C&04,D%+4,E0*,F0G.(%1<br>#*-(202,3)&01<,9;79=79>?7@A799:,,, ,HIJKLJM,<br>XYZ[\]^[_`aZ\bZacZ`dbZ`efg`\hij]fg`dbZ`khlh`hdbm`nbZcZ[`hoZ\Yha`h`fYafg`ofaibeha]fgp`\fif`nfa`ZqZinef`Ze`rheZ[cha]f`s`taZgbnbZgYf`cZ`YZgfaZamhu<br>v<br>z{*(202<,#'.)+|<br>}~�~�����~��~~<br>B4:4:4:,D%+'/%*,w10+(x(&0&(y*,#&)*y/(&0<br>vv v #$%.&(&()+<br>&%..02)+ #+-(/0&(y*<br>%.%&)+<br>C.%(+()*%+<br>C.%(+()*%+ D%&)*)&(2)+<br>(*(&(01%+ D%&0'20&(y* D%&0'20&(y* %+(0&(y*<br>FD#EE D%&)*)&(2)+<br>C.%+''%+-) :8789:; z|z@|7:  G+%.0&()*%+<br>89:;<br>P<br>#$%.&(&(),w)..(%*-%<br>V<br>T :48>=4999­99 z@|:48>=4999­99,#+-(/0&(y* :49®?4>>®­;: :49®?4>>®­;: 9­99 :46;>4==>­¯¯ 79­:?<br>z|,%.%&)+<br>U 8?¯4999­99 2%x(*(-(0+8?¯4999­99,01 8894>®®­>? 8894>®®­>? 9­99 %-)+8;®4:;8­=;,0,6:7 79­89<br>3('(20,z8| 3('(20,z8|<br>R :¯4999­99 x(*01:¯4999­99,2% %-)+=4968­:?,z8| =4968­:? 9­99 :94?9;­¯> 79­®><br> ¡¢£¡v¤¥¦ §¢£¡ %$%.&(&(),z:|<br>²<br>¦ ª± ¡ ¡¢£¡v¥¨¤¥¦ §¢£¡<br>W<br>©ª¡ª¡v«v£¢¦£¡v¥¨¬¦ ¡£¡<br>¶<br>©¦ª¨¡° ¦ ¨§¥ª¡v§£¦¦¥ ¨¢ ¡<br>¸<br>¨¬¦ ¡£¡vª¢¦¥£¨¥ª± ¡<br>³¨ª´ ¨ª§¥µ¨v¤ v¥¨N ¦¡¥£¨ ¡ :4¯¯=4999­99 :4¯¯=4999­99 :48?>46®:­?¯ :48?>46®:­?¯ 9­99 :4?9:4?=;­99 79­=8<br>©¦ª¨¡° ¦ ¨§¥ª¡v¤ v§ª¥¢ª± #$%.&(&()+<br>&%..02)+ #+-(/0&(y*<br>·§¢¥N£¡v°¥¨ª¨§¥ ¦£¡ G1(º0&()*%+<br>F@E5E¹ª¡¥N£¡v°¥¨ª¨§¥ ¦£¡ w.»2(-)+(*(&(01%+ w.»2(-)+ G1(º0&()*%+z| D%&)*)&(20+%+(0&(y*<br>C.%+''%+-) D%&)*)&(20+ z8| z8| :8789:; z|z@|7:  G+%.0&()*%+<br>89:;<br>5)-01,*º.%+)+<br>P :49=®4699­99 :49=®4699­99 =;=4969­=8 =;=4969­=8 9­99 :4:>?4¯9?­¯? 79­:?<br>#$%.&(&(),w)..(%*-%<br>V ¡ ¦N¥§¥£¡ ®¯94¯99­99 ®¯94¯99­99 ®6¯4®6®­>8 ®6¯4®6®­>8 9­99 ¯864;¯®­¯> 79­96<br>z@|,#+-(/0&(y*<br>T<br>C0º)+,3('(2)+C0º)+,3('(2)+<br>U 2%x(*(-()+,01 %-0+,0,6:7<br>x(*01,2%<br>R ¥¼ª¡¢£¡¦ N¥¡¢£¡v¤ v ¦¡£¨ª± :>4899­99 %$%.&(&():>4899­99,z:| %-)+,z8|9­99 9­99 9­99 9­99 7:­99<br>² ¼ª¡¢£¡v ¨v½¥ ¨ ¡v§£¦¦¥ ¨¢ ¡v« ?4999­99 ?4999­99 >4;;;­¯¯ >4;;;­¯¯ 9­99 >4;;;­¯¯ 9­99<br>W<br>¼ª¡¢£¡v°¥¨ª¨§¥ ¦£¡<br>¶<br>©¦ª¨¡° ¦ ¨§¥ª¡v§£¦¦¥ ¨¢ ¡<br>¸ ¾£¨¤£v¤ v§£¨¢¥¨¬ ¨§¥ªv«v¿¢¦£¡<br>:4¯¯=4999­99 :4¯¯=4999­99 :46®94®>®­;; :46®94®>®­;; 9­99 :4>;=4®>:­>= 7:­89<br>¨N ¦¡¥£¨ ¡v¦ ª± ¡<br>©¦ª¨¡° ¦ ¨§¥ª¡v¤ v§ª¥¢ª±<br>·§¢¥N£¡v°¥¨ª¨§¥ ¦£¡<br>¹ª¡¥N£¡v°¥¨ª¨§¥ ¦£¡<br>ÀPÁv³¡¢¥ª§¥µ¨v¹¦ N¥¡¥£¨ ¡v¤ °¥¨¥¢¥Nª¡vª±v°¥¨ª±v ´ ¦§¥§¥£vSv¹¦ ¡ ¡¢£vª§¢ª±¥Âª¤£vÃv¥¨§±« ¨¤£v±ª¡v£¤¥°¥§ª§¥£¨ ¡v«ªv¢¦ª¥¢ª¤ª¡v«Ä£v¦ N¥¡¢ª¡v¢¦ª¥¢ª¦vÅª¡¢ªv°¥¨ª±v¤ v ´ ¦§¥§¥£<br>5)-01ÀVÁvÆª¢£¡,F0+-)+v¤ v ´ §§¥µ¨vª§±ª¤£¡vªv°¥¨ª±v¤ ±v¢¦¥ ¡¢¦ vN ¨§¥¤£<br>}~�~�����~��~~<br>vv v<br><!-- End of picture text -->
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�  
+Entidad Local: /09-08-067-AV-001) (F. Pca. Res. San Gabriel
+
+(18623) vaoas-
+
+10.34.251.74
+
+Atención: recuerde que los cambios que haga aquí pueden afectar a otros formularios, como por ejemplo el Calendario y Presupuesto de tesorería.
+
+(Unidad: Euros)
+
+F.1.1.1 Resumen Clasificación Económica
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Ejercicio Corriente Ejercicios . ..
+cerrados Estimación
+Previsiones (A) Estimación Derechos
+revis ii .. l2.. lReconocidos lació
+iniciales Previsiones (B) Derechos Recaudación 1 Recaudación N 31- (Desviación :
+INGRESOS Presupuesto definitivas al / Reconocidos Liquida (2) Liquida (2) etos a 31- (B)/(A)-1 Observaciones
+do final de Netos (2) q q 12-2019
+ejercicio (1)
+1 Impuestos directos
+2 lImpuestos indirectos
+3 (Tasas y otros ingresos 1.268.000,00 1.268.000,00 1.047.664,91 1.047.664,91 0,00) (. 1.396.886,55 -0,17)
+4 ransferencias corrientes 275.000,00) 275.000,00 220.644,67) 220.644,67) 0,00 294.192,89) -0,20)
+5 lIngresos patrimoniales 15.000,00 15.000,00 8.032,17 8.032,17 0,00 10.709,56 -0,46
+Enajenación de inversiones
+6 ea il II I Ii il I Il
+7 Transferencias de capital
+8 (Activos financieros
+9 Pasivos financieros
+Total Ingresos 1.558.000,00 1.558.000,00) 1.276.341,75 1.276.341,75 0,00) /. 1.701.789,00 -0,82)
+Ejercicio Corriente Ejercicios . ..
+cerrados Estimación
+ació (A) Estimación Obligaciones
+créditos Créditos 8) dan lars Reconocidas Laia
+GASTOS iniciales definitivos al Obligaciones jPagos Liquidos (Pagos Liquidos Netas a 31- Desviación Observaciones
+Presupuesto . Reconocidas (2) (2) (B)/(A)-1
+final de 12-2019
+2019 die: Netos (2)
+ejercicio (1)
+1 (Gastos de personal 1.084.300,00) /.— 1.084.300,001/ 898.030,82/.—— 898.030,82/ 0,00) ( 1.167.507,57ÍÍ -0,17Í
+a. Gastos en bienes corrientes y 450.500,00 /.— 450.500,001/ 435.434,62)/ 435.434,62/ o,00/.—523.954,561Í -0,031Í
+Servicios
+3 lGastos financieros
+4 lTransferencias corrientes
+Fondo de contingencia y Otros
+S mnrevistas 16.200,00) Í 16.200,00)Í 0,00) Í 0,00) Í 0,00) Í 0,00) -1,00)Í
+6 lInversiones reales 7.000,00 7.000,00 6.999,55 6.999,55 0,00 6.999,55 0,00
+7 Transferencias de capital
+8 (Activos financieros
+9 Pasivos financieros
+Total Gastos 1.558.000,00 1.558.000,00) 1.340.464,99) 1.340.464,99 0,00) / 1.698.461,68 -1,20
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado , incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/Economica.aspx
+
+11
 
 <!-- pàgina 2 -->
 
-�� 
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-|�<br> 
- �<br>+,-./.012-345607-35689-34:-49834+<br>+250:8:4;1.89D4<br>AC?AE?AFG?HI?AAB444<br>J<4K.8<<br>J<B<B<@4a-3b9<br>d17/20.8.0e24-,-./.0e245607-356894<br>hi20:8:D4+/613j<br>kllnopqrtnuvw<br><br><br>|���<br>250:8:-34;1.<br>4L-3<4M824N8O60<br>XYW\]W^ZXW_]<br>`<br>13-4:-4c2b6-<br>.166-3f12:0-<br>xyzopvw{vz|ruqrv}vz<br><br>|� �<br>89-3<4=607-<br>-9<br>3134.1660-2<br>25-4894>g456<br>qlzvwrn~lwtnvwpl<br><br><br>|���<br>356-4>4?4+,-<br>5-34<br>07-356-4:-<br><br>|��<br>6.0.014@ABC<br>4<br>PQRSTRU4<br>V<br>94-,-6.0.014@|WXWYWXZ[<br>ABC|
-|---|---|---|---|---|---|
-|s<br><br><br>||||||
-|;1351589-3<br>|.102.0:-2.1298+.|12e70.8<<br><br><br>|||+,-6.0.013<br>|
-|a-3b913-:-91302b6-313.1660-25-3<br>||+,-6.0.01<br><br><br>|d1660-25-||.-668:13<br>|
-||K6-03012-3|+35078.0e2<br>K00<br><br>|a-6-.13|||
-||020.089-3<br>K6-3/f/-351|6-312-3<br>:-0205083<br><br>|L-.121.0:13<br>-513|L-.8/:8.0e2<br>;/0:8h@j|L-.8/:8.0e2<br>;/0:8h@j|
-||@ABC|890289:-<br>|h@j|||
-|B cKi+M=MacL+d=M<br><br><br><br><br><br><br><br><br><br>|AAA|-,-6.0.01hBj<br>AAA|AAA|AAA|AAA|
-|BA c7f/-35131O6-98L-258<br><br><br>XYY<br><br><br><br><br><br><br><br><br><br>||||||
-|XYX<br><br><br><br><br><br><br><br><br><br>||||||
-|XY^<br><br><br><br><br><br><br><br><br><br><br>||||||
-|BB c7f/-351331O6--9.8f0589<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XXY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XXX<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XX^<sup>¡W¡</sup><br>¢£W<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XX\<sup>¡W¡</sup><br>¢¤W<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XX]<sup>¡W¡</sup><br>W<br><br><br><br><br><br><br><br><br><br><br>||||||
-|XXZ¥¦§¨©ª<br><br><br><br><br><br><br><br><br><br><br>||||||
-|XX«<sup>¥§</sup><br>¢¤<br><br><br><br><br><br><br><br><br>||||||
-|XX_VV<br><br><br><br><br><br><br><br><br>||||||
-|B> c7f/-35131O6-983H.500:8:-3+.12e70.83<br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>X\Y¬V­¨<br><br><br><br><br><br><br><br><br>||||||
-|<sup>L-.86b1331O6-07f/-3513:06-.513:-9+358:1®:-98</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|BF<br>d17/20:8:H/5e2178<br><br><br>X«Y­<br><br><br><br><br><br><br><br><br><br>||||||
-|X«X¯¬¨<br><br><br><br><br><br><br><br><br><br>||||||
-|BG L-.86b1331O6-07f/-3513:06-.513:-15613-25-391.89-3<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|X_Y­¡<br><br><br><br><br><br><br><br><br><br><br>||||||
-|X_X°V¬V­¨<br><br><br>X_±²°<br><br> :000:<br><br><br><br><br><br><br>|<br>W|||||
-|BE c7f/-35136-.513-³52b/13<br><br>BC 561307f/-3513:06-.513<br><br><br><br><br><br>||||||
-|@ cKi+M=McacL+d=M<br><br><br><br><br><br><br><br>|AAA|AAA|AAA|AAA|AAA|
-|@B c7f/-351331O6--9I8916H´8:0:1<br><br><br>^XY¥¬µ<br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|@@ M1O6-.123/713-3f-.0.13<br><br><br>@@Ac7f/-3513+3f-.089-3<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br>`<br>`<br>`<br>^^YWYY```¦```V<br>`<br>`<br>`<br>^^YWYX```V¢<br>`<br>`<br>`<br>^^YWY^```V```¶<br>`<br>`<br>`<br>^^YWY\`````|# |$%&'$()|'*|||
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Entidad Local:
 
-    !  "�# $%&'$()'* 
+09-08-067-AV-001)
 
-*
+F. Pca. Res. San Gabriel (13623). va.0.15-
+
+10.34.251.74
+
+F.1.1.2 Desglose de Ingresos corrientes
+
+Comunicación ejecución trimestral correspondiente al 30 trimestre del ejercicio 2019
+(Unidad: Euros)
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+VOIVER Il MPRIMR 1
+Los totales coinciden con la Económica.
+. dua . Ejercicios
+i Ejercicio Corriente
+Desglose de los ingresos corrientes jerc cerrados
+les Estimación
+Prevision li Derechos
+revisiones Previsiones : 1 la
+iniciales definitivas Reconocidos j Recaudación / Recaudación
+Presupuesto al final de Netos Líquida (2) Líquida (2)
+2019 Seirs (2)
+ejercicio (1)
+1 (IMPUESTOS DIRECTOS 0,001) 0,001 0,001) 0,001) 0,00)
+El /10/Impuesto sobre la Renta I I li li I
+100 lImpuestos sobre la Renta de las Personas Físicas
+101 Impuesto sobre Sociedades
+102 Impuesto sobre la Renta de No Residentes
+El /11/Impuestos sobre el capital I Ii li li
+110 Impuesto sobre Sucesiones y Donaciones
+111 Impuesto sobre Patrimonio
+112 Impuesto sobre Bienes Inmuebles. Bienes Inmubles de I li li II
+Naturaleza Rústica.
+113 Impuesto sobre Bienes Inmuebles. Bienes inmuebles de I I li li I
+Naturaleza Urbana.
+414 Impuesto sobre Bienes Inmuebles. Bienes Inmuebles de I Ii li li II
+características especiales.
+115 (Impuesto sobre Vehículos de Tracción Mecànica II II II II
+116 Impuesto sobre Incremento del Valor de los Terrenos de Ii 1 li li
+Naturaleza Urbana
+117 Impuesto sobre viviendas desocupadas I Ii li li II ji
+El /13Impuesto sobre las Actividades Económicas I I li li II
+130 lImpuesto sobre Actividades Económicas I Ii li I
+El 16 Recargos sobre impuestos directos del Estado y de la I li li II
+Comunidad Autónoma
+160 Sobre impuestos del Estado
+161 Sobre impuestos de la Comunidad Autónoma
+El /17lRecargos sobre impuestos directos de otros entes locales ll II li I
+170 En el Impuesto sobre Bienes Inmuebles
+171 Recargo provincial en el Impuesto sobre Actividades Económicas
+179 Otros recargos sobre impuestos directos de otros entes locales.
+18 /Impuestos directos extinguidos
+19 Otros impuestos directos
+2 IIMPUESTOS INDIRECTOS 0,00) 0,00 0,00 0,00 0,00
+Hi (21/Impuestos sobre el Valor Afiadido II ll li I
+210 Impuesto sobre el Valor Afiadido Ii li Ii li
+El (22ISobre consumos específicos I Ii li li II ji
+220 Impuestos Especiales
+220.00 Impuesto sobre el alcohol y bebidas derivadas
+220.01 Impuesto sobre la cerveza
+220.02 Impuesto sobre el vino y bebidas fermentadas
+220.03 Impuesto sobre las labores del tabaco
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspxPT-I8C-15 1/5
 
 <!-- pàgina 3 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|���|� �|���|��||
-|---|---|---|---|---|---|
-|,,--/068:;<8<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|.123457579497=>93975<br><br><br><br>,,-.-?0123456757894<46491;@><7514<;75<469>@527964<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,,-.-A0123456757894297<3=675;@64914<;75<br><br><br><br>,,-.-B0123456757894C>4@49DE><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,,-.-F0123456757894G4@6>51;@79;56>5<4:;<97=>983975<br><br><br><br>,,-.-HIJ>==;K@57894C>D>57C;@><br><br><br><br><br><br><br><br><br>||||||
-|LM<sup>NOPQRSTUUTWROXYZ[OU\TUX]^XROP\TU^O_`U\Q^Ta^O_Q</sup><br>bTY[]X^Q^c[\d]TYQe<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,A-f7894;12345675<4CI56><7<br><br><br><br><br><br><br><br><br>||||||
-|,Agf7894;12345675<4C>h713@;<><i36K@71><br><br><br><br><br><br><br>||||||
-|Lj NOPQRSTUUTWROXYZ[OU\TUX]^XROP\TU^OT\RTUO]\OU_TPQ_OUe<br><br><br>,B-f7894;12345675<4769754@645C7=>C45<br><br><br><br><br><br><br><br><br>||||||
-|Lk lYZ[OU\TUX]^XROP\TUOm\X]S[X^TU<br><br><br><br><br><br><br><br><br><br><br>||||||
-|Ln o\RTUXYZ[OU\TUX]^XROP\TU<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,H-0123456757894=7@5693==;7@45p;@56>C>=;7@45q789>5<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,Hg0123456757894D>567553@63>9;75rh7675<4=>s>q245=>t<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,H,<sup>i98;69;757894;12796>=;7@45q4@694D>5<4149=>@=E>54@</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|h>@>9;>5ri0Iut<br><br><br>,Hv01234567D4@49>C;@<;94=67=>@>9;7r0w0ht<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,H/<sup>0123456757894C>297<3==;K@pC75549G;=;75qC>;12796>=;K@</sup><br>r0xf0t<4h436>qu4C;CC><br><br><br><br><br><br><br><br><br><br>||||||
-|,H?012345675789429;1>5<454D3975<br><br><br><br><br><br><br><br>||||||
-|,HA<sup>012345675789469>@51;5;7@452>69;17@;>C45q>=675y39E<;=75</sup><br><br><br><br><br><br><br><br><br>||||||
-|<7=314@6><75<br><br><br>,HHz6975012345675;@<;94=675<br><br><br><br><br><br><br><br>||||||
-|{|c}c}~o|No}lN`}o}<br><br><br><br><br><br><br><br><br><br>|LMk|LMk|jMMn|jMMn||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br>|ee|ee|ee|ee||
-|{ |QUQUZTR_QZROU\QPXd]^OUORXPXTUZW_XPTUWUXPTUe<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|v--f49G;=;7<4>8>564=;1;4@67<4>D3><br><br><br>v-gf49G;=;7<4>C=>@6>9;CC><7<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|v-,f49G;=;7<494=7D;<><48>539>5<br><br><br>v-vf49G;=;7<469>6>1;4@67<4945;<375<br><br><br><br><br><br><br><br><br><br><br>||||||
-|v-/h<;6<br><br><br><br><br><br><br><br><br><br><br>||||||
-|>@7@45>@4>14@7<br><br><br>v-Hz69>56>5>527929456>=;K@<4549G;=;7585;=75.<br><sup>|_\Xd^XXW_X^\</sup><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|{<sup>QUQUZTRQZROUQP]OUORPTUZPTUOPQRPOR</sup><br>UTPXQ_aZROORO]\Oe<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|eLke|eLke|e{ej{M|e{ej{M||
-|vg-f49G;=;75:752;6>C>9;75<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|vggf49G;=;75>5;564@=;>C45<br><br><br><br><br><br><br><br><br><br><br><br><br>|eLke|eLke|e{ej{M|e{ej{M||
-|vg,f49G;=;754<3=>6;G75<br><br><br>vgvf49G;=;75<42796;G75<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|vgHz69>56>5>527929456>=;K@<4549G;=;75<4=>9=649294494@64.<br>{L |QUQUZTR_QROQ_XQPXd]^OQP\XX^Q^OU^OPTYZO\O]PXQ_TPQ_<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|v,-;=4@=;>5<4=>s>q245=><br><br><br>v,g;=4@=;>5398>@E56;=>5<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|v,,h4<3C>5<4:>8;6>8;C;<><qC;=4@=;>5<429;149>7=32>=;K@<br><br><br>v,v>5>527976975549G;=;75398>@E56;=75<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|v,/>5>5578944Cy34D7<br><br><br><br><br><br><br><br><br><br><br>||||||
-|v,?>5>2794J24<;=;K@<4<7=314@675.<br><br><br><br><br><br><br><br><br><br><br>||||||
-|v,A>5>279946;9><><4G4:E=3C75.<br><br><br><br><br><br><br><br><br><br><br>||||||
-|v,H<sup>z69>56>5>5279C>94>C;s>=;K@<4>=6;G;<><45<4=712464@=;></sup><br>C7=>C<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|{{<sup>|QUQUZTR_Q[\X_XQPXd]ZRXQ\XQTO_QZRTOPQYXO]\T</sup><br>OUZOPXQ_^O_^TYX]XTZW_XPT_TPQ_<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|vv->5><4456>=;7@>1;4@67<4G4:E=3C75<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|vvg>5>2794@69><><4G4:E=3C75<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|vv,<sup>>5>27936;C;s>=;K@29;G>6;G>7>297G4=:>1;4@674524=;>C279</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|412945>54J2C76><79>5<4549G;=;75<4531;@;56975.<br><br><br>vvv<sup>>5>27936;C;s>=;K@29;G>6;G>7>297G4=:>1;4@674524=;>C279</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|412945>54J2C76><79>5<4549G;=;75<464C4=713@;=>=;7@45.<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|vv/>5>279>249639><4=>C>5qs>@y>5<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|vv?>5>2797=32>=;K@<4C>GE>28C;=>=7@6499>s>5<br><br><br>vvA<sup>>5>2797=32>=;K@<4C>GE>28C;=>=7@53524@5;K@641279>C</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<4C69;=797<><7.<br><br><br><br><br><br><br><br><br><br>||||||
-|vvB>5>5279>297G4=:>1;4@67<4CG34C7<br><br><br><br><br><br><br><br><br><br>||||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>+<br>+<br>vvFh7124@5>=;K@+<4+4C4K@;=>+<4+I52>>+f.i.<br>+<br>+<br>vvHz69>5+6>5>5+279+36;C;s>=;K@+29;G>6;G>+<4C+<71;@;7+28C;=7<br>{ ROPXTUVZW_XPTU<br>+<br>+<br>v/-f49G;=;75+:752;6>C>9;75<br>+<br>+<br>v/gf49G;=;75+>5;564@=;>C45|# |$%&'$()|'*||�*|
+24/10/2019
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
+
+220.04 Impuesto sobre hidrocarburos
+
+220.05 Impuesto sobre determinados medios de transporte
+
+220.06 Impuesto sobre productos intermedios
+
+220.07 Impuesto sobre la energia
+
+220.08 Impuesto sobre ventas minoristas de hidrocarburos
+
+220.09 Exacción sobre la gasolina
+
+Recargos sobre impuestos indirectos del Estado y de la
+Comunidad Autónoma.
+
+260 Sobre impuestos del Estado
+
+261 Sobre impuestos de la Comunidad Autónoma
+
+Recargos sobre impuestos indirectos de otros entes locales.
+
+270 Sobre impuestos de otros entes locales
+
+28
+
+Impuestos indirectos extinguidos
+
+Otros impuestos indirectos
+
+290 Impuesto sobre construcciones, instalaciones y obras
+
+291 Impuesto sobre gastos suntuarios (Cotos de caza y pesca)
+
+Arbitrio sobre importaciones y entregas de mercancías en
+
+29 Canarias (AIEM)
+
+N
+
+293 Impuesto general indirecto canario (IGIC)
+
+Impuesto sobre la producción, los servicios y la importación
+
+294 PSI) de Ceuta y Melilla
+
+295 Impuesto sobre primas de seguros
+
+Impuesto sobre transmisiones patrimoniales y actos jurídicos
+
+296 documentados
+
+299 Otros Impuestos indirectos
+
+3 ITASAS Y OTROS INGRESOS
+
+1.268.000,00
+
+1.268.000,00
+
+1.047.664,91
+
+1.047.664,91
+
+El 130
+
+Tasas por la prestación de servicios públicos bàsicos.
+
+300 Servicio de abastecimiento de agua
+
+301 IServicio de alcantarillado
+
+302 Servicio de recogida de basuras
+
+303 IServicio de tratamiento de residuos
+
+304 ICanon de saneamiento
+
+309 lOtras tasas por prestación de servicios bàsicos.
+
+Tasas por la prestación de servicios públicos de caràcter
+social y preferente.
+
+1.248.000,00)
+
+1.248.000,00)
+
+1.003.704,36
+
+1.003.704,36)
+
+0,00
+
+310 Servicios hospitalarios
+
+311 Servicios asistenciales
+
+1.248.000,00
+
+1.248.000,00)
+
+1.003.704,36:
+
+1.003.704,36/
+
+0,00
+
+312 (Servicios educativos
+
+313 (Servicios deportivos
+
+319 Otras tasas por prestación de servicios de caràcter preferente.
+
+Tasas por la realización de actividades de competencia local
+
+320 Licencias de caza y pesca
+
+321 Licencias urbanísticas
+
+322 Cedulas de habitabilidad y licencias de primera ocupación
+
+323 Tasas por otros servicios urbanísticos
+
+324 Tasas sobre el juego
+
+325 lTasa por expedición de documentos.
+
+326 lTasa por retirada de vehículos.
+
+Otras tasas por la realización de actividades de competencia
+
+329 local
+
+Tasas por la utilización privativa o el aprovechamiento
+especial del dominio público local
+
+330 Tasa de estacionamiento de vehículos
+
+331 Tasa por entrada de vehículos
+
+Tasa por utilización privativa o aprovechamiento especial por
+
+33 empresas explotadoras de servicios de suministros.
+
+Tasa por utilización privativa o aprovechamiento especial por
+
+333 empresas explotadoras de servicios de telecomunicaciones.
+
+334 Tasa por apertura de calas y zanjas
+
+335 lTasa por ocupación de la vía pública con terrazas
+
+Tasa por ocupación de la vía pública con suspensión temporal
+
+33 del tràfico rodado.
+
+o
+
+337 Tasas por aprovechamiento del vuelo
+
+338 (Compensación de Telefónica de Espafia S.A.
+
+339 (Otras tasas por utilización privativa del dominio público
+
+Precios públicos
+
+340 Servicios hospitalarios
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspxPT-I8C-15
+
+341 (Servicios asistenciales
+
+2/5
 
 <!-- pàgina 4 -->
 
-|��<br>    <br><br><br><br><br><br><br><br><br>|  |   ||�||
-|---|---|---|---|---|---|
-|<br> 
-    <br><br><br><br><br><br><br><br><br><br><br><br>|| |  |||
-|,-./0123435607849:3256<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-,/0123435670;51:3256<br><br><br><br><br><br><br><br><br><br>||||||
-|,--<=:197969>86056?0@;563435=06?06;04:A48B56C<br><br><br><br><br><br><br><br><br><br>||||||
-|,-D/337::EFB3F<br><br><br><br><br><br><br><br><br><br>||||||
-|01245019=6;510;45819=5<br><br><br><br><br><br><br><br><br><br>||||||
-|,-GH:156;104356;EFB3456C<br> <br><br><br><br><br><br><br><br>||||||
-|IJ KLMNOPQRSPLMTUTUWTSPXYTU<br><br><br>,DZ[919B90\04843]=705F196<br><br><br><br><br><br><br><br>||||||
-|,D^[9190B06:9FB043>30=:559>;B3943]=70601234356<br><br><br><br><br><br><br><br>||||||
-|I_ `TMNXU<br><br><br><br><br><br><br><br>||||||
-|Ia bTPMNTcOLUdTLWTOXSPLMTUSLOOPTMNTU<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,eZf03=:0g1570929B06<br><br><br>,eGH:156103=:0g156705;019435=06451130=:06<br><br><br><br><br><br><br><br><br><br><br>||||||
-|Ih iNOLUPMcOTULU<br><br><br>IhopRYNXU<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|jklkkkmkk|jklkkkmkk|nIlh_kmJJ|nIlh_kmJJ|kmkk|
-|,G^CZZq8B:96;513=r194435=0681F9=s6:3496<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,G^^Zq8B:96;513=r194435=06:13F8:91396t9=AB5g96<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|C<br><br><br><br>,G^C.Zq8B:96;513=r194435=0670B9H170=9=u97043148B943]=C<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,G^CGZH:196>8B:96t69=435=06<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Ihj<sup>bTSXOcLUdTYWTOPLdLTvTSRNPwLxWLOdTSYXOXSPyM</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|TzNT{WLO|MTXUPMOT}RTOP{PTMNLWOTwPL<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,G.CZZ<sup>f0491g56;51704B91943]=0@:0>;51A=0963=</sup><br>10~8013>30=:5;10235<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,G.C^Zf0491g50\048:325<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,G.C^^f0491g5709;10>35<br><br><br>,G,=:0106067070>519<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,G-[106:943]=;0165=9B<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|,GD[106:943]=70:19=6;51:0<br><br><br>Ih_McOTULUWLOXSNRXSPLMTUdTROQXMPXSPyM<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|,GCZZ9=5=7081F9=3u943]=<br><br><br><br>,GC^Z85:967081F9=3u943]=<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|IhWOLwTSX{PTMNLUROQXMUNPSLU<br><br><br><br>,GZZ9=5=519152049>30=:5681F9=s6:3456<br><br><br><br><br><br><br><br><br><br><br>||||||
-|C;;<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,GC^ZH:1563=g10656;519;152049>30=:5681F9=s6:3456<br><br><br>,Ge7337737<br><br><br><br><br><br><br><br>||||||
-|=0>=u945=06060g81560=529<br><br><br>,GGH:1563=g1065673201656<br><br><br><br><br><br>|jklkkkmkk|jklkkkmkk|nIlh_kmJJ|nIlh_kmJJ|kmkk|
-|nbbKKibb<br><br><br><br><br><br><br><br>|jJkkkkk|jJkkkkk|jjk_nn_|jjk_nn_|kkk|
-|<br><br>nk TYXd{PMPUNOXSPyMTMTOXYdTYXMNPdXdLSXYl<br><br> y<br><br><br><br><br><br><br><br><br><br><br><br>|lm|lm|lm|lm|m|
-|no TiOcXMPU{LURNML{LUdTYXMNPdXdLSXYl<br>nj TYXd{PMPUNOXSPyMdTYUNXdLl<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|njkTYXd{PMPUNOXSPyMTMTOXYdTYUNXdLl<br><br><br><br>-.ZCZZ[91:343;943]=0=B5613F8:5670B<6:975<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.ZC^Z5=755>;B0>0=:9135703=9=43943]=<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.ZC.Z5>;0=6943]=;51F0=0r34356r3649B06<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.ZCGZ<sup>H:196:19=6r010=4396451130=:0670B97>3=36:1943]=</sup><br>B7B<7<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|0=01906:95C<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|njoTiOcXMPU{LURNyML{LUxXcTMSPXUTUNXNXYTUl<br><br><br><br>-.^CZZ0B/0123435[EFB34570<>;B05<6:9:9B<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.^CGZ05:156H1g9=36>568:]=5>56tg0=4396C<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-..0r8=79435=0606:9:9B06C<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|njI<sup>TULSPTdXdTU{TOSXMNPYTUTUNXNXYTUmTMNPdXdTUWQYPSXU</sup><br>T{OTUXOPXYTULNOLULOXMPU{LUQYPSLU<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|WxcWl<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.,CZZ05:01s96t;806:9670B<6:975<br><br><br><br>-.,CGZ<sup>05:1966543079706>0149=:3B0606:9:9B06?0=:379706</sup><br><br><br><br><br><br><br><br><br><br>||||||
-|;EFB34960>;1069139B06t51g9=36>56;EFB3456<br><br>nI TYXTcROPdXdLSPXYl<br><br><br><br><br><br><br><br>||||||
-|nn<sup>TTMNTUWQYPSLUxULSPTdXdTU{TOSXMNPYTUdTYXMNPdXd</sup><br>YLSXYl<br><br><br><br><br><br><br><br><br><br>||||||
-|--Z00=:06EFB3456<br><br><br><br><br><br><br><br><br><br><br>||||||
-|;<br><br><br>--^06543079706>0149=:3B06<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br>nJ TVKL{RMPdXdTUVRNyML{XU<br>V<br>V<br>nJk<sup>TVYXVd{PMPUNOXSPyMVTMTOXYVdTVYXUVKL{RMPdXdTU</sup><br>RNyML{XU<br>+<br>+<br>+<br>-DZCZZ[91:343;943]=+0=+:13F8:56+70+B9+5>8=3797+8:]=5>9<br>+<br>+<br>+<br>-DZCZ^H:196+:19=6r010=4396+3=45=73435=9796|# <br>jJlkkkmkk<br>jJlkkkmkk|$%&'$()<br>jJlkkkmkk<br>jJlkkkmkk|'*<br>jjkl_nnm_<br>jjkl_nnm_|jjkl_nnm_<br>jjkl_nnm_|<br>kmkk<br>kmkk|
+24/10/2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'$()'* *
+342
+
+Servicios educativos
+
+343
+
+Servicios deportivos
+
+344
+
+Entradas a museos, exposiciones, espectàculos.
+
+345
+
+Servicio de transporte público urbano
+
+349
+
+Otros precios públicos.
+
+Contribuciones especiales
+
+350
+
+Para la ejecución de obras
+
+351
+
+Para el establecimiento o ampliación de servicios
+
+36
+
+Ventas
+
+Reintegros de operaciones corrientes
+
+380
+
+Reintegro de avales
+
+389
+
+Otros reintegros de operaciones corrientes
+
+Otros ingresos
+
+20.000,00)
+
+20.000,00)
+
+43.960,55)
+
+43.960,55)
+
+0,00
+
+391
+
+Multas
+
+391.00 Multas por infracciones urbanísticas
+
+391.10 Multas por infracciones tributarias y anàlogas
+
+391.20 Multas por infracciones de la Ordenanza de circulación.
+
+391.90 Otras multas y sanciones
+
+392
+
+Recargos del periodo ejecutivo y por declaración
+extemporànea sin requerimiento previo
+
+Recargos por declaración extemporànea sin
+
+392.00 requerimiento previo
+
+392.10/iRecargo ejecutivo
+
+392.11 Recargo de apremio
+
+393
+
+Intereses de demora
+
+394
+
+Prestación personal
+
+395
+
+Prestación de transporte
+
+396
+
+Ingresos por actuaciones de urbanización
+
+396.00 (Canon de urbanización
+
+396.10/Cuotas de urbanización
+
+397
+
+Aprovechamientos urbanísticos
+
+397.00/Canon por aprovechamientos urbanísticos
+
+397.10 Otros ingresos por aprovechamientos urbanísticos
+
+398
+
+Indemnizaciones de seguros de no vida
+
+399
+
+Otros ingresos diversos
+
+20.000,00
+
+20.000,00
+
+43.960,55
+
+43.960,55
+
+0,00
+
+4 ITRANSFERENCIAS CORRIENTES
+
+275.000,00
+
+275.000,00
+
+220.644,67
+
+220.644,67
+
+0,00
+
+40
+
+De la Administración General de la Entidad Local.
+
+41
+
+De Organismos Autónomos de la Entidad Local.
+
+El 42
+
+De la Administración del Estado.
+
+420
+
+De la Administración General del Estado.
+
+420.00Participación en los Tributos del Estado
+
+420.10/Fondo Complementario de Financiación
+
+420.20/Compensación por beneficios fiscales
+
+Otras transferencias corrientes de la Administración
+
+420.90 General del Estado.
+
+421
+
+De Organi: Autó Y agencias estatales.
+
+421.00/Del Servicio Público de Empleo Estatal
+
+421.90iDe otros Organismos Autónomos y Agencias.
+
+422
+
+De fundaciones estatales.
+
+42
+
+(5)
+
+De sociedades mercantiles estatales, entidades públicas
+empresariales y otros organi: públicos.
+
+423.00/De Loterías y Apuestas del Estado
+
+De otras sociedades mercantiles estatales, entidades
+
+423,90 públicas empresariales y organismos públicos
+
+43
+
+De la Seguridad Social.
+
+De entes públicos y sociedades mercantiles de la Entidad
+
+loca
+
+440
+
+De entes públicos
+
+441
+
+De sociedades mercantiles
+
+De Comunidades Autónomas
+
+275.000,00)
+
+275.000,00)
+
+I
+
+220.644,67)
+
+220.644,67)
+
+0,00)
+
+450
+
+De la Administración General de las Comunidades
+Autónomas
+
+275.000,00)
+
+275.000,00)
+
+Í
+
+220.644,67)
+
+220.644,67)
+
+0,00)
+
+450.00 Participación en tributos de la Comunidad Autónoma
+
+450.01 Otras transferencias incondicionadas
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspxPT-I8C-15
+
+3/5
 
 <!-- pàgina 5 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br><br><br><br><br>|���|� �|���|�||
-|---|---|---|---|---|---|
-|,-./.0123456727489358:22974;75748<=>?9=974;:@78:4A749:5<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|5<5829;:58:4?3B:=<49@3@C<;D4:=374=3;7293@7<br>E72A989:5E:893?75FG:?H;9835@7IJ<3?@3@/<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-./K.<br>123456727489358:22974;75748<=>?9=974;:@78:4A749:5<br>5<5829;:58:4?3B:=<49@3@C<;D4:=374=3;7293@7<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|L@<8389D4/<br><br><br><br>,-.-.<br>123456727489358:22974;75748<=>?9=974;:@78:4A749:5<br>5<5829;:58:4?3B:=<49@3@C<;D4:=374=3;7293@7<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/<br><br><br>L=>?7:FM75322:??:?:83?/<br><br><br><br><sup>O;235;23456727489358:22974;75748<=>?9=974;:@7</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-./N.<br>8:4A749:55<5829;:58:4?3B:=<49@3@C<;D4:=3/<br><br><br><br><sup>O;2355<YA7489:4758:22974;75@7?3C@=9495;2389D4</sup><br><br><br><br><br><br><br><br><br><br><br>|PQRSTTTUTT|PQRSTTTUTT|PPTSVWWUVQ|PPTSVWWUVQ|TUTT|
-|,-./X.<br>Z74723?@7?3B:=<49@3@C<;D4:=3/<br><br><br><br><br><br><br><br><br><br>||||||
-|,-[<sup>M7O2J3495=:5C<;D4:=:5F3J748935@7?35B:=<49@3@75</sup><br><br><br><br><br><br><br><br>||||||
-|C<;D4:=35/<br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-0M76<4@389:475@7?35B:=<49@3@75C<;D4:=35<br><br><br>M75:897@3@75=72834;9?7574;9@3@75>]Y?98357=>2753293?75F<br><br><br><br><br><br><br><br>||||||
-|,-K<br>\<br>:;2:5:2J3495=:5>]Y?98:5@7>74@974;75@7?35B:=<49@3@75<br><br><br><br><br><br><br><br><br><br>||||||
-|C<;D4:=35/<br>WV ^_abcdefe_ghijfk_g<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,N[M7M9><;389:475\B:457l:5:B3Y9?@:5<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,N0M7CF<4;3=974;:5<br><br><br>,NKM7m348:=<49@3@75<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,N,M7n2735m7;2:>:?9;3435<br><br><br>,N-M7B:=32835<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,NNM7L4;9@3@75o<73J2<>74m<4989>9:5<br><br><br>,NpM7B:45:289:5<br><br><br><br><br><br><br><br>||||||
-|,NXM7L4;9@3@75?:83?75m74:275<br><br><br><br><br><br><br><br>||||||
-|WQ ^_aqrs_gfgrsdtfefg<br><br><br><br><br><br><br><br><br>||||||
-|Wu ^_vfqdkdfg_dbgcdcwjdib_ggdbvdb_ge_kwjsi<br>Wx ^_k_yc_sdis<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>,z.M7?{:4@:E:893?L<2:>7:<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,z[M?{@@M??|9?<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|7:4:775322::7J:43<br><br><br>,z0M7?{:4@:@7B:}759D4<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,zKM7?{:4@:L<2:>7:CJ2H8:?3@7Z3234;H3~{LCZC<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,z,M7?{:4@:L<2:>7:CJ2H8:?3@7M75322:??:|<23?~{LCML|<br><br><br>?99D<br><br><br><br><br><br><br><br><br><br>||||||
-|,z-M7{LOZCO274;384<br><br><br>,zNM7?{:4@:L<2:>7:@7?3G7583~{LG<br><br><br><br><br><br><br><br>||||||
-|,zpO;235;2345672748935@7?349D4L<2:>73/<br><br><br>,zzO;235;345672748935@7?7;729:2\78?<F74@:?349D4L<2:>73/<br><br><br><br><br><br><br><br>||||||
-|R aha<br><br><br><br><br><br><br><br><br><br><br>|RSTTTUTT|RSTTTUTT|uSTPUQ|uSTPUQ|TUTT|
-|RT bc_s_g_ge_ccwkigtfkis_g<br><br><br>-..M7?L5;3@:<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.[M7O2J3495=:5C<;D4:=:5F3J748935/<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.,<sup>M75:897@3@75=72834;9?7575;3;3?75\74;9@3@75>]Y?9835</sup><br>7=>2753293?75F:;2:5:2J3495=:5>]Y?98:5<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.-M7B:=<49@3@75C<;D4:=35<br><br><br>-.NM7L4;9@3@75?:83?75<br><br><br><br><br><br><br><br><br><br>||||||
-|-.pM77=>27535>29A3@35<br>eddede<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|R bc_s_g_g_fbcjrigrsgcfqigjibj_ig<br><br><br>-[[CO2J3495=:5C<;D4:=:5F3J748935/<br><br><br><br><br><br><br><br><br><br>||||||
-|-[,<sup>C5:897@3@75=72834;9?75\74;9@3@75>]Y?98357=>2753293?75F</sup><br>:;2:5:23495=:5]Y?98:5<br><br><br><br><br><br><br><br><br>||||||
-|J><br><br><br>-[XC63=9?9357945;9;<89:47559449=:@7?<82:<br><br><br><br><br><br><br><br><br>||||||
-|RP bc_s_g_ge_e_rgdcig<br><br><br><br><br><br><br><br><br><br><br><br>|RSTTTUTT|RSTTTUTT|TUTT|TUTT|TUTT|
-|R ^dtde_beigrfscdjdrfjdb_b_vdjdig<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-K[M7O2J3495=:5C<;D4:=:5F3J748935/<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|RW<sup>^_ijd_efe_gq_sjfbcdk_gU_bcdefe_grkdjfg</sup><br>_qrs_gfsdfk_gicsigisfbdgqigrkdjigS<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-K,/..<sup>M75:897@3@75F74;9@3@75@7>74@974;75@7?35</sup><br>74;9@3@75?:83?75<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>M75:897@3@75F74;9@3@754:@7>74@974;75@7?35</sup><br><br><br><br><br><br><br><br>||||||
-|-K,/[.<br>74;9@3@75?:83?75<br><br><br><br><br><br><br><br><br><br>||||||
-|-KpM77=>27535>29A3@35<br><br><br><br><br><br><br><br><br>||||||
-|RW _bcfge_d_b_gdbqw_k_g<br><br><br><br><br><br><br><br><br><br><br>|TSTTTUTT|TSTTTUTT|uSTPUQ|uSTPUQ|TUTT|
-|-,[C2274@3=974;:5@7694835<2Y3435<br><br><br><br><br><br><br><br><br>|TSTTTUTT|TSTTTUTT|uSTPUQ|uSTPUQ|TUTT|
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br>+<br>+<br>-,0C2274@3=974;:5+@7+694835+2]5;9835<br>+<br>+<br>-,,B745:5<br>+<br>+<br>-,zO;235+274;35+@7+Y97475+94=<7Y?75<br>RR siewjcig`e_`jibj_gdib_g``frsit_jfqd_bcig`_gr_jdfk_g<br>+<br>+<br>--.M7+8:48759:475+3@=9495;23;9A35+8:4+8:4;23>275;389D4+>729D@983|# |$%&'$()|'*||*|
+24/10/2019
 
+450.02Transferencias corrientes en cumplimiento de convenios
+suscritos con la Comunidad Autónoma en materia de
+Servicios Sociales y Políticas de Igualdad.
 
-    !  "�# $%&'$()'*
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
+
+Transferencias corrientes en cumplimiento de convenios
+450.30'suscritos con la Comunidad Autónoma en materia de
+Educación.
+
+Transferencias corrientes en cumplimiento de convenios
+450.50'suscritos con la Comunidad Autónoma en materia de
+Empleo y Desarrollo local.
+
+Otras transferencias corrientes en cumplimiento de
+
+450.60 convenios suscritos con la Comunidad Autónoma.
+
+275.000,00)
+
+275.000,00)
+
+220.644,67)
+
+220.644,67)
+
+Otras subvenciones corrientes de la Administración
+
+459.80 General de la Comunidad Autónoma.
+
+De Organismos Autónomos y agencias de las Comunidades
+
+451 Autónomas.
+
+452 (De fundaciones de las Comunidades Autónomas
+
+De sociedades mercantiles, entidades públicas empresariales y
+453 otros organismos públicos dependientes de las Comunidades
+Autónomas.
+
+De Entidades Locales
+
+461 (De Diputaciones, Consejos o Cabildos
+
+462 (De Ayuntamientos
+
+463 De Mancomunidades
+
+464 (De Àreas Metropolitanas
+
+465 De Comarcas
+
+466 IDe Entidades que agrupen Municipios
+
+467 (De Consorcios
+
+468 De Entidades locales Menores
+
+47
+
+De Empresas privadas
+
+48
+
+De familias e instituciones sin fines de lucro
+
+Del exterior
+
+490 Del Fondo Social Europeo
+
+491 Del Fondo de Desarrollo Regional
+
+492 Del Fondo de Cohesión
+
+493 Del Fondo Europeo Agrícola de Garantía (FEAGA)
+
+494 Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)
+
+495 Del FEOGA-Orientación
+
+496 iDel Fondo Europeo de la Pesca (FEP)
+
+497 Otras transferencias de la Unión Europea.
+
+499 Otras tansferencias del exterior, excluyendo la Unión Europea.
+
+5 INGRESOS PATRIMONIALES
+
+15.000,00
+
+15.000,00
+
+8.032,17
+
+8.032,17
+
+0,00
+
+HA 150
+
+Intereses de títulos y valores
+
+500 iDel Estado
+
+501 De Organismos Autónomos y agencias.
+
+De sociedades mercantiles estatales, entidades públicas
+
+504 empresariales y otros organismos públicos
+
+505 (De Comunidades Autónomas
+
+506 iDe Entidades locales
+
+507 De empresas privadas
+
+Intereses de anticipos y préstamos concedidos
+
+511/IA Organismos Autónomos y agencias.
+
+A sociedades mercantiles, entidades públicasempresariales y
+
+51 otros organismos públicos
+
+ES
+
+518 A familias e instituciones sin ànimo de lucro
+
+52
+
+Intereses de depósitos
+
+5.000,00
+
+5.000,00
+
+0,00
+
+Dividendos y participación beneficios
+
+531 De Organismos Autónomos y agencias.
+
+534 De Sociedades mercantiles, entidades públicas
+
+empresariales y otros organi: s públicos.
+
+De sociedades y entidades dependientes de las
+
+534.00 entidades locales
+
+De sociedades y entidades no dependientes de las
+
+534.10 entidades locales
+
+537 De empresas privadas
+
+Rentas de bienes inmuebles
+
+10.000,00)
+
+10.000,00)
+
+I
+
+8.032,17)
+
+541 lArrendamientos de fincas urbanas
+
+10.000,00
+
+10.000,00
+
+8.032,17
+
+8.032,17
+
+542 Arrendamientos de fincas rústicas
+
+544 Censos
+
+549 lOtras rentas de bienes inmuebles
+
+Productos de concesiones y aprovechamientos especiales
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspxPT-I8C-15
+
+550 De concesiones administrativas con contraprestación periódica
+
+4/5
 
 <!-- pàgina 6 -->
 
-|��<br> 
- ����<br><br><br><br><br><br><br><br><br><br><br><br>|� �|���|��||
-|---|---|---|---|---|
-|,,-<sup>./0120/3412/3567424389584:53012012895;9/38504<221</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|;/94<6405<br><br><br>,,=./9/0>16/3?/9@404/0120128959/38504<2/94<6405<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|;;;<br><br><br>,,A./9/0>16/3?/9@404/0120128959/38504<221/94<6405<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|;;;<br><br><br>CCDEFGHIJKLMNOJPQHRMSGTKHUMRVWHGJRQMUJR<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|,,XYZZ[916?0816//\;]1850412/3@19/385]/3<br><br><br><br>,,XY-Z^12616/7/_1956/7128/3<br><br><br><br><br><br><br><br><br><br>|||||
-|,,,`;91:/0>574/2813/3;/045]/3012012895;9/38504<2<br><br><br><br><br><br><br><br><br><br>|||||
-|,,ab89530120/3412/3c5;91:/0>574/2813<br><br><br><br><br><br><br><br><br><br><br>|||||
-|Cd eQGHRBOPSGJRHRBFMQGONHPOMUJR<br>+<br>+<br>,a-f/2/@40413+;19+9/5]4g504<2+6/+42:/93412/3+@425204/953<br>+<br>+<br>,a=h2i9/313+;19+1;/950412/3+6/+428/9057j41+@425204/91<br>+<br>+<br>,aab8913+42i9/313+;589471245]/3<br>kekElBmnopqrerBsqBetqpEumenqrBueppmqnkqr<br>vwCCxwyyyzyy<br>-+3847504<2+[9/:43412/3+6/@42484:53+5]+@425]+/_/904041++[9/3?;?/381+508?5]4g561+420]?c/261+]53+7164@4050412/3<br>=+.5813+6/+/_/0?04<2+50?7?]5613+5+@425]+6/]+8947/389/+:/20461<br><br><br><br>|vwCCxwyyyzyy<br>+c5+8957485653+c1+;9/<br><br>|vw{|}w~Dvz|C<br>:43853+89574859+>5385+|vw{|}w~Dvz|C<br>@425]+6/+/_/904041Y|yzyy|
-|lHRBQHQMUJRBKHOPKOJPBKHPBUMBqKH<br>������<br>++<br>+|PNOKMw+<br>��||||
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+De concesiones administrativas con contraprestación no I
+periódica
 
-    !  "�# $%&'$()'* 
+552 (Derecho de superficie con contraprestación periódica
 
-**
+553 (Derecho de superficie con contraprestación no periódica
+
+554/Aprovechamientos agrícolas y forestales
+
+554.00 Producto de explotaciones forestales
+
+554.10/Fondo de mejora de montes
+
+555 lAprovechamientos especiales con contraprestación
+
+559 Otras concesiones y aprovechamientos
+
+El I59/Otros ingresos patrimoniales I
+
+591 Beneficios por realización de inversiones financieras
+
+592 lIngresos por operaciones de intercambio financiero
+
+599 Otros ingresos patrimoniales
+
+TOTAL INGRESOS DE OPERACIONES CORRIENTES 1.558.000,00 1.558.000,00 1.276.341,75 1.276.341,75 0,00
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+Los totales coinciden con la Económica.
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspxPT-I8C-15 5/5
 
 <!-- pàgina 7 -->
 
-|��<br> 
- �<br>+,-./.012-345607-35689-34:-49834+2<br>+250:8:4;1.89D4<br>AC?AE?AFG?HI?AAB444<br>J<4K.8<4L<br>J<B<B<>4a-3b913-4:-4c<br>g17/20.8.0h24-,-./.0h245607-356894.<br>jk20:8:D4+/613l<br><br><br>|���<br>50:8:-34;1.<br>-3<4M824N8O60<br>XYW\]W^ZXW_]<br>`<br>2b6-3134:-<br>166-3d12:0-<br><br>|� �<br>89-3<4=607-<br>-9<br>4.8d05894e4f0<br>25-4894>i456<br><br><br>|���<br>356-4>4?4+,<br>282.0-6134<br>07-356-4:-<br><br>|��<br>-6.0.014@ABC<br>4<br>PQRSTRU4<br>V<br><br>94-,-6.0.014@|WXWYWXZ[<br>ABC|
-|---|---|---|---|---|---|
-|mnnpqrstuvpwxyz{<br><br>||qrxy}x|~twstxx|<br>|sn|xytpnyvpxyrn<br><br>||||
-|a-3913-:-913026-313:-1-68.012-3:-.80589|||||+,-6.0.013<br>|
-|bbdde<br>f0282.0-683<br>||+,-6.0.01<br><br>|g1660-25-||.-668:13<br>|
-||K6-03012-3<br>020.089-3|+35078.0h2<br>K6-03012-3<br><br>|a-6-.13<br>L-.121.0:13|L-.8/:8.0h2<br>|L-.8/:8.0h2<br>|
-||K6-3/d/-351|:-f0205083<br><br>|-513|;/0:8j@l|;/0:8j@l|
-||@ABC|89f0289:-<br>-,-6.0.01jBl|j@l|||
-|F +H+Hgca+cI+LMc+ML+H;+M<br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|FA a-5-66-213<br><br><br>YY<br><br><br><br><br><br><br><br><br><br><br><br>|AAA<br>AAA|||||
-|YX<br><br><br><br><br><br><br><br><br><br>|<br>AAA|||||
-|Y^V<br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|Y\<br><br><br> <br><br><br><br><br><br><br><br><br><br>|AAA<br>|||||
-|Y ¡W<br>FB a-983:-7¢302-63012-36-89-3<br><br><br><br><br><br><br><br><br><br>|AAA<br>AAA|||||
-|XX£V¤<br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|X^£¥V<br><br><br><br><br><br><br><br>|AAA|||||
-|||||||
-|X £V<br>FE L-025-b613d161d-68.012-3:-.8d0589<br><br><br><br><br><br><br><br>|AAA<br>AAA|||||
-|<br><br><br>¦Y£¥<br><br><br><br><br><br>|<br>AAA|||||
-|G=LHMJ+L+gcHMa+gHKc=H;<br><br><br><br><br><br><br><br>|<br>AAA|||||
-|<br><br>GA a-98H:70203568.0h2N-2-689:-98+250:8:;1.89<<br><br><br><br><br><br><br><br><br>|<br>AAA|||||
-|GB a-6b8203713H/5h21713:-98+250:8:;1.89<br>G@ a-98H:70203568.0h2:-9+358:1<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|AAA<br>AAA|||||
-|<br><br><br>_^Y£§¨©ªW<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|<br>AAA|||||
-|G@Ba-6b8203713H/5h21713e8b-2.083-358589-3<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|<<br><br><br><br>_^XWYY£«Vªª<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|<br>AAA|||||
-|_^XW Y£¡¬§¨­¬W<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|_^^£W<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|G@><sup>a-31.0-:8:-37-6.82509-3-358589-3-250:8:-3d®O90.83</sup><br>-7d6-386089-3e1561316b8203713d®O90.13<<br><br><br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|_^\YY£¯­§ª<br><br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|W<br><br><br><br>_^\W Y<sup>£°</sup><br><br><br><br><br><br><br><br><br><br>|<br>AAA|||||
-|­¬<br><br>G> a-98M-b/60:8:M1.089<<br><br><br><br><br><br><br><br>|AAA|||||
-|G±<sup>a--25-3d®O90.13e31.0-:8:-37-6.82509-3:-98+250:8:</sup><br>91.89<<br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|_]Y£W<br><br><br><br><br><br><br><br><br><br><br>|AAA|||||
-|_]X£<br>G² a-g17/20:8:-3H/5h21783<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|AAA<br>AAA|||||
-|<br><br><br>G²A<sup>a-98H:70203568.0h2N-2-689:-983g17/20:8:-3</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|<br>AAA|||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br>H/5h21783<br>`<br>`<br>`<br>_ZYWYY<sup>«V````³¨``´`­</sup><br>`W<br>`<br>`<br>`<br>_ZYWY^<br>µ``````V<br>```¶`§¨```<br>«V`«`­```·¬W<br>`<br>`<br>`<br>_ZYW\Yµ``````V|# <br><br>AAA<br>AAA|$%&'$()|'*|||
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'$()'*
+Entidad Local:
+
+09-08-067-AV-001)
+
+F. Pca. Res. San Gabriel (13623). va.0.15-
+
+10.34.251.74
+
+F.1.1.3 Desglose de Ingresos de capital y financieros
+
+Comunicación ejecución trimestral correspondiente al 30 trimestre del ejercicio 2019
+(Unidad: Euros)
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-I84C-69 1/3
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+Desglose de los ingresos de operaciones de capital y Ejercicio Corriente Ejercicios
+financieras 7 cerrados
+Previsiones Estimación Derechos
+iniciales definitiva Reconocidos i Recaudación j Recaudación
+Presupuesto vn de Netos Líquida (2) Líquida (2)
+2019 anna ce 2)
+ejercicio (1)
+6 IENAJENACIÓN DE INVERSIONES REALES 0,001Í Ii li II
+El 160/De terrenos I 0,001) I I I
+600 Venta de solares 0,001)
+601 Venta de fincas rústicas o,00)/
+602 Parcelas sobrantes de la vía pública o,00)/
+603 Patrimonio público del suelo o,00)/
+609 lOtros terrenos. o,00)/
+EH (61/De las demés inversiones reales 0,00)/ li li II
+611 De inversiones de caràcter inmaterial 0,001)
+612 De objetos valiosos 0,001)
+619 De otras inversiones reales o,00)/
+El (68/Reintegros por operaciones de capital 0,001 li li II
+680 IDe ejercicios cerrados 0,00)/
+7 (TRANSFERENCIAS DE CAPITAL 0,001)
+70 De la Administración General de la Entidad Local. 0,001)
+71 De Organismos Autónomos de la Entidad Local 0,001)
+El /72/De la Administración del Estado 0,001) I I I
+720 De la Administración General del Estado. 0,001)
+721 De Organismos Autónomos y agencias estatales. 0,00)/
+721.00 Del Servicio Público de Empleo Estatal 0,001)
+721.90 De otros Organismos Autónomos y agencias. 0,001)
+722 (De fundaciones estatales. 0,00)Í
+723.00 De Loteriías y Apuestas del Estado I 0,00)/ li li II ji
+72390 úblicas ampresariales y otros organtamos públicos— 1 0,001) I I I l
+73 De la Seguridad Social. I 0,00)Í li li II
+El 174 De entes públicos y sociedades mercantiles de la Entidad 0,001Í Ii li II ji
+740 De entes públicos. 0,00)Í
+741 (De sociedades mercantiles 0,00)Í
+El 175/De Comunidades Autónomas o,00)/ Ii li li
+750 De la Administración General de las Comunidades 0,001) li li II
+750.00 obvenciones afectas a la amortización de préstamos y 0,00/, li Ii li
+Transferencias de capital en cumplimiento de convenios I
+750.02 suscritos con la Comunidad Autónoma en materia de o,00)/ li li II
+Servicios Sociales y Políticas de Igualdad.
+750.30 Transferencias de capital en cumplimiento de convenios
 
 <!-- pàgina 8 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br><br><br><br><br>|��� ������|
-|---|---|
-|+,+-./01+-1345617,3/8589,0:3175;3750;./58;<br><8,-5-/:3<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|=<br><br><br><br><br>C.53+D;.;3-/5+8;-5E/054;3-,7E4/7/;3018;-13F;3/1+<br>488:8<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||
-|@AB=AB<br><br>+,+-./01+-135617,3/59,03175;3750;./5;<br><7E4;1GH;+5..144141-54=<br><br><br><br><sup>J0.5+0.53+D;.;3-/5+8;-5/054;3-,74/7/;3018;</sup><br><br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|@AB=IB<sup>EE</sup><br>-13F;3/1++,+-./01+-1345617,3/8589,0:3175=<br><br><br><br><sup>J0.5+0.53+D;.;3-/5+8;-5E/0548;45987/3/+0.5-/:3</sup><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>|
-|@AB=KB<br>L;3;.548;45617,3/8589,0:3175=<br><br><br><sup>HJ/90:/846/88</sup><br><br><br><br><br><br><br><br>|>?>>|
-|@AM<sup>;.N53+71+,3171+G5N;3-5+;5+17,35;+</sup><br>9,0:3175+=<br><br><br><br><br><br><br><br>|>?>>|
-|@AOHD8/846/8890:<br><br><br><br><br><br><br><br>||
-|;,35-13;+;5+17,35;+,3175+<br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|@AP<br>H;+1-/;858;+7;.-530/4;+Q;30/858;+ERS4/-5+;7E.;+5./54;+G<br>10.1+1.N53/+71+ERS4/-1+8;E;38/;30;+8;45+617,3/858;+<br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|9,0:3175+=<br><br><br><br><br><br><br><br><br><br><br><br><br>||
-|TU VWYZ[\]^]W_`ab^cW_<br><br><br>@IMHH/0/66S/48<br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>|
-|;E,5-13;+Q13+;d1+151+<br><br><br>@IOH;9G,3057/;301+<br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>?>>|
-|@IPH;e53-17,3/858;+<br><br><br>@IfH;g.;5+e;0.1E14/0535+<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>?>><br>|
-|@IAH;6175.-5+<br><br><br>@IIH;10.5+<30/858;+,;5.,;3e,3/-//1+<br><br><br><br><br><br><br><br><br><br>|>?>><br>>>>|
-|hNEE<br><br><br>@I@H;613+1.-/1+<br><br><br><br><br><br><br><br>|?<br>>>>|
-|@IKH;<30/858;+41-54;+e;31.;+<br><br><br><br><br><br><br><br>|?<br>>>>|
-|TT VWWijkW_^_jk\l^]^_<br><br><br><br><br><br><br><br><br>|?<br>>?>>|
-|Tm VWn^i\c\^_W\Z_[\[ob\aZW__\Zn\ZW_]Wcobka<br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|Tp VWcWq[Wk\ak<br><br><br>@rBH;4s1381t1-/54<.1;1<br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>|
-|,E<br><br><br>@rMH;4s13818;H;+5..1441u;N/1354<br><br><br>:<br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>?>><br>|
-|@rOH;4s13818;61v;+/3<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|@rPH;4s1381<,.1E;19N.w-1458;L5.530w5xs<9L9y<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>|
-|@rfH;4s1381<,.1E;19N.w-1458;H;+5..1441u,.54xs<9H<uy<br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|@rAH;4s<JL9zJ./;305-/:3<br><br><br>@rIH;4s1381<,.1;18;45{;+-5xs<{y<br><br><br><br><br><br><br><br>|>?>><br>>>>|
-|E<br><br><br>@r@J0.5+0.53+D;.;3-/5+8;45|3/:3<,.1E;5<br><br><br><br><br><br><br><br>|?<br>>?>>|
-|@rrJ0.5+0.53+D;.;3-/5+8;4;}0;./1.Q;}-4,G;38145|3/:3<,.1E;5<br>m ~~Y<br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>?>>|
-|m> YZ^WZ^b\Z]W]Wo]^]Wc_Wb[akjc\ba<br><br><br>m>>YZ^WZ^b\Z]W]Wo]^]Wc_Wb[akc\ba^bak[ac^a<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>>>|
-|jj<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|?|
-|KBB=BBH;4<+0581<br><br><br><br>KBBMBH6/8890:<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>|
-|=;17,35;+,3175+<br><br><br><br>KBB=OBH;<30/858;+41-54;+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>?>>|
-|m>Y\]]]]c[c\cc<br><br><br><br><br><br><br><br><br><br><br><br><br>||
-|Z^WZ^bZWWo^W_Wbakjba^^kaj^a<br><br><br><br>KBM=BBH;4<+0581<br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>?>>|
-|KBM=MBH;617,3/858;+9,0:3175+<br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|KBM=OBH;<30/858;+41-54;+<br><br><br><br><br><br><br><br><br><br>|>?>>|
-|m YZ^WZ^b\Z]Wac\^b\aZW_aZa_noWk^]Wc_Wb[akjc\ba<br><br><br><sup><35d;35-/:38;1S4/N5-/13;+GS131+D,;.58;4+;-01.ERS4/-15</sup><br><br><br><br><br><br><br><br><br><br>|>?>><br>|
-|KMB<br>-1.01E451<br><br><br>KMM<sup><35d;35-/:38;1S4/N5-/13;+GS131+D,;.58;4+;-01.ERS4/-15</sup><br><br><br><br><br><br><br><br><br><br>|>?>><br>>>>|
-|45.N1E451<br>m<sup>W\Z[Wka]Wjk_[^ia_^Z[\b\ja_baZbW]\]a_^c_Wb[ak</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|?<br>>?>>|
-|jc\ba<br><br><br>m><sup>W\Z[Wka]Wjk_[^ia_^Z[\b\ja_baZbW]\]a_^c_Wb[ak</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|jc\ba^bak[ajc^a<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||
-|KOB=BBH;4<+0581<br><br><br><br>KOBMBH;617,3/858;+9,0:3175+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>?>><br>>>>|
-|=<br><br><br><br>KOB=OBH;<30/858;+41-54;+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|?<br>>?>>|
-|m<sup>W\Z[Wka]Wjk_[^ia_^Z[\b\ja_baZbW]\]a_^c_Wb[ak</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|>>>|
-|jc\ba^c^kajc^a<br><br><br><br>KOM=BBH;4<+0581<br><br><br><br><br><br><br><br><br><br><br><br>|?<br>>?>>|
-|KOM=MBH;617,3/858;+9,0:3175+<br><br><br><br><br><br><br><br><br><br><br>|>?>>|
-|KOM=OBH;<30/858;+41-54;+<br><br><br><br><br><br><br><br>|>?>>|
-|m W\Z[Wka_]Wjk_[^ia_]WnoWk^]Wc_Wb[akjc\ba<br><br><br><br><br><br><br><br><br><br>|>?>>|
-|<sup>u;/30;N.1+8;E.+0571+8;D,;.58;4+;-01.ERS4/-15-1.01</sup><br><br><br><br><br><br><br><br><br><br>||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br><br>2<br>2<br>KPB<br>E451=<br>2<br>2<br>KPM<sup>u;/30;N.1+28;2E.+0571+28;2D,;.528;42+;-01.2ERS4/-125245.N1</sup><br>E451=<br>m VWlacob\ZX]WX]Wj_\[a_XXn\^Z^_XbaZ_[\[o\]a_<br>2<br>2<br>KfBH;F14,-/:328;28;E:+/01+<br>2<br>2<br>KfMH;F14,-/:328;2D/535+|# $%&'$()'*<br>>?>><br>>?>><br>>?>><br>>?>>|
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+suscritos con la Comunidad Autónoma en materia de 0,001) II li
+Educación. — I
+Transferencias de capital en cumplimiento de convenios
+750.50 suscritos con la Comunidad Autónoma en materia de 0,001) II li
+Empleo y Desarrollo local. I
+70:50 convenios susertos con la Comunidad autònoma — 9,00) I I
+751 De Organismos Autónomos y agencias de las Comunidades 0,00// I I
+752 (De fundaciones de las Comunidades Autónomas 0,00)Í li li
+De sociedades mercantiles, entidades públicas empresariales y I
+753 otros organismos públicos dependientes de las Comunidades I 0,001) li li
+Autónomas. I
+El 176iDe Entidades Locales I 0,001) Ii I
+761 De Diputaciones, Consejos o Cabildos 0,001)
+762 De Ayuntamientos 0,001)
+763 (De Mancomunidades 0,001)
+764 De Àreas Metropolitanas 0,001)
+765 (De Comarcas o,00)/
+766 De otras Entidades que agrupen Municipios 0,00)/
+767 (De Consorcios 0,00)Í
+768 De Entidades locales Menores 0,00)Í
+77 (De empresas privadas 0,00)/
+78IDe familias e instituciones sin fines de lucro 0,001)
+El 179/Del exterior 0,001) I I
+790 Del Fondo Social Europeo 0,001)
+791 Del Fondo de Desarrollo Regional 0,00)/
+792 (Del Fondo de Cohesión 0,00)Í
+793 (Del Fondo Europeo Agrícola de Garantia (FEAGA) 0,001)
+794 Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER) 0,001)
+795 (Del FEOGA-Orientación 0,00)/
+796 Del Fondo Europeo de la Pesca (FEP) 0,00)/
+797 Otras transferencias de la Unión Europea 0,00)/
+799 Otras transferencias del exterior, excluyendo la Unión Europea o,00)/
+8 IACTIVOS FINANCIEROS 0,001
+El 180/Enajenación de deuda del sector público 0,001) li li
+800 Enajenación de deuda del sector público a corto plazo 0,001)
+800.00/Del Estado 0,00)/
+800.10/De Comunidades Autónomas 0,00)/
+800.20/De Entidades locales 0,00)/
+801 Enajenación de deuda del sector público a largo plazo o,00)/
+801.00/Del Estado o,00)/
+801.10/De Comunidades Autónomas 0,001
+801.20 De Entidades locales 0,001
+El 181lEnajenación de obligaciones y bonos fuera del sector público I 0,001) II II
+810 Cnadenación de obligaciones y bonos fuera del sector público a 00) I I
+811 pesen de obligaciones y bonos fuera del sector público a 9,001 II li
+El l82 Remiogro de préstamos y anticipos concedidos al sector 909) li li
+820 entera de, Pr rga ss Y anticipos concedidos al sector I 0,09) I I
+820.00/Del Estado o,00)/
+820.10/De Comunidades Autónomas 0,001
+820.20 De Entidades locales 0,001
+821 Rent a de Preragios Y anticipos concedidos al sector 09) li li
+821.00/Del Estado 0,001)
+821.10/De Comunidades Autónomas 0,001
+821.20 De Entidades locales 0,001
+El 183/Reintegros de préstamos de fuera del sector público I 0,001) li li
+830 Ramtegros de préstamos de fuera del sector público a corto I 9,09) I li
+831 Renregros de préstamos de fuera del sector público a largo I 9,001 li li
+El 184IDevolución de depósitos y fianzas constituidos 0,001) II II
+840 Devolución de depósitos o,00)/ li li
+841 Devolución de fianzas
 
-    !  "�# $%&'$()'* �
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-I84C-69
 
 <!-- pàgina 9 -->
 
-|��<br> 
- ��<br><br><br><br><br>|��� ������|
-|---|---|
-||+,++|
-|./ 01234125671942556:14;<=2>?656=256:14;94@;45?:>=AB@65:C<br><br><br><br><br><br><br><br><br><br>|+,++|
-|.D<sup>01234125671942556:14;<=2>?656=256:14;EF4>294@;45?:></sup><br>AB@65:<br><br><br><br><br><br><br><br><br><br><br><br>|+,++|
-|=C<br>.G H4I2141?494?4;:>4>J2<br><br><br><br><br><br><br><br><br><br><br><br>|+++|
-|<br><br><br>.G+H4I2141?494?4;:>4>J2C<br><br><br><br><br><br><br><br><br><br>|,<br>+++|
-|KLMNMMOPQPRPSTUSRVWVQPXVS<br><br><br><br><br><br><br><br><br>|,<br>+++|
-|KLMNYMOPQPRPSTUSZUW[\WPWZ\PZ\]WP[VZTP^P<br><br><br><br><br><br><br><br>|,<br>+++|
-|_ `abcdebfcgaghc0Heb<br><br><br><br><br><br><br><br>|,<br>+,++|
-|_+ 0I6;67194i4F92`AB@652414F>:;<br><br><br><br><br><br><br><br><br><br>|+,++|
-|<br><br><br>jMMkl\S\]W^VmVn^POopX\ZPVWVnQUSPZUQTUqXPrUN<br><br><br><br><br><br><br><br><br><br>|+++|
-|jMYkl\S\]W^VmVn^POopX\ZPVWVnQUSPXPQRUqXPrUN<br><br><br><br><br><br><br><br><br><br>|,<br>+,++|
-|_s `>t;?2I:;>456B69:;414F>:;<br><br><br><br><br><br><br><br><br><br><br><br>|+,++|
-|jYMOQuSTPlUSQVZ\p\^USPZUQTUqXPrU^VVWTVS^VXSVZTUQqopX\ZUN<br><br><br><br><br><br><br><br><br><br>|+,++|
-|jYYOQuSTPlUSQVZ\p\^USPXPQRUqXPrU^VVWTVS^VXSVZTUQqopX\ZUN<br><br><br><br><br><br><br><br><br><br>|+,++|
-|jYv<sup>OQuSTPlUSQVZ\p\^USPZUQTUqXPrU^VVWTVS^V[nVQP^VXSVZTUQ</sup><br>qopX\ZUN<br><br><br><sup>OQuSTPlUSQVZ\p\^USPXPQUXPrU^VVWTVS^V[nVQP^VXSVZTUQ</sup><br><br><br><br><br><br><br>|+,++|
-|jYw<sup>Rq</sup><br>qopX\ZUN<br><br><br><br><br><br><br><br>|+,++|
-|_x 0I6;67194i4F92`AB@65241I:149296;?61?294@4F>:<br><br><br><br><br><br><br><br><br><br>|+,++|
-|jvM<sup>kl\S\]W^VmVn^POopX\ZPVWlUWV^P^\ST\WTP^VXVnQUPZUQTU</sup><br>qXPrUN<br><br><br><br><br><br><br><br><br><br>|+,++|
-|jvY<sup>kl\S\]W^VmVn^POopX\ZPVWlUWV^P^\ST\WTP^VXVnQUPXPQRU</sup><br>qXPrU<br><br><br><br><br><br><br><br>|+,++|
-|N<br>_y `>t;?2I:;>456B69:;41I:149296;?61?294@4F>:<br><br><br><br><br><br><br><br><br><br>|+,++|
-|jwMOQuSTPlUSQVZ\p\^USVWlUWV^P^\ST\WTP^VXVnQUPZUQTUqXPrUN<br><br><br><br><br><br><br><br><br><br><br>|+++|
-|jwYOQuSTPlUSQVZ\p\^USVWlUWV^P^\ST\WTP^VXVnQUPXPQRUqXPrUN<br><br><br><br><br><br><br><br>|,<br>+,++|
-|_z i4=7;6?:;8<8E621{2;8>456B69:;<br>-<br>-<br>j|MmVq]S\TUS-QVZ\p\^US<br>-<br>-<br>j|Y}\PWrPS-QVZ\p\^PS<br>~e~a8cgH0beb8i08e`0Hahceg0b8i08ha`c~a8<br>fcgaghc0Hab<br>Y-kST\lPZ\]W-OQV\S\UWVS-^V[\W\T\PS-PX-[\WPX-VVQZ\Z\U--OQVSnqnVSTU-PZTnPX\rP^U-\WZXnVW^U-X<br>v-mPTUS-^V-VVZnZ\]W-PZnlnXP^US-P-[\WPX-^VX-TQ\lVSTQV-VWZ\^U<br>���<br>|+,++<br>+,++<br>+,++<br>+,++<br>PS-lU^\[\ZPZ\UWVS-P-TQPl\TP^PS-U-qQV\STPS-TQPl\TPQ-PSTP-[\WPX-^V-VVQZ\Z\UN<br>�����<br>|
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+0,001)
+85 Enajenación de acciones y participaciones del sector público. 0,001)
+86 el de acciones y participaciones fuera del sector 9,001 II II ll
+El (87 IRemanente de tesorería 0,00lÍ Ii li li
+870 Remanente de tesorería. 0,09)
+870.00/Para gastos generales 0,00)Í
+870.10/Para gastos con financiación afectada 0,00lÍ
+9 PASIVOS FINANCIEROS 0,001/
+El 190/Emisión de Deuda Pública en euros o,00)/ li li II
+900 Emisión de Deuda Pública en euros a corto plazo. 9,00)
+901 Emisión de Deuda Pública en euros a largo plazo. 0,00)Í
+Hi /91/IPréstamos recibidos en euros 0,001) II li II
+910 Préstamos recibidos a corto plazo de entes del sector público. 0,001
+911 Préstamos recibidos a largo plazo de entes del sector público. o,00)/
+912 ae recibidos a corto plazo de entes de fuera del sector o,00/Í li li II
+913 ll recibidos a largo plazo de entes de fuera del sector I 0,001Í li Ii li
+El (92lEmisión de Deuda Pública en moneda distinta del euro 0,001) li li II
+920 Eoisión de Deuda Pública en moneda distinta del euro a corto 9,001 Ii li II
+921 Emisión de Deuda Pública en moneda distinta del euro a largo I 0,001 li li II
+plazo. I
+El 193/Préstamos recibidos en moneda distinta del euro I 0,00)/ li li II
+930 Préstamos recibidos en moneda distinta del euro a corto plazo. oo)
+931 Préstamos recibidos en moneda distinta del euro a largo plazo. 0,001)
+El /94/IDepósitos y fianzas recibidos 0,00)Í li li I
+940 Depósitos recibidos 0,09)
+941 Fianzas recibidas 0,001)
+ae OS DE OPERACIONES DE CAPITAL Y 0,09) I I I
+l
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+(2) Datos de ejecución acumulados a final del trimestre vencido
 
-<u>-PZTnPX\rP^U-\WZXnVW^U-XPS-lU^\[\ZPZ\UWVS-P-TQPl\TP^PS-U-</u> �������� -- - 
+No olvide pulsar "Enviar" antes de abandonar el formulario
 
-
-    !  "�# $%&'$()'*
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-I84C-69 3/3
 
 <!-- pàgina 10 -->
 
-|��<br> 
- �<br>+,-./.012-345607-35689-34:-49834+<br>+250:8:4;1.89D4<br>AC?AE?AFG?HI?AAB444<br>J<4K.8<<br>J<B<B<a4b-3c<br>d17/20.8.0e24-,-./.0e245607-356894<br>hi20:8:D4+/613j<br>kllnopqrstnuvw<br><br><br>|���<br>250:8:-34;1.<br>4L-3<4M824N8O60<br>XYW\]W^ZXW_]<br>`<br>913-4:-4N835<br>.166-3f12:0-<br>xyzopvw{vz|ruqrv}vz<br><br>|� �<br>89-3<4=607-<br>-9<br>134.1660-25<br>25-4894>g456<br>qlzvwrn~lwtnvwpl<br><br><br>|���<br>356-4>4?4+,-<br>-34<br>07-356-4:-<br><br>|��<br>6.0.014@ABC<br>4<br>PQRSTRU4<br>V<br>94-,-6.0.014@|WXWYWXZ[<br>ABC|
-|---|---|---|---|---|---|
-|||||||
-|||||||
-|;1351589-3<br>|.102.0:-2.1298+.|12e70.8<<br><br><br><br>|||+,-6.0.013<br>|
-|b-3c913-:-913c83513.1660-25-3<br>||+,-6.0.01<br><br><br>|d1660-25-||.-668:13<br>|
-||d6:0513|+35078.0e2<br>d6:0513<br><br><br>|O90c8.012-3|||
-||020.089-3<br>K6-3/f/-351|:-020501389<br><br>|L-.121.0:83<br>-513|K8c13<br>;/0:13h@j|K8c13<br>;/0:13h@j|
-|B NHM=Mb+K+LMH;<br><br><br><br><br><br><br><br><br><br><br><br><br>|@ABC<br>B<AEa<>AAAA|0289:-<br>-,-6.0.01hBj<br>B<AEa<>AAAA|h@j<br>ECE<A>AE@|ECE<A>AE@|AAA|
-|BA6c8213:-c1O0-621f-631289:06-.501<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>L-560O/.012-3O30.83156836-7/2-68.012-3:-913</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|BAA<br>70-7O613:-913e6c8213:-c1O0-621<br><br><br><br>XYYWYY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XYYWYX<br><br><br>BAB<sup>L-560O/.012-3O30.83156836-7/2-68.012-3:-9</sup><br>f-631289:06-.501<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XYXWYY<br><br><br><br>XYXYX<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|W<br><br><br>BAGd12560O/.012-38f982-312:13:-f-23012-3<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XY_WYY<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XY_WYXV<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|BBK-631289--25/89<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>L-560O/.012-3O30.83156836-7/2-68.012-3:-</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|BBA<br>f-631289--25/89<br><br><br><br>XXYWYY<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|XXYWYX<br><br><br><br><br><br><br><br><br><br><br>||||||
-|XXYWY^<br><br><br>XX_ ¡¢<br>@900<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|BK-63128J/2.12861<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|B@AL-560O/.012-3O30.83<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|X^YWYY£¤¥X<br><br><br><br>X^YWYX£¤¥^<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|X^YWY^£¤¦<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|X^YWY\£¤X<br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|X^YWY]£¤^<br><br><br><br>X^YWYZ£¤§<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|X^YWY¨©<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|X^YWYª<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|B@BL-560O/.012-3.17f9-7-2586083<br><br><br><br>X^XYY <br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|W<br><br><br><br>X^XWYX «¢<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>`<br>`<br>`<br>X^XWY\`<br>`<br>`<br>X^^``<br>4<br>4<br>B@aL-560O/.012-34:-4/2.012860134-24f6.50.83<br>`<br>`<br>`<br>X^]WYY£``¤`¥X<br>`<br>`<br>`<br>X^]WYX£``¤`¥^|# |$%&'%(|)'*|||
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'%()'* 
+Entidad Local:
 
-*
+09-08-067-AV-001)
+
+F. Pca. Res. San Gabriel (13623). va.0.15-
+
+10.34.251.74
+
+F.1.1.4 Desglose de Gastos corrientes
+
+Comunicación ejecución trimestral correspondiente al 30 trimestre del ejercicio 2019
+(Unidad: Euros)
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Los totales coinciden con la Económica.
+
+Ejercicios
+
+i Ejercici rriente
+Desglose de los gastos corrientes jercicio Corrie cerrados
+
+Estimación
+Créditos
+definitivos al
+final de
+ejercicio (1) (2)
+
+Créditos
+iniciales
+Presupuesto
+2019
+
+Obligaciones
+Reconocidas Pagos Pagos
+
+Netos Líquidos (2) i Líquidos (2)
+
+1 (GASTOS DE PERSONAL lo 1.084.300,00/.— 1.084.300,00/.—898.030,82/.— 898.030,82
+
+0,00
+
+I I
+
+El /10/Órganos de gobierno y personal directivo I I
+
+Retribuciones bàsicas y otras remuneraciones de los Ii
+iembros de los órganos de gobierno
+
+I I
+
+100
+
+100.00 Retribuciones bésicas
+
+100.01 Otras remuneraciones
+
+Retribuciones bàsicas y otras remuneraciones del I
+
+101 personal directivo
+
+101.00/Retribuciones bésicas
+
+101.01 Otras remuneraciones
+
+107 Contribuciones a planes y fondos de pensiones
+
+107.00/De los miembros de los órganos de gobierno
+
+107.01 Del personal directivo
+
+El /11/Personal eventual
+
+110 Retribuciones bàsicas y otras remuneraciones de I
+
+personal eventual
+
+110.00 Retribuciones bésicas
+
+110.01 Retribuciones complementarias
+
+110.02 Otras remuneraciones
+
+117 (Contribuciones a planes y fondos de pensiones
+
+El (12IPersonal Funcionario Ii
+
+120 Retribuciones bàsicas
+
+120.00 Sueldos del Grupo A1
+
+120.01 Sueldos del Grupo A2
+
+120.02 Sueldos del Grupo B
+
+120.03 Sueldos del Grupo C1
+
+120.04 Sueldos del Grupo C2
+
+120.05 Sueldos del Grupo E
+
+120.06 Trienios
+
+120.09/Otras retribuciones bàsicas
+
+121 Retribuciones complementarias
+
+121.00 /Complemento de destino
+
+121.01/Complemento específico
+
+121.03/Otros complementos
+
+122 Retribuciones en especie
+
+124 Retribuciones de funcionarios en pràcticas
+
+124.00 Sueldos del Grupo A1
+
+124.01 Sueldos del Grupo A2
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G8C-15
+
+15
 
 <!-- pàgina 11 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|���|� �|���|�||
-|---|---|---|---|---|---|
-|,-./0-1234567534892:6;<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-.0<12345675348926=,<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/:<br><br><br><br>,-./0.1234567534892:6=-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-.0>1234567534892:6?<br><br><br><br><br><br><br><br><br><br><br>||||||
-|/<br><br><br><br>,-./0@A9B3CB67<br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-./0DEF9G793F9BH2IB6C37HJ7BIG7<br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-K=6CF9BH2IB6C37G:4GC37LM6C56753:3C7B6C37<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|NOPQRSTUVWYVZTRVW<br><br><br>NO\YVZTRVWbcdT<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|[\]^[\\_\\<br>`aa\\\\\|[\]^[\\_\\<br>`aa\\\\\|``[^Na`_Na<br>eaeN\fO[|``[^Na`_Na<br>eaeN\fO[|\_\\<br>\\\|
-|,<0/00g3F9BH2IB6C37HJ7BIG7<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|^_<br>`aa^\\\_\\|^_<br>`eh^\\\_\\|^_<br>eae^N\f_O[|^_<br>eae^N\f_O[|_<br>\_\\|
-|,<00,i69G73jF9G695BCG9BG7<br><br><br><br><br><br><br><br><br><br><br><br><br>|\\\|N]\\\\\|\\\|\\\|\\\|
-|/<br><br><br><br>,<0/0-EF9G793k2C39GIB6C37<br><br><br><br><br><br><br><br><br><br>|_|^_|_|_|_|
-|,<,lGH69G4F3k69G4<br><br><br><br><br><br><br><br><br><br>|O[[\\\\|O[[\\\\|hNO\e``[|hNO\e``[|\\\|
-|:<br><br><br>,<-g3F9BH2IB6C373C37:3IB3<br><br><br><br><br><br><br><br><br><br>|^_|^_|^_|^_|_|
-|,<K=6CF9BH2IB6C37G:4GC37LM6C56753:3C7B6C37<br><br><br><br><br><br><br><br>||||||
-|N]mnRToQRSTUVW<br><br><br><br><br><br><br><br><br><br><br>||||||
-|,.<EF96:3976CG4<br><br><br>,.K=6CF9BH2IB6C37G:4GC37LM6C56753:3C7B6C37<br><br><br><br><br><br><br><br>||||||
-|NepUqQUncrTSVWRQUsctcQUnT<br><br><br><br><br><br><br><br><br><br>||||||
-|,>0u5FBB55<br><br><br><br><br><br><br><br><br>||||||
-|962IvG<br><br><br>,>,89GFBMBIGIB6C37<br><br><br><br><br><br><br><br><br><br>||||||
-|,>-EF967BCI3CFBv67G493C5BkB3CF6<br><br><br><br><br><br><br><br><br><br><br>||||||
-|,><=6k:43k3CF653535BIGIBwC37:3IBG4<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|NaxyTnVS_oRQSnVqcTUQSz{VSnTSSTqcVWQSVqVR{TsQWQtoWQVsTR<br><br><br>Na\xyTnVSSTqcVWQS<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|h`f^e\\_\\<br>h`Oe\\\\|h`f^e\\_\\<br>h`Oe\\\\|NNf^[aO_aa<br>NN`[O[][|NNf^[aO_aa<br>NN`[O[][|\_\\<br>\\\|
-||^_<br>|^_<br>|^_<br>|^_<br>|_<br>|
-|,@0/0013|29B5G516IBG4<br><br><br><br>,@0/0}~7B7F3CIBGk5BI6MG9kGI2FBIG<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|h`O^e\\_\\|h`O^e\\_\\|NN`^[O[_][|NN`^[O[_][|\_\\|
-|,@0/0DEF9G7I26FG7<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|NaNPRQSnVqcTUQSSTqcVWQS<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,@,/0<u3C7B6C373jI3:IB6CG437<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>C53kCBGIB6C37G4:3976CG44GH69G4:692HB4GIB6C37</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,@,/0.<br>GCFBIB:G5G7<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,@,/0>u3C7B6C37GIG9|6534G?CFB5G546IG4<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|,@,/0K~7B7F3CIBGk5BI6MG9kGI2FBIGG:3C7B6CB7FG7<br><br><br>NahncWsWW<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|VSTSSTqVQSQoQRSTUV<br><br><br><br>,@-/0069kGIBwCL:39M3IIB6CGkB3CF6534:3976CG4<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|a^\\\_\\|a^\\\_\\|h^\he_N[|h^\he_N[|\_\\|
-|,@-0,?I6C6kGF67LI6k356937<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|/<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,@-/0-A9GC7:69F353:3976CG4<br><br><br><br>,@-0.~IIBwC76IBG4<br><br><br><br><br><br><br><br><br><br><br>||||||
-|/<br><br><br><br>,@-/0>13|2967<br><br><br><br><br><br><br><br><br>|a^\\\_\\|a^\\\_\\|h^\he_N[|h^\he_N[|\_\\|
-|,@-0DEFFB4<br><br><br><br><br><br><br><br>||||||
-|/967|G76776IG37<br><br><br><br><br><br><br><br>||||||
-|,@.=6k:43k3CF6MGkB4BG9<br><br><br><br><br><br><br><br>||||||
-|h mpxmppxpm<br><br><br><br><br><br><br><br><br><br>|]e\^e\\_\\|]e\^e\\_\\|]Oe^]O]_ah|]Oe^]O]_ah|\_\\|
-|h\RRQUsVtcQUnTSzqUTUQS<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|]^\\\_\\|]^\\\_\\|O^][N_ON|O^][N_ON|\_\\|
-|-00~993C5GkB3CF6753F3993C67LHB3C37CGF29G437<br><br><br>-0-~993C5GkB3CF675335BMBIB67L6F9G7I6C7F92IIB6C37<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|-0<~993C5GkB3CF6753kG2BCG9BGBC7FG4GIB6C37L2FB44G3<br><br><br>-0.~5BF5FB45FF<br><br><br><br><br><br><br><br><br><br><br>||||||
-|993CGk3C673kG39G39GC7:693<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-0>~993C5GkB3CF6753k6HB4BG9B6L3C73937<br><br><br>w<br><br><br><br><br><br><br><br><br>||||||
-|-0@~993C5GkB3CF675332B:67:G9G:96I376753BCM69kGIBC<br><br><br><br><br><br><br><br><br>||||||
-|-0}~993C5GkB3CF67536F96BCk6vB4BG56kGF39BG4<br><br><br>-0D=JC6C37<br><br><br><br><br><br><br><br><br><br>|]\\\\\|]\\\\\|O][NON|O][NON|\\\|
-|hNQoVRVqcTUQS_tVUnQUctcQUnTzqTUSQRrVqcU<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|^_<br>fh^\\\_\\|^_<br>fh^\\\_\\|^_<br>[]^[\f_][|^_<br>[]^[\f_][|_<br>\_\\|
-|-,0CM9G37F92IF29G7LHB3C37CGF29G437<br><br><br><br><br><br><br><br><br><br><br>||||||
-|-,-?5BMBIB67L6F9G7I6C7F92IIB6C37<br><br><br><br><br><br><br><br><br><br><br>|a\^\\\_\\|a\^\\\_\\|]]^NfN_[f|]]^NfN_[f|\_\\|
-|-,<G2BCG9BGBC7FG4GIB6C37FICBIG7L2FB44G3<br><br><br><br><br><br><br><br><br><br><br>|O\^\\\_\\|O\^\\\_\\|O`^[[f_[f|O`^[[f_[f|\_\\|
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br>+<br>+<br>-,.?43k3CF67+53+F9GC7:69F3<br>+<br>+<br>-,>6HB4BG9B6<br>+<br>+<br>-,@?2B:67+:G9G+:96I3767+53+BCM69kGIBwC<br>+<br>+<br>-,DEF96+BCk6vB4BG56+kGF39BG4|# <br>h^\\\_\\|$%&'%()<br>h^\\\_\\|'*<br>h^`h`_`\|h^`h`_`\|�<br>\_\\|
+24/10/2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'%()'* 
+124.02 Sueldos del Grupo B
 
-�*
+124.03 Sueldos del Grupo C1
+
+124.04 Sueldos del Grupo C2
+
+124.05 Sueldos del Grupo E
+
+124.06 Trienios
+
+124.09/Otras retribuciones bàsicas
+
+127 (Contribuciones a planes y fondos de pensiones
+
+El /13/Personal Laboral 804.800,00/).— 804.800,00/).— 778.167,16).— 778.167,16Í 0,00
+130 Laboral Fijo 766.000,00)).— 765.000,00/).— 565.109,38/).— 565.109,38Íl 0,00)
+130.00 Retribuciones bésicas 766.000,00))— 752.000,00/).—565.109,38/).— 565.109,38Íl 0,00)
+130.01/Horas extraordinarias 0,00) 14.000,00 0,001) 0,00 0,00
+
+130.02 Otras remuneraciones Ii
+131 Laboral temporal 38.800,00) 38.800,00) 213.057,78 213.057,78 0,00
+
+132 Retribuciones en especie
+
+137 (Contribuciones a planes y fondos de pensiones
+
+Otro personal
+
+143 Otro personal
+
+147 (Contribuciones a planes y fondos de pensiones
+
+Incentivos al rendimiento
+
+150 Productividad
+
+151 Gratificaciones
+
+152 Otros incentivos al rendimiento
+
+153 (Complemento de dedicación especial
+
+Cuotas, prestaciones y gastos sociales a cargo del empleador
+
+279.500,00)
+
+0,00
+
+L
+
+279.500,00)Í
+
+119.863,66).
+
+119.863,66).
+
+160 Cuotas sociales
+
+273.500,00)
+
+273.500,00ÍÍ
+
+117.838,48)/
+
+117.838,48Il
+
+0,00
+
+160.00 Seguridad Social
+
+273.500,00
+
+273.500,00
+
+117.838,48
+
+117.838,48
+
+0,00
+
+160.08 Asistencia médico-farmacéutica
+
+160.09 Otras cuotas
+
+161 Prestaciones sociales
+
+161.03 Pensiones excepcionales
+
+Indemnizaciones al personal laboral por jubilaciones
+
+161.04 anticipadas
+
+161.05 Pensiones a cargo de la Entidad local
+
+161.07 Asistencia médico-farmacéutica a pensionistas
+
+162 Gastos sociales del personal
+
+6.000,00
+
+6.000,00
+
+2.025,18
+
+2.025,18
+
+0,00
+
+162.00/Formación y perfeccionamiento del personal
+
+162.01 Economatos y comedores
+
+162.02 Transporte de personal
+
+162.04 Acción social
+
+162.05 Seguros
+
+6.000,00
+
+6.000,00
+
+2.025,18
+
+2.025,18
+
+0,00
+
+162.09 Otros gastos sociales
+
+164 Complemento familiar
+
+2 GASTOS EN BIENES CORRIENTES Y SERVICIOS
+
+450.500,00
+
+450.500,00
+
+435.434,62Í
+
+435.434,62
+
+0,00
+
+El (20
+
+Arrendamientos y cànones
+
+4.000,00)
+
+4.000,001)
+
+3.481,311/
+
+3.481,31Í/
+
+0,00
+
+200 (Arrendamientos de terrenos y bienes naturales
+
+202 (Arrendamientos de edificios y otras construcciones
+
+203 (Arrendamientos de maquinaria, instalaciones y utillaje
+
+204 (Arrendamientos de material de transporte
+
+205 (Arrendamientos de mobiliario y enseres
+
+206 (Arrendamientos de equipos para procesos de información
+
+208 Arrendamientos de otro inmovilizado material
+
+209 i(Cànones
+
+4.000,00
+
+4.000,00
+
+3.481,31
+
+3.481,31
+
+0,00
+
+Reparaciones, mantenimiento y conservación
+
+92.000,00
+
+92.000,001)
+
+84.809,48)l
+
+84.809,48)l
+
+0,00
+
+210 Infraestructuras y bienes naturales
+
+212 Edificios y otras construcciones
+
+60.000,00
+
+60.000,00
+
+44.191,891)
+
+44.191,89
+
+0,00
+
+213 Maquinaria, instalaciones técnicas y utillaje
+
+30.000,00
+
+30.000,00
+
+37.889,89)/
+
+37.889,89
+
+0,00
+
+214 lElementos de transporte
+
+215 Mobiliario
+
+216 Equipos para procesos de información
+
+2.000,00
+
+2.000,00
+
+2.727,70)
+
+2.727,70
+
+0,00
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G8C-15
+
+219 (Otro inmovilizado material
+
+i
+
+2/5
 
 <!-- pàgina 12 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br>|���|� �|���|�||
-|---|---|---|---|---|---|
-|++,-./01-235671815.095:9.095<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|;<=><??3??<br>|;<=><??3??<br>|;=@>A=;3B;<br>|;=@>A=;3B;<br>|?3??<br>|
-|++?,-./01-2C/9D1E18-<br><br><br><br>HHIJIIKLMNOPLNQOQNORSOTPLNPUVS<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|F>???3??<br>F>???3??|F>???3??<br>F>???3??|+>BAA3?;<br>+>BAA3?;|+>BAA3?;<br>+>BAA3?;|?3??<br>?3??|
-|HHIJIWXLSOYPZLSRNYTPYZVNULQY[QTLPY\]UVN^P^NQOSY<br><br><br><br>HHIIH_PTSLNPVNO`QLabTN^QOQNORSOTPLNPUVS<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J<br><br><br>++Ac11<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|6785.095<br><br><br><br>HHWJIIdOSLefPSVg^TLN^P<br><br><br><br><br><br><br><br><br><br><br><br><br>|+FA>;??3??<br>;<?????|+FA>;??3??<br>;<?????|+FB>+BF3+F<br>+@A;;@<|+FB>+BF3+F<br>+@A;;@<|?3??<br>???|
-||>3|>3|>3|>3|3|
-|HHWJIWhe]P<br><br><br><br>HHWIHi<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|JPY<br><br><br><br>HHWIjkQaU]YTNUVSY[^PLU]LPOTSY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|;<>???3??|;<>???3??|+=>A<=3BF|+=>A<=3BF|?3??|
-|J<br><br><br><br>HHWJIlmSYT]PLNQ<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|+>?????|+>?????|A>=<=?@|A>=<=?@|???|
-|HHWJInXLQM]^TQYPVNaSOTN^NQY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|3<br>A?>???3??|3<br>A@=>A??3??|3<br>AB=>A@B3@A|3<br>AB=>A@B3@A|3<br>?3??|
-|HHWJIoXLQM]^TQY`PLaP^g]TN^QY[aPTSLNPVYPONTPLNQ<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|+??3??|+??3??|A>FF<3FB|A>FF<3FB|?3??|
-|HHWJWIXLQM]^TQYMSVNa\NSpP[PYSQ<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|A<>???3??|A<>???3??|+q>Fqq3Aq|+q>Fqq3Aq|?3??|
-|HHWJWW<sup>r]aNONYTLQYMSLS\]SYTQYMSaPs]NOPLNPZ]TNVVPtS[</sup><br>SVSaSOTQYMSTLPOY\QLTS<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHWJWH<sup>r]aNONYTLQYMSaPTSLNPVSVS^TLuON^QZSVg^TLN^Q[MS</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|TSVS^Qa]ON^P^NQOSY<br><br><br><br>HHWJWj_PO]TSO^NuOMSPONaPVSY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHWJvvKTLQYY]aNONYTLQY<br><br><br>+++w97681E-E198/5<br><br><br><br><br><br><br><br><br><br><br><br><br>|AF=>A??3??<br>B>?????|?3??<br>B>?????|?3??<br>+>F?@@@|?3??<br>+>F?@@@|?3??<br>???|
-|HHHJIIrSLRN^NQYMSxSVS^Qa]ON^P^NQOSY<br><br><br><br><br><br><br><br><br><br><br><br><br>|3<br>B>???3??|3<br>B>???3??|3<br>+>F?@3@@|3<br>+>F?@3@@|3<br>?3??|
-|HHHJIWXQYTPVSY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHHJIHxSVSeLb`N^PY<br><br><br><br>HHHJIjyO`QLabTN^PY<br><br><br><br><br><br><br><br><br><br><br>||||||
-|||||||
-|HHHJvvKTLQYePYTQYSO^Qa]ON^P^NQOSY<br><br><br>HHjxLPOY\QLTSY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHlXLNaPYMSYSe]LQY<br><br><br>++<z01{6.95<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|;>;??3??|;>;??3??|=>+<F3F;|=>+<F3F;|?3??|
-|||||||
-|HHnJIIxLNU]TQYSYTPTPVSY<br><br><br><br>HHnIWxLNU]TQYMSVPYkQa]ONMPMSYh]TuOQaPY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J<br><br><br><br>HHnJIHxLNU]TQYMSVPYdOTNMPMSYVQ^PVSY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|++F|.C1<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-595}/0595<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|<<>q??3??|<<>q??3??|=q>Aq<3;;|=q>Aq<3;;|?3??|
-|HHoJIWhTSO^NQOSY\LQTQ^QVPLNPY[LS\LSYSOTPTNRPY<br><br><br><br>HHoIHXUVNNMMM<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J]^P[\LQ\PePOP<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|A??3??|A??3??|@<?3B?|@<?3B?|?3??|
-|HHoJIjX]UVN^P^NuOSO~NPLNQYK`N^NPVSY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHoIlfMNTN<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|J]L^QYZ^QOSO^QYQY<br><br><br><br>HHoJIoS]ONQOSYZ^QO`SLSO^NPY[^]LYQY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHoJIK\QYN^NQOSY[\L]SUPYYSVS^TNRPY<br><br><br><br>HHoJIvh^TNRNMPMSY^]VT]LPVSY[MS\QLTNRPY<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHoJvvKTLQYePYTQYMNRSLYQY<br><br><br>++@z0-{-950/-21-C95909.0-5/70/5-5:09D/5198-2/5<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|<<>B??3??<br>+?>???3??<br>|<<>B??3??<br>+?>???3??<br>|=B>===3<;<br>Aq>qBF3BA<br>|=B>===3<;<br>Aq>qBF3BA<br>|?3??<br>?3??<br>|
-|HHJIINa\NSpP[PYSQ<br><br><br><br>HHJIWrSe]LNMPM<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|+?>???3??|?3??|?3??|?3??|?3??|
-|HHJIHmPVQLP^NQOSY[\SLNTPtSY<br><br><br><br>HHIlk]YTQMNPMS\uYNTQ[PVaP^SOPtS<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|JZ<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHJInXLQ^SYQYSVS^TQLPVSY<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHJIodYT]MNQY[TLPUPtQYTg^ON^QY<br><br><br><br>HHJIrSLRN^NQYMSLS^P]MP^NuOP`PRQLMSVPSOTNMPM<br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>KTLQYTLPUPtQYLSPVNpPMQY\QLQTLPYSa\LSYPY[</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HHJvv<br>\LQ`SYNQOPVSY<br>+;8C/781-E198/5900-8C/25/0}1E19<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|?3??|+?>???3??|Aq>qBF3BA|Aq>qBF3BA|?3??|
-|<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|+;?1/.-5<br><br><br><br>HjIII~VNUMVuMUN<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|JSQYaSaLQYSQYLePOQYSeQSLOQ<br><br><br><br>HjIJWI~SV\SLYQOPVMNLS^TNRQ<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HjIJHI~SV\SLYQOPVOQMNLS^TNRQ<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|+;A9E979E18<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>G<br>G<br>G<br>HjWJII~SGVQYGaNSaULQYGMSGVQYGuLePOQYGMSGeQUNSLOQ<br>G<br>G<br>G<br>HjWJWI~SVG\SLYQOPVGMNLS^TNRQ<br>G<br>G<br>G<br>HjWJHI~SVG\SLYQOPVGOQGMNLS^TNRQ<br>G<br>G<br>HjjKTLPYGNOMSaONpP^NQOSY<br>+=|-5.954C/46{21E-E198/5|# |$%&'%()|'*|||
+24/10/2019
+LL
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-* 
+El /22IMaterial, suministros y otros
 
-    !  "�# $%&'%()'*
+l —354.500,001
+
+354.500,00Í/
+
+347.143,831/
+
+347.143,831l
+
+0,00)
+
+220
+
+Material de oficina
+
+6.000,001)
+
+6.000,001)
+
+2.811,03Í/
+
+2.811,03Í/
+
+0,00
+
+220.00 Ordinario no inventariable
+
+6.000,00
+
+6.000,00
+
+2.811,03Í/
+
+2.811,03
+
+0,00
+
+220.01iPrensa, revistas, libros y otras publicaciones
+
+220.02 Material informàtico no inventariable
+
+221
+
+Suministros
+
+261.300,00
+
+261.300,00
+
+268.286,26Í)
+
+268.286,26
+
+0,00
+
+221.001Energía eléctrica
+
+35.000,00
+
+35.000,00
+
+27.133,75Í.
+
+27.133,75
+
+0,00
+
+221.01/Agua
+
+221.02IGas
+
+35.000,00
+
+35.000,00
+
+24.154,86).
+
+24.154,86
+
+0,00
+
+221.03iCombustibles y carburantes
+
+221.04iVestuario
+
+2.000,00
+
+2.000,00
+
+1.454,07Í/
+
+1.454,07
+
+0,00
+
+221.05 Productos alimenticios
+
+10.000,001/
+
+174.100,00)Í
+
+184.178,71Í/
+
+184.178,71
+
+0,00
+
+221.06 Productos farmacéuticos y material sanitario
+
+200,00)Í
+
+200,00)Í
+
+1.665,681Í
+
+1.665,68
+
+0,00
+
+221.10iProductos de limpieza y aseo
+
+15.000,001/
+
+15.000,001/
+
+29.699, 19)
+
+29.699, 19)
+
+0,00
+
+21.11 elementos de transporte
+
+Suministros de repuestos de maquinaria, utillaje y
+
+I
+
+I
+
+221.12 irari
+telecomunicaciones
+
+Suministros de material electrónico, eléctrico y de
+
+I
+
+I
+
+I
+
+221.13iManutención de animales
+
+221.99iOtros suministros
+
+164.100,00
+
+0,00
+
+0,00
+
+0,00)
+
+0,00
+
+222
+
+Comunicaciones
+
+8.000,001)
+
+8.000,001)
+
+2.607,77
+
+2.607,77
+
+0,00
+
+222.00 Servicios de Telecomunicaciones
+
+8.000,00)
+
+8.000,00
+
+2.607,77
+
+2.607,77
+
+0,00
+
+222.01 Postales
+
+222.02 Telegràficas
+
+222.03 Informàticas
+
+222.991Otros gastos en comunicaciones
+
+223
+
+Transportes
+
+224
+
+Primas de seguros
+
+3.300,00
+
+3.300,00
+
+4.256,63
+
+4.256,63
+
+0,00
+
+225
+
+Tributos
+
+225.00/Tributos estatales
+
+225.01/Tributos de las Comunidades Autónomas
+
+225.02 Tributos de las Entidades locales
+
+226
+
+Gastos diversos
+
+55.900,00
+
+55.900,00
+
+49.195,33
+
+49.195,33
+
+0,00
+
+226.01/Atenciones protocolarias y representativas
+
+226.02 Publicidad y propaganda
+
+100,00
+
+100,00
+
+750,80
+
+750,80
+
+0,00
+
+226.03 Publicación en Diarios Oficiales
+
+226.04 Jurídicos, contenciosos
+
+226.06iReuniones, conferencias y cursos
+
+226.07iOposiciones y pruebas selectivas
+
+226.09/Actividades culturales y deportivas
+
+226.99iOtros gastos diversos
+
+55.800,00
+
+55.800,00
+
+48.444,53)
+
+48.444,53
+
+0,00
+
+227
+
+Trabajos realizados por otras empresas y profesionales
+
+20.000, 001
+
+20.000, 00)
+
+19.986,811Í
+
+19.986,81
+
+0,00
+
+227.00iLimpieza y aseo
+
+20.000,00
+
+0,00
+
+0,00
+
+0,00)
+
+0,00
+
+227.01iSeguridad
+
+227.02iValoraciones y peritajes
+
+227.04iCustodia, depósito y almacenaje
+
+227.05iProcesos electorales
+
+227.06 Estudios y trabajos técnicos
+
+227.08 Servicios de recaudación a favor de la entidad
+
+Otros trabajos realizados por otras empresas y
+
+227.99 profesionales
+
+I 9,001)
+
+20.000,001)
+
+19.986,811Í
+
+19.986,81Íl
+
+0,00)
+
+El 123/Indemnizaciones por razón del servicio
+
+I
+
+I
+
+230
+
+Dietas
+
+230.00 De los miembros de los órganos de gobierno
+
+230.10 Del personal directivo
+
+230.20 Del personal no directivo
+
+231
+
+Locomoción
+
+231.00/De los miembros de los órganos de gobierno
+
+231.10 Del personal directivo
+
+231.20 Del personal no directivo
+
+233
+
+Otras indemnizaciones
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G8C-15
+
+24 Gastos de publicaciones
+
+3/5
 
 <!-- pàgina 13 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br>|��� �|���|�||
-|---|---|---|---|---|
-|,-./01231455467689:4612;6<=7689<br><br><sup>@ABCBDEFAHBIJKBLEFEABLNJOJFPABQJEOHFRCIJQBFEPABF</sup><br><br><br><br><br>|||||
-|>?<sup>MMS</sup><br>HOPJLBLHFMRCIJQBF<br><br><br><br><br><br><br><br><br>|||||
-|>T@ABCBDEFAHBIJKBLEFMEAUOFPJPVQJEOHFFJOWJOHFLHIVQAE<br>X YZ[@\[]U^Z^_U`a\[<br><br><br><br><br><br><br><br><br>|bcbb<br>bcbb|bcbb|bcbb|bcbb|
-|XbdHdHVLBeRCIJQBHOHVAEF<br><br><br>f..g925;5151<br><br><br><br><br><br><br><br><br>|||||
-||||||
-|f.h/01231455i61689ji346k6707689:70975l07689<br><br><br>f.mn2;31o01231k6909765;3145p5=40qr<l670<br><br><br><br><br><br><br><br><br><br>|||||
-|XsdHMAtFPBNEFSEPABFEMHABQJEOHFWJOBOQJHABFHOHVAEF<br><br><br><br><br><br><br><br><br><br>|||||
-|fh.g925;5151<br><br><br><br><br><br><br><br><br><br>|||||
-|fhh/0123145k3;i0l6u07689ji346k6707689:70975l07689<br><br><br><br><br><br><br><br><br><br>|||||
-|fhm<sup>n2;31o01231k6909765;3145v;w120i31:32;013v5;0763951</sup><br>k6909765;01595=;31<br><br><br><br><br><br><br><br><br>|||||
-|X>dHdHVLBeRCIJQBHONEOHLBLJFPJOPBLHIHVAE<br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|f,.g925;5151<br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|f,h/01231455i61689ji346k6707689:70975l07689<br><br><br><br><br><br><br><br><br><br><br>|||||
-|f,,p6k5;5976014570i<63<br><br><br><br><br><br><br><br><br><br><br>|||||
-|f,m<sup>n2;31o01231k6909765;3145p5=40qr<l67059i3954046126920</sup><br>45l5=;3<br><br><br><br><br><br><br><br><br><br>|||||
-|XX<sup>dHMAtFPBNEFSEPABFEMHABQJEOHFWJOBOQJHABFHONEOHLB</sup><br>LJFPJOPBLHIHVAE<br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|ff.g<br><br><br><br><br><br><br><br><br><br><br>|||||
-|925;5151<br><br><br>ffh/0123145k3;i0l6u07689ji346k6707689:70975l07689<br><br><br><br><br><br><br><br><br><br><br>|||||
-|ff,p6k5;5976014570i<63<br><br><br><br><br><br><br><br><br><br><br>|||||
-|ffm<sup>n2;31o01231k6909765;3145v;w120i31:32;013v5;0763951</sup><br><br><br><br><br><br><br><br><br>|||||
-|k6909765;0159i395404612692045l5=;3<br>XxdHLHMyFJPEFcWJBOKBFSEPAEF<br><br><br><br><br><br><br><br><br><br>|||||
-|f-.g925;51514545v816231<br><br><br>f-hg925;515145k609u01<br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|X?UOPHAHFHFLHLHNEABSEPAEFzBFPEFWJOBOQJHAEF<br><br><br>f,g44<br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|{925;515155i3;0<br><br><br>f{fnv5;0763951456925;70i<63k6909765;3<br><br><br><br><br><br><br><br><br><br>|||||
-|f{|}~57=76894500l51<br><br><br>f{g925;5151v3;3v5;0763951450;;5940i65923k6909765;3l50169o<br><br><br>f{mn22k66<br><br><br><br><br><br>|||||
-|;31o013190975;31<br>x@aZ^[]`a`^_UZ[_\aaU`^@`[<br><br><br><br><br><br><br><br>|bbb<br>bbb|bbb|bbb|bbb|
-|<br><br>xbZIBZLNJOJFPABQJyOYHOHABILHIB`OPJLBLEQBI<br><br><br><br><br><br><br><br><br>|c<br>c|c|c|c|
-|xsZ\AzBOJFNEFZVPyOENEFLHIB`OPJLBLEQBI<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|x>ZIBZLNJOJFPABQJyOLHI`FPBLE<br><br><br>-,.l04i69612;07689/595;0l45l}12043<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-||||||
-|x>sZ\AzBOJFNEFZVPyOENEFSBzHOQJBFLHI`FPBLE<br><br><br><br>-,h..l5;6763qr<l67345}ivl53}12020l<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|<br><br><br><br>-,hh.32;313;o0961i310=2893i31<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|-,,=940763951512020l51<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|x>X<sup>ZFEQJHLBLHFNHAQBOPJIHFHFPBPBIHFcHOPJLBLHFMRCIJQBF</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|HNMAHFBAJBIHFSEPAEFEAzBOJFNEFMRCIJQEF<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|-,f..=<59763951v0;0k3i592345l5ivl53<br><br><br><br><sup>=<59763951v0;0<396k6707689456925;5151:v;6i0145</sup><br><br><br><br><br><br><br><br><br><br><br>|||||
-|-,fh.<br>15o=;31<br><br><br><br>-,f,.<sup>=<59763951v0;0;54=76;5lv;57630v0o0;v3;l31</sup><br><br><br><br><br><br><br><br>|||||
-|<br>7391=i643;51<br><br><br><br><br><br><br><br><br><br><br>|||||
-|-,fm.<br>n2;011=<5976395101376540451i5;70926l51512020l51j<br>592640451vr<l67015iv;510;60l51:32;313;o0961i31<br>r<br><br><br><br><br><br><br><br><br>|||||
-|v<l6731<br><br>xXZIB[HzVAJLBL[EQJBI<br><br><br><br><br><br><br><br><br><br>|||||
-|xxZHOPHFMRCIJQEFSFEQJHLBLHFNHAQBOPJIHFLHIB`OPJLBLEQBI<br><br><br><br><br><br><br><br><br><br><br><br><br>|||||
-|--.=<59763951v0;0k3i592345l5ivl53<br><br><br><sup><6<6k6684664</sup><br><br><br><br><br><br><br><br>|||||
-|--h<sup>=5973951v0;03970795925;5151:v;i015</sup><br>15o=;31<br><br><br><br><br><br><br><br><br><br><br>|||||
-|--,<sup>=<59763951v0;0;54=76;5lv;57630v0o0;v3;l31</sup><br>7391=i643;51<br><br><br><br><br><br><br><br><br><br><br>|||||
-|--m<sup>n2;011=<59763951059251vr<l6731:1376540451i5;70926l51</sup><br>45l0}926404370l<br><br><br><br><br><br><br><br><br><br>|||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br><br>x?ZG_ENVOJLBLHFGZVPyOENBF<br>+<br>+<br>-{.+l0+4i69612;07689+/595;0l+45+l01+3i=9640451+=2893i01<br>+<br>+<br>-{h<sup>+n;o0961i31+=2893i31+:+0o597601+45+l01+3i=9640451</sup><br>=2893i01<br>+<br>+<br>-{,+k=940763951+45+l01+3i=9640451+=2893i01|# $%&'%()|'*|||
+24/10/2019
+all
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'%()'* 
+240 Gastos de edición y distribución
 
-*
+25
+
+Trabajos realizados por administraciones públicas y otras
+entidades públicas
+
+26iTrabajos realizados por Instituciones sin fines de lucro
+
+3 IGASTOS FINANCIEROS
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+El /30IDe Deuda Pública en euros
+
+300
+
+Intereses
+
+301
+
+Gastos de emisión, modificación y cancelación
+
+309
+
+Otros gastos financieros de Deuda Pública
+
+El 131/De préstamos y otras operaciones financieras en euros
+
+310
+
+Intereses
+
+311
+
+Gastos de formalización, modificación y cancelación
+
+31
+
+o
+
+Otros gastos financieros de préstamos y otras operaciones
+financieras en euros
+
+El 132/De Deuda Pública en moneda distinta del euro
+
+financieras en moneda distinta del euro
+
+320 Intereses
+321 Gastos de emisión, modificación y cancelación
+322 (Diferencias de cambio
+329 Otros gastos financieros de Deuda Pública en moneda distinta I I
+del euro
+El 133 De préstamos y otras operaciones financieras en moneda
+distinta del euro
+330 Intereses
+331 Gastos de formalización, modificación y cancelación
+332 (Diferencias de cambio
+339 Otros gastos financieros de préstamos y otras operaciones
+
+El 134IDe depósitos, fianzas y otros
+
+340
+
+Intereses de depósitos
+
+341
+
+Intereses de fianzas
+
+El 135lInte
+
+reses de demora y otros gastos financieros
+
+352
+
+Intereses de demora
+
+353
+
+Operaciones de intercambio financiero
+
+357
+
+Ejecución de avales
+
+358
+
+Intereses por operaciones de arrendamiento financiero (leasing)
+
+359
+
+Otros gastos financieros
+
+4 ITRANSFERENCIAS CORRIENTES
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+40/A la
+
+Administración General de la Entidad Local
+
+41/A Organismos Autónomos de la Entidad Local
+
+El 142/JA la Administración del Estado
+420/A la Administración General del Estado
+421 A Or i Autó Y agencias del Estado
+421.00 Al Servicio Público de Empleo Estatal
+421.10 A otros organismos autónomos
+422 A Fundaciones estatales
+423 A sociedades mercantiles estatales, entidades públicas li
+empresariales y otros or i públicos
+423.00 Subvenciones para fomento del empleo I li
+423.10 Subvenciones para bonificación de intereses y primas de li
+"ve lIseguros
+423.20 Subvenciones para reducir el precio a pagar por los 1
+"—Iconsumidores
+Otras subvenciones a sociedades mercantiles estatales,
+423.90 entidades públicas empresariales y otros organismos I
+públicos
+43/A la Seguridad Social
+
+El 144/A entes públicos y sociedades mercantiles de la Entidad Local
+
+440
+
+Subvenciones para fomento del empleo
+
+441
+
+Subvenciones para bonificación de intereses y primas de
+seguros
+
+44
+
+N
+
+Subvenciones para reducir el precio a pagar por los
+consumidores
+
+44:
+
+o
+
+Otras subvenciones a entes públicos y sociedades mercantiles
+de la Entidad Local
+
+El /45/A Comunidades Autónomas
+
+450
+
+A la Administración General de las Comunidades Autónomas
+
+451
+
+A Organismos Autónomos y agencias de las Comunidades
+Autónomas
+
+452
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G8C-15
+
+A fundaciones de las Comunidades Autónomas
 
 <!-- pàgina 14 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br><br><br><br><br><br>|���|� �|���|��||
-|---|---|---|---|---|---|
-|/0123456540748269:3;40<49:356540=>?;3260<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-.<br><br>47=8406836;40@1:81018A6930710=>?;321054=495349:40<br>54;60B17C9356540/C:D91760<br><br><br><br>FGHIJJKLMNOPQRSPOTUVWVXSYOPZS[O\OYU\OS<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|FGHI]J<sup>KLMNOPQRSPOTUVWVMSPRXRQVQR^P[ORPZOWOTOT_UWRYVT[O</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|TO`LWST<br><br><br><br>FGHaJ<sup>KLMNOPQRSPOTUVWVWO[LQRWO\UWOQRSVUV`VWUSW\ST</sup><br><br><br><br><br><br><br><br><br><br>||||||
-|I<br>QSPTLYR[SWOT<br><br><br><br>cZWVTTLMNOPQRSPOTVTSQRO[V[OTYOWQVPZR\OTOPZR[V[OT<br><br><br><br><br><br><br><br><br>||||||
-|FGHIbJ<br>d<br>UeM\RQVTOYUWOTVWRV\OT_SZWSTSW`VPRTYSTUeM\RQST<br>[[RZ[\fR[[gZ^<br><br><br><br><br><br><br><br><br><br>||||||
-|OUOPOPOTOVTSYLPVOTLPSYVT<br>,h/i9:356540j126;40<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Fk]glRZRPfPfMR\[RP\<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|ULVQSOTdSTOmSTSVSTTLVWOT<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Fkagg_LPZVYROPZST<br><br><br>FkHgnVPQSYLPR[V[OT<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|FkFgoWOVTnOZWSS\RZVPVT<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|U<br><br><br>FkGgfSYVWQVT<br><br><br><br><br><br><br><br><br><br>||||||
-|FkkgSZWVTpPZR[V[OTqLOV`WLUOPYLPRQRURST<br><br><br><br><br><br><br><br><br><br>||||||
-|FkrgfSPTSWQRST<br><br><br><br><br><br><br><br><br><br>||||||
-|FksgpPZR[V[OTtSQV\OTnOPSWOT<br><br><br><br><br><br><br><br><br><br>||||||
-|,u/i7=84060=83v6560<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|FrJKLMNOPQRSPOTUVWVXSYOPZS[O\OYU\OS<br><br><br><br><br><br><br><br><br><br><br>||||||
-|Fr]<sup>KLMNOPQRSPOTUVWVMSPRXRQVQR^P[ORPZOWOTOT_UWRYVT[O</sup><br>TO`LWST<br><br><br><br><br><br><br><br><br><br>||||||
-|Fra<sup>KLMNOPQRSPOTUVWVWO[LQRWO\UWOQRSVUV`VWUSW\ST</sup><br><br><br><br><br><br><br><br><br>||||||
-|QSPTLYR[SWOT<br><br><br>FrbcZWVTTLMNOPQRSPOTVpYUWOTVTUWRNV[VT<br><br><br><br><br><br>||||||
-|,w/x673;3604y90:3:C231940039z394054;C281<br><br><br><br><br><br><br><br>||||||
-|,{/;4|:48318<br><br><br><br><br><br><br><br><br><br>||||||
-|- x}~}iB}~y~i~By/}}yiy}<br><br><br><br><br><br><br><br><br>|h<|h<|<|<|<|
-|-<sup>1:623D9+6;+x1951+54+B19:39A49236+54+442C23D9</sup><br>=840C=C40:6836<br>E<br>E<br>GJJ<sup>SP[SE[OEfSPZRP`OPQRVEgWZIEH]E[OE\VEtO_EcW`VPRQVEaaJ]adE[O</sup><br>pTZVMR\R[V[EWOTLULOTZVWRVE_EKSTZOPRMR\R[V[ERPVPQROWV<br>E<br>E<br>GJ]cZWSTERYUWONRTZST<br>}/j+/}+i+}i/By}~i+B}yi~i<br>]EpTZRYVQR^PEfWO[RZSTE[OXRPRZRNSTEV\EXRPV\EOmOWQRQRSEEWOTLULOTZSEVQZLV\RV[SdERPQ\L_OP[<br>aElVZSTE[OEOmOQLQR^PEVQLYL\V[STEVEXRPV\E[O\EZWRYOTZWOENOPQR[S<br><br><br>|h<<br>h<<br>--<<br>SE\VTEYS[RXRQVQRSPOTE_V<br><br><br>|h<<br>h<<br>--<<br>EZWVYRZV[VTE_SEUWONRT<br><br>|<<br><<br>...,h-<,,<br>ZVTEZWVYRZVWEVTZVEXRPV|<<br><<br>...,h-<,,<br>\E[OEOmOWQRQRSI|<<br><<br><|
-|j10+:1:6;40+2<br>�� ¡�¢£¤<br>EE|13923549+219+;6+i21<br> ¡¥�¤¦��§ ¤<br>E|9D7326E<br>¤ ¡��¨¡© ¡||||
+24/10/2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'%()'* 
+453
 
-**
+A sociedades mercantiles, entidades públicas
+empresariales y otros organismos públicos dependientes
+de las C idades Autó
+
+453.00 Subvenciones para fomento del empleo
+
+Subvenciones para bonificación de intereses y primas de
+
+493.10 seguros
+
+Subvenciones para reducir el precio a pagar por los
+
+93.20 consumidores
+
+Otras subvenciones a sociedades mercantiles, entidades
+453.90 públicas empresariales y otros organismos públicos
+dependientes de las Comunidades Autónomas
+
+El I46/A Entidades Locales
+
+461
+
+A Diputaciones, Consejos o Cabildos insulares
+
+462
+
+A Ayuntamientos
+
+463
+
+A Mancomunidades
+
+464
+
+A Àreas Metropolitanas
+
+465
+
+A Comarcas
+
+466
+
+A otras Entidades que agrupen municipios
+
+467
+
+A Consorcios
+
+468
+
+A Entidades Locales Menores
+
+El 147/A Empresas privadas
+
+470
+
+Subvenciones para fomento del empleo
+
+471
+
+Subvenciones para bonificación de intereses y primas de
+seguros
+
+472
+
+Subvenciones para reducir el precio a pagar por los
+consumidores
+
+479
+
+Otras subvenciones a Empresas privadas
+
+48/A Familias e Instituciones sin fines de lucro
+
+49/Al exterior
+
+5 (FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS 16.200,00 16.200,00 0,00 0,00 0,00
+Els Dotación al Fondo de Contingencia de ejecución 16.200,00)/ 16.200,00)/ 0,001) 0,001) 0,00)
+presupuestaria I I I I
+Fondo de Contingencia Art. 31 de la Ley Organica 2/2012, de I I I I
+500 Estabilidad Presupuestaria y Sostenibilidad Financiera I 16.200,00)) 16.200,00)) 9,001) 0,001) 0,00)
+501 Otros imprevistos II
+TOTAL GASTOS DE OPERACIONES CORRIENTES 1.551.000,00/.—/1.551.000,00//.— 1.333.465,44Í.— 1.333.465,44 0,00
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+(2) Datos de ejecución acumulados a final del trimestre vencido
+Los totales coinciden con la Económica.
+No olvide pulsar "Enviar" antes de abandonar el formulario
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G8C-15 5/5
 
 <!-- pàgina 15 -->
 
-|��<br> 
- �<br>+,-./.012-345607-35689-34:-49834+2<br>+250:8:4;1.89D4<br>AC?AE?AFG?HI?AAB444<br>J<4K.8<4<br>J<B<B<a4b-3c913-4:-4de<br>h17/20.8.0i24-,-./.0i245607-356894.<br>kl20:8:D4+/613m<br><br><br><br>|���<br>50:8:-34;1<br>L-3<4M824N8O6<br>XYW\]W^ZXW_]<br>`<br>-68.012-34<br>166-3e12:0-<br><br><br>|� �<br>.89-3<4=607-<br>0-9<br>:-4.8e05894f<br>25-4894>j456<br><br><br><br>|���<br>356-4>4?4+,-<br>4g0282.0-683<br>07-356-4:-<br><br>|��<br>6.0.014@ABC<br>4<br>PQRSTRU4<br>V<br>4<br>94-,-6.0.014@|WXWYWXZ[<br>ABC|
-|---|---|---|---|---|---|
-|nooqrstuvwqxyz{|<br><br><br>|}rsyz~y}uxtuyy<br><br>|}to}yzuqozwqyzso<br><br><br>||||
-|;1351589-3<br>b-3c913-:-913c83513:-1e-68.012-3:-.8e0589f|.102.0:-2.1298+.|12i70.8<<br><br><br><br>|||+,-6.0.013<br>|
-|g0282.0-683<br>||+,-6.0.01<br><br><br><br>|h1660-25-<br>||.-668:13<br>|
-||h6:0513|+35078.0i2<br><br><br><br>|dO90c8.012-3|||
-||020.089-3|h6:0513<br><br><br>|L-.121.0:83|K8c13<br>|K8c13<br>|
-||K6-3/e/-351|:-g020501389<br><br>|-513|;/0:13k@m|;/0:13k@m|
-||@ABC|g0289:-<br>-,-6.0.01kBm|k@m|||
-|F I+LMd+ML+H;+M<br><br><br><br><br><br><br><br><br><br>|G<AAAAA|G<AAAAA|F<CCCaa|F<CCCaa|AAA|
-|FA <sup>2-630i22/-8-202g68-356/.5/683fO0-2-3:-35028:1389</sup><br>/31c-2-689<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|YY V<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Y <sup>VV</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|FB <sup>2-63012-3:-6-e130.0i2:-02g68-356/.5/683fO0-2-3</sup><br>:502:929<br><br><br><br><br><br><br><br><br><br><br>||||||
-|-38138/31c--68<br><br><br>XY V<br><br><br><br><br><br><br><br><br><br><br>||||||
-|X <sup>V</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br>F@ <sup>2-630i22/-8831.08:889g/2.012870-2511e-68501:-913</sup><br><br><br><br><br><br><br><br><br><br><br><br><br>|AAA|G<AAAAA|F<CCCaa|F<CCCaa|AAA|
-|<br>3-60.013<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|^X <br><br><br>^^¡<br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>^\ ¢£¤¥¦<br><br><br>^]¡§<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>^Z ¢<br><br><br><br><br><br><br><br><br><br><br><br>|AAA|G<AAAAA|F<CCCaa|F<CCCaa|AAA|
-|^ ¡£§<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|^_ ¨§¦<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|^ <sup>VV§</sup><br>VV<br><br><br><br><br><br><br><br><br><br><br>||||||
-|<sup>2-630i2:-6-e130.0i2831.08:889g/2.012870-251</sup><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|F> <br>1e-68501:-9133-60.013<br><br><br>\X <br><br><br><br><br><br><br><br><br><br><br>|G<AAAAA|AAA|AAA|AAA|AAA|
-|\^ ¡<br><br><br>\\¢¥<br><br><br><br><br><br><br><br><br><br><br>||||||
-| £¤¦<br><br><br>\] ¡§<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|\Z ¢<br><br><br><br><br><br><br><br><br><br><br>|G<AAAAA|AAA|AAA|AAA|AAA|
-|\ ¡£§<br><br><br>\_¨§¦<br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>\ <sup>V§</sup><br><br><br><br><br><br><br><br><br><br><br>||||||
-|VV<br>F© N83513-202-63012-3:-.86ª.5-602785-6089<br><br><br><br><br><br><br><br><br><br><br>||||||
-|]Y «V¬§<br><br><br><br><br><br><br><br><br><br><br>||||||
-|]X «§¬<br><br><br><br><br><br><br><br><br>||||||
-|]­ <sup>®§</sup><br>¯°<br><br><br><br><br><br><br><br>||||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br>Fa 2-63012-34c-350128:834e8684156134-25-34e±O90.13<br>`<br>`<br>ZY «``V`````²<br>FE N835134-2402-63012-34:-4O0-2-34e8560712089-3<br>`<br>`<br>­X ```|# |$%&'%(|)'*|||
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'%()'*
+Entidad Local:
+
+09-08-067-AV-001)
+
+F. Pca. Res. San Gabriel (13623). va.0.15-
+
+10.34.251.74
+
+F.1.1.5 Desglose de Operaciones de capital y financieras
+
+Comunicación ejecución trimestral correspondiente al 30 trimestre del ejercicio 2019
+(Unidad: Euros)
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+Los totales coinciden con la Económica.
+
+Desglose de los gastos de operaciones de capital y Ejercicio Corriente Ejercicios
+financieras cerrados
+a: Estimación : :
+Créditos Créditos Obligaciones
+iniciales definitivos al Reconocidas Pagos Pagos
+Presupuesto . Netos Líquidos (2) i Líquidos (2)
+final de
+2019 dmeiei (2)
+ejercicio (1)
+6 IINVERSIONES REALES 7.000,00)/ 7.000,00)/ 6.999,55// 6.999,551/ 0,00
+Ell 60 Inversión nueva en infraestructuras y bienes destinados al I I I 1 II
+uso general
+600 lInversiones en terrenos I Ii li li II
+609 Otras inversiones nuevas en infraestructuras y bienes Ii li li II ji
+destinados al uso general
+Alei Inversiones de reposición de infraestructuras y bienes I Ii Ii II
+destinados al uso general
+610 Inversiones en terrenos I li li li
+Otras inversiones de reposición en infraestructuras y bienes
+619 :
+destinados al uso general
+Elg2 Inversión nueva asociada al funcionamiento operativo de los o ooll 7.000 0oll 6.999 55) 6.999 55) o oo)
+servicios L . . L .
+621 (Terrenos y bienes naturales
+622 lEdificios y otras construcciones
+623 Maquinaria, instalaciones técnicas y utillaje
+624 lElementos de transporte
+625 (Mobiliario 0,00) 7.000,00) 6.999,55 6.999,55) 0,00)
+626 lEquipos para procesos de información li
+627 (Proyectos complejos li
+Otras inversiones nuevas asociadas al funcionamiento
+629 : Es
+operativo de los servicios
+Ele3 Inversión de reposición asociada al funcionamiento 7.000 ooll o ooll o ooll o ooll o oo)
+operativo de los servicios . L L : L L
+631 (Terrenos y bienes naturales
+632 lEdificios y otras construcciones
+633 (Maquinaria, instalaciones técnicas y utillaje
+634 lElementos de transporte
+635 Mobiliario 7.000,00 0,00 0,00 0,001 0,00)
+636 lEquipos para procesos de información
+637 (Proyectos complejos
+639 Otras inversiones de reposición asociadas al funcionamiento I li li li I
+operativo de los servicios
+El l 64 IGastos en inversiones de caràcter inmaterial I Ii li II
+640 Gastos en inversiones de caràcter inmaterial
+641 IGastos en aplicaciones informàticas
+648 Cuotas netas de intereses por operaciones de arrendamiento I II li II
+financiero (leasing)
+El J 65 lInversiones gestionadas para otros entes públicos Ii li Ii li
+650 IGastos en inversiones gestionadas para otros entes públicos I Ii li li
+El J 68 (Gastos en inversiones de bienes patrimoniales I II II li I
+681 (Terrenos y bienes naturales Ii Ii li 1
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G84C-69 1/4
 
 <!-- pàgina 16 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br><br><br>|���|� �|���|�||
-|---|---|---|---|---|---|
-|,-. /0121314564789534:578;3314:<5<br><br><br><br><br><br><br><br><br><br>||||||
-|,-= >7845?95745<:1:@<8514:<50<A1<:<5B9781C4:19D<5<br><br><br><br><br><br><br><br>||||||
-|EF GHIJKLMNHJLJHPMJHJLQNRSHTUJL<br><br><br>,=V W<88<:456A1<:<5:97;89D<5<br><br><br><br><br><br><br><br><br>||||||
-|,=. X:@<851Y:<:1:289<578;37;895<br>Z [\]^_`a\a^bG]_cab]dG[]e<br><br><br><br><br><br><br><br><br><br><br>|fgff|fgff|fgff|fgff|fgff|
-|Zf ]UT]hRMHMLiKTQMjHkJHJKTUhJUTaHiMhTheNQTU<br><br>Zl ]mKnTHMLRNL]SijHNRNLhJUTaHiMhTheNQTU<br><br><br><br><br><br><br><br><br><br><br>||||||
-|Zo ]UT]hRMHMLiKTQMjHhJUaLiThN<br><br><br>DYDD<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|p.V q9q0C1:1578931:r<:<890</57904<br><br><br>Zol ]mKnTHMLRNL]SijHNRNLsTnJHQMTL<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|p.tuVV qDv<8@1314wxAD1340</CBD<4/57979D<br><br><br><br>p.tuV= q4784548?9:15C459;7Y:4C45<br><br><br><br><br><br><br><br><br><br><br>||||||
-|p..q20177D<br><br><br><br><br><br><br><br><br>||||||
-|;:934:<5<599<5<br><br><br>p.y <sup>q5431<090<5C<839:71D<5<57979D<5z<:71090<5BxAD1395</sup><br><br><br><br><br><br><br><br><br>||||||
-|<br><CB8<59819D<564784548?9:15C45BxAD1345<br><br>Z{ ]UT_JnSKMhTh_NQMTU<br><br><br><br><br><br><br><br><br>||||||
-|Z| ]JHiJL}~PUMQNLsLNQMJhThJLRJKQTHiMUJLhJUTaHiMhThUNQTU<br><br><br><br><br><br><br><br><br><br>||||||
-|Z ]bNRSHMhThJL]SijHNRTL<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|pV qD9q0C1:1578931Y:r<:<89D0<D954C;:1090<5q;7Y:4C95<br><br><br><br><br><br><br><br><br><br>||||||
-|pt <sup>q>8?9:15C45q;7Y:4C4569?<:31950<D954C;:1090<5</sup><br><br><br><br><br><br><br><br>||||||
-|<br>q;7Y:4C95<br><br><br><br><br><br><br><br><br><br><br>||||||
-|p. q2;:09314:<50<D954C;:1090<5q;7Y:4C95<br><br><br><br><br><br><br><br>||||||
-|py<br>q5431<090<5C<839:71D<5z<:71090<5BxAD1395<CB8<59819D<56<br>4784548?9:15C45BxAD13450<B<:01<:7<50<D954C;:1090<5<br><br><br><br><br><br><br><br><br><br>||||||
-|q;7Y:4C95<br>ZE]aiMhheU<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|HTJLNQTJL<br><br><br>p,t q1B;79314:<5z4:5<4549A1D045<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|p,. qq6;:79C1<:745<br><br><br>p,y q9:34C;:1090<5<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|p, q8<95<784B4D179:95<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|p, q4C98395<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|p,, q/:71090<5;<9?8;B<:;:131B145<br><br><br>p,pq4:5483145<br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br>p,-q/7100D<br><br><br><br><br><br><br>||||||
-|:9<5439<5<:48<5<br><br>ZZ]JR}KJLTL}KMIThTL<br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br><br>||||||
-|Z ]TRMUMTLJMHLiMiSQMNHJLLMHMHJLhJUSQKN<br><br>ZF ]UJiJKMNK<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-| ]b[Gm_`G^]^bGa\m_<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|fgff|fgff|fgff|fgff|fgff|
-|f ]hSMLMQMjHhJhJShThJULJQiNK}~PUMQN<br><br><br>ff ]hSMLMQMjHhJhJShThJULJQiNK}~PUMQNTQNKiN}UTN<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-VVuVV qD/57904<br><br><br><br>-VVutV q4C;:1090<5q;7Y:4C95<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-VVu.V q/:71090<5D439D<5<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-VVu=V q478455;A5<3748<5<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|fl ]hSMLMQMjHhJhJShThJULJQiNK}~PUMQNTUTKnN}UTN<br><br><br><br>-VtuVV qD/57904<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-VtutV q4C;:1090<5q;7Y:4C95<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-Vtu.V q/:71090<5D439D<5<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-Vtu=V q478455;A5<3748<5<br><br><br><br><br><br><br><br><br><br>||||||
-|l ]hSMLMQMjHhJmPUMnTQMNHJLsNHNLSJKThJULJQiNK}~PUMQN<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-tV <sup>q0;15131Y:0<4AD1?9314:<56A4:452;<890<D5<3748BxAD1349</sup><br>34874BD94u<59884DD4B485<3748<5u<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-tt <sup>q0;15131Y:0<4AD1?9314:<56A4:452;<890<D5<3748BxAD1349</sup><br>D98?4BD94u<59884DD4B485<3748<5u<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|o bNHQJLMjH}KLiTRNLTULJQiNK}~PUMQN<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|of dKLiTRNLTQNKiN}UTN<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.VuVV qD/57904<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|-.VutV q4C;:1090<5q;7Y:4C95<br><br><br><br>-.Vu.V q/:71090<5D439D<5<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|    !  "�<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>+<br>+<br>+<br>-.Vu=V q+47845+5;A5<3748<5<br>O<br>O<br>ol dKLiTRNLOTOUTKnNO}UTN<br>+<br>+<br>+<br>-.tuVV qD+/57904<br>+<br>+<br>+<br>-.tutV q+4C;:1090<5+q;7Y:4C95|# $|%&'%()|'*||�|
+24/10/2019
 
+682
 
-� 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'%()'*
+Edificios y otras construcciones
+
+689
+
+Otros gastos en inversiones de bienes patrimoniales
+
+Inversiones en bienes comunales
+
+690
+
+Terrenos y bienes naturales
+
+692
+
+Inversión en infraestructuras
+
+7 (TRANSFERENCIAS DE CAPITAL
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+70
+
+Ala Administración General de la Entidad Local
+
+71
+
+A Organismos Autónomos de la Entidad Local
+
+Ell 72
+
+A la Administración del Estado
+
+720
+
+A la Administración General del Estado
+
+721
+
+A Or i Autó Y agencias
+
+721.00 Al Servicio Público de Empleo Estatal
+
+721.09 IA otros organismos autónomos
+
+722
+
+A fundaciones estatales
+
+723
+
+A sociedades mercantiles estatales, entidades públicas
+empresariales y otros organismos públicos
+
+73
+
+A la Seguridad Social
+
+74
+
+A entes públicos y sociedades mercantiles de la Entidad local
+
+A Comunidades Autónomas
+
+750
+
+A la Administración General de las Comunidades Autónomas
+
+751
+
+A Organismos Autónomos y agencias de las Comunidades
+Autónomas
+
+752
+
+A fundaciones de las Comunidades Autónomas
+
+753
+
+A sociedades mercantiles, entidades públicas empresariales y
+otros organismos públicos dependientes de las Comunidades
+Autónomas
+
+A Entidades Locales
+
+761
+
+A Diputaciones, Consejos o Cabildos
+
+762
+
+A Ayuntamientos
+
+763
+
+A Mancomunidades
+
+764
+
+A Àreas Metropolitanas
+
+765
+
+A Comarcas
+
+766
+
+A Entidades que agrupen Municipios
+
+767
+
+A Consorcios
+
+768
+
+A Entidades Locales Menores
+
+77
+
+A em
+
+presas privadas
+
+78
+
+A familias e instituciones sin fines de lucro
+
+79
+
+Al exterior
+
+8 ACTIVOS FINANCIEROS
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+AJ 80
+
+Adqu
+
+isición de deuda del sector público
+
+800
+
+Adquisición de deuda del sector público a corto plazo
+
+800.00
+
+Al Estado
+
+800.10
+
+A Comunidades Autónomas
+
+800.20
+
+A Entidades locales
+
+800.90
+
+A otros subsectores
+
+801 Adquisición de deuda del sector público a largo plazo
+
+801.00
+
+Al Estado
+
+801.10
+
+A Comunidades Autónomas
+
+801.20
+
+A Entidades locales
+
+801.90
+
+A otros subsectores
+
+Adqu
+
+isición de Obligaciones y Bonos fuera del sector público
+
+810
+
+Adquisición de obligaciones y bonos fuera del sector público a
+corto plazo. Desarrollo por sectores.
+
+81
+
+-
+
+Adquisición de obligaciones y bonos fuera del sector público a
+largo plazo. Desarrollo por sectores.
+
+Concesión préstamos al sector público
+
+820 Préstamos a corto plazo
+
+820.00
+
+Al Estado
+
+820.10
+
+A Comunidades Autónomas
+
+820.20
+
+A Entidades locales
+
+820.90
+
+A otros subsectores
+
+821 Préstamos a largo plazo
+
+821.00
+
+Al Estado
+
+821.10
+
+A Comunidades Autónomas
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G84C-69
+
+2/4
 
 <!-- pàgina 17 -->
 
-|��<br> 
- �<br><br><br><br><br><br><br><br><br><br><br><br>|���|� �|���|�||
-|---|---|---|---|---|---|
-|,-./-0 1234567689:;<7:89<br><br><br><br><br><br><br><br><br><br><br>||||||
-|,-./=0 1;4>;99?@98<4;>89<br><br><br><br><br><br><br><br>||||||
-|AB CDEFGHIJELGMNOHPQRDHSTGNQLGUHGFPDNMVWUIFD<br><br><br>,X0 Y>Z947[;97<;>4;\:7];/^897>>;::;\;>98<4;>89/<br><br><br><br><br><br><br><br><br><br>||||||
-|,X. Y>Z947[;97:7>_;\:7];/^897>>;::;\;>98<4;>89/<br><br><br><br><br><br><br><br><br><br><br>||||||
-|A` CDEHPIPTFIJELGLGMJHIPDHaSIQEbQH<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|A`c dGMJHIPDH<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,e0/00 1<;>4;\:7];<br><br><br><br>,e0/.0 1:7>_;\:7];<br><br><br><br><br><br><br><br><br><br><br>||||||
-|A`fgI<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|QEbQH<br><br><br><br>,e./00 1<;>4;\:7];<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,e./.0 1:7>_;\:7];<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Ah iLjTIHIFIJELGQFFIDEGHaMQNPIFIMQFIDEGHLGUHGFPDNMVWUIFD<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Ahc <sup>iLjTIHIFIJELGQFFIDEGHaMQNPIFIMQFIDEGHLGUHGFPDN</sup><br>MVWUIFD<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,k0/.0 <sup>16l?595<5m3687<<5;389n\7>45<5\7<5;389\7>7</sup><br><;[\8397>\Z>65679<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,k0/-0 <sup>16l?595<5m3687<<5;389n\7>45<5\7<5;389\7>7</sup><br>o5373<57>53p8>95;3893;>8347@:89<br><br><br><br><sup>q894;6876l?595<5;389687<<5;3896834>;68:98<4;></sup><br><br><br><br><br><br><br><br><br>||||||
-|,k0/=0 <br>\r@:5<;<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|As <sup>iLjTIHIFIJELGQFFIDEGHaMQNPIFIMQFIDEGHSTGNQLGUHGFPDN</sup><br>MVWUIFD<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Asc <sup>iLjTIHIFIJELGQFFIDEGHaMQNPIFIMQFIDEGHSTGNQLGU</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br>HGFPDNMVWUIFD<br><br><br><br>,t0/.0 ^88[\>897937<5;37:89<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,t0/-0 ^88[\>897968:7u35m32?>;\87<br><br><br><br><br><br><br><br><br><br><br>||||||
-|,t0/=0 ^8;4>798[\>8979<br><br><br><br><br><br><br><br><br><br>||||||
-|Av iMDNPQFIDEGHMQPNIRDEIQUGH<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,w0 1\;>47<5;3897o?367<5;389<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,w. 1\;>47<5;3897<;39;><5;9<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|Avx iMDNPQFIDEGHQDPNDHGEPGH<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|,w-/.0 1\;>47<5;389\7>7<;[\8397>\Z>65679<br><br><br><br>,w--0145o55554@:<br><br><br><br><br><br><br><br><br>||||||
-|/ \;>7<;389\7>7373<7>3p8>9;3893;>83789<br><br><br><br>,w-/=0 q894;687\;>47<5;389<br><br><br><br><br><br><br><br>||||||
-|y zi{|}~{g|iC|~{<br>yc iRDNPIbQFIJELGdGTLQzVWUIFQGEGTNDH<br><br><br><br><br><br><br><br><br><br>|ccc|ccc|ccc|ccc|ccc|
-|=00 1[;>45]7<5m368^8?67Yr@:5<7838?>;97<;>4;\:7];<br><br><br><br><br><br><br><br><br><br>||||||
-|=0. 1[;>45]7<5m368^8?67Yr@:5<7838?>;97:7>_;\:7];<br><br><br><br><br><br><br><br><br><br><br>||||||
-|yf iRDNPIbQFIJELGMNOHPQRDHaLGDMGNQFIDEGHGEGTNDH<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|=.0 <sup>1[;>45]7<5m368\>Z947[;97<;>4;\:7];688348968:98<4;></sup><br>\r@:5<;<br><br><br><sup>1[;>45]7<5m368\>Z947[;97:7>_;\:7];688348968:98<4;></sup><br><br><br><br><br><br><br><br><br>||||||
-|=.. <br>\r@:5<;<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|=.- <sup>1[;>45]7<5m368\>Z947[;97<;>4;\:7];688348968o?8>7</sup><br>68:98<4;>Yr@:5<;<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|=.X <sup>1[;>45]7<5m368\>Z947[;97:7>_;\:7];688348968o?8>7</sup><br>68:98<4;>\r@:5<;<br><br><br><br><br><br><br><br><br><br>||||||
-|yx iRDNPIbQFIJELGdGTLQzVWUIFQGERDEGLQLIHPIEPQLGUGTND<br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|=-0 <sup>1[;>45]7<5m368^8?67Yr@:5<783[;38676594534768:8?>;7</sup><br><;>4;\:7];<br><br><br><sup>1[;>45]7<5m368^8?67Yr@:5<783[;38676594534768:8?>;7</sup><br><br><br><br><br><br><br><br><br><br>||||||
-|=-. <br>:7>_;\:7];<br><br><br><br><br><br><br><br><br><br>||||||
-|yB iRDNPIbQFIJELGMNOHPQRDHGERDEGLQLIHPIEPQLGUGTND<br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|=X0 <sup>1[;>45]7<5m368\>Z947[;983[;38676594534768:8?>;7</sup><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><;>4;\:7];<br><br><br>=X. <sup>1[;>45]7<5m368\>Z947[;983[;38676594534768:8?>;7</sup><br>::<br><br><br><br><br><br><br><br>||||||
-|7>_;\7];<br>y` dGDUTFIJELGLGMJHIPDHaSIQEbQH<br><br><br><br><br><br><br>||||||
-|=e0 ^8p;:?<5m36868\m954;9<br><br><br>=e. ^8p;:?<5m368o573]79<br>~ii{~{d~ziC|~{dCiz|i<br>g|iC|i{<br><br><br>|vccccc<br><br>|vccccc<br><br>|syyyhh<br>|syyyhh<br>|ccc|
-|.2945[7<5m3>8654;968o53545p;97:o537:88><5<5;Y>89?\?894;7<4?7:5]76;53<:?n836;<br><br><br>|:79[;65o5<7<5;389n7<br><br>|4>7[547679n;\>8p5<br><br>|94794>7[547>7947o537:|6888><5<5;/||
-|-^74;96888<?<5m37<?[?:76;97o537:68:4>5[894>8p83<56;<br><br><br>||||||
-|    !  "�<br><br><br><br>DHKPDPQUGHKFD<br>��� <br>++|# <br><br>IEFILGEKFDEKUQKFD<br>¡� ¢��£ <br>+|$%&'%()<br><br>EJRIFQ+<br> ��¤¥|'*<br>|||
+24/10/2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�# $%&'%()'*
+821.20 lA Entidades locales
+
+821.90 IA otros subsectores
+
+Concesión de préstamos fuera del sector público
+
+830
+
+Préstamos a corto plazo. Desarrollo por sectores.
+
+831
+
+Préstamos a largo plazo. Desarrollo por sectores.
+
+Constitución de depósitos y fianzas
+
+840
+
+Depósitos
+
+840.00 IA corto plazo
+
+840.10 IA largo plazo
+
+841
+
+Fianzas
+
+841.00 IA corto plazo
+
+841.10 A largo plazo
+
+El l 85 (Adquisición de acciones y participaciones del sector público / I I li I
+eso Adquisición de acciones y participaciones del sector / I i i i /
+aso.90. Resto de adquisiciones de acciones dentro dl sector Í i i i i ,
+E l es Adquisición de acciones y participaciones fuera del sector I i i i /
+eso Adquisición de acciones y participaciones fuera del — / I i i i i
+860.10 De empresas nacionales
+860.20 (De empresas de la Unión Europea
+860.90 De otras empresas
+El / 87 (Aportaciones patrimoniales I li li I
+
+870
+
+Aportaciones a fundaciones
+
+871
+
+Aportaciones a consorcios
+
+872
+
+Aportaciones a otros entes
+
+872.10 lAportaciones para compensar pérdidas
+
+872.20 lAportaciones para financiar inversiones no rentables
+
+872.90 Resto de aportaciones
+
+9 (PASIVOS FINANCIEROS
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Al 90
+
+Amortización de Deuda Pública en euros
+
+900
+
+Amortización de Deuda Pública en euros a corto plazo
+
+901
+
+Amortización de Deuda Pública en euros a largo plazo
+
+Amortización de préstamos y de operaciones en euros
+
+910
+
+Amortización de préstamos a corto plazo de entes del sector
+público
+
+91
+
+-
+
+Amortización de préstamos a largo plazo de entes del sector
+público
+
+912
+
+Amortización de préstamos a corto plazo de entes de fuera
+del sector Público
+
+913
+
+Amortización de préstamos a largo plazo de entes de fuera
+del sector público
+
+Amortización de Deuda Pública en moneda distinta del euro
+
+920
+
+Amortización de Deuda Pública en moneda distinta del euro a
+corto plazo
+
+92
+
+pars
+
+Amortización de Deuda Pública en moneda distinta del euro a
+largo plazo
+
+Amortización de préstamos en moneda distinta del euro
+
+930
+
+Amortización de préstamos en moneda distinta del euro a
+corto plazo
+
+93
+
+per
+
+Amortización de préstamos en moneda distinta del euro a
+largo plazo
+
+Devol
+
+lución de depósitos y fianzas
+
+940
+
+Devolución de depósitos
+
+941
+
+Devolución de fianzas
+
+TOTAL GASTOS DE OPERACIONES DE CAPITAL Y
+FINANCIERAS
+
+7.000,00)
+
+7.000,00)
+
+0,00
+
+I
+
+6.999,55Í.
+l
+
+6.999,55Í/
+l
+
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/DesgloselG.aspx2T-G84C-69
+
+Los totales coinciden con la Económica.
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+3/4
 
 <!-- pàgina 18 -->
 
@@ -817,42 +2555,106 @@ motor: "3"
 
 <!-- pàgina 19 -->
 
-�� 
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-|�<br> 
- ����� ����  ��<br><br><br><br><br><br>||
-|---|---|
-|<br>%&'()(*+,'-./0*1'-/023'-.4'.32-.%,/*424'-.5+(23'-6.70*1'-/0'.8.9.%&'0(*(*+.:;<=<br>%,/*424.5+(23>.<br>;=9;?9;@A9BC9;;<...<br>D6.E(26.F'-6.G2,.H2I0*'3<br>.<br>JKLMNLO.<br>PQRQSQRTU<br>RSQVWQXTRQYW<br>Z<br><br><br>||
-|D6<6<6?F'12,',/'4'7'-+0'0[2<br><br><br><br><br><br>||
-|\+1),*(2(*],'&'()(*],/0*1'-/023(+00'-^+,4*',/'238_/0*1'-/0'4'3'&'0(*(*+:;<=<br>`a,*424>%)0+-b<br><br><br><br><br>||
-||\+,g*016<br>|
-|\cdeHf<br>G*/)2(*],2g*,23<br>/0*1'-/0'h',(*4+<br><br><br><br>|*1^+0/'<br>('0+`ib|
-|jklmnpqrsqtuvwxysqt<br>z{|}<br>~<6=<;~;<br><br><br>||
-|{klmnquszqtrsyrtsqzq<br>z|}<br>:?6<@<:@<br><br><br>||
-|<br>zj<br>;;;<br><br><br>||
-|<br>z{<br>;;;<br><br><br>||
-|<br>z<br>:?6<@<:@<br><br><br>||
-|klnququyyqrtrsyrtsq<br>zj|}<br>~A6~:?=<br><br><br>||
-|<br>zjj<br>;;;<br><br><br>||
-|<br>zj{<br>;;;<br><br><br>||
-|<br>zj<br>~A6~:?=<br><br><br>||
-|klmnzystrsyrtsuyy¡r<br>z¢|}<br>~:=<<br><br><br>||
-|U£¤¥¦§P<br>z¨<br>;;;<br><br><br>||
-|©¥¦§P<br>zj¨<br>~:=<<br><br><br>||
-|e6F%ªB«%«7%d%7%GfF%F¬B7f7B5`<­:98­~b<br>z|}<br>~8:6@@<@?<br><br><br>||
-|®®Q¯¤<br>zj<br>;;;<br><br><br>||
-|®®®Q°±§¦§<br>z{<br>;;;<br><br><br>||
-|eC6F%ªB«%«7%d%7%GfF%F¬BEBFBHBG7fGH%«%FB5%G`e9ee9eeeb<br>z|}<br>~8:6@@<@?<br><br><br>||
-|²Q¯¤©§³R<br>z |}<br>;;;<br><br><br>||
-|²®QZ¯ZZZZP¦ZZ©ZZ§ZZ<br>z¨|}<br>;;;<br>Cee6.F%ªB«%«7%.d%.7%GfF%F¬B.EBFB.HBG7fG.H%«%FB5%G.B´aG7Bdf`eC9C9Ceb<br>zµ|}<br>~8:6@@<@?<br>¶Z¯ZZ·ZZ§¸ZZ¹Z·ZZZ·ZZ§·Q<br>RZ°Z·ZZZZZZZZZWRVRZº»ZZZZZZZºZZZZ<br>¼»£½RV¾W½XSR¿¹ZZRXZZ·¤¹ZZZÀZZ·§ZZZZZZ±ZZZZZZ·Z·ZÁZ·§ZZ<br>QZ°ZZZZÀZZZZZ¤P¦ZZZZWRVZº»ZZZP©ºZZZWRVSZÁZWRVRZZZZ¦<br>¤¥ÂZZZZZZWRVZÀZÀPZZZWRVRQ<br>rÃoÃÄÅÆÇÈoÉÊÄËÌÍoÎÏÅÆÌÍÐoÌÏ}ÈËoÇÈoÌÑÌÏÇÃÏÌÍoÈÄoÒÃÍÓÊÄÌÍÆÃ<br><br><br>|<br>¤<br>Z|
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Entidad Local: (09-08-067-AV-001) F. Pca. Res. San Gabriel
 
-<u>ZZZZZZWRVZÀZÀPZZZ</u> rÃoÃÄÅÆÇÈoÉÊÄËÌÍoÎÏÅÆÌÍÐoÌÏ}ÈËoÇÈoÌÑÌÏÇÃÏÌÍoÈÄoÒÃÍÓÊÄÌÍÆÃ ZZ Z Z 
+(18623) vaoas-
 
-    !  "�#$ 
- 
+10.34.251.74
 
-�
+F.1.1.8 Remanente de Tesorería
+
+Comunicación ejecución trimestral correspondiente al 39 trimestre del ejercicio 2019
+
+(Unidad: Euros)
+
+1.(4.) FONDOS LÍQUIDOS
+
+2.(4) TOTAL DERECHOS PENDIENTES DE COBRO
+
+(4) Del Presupuesto corriente
+
+(4) De Presupuestos cerrados
+
+(4) De Otras operaciones no presupuestarias
+
+3.(-) TOTAL OBLIGACIONES PENDIENTES DE PAGO
+
+(Y-) Del Presupuesto corriente
+
+(4) De Presupuestos cerrados
+
+(4) De Operaciones no presupuestarias
+
+4.(4-) PARTIDAS PENDIENTES DE APLICACIÓN
+
+(-) Cobros realizados pendientes de aplicación definitiva
+
+(4) Pagos realizados pendientes de aplicación definitiva
+
+I. REMANENTE DE TESORERÍA TOTAL (142-3--4)
+
+II. Saldos de dudoso cobro
+
+III. Exceso de financiación afectada
+
+IV. REMANENTE DE TESORERÍA PARA GASTOS GENERALES (I-II-III)
+V. Saldo de obligaciones pendientes de aplicar al Presupuesto a final de período (1)
+VI. Saldo de acreedores por devolución de ingresos a final de periodo
+
+VII. REMANENTE DE TESORERÍA PARA GASTOS GENERALES AJUSTADO(IV-V-VI)
+
+CÓDIGO pSituación a final,
+
+R29t / 451.910,40)
+ROgt 28.161,26)
+Ri Í 0,00)
+Ro2 0,00)
+RO 28.161,26)
+Ri9t / 47.452,89)
+Ru Í 0,00)
+Rio 0,00)
+R1s j 47.452,89)
+R89t Í 42,911
+RO6 Í 0,00)
+R16 Í 42,911
+R39t 432.661,68)
+Ra1 0,00)
+R42 0,00)
+Re9t 432.661,68)
+R5ot / 0,00)
+R69t / 0,00)
+R79t 432.661,68)
+
+Confirm.
+importe
+cero (Y)
+
+R
+
+R
+
+R
+
+R
+
+contabilizarà la parte de la cuenta 413 que equivale a la 4131.
+
+(£) Si el importe a reflejar es cero, marcar en este campo para confirmar.
+
+(1) Este importe se corresponde con el saldo de la cuenta 4131 "Acreedores por operaciones pendientes de aplicar a presupuesto" introducida por la Orden
+HAC/1364/2018, de 12 de diciembre, por la que se modifican los planes de cuentas locales anexos a las instrucciones de los modelos normal y simplificado de contabilidad
+
+local. En el caso de que no se realice la subdivisión de la cuenta 413 "Acreedores por operaciones devengadas" entre la 4130 y 4131 en este apartado sólo se
+
+No olvide pulsar "Enviar" antes de abandonar el formulario
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/RemanenteActual.aspx
+
+1/2
 
 <!-- pàgina 20 -->
 
@@ -868,63 +2670,199 @@ motor: "3"
 
 <!-- pàgina 21 -->
 
-�� 
-
-
-<!-- Start of picture text -->
-��<br>� � � � � � ��� ��<br>STUTVTUWX<br>UVTYZT[WUT\Z<br>()*+,+-./*0123-4*02356*017*16501(/2-757*018.+56*091:3-4*023*1;1<1()*3+-+-.1=>?@<br>G91H+591I*091J5/1K5L3-*6<br>(/2-75718.+56A1>@<>B<>CD<EF<>>?111 1MNOPQOR1<br>`abcdecbfghijklhmgbkgdbnlegdbdcbcaSolabljegipemqlicaecT<br>G9?9?9@1]56*/753-.1^1H3*0,_,*02.17*1:*0.3*3-51<br>] ]<br>]     I9HHrstuvwxyzI9HH{y|{}~<br>IH111<br> :1::E8 1IH 1::E8 : H1:11<br>11111= H1IH1<br>1;<br> <br> <br>].L3.0 1111 1111 ¢£¤¥£¦¦§¢¦¨DC9C?=©@>¨@B9D@©B;=>9@DB©DC ¨DC9C?=©@>1 ¨@B9@©¨G11<br>?9=DC9;¨?©D >©>> ?9=DC9;¨?©D?¨?9B?©D¨?¨?9B?©D¨?¨?9B?©D¨ ¨=9¨¨D©== ?9D>?9DBB©@D<br>_3*0,_,*0253-.0 1 1<br>1 1<br>1 1<br>nmhcqegd 1 V¬VV 1 V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>manmhcqegdG./7.016 ¡,-7.0 V¬VV V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>561-/-+-.17*6<br>_*3-.7.1? UTVZ\T±±Z¬²U V¬VV UTVZ\T±±Z¬²Uµ¶­�µ¶­�µ¶­� YZ²T[[U¬±Y UTY²±T³³±¬WZ<br>ma°hcdgd<br>ZT<br>®hladfchcaqmldqghhmcaecdUTbªi«jcdegd [[VT±ZZ¬±\ V¬VV [[VT±ZZ¬±\ �´µ­¶ �´µ­¶ �´µ­¶ \YTWZ³¬[U [²ZTU²[¬³³<br>[Tbªi«jcdegd ³TVY[¬U\ V¬VV ³TVY[¬U\ ·�­µ ·�­µ ·�­µ [T±\\¬Y³ UVT\V²¬WW<br>«lehmigamlkcd<br>YTb®ldldb¯bgehgd<br>V¬VV V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>hclkcd<br>\T<br>V¬VV V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>ql«melk<br>WTbªa°hcdgd<br>fmalaqmchgd V¬VV V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>±Tb`al¸calqm¹a<br>fmalaqmchgdncbmaSchdmgacd V¬VV V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>¼£½¥¤¤¾§£¿ ¾§¾¾ =@D9BB>©@C ¾§¾¾ ¾§¾¾ ¾§¾¾ >©>> =@D9BB>©@C<br>®hladfchcaqmld_3*0,_,*0253-.0bnc<br>].L3.0<br>3*56-À57.0<br>³TbºqemSgd<br>¾§¾¾ ¾§¾¾ >©>> ¾§¾¾ ¾§¾¾ ¾§¾¾ >©>> >©>><br>5_6-+5+-Á/<br>7*Â-/-2-Ã5²Tb»ldmSgd<br>H5Ä.0<br>H3*0,].L3.0_1,*0253-.0/. B@B9>;>©B= ¨¨=9¨;¨©?D ?9;¨>9¨C¨©@@ >©>> >©>> >©>> ?9;¨>9¨C¨©@@??@9C;=©B???@9C;=©B???@9C;=©B? ;B9B@B©¨; ?9C@@9;C;©¨=<br>··­·� ­ ³²³TVYV¬³[ ­ ­ V¬VV ³²³TVYV¬³[ ··�´­´· ··�´­´· ··�´­´· [±²TZ\±¬\Z UTU±\TWV\¬W±<br>«chdgalk<br>_*/7-*/2*017*<br>­ ´­µ� ZYWTZYZ¬±[ ­ ­ V¬VV ZYWTZYZ¬±[ �·¶­� �·¶­� �·¶­� ³²TZ[U¬±² W[ZT³W±¬YU<br>fmalaqmchgd ­ ­ V¬VV ­ ­ V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>ZT<br>®hladfchcaqmldUTbÅldegdbnc ­ ­ V¬VV ­ ­ V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>qghhmcaecd<br>[TbÅldegdbca<br>Æmcacdbqghhmcaecd<br>¯bdchSmqmgd ­ ­ V¬VV ­ ­ V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>YTbÅldegd<br>hclkcd ­ µ­´´ ±T²²²¬WW ­ ­ V¬VV ±T²²²¬WW ­ ­ ­ V¬VV ±T²²²¬WW<br>\T<br>­ ­ V¬VV ­ ­ V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>ql«melk<br>WTbÇgangbnc<br>qgaema°caqmlfmalaqmchgd b¯ ­ ­ V¬VV ­ ­ V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>Èehgdbmi«hcSmdegd<br>fmalaqmchgd±TbªaSchdmgacd ­ ­ V¬VV ­ ­ V¬VV V¬VV ­ ­ ­ V¬VV V¬VV<br>¼¦¿¥É¾¾§¼½ ¾§¾¾ =C9?>>©=D ¾§¾¾ ¾§¾¾ >©>> =C9?>>©=D ¾§¾¾ ¾§¾¾ ¾§¾¾ >©>> =C9?>>©=D<br>®hladfchcaqmld_3*0,_,*0253-.0bnc<br>H5Ä.0<br>3*56-À57.0<br>³TbºqemSgd<br>¾§¾¾ ¾§¾¾ >©>> ¾§¾¾ ¾§¾¾ >©>> >©>> ¾§¾¾ ¾§¾¾ ¾§¾¾ >©>> >©>><br>5_6-+5+-Á/<br>7*Â-/-2-Ã5²Tb»ldmSgd<br>H5Ä.01/. ¨DC9C?=©@>¨@B9D@©B;=>9@DB©DC¨;9?C?©C@ ¨;9?C?©C@ ¨;9?C?©C@<br>_*3-.7.<br>    !  "�#$%%%%&'
-
-_*/7-*/2*017* �<br>G./7.016 ¡,-7.0<br>561Â-/5617*6<br><!-- End of picture text -->
-
-    !  "�#$%%%%&'
-
-_*/7-*/2*017* 
-
-�
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
+Entidad Local: /09-08-067-AV-001) (F. Pca. Res. San Gabriel (18628). va0as-
+10.34.251.74
+F.1.1.9 Calendario y Presupuesto de Tesoreria
+En este formulario los datos se envían automàticamente.
+(Importes en EUROS)
+RECAUDACION / PAGOS REALES Y ESTIMADOS
+, PREVISIONES TRIMESTRE EN CURSO
+TRIMESTRE CERRADO RECAUDACIÓN / PAGOS ACUMULADA —
+AL FINAL DEL TRIMESTRE VENCIDO (2) PREVISION ener ade EN
+CORRIENTE CERRADOS .
+CONCEPTO No INCLUIDOS No INCLUIDOS PREVISIÓN Preron
+INCLUIDOS EN LOS INCLUIDOS EN LOS RECAUD./PAGOS RECAUD./PAGos
+CALeULOS DEL CÀLCULOS DEL TOTAL CALEULOS DEL CÀLCULOS DEL TOTAL TOTAL OCTUBRE ( NOVIEMBRE Í DICIEMBRE TR ee RE EJERCICIO (5)
+PERIODO mena, PERIODO Pena Do
+MEDIO DE PAGO A MEDIO DE PAGO A
+PAGO A PAGO A PROV
+Fondos líquidos
+al inicio del Í 498.955,45)476.612,90/498.795,831/520.978,76 476.612,90 498.955,45
+periodo (1)
+Coeruguestarios 1.276.341,75 0,00) 1.276.341,75/141.815,74/141.815,74/141.815,74 —425.447,22) 1.701.788,97
+1. Impuestos
+dics 0,00 0,00 0,001 0,00Í 0,001 0,00 0,00 0,00
+Le Impuestos 0,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+indirectos
+gres y otros 1.047.664,91 0,001. 1.047.664,911116.407,21/116.407,211116.407,21 349.221,63l.— 1.396.886,54
+4.
+Transferencias 220.644,67 0,001.—/220.644,67Í 24.516,071 24.516,07Í 24.516,07 73.548,21 294.192,88
+corrientes
+5. Ingresos
+Mcieriel 8.032,17 0,00 8.032,17Í.—892,48l.—892,48l. 892,46 2.677,38 10.709,55
+6. Enajenación
+de inversiones 0,00 0,00 o,00/ 0,001 0,00) 0,00 0,00 0,00
+reales
+7.
+Transferencias de 0,00 0,00 0,001 0,00Í/ 0,001 0,00 0,00 0,00
+capital
+Hi 8. Actives 0,00 0,00 0,001 0,001 0,00) 0,00 0,00 0,00
+inancieros
+Ri aSIVOS 0,00 0,00 0,00/ 0,001 0,00) 0,00 0,00 0,00
+Cob
+Era OtariCS ( 297.880,9 l 0,00) 297.880,96) 0,00/ 0,001 0,00 0,00). —/297.880,96
+Cobros
+realizados
+pendientes de 0,00 i 0,00 0,001 0,001 0,00/Í 0,00 0,00 0,00
+aplicación
+definitiva
+Pagos
+Presupuestarios, 898.030,82 442.434,17/ 1.340.464,99 0,00 0,00) 0,00) 1.340.464,99/119.632,81/119.632,81 119.632,81 —358.898,43 1.699.363,42
+petons de —(898.030,82/ 0,0 898.030,821 0,00Í 0,00). 0,001. —898.030,82/ 89.825,58// 89.825,581 89.825,58 269.476,74l.— 1.167.507,56
+2. Gastos en
+bienes corrientes 0,00 435.434,6 435.434,62Í 0,001 0,00). 0,00) — 435.434,621 29.807,23) 29.807,23/ 29.807,23 89.421,69 524.856,31
+y servicios
+Mn astos — J 0,001 0,0 0,001 0,00Í) 0,00). 0,00 00. 000. 004 00d 0,00 0,00
+4.
+Transferencias— Í 0,001 0,0 0,001 0,00Í/ 0,00. 0,00 0,001 0,00Í 0,001 0,00 0,00 0,00
+corrientes
+5. Fondo de
+contingenciay.— Í 0,00) 0,0 0,001 0,00Í 0,00). 0,00 0,001 0,001 0,00) 0,00 0,00 0,00
+Otros imprevistos
+re jenversiones 0,00. 6.999,5 6.999,55/ 0,001 0,0. o,00 6.999,551 0,001 0,001 0,00 0,00 6.999,55
+7.
+Transferencias de Í 0,001 0,0 o,00/ 0,001 0,0. 0,00 0,00/ 0,001 0,00Í 0,00 0,00 0,00
+capital
+8. Activos
+qr ivo 0,00) 0,0 0,00Í 0,001 0,00). 0,00 0,00Í 0,001 0,001 0,00 0,00 0,00
+Mr aseS — J 0,001 0,0 0,001 0,00 0,0d. 0,00 00. 00 004 00d 0,00 0,00
+Pagosno —— 1256.100,27Í 0,00). —/256.100,27Í 0,00Í 0,00). 0,00). 256.100,271 0,00/ 0,00/ 0,00 0,00) —/256.100,27
+presupuestarios
+Pagos .
+pendientes de / 0,001 0,0 0,00Í 0,00/ 0,00). 0,00 0,00Í 0,00/ 0,00Í/ 0,00 0,00 0,00
+aplicación
+definitiva
+Fondos líquidos
+al final del 476.612,90/498.795,831520.978,76 543.161,69 — 543.161,69 — 543.161,69
+periodo
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 9 CalendarioPresupuestoTesoreria.aspx 1/2
 
 <!-- pàgina 22 -->
 
-�� ()*+,-./012+* rstuxy <u>� � � � � � ��� ��</u> 34567869:6;<8;9=><6?@<8A<B6:CDEFA<B6G:6F8F;F<6A9:6=9HF<A<?6B96H9I:9JGHKL MNOPQORSPTUNQOVWXYUZ[\XZORZXXQ]SO^ZRQT]QRY_N`aQbS[OQRTUTPQ]QOQPOcYNQPO]ZPO\XYUZ[\XZOdZNRY]SVOZPOYUeSX\ZO]ZPOfSN]SOPYgTY]SOZhY[\ZN\ZOQPOijklMmnjOoMpOMqM^ililjOrstuOvQOstwstw MNOPQ[ORSPTUNQ[O]ZOVaXZdY[YSNZ[OWXYUZ[\XZOZNORTX[SOwOaXZdY[YSNO^ZRQT]QRY_N`aQbS[OZNORQ]QOUZ[VOZPOYUeSX\ZO]ZPOfSN]SOPYgTY]SOeXZdY[\SOQPORSUYZNzSO]ZORQ]QOUZ[y MNOPQORSPTUNQO]ZOVaXZdY[Y_NOWXYUZ[\XZOZNORTX[SOwOaXZdY[YSNO^ZRQT]y`aQbS[OZNOZPO\XYUZ[\XZVOZPOYUeSX\ZO]ZPOfSN]SOPYgTY]SOZhY[\ZN\ZOQPOijklMmnjOoMpOW^lkM{W^MOMmOi|^{jy MNOPQORSPTUNQOVaXZdY[YSNO^ZRQT]y`aQbS[O^M{WjOM}ZXRYRYSV~OZPOYUeSX\ZO]ZPOfSN]SOPYgTY]SOeXZdY[\SOQPOlmliljOoMpOyOW^lkM{W^My 356<B6F=<H>9B6A969;GEAG;F8G<B6986:GB6;<:E8GB6?HF9B>H96;9HHGA<69;GEAG;F<8G<B6G;EE:GAG6G:6IF8G:6A9:6>HF9B>H9698;FA<?6B96;<HH9B=<8A986;<869:66A969;GEAG;F8G<B66H9G:FGA<B 9869:69J9H;F;F<6GB>G69:6IF8G:6A9:6>HF9B>H9698;FA< 356<B6F=<H>9B6A969;GEAG;F8G<B6986:GB6;<:E8GB6?H9FBF<89B6HF9B>H96986;EHB<66H9FBF<869;GEAG;F8G<B6986;GAG69B?6B96;<HH9B=<8A986;<86:<B6F=<H>9B6A969;GEAG;F8G<B6=H9FB><6H9G:FGH69869:67 ;<HH9B=<8AF98>96;<86F8A9=98A98;FG6A96DE96B96>HG>96A969;GEAG;F8G<B6A969H9;<B6:FDEFAGA<B:FG;F<89B6H9;<8<;FAGB6A969J9H;F;F<6;<HHF98>96<6;9HHGA<B 356<B6<H<BG<B6986:G6;<:E8G6?H9FBF<869;GEAG<B69869:6>HF9B>H9?6B96;<HH9B=<8A986;<869:6><>G:6A969;GEAG;F8G<B6=H9FB><6H9G:FGH69869:6>HF9B>H96986;EHB< 356<B6F=<H>9B6A969;GEAG;F8G<B6986:GB6;<:E8GB6?H9FBF<869;GEAG<B69869:67J9H;F;F<?6B96;<HH9B=<8A986;<869:66A969;GEAG;F8G<B6=H9FB><6H9G:FGH69869:69J9H;F;F<6;<86F8A9=98A98;FG6A96DE96B96>HG>9 A969;GEAG;F8G<B6A969H9;<B6:FDEFAGA<B:FG;F<89B6H9;<8<;FAGB6A969J9H;F;F<6;<HHF98>96<6;9HHGA<B MNOZ[\ZOcSXUTPQXYSOPS[O]Q\S[O[ZOZNdQNOQT\SU\YRQUZN\Zy 
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�#$%%%%&'
+Í OBSERVACIONES
 
- 
+(1) En el concepto "Fondos líquidos al inicio del periodo" se reflejarà:
+4 En la columna "Trimestre cerrado Recaudación/Pagos acumulada al final del trimestre vencido" el importe del Fondo liquido existente al COMIENZO DEL EJERCICIO 2019 (a 01-01-
+2019).
+4 En las columnas de "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" el importe del Fondo liquido previsto al comienzo de cada mes.
+4 En la columna de "Previsión Trimestre en curso - Prevision Recaud./Pagos en el trimestre" el importe del Fondo liquido existente al COMIENZO DEL TRIMESTRE EN CURSO.
+hu En la columna "Prevision Recaud./Pagos RESTO Ejercicio", el importe del Fondo liquido previsto al INICIO DEL 49. TRIMESTRE.
 
-��
+(2) Los importes de Recaudación/Pagos en las columnas "Trimestre cerrado Recaudacion/Pagos acumulada al final del trimestre vencido" se corresponden con el TOTAL de Recaudación/Pagos ACUMULADOS realizados
+en el ejercicio hasta el final del trimestre vencido.
+
+(3) Los importes de Recaudación/Pagos en las columnas "Previsiones Trimestre en curso - Prevision Recaudación/Pagos en cada mes" se corresponden con los importes de Recaudación/Pagos previsto realizar en el MES
+correspondiente con independencia de que se trate de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados.
+
+(4) Los Cobros/Pagos en la columna "Prevision Recaud/Pagos en el trimestre" se corresponden con el total de Recaudación/Pagos previsto realizar en el trimestre en curso.
+
+(5) Los importes de Recaudación/Pagos en las columnas "Prevision Recaud./Pagos en el Ejercicio" se corresponden con el TOTAL de Recaudación/Pagos previsto realizar en el ejercicio con independencia de que se trate
+de Recaudación/Pagos de Derechos liquidados/Obligaciones reconocidas de ejercicio corriente o cerrados.
+
+En este formulario los datos se envían automàticamente.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1 1 9 CalendarioPresupuestoTesoreria.aspx 2/2
 
 <!-- pàgina 23 -->
 
-�� <u>� � � � � � ��� ��</u>  st*+c+3-2*/0,.3d*/,.1`*/04*0`1/0s2,3414*/0u-+1`*/v0w.3d*/,.*0x0y0st*.+3+3-0z{|} v0_+1v0*/v0)120l1b.3*` s2,34140u-+1`~0{}y{y{yy{{|000 <u>00</u> |v|v|z0y0^-,1+3204*0h`12,3``1/0a0.*,.3bc+3-2*/0 UH:EQ>OI?>H@BDC:Q@:EQD=CF:ODCD:ED=D:Q@F:=H:IFA:AHEBFCHA:=H:DEB?R?=D=:=H:ID:J@B?=D=: <u>)*+,-.*/010+-2/34*.1.056070+-2041,-/8</u> 9:;:<=>?@?ABCDE?F@:GH@HCDI:=H:ID:J@B?=D=:KFEDI:L:CHABF:=H:AHEBFCHA ;:MFI?E?D:KFEDI:NOHCAF@DI:PQH:OCHABD:AHCR?E?FA:H@:ID:MFI?ESD:KFEDIT ;:UHEBFC:<A?ABH@E?D:AFE?DI:L:=H:=HOH@=H@E?D ;:UHEBFC:UD@?BDC?F:NOHCAF@DI:PQH:OCHABD:AHCR?E?F:H@:IDA:V@AB?BQE?F@HA:=HI:UHCR?E?F:WDE?F@DI:=H:UDIQ= ;:J=QEDB?RF:X@?RHCA?BDC?F:NOHCAF@DI:PQH:OCHABD:AHCR?E?F:H@:IDA:X@?RHCA?=D=HAT ;:J=QEDB?RF:@F:Q@?RHCA?BDC?F:NOHCAF@DI:PQH:OCHABD:AHCR?E?F:H@:EH@BCFA:=H:ID:=FEH@E?D:@F:Q@?RHCA?BDC?D ;:<=>?@?ABCDE?F@:=H:YQAB?E?D:NOHCAF@DI:PQH:OCHABD:AHCR?E?F:H@:ZQ[\D=FA:L:BC?]Q@DIHAT <u>^1,-/04*0_`12,3``1/0a0.*,.3bc+3-2*/04*0c204*,*.d3214-0/*+,-.</u> Wn>HCF:BFBDI:=H:HoHEB?RFA # �e� <u>�� � �f� � �</u> V>OFCBH:BFBDI:=H:GDABFA <u>g-4*`-0h1.10+1410/*+,-.04*01+,3i3414</u> N?>OFCBH:H@: 
+24/10/2019
 
-R; 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-|:::<br>;:<=>?@?ABCDE?F@:=H:YQAB?E?<br>^1,-/04*0_`12,3``1/0a0.*<br>#�e<br>|:::<br>D:NOHCAF@DI:PQH:OCH<br>,.3bc+3-2*/04*0c2<br>��� <br><br><br>|::<br>ABD:AHCR?E?F:H@<br>4*,*.d3214-<br> �f�<br>|::::<br>:ZQ[\D=FA:L:BC?]Q@D<br>0/*+,-.<br> �� <br>|::<br>IHAT<br><br>|Wn>HCF:BFBDI:=<br>V>OFCBH:BFBDI<br>|H:HoHEB?RFA<br>=H:GDABFA<br>|pq<br>qqrq�<br>|
-|---|---|---|---|---|---|---|---|
-|g-4*`-h1.1+141/*+,-<br><br><br><br>|.4*1+,3i3414<br> <br><br>||||<br>||N?>OFCBHH@JXjkUT<br><br>|
-|l<br><br><br><br><br>|^ ¡¢£<br> ¢<br>¤¢|§¨¢©¡¢<br>|¡¡¢<br>|{«<br>|¤¢¢¥<br>||«|z«|x«|¬«|­8<br>|¡¢ <br><br>|5 ª¡~|¢ ¡¢®©<br>l¨¢5mª |
-||¢¥ <br>¦¡¢|¯¢¡<br>|m¥¥ ¢|<sup>°¡ ¢¦</sup><br>¢¥¢ |_<br>_¢<br>|w <br> ¢¨¡¢|<br>z8|
-|±?BQIDCHA=HIFA<br>kC\D@FA=HGF]?HC@F<br><br><br><br><br>||²|²|²|²|²|²|
-|MHCAF@DI³?CHEB?RF<br><br><br><br><br>||²´|µ²|²|²|¶¶µ²|²|
-|MHCAF@DIHRH@BQDI<br><br><br><br><br>||²|²|²|²|²|²|
-|·Q@E?F@DC?FA=H<br>EDCCHCD<br><br><br><br><br>||²|²|²|²|²|²|
-|·Q@E?F@DC?FA?@BHC?@FA<br><br><br><br>||²|²|²|²|²|²|
-|·Q@E?F@DC?FAH@<br>OCEB?EDA<br><br><br>||²|²|²|²|²|²|
-|KD]FCDIo?ZF<br><br>||²µ´|µ²|²|²|´²|²|
-|KD]FCDIBH>OFCDI<br>|¶|´µ²¶´|´¶²|²|²|²´|²|
-|kBCFOHCAF@DI||²|²|²|²|²|²|
-|w-,1`|­ <br>|­v{«¬<br>|z{zv|{{«{<br>|{«{{<br>|{«{{<br>|v|«|<br>|{«{{<br>|
-|l1/,-/m-dc2*//3243/<br><br><br><br><br><br><br>|,.3bc3.h-.,3h-/4<br><br>|*h*./-21`<br><br>||||||
-|| ¢¨¡¢£ <br>|5 ª¡|<br>|8<br>|§¨<br>|¢©¡¢|¡¡¢¸<br>¡¢|¤¢¢¥ <br>|
-|<EE?¹@AFE?DI<br><br><br>|||||||²|
-|UH\QC?=D=UFE?DI<br><br>|||||||´´²´|
-|jHABF=HIDCBSEQIF¶º<br>H>OIHD=FC<br>|jHABF=H»QFBDA²OC|HABDE?F@HAL\|DABFAAFE?DIHADEDC\|F=HI|||²´|
-|<br><br><br><br>w-,1`0¼1/,-/0+-dc2*/|<br><br>|<br><br>|<br><br>|<br><br>|<br>|<br>|<br> <br><br>||}vx«|
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Entidad Local:
 
-    !  "�#$%%%#& '(!
-  
+09-08-067-AV-0011
 
-�
+F. Pca. Res. San Gabriel
+
+(18623) vaoas-
+
+10.34.251.74
+
+F1.1.12 - Dotación de plantillas y retribuciones
+
+Se cumplimentarà un cuadro para cada uno de los sectores de actividad de la Entidad
+
+Sectores a considerar (X — con datos)
+
+X - Administracion General de la Entidad Local y resto de sectores
+
+- Policia Local (personal que presta servicios en la Policía Local)
+
+- Sector Asistencia social y de dependencia
+
+- Sector Sanitario (personal que presta servicio en las Instituciones del Servicio Nacional de Salud
+- Educativo Universitario (personal que presta servicio en las Universidades)
+
+- Educativo no universitario (personal que presta servicio en centros de la docencia no universitaria
+- Administracion de Justicia (personal que presta servicio en juzgados y tribunales)
+
+Datos de Plantillas y retribuciones de un determinado sector
+
+Administracion General de la Entidad Local y resto de sectores y
+
+Número total de efectivos/
+
+58
+
+Importe total de Gastos I
+
+898030,82
+
+Modelo para cada sector de actividad
+
+(importe en EUROS)
+
+DOTACIÓN DE OBLIGACIONES RECONOCIDAS A FIN DE TRIMESTRE VENCIDO (ARTÍCULOS: ,
+PLANTILLAS A 10,11,12,13,14,15) ASISTENCIAS A ORGANOS
+GRUPO DE PERSONAL FIN DE DE GOBIERNO (CAPÍTULO
+TRIMESTRE BASICAS ICOMPLEMENTARIAS INCENTIVOS AL j PLANES DE TOTAL 2)
+VENCIDO RENDIMIENTO j PENSIONES RETRIBUCIONES
+Titulares de los
+Organos de Gobierno 0 0,00 0,00 0,00 0,00 0,00 0,00
+Personal Directivo 1 17.323,80 19.335,33 0,00 0,00 36.659,13 0,00
+Personal eventual 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios de
+carrera 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios interinos 0 0,00 0,00 0,00 0,00 0,00 0,00
+Funcionarios en
+pràcticas 0 0,00 0,00 0,00 0,00 0,00 0,00
+Laboral fijo 41 400.547,98 127.902,27 0,00 0,00 528.450,25 0,00
+Laboral temporal 16) 158.194,68 54.863,10 0,00 0,00 213.057,78 0,00
+Otro personal 0 0,00 0,00 0,00 0,00 0,00 0,00
+Total 58) 576.066,46 202.100,70 0,00 0,00 778.167,16 0,00
+
+Gastos Comunes sin distribuir por tipos de personal
+
+. . OBLIGACIONES RECONOCIDAS NETAS A FIN DE TRIMESTRE
+RETRIBUCIÓN (ARTÍCULO 16) V
+ENCIDO
+
+Acción social 0,00
+Seguridad Social 117.838,48
+Resto del artículo 16 — Resto de Cuotas, prestaciones y gastos sociales a cargo del 2.025,18
+
+empleador rer
+Total gastos comunes 119.863,66
+Í I
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/AnexoF. 1. 1 A3DotacionPlantillasRetribuciones.aspx 1/2
 
 <!-- pàgina 24 -->
 
@@ -939,98 +2877,240 @@ R;
 
 <!-- pàgina 25 -->
 
-|��<br><br>| 
- ����� ����<br><br><br><br>|��<br><br><br>|
-|---|---|---|
-|&'(<br>&-0+53<br>E=7=7[=<br>]-a1|)*)+,-(./01+2(.0134(./5(/43./&-0+535(./6,)34(.7/81+2(.01(/9/:<br>5/6,)34?/<br><>:<@:<AB:CD:<<=///<br>E7/F)37/G(.7/H3-/I3J1+(4<br>STRWXRYUSRZX<br>/C'*.0(./),-0(2\435,./(-/(4/]-^,12(/5(/&_34*3)+`-/\313/1(43)+,-31/(<br>(.,./b/I3.0,./\1(_+.0,/3/^+-34/5(/('(1)+)+,/),-/43/)3\3)+535/,/-()(.+53<br>)34)*4353/),-^,12(/3/43./-,123./5(4/H+.0(23/&*1,\(,/5(/c*(<br><br><br>|/&'(1)+)+,/;<=><br>/<br>KLMNOMP/<br>QRSRTRSUV<br>4/.345,/1(.*403-0(/5(<br>5/5(/^+-3-)+3)+`-<br>-03.7/<br><br>|
-||defghijkjmjnhgko<br><br><br><br>||
-|||&.0+23)+`-<br><br><br><br><br><br>|
-||]2\,10(<br><br><br>|5(4,.<br><br><br><br><br>|
-|5+^+5<br><br><br>|c,-)(\0,?&.0+23)+`-5(4G(.*4035,,\(13)+,-(.-,^+-3-)+(13.5(4('(1)+)+,<br><br><br>C'*.0(<br>3\4+)35,34<br>45<br><br><br><br>|3'*.0(.<br>33\4+)313<br>4+<br><br><br><br>J+|
-|](-0)3,<br><br><br><br>|pc3\=3B5(]-a1(.,.:c3\=3B5(I3.0,.q3^+-345(4('(1)+)+,<br><br>.3,<br>\1(.*\*(.031+,<br><br><br><br><br><br>|,.2\,10(.<br>5(+-a1(.,.b<br><br><br>t.(1_3),-(.|
-||+-+)+34<br>;<=>prs:q<br><br><br><br><br><br>|a3.0,.3<br>^+-345(4|
-|vwTTT<br><br><br><br><br><br>|xyz{|}}z}{{|zS<br>TTT<br><br><br><br><br>|('(1)+)+,7<br><br>TTT|
-||~~<br><br><br><br><br><br><br><br>|<br><br>|
-|vwTTT<br><br><br><br><br><br><br>|xyz{|}~}z}{{~|zY<br>TTT<br><br><br><br><br><br>|TTT|
-|vwTTT<br>vwTTS<br><br><br><br><br><br><br>|xyz{|}~}z}{{~|zW<br>TTT<br>xyz{|}~zVYTT<br>TTT<br><br><br><br><br><br>|TTT<br><br>TTT|
-|vwTTY<br><br><br><br><br><br>|xyz{|}zVYTT<br>TTT<br><br><br><br><br>|TTT|
-||~<br><br><br><br><br><br><br><br>|<br><br>|
-|vwTTY<br><br><br><br><br><br><br>|Vxyz{|}~z}}y}{{||{YTTYTT<br>TTT<br><br><br><br><br><br>|TTT|
-|vwTT<br>vwTT<br><br><br><br><br><br><br>||}}{}{<br>TTT<br>}}{}<br>TTT<br><br><br><br><br><br> <br>|TTT<br><br>TTT|
-|vwTSU<br><br><br><br><br><br><br>|Vxyz{|}~}}y}z}{|<br>SRYTTTT<br><br><br><br><br><br> <br><br>|TTT<br><br>|
-|vwTT<br>vwTTX<br><br><br><br><br><br>|Q}{}{}{~z}|}~Y<br>TTT<br>}{{~}|{}x}{~Q|}{<br>TTT<br><br><br> <br><br><br><br>|TTT<br><br>TTT|
-|vwTTW<br>vwTS<br><br><br><br><br><br>|Q}{|~}}}{<br>TTT<br>||<br>TT<br> <br><br><br><br><br><br>|TTT<br><br>TTT|
-||}{{}{}~}{z~z}{}z~}<br><br> <br><br><br><br><br><br><br>|<br><br>|
-|vwTSZ<br><br><br><br><br><br>|~}}{}~}z|}¡¢x¡<br>TTT<br><br><br><br><br><br><br>|TTT|
-|vwTS<br>vwTSY<br><br><br><br><br>|<br>~}}{}}|}}y}z}Q}{<br>TTT<br>x~|}{}~|<br>TTT<br><br><br><br><br><br><br>|TTT<br><br>TTT|
-|vwTSW<br><br><br><br><br>|<br><br><br><br>x{z}}}z{<br>TTT<br><br><br><br><br><br>|<br><br>TTT|
-|vwTSX<br><br><br><br><br>|<br><br><br><br>v{|{}{}}}y}~}}|}{}~~}{z~z}{|z}|XSW{}£<br> <br>TTT<br><br><br><br>|TTT|
-||<br><br><br><br><br>}¤xSWXYTS<br><br><br><br><br><br>||
-|vwTT<br>vwTT<br><br><br><br><br><br>|<br><br><br><br><br><br>xz{}{~~<br>TTT<br>x}}|}<br>TTT<br><br><br><br><br>|TTT<br><br>TTT|
-|vwTT<br><br><br><br><br>|<br><br><br><br><br><br><br><br><br>||{}{~z~Qx{<br>TTT<br><br><br><br><br>|<br><br>TTT|
-|vwTST<br><br><br><br><br>|Q}{}{}{~~~z}|}|x{|z<br>W<br>TTT<br><br><br><br><br>|TTT<br>|
-|vwTS<br><br><br><br><br>|}{|{<br>TTT<br><br><br><br><br><br>|TTT<br>|
-|vwTYT<br><br><br><br>|<br>}Qz}{}}{{}}|}{}}{zz}{|<br>TTT<br><br><br><br><br>|<br><br>TTT<br>|
-|vwTYS<br><br><br><br><br>|~~~~<br><br>{}|{}}{|{x{|}{£{<br>TTT<br><br><br><br><br><br>|<br><br>TTT<br>|
-|vw<br>|<br><br><br><br><br>||{S<br>TTT<br>|}yz{|}{}{z~z}{|}|<br>SRYTTTT<br><br><br><br><br>|SRYTTTT<br><br>SRYTTTT<br>|
-||<br><br><br><br><br>|<br>|
-|~|}u}uyz<br>~}{z~z}{|<br>Su¡u{}uz<br>Yuxyz{|}u~<br>Wuxyz{|}u~u|{|}u¥u|uu{uu}}|u}u{u~}{z~z}{|u}}|uu~u}u<br>{z}uu~u}uRu<br>}u}{|}uyz{|}u}u¦ {}Q}{¦u{}u§uzu}Q}u}¨~u}u|}u}u}{|}uyz{|}Ru<br>Q}{}{u}{u~uzu}|uu|}u}uu~uu~uu}|uRu<br>Q}{}{u}{u~uu}|u~uzu}|uu~}|}}}|}uuu~uR|Vu{z}u}u{|
+24/10/2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�#$#
-%"
- 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
+
+Entidad Local:
+
+09-08-067-AV-0011
+
+F. Pca. Res. San Gabriel
+
+10.34.251.74
+
+(18623) vaoas-
+
+calculada conforme a las normas del Sistema Europeo de Cuentas.
+
+F1.1.B1 Ajustes contemplados en el Informe de Evaluación para relacionar el saldo resultante de
+Ingresos y Gastos previsto a final de ejercicio con la capacidad o necesidad de financiación
+
+Importes en euros.
+
+Estimación
+Importe de los
+Ajuste ajustes
+is Concepto: Estimación del Resultado operaciones no financieras del ejercicio aplicado al a aplicar a i
+Identificador (Cap 1 a 7 de Ingresos - Cap 1 87 de Gastos) a final del cjercicio presgalimstario de io reecs y Observaciones
+
+inicial gastos a
+
+2019 (Y/-) final del
+
+ejercicio.
+GR000 Ajuste por recaudacion ingresos Capitulo 1 0,00 0,00
+GR000b Ajuste por recaudacion ingresos Capitulo 2 0,00 0,00
+GR000c Ajuste por recaudacion ingresos Capitulo 3 0,00 0,00
+GR001 (4)Ajuste por liquidacion PTE - 2008 0,00 0,00
+GR002 (4)Ajuste por liquidacion PTE - 2009 0,00 0,00
+GR002b (4/-) Ajuste por liquidación PTE de ejercicios distintos a 2008 y 2009 0,00 0,00
+GR006 Intereses 0,00 0,00
+GR006b Diferencias de cambio 0,00 0,00
+GR015 (4/-) Ajuste por grado de ejecución del gasto 16.200,00 0,00
+GR009 Inversiones realizadas por Cuenta de la Corporación Local (2) 0,00 0,00
+GR004 Ingresos por Ventas de Acciones (privatizaciones) 0,00 0,00
+GR003 Dividendos y Participacion en beneficios 0,00 0,00
+GR016 Ingresos obtenidos del presupuesto de la Union Europea 0,00 0,00
+GR017 Operaciones de permuta financiera (SYVVAPS) 0,00 0,00
+GR018 Operaciones de reintegro y ejecucion de avales 0,00 0,00
+GR012 Aportaciones de Capital 0,00 0,00
+GR013 Asunción y cancelacion de deudas 0,00 0,00
+GR014 Gastos realizados en el ejercicio pendientes de aplicar a presupuesto (cuenta 413 según 0,00 0.00
+
+Orden HAC/1364/2018) ' '
+GR008 Adquisiciones con pago aplazado 0,00 0,00
+GR008a Arrendamiento financiero 0,00 0,00
+GR008b Contratos de asociacion publico privada (APPS) 0,00 0,00
+GR010 Cd realizadas por la corporación local por cuenta de otra Administracion Publica 0,00 0,00
+GR019 Prestamos 0,00 0,00
+GR020 Devoluciones de ingresos pendientes de aplicar a presupuesto 0,00 0,00
+GR021 Consolidación de transferencias Con otras Administraciones Públicas 0,00 0,00
+GR99 Otros (1) 0,00 16.200,00
+Total Total de ajustes a Presupuesto de la Entidad 16.200,00 16.200,00
+
+Importe del ajuste : cantidad con signo (4) incrementa el saldo presupuestario (incrementa la capacidad de financiacion) (-) disminuye el saldo
+presupuestario (disminuye la capacidad de financiacion).
+
+(1) Si se incluye este ajuste, en "Observaciones", se hara una breve explicacion del contenido de este ajuste.
+(2) Ajuste por inversiones realizadas por una entidad no integrada en la Corporacion Local para la entidad local.
+(3) Ajuste por inversiones realizadas por la entidad para una entidad no perteneciente a la Corporacion Local.
+
+VOLVER
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoB/1 AjustesinformeEvaluacion.aspx
+
+11
 
 <!-- pàgina 26 -->
 
-�� <u>� � � � � � ��� ��</u> STUTVTUWX UVTYZT[WUT\Z :I8If8ga?g ()*+,+-./*0123-4*02356*017*16501(/2-757*018.+56*091:3-4*023*1;1<1()*3+-+-.1=>?@ G91H+591I*091J5/1K5L3-*6 (/2-75718.+56A1>@<>B<>CD<EF<>>?111 <u>1MNOPQOR1</u> G9?9?9]=9?A1^*2566*17*16501-/_*30-./*01`-/5/+-*354*/2*10.02*/-L6*01a^E1Cb18c1=d=>?=1e1^E1?Cb hijklmno <u><mark>p</mark></u> nq <u><mark>p</mark></u> nrlkos 
+24/10/2019
 
-STUTVTUWX 
+Entidad Local:
 
-|99991<br>tuvw<br>^*<br><br>|1<br>xyz{v|}w~|<br>2566*17*|yyxw{y|S{|u<br>6501-/_*30-./<br><br>|1<br>:I8If<br>hijklmnopn<br>{y|w~|w}v<br>*01`-/5/+-*354<br><br><br>|1<br>8ga?g<br>qpnrlkos<br>y{u{v|x{<br><br>*/2*10.02*/-L6<br><br><br>|11<br>*01a^EC18c1@d=<br><br><br>|11<br>>?;g<br><br><br>|11<br>|
-|---|---|---|---|---|---|---|---|
-|7<br>`-65<br>^*0+3-+-/1-/_*30-/<br>`-/5/+-*354*/2*<br>0.02*/-L6*1a?g<br><br><br><br> <br>|E6-+5+-<br>*+./4<br><br><br><br> <br>|/<br>-+5<br>K3,.17*<br>H3.3545<br>7*1502.<br><br><br><br> <br>|cL6-5+-./*0<br>I*+./.+-750<br>*250<br>561`-/5617*6<br>23-4*023*<br>`-/5/+-57501+./<br>+53.<br>5610,*3_-217*<br>=>?D<br>a=g<br><br><br><br> <br>|(02-45+-/17*<br>cL6-5+-./*0<br>I*+./.+-750<br>*250<br>561`-/5617*6<br>*)*3+-+-.<br>`-/5/+-57501+./<br>+53.<br>5610,*3_-217*<br>=>?D<br>a=g<br><br><br><br> <br>|cL6-5+-./*0<br>I*+./.+-750<br>*250<br>561`-/5617*6<br>23-4*023*<br>`-/5/+-57501+./<br>+53.<br>5610,*3_-217*<br>=>?B<br>a;g<br><br><br><br> <br>|(02-45+-/17*<br>cL6-5+-./*0<br>I*+./.+-750<br>*250<br>561`-/5617*6<br>*)*3+-+-.<br>`-/5/+-57501+./<br>+53.<br>5610,*3_-217*<br>=>?B<br>a;g<br><br><br><br> <br>|cL0*3_5+-./*0<br><br><br><br> <br>|
-|Uyyvwxxw{yxw{y|S{|u<br>{{vw|wyyu{v||x|wy|<br>v|}{vyywy{v|}w~|yyxw{y<br>[yuywx|~w~|yxywwvwuyWy<br>~u{u|v{ywyw{vu{yy|S<br>y[VU\y{|}yyxyw{vuy{y¥<br>~wuywxy}wvyyv{u¦wy<br>|wxyxy~|~|uy[VU¤Ty<br>Yyzxy wxy~vuXxyUV[VU¤y<br>|~wy[[VU[yy[\yyw|xy<br>|S{|u{y|w~|w}vy{u{v|{y|w~|<br>w~|wy<br>¡ywy|y<br>yxwy|{u{<br>{|y|w~<br>wwywvu|<br>y[VU¢y<br>y[¤yy}w<br>yz{vw|x|w<br>|x{T|w}vy{u{v<br>vwxxwuywy<br>xy~|~|uy|{v<br>|~|yw|~|uwxy<br>|w}vy{u{v<br>£wuyy|{{v<br>ywyS|~xw<br>£uyuwy<br>y{{vw|||x{yy{yw{v<br>{~|~|yyxw{y}|<br>||uy{|yxw{y}|<br>~|}u{vwyxy <br>|xy~u{y|<br>uyuy~u}u}v|uy<br>uywy{y|yuyx<br>wwy[VU¤yxwywx|~w~<br>wyyu{v||x|wy|yyxuy|{{vuy<br>{}w{y{ywx|~w~|<br>{}w{y{y|w~|wy~u<br>y[[VVZyyWyy}<br>v{y{y¥wwy||~|<br>y[VU¢Tyzy{vu{y~<br>y|}uvyy~u{<br>|yyxw{yxw{y~u<br>|w~|wywwyxwy||yxwyy{vwyyxw<br>~u}|~wyxy<br>y~wuywxy{S<br>w£uy{yuy<br>wuyy[VU¢ywwy{<br>w{u{yxyw{vuyy<br>uwyuy|u<br>v|w{yyxwy|{u<br>w~|w~|y~uy~w|y[[VU[yyz{vw<br>uyyuw}wyxw{ <br>|vyyxu{y~|~|u{y[<br>~uu~yux|w~|u<br>y|w~|ww{y~uy<br>y{y|~wyy[VU<br>y|~|yxwyv|wy<br>{|~|yw|~|uwxy{<br>uywxy{S|vyy[||x|w<br> ¡ywxy|wxyx<br>VU\yuy[VU¢Ty<br>{yy[VU¤<br>~wuywxy{S|v<br>¤y{y|w~|wy~u<br>xu~wxyy§|~|vywx<br>vwyyxwy<br>VU¢yyxw{|
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�#$�%" #  & '
+09-08-067-AV-0011
+
+F. Pca. Res. San Gabriel
+
+10.34.251.74
+
+(18623) vaoas-
+
+TRLRHL)(1)
+
+F.1.1.B2.1: Detalle de las inversiones financieramente sostenibles (DA 62 LO 2/2012 y DA 1628
+
+Importes en euros.
+
+lTotal Estimación de las inversiones financieramente sostenibles 0,00
+
+Detalle de las inversiones financieramente sostenibles (DA6 LO 9/2013)
+
+Obligaciones J Estimación de ll Obligaciones J EStimación de
+: Obligaciones : Obligaciones
+Reconocidas : Reconocidas :
+Netas Reconocidas Netas Reconocidas
+: Netas : Netas
+iaia: lA al final del : al final del :
+Id Descripción inversión Aplicación Grupo de trimestre al final del trimestre al final del
+: financieramente as Programa / ,. H ejercicio : H ejercicio Observaciones
+fila : económica financiadas con / ,. : financiadas con / ,. :
+sostenible (1) de gasto cargo financiadas con cargo financiadas con
+al superàvit de cargo al superàvit de cargo
+al superàvit de al superàvit de
+2017 2018
+2) 2017 GB) 2018
+(2) (3)
+
+(1) Deberàn detallarse las inversiones financieramente sostenibles que se ajusten en lo dispuesto en la DA sexta de la LO 2/2012 de Estabilidad
+Presupuestaria y Sostenibilidad Financiera, detallando una descripción de las mismas, su aplicación económica, el grupo de programa, las ORN al final del
+trimestre y una estimación de las ORN a fin del ejercicio, distinguiendo si las mismas se financian con cargo al superàvit de los ejercicios 2017 o 2018.
+(2) Por aplicación del apartado 5 de la disposición adicional decimosexta del RDL 2/2004, de 5 de marzo, se podràn reconocer obligaciones en 2019
+
+correspondientes a gastos de inversión financieramente sostenible cuyos expedientes se hayan iniciado en 2018 para ser financiadas con cargo al superàvit
+de 2017, siempre que el gasto se haya autorizado y dispuesto o comprometido en 2018. En estos casos el gasto en que se incurra en 2019 se financiarà con
+cargo al remanente de tesorería de 2018 que quedarà vinculado a ese fin por el importe que corresponda, no pudiendo incurrir la entidad local en déficit al
+
+final del ejercicio 2019.
+(3) El Real Decreto-ley 10/2019, de 29 de marzo, prórroga para 2019 la aplicación de las reglas contenidas en la disposición adicional sexta de la Ley
+Orgànica 2/2012, de 27 de abril de Estabilidad Presupuestaria y Sostenibilidad Financiera, para la financiación con cargo al superàvit de 2018 de las
+
+inversiones financieramente sostenibles.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoB2InformacionAplicacionReglaGasto.aspx
+
+11
 
 <!-- pàgina 27 -->
 
-|��<br> 
- ����� ������<br><br><br><br><br><br>|
-|---|
-|'()*+*,-.)/12,3)/1245)/6)54/'.1,646)/7-*45)/892,3)/12):;'()2*,*,-<=>?<br>'.1,64607-*45@0<br>=?;=A;=BC;DE;==>000<br>F80G*480H)/80I4.0J4K2,)5<br>0<br>LMNOPNQ0<br>RSTSUSTVW<br>TUSXYSZVTS[Y<br><br><br>|
-|D\']^_D>8_\9'H'I'I`H'\a_b_'\9^Ia'E'\JDa^I'\'79H_b'I9H'cJDI9^Id<br><br><br>|
-|efghijklknkoihlp<br><br><br><br><br><br>|
-|^qrstuvswxyz{yvwxwvs|uz<br>_x}y{yzyz<br><br><br><br><br>|
-|xy}uz<br>|y~yxtu|wz<br><br><br><br><br><br><br>|
-|TSXUUXZU<br>UUU<br>UUU<br><br><br><br><br><br><br><br><br>|
-|ZSXTUXXU<br>UUU<br>UUU<br><br><br><br><br><br>|
-|XSXYUXYT<br>UUU<br>UUU<br><br><br><br><br><br>|
-|YSXVZXV<br>UUU<br>UUU<br><br><br><br><br><br>|
-|YSRXV[<br>UUU<br>UUU<br><br><br><br><br>|
-|YSXVZXV[XV<br>UUU<br>UUU<br><br><br><br>|
-|VSXVX<br>UUU<br>UUU<br>SXUTXTTXZT<br>XXT<br>UUU<br>[XZZXXZ<br>UUU<br> <br>|
-|S<br><br>S XU¡XT¡XZ¡XX¡XV¡<br>UUU<br>9^9D7<br>=¢==<br>=¢==<br><br><br><br>|
-|<br>£n¤¥¦h¤ofn¥§¨¤©ª¥¦©hnklik¦hnh¦©«¥lnkj¥llkik¦hªkk¤©fghijk¬ok­©ªoikkn¤¥¦h¤ofn¥§®¯e°±²e§³£´µ£²§³§²e¶±´³£·±´©n¦¤o¸kn«hkn¦¥«¥¥g¥ij¥«h¤hl¦hn¦kgjhl<br>©n«©¦¥«hlp<br>£n¤¥¦h¤ofn¥«kenjkiklkl«k¹knª¥«hllk¦hnl©ªn¥iºg¥i¥¤hl¥g¥ij¥«hl»¥¼k¤©fghijk¬ok­©ªoikkn¤¥¦h¤ofn¥§®¯e°±²e§³£´µ£²§³§²e¶±´³£·±´fºl¤hl½©njkiklkl<br>«©­ki©«hl½¾©njkiklkl«k¹knª¥«hl¸nh¹kn¦©«hl¿¸fknhl¤hl½©njkiklkl¥nj©¦©g¥«hl½¾©njkiklkl¦hnj¥¨©¤©À¥«hlknk¤kÁki¦©¦©h¸¬ok¦hiikghn«knÂghi¥g¤©¦¥¦©Ãn«k¤gi©n¦©g©h«k<br><br><br><br>|
-|<br><br><br><br>«k¹knªhÂm¥¤mkÁki¦©¦©hml©ªo©knjk¿pm£¤mikljhm«km¥g¥ij¥«hlmÄm¥mÅmnhmlkm¦hnl©ªn¥iºp<br>£nm¤¥mgi©fki¥m¦h¤ofn¥m¾h¨¤©ª¥¦©hnklmik¦hnh¦©«¥l¿m¤hlmª¥ljhlmghim©njkiklklmlkm¦hnl©ªn¥iºnmknm¤¥lm¦¥l©¤¤¥lmnÆfkihlm«k¤m»m¥¤m¼Âml©nm©n¦¤o©im¤hlmª¥ljhlm«km­hif¥¤©À¥¦©Ãnm«km«ko«¥l<br>¬okmgok«¥nm«¥ilkmknm¤¥lm«©­kiknjklmhgki¥¦©hnklm­©n¥n¦©ki¥lm¸m¬okmlkiºnm¦hnl©ªn¥«hlmÇnjkªi¥fknjkmknm¤¥m¦¥l©¤¤¥mnÆfkihmÄÈmn©mj¥fgh¦hm¤¥lm«©­kikn¦©¥lm«km¦¥f¨©hm¬okmgok«¥n<br>jknkim¤oª¥imknm¤¥lmhgki¥¦©hnklm«km«ko«¥m«k¤mkÉjki©him¥m¤¥iªhmg¤¥Àhm¸m«km¦iÊ«©jhlm«k¤mkÉjki©hiÂm¤¥lm¦o¥¤klm«k¨kiºnmikª©lji¥ilkmÇnjkªi¥fknjkmknm¤¥m¦¥l©¤¤¥mnÆfkihmËp|
+24/10/2019 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�##$%& 
+Entidad Local: F. Pca. Res. San Gabriel
+
+09-08-067-AV-0011
+
+10.34.251.74
+
+(18623) vaoas-
+
+ANEXO IA1. INTERESES Y RENDIMIENTOS DEVENGADOS EN EL TRIMESTRE (GASTOS)
+
+Importes en euros.
+
+OBLIGACIONES RECONOCIDAS INTERESES
+NETAS DEVENGADOS
+
+1. Intereses de deuda pública (conceptos 300 y 320) 0,00 0,00
+
+2. Intereses de préstamos y otras operaciones financieras (conceptos 310 y 330) 0,00 0,00
+
+3. Intereses de depósitos, fianzas (conceptos 340 y 341) 0,00 0,00
+
+4a. Otros intereses (conceptos 352, 358) 0,00 0,00
+
+4b. Ejecución de avales (concepto 357) 0,00 0,00
+
+4. Otros intereses (conceptos 352, 357, 358) 0,00 0,00
+
+5.Operaciones de intercambio financiero (concepto 353) 0,00 0,00
+sang estos de formalización, emisión, modificación y cancelación (conceptos 301, 311, 321, 0,00
+7. Diferencias de cambio (conceptos 322 y 332) 0,00
+8. Otros gastos financieros (conceptos 309, 319, 329, 339 y 359) 0,00
+
+TOTAL 0,00 0,00
+
+En la columna Obligaciones reconocidas netas se recoge el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS incluyendo en cada apartado los conceptos
+
+indicados.
+
+En la columna de Intereses devengados se consignar para los apartados 1 a 5 el importe que figure en la columna OBLIGACIONES RECONOCIDAS NETAS més los "intereses
+diferidos" (intereses devengados y no vencidos) y menos los "intereses anticipados" (intereses contabilizados en el ejercicio y que correponden, por aplicación del principio de
+
+devengo, al ejercicio siguiente). El resto de apartados 6 a 8 no se consignarà.
+
+En la primera columna (obligaciones reconocidas) los gastos por intereses se consignaràn en las casillas números del 1 al 5, sin incluir los gastos de formalización de deudas
+que puedan darse en las diferentes operaciones financieras y que seràn consignados integramente en la casilla número 6, ni tampoco las diferencias de cambio que puedan
+tener lugar en las operaciones de deuda del exterior a largo plazo y de créditos del exterior, las cuales deberàn registrarse íntegramente en la casilla número 7.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoA1InteresesRendimientosDevengados.aspx
+
+11
 
 <!-- pàgina 28 -->
 
-�� 
+24/10/2019
 
-|�<br><br>'()*+*,-.)/012,3)/1245)/0<br>'.1,64607-*45@0<br>=?;=A;=BC;DE;==><br><br><br>|���<br>6)054/0'.1,646<br>000<br>F80G*480H)/80I4<br>TUSXY<br><br><br><br><br>|�� �<br>)/07-*45)/8092,3<br>.0J4K2,)5<br>SZVTS[Y<br><br><br><br><br>|���<br>)/12)0:0;<br><br>|��<br>'()2*,*,-<br>0<br><br><br>|0<=>?<br><br>LMNOPNQ0<br>RSTSUSTVW<br><br>|
-|---|---|---|---|---|---|
-|D<br><br><br>|\']^_D`8F7a<br><br><br><br>|b^I_\9'H\^I<br><br><br><br>||||
-|^K5,c4*,-.)/H)*-.-*,64/d<br><br><br>|-254'.1,6467-<br><br><br>|*454e4f-26)+.,6<br><br><br>|46)/6)5/<br>|)*1-2dgK<br>|,*-<br>|
-||hijklmno<br><br>|nqnrlkos<br><br>||||
-|'tuvwxwyz0{y|y}u~{xz<br>\_F<br>J'\'HD7_9D90'GDH9D'\90'<br>ID7a9<br>I;==A>>==>;J<br>'H_9]'770E_7D_9bD\D<br>DIHD^\<br>CAC?>>'<br>E'\'JDI0'aDH^0'I_H''<br>CA>A?<br>qpnomnprnomkqlkponpnnqpnojnlpopkkqnoplnk<br>rmkqikpkpommpjklpkopomqmkopjmrkopjlnorjrnomlk<br>klqoikopnqmnoppnijlnoopjopnjnqnqmnopnppjlk<br>klqoikopnqmnoppnijlnoopjospoioikponpnnqpn<br>ks|x}vu~0><br><br><br>===<br>===<br>>>8AA=`<br>qkopqnmopjklppqm<br>opqkospklpmqmkponp<br>jpqmpkpopkik<br>ojnlpopkkqnop|x}vu~0<<br>x}vu~0<br>>>?==<br>===<br>>8>>C=<br>===<br>===<br>===<br>pkppklpnpopomqmoprq<br>nnpnojnlpnpnokonpnpo<br>ppklpnprqnopjopnjn<br>lnkqkopqnmoppklpnprq|x}vu~0B<br>===<br>===<br>===<br>nopqmnlqmno<br>pkkqnoplnk<br>qnqmnopnpkml<br>kqnoppnpkq|x}vu~0C<br><br>==<br><br>==<br><br>==<br>pnponmklpjk<br>qkopqnmopp<br>opiqomlkqno<br>oklkopnqpkoprn|x}vu~0A<br>=<br>===<br>=<br>===<br>=<br>===<br>pk<br>klpnpko<br>pponpmlmnpn<br>pjlmjnppqm|
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2019
 
-    !  "�##$%
-&
+Entidad Local:
 
+09-08-067-AV-0011
+
+F. Pca. Res. San Gabriel
+
+10.34.251.74
+
+(18623) vaoas-
+
+ANEXO IA5. FLUJOS INTERNOS
+
+Obligaciones Reconocidas por la Entidad Local a favor de unidades del sector público
+
+Importes en euros.
+
+ENTIDADES RECEPTORAS NIF CAPITULO 1 CAPITULO 2 CAPITULO 4 CAPITULO 6 CAPITULO 7 CAPITULO 8
+SENGRALITAT, DEPARTAMENT DE 5 00811001-G 0,00 119,00 0,00 0,00 0,00 0,00
+MERITXELL VILAMITJANA
+MASRAMON 47847911E 0,00 1.411,70 0,00 0,00 0,00 0,00
+VENEGAS EDUARDO, DESIREE 47814849B 11.884,05 0,00 0,00 0,00 0,00 0,00
+
+En este cuestionario se deben especificar las obligaciones reconocidas netas por la Entidad Local a favor de las distintas unidades integrantes del sector público (Local,
+Autonómico o Estatal) por los distintos capítulos presupuestarios indicados. Por tanto, se debe especificar el desglose de las obligaciones reconocidas netas a favor de los
+organismos, entes y empresas públicas dependientes de la propia Entidad Local, así como a favor de unidades públicas dependientes de otras administraciones (ya se trate de
+organismos, entes y empresas públicas). Asímismo, se deben especificar las obligaciones reconocidas netas a favor de Fundaciones y de Consorcios en los que participe la Entidad
+
+Local.
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/AnexoASFlujosinternos.aspx
+
+11

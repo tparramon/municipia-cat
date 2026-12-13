@@ -15,13 +15,14 @@
  "resum": {
   "total": 304,
   "pagines": 135,
-  "pagines_text": 33,
+  "pagines_text": 127,
   "documents": 169,
-  "documents_text": 154,
-  "sense_text": 94,
+  "documents_text": 281,
+  "sense_text": 0,
   "errors": 13,
-  "paraules": 1484997,
-  "pagines_pdf": 3431
+  "paraules": 1388529,
+  "pagines_pdf": 3587,
+  "amb_text": 281
  },
  "documents": [
   {
@@ -32,12 +33,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
    "titol": "Acords de Junta de Govern",
    "data": null,
-   "paraules": 0,
+   "paraules": 66,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern.md"
   },
   {
    "classe": "pagina",
@@ -47,7 +48,7 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
    "titol": "Actes administratius amb incidència al domini públic i als serveis públics",
    "data": null,
-   "paraules": 27,
+   "paraules": 61,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -62,12 +63,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "titol": "Actes de Ple",
    "data": null,
-   "paraules": 0,
+   "paraules": 75,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
   },
   {
    "classe": "pagina",
@@ -77,12 +78,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-objecte-de-revisio-en-via-administrativa",
    "titol": "Actes objecte de revisió en via administrativa",
    "data": null,
-   "paraules": 0,
+   "paraules": 22,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-objecte-de-revisio-en-via-administrativa.md"
   },
   {
    "classe": "pagina",
@@ -92,12 +93,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "titol": "Convocatòries de sessions del Ple",
    "data": null,
-   "paraules": 0,
+   "paraules": 39,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
   },
   {
    "classe": "pagina",
@@ -107,12 +108,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius",
    "titol": "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius",
    "data": null,
-   "paraules": 0,
+   "paraules": 52,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius.md"
   },
   {
    "classe": "pagina",
@@ -122,7 +123,7 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
    "titol": "Notícies i opinions sobre les actuacions de govern i de l'oposició",
    "data": null,
-   "paraules": 57,
+   "paraules": 120,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -137,7 +138,7 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
    "titol": "Opinions i propostes dels grups municipals",
    "data": null,
-   "paraules": 32,
+   "paraules": 82,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -152,12 +153,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants",
    "titol": "Resolucions administratives i judicials rellevants",
    "data": null,
-   "paraules": 0,
+   "paraules": 53,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants.md"
   },
   {
    "classe": "pagina",
@@ -167,7 +168,7 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "titol": "Resolucions i decrets",
    "data": null,
-   "paraules": 122,
+   "paraules": 134,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -182,12 +183,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis",
    "titol": "Tauler d'edictes i anuncis",
    "data": null,
-   "paraules": 0,
+   "paraules": 23,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis.md"
   },
   {
    "classe": "pagina",
@@ -197,12 +198,12 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental",
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": null,
-   "paraules": 0,
+   "paraules": 72,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
   },
   {
    "classe": "pagina",
@@ -212,12 +213,12 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
    "titol": "Instruments de descripció documental",
    "data": null,
-   "paraules": 0,
+   "paraules": 105,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental.md"
   },
   {
    "classe": "pagina",
@@ -227,7 +228,7 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
    "titol": "Quadre de classificació documental",
    "data": null,
-   "paraules": 119,
+   "paraules": 329,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -242,12 +243,12 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents",
    "titol": "Registre d'eliminació de documents",
    "data": null,
-   "paraules": 0,
+   "paraules": 113,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md"
   },
   {
    "classe": "pagina",
@@ -272,12 +273,12 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "titol": "Calendari i padrons fiscals",
    "data": null,
-   "paraules": 0,
+   "paraules": 30,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals.md"
   },
   {
    "classe": "pagina",
@@ -302,12 +303,12 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "titol": "Estatuts",
    "data": null,
-   "paraules": 0,
+   "paraules": 25,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts.md"
   },
   {
    "classe": "pagina",
@@ -332,12 +333,12 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "titol": "Ordenances fiscals",
    "data": null,
-   "paraules": 0,
+   "paraules": 22,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
   },
   {
    "classe": "pagina",
@@ -347,12 +348,12 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "titol": "Ordenances reguladores i reglaments",
    "data": null,
-   "paraules": 0,
+   "paraules": 31,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
   },
   {
    "classe": "pagina",
@@ -362,7 +363,7 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
    "titol": "Plans i programes destacats sobre les polítiques públiques",
    "data": null,
-   "paraules": 520,
+   "paraules": 570,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -377,12 +378,12 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals",
    "titol": "Plecs de clàusules generals",
    "data": null,
-   "paraules": 0,
+   "paraules": 27,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals.md"
   },
   {
    "classe": "pagina",
@@ -392,12 +393,12 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius",
    "titol": "Tipus impositius",
    "data": null,
-   "paraules": 0,
+   "paraules": 24,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius.md"
   },
   {
    "classe": "pagina",
@@ -407,12 +408,12 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
    "titol": "Estudis d'impacte ambiental i paisatgístic",
    "data": null,
-   "paraules": 0,
+   "paraules": 74,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic.md"
   },
   {
    "classe": "pagina",
@@ -422,12 +423,12 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme",
    "titol": "Informació geogràfica d'urbanisme",
    "data": null,
-   "paraules": 0,
+   "paraules": 29,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme.md"
   },
   {
    "classe": "pagina",
@@ -437,12 +438,12 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
    "titol": "Normativa d'urbanisme",
    "data": null,
-   "paraules": 0,
+   "paraules": 32,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme.md"
   },
   {
    "classe": "pagina",
@@ -452,12 +453,12 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic",
    "titol": "Planejament urbanístic",
    "data": null,
-   "paraules": 0,
+   "paraules": 67,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic.md"
   },
   {
    "classe": "pagina",
@@ -467,12 +468,12 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme",
    "titol": "Plans territorials d'urbanisme",
    "data": null,
-   "paraules": 0,
+   "paraules": 36,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
   },
   {
    "classe": "pagina",
@@ -482,12 +483,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
    "titol": "Ajuts atorgats",
    "data": null,
-   "paraules": 0,
+   "paraules": 42,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats.md"
   },
   {
    "classe": "pagina",
@@ -497,7 +498,7 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
    "titol": "Convenis de col·laboració",
    "data": null,
-   "paraules": 11,
+   "paraules": 59,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -512,12 +513,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
    "titol": "Convenis urbanístics",
    "data": null,
-   "paraules": 0,
+   "paraules": 22,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics.md"
   },
   {
    "classe": "pagina",
@@ -527,12 +528,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
    "titol": "Convocatòries de subvencions i ajuts",
    "data": null,
-   "paraules": 0,
+   "paraules": 23,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts.md"
   },
   {
    "classe": "pagina",
@@ -542,12 +543,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--informacio-de-l-execucio-dels-convenis",
    "titol": "Informació de l'execució dels convenis",
    "data": null,
-   "paraules": 0,
+   "paraules": 34,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--informacio-de-l-execucio-dels-convenis.md"
   },
   {
    "classe": "pagina",
@@ -557,12 +558,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--retribucio-de-les-persones-directives-beneficiaries-de-subvencions",
    "titol": "Retribució de les persones directives beneficiàries de subvencions",
    "data": null,
-   "paraules": 0,
+   "paraules": 35,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--retribucio-de-les-persones-directives-beneficiaries-de-subvencions.md"
   },
   {
    "classe": "pagina",
@@ -572,12 +573,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
    "titol": "Subvencions atorgades",
    "data": null,
-   "paraules": 0,
+   "paraules": 36,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades.md"
   },
   {
    "classe": "pagina",
@@ -587,12 +588,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--consultes-mes-frequents-sobre-contractacio",
    "titol": "Consultes més freqüents sobre contractació",
    "data": null,
-   "paraules": 0,
+   "paraules": 21,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--consultes-mes-frequents-sobre-contractacio.md"
   },
   {
    "classe": "pagina",
@@ -602,12 +603,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--criteris-interpretatius-de-contractacio",
    "titol": "Criteris interpretatius de contractació",
    "data": null,
-   "paraules": 0,
+   "paraules": 23,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--criteris-interpretatius-de-contractacio.md"
   },
   {
    "classe": "pagina",
@@ -617,12 +618,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment",
    "titol": "Informe de contractes adjudicats segons el procediment",
    "data": null,
-   "paraules": 0,
+   "paraules": 42,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment.md"
   },
   {
    "classe": "pagina",
@@ -632,12 +633,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio",
    "titol": "Òrgans de contractació",
    "data": null,
-   "paraules": 0,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio.md"
   },
   {
    "classe": "pagina",
@@ -647,12 +648,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--personal-adscrit-pels-concessionaris-i-retribucions",
    "titol": "Personal adscrit pels concessionaris i retribucions",
    "data": null,
-   "paraules": 0,
+   "paraules": 37,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--personal-adscrit-pels-concessionaris-i-retribucions.md"
   },
   {
    "classe": "pagina",
@@ -662,12 +663,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-d-empreses-classificades",
    "titol": "Registre d'empreses classificades",
    "data": null,
-   "paraules": 0,
+   "paraules": 34,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-d-empreses-classificades.md"
   },
   {
    "classe": "pagina",
@@ -677,12 +678,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-de-licitadors",
    "titol": "Registre de licitadors",
    "data": null,
-   "paraules": 0,
+   "paraules": 23,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-de-licitadors.md"
   },
   {
    "classe": "pagina",
@@ -692,7 +693,7 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
    "titol": "Resolucions de recursos, actes de desistiment, renúncia i resolució de contractes",
    "data": null,
-   "paraules": 11,
+   "paraules": 52,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -722,12 +723,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
    "titol": "Licitacions en tràmit (perfil de contractant)",
    "data": null,
-   "paraules": 0,
+   "paraules": 53,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant.md"
   },
   {
    "classe": "pagina",
@@ -737,12 +738,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--modificacions-de-contractes",
    "titol": "Modificacions de contractes",
    "data": null,
-   "paraules": 0,
+   "paraules": 37,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--modificacions-de-contractes.md"
   },
   {
    "classe": "pagina",
@@ -752,12 +753,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
    "titol": "Registre de factures",
    "data": null,
-   "paraules": 0,
+   "paraules": 63,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures.md"
   },
   {
    "classe": "pagina",
@@ -767,12 +768,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics",
    "titol": "Relació de contractes adjudicats (històrics)",
    "data": null,
-   "paraules": 0,
+   "paraules": 29,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics.md"
   },
   {
    "classe": "pagina",
@@ -782,12 +783,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
    "titol": "Relació de contractes menors (històric)",
    "data": null,
-   "paraules": 0,
+   "paraules": 70,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic.md"
   },
   {
    "classe": "pagina",
@@ -797,7 +798,7 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
    "titol": "Relació de proveïdors, adjudicataris i/o contractistes",
    "data": null,
-   "paraules": 30,
+   "paraules": 95,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -812,12 +813,12 @@
    "id": "pagina--gestio-economica--gestio-economica--auditories-de-comptes",
    "titol": "Auditories de comptes",
    "data": null,
-   "paraules": 0,
+   "paraules": 53,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--auditories-de-comptes.md"
   },
   {
    "classe": "pagina",
@@ -827,12 +828,12 @@
    "id": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
    "titol": "Cost efectiu dels serveis",
    "data": null,
-   "paraules": 0,
+   "paraules": 70,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis.md"
   },
   {
    "classe": "pagina",
@@ -842,12 +843,12 @@
    "id": "pagina--gestio-economica--gestio-economica--endeutament",
    "titol": "Endeutament",
    "data": null,
-   "paraules": 0,
+   "paraules": 26,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--endeutament.md"
   },
   {
    "classe": "pagina",
@@ -857,7 +858,7 @@
    "id": "pagina--gestio-economica--gestio-economica--indicadors-de-gestio-economica",
    "titol": "Indicadors de gestió econòmica",
    "data": null,
-   "paraules": 38,
+   "paraules": 82,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -887,7 +888,7 @@
    "id": "pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni",
    "titol": "Informació relativa a la gestió del patrimoni",
    "data": null,
-   "paraules": 21,
+   "paraules": 68,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -902,7 +903,7 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
    "titol": "Inventari de béns mobles de valor històric i artístic",
    "data": null,
-   "paraules": 21,
+   "paraules": 48,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -917,7 +918,7 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
    "titol": "Inventari de vehicles oficials",
    "data": null,
-   "paraules": 21,
+   "paraules": 88,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -932,7 +933,7 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
    "titol": "Inventari general del patrimoni",
    "data": null,
-   "paraules": 21,
+   "paraules": 47,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -947,7 +948,7 @@
    "id": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
    "titol": "Compliment dels objectius d’estabilitat pressupostària",
    "data": null,
-   "paraules": 347,
+   "paraules": 389,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -962,12 +963,12 @@
    "id": "pagina--gestio-economica--pressupost--compte-general",
    "titol": "Compte general",
    "data": null,
-   "paraules": 0,
+   "paraules": 41,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--compte-general.md"
   },
   {
    "classe": "pagina",
@@ -977,7 +978,7 @@
    "id": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
    "titol": "Execució pressupostària trimestral",
    "data": null,
-   "paraules": 537,
+   "paraules": 569,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -992,7 +993,7 @@
    "id": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
    "titol": "Informació de les campanyes institucionals",
    "data": null,
-   "paraules": 163,
+   "paraules": 194,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1007,12 +1008,12 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
    "titol": "Liquidació del pressupost",
    "data": null,
-   "paraules": 0,
+   "paraules": 54,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost.md"
   },
   {
    "classe": "pagina",
@@ -1022,12 +1023,12 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
    "data": null,
-   "paraules": 0,
+   "paraules": 54,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1037,12 +1038,12 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
    "data": null,
-   "paraules": 0,
+   "paraules": 54,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa.md"
   },
   {
    "classe": "pagina",
@@ -1052,12 +1053,12 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
    "data": null,
-   "paraules": 0,
+   "paraules": 54,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1067,12 +1068,12 @@
    "id": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "titol": "Modificació de pressupostos",
    "data": null,
-   "paraules": 0,
+   "paraules": 36,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--modificacio-de-pressupostos.md"
   },
   {
    "classe": "pagina",
@@ -1082,12 +1083,12 @@
    "id": "pagina--gestio-economica--pressupost--pressupost",
    "titol": "Pressupost",
    "data": null,
-   "paraules": 0,
+   "paraules": 41,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost.md"
   },
   {
    "classe": "pagina",
@@ -1097,12 +1098,12 @@
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
    "data": null,
-   "paraules": 0,
+   "paraules": 41,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1112,7 +1113,7 @@
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
    "data": null,
-   "paraules": 11,
+   "paraules": 52,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1127,12 +1128,12 @@
    "id": "pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
    "data": null,
-   "paraules": 0,
+   "paraules": 41,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1142,7 +1143,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
    "titol": "Codi de conducta dels alts càrrecs i de bon govern",
    "data": null,
-   "paraules": 17,
+   "paraules": 74,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1157,7 +1158,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--registre-de-grups-d-interes",
    "titol": "Registre de grups d'interès",
    "data": null,
-   "paraules": 120,
+   "paraules": 155,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1172,12 +1173,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--alliberats-sindicals",
    "titol": "Alliberats/ades sindicals",
    "data": null,
-   "paraules": 0,
+   "paraules": 32,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--alliberats-sindicals.md"
   },
   {
    "classe": "pagina",
@@ -1187,7 +1188,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
    "titol": "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical",
    "data": null,
-   "paraules": 56,
+   "paraules": 75,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1202,7 +1203,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "titol": "Convocatòries de personal",
    "data": null,
-   "paraules": 13,
+   "paraules": 53,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1217,12 +1218,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
    "titol": "Llistes de personal per cada procés de formació i/o promoció",
    "data": null,
-   "paraules": 0,
+   "paraules": 30,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio.md"
   },
   {
    "classe": "pagina",
@@ -1232,12 +1233,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
    "titol": "Plantilla d'empleats públics",
    "data": null,
-   "paraules": 0,
+   "paraules": 49,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics.md"
   },
   {
    "classe": "pagina",
@@ -1247,12 +1248,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
    "titol": "Relació de contractes temporals i d'interinatge",
    "data": null,
-   "paraules": 0,
+   "paraules": 20,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge.md"
   },
   {
    "classe": "pagina",
@@ -1262,7 +1263,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
    "titol": "Relació de llocs de treball (RLT)",
    "data": null,
-   "paraules": 7,
+   "paraules": 86,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1277,12 +1278,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
    "titol": "Resolucions sobre el règim d'incompatibilitats dels empleats públics",
    "data": null,
-   "paraules": 0,
+   "paraules": 19,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics.md"
   },
   {
    "classe": "pagina",
@@ -1292,12 +1293,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa",
    "titol": "Responsable de comunicació/premsa",
    "data": null,
-   "paraules": 0,
+   "paraules": 53,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md"
   },
   {
    "classe": "pagina",
@@ -1307,12 +1308,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
    "titol": "Resultats de les convocatòries de personal",
    "data": null,
-   "paraules": 0,
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal.md"
   },
   {
    "classe": "pagina",
@@ -1322,7 +1323,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "titol": "Retribucions, indemnitzacions i dietes dels empleats públics",
    "data": null,
-   "paraules": 272,
+   "paraules": 297,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1337,12 +1338,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens",
    "titol": "Tècnics/es de l'ens",
    "data": null,
-   "paraules": 0,
+   "paraules": 49,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
   },
   {
    "classe": "pagina",
@@ -1352,12 +1353,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-d-activitats",
    "titol": "Agenda d'activitats",
    "data": null,
-   "paraules": 0,
+   "paraules": 44,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-d-activitats.md"
   },
   {
    "classe": "pagina",
@@ -1367,12 +1368,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs",
    "titol": "Agenda institucional dels alts càrrecs",
    "data": null,
-   "paraules": 0,
+   "paraules": 32,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs.md"
   },
   {
    "classe": "pagina",
@@ -1397,12 +1398,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-estadistiques",
    "titol": "Dades estadístiques",
    "data": null,
-   "paraules": 0,
+   "paraules": 27,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-estadistiques.md"
   },
   {
    "classe": "pagina",
@@ -1412,12 +1413,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens",
    "titol": "Dades generals de l'ens",
    "data": null,
-   "paraules": 0,
+   "paraules": 42,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens.md"
   },
   {
    "classe": "pagina",
@@ -1427,12 +1428,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal",
    "titol": "Informació del terme municipal",
    "data": null,
-   "paraules": 0,
+   "paraules": 30,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
   },
   {
    "classe": "pagina",
@@ -1442,12 +1443,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi",
    "titol": "Informació històrica sobre el municipi",
    "data": null,
-   "paraules": 0,
+   "paraules": 56,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi.md"
   },
   {
    "classe": "pagina",
@@ -1457,12 +1458,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
    "titol": "Organigrama de l'ens",
    "data": null,
-   "paraules": 0,
+   "paraules": 40,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md"
   },
   {
    "classe": "pagina",
@@ -1472,12 +1473,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part",
    "titol": "Organismes dels que forma part",
    "data": null,
-   "paraules": 0,
+   "paraules": 34,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part.md"
   },
   {
    "classe": "pagina",
@@ -1487,12 +1488,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats",
    "titol": "Organismes dependents o vinculats",
    "data": null,
-   "paraules": 0,
+   "paraules": 31,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats.md"
   },
   {
    "classe": "pagina",
@@ -1502,12 +1503,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-que-el-formen",
    "titol": "Organismes que el formen",
    "data": null,
-   "paraules": 0,
+   "paraules": 28,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-que-el-formen.md"
   },
   {
    "classe": "pagina",
@@ -1532,7 +1533,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": null,
-   "paraules": 15,
+   "paraules": 89,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1547,12 +1548,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes",
    "titol": "Càrrecs electes",
    "data": null,
-   "paraules": 0,
+   "paraules": 34,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes.md"
   },
   {
    "classe": "pagina",
@@ -1562,12 +1563,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "titol": "Cartipàs: organització política",
    "data": null,
-   "paraules": 0,
+   "paraules": 47,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica.md"
   },
   {
    "classe": "pagina",
@@ -1577,12 +1578,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals",
    "titol": "Grups polítics/municipals",
    "data": null,
-   "paraules": 0,
+   "paraules": 35,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals.md"
   },
   {
    "classe": "pagina",
@@ -1592,12 +1593,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
    "titol": "Òrgans de govern i funcions",
    "data": null,
-   "paraules": 0,
+   "paraules": 32,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions.md"
   },
   {
    "classe": "pagina",
@@ -1607,12 +1608,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "titol": "Resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu",
    "data": null,
-   "paraules": 0,
+   "paraules": 44,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu.md"
   },
   {
    "classe": "pagina",
@@ -1622,12 +1623,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
    "titol": "Delegat/da de Protecció de Dades",
    "data": null,
-   "paraules": 0,
+   "paraules": 78,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
   },
   {
    "classe": "pagina",
@@ -1637,12 +1638,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
    "data": null,
-   "paraules": 0,
+   "paraules": 96,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md"
   },
   {
    "classe": "pagina",
@@ -1652,12 +1653,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
    "titol": "Registre de les activitats de tractament de dades personals",
    "data": null,
-   "paraules": 0,
+   "paraules": 63,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md"
   },
   {
    "classe": "pagina",
@@ -1667,12 +1668,12 @@
    "id": "pagina--participacio--agenda-i-activitats-de-les-associacions",
    "titol": "Agenda i activitats de les associacions",
    "data": null,
-   "paraules": 0,
+   "paraules": 34,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--participacio--agenda-i-activitats-de-les-associacions.md"
   },
   {
    "classe": "pagina",
@@ -1682,7 +1683,7 @@
    "id": "pagina--participacio--consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
    "titol": "Consultes més freqüents rebudes per la ciutadania o organitzacions",
    "data": null,
-   "paraules": 171,
+   "paraules": 210,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1697,12 +1698,12 @@
    "id": "pagina--participacio--directori-d-associacions-i-entitats",
    "titol": "Directori d'associacions i entitats",
    "data": null,
-   "paraules": 0,
+   "paraules": 70,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--participacio--directori-d-associacions-i-entitats.md"
   },
   {
    "classe": "pagina",
@@ -1712,7 +1713,7 @@
    "id": "pagina--participacio--espais-de-participacio-ciutadana",
    "titol": "Espais de participació ciutadana",
    "data": null,
-   "paraules": 189,
+   "paraules": 239,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1727,7 +1728,7 @@
    "id": "pagina--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana",
    "titol": "Normativa, reglaments i directrius de participació ciutadana",
    "data": null,
-   "paraules": 7,
+   "paraules": 73,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1742,7 +1743,7 @@
    "id": "pagina--participacio--processos-participatius-en-tramit",
    "titol": "Processos participatius en tràmit",
    "data": null,
-   "paraules": 27,
+   "paraules": 77,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1757,7 +1758,7 @@
    "id": "pagina--participacio--xarxes-socials",
    "titol": "Xarxes socials",
    "data": null,
-   "paraules": 4,
+   "paraules": 71,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1772,7 +1773,7 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-les-politiques-publiques",
    "titol": "Avaluacions de les polítiques públiques",
    "data": null,
-   "paraules": 35,
+   "paraules": 61,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1787,12 +1788,12 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-qualitat-dels-serveis-publics",
    "titol": "Avaluacions de qualitat dels serveis públics",
    "data": null,
-   "paraules": 0,
+   "paraules": 37,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-qualitat-dels-serveis-publics.md"
   },
   {
    "classe": "pagina",
@@ -1802,7 +1803,7 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis",
    "titol": "Incidències de serveis",
    "data": null,
-   "paraules": 15,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1817,7 +1818,7 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-transit",
    "titol": "Incidències de trànsit",
    "data": null,
-   "paraules": 22,
+   "paraules": 85,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1847,12 +1848,12 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--informacio-de-contaminacio-de-l-aire",
    "titol": "Informació de la contaminació de l'aire",
    "data": null,
-   "paraules": 0,
+   "paraules": 51,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--informacio-de-contaminacio-de-l-aire.md"
   },
   {
    "classe": "pagina",
@@ -1862,12 +1863,12 @@
    "id": "pagina--serveis-i-tramits--serveis--atencio-ciutadana",
    "titol": "Atenció ciutadana",
    "data": null,
-   "paraules": 0,
+   "paraules": 35,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--serveis--atencio-ciutadana.md"
   },
   {
    "classe": "pagina",
@@ -1877,12 +1878,12 @@
    "id": "pagina--serveis-i-tramits--serveis--calendari-dies-inhabils",
    "titol": "Calendari dies inhàbils",
    "data": null,
-   "paraules": 0,
+   "paraules": 58,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--serveis--calendari-dies-inhabils.md"
   },
   {
    "classe": "pagina",
@@ -1892,12 +1893,12 @@
    "id": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
    "titol": "Catàleg i cartes de serveis",
    "data": null,
-   "paraules": 0,
+   "paraules": 55,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis.md"
   },
   {
    "classe": "pagina",
@@ -1907,12 +1908,12 @@
    "id": "pagina--serveis-i-tramits--serveis--equipaments-municipals",
    "titol": "Equipaments municipals",
    "data": null,
-   "paraules": 0,
+   "paraules": 37,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--serveis--equipaments-municipals.md"
   },
   {
    "classe": "pagina",
@@ -1922,12 +1923,12 @@
    "id": "pagina--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments",
    "titol": "Catàleg de tràmits i procediments",
    "data": null,
-   "paraules": 0,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments.md"
   },
   {
    "classe": "pagina",
@@ -1937,12 +1938,12 @@
    "id": "pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada",
    "titol": "El meu espai personal",
    "data": null,
-   "paraules": 0,
+   "paraules": 47,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada.md"
   },
   {
    "classe": "pagina",
@@ -1952,12 +1953,12 @@
    "id": "pagina--serveis-i-tramits--tramits--factures-electroniques",
    "titol": "Factures electròniques",
    "data": null,
-   "paraules": 0,
+   "paraules": 65,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--factures-electroniques.md"
   },
   {
    "classe": "pagina",
@@ -1967,12 +1968,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 0,
+   "paraules": 234,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
   },
   {
    "classe": "pagina",
@@ -1982,12 +1983,12 @@
    "id": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
    "titol": "Gestió tributària",
    "data": null,
-   "paraules": 0,
+   "paraules": 73,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--gestio-tributaria.md"
   },
   {
    "classe": "pagina",
@@ -1997,12 +1998,12 @@
    "id": "pagina--serveis-i-tramits--tramits--instancia-generica",
    "titol": "Instància genèrica",
    "data": null,
-   "paraules": 0,
+   "paraules": 74,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--instancia-generica.md"
   },
   {
    "classe": "pagina",
@@ -2012,12 +2013,12 @@
    "id": "pagina--serveis-i-tramits--tramits--notificacions-electroniques",
    "titol": "Notificacions electròniques",
    "data": null,
-   "paraules": 0,
+   "paraules": 63,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--notificacions-electroniques.md"
   },
   {
    "classe": "pagina",
@@ -2027,12 +2028,12 @@
    "id": "pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica",
    "titol": "Sol·licitud d'accés a la informació pública",
    "data": null,
-   "paraules": 0,
+   "paraules": 66,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica.md"
   },
   {
    "classe": "pagina",
@@ -2042,12 +2043,12 @@
    "id": "pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes",
    "titol": "Suggeriments, queixes i propostes",
    "data": null,
-   "paraules": 0,
+   "paraules": 21,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--99e593",
@@ -2298,13 +2299,16 @@
    "data": null,
    "pdf": "https://www.centelles.cat/viure/benestar-i-salut/docs/salut/pla-prevencio-drogues.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 7619,
+   "paraules": 7640,
    "pagines": 25,
-   "extraccio": "text-natiu",
-   "sha256": "bea6d4d67810d183b654de429c8fc6d224b3c09e8cd0364215e77a05e62a566b",
+   "extraccio": "mixt",
+   "sha256": "bea6d4d67810d183",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--797c83.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--797c83.md",
+   "pagines_text": 25,
+   "finestra": null,
+   "error": "2 de 25 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--ae269a",
@@ -2439,13 +2443,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/7286647/pla-director-clavegueram-planols.pdf/dbd26204-81cf-44bb-a19a-f8256f433b31",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 20169,
+   "paraules": 12992,
    "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "f06c0ceb538680727c85ec5a50b05d24ab26251e4bc1e4d13fdd65c62942128b",
+   "extraccio": "mixt",
+   "sha256": "f06c0ceb53868072",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7fcefb.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7fcefb.md",
+   "pagines_text": 27,
+   "finestra": null,
+   "error": "17 de 27 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--cf5aff",
@@ -2746,13 +2753,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2022.pdf/26f07da2-392b-4cfe-a4f7-066e16fb992d",
    "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
-   "paraules": 23177,
+   "paraules": 17890,
    "pagines": 39,
-   "extraccio": "text-natiu",
-   "sha256": "44ebcbf02bc42f2179c40ef3d22eaed7cfd7538c9f653078f1f786f1521040c9",
+   "extraccio": "mixt",
+   "sha256": "44ebcbf02bc42f21",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--c631f0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--c631f0.md",
+   "pagines_text": 38,
+   "finestra": null,
+   "error": "33 de 39 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--a44fa0",
@@ -2764,13 +2774,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3t_trimestre2022.pdf/c6928381-e2bb-4f6c-aafb-b2242a5b1c75",
    "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
-   "paraules": 19571,
+   "paraules": 14728,
    "pagines": 33,
-   "extraccio": "text-natiu",
-   "sha256": "9ea7efc4e1f554c3384d43687a9b8fa4d0cda62b088dd0f1716eb7eec07359e9",
+   "extraccio": "mixt",
+   "sha256": "9ea7efc4e1f554c3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--a44fa0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--a44fa0.md",
+   "pagines_text": 32,
+   "finestra": null,
+   "error": "29 de 33 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--b8f4db",
@@ -2782,13 +2795,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2022.pdf/40c56b0b-eb7a-4c86-8daa-e4f5d02c14d1",
    "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
-   "paraules": 19092,
+   "paraules": 14548,
    "pagines": 33,
-   "extraccio": "text-natiu",
-   "sha256": "ee0d0a2f8dd3e022e8607f1b890939de1f706edca3e77efb7b047bb0f9130a3b",
+   "extraccio": "mixt",
+   "sha256": "ee0d0a2f8dd3e022",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--b8f4db.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--b8f4db.md",
+   "pagines_text": 32,
+   "finestra": null,
+   "error": "29 de 33 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--ee6e91",
@@ -2800,13 +2816,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2022.pdf/7cbb57ef-b8fb-4879-a94f-3b2cb446e81f",
    "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
-   "paraules": 21037,
+   "paraules": 15463,
    "pagines": 35,
-   "extraccio": "text-natiu",
-   "sha256": "7d790c9486f5fbf661cb745bb8f3fbf298f9726a61e4d172e837a72e25ab8d7b",
+   "extraccio": "mixt",
+   "sha256": "7d790c9486f5fbf6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--ee6e91.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--ee6e91.md",
+   "pagines_text": 34,
+   "finestra": null,
+   "error": "31 de 35 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--924ba3",
@@ -3039,13 +3058,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458560/3trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/08148a8a-53c6-4672-a9b6-b0b778969282",
    "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
-   "paraules": 459,
+   "paraules": 369,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b57e11d70de424198e15e95171ece39a8b5b916e12e2a06f0cea8cc8bd77561a",
+   "extraccio": "ocr",
+   "sha256": "b57e11d70de42419",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--f3b85d.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--f3b85d.md",
+   "pagines_text": 1,
+   "finestra": null,
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--1b890c",
@@ -3057,13 +3079,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458560/2trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/7a8b0ca3-c541-434a-b6be-10c92e409a60",
    "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
-   "paraules": 437,
+   "paraules": 347,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ba0f803a5863877f97450f31ed5c83c9463a4f3969c3dce6f08180b39477358a",
+   "extraccio": "ocr",
+   "sha256": "ba0f803a5863877f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--1b890c.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--1b890c.md",
+   "pagines_text": 1,
+   "finestra": null,
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--ad6a19",
@@ -3075,13 +3100,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458560/1trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/8a7f776f-d28f-4925-ba82-2b7e7bf5998e",
    "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
-   "paraules": 438,
+   "paraules": 346,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3c68ff443ecdd0507d9d03c53e0859d07766684e118d08bb74d41bd9211677dc",
+   "extraccio": "ocr",
+   "sha256": "3c68ff443ecdd050",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--ad6a19.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--ad6a19.md",
+   "pagines_text": 1,
+   "finestra": null,
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--de800a",
@@ -3684,13 +3712,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3r_trimestre2021.pdf/8baf827c-9d6c-498a-8128-719ed503855b",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 16362,
+   "paraules": 16407,
    "pagines": 32,
-   "extraccio": "text-natiu",
-   "sha256": "9f2a255b783e0a834abed2fc50307d14c21ecb708d5c8925def2b8902b22445a",
+   "extraccio": "mixt",
+   "sha256": "9f2a255b783e0a83",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--fabfb8.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--fabfb8.md",
+   "pagines_text": 32,
+   "finestra": null,
+   "error": "7 de 32 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0ead8b",
@@ -3702,13 +3733,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2021.pdf/0f55f290-cd49-4263-9b55-cb132545cadc",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 16457,
+   "paraules": 16471,
    "pagines": 34,
-   "extraccio": "text-natiu",
-   "sha256": "e0cd391eda521d1516c42490f1a3dc3f42f3299ab9d5d84f0a7d79c6ea872568",
+   "extraccio": "mixt",
+   "sha256": "e0cd391eda521d15",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0ead8b.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0ead8b.md",
+   "pagines_text": 34,
+   "finestra": null,
+   "error": "7 de 34 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c2e568",
@@ -3720,13 +3754,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2021.pdf/8c1b0d8b-7bd4-4d93-89e0-979f3e9bb4b2",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 16358,
+   "paraules": 16449,
    "pagines": 33,
-   "extraccio": "text-natiu",
-   "sha256": "d2c09606bb175a9166729d236dc71f8fd81604ef1f1a8073c5953015987e6b13",
+   "extraccio": "mixt",
+   "sha256": "d2c09606bb175a91",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c2e568.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c2e568.md",
+   "pagines_text": 33,
+   "finestra": null,
+   "error": "7 de 33 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e2040f",
@@ -3756,13 +3793,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2020.pdf/6b9f3776-9cb9-4982-913b-3024c6a8926b",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 14992,
+   "paraules": 14999,
    "pagines": 30,
-   "extraccio": "text-natiu",
-   "sha256": "c7e65e107f67f65d23181c9bc05e3b201c6ef926777ed9aff3e6402d1cf0aa54",
+   "extraccio": "mixt",
+   "sha256": "c7e65e107f67f65d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--53c1af.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--53c1af.md",
+   "pagines_text": 30,
+   "finestra": null,
+   "error": "6 de 30 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--694995",
@@ -3774,13 +3814,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2020.pdf/cee7e12a-97af-4119-ab8b-c30245e08985",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 14989,
+   "paraules": 14991,
    "pagines": 30,
-   "extraccio": "text-natiu",
-   "sha256": "eeebf6e98a5f986596b31fdded624354090f55e9ad8dccc6f0dd9c168a6ecd1f",
+   "extraccio": "mixt",
+   "sha256": "eeebf6e98a5f9865",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--694995.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--694995.md",
+   "pagines_text": 30,
+   "finestra": null,
+   "error": "5 de 30 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d59dce",
@@ -3792,13 +3835,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2019.pdf/61bf33f3-24b0-44d9-9bad-e81eb1f91e48",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 18286,
+   "paraules": 18087,
    "pagines": 38,
-   "extraccio": "text-natiu",
-   "sha256": "2f51e3506f480033fc429364aab1b0d9958123a86b95dde26bdd93ad6761974b",
+   "extraccio": "mixt",
+   "sha256": "2f51e3506f480033",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d59dce.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d59dce.md",
+   "pagines_text": 38,
+   "finestra": null,
+   "error": "9 de 38 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--34b7dd",
@@ -3810,13 +3856,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3r_trimestre2019.pdf/d52095c3-4f81-4f30-8cc2-02898307afe6",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 26182,
+   "paraules": 17431,
    "pagines": 36,
-   "extraccio": "text-natiu",
-   "sha256": "b4de12040a4e20fd15972e3024394cb5a49b21c8cecd6fe807dfb989229e767b",
+   "extraccio": "mixt",
+   "sha256": "b4de12040a4e20fd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--34b7dd.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--34b7dd.md",
+   "pagines_text": 36,
+   "finestra": null,
+   "error": "33 de 36 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--56a17e",
@@ -3828,13 +3877,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2019.pdf/e58ae8b3-3bad-4b64-94f0-c47600d7adac",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 23425,
+   "paraules": 15894,
    "pagines": 31,
-   "extraccio": "text-natiu",
-   "sha256": "ab6fa8d36e135dbd378b100dc708f8e7e560333fc414d7209614ba1927cb8fe0",
+   "extraccio": "mixt",
+   "sha256": "ab6fa8d36e135dbd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--56a17e.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--56a17e.md",
+   "pagines_text": 31,
+   "finestra": null,
+   "error": "28 de 31 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ab4cba",
@@ -3846,13 +3898,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/ajuntament_1r_trimestre2019.pdf/78e0a412-8e23-4b96-82fc-e9e06b6a0a72",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 23546,
+   "paraules": 15502,
    "pagines": 32,
-   "extraccio": "text-natiu",
-   "sha256": "1250891765426723003dbd0704045b66c9becfbc59ac510990251ce41a554409",
+   "extraccio": "mixt",
+   "sha256": "1250891765426723",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ab4cba.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ab4cba.md",
+   "pagines_text": 32,
+   "finestra": null,
+   "error": "29 de 32 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d4fe2a",
@@ -4235,13 +4290,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2022.pdf/dd856a99-9c0d-4616-a77f-1e7466cfb152",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 17734,
+   "paraules": 11074,
    "pagines": 30,
-   "extraccio": "text-natiu",
-   "sha256": "69adc283a8000b8f8759d5e4a0c02334550b7c02b7066c4b75d903d9ad13fd42",
+   "extraccio": "mixt",
+   "sha256": "69adc283a8000b8f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8a0c52.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8a0c52.md",
+   "pagines_text": 29,
+   "finestra": null,
+   "error": "26 de 30 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--039a60",
@@ -4253,13 +4311,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2022.pdf/2a4249c8-7a9f-4545-9b77-ef1c3edd6ad9",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 16171,
+   "paraules": 10228,
    "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "4e50810893c7bf6a51747e989c47c7d13faaa25a209712d91b7174d234fd1d7e",
+   "extraccio": "mixt",
+   "sha256": "4e50810893c7bf6a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--039a60.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--039a60.md",
+   "pagines_text": 26,
+   "finestra": null,
+   "error": "24 de 27 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4f6273",
@@ -4271,13 +4332,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2022.pdf/e4dbef66-bd2c-4829-8b01-667c27f6e825",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 16190,
+   "paraules": 10011,
    "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "8ded8b89b468379ebb372e08881fe2d5c9ea59d048c1fc9a222ae6104d051434",
+   "extraccio": "mixt",
+   "sha256": "8ded8b89b468379e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4f6273.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4f6273.md",
+   "pagines_text": 26,
+   "finestra": null,
+   "error": "24 de 27 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0f5a1f",
@@ -4289,13 +4353,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_1r_trimestre2022.pdf/4a9dd584-cad7-473c-a96d-5b57fae0423f",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 14395,
+   "paraules": 9300,
    "pagines": 25,
-   "extraccio": "text-natiu",
-   "sha256": "0341f9337d71fdcd71d26f40c304b706a5440e5b8c976b24493992b26da8a623",
+   "extraccio": "mixt",
+   "sha256": "0341f9337d71fdcd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0f5a1f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0f5a1f.md",
+   "pagines_text": 24,
+   "finestra": null,
+   "error": "22 de 25 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8c4015",
@@ -4326,13 +4393,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2021.pdf/1b15caf6-7387-4019-9425-b12353c446c2",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 11511,
+   "paraules": 11575,
    "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "862e0bebc1b288847ef26599159ab4f90f49137cd138a24cf464d79b34a37304",
+   "extraccio": "mixt",
+   "sha256": "862e0bebc1b28884",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--89a015.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--89a015.md",
+   "pagines_text": 27,
+   "finestra": null,
+   "error": "5 de 27 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5bea68",
@@ -4344,13 +4414,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2021.pdf/01fd5c2f-0a08-472f-9c62-3981123399bc",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 12188,
+   "paraules": 12193,
    "pagines": 30,
-   "extraccio": "text-natiu",
-   "sha256": "c626dd22ec910d8fdd007880c60a02f0c4cf0658a2b9d9f679c2096c0dbea3e8",
+   "extraccio": "mixt",
+   "sha256": "c626dd22ec910d8f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5bea68.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5bea68.md",
+   "pagines_text": 30,
+   "finestra": null,
+   "error": "6 de 30 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a2fef3",
@@ -4362,13 +4435,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_1r_trimestre2021.pdf/bfc2c0d3-00d0-4ec7-bfc6-7d9369a22acd",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 11728,
+   "paraules": 11741,
    "pagines": 28,
-   "extraccio": "text-natiu",
-   "sha256": "a1416ad8026c79b90da1d709b48418546ad2fd4a1cc7a132d717f4f8865cd038",
+   "extraccio": "mixt",
+   "sha256": "a1416ad8026c79b9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a2fef3.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a2fef3.md",
+   "pagines_text": 28,
+   "finestra": null,
+   "error": "6 de 28 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f4ce5b",
@@ -4416,13 +4492,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2020.pdf/5a348b58-a7ac-4402-9365-d361cd3fdaed",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 10981,
+   "paraules": 10971,
    "pagines": 26,
-   "extraccio": "text-natiu",
-   "sha256": "70f31fad477e40fec055f2de2304b3625dac0ad367dc8408aeadc5e53c78cdf9",
+   "extraccio": "mixt",
+   "sha256": "70f31fad477e40fe",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d866a5.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d866a5.md",
+   "pagines_text": 26,
+   "finestra": null,
+   "error": "5 de 26 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8ef5be",
@@ -4434,13 +4513,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_1r_trimestre2020.pdf/8ca5b727-7b97-4f18-9f19-4d89fba11827",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 10985,
+   "paraules": 10958,
    "pagines": 26,
-   "extraccio": "text-natiu",
-   "sha256": "ca7ab435a9d1059e5ddeaa816c5269f8bb7cc79d41092539408ef16f515ac9c5",
+   "extraccio": "mixt",
+   "sha256": "ca7ab435a9d1059e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8ef5be.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8ef5be.md",
+   "pagines_text": 26,
+   "finestra": null,
+   "error": "5 de 26 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a86e0a",
@@ -4452,13 +4534,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2019.pdf/87038d91-1944-4b8c-a2c8-d0a58d05b94c",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 11972,
+   "paraules": 11994,
    "pagines": 29,
-   "extraccio": "text-natiu",
-   "sha256": "15f10a54adb63345e2e48435b3cef3bf73a24bff312bfe7c6987e2135b453c81",
+   "extraccio": "mixt",
+   "sha256": "15f10a54adb63345",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a86e0a.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a86e0a.md",
+   "pagines_text": 29,
+   "finestra": null,
+   "error": "5 de 29 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d0dc17",
@@ -4470,13 +4555,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2019.pdf/8d5e5b4f-6fb8-4a30-933e-4355c22336c0",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 20300,
+   "paraules": 11309,
    "pagines": 28,
-   "extraccio": "text-natiu",
-   "sha256": "4641fe08b505534a63effada562457ad142ac860853457d33b90738789d224ed",
+   "extraccio": "mixt",
+   "sha256": "4641fe08b505534a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d0dc17.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d0dc17.md",
+   "pagines_text": 28,
+   "finestra": null,
+   "error": "25 de 28 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4c1402",
@@ -4488,13 +4576,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2019.pdf/8fdfb3a8-6fb6-409d-8aff-417bca28ddbc",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 19325,
+   "paraules": 10478,
    "pagines": 26,
-   "extraccio": "text-natiu",
-   "sha256": "7c178b906cfb6332619e91548e9d63578f49250449d13db499cac2241a51944b",
+   "extraccio": "mixt",
+   "sha256": "7c178b906cfb6332",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4c1402.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4c1402.md",
+   "pagines_text": 26,
+   "finestra": null,
+   "error": "23 de 26 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d3a225",
@@ -4506,13 +4597,16 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/2691568/5458547/residencia_1r_trimestre2019.pdf/11f9841c-b480-4732-ae66-26e9d80b71e0",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 19271,
+   "paraules": 10449,
    "pagines": 26,
-   "extraccio": "text-natiu",
-   "sha256": "b56233722a1677086079e917d10d63e8173b87c66d5e99920cbf1b79e5d8dedf",
+   "extraccio": "mixt",
+   "sha256": "b56233722a167708",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d3a225.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d3a225.md",
+   "pagines_text": 26,
+   "finestra": null,
+   "error": "23 de 26 pagines sense capa de text, llegides amb OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e0e76d",

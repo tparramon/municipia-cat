@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 25,
-  "ocr": 3
+  "ocr": 3,
+  "paraules": 10383
  },
  "documents": [
   {
@@ -32,11 +33,11 @@
    "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3356/2023_11_3356_0.pdf",
    "fitxer": "documents/CVL-2023-690d46.md",
    "pagines": 10,
-   "paraules": 1050,
+   "paraules": 4339,
    "sha256": "815c1a358e53bbb4",
-   "extraccio": "mixt",
+   "extraccio": "ocr",
    "estat": "extret",
-   "error": "2 de 10 pagines sense capa de text, llegides amb OCR.",
+   "error": "10 de 10 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,

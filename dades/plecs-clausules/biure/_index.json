@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "17234",
+  "nom": "Biure",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.biure.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/biure/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2004-8f5b69",
+   "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obres; als de consultoria i assistència, de serveis i de subministraments",
+   "data": "2004-08-25",
+   "url": "https://cido.diba.cat/contractacio/2114139",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_06_20040614_BOPG_20040614_030_031.pdf",
+   "fitxer": "documents/PC-2004-8f5b69.md",
+   "pagines": 2,
+   "paraules": 1697,
+   "sha256": "7821de36cc2eb24d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "PC-2004-c8d3f1",
+   "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obres, i Plec de clàusules administratives generals aplicables als contractes de consultoria i assistència, de serveis i de subministraments",
+   "data": "2004-06-14",
+   "url": "https://cido.diba.cat/contractacio/2004178",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2000_11_20001122_BOPG_20001122_022_023.pdf",
+   "fitxer": "documents/PC-2004-c8d3f1.md",
+   "pagines": 2,
+   "paraules": 1518,
+   "sha256": "522285e0bd46c884",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

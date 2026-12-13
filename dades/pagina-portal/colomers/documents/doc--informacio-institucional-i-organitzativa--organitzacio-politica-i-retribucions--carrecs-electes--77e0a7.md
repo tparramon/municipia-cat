@@ -1,0 +1,53 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--77e0a7"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+municipi: "17055"
+titol: "2019"
+url: "https://www.seu-e.cat/documents/5753460/13852548/Dietes+c%C3%A0rrecs+electes+2019.pdf/6e1b33dd-540e-4d8b-b1fa-4a5270adbff0"
+pdf: "https://www.seu-e.cat/documents/5753460/13852548/Dietes+c%C3%A0rrecs+electes+2019.pdf/6e1b33dd-540e-4d8b-b1fa-4a5270adbff0"
+pagines: 1
+paraules: 897
+extraccio: "ocr"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Colomers
+
+Data: — 10/07/20
+Pàgina: 1
+Exercici 2019 LLIBRE MAJOR DE DESPESES
+Exercici 19 DIETES MEMBRES DE LA CORPORACIÓ
+Orgànica 01
+Programes 912 l Òrgans de govern
+Econòmica l 23000/ DIETES
+: I Acumulat l Acumulat l.Assen-
+Data Codi document Tipus Import Explicació Consianació lAcumulat RCI Acumulat A J Acumulat D l Acumulat O l Acumulat P J Pagament / Reintegres ).— tament
+01/01/19 PRESS 4.200,00 Í Consignació inicial 4.200,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+25/10/19 1. 19.00.5001 1/1 1/1 AJ 4.200,00 200,00 200,00 200,00 200,00 200,00 0,00 0,001. 19.001.769
+25/10/19 1. 19.00.5005 17 16 1/1 PP 200,00 Í BONANY PRIM, JOAN. Assistència a 2 plens. 4.200,00 200,00 200,00 200,00 200,00 200,00 200,00 0001. 19.001.770
+25/10/19 1. 19.000.501/ 1/1 VV 1 4.200,00 400,00 400,00 400,00 400,00 400,00 200,00 0001. 19.001.771
+251019 1. 19.00.5017 1/ 1/ 1/1 PP 200,00 l AUGUET FERRER, MARIA MERCE. Assistència a 2 plens. 4.200,00 400,00 400,00 400,00 400,00 400,00 400,00 0,001. 19.001.772
+25/10/19 Í. 19000502: 1/1411 1 4.200,00 600,00 600,00 600,00 600,00 600,00 400,00 0,001. 19.001.773
+25/10/19 1. 19.000.502/ 1/ 1/6 1 PP 200,00 Í DOMENECH MASSOT, CARLES. Assistència a 2 plens. 4.200,00 600,00 600,00 600,00 600,00 600,00 600,00 0001. 19.001.774
+25/10/19 T. 19000503 1/ 15 11 1 4.200,00 1.200,00 1.200,00 1.200,00 1.200,00 1.200,00 600,00 0001. 19.001.775
+25/10/19 1. 19.00.5031: 1/ 1/ 1/1 PP 600,00 ( JOSEP MANUEL LOPEZ GIFREU. Assistència a 2 plens. 4.200,00 1.200,00 1.200,00 1.200,00 1.200,00 1.200,00 1.200,00 0001. 19.001.776
+071119 19.00.5041 1/1 1 1 n 4.200.00 1.400,00 1.400,00 1.400,00 1.400,00 1.400,00 1.200,00 0,001. 19.001.777
+07/19 T. 19.00.5041 16 1/1 PP 200,00 Í BONANY COLL, JOAN. Assistència a 2 plens. 4.200,00 1.400,00 1.400,00 1.400,00 1.400,00 1.400,00 1.400,00 0001. 19.001.778
+20/12/19 T. 19.000.510/ 17 1/ 1/1 7 / 4.200,00 1.500,00 1.500,00 1.500,00 1.500,00 1.500,00 1.400,00 0001. 19.001.794
+20/12/19 19.00.5105 1/ 1/ 1/1 PP 100,00 l'AUGUET FERRER, MARIA MERCE. Assistència a 1 ple 4.200,00 1.500,00 1.500,00 1.500,00 1.500,00 1.500,00 1.500,00 0001. 19.001.795
+desembre.
+20/12/19 1. 19.000.544/ 1/1 1/1 sy 4.200,00 1.600,00 1.800,00 1.600,00 1.600,00 1.600,00 1.500,00 0001. 19.001.866
+20/12/19 (19000544 1/ 11 1 1 PP 100,00 l DOMENECH MASSOT, CARLES. Assistència a 1 ple 4.200,00 1.600,00 1.600,00 1.600,00 1.600,00 1.600,00 1.600,00 0001. 19.001.867
+desembre.
+23/12/19 1. 19000.509/ 1/ 1/1 1 4.200,00 1.700,00 1.700,00 1.700,00 1.700,00 1.700,00 1.600,00 0001. 19.001.792
+23/12/19 1. 19.00.5091 11 1/ 1/1 PP 100,00 l BONANY PRIM, JOAN. Assistència a 1 ple desembre. 4.200,00 1.700,00 1.700,00 1.700,00 1.700,00 1.700,00 1.700,00 0,001. 19.001.793
+2741219 JO 19.000.511/ 1/ 11 1/1 I z) 4.200,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 1.700,00 0,001. 19.001.796
+27112119 1. 19000.511/ 1/5 1/1 1 PP 300,00 Í JOSEP MANUEL LOPEZ GIFREU. Assistència a 1 ple 4.200,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 0001. 19.001.797
+desembre.
+2312119 1. 19.000.547/ 1/1 1/ 4.200,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.002,00 0001. 19.001.878
+3219 1. 19.000.547/ 1/7 1/1 4.200,00 2.100,00 2.100,00 2.100,00 2.000,00 2.002,00 0,00. 19.001.877
+311219 1 19.000.547/ 1/ 1/. 1/ 4.200,00 2.100,00 2.100,00 2.100,00 2.100,00 2.002,00 2.002.00 0,00
+

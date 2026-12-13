@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "17112",
+  "nom": "Ogassa",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://webspobles2.ddgi.cat/ogassa"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ogassa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-308a03",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-02-03",
+   "url": "https://cido.diba.cat/oposicions/12678399",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/244/2021244010579.pdf",
+   "fitxer": "documents/CP-2023-308a03.md",
+   "pagines": 1,
+   "paraules": 390,
+   "sha256": "135d2398ca731646",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-5192e7",
+   "titol": "1 plaça de Guia turístic",
+   "data": "2022-07-06",
+   "url": "https://cido.diba.cat/oposicions/12678404",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/244/2021244010579.pdf",
+   "fitxer": "documents/CP-2022-5192e7.md",
+   "pagines": 1,
+   "paraules": 390,
+   "sha256": "135d2398ca731646",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

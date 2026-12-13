@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 171,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 61282
  },
  "documents": [
   {
@@ -283,15 +284,15 @@
    "url": "https://cido.diba.cat/normativa_local/403333",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2012_03_20120323_BOPG_20120323_151_151.pdf",
    "fitxer": "documents/CF-2013-e3f6cb.md",
-   "pagines": 1,
-   "paraules": 127,
-   "sha256": "866e1f4069c58099",
-   "extraccio": "text-natiu",
+   "pagines": 2,
+   "paraules": 201,
+   "sha256": "42dc5d59d9105c3f",
+   "extraccio": "mixt",
    "estat": "extret",
-   "error": null,
+   "error": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": 2,
    "motor": "3"
   },
   {

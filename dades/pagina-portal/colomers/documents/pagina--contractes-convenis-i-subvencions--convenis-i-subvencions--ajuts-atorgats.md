@@ -1,0 +1,14 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+municipi: "17055"
+titol: "Ajuts atorgats"
+url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+pagines: 1
+paraules: 8
+extraccio: "html"
+motor: "3"
+---
+- [Ajut econòmic a Radio Control Rasca Alzines.](https://www.seu-e.cat/documents/5753460/12396140/Cert.Ple.+Ajut+Radio+Control.pdf/dd95ce56-8572-4348-85bc-7daf771dc7ce)

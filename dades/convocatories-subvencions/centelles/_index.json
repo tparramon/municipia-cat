@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 158,
-  "ocr": 2
+  "ocr": 2,
+  "paraules": 46108
  },
  "documents": [
   {
@@ -859,15 +860,15 @@
    "url": "https://cido.diba.cat/subvencions/8840795",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019008391.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2",
    "fitxer": "documents/CS-2019-d86bdf.md",
-   "pagines": 5,
-   "paraules": 306,
-   "sha256": "89126b4b3b0041b8",
-   "extraccio": "text-natiu",
+   "pagines": 3,
+   "paraules": 225,
+   "sha256": "d273ffb1b786034a",
+   "extraccio": "mixt",
    "estat": "extret",
-   "error": null,
+   "error": "1 de 3 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 5,
+   "pagines_text": 3,
    "motor": "3"
   },
   {

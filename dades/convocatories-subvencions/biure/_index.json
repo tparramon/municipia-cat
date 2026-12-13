@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "17234",
+  "nom": "Biure",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.biure.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/biure/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-17147a",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2025-03-13",
+   "url": "https://cido.diba.cat/subvencions/14289828",
+   "pdf": "http://www.biure.cat/media/sites/121/Pla-Estrategic-de-Subvencions-Biure-2022.pdf",
+   "fitxer": "documents/CS-2025-17147a.md",
+   "pagines": 3,
+   "paraules": 909,
+   "sha256": "87d349a2cfc3c50d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+---
+id: "PR-2018-d0abdd"
+tipus: "pressupost"
+municipi: "17112"
+titol: "Pressupost i plantilla per a l'any 2017"
+data: "2018-07-17"
+font:
+  url: "https://cido.diba.cat/normativa_local/6657546"
+  pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2016/214/201621409199.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "3a935caa71ddb21a"
+  extraccio: "text-natiu"
+---
+
+<!-- pàgina 1 -->
+
+**Pàg. 32** 
+
+**Núm. 214 – 9 de novembre de 2016** 
+
+# núm. 9199 
+
+## **AJUntAment d’OGAssA** 
+
+_Anunci d’aprovació inicial del pressupost general i la plantilla de personal per a l’exercici 2017_ 
+
+Aprovat inicialment pel plenari d’aquest Ajuntament en sessió extraordinària  de data 25 d’octubre de 2016 el Pressupost General d’aquesta entitat per al 2017 i també la Plantilla, que comprèn tots els llocs de treball reservats a funcionaris, personal laboral i eventual, estarà a disposició del públic a la Secretaria d’aquest Ajuntament durant quinze dies hàbils, dins dels quals qualsevol persona interessada podrà examinar i presentar-hi en contra i davant del Ple, les reclamacions que estimi convenients, tal com disposa l’article 169 del rDL 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals. 
+
+També en la mateixa data, i en compliment d’allò que assenyala l’article 283 del DL 2/2003, de 28 d’abril, pel qual s’aprovà el Text refós de la Llei municipal i de règim local de Catalunya, en concordança amb els articles 25 a 32 del Decret 214/1990, de 30 de juliol, pel qual s’aprovà el Reglament del personal al servei de les entitats locals, el plenari aprovà  la Plantilla que comprèn tots els llocs de treball degudament classificats reservats a funcionaris, personal laboral i eventual, la qual cosa s’exposa al públic pel termini de 20 dies, a fi i efecte que les persones interessades puguin presentar les allegacions i reclamacions que estimin pertinents. 
+
+en el cas que no sigui presentada cap reclamació, el Pressupost General i la Plantilla es consideraran definitivament aprovats sense necessitat d’adoptar cap altre acord. En cas contrari el Ple disposarà del termini d’un mes per resoldre-les. 
+
+Ogassa, 26 d’octubre de 2016 
+
+Josep Tremps i Bosch alcalde 
+
+**Administració Local** Ajuntaments
