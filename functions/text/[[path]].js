@@ -40,9 +40,18 @@ export async function onRequestGet({ request, env, params }) {
 
   const base = (env.CORPUS_BASE ?? BASE).replace(/\/$/, '')
   // La crida al repositori tambe passa per la cache d'edge (24 h). Si no hi
-  // posem res que canvii, una retranscripcio no es veu fins a l'endema: la
-  // versio surt del cataleg (paraules, pagines, data i motor) i fa de clau.
-  const versio = [doc.paraules ?? 0, doc.pagines ?? 0, doc.data ?? '-', dades.motor ?? '-'].join('-')
+  // posem res que canvii, una retranscripcio no es veu fins a l'endema. La
+  // clau és l'empremta del fitxer que publica `publica-text`, que canvia sempre
+  // que canvia una paraula; `paraules` i `data` no n'hi havia prou: una
+  // correcció que no toca la mida (o un document transcrit a mà, que no porta
+  // cap dels dos) es quedava servida vella.
+  const versio = [
+    doc.empremta ?? '-',
+    doc.paraules ?? 0,
+    doc.pagines ?? 0,
+    doc.data ?? '-',
+    dades.motor ?? '-',
+  ].join('-')
   const resposta = await baixa(`${base}/${doc.ruta}?v=${encodeURIComponent(versio)}`, env)
 
   if (!resposta.ok) {

@@ -1007,6 +1007,15 @@ paraules. La clau ho resol sense haver de purgar res a mà.
 caduca la cache. `tests/` no ho pot veure: és una propietat del catàleg, no del
 codi de la funció.
 
+**Correcció (13 de desembre).** `<paraules>-<pàgines>-<data>-<motor>` no era una
+clau prou bona: `paraules` no canvia quan es corregeix una paraula per una altra
+i, en els documents transcrits a mà, ni tan sols hi és. Les normes de Balenyà
+van continuar sortint amb la nota de transcripció que ja havíem tret, amb el
+mateix `0-232--municipia`. La clau és ara l'**empremta del fitxer**, que
+`publica-text.mjs` calcula (sha256, 12 caràcters) quan escriu el catàleg: si una
+paraula del `.md` canvia, la clau canvia, i si no canvia res no es torna a
+demanar. Costa 20 segons de desplegament i fa impossible el cas.
+
 ## 44. Les files d'una taula del PDF es tornen a juntar en llegir, no al fitxer
 
 **El problema.** El text de les actes de ple, dels calendaris de padrons i dels

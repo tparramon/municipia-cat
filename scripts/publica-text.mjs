@@ -155,12 +155,21 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
 
     const { fitxer, ...meta } = doc
     const origen = meta.url ?? (await origenDelFitxer(fitxer))
+    // L'empremta del fitxer és el que fa que la cache de `/text/...` no serveixi
+    // un text vell: `paraules` i `data` no canvien quan es corregeix una
+    // transcripció sense tocar-ne la mida, i els documents transcrits a mà ni
+    // tan sols els porten.
+    const empremta = createHash('sha256')
+      .update(await readFile(fitxer))
+      .digest('hex')
+      .slice(0, 12)
     documents.push({
       ...meta,
       origen,
       // Ruta dins del repositori: es el que la funcio `/text/...` llegeix.
       ruta: relative(ARREL, fitxer).split(sep).join('/'),
       fitxer: `/text/${entrada.ine}/${nom}`,
+      empremta,
     })
   }
 
