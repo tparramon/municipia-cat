@@ -7,19 +7,10 @@ municipi: "25045"
 titol: "Resolucions administratives i judicials rellevants"
 url: "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
 pagines: 1
-paraules: 64
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 20.
-
-- Organització i gestió administrativa
-
-- Actuacions juridico-administratives
-
-Si l'ens ha estat part processal d'alguna resolució administrativa i/o judicial de rellevància pública, o alguna d'aquestes ha afectat persones que exerceixen funcions públiques en aquest ens (com l'alcalde/alcaldessa i els regidors/es), aquest és el lloc on pots trobar aquesta informació.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Bausen

@@ -7,12 +7,10 @@ municipi: "25247"
 titol: "Criteris interpretatius de contractació"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio"
 pagines: 1
-paraules: 34
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-En aquest apartat podràs trobar la resolució de consultes sobre la interpretació i l’anàlisi de les normes jurídiques en matèria de contractació pública.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

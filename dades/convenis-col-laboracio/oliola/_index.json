@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25150",
+  "nom": "Oliola",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://oliola.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-dd24aa",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament d'Oliola i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 9 de juliol de 2021 (n. conveni: 48921C101) (CE Clot de la Bassa i la Devesa).",
+   "data": "2025-04-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0142/2025_5_0142_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0142/2025_5_0142_0.pdf",
+   "fitxer": "documents/CVL-2025-dd24aa.md",
+   "pagines": 2,
+   "paraules": 705,
+   "sha256": "6b9ab7ea09bd7208",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-fd6894",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Oliola i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Clot de la Bassa i la Devesa).",
+   "data": "2021-07-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1471/2021_5_1471_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1471/2021_5_1471_0.pdf",
+   "fitxer": "documents/CVL-2021-fd6894.md",
+   "pagines": 7,
+   "paraules": 2845,
+   "sha256": "65a28d10042621ca",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}

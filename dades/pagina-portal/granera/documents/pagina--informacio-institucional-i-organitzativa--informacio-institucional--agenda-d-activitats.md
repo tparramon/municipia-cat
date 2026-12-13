@@ -7,19 +7,10 @@ municipi: "08095"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
 pagines: 1
-paraules: 128
+paraules: 84
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-No saps quins actes i activitats organitza aquest ens? Aquí les descobriràs totes.
-
 [Agenda d'activitats de Granera](https://www.granera.cat/actualitat/agenda) (portal web de l'Ajuntament de l'ens).
 
 [ iCal:](https://www.granera.cat/ical/0/?type=12) calendari de les activitats en format de fitxer generalment admès per intercanviar informació entre calendaris i aplicacions de calendari.

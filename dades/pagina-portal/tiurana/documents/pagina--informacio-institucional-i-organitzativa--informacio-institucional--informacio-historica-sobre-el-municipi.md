@@ -7,19 +7,10 @@ municipi: "25222"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 974
+paraules: 917
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-T'agradaria saber més detalls sobre la història del municipi? No els busquis més. Des d'aquí pots accedir a un recorregut pel passat de la localitat.
-
 Al 1999 la vila de Tiurana va ser anegada i posteriorment enderrocada per a poder emmagatzemar els 430 Hm³ que té de capacitat el pantà de Rialb per així poder subministrar d’aigua el Canal Segarra- Garrigues.
 
 Va ser la primavera del 2003 que es va donar la primera llicencia municipal per a poder edificar , la primera de les 25 cases que conformen la 1ª fase d’aquest poble, i a la vegada, col·locar la 1ª pedra del local social a càrrec del Conseller de Governació l’Hble. Sr. Josep Mª Pelegrí.
@@ -31,8 +22,6 @@ LA TIURANA ACTUAL:
 Tiurana és una vila i municipi de zona de muntanya de la comarca de la Noguera. Oficialment inaugurat el 2007, el poble hereta el nom de l'antiga vila de Tiurana, que va haver d'abandonar-se el 1999 per permetre la inundació del pantà de Rialb.
 
 Tiurana va quedar totalment negada per les aigües, però la tenacitat d'un poble per a conservar la seva identitat, va fer possible la reconstrucció del nou Tiurana prop de la seva patrona, la Mare de Déu de Solés.
-
--
 
 Què veure-hi?
 

@@ -7,12 +7,10 @@ municipi: "17194"
 titol: "Actes objecte de revisió en via administrativa"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa"
 pagines: 1
-paraules: 140
+paraules: 117
 extraccio: "html"
 motor: "3"
 ---
-Hi ha algun acte que hagi estat objecte de procediment de revisió en via administrativa? Si és així, aquí és on està.
-
 2025
 
 Durant aquest any l'Ajuntament de Susqueda no ha revisat cap acte administratiu.
@@ -28,7 +26,5 @@ Durant l'any 2023 l'Ajuntament de Susqueda va revisar l'inventari de camins muni
 2022
 
 Durant l'any 2021 l'Ajuntament de Susqueda no va revisar cap acte administratiu.
-
-2021
 
 Durant l'any 2021 l'Ajuntament de Susqueda no ha revisat cap acte administratiu. Tampoc s'ha rebut cap recurs administratiu durant aquest mateix any.

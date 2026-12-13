@@ -7,12 +7,10 @@ municipi: "17194"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 pagines: 1
-paraules: 189
+paraules: 177
 extraccio: "html"
 motor: "3"
 ---
-En aquest apartat trobareu els indicadors que reflecteixen la transparència de l'ens.
-
 #### Dades d'emplenament del portal de transparència
 
 [Dades d'emplenament ](https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia)

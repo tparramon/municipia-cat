@@ -7,12 +7,10 @@ municipi: "08017"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 446
+paraules: 419
 extraccio: "html"
 motor: "3"
 ---
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 Convocatòries de Ple any 2022-2023-2024-2025-2026
 
 - [Descarrega Convocatòria Ple 31 de gener 2022](https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+31+de+gener+2022/2cbe9a1c-7222-4fda-9da0-3538c733ce15)

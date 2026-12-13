@@ -7,12 +7,10 @@ municipi: "25247"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
 pagines: 1
-paraules: 34
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-Vols saber quant cobren els empleats públics d'aquest ens? En aquest apartat trobaràs aquesta informació, detallada en funció de les categories dels treballadors.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

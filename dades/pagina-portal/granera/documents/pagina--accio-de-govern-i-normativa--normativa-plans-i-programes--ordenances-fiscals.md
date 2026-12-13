@@ -7,29 +7,19 @@ municipi: "08095"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
 pagines: 1
-paraules: 329
+paraules: 298
 extraccio: "html"
 motor: "3"
 ---
-Tens dubtes sobre els teus impostos? Consulta aquí les normes tributàries locals que regulen els preus públics, les taxes i les prestacions.
-
 Recordar que...
 
 La potestat reglamentària de les entitats locals es manifesta en quatre modalitats:
 
--
-
 Ordenances relatives als tributs d'exacció potestativa (art. 15.1 del TRLRHL).
-
--
 
 Ordenances relatives als tributs d'exacció obligatòria (art. 15.2 del TRLRHL).
 
--
-
 Ordenances fiscals generals de gestió, liquidació, inspecció i recaptació dels tributs (art. 15.3 del TRLRHL i 106.2 de la LBRL).
-
--
 
 Disposicions interpretatives i aclaridores (art. 106.2 in fine). És clar que les ordres interpretatives no integren dret objectiu, però segons estableix l'article 12.3 de la LGT, modificat per la Llei 34/2015, les disposicions interpretatives o aclaridores dictades pels òrgans de l'Administració tributària tenen efectes vinculants per als òrgans i les entitats de l'Administració tributària encarregades de l'aplicació dels tributs.
 
@@ -39,25 +29,15 @@ L'article 59 del TRLRHL enuncia taxativament els impostos municipals obligatoris
 
 1. Obligatoris
 
--
-
 Impost sobre béns immobles
 
--
-
 Impost sobre activitats econòmiques
-
--
 
 Impost sobre vehicles de tracció mecànica.
 
 2. Potestatius
 
--
-
 Impost sobre construccions, instal·lacions i obres.
-
--
 
 Impost sobre l'increment de valor dels terrenys de naturalesa urbana.
 

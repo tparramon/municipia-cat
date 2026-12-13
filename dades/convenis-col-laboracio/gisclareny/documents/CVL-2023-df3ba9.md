@@ -12,30 +12,63 @@ font:
   pagines_text: 3
   pagines: 3
   sha256: "7da77d8e44136524"
-  extraccio: "mixt"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-**����������������������������������������������� ��������� ������������������������� ��������** 
+say
 
-# **�������** 
+—
 
-����������������������� ���������������������������� 
+Consell Comarcal El Berguedà
+Berguedà terra de futurs
 
-����������������������������������������������������� ��������� 
+CONVENI DE COL:LABORACIÓ ENTRE EL CONSELL COMARCAL DEL
+BERGUEDA I L'AJUNTAMENT DE GISCLARENY PER AL PROGRAMA
+D'ACTIVITATS DE SENSIBILITZACIÓ Il EDUCACIÓ AMBIENTAL C1-002-23.
 
-# **���������������������** 
+REUNITS
 
-���������������������������������������������������������������� ��� ������� **����������� ������������������������������������������������������������������������ ���������** ���������������������������������������������������������������� ������������������������������� 
+D'una banda, la Sra. Queralt Tor Guitart, actuant en nom i representació de l'Ajuntament
+de Gisclareny, com a alcaldessa.
 
-����������������������������������������������������������������������������� ����������������� 
+De l'altra, el Sr. Ramon Caballé Planas, com a president del Consell Comarcal del
+Berguedà.
 
-��������������������������������������������������������������������������� ������������������������������������������������������������������������ ������������������������������������������������������������������������ ������������������������ ����������� ����������������������������������������������������������������������������� ������������������������������������������������������������������������ �������������������������������������������������������������������� ���������������� 
+ANTECEDENTS I MOTIVACIÓ
 
-���������������������������� ���� ���������������������������������������������������������������������������� ���������� ������������������������������������������������������������������������� ����������� 
+L'Ajuntament de Gisclareny ha sol:licitat un ajut de la Diputació de Barcelona, en el marc
+del programa d'Activitats de sensibilització i educació ambiental C1-002-23, que ofereix
+suport econòmic per al desenvolupament d'activitats d'educació i sensibilització
+ambiental en accions per a la prevenció de residus plàstics d'un sol ús i implantació de
+nous models de recollida de residus.
 
-�������������������������������� ������������������������������������������������������������������������������� ������������������������������������������������������������������������������� ������������������������������������������������������������������������������� ����������������������������������������������������������������������� ������������������������������������������������
+El nom de l'actuació per la qual s'ha obtingut subvenció i és objecte d'aquest conveni és:
+"Activitats de sensibilització per la implantació del nou projecte de recollida de residus
+d'alta eficiència."
+
+Per tal de complir amb els objectius requerits per l'Agència de Residus de Catalunya i per
+la directiva Europea, en els municipis sense recollida Porta a Porta s'implantarà un
+sistema d'àrees d'aportació amb contenidors amb control d'accés, i tancament de les
+fraccions resta i orgànica. La implementació anirà acompanyada d'activitats de
+sensibilització i vol posar en valor els principals actius del projecte de comarca, amb els
+principals missatges i aspectes més importants de cara a la ciutadania, i fer accions
+coordinades de comunicació ambiental i acompanyament a escala de detalla, molt
+properes a la gent.
+
+El Consell Comarcal del Berguedà, d'acord amb les funcions d'assistència i cooperació
+atribuides per la Llei municipal i de règim local de Catalunya i de la llei d'organització
+comarcal de Catalunya, ha col:laborat amb els Ajuntaments en els tràmit de sol:licitud de
+la subvenció i té la voluntat de de seguir col-laborant en l'execució de l'acció "Activitats
+de sensibilització per la implantació del nou projecte de recollida de residus d'alta
+eficiència."
+
+L'objectiu que es persegueix és: Realitzar accions de comunicació encaminades a
+informar al detall la població de la sistemàtica, normes d'ús i registre de la informació dels
+usuaris del servei, i conscienciar de forma directa a la població i assessorar a la ciutadania
+de com triar i separar millor les fraccions, directament amb visites a les àrees d'aportació,
+i implantar de forma preventiva en el nucli, i en especial als nuclis disseminats, el
+compostatge casolà formant i informant a la ciutadania.
 
 <!-- pàgina 2 -->
 

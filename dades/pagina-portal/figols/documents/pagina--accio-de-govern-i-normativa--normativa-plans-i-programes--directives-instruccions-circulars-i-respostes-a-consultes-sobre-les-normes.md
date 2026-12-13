@@ -7,17 +7,8 @@ municipi: "08080"
 titol: "Directives, instruccions, circulars i respostes a consultes sobre les normes"
 url: "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
 pagines: 1
-paraules: 60
+paraules: 16
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 34.
-
-- Acció i òrgans de govern
-
-- Activitat normativa (ordenances i reglaments)
-
-Si existeix alguna directiva, instrucció, circular i/o resposta sobre alguna norma que tingui una incidència especial sobre la seva interpretació, aquest és el lloc on la trobaràs publicada.
-
 Actualment (24/03/25) l'Ajuntament no disposa de directives, instruccions, circulars i respostes a consultes sobre les normes.

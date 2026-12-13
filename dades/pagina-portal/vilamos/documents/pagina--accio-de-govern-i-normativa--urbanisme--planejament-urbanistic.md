@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Planejament urbanístic"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 pagines: 1
-paraules: 78
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 60, 62, 64.
-
-- Urbanisme, obres i mobilitat
-
-- Planejament urbanístic
-
-Vols saber com s'ordena i com es classifica el territori del municipi? Quina és la regulació del seu ús? Aquí pots consultar el Pla general d'ordenació urbana, que defineix l'ordenació del territori i estableix les normes del seu desenvolupament i execució. També hi trobaràs la resta de documentació que articula el Pla general.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

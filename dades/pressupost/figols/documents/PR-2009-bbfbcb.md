@@ -17,23 +17,23 @@ font:
 
 <!-- pàgina 1 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-N·m. 90 / Pαg. 102 
+Núm. 90 / Pàg. 102 
 
 14 / 4 / 2008 
 
-# Administraci≤ Local 
+# Administració Local 
 
 9. Altres informacions 
 
 - Secretaria Ajuntament de Cubelles. Ser- 
 
-- vei de Contractaci≤. 
+- vei de Contractació. 
 
 - www.cubelles.org 
 
-Cubelles, 9 dÆabril de 2008. LÆAlcaldessa Presidenta, M. Llu∩sa Romero i Tomαs. Davant meu, la Secretαria general, Carme L≤pez-Feliu i Font. 
+Cubelles, 9 d'abril de 2008. L'Alcaldessa Presidenta, M. Lluïsa Romero i Tomàs. Davant meu, la Secretària general, Carme López-Feliu i Font. 
 
 022008010026 
 
@@ -43,39 +43,39 @@ A
 
 ## ANUNCI 
 
-LÆAlcaldessa de lÆAjuntament dÆEsparreguera ha dictat en data 31 de marτ de 2008 el Decret n·m. 598/08, de modificaci≤ de lÆorganitzaci≤ municipal, en el qual es resol: 
+L'Alcaldessa de l'Ajuntament d'Esparreguera ha dictat en data 31 de març de 2008 el Decret núm. 598/08, de modificació de l'organització municipal, en el qual es resol: 
 
-ôPrimer.- Deixar sense efecte la delegaci≤ realitzada a favor del regidor Eduard Rivas Mateo, mitjanτant resoluci≤ n·m. 1.429/07, de data 16 de juny de 2007, corresponent a lÆαmbit de gesti≤ dÆEducaci≤ de lÆ└rea de Serveis Personals. 
+ôPrimer.- Deixar sense efecte la delegació realitzada a favor del regidor Eduard Rivas Mateo, mitjançant resolució núm. 1.429/07, de data 16 de juny de 2007, corresponent a l'àmbit de gestió d'Educació de l'Àrea de Serveis Personals. 
 
-Segon - Establir la delegaci≤ de les facultats de direcci≤ i gesti≤ dels assumptes propis de lÆαmbit de gesti≤ dÆEducaci≤ de lÆ└rea de Serveis Personals a favor de la regidora municipal Montserrat Benavent i Gⁿell. 
+Segon - Establir la delegació de les facultats de direcció i gestió dels assumptes propis de l'àmbit de gestió d'Educació de l'Àrea de Serveis Personals a favor de la regidora municipal Montserrat Benavent i Güell. 
 
-Tercer.- Les citada delegaci≤ de competΦncies a favor de lÆesmentada regidora comportarα la facultat de direcci≤ de lÆαmbit corresponent, la incoaci≤ i tramitaci≤ dels assumptes, la signatura dels documents de trαmit necessaris, la formulaci≤ de propostes de resoluci≤ necessαries per a lÆexecuci≤ de les indicades delegacions i les autoritzacions i disposicions dels crΦdits dotats pressupostαriament de quantia inferior als 3.000,00 EUR (euros) en les matΦries corresponents a lÆαmbit de delegaci≤. 
+Tercer.- Les citada delegació de competències a favor de l'esmentada regidora comportarà la facultat de direcció de l'àmbit corresponent, la incoació i tramitació dels assumptes, la signatura dels documents de tràmit necessaris, la formulació de propostes de resolució necessàries per a l'execució de les indicades delegacions i les autoritzacions i disposicions dels crèdits dotats pressupostàriament de quantia inferior als 3.000,00 EUR (euros) en les matèries corresponents a l'àmbit de delegació. 
 
-Quart.- Mantenir la delegaci≤ realitzada a favor del regidor Eduard Rivas Mateo, mitjanτant resoluci≤ n·m. 1.429/07, de data 16 de juny de 2007, de les facultats de direcci≤ i gesti≤ dels assumptes propis de lÆαmbit de gesti≤ de Societat de la Informaci≤ de lÆ└rea dÆHisenda i Administraci≤ General. 
+Quart.- Mantenir la delegació realitzada a favor del regidor Eduard Rivas Mateo, mitjançant resolució núm. 1.429/07, de data 16 de juny de 2007, de les facultats de direcció i gestió dels assumptes propis de l'àmbit de gestió de Societat de la Informació de l'Àrea d'Hisenda i Administració General. 
 
 ...ö 
 
-La qual cosa es fa p·blica als efectes contemplats a lÆarticle 44 del Reial Decret 2568/1986, de 28 de novembre, pel qual sÆaprova el Reglament dÆorganitzaci≤, funcionament i rΦgim jurφdic de les entitats locals. 
+La qual cosa es fa pública als efectes contemplats a l'article 44 del Reial Decret 2568/1986, de 28 de novembre, pel qual s'aprova el Reglament d'organització, funcionament i règim jurídic de les entitats locals. 
 
-Esparreguera, 1 dÆabril de 2008. LÆAlcaldessa, Francesca Fosalba i Batalla. 
+Esparreguera, 1 d'abril de 2008. L'Alcaldessa, Francesca Fosalba i Batalla. 
 
 022008009660 
 
 A 
 
-## Fφgols 
+## Fígols 
 
 ## ANUNCI 
 
-Aprovat inicialment pel Ple del Consell Obert dÆaquest Ajuntament, en sessi≤ cele- 
+Aprovat inicialment pel Ple del Consell Obert d'aquest Ajuntament, en sessió cele- 
 
-brada el dia 30 de marτ del 2008, el Pressupost municipal per a lÆexercici de 2008, sÆexposa al p·blic durant el termini de quinze dies als efectes dÆexamen i reclamacions. 
+brada el dia 30 de març del 2008, el Pressupost municipal per a l'exercici de 2008, s'exposa al públic durant el termini de quinze dies als efectes d'examen i reclamacions. 
 
-Cas de no presentar-se cap al╖legaci≤, el Pressupost es considerarα definitivament aprovat sense necessitat de nou acord. En cas contrari, el Ple disposarα del termini dÆun mes per a resoldre-les. 
+Cas de no presentar-se cap al·legació, el Pressupost es considerarà definitivament aprovat sense necessitat de nou acord. En cas contrari, el Ple disposarà del termini d'un mes per a resoldre-les. 
 
-Fφgols, 4 dÆabril de 2008. 
+Fígols, 4 d'abril de 2008. 
 
-LÆAlcalde, Josep GuixΘ i Sancliments. 
+L'Alcalde, Josep Guixé i Sancliments. 
 
 022008009414 
 
@@ -85,73 +85,73 @@ A
 
 ## EDICTE 
 
-Aprovat inicialment lÆexpedient dÆincorporaci≤ de crΦdits i de suplement de crΦdit 2/2008-RT, per mitjα de romanent de tresoreria afectat i disponible per a despeses generals, en compliment dÆall≥ disposat a lÆart. 169 del Reial Decret Legislatiu 2/2004, que aprova el text ref≤s de la Llei Reguladora de les Hisendes Locals, sÆexposa al p·blic pel termini de quinze dies, durant el qual els interessats el podran examinar i presentar reclamacions. Si transcorregut aquest termini no sÆha presentat cap reclamaci≤ lÆexpedient sÆentendrα definitivament aprovat sense necessitat de nou acord, i en previsi≤ que aixφ sigui es fa p·blic el resum per capφtols del Pressupost modificat. 
+Aprovat inicialment l'expedient d'incorporació de crèdits i de suplement de crèdit 2/2008-RT, per mitjà de romanent de tresoreria afectat i disponible per a despeses generals, en compliment d'allò disposat a l'art. 169 del Reial Decret Legislatiu 2/2004, que aprova el text refós de la Llei Reguladora de les Hisendes Locals, s'exposa al públic pel termini de quinze dies, durant el qual els interessats el podran examinar i presentar reclamacions. Si transcorregut aquest termini no s'ha presentat cap reclamació l'expedient s'entendrà definitivament aprovat sense necessitat de nou acord, i en previsió que així sigui es fa públic el resum per capítols del Pressupost modificat. 
 
-|Capφto|l<br>Denominaci≤|EUR|
+|Capíto|l<br>Denominació|EUR|
 |---|---|---|
-|INGRES|SOS - RESUM PER CAP═TOLS:||
+|INGRES|SOS - RESUM PER CAPÍTOLS:||
 |1|Impostos directes|568.850,00|
 |2|Impostos indirectes|70.000,00|
 |3|Taxes i altres ingressos|442.238,00|
-|4|TransferΦncies corrents|679.120,00|
+|4|Transferències corrents|679.120,00|
 |5|Ingressos patrimonials|49.520,00|
-|6|Alienaci≤ dÆinversions reals|0|
-|7|TransferΦncies de capital|1.065.458,04|
+|6|Alienació d'inversions reals|0|
+|7|Transferències de capital|1.065.458,04|
 |8|Actius financers|29.092,90|
 |9|Passius financers|400.000,00|
-||Total pressupost dÆingressos|3.304.278,94|
-|DESPES|ES - RESUM PER CAP═TOLS:||
+||Total pressupost d'ingressos|3.304.278,94|
+|DESPES|ES - RESUM PER CAPÍTOLS:||
 |1|Despeses de personal|512.728,00|
-|2|Despeses en bΘns corrents i||
+|2|Despeses en béns corrents i||
 ||serveis|923.120,00|
 |3|Despeses financeres|14.570,00|
-|4|TransferΦncies corrents|142.759,00|
+|4|Transferències corrents|142.759,00|
 |6|Inversions reals|1.613.490,94|
-|7|TransferΦncies de capital|7.994,00|
+|7|Transferències de capital|7.994,00|
 |9|Passius financers|89.617,00|
 ||Total pressupost de despeses|3.304.278,94|
 
 
-Contra lÆacord dÆaprovaci≤ definitiva es pot interposar directament recurs contenci≤s administratiu en la forma i els terminis previstos en aquesta jurisdicci≤. 
+Contra l'acord d'aprovació definitiva es pot interposar directament recurs contenciós administratiu en la forma i els terminis previstos en aquesta jurisdicció. 
 
-Folgueroles, 4 dÆabril de 2008. 
+Folgueroles, 4 d'abril de 2008. 
 
-LÆAlcalde, Carles Baronet Aldab≤. 
+L'Alcalde, Carles Baronet Aldabó. 
 
 022008009358 
 
 A 
 
-## Les Franqueses del VallΦs EDICTE 
+## Les Franqueses del Vallès EDICTE 
 
-Aprovaci≤ definitiva del Projecte dÆobra municipal ordinαria anomenat col╖lector dÆaigⁿes pluvials del Polφgon Industrial lÆAmetlla Park i PERI Mas Dorca. 
+Aprovació definitiva del Projecte d'obra municipal ordinària anomenat col·lector d'aigües pluvials del Polígon Industrial l'Ametlla Park i PERI Mas Dorca. 
 
-LÆAlcaldia, mitjanτant Decret del dia de la data, ha resolt elevar a definitiu, adoptat en sessi≤ del dia 17 de gener de 2008, aprovant inicialment el projecte del Col╖lector dÆaigⁿes pluvials del Polφgon Industrial lÆAmetlla Park i PERI Mas Dorca, promogut per la Junta de Compensaci≤ del Sector Ametlla Park, de lÆAmetlla del VallΦs, amb un pressupost dÆexecuci≤ material total dÆ1.734.666,59 euros i un pressupost dÆexecuci≤ per contracte de 2.446.987,57 euros IVA incl≥s, amb les segⁿents condicions: 
+L'Alcaldia, mitjançant Decret del dia de la data, ha resolt elevar a definitiu, adoptat en sessió del dia 17 de gener de 2008, aprovant inicialment el projecte del Col·lector d'aigües pluvials del Polígon Industrial l'Ametlla Park i PERI Mas Dorca, promogut per la Junta de Compensació del Sector Ametlla Park, de l'Ametlla del Vallès, amb un pressupost d'execució material total d'1.734.666,59 euros i un pressupost d'execució per contracte de 2.446.987,57 euros IVA inclòs, amb les següents condicions: 
 
-- Col╖locar una capa de rodadura que abasti la totalitat de lÆamplada del camφ una vegada acabada lÆobra. 
+- Col·locar una capa de rodadura que abasti la totalitat de l'amplada del camí una vegada acabada l'obra. 
 
-- No modificar la rasant del camφ. 
+- No modificar la rasant del camí. 
 
-- SÆhaurα de dipositar una fianτa de 37.295,33 euros, en acompliment de lÆOrdenanτa municipal dÆinfrastructures p·bliques i runes. 
+- S'haurà de dipositar una fiança de 37.295,33 euros, en acompliment de l'Ordenança municipal d'infrastructures públiques i runes. 
 
-Contra aquesta resoluci≤, que Θs definitiva en via administrativa, es podrα interposar, amb carαcter potestatiu, recurs de reposici≤ davant lÆ≥rgan que lÆha dictada, en el termini dÆun mes a comptar des del dia segⁿent a la recepci≤ dÆaquesta notificaci≤. 
+Contra aquesta resolució, que és definitiva en via administrativa, es podrà interposar, amb caràcter potestatiu, recurs de reposició davant l'òrgan que l'ha dictada, en el termini d'un mes a comptar des del dia següent a la recepció d'aquesta notificació. 
 
-En cas que la desestimaci≤ del recurs de reposici≤ es produφs per silenci administratiu -silenci que es produeix pel transcurs dÆun mes a comptar des de la data de la seva interposici≤ sense que sÆhagi notificat la seva resoluci≤- el termini per a la interposici≤ del recurs contenci≤s administratiu serα de sis mesos a comptar des de lÆendemα del dia en quΦ el referit recurs de reposici≤ sÆentengui desestimat. 
+En cas que la desestimació del recurs de reposició es produís per silenci administratiu -silenci que es produeix pel transcurs d'un mes a comptar des de la data de la seva interposició sense que s'hagi notificat la seva resolució- el termini per a la interposició del recurs contenciós administratiu serà de sis mesos a comptar des de l'endemà del dia en què el referit recurs de reposició s'entengui desestimat. 
 
-Contra la desestimaci≤ expressa del recurs de reposici≤, en el seu cas, o bΘ directament contra aquests acords, es podrα interposar recurs contenci≤s administratiu davant els Jutjats Contenciosos administratius de la provφncia de Barcelona, en el termini de dos mesos a comptar des del dia segⁿent al de la recepci≤ de la notificaci≤ corresponent. 
+Contra la desestimació expressa del recurs de reposició, en el seu cas, o bé directament contra aquests acords, es podrà interposar recurs contenciós administratiu davant els Jutjats Contenciosos administratius de la província de Barcelona, en el termini de dos mesos a comptar des del dia següent al de la recepció de la notificació corresponent. 
 
-Les Franqueses del VallΦs, 3 dÆabril de 2008. 
+Les Franqueses del Vallès, 3 d'abril de 2008. 
 
-LÆAlcalde, Esteve Ribalta Sßnchez. 
+L'Alcalde, Esteve Ribalta Sánchez. 
 
 
 <!-- Start of picture text -->
 022008009372<br>A<br><!-- End of picture text -->
 
-## Les Franqueses del VallΦs 
+## Les Franqueses del Vallès 
 
 ## EDICTE 
 
-Aprovar inicialment el projecte dÆobra ordinαria anomenat Projecte executiu modificat i Ampliaci≤ de la Fase 5 de lÆacabament de la Zona Esportiva Municipal de Corro dÆAvall. 
+Aprovar inicialment el projecte d'obra ordinària anomenat Projecte executiu modificat i Ampliació de la Fase 5 de l'acabament de la Zona Esportiva Municipal de Corro d'Avall. 
 
-De conformitat amb el que disposa lÆarti-
+De conformitat amb el que disposa l'arti-

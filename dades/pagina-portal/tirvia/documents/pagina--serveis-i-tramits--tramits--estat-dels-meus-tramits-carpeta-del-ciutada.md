@@ -7,7 +7,7 @@ municipi: "25221"
 titol: "El meu espai personal"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada"
 pagines: 1
-paraules: 57
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,12 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
-Si tens certificat digital, des d'aquí pots iniciar i fer seguiment dels teus tràmits personals amb l'ens.

@@ -12,55 +12,388 @@ font:
   pagines_text: 7
   pagines: 7
   sha256: "8b260f4272f29fc1"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-<!-- Start of picture text -->
-F<br>; < = > ? = @ A B C ; D ? ; < E E B G < C B ; @ H @ = I ? C B D A @ = @ J I C B I @ > B ? = I C ? ? E ; < = J ? E E<br>; < A B C ; B E D ? E > B E E K J < ; ; @ D ? = I B E @ L M B N O = I B A ? = I J D ? E B ; < A B C ; B D ? E<br>> B E E K J < ; ; @ D ? = I B E P ? E ; < Q @ = B = R B A ? = I D ? E J ? B @ B<br>S T U V T T W X Y Z Z [ \ ] ^ _ V T `<br>b e g<br>a c ^ V d V ^ \ V ` T f T T h i j k i l m ^ V X [ n [ h ] ^ ] o p ] ^ q h ` ] ^ r c V T [ _ V _ \ ] s k ] X [ \ ] ^ _ ` ] ^ t [ k _ c _ \ ] T<br>^ q h ] ^ V h ] ^ _ V u k q t V _ ] ^ T V X ] X X [ v u T ] ^ w k [ V \ ] T \ [ V x y \ ] z c T [ q T \ ] { | x y ` [ V h d T ] X } V Z c T _ V _ X<br>V _ q k m V \ ] X u ] k T b V k _ [ Z T ] x ~ \ ] T _ ]  _ k ] } v X \ ] T V  T ] [ \ ] T b q k m V ^ [ _ o V Z [ v Z q h V k Z V T \ ]  V _ V T c ^  V `<br>:+ $ V u k q t V _ u ] T a ] Z k ] _ T ] m [ X T V _ [ c   { | | ~ ` \ ]  \ ] ^ q t ] h d k ] i  Z _ c V ] ^ ^ q h [ ] ^ k ] u k ] X ] ^ _ V Z [ v \ ] T<br>9+. --  Y  j S    Y   p    a S  U     j Y   l a S  b    ` V h d  l  s   | | | |   ` V X X [ X _ [ _ u ] T<br>8 3 X ] Z k ] _ V k [ ` ] T j k i U [ Z _ q k j [ T ] X  V k Z ` r c ] \ v ^ V } ] \ ] T V Z _ ] i<br>%<br>'<br>8) *-$$ 1    e        e f          V _ ] c  q h V T k ] ^ V \ ] j q d k ] m k V c [ S X _ ] e t ] ` V T Z V T \ ] \ ]  e        S  <br>#3 a S n    l                  ¡   ¢      £ ¤   ¥ ¦            §     ¤    ¢<br>88 $$%'*7 1 ¤     ¨ ¡ ´  e   ¨       ¢                  © £      ª ³  e   e       «  ¬   ¤ µ  ¶    « ­ ¤    ®  ¯  °  ±    ¤     ² ´ ¢ ¤  e    ³     ² ¯  ²  ¶ ´ ¶  «    ¤ ¤     ² ¤ °  ¤  e   ¢ ³  ³    ¢ ¡   ¢ <br>))6 *4 s  |    x ¢ x y  | ¡ |    § `  V X  X [  X · _ [ _  u ª ]  k   T V © £ X ¢ ] Z ¤ k  ] _ w   k [ V ­  V  Z Z  [ \  ]  ^ _  V T ¡ `  T V  j k ¤ V  i   ¨ ¼ ´ ^  [ Z V     q  h  ] ¤ T  T V X ¸    c  ]   ^  Z ¹ V  i    ³ º f »<br>-<br>/-<br>+5+ $/ S T X X ] Z k ] _ V k [ X _ V h d ½ [ ^ _ ] k t ] ^ ] ^ u ] k k V v \ ] T Z w k k   ¡   ¤     ©  ¤   e      ¤ e     ¤   ³<br>' e<br>) 3        « ¤   ¾          ¿ ² ° ¯ ² ¶ ¿ ° ¤  ¿ À ¤     Á  ¡       ¢   ´       ¨ ´  ¦   Â ¤  ¤  <br># e<br>4 ©        ¢ ¤ ¥ ¤   ¢     £ ­       ³ Ã  ³     £ ¤     Ä            <br>*<br>'<br>))++)) -$('%  ]  X ¨ u  V   k _  X §  ]  X   k ]  Z q ¤ ^  ]  [  ]  ^   k  ]  Z  Å u ¢ k ¡ q  Z  V h    ] ¡ ^  _  T V  e  Z  V  u  ´ V  Z  [ _ V  _  T  ] ¤ m e V  T  `  ]  T ¢ Z  V  k  w  Z § _ ]  k  [ T V   ¢ k ]  u © k  ]  X   ] ¢ ^  _ V Z [ v ] ^<br>-<br>-<br>3<br>'<br>*- A B = @ Q ? J I ? =<br>2<br>) ( 1<br>'& l i Æ Ç c ] ] T X S r c [ u X \ b  _ ] ^ Z [ v V T V l ^ } w ^ Z [ V [  \ q T ] X Z W ^ Z [ V È ] ^ ] ^ \ V t V ^ _ ` S  l  É X v ^ ] r c [ u X<br>-<br>+ $( [ ^ _ ] k \ [ X Z [ u T [ ^ V k [ X [ ^ _ ] m k V _ X u ] k \ [ } ] k ] ^ _ X u k q } ] X X [ q ^ V T X \ ] T X w h d [ _ X \ ] T V u X [ Z q T q m [ V ` T V<br>0) $/ ¡  ¤  ´  ´        ³    ¢      e  ¤     £ ¢      ­ e Ê ¥ f ¥ ¤   Ë    ¨ ¢ Ì   ¤      Í ¢ ¤ e Ä  ³ <br>. '' Z q h V k Z V T [ V Z _ c V V { x h c ^ [ Z [ u [ X \ ] T V Z q h V k Z V ` ]  Z ] u _ c V ^ _ ] T X h c ^ [ Z [ u [ X \ ] j V d V \ ] T T [<br>) -(  ] k k  ¢ ¢        ¡      ³    ¡ ¢ ¡   ¡ ¢ ¤ e Ä  ³      ¡   <br>+ ,*<br>) (' ­ e Ê ¥ f ¥ ¤   Ë    ¨ ¢ Ì   ¤       ¢  Ä ©      ¡   ² ± ¡   ©  ¢ ¢     ¢ ¤    ¢ ¤ ©      ¢ ¤ ¢  ¡    ¢ <br>&<br>%<br>$<br>" # S T X S  l  X q ^ Z q ^ X [ \ ] k V _ X Z q h V X ] k t ] [ ] X X ] ^ Z [ V T r c ] Î V \ ] \ q ^ V k Z q d ] k _ c k V Z q h V<br>Z q h u ] _ W ^ Z [ V \ ] T ] m V \ V \ ] T V n ] ^ ] k V T [ _ V _ \ ]  V _ V T c ^  V i<br>S T n q t ] k ^ \ ] T V n ] ^ ] k V T [ _ V _ ` V _ k V t ½ X \ ] T \ ] u V k _ V h ] ^ _ Z q h u ] _ ] ^ _ ` _ ½ ] T T [ \ ] k V _ m ] ] ^ h V _ W k [ V<br>\ ] ^ q k h V _ [ t V ` u T V ^ [ } [ Z V Z [ v [ u k q m k V h V Z [ v m ] ^ ] k V T ` ] X _ V d T ] [  T ] X \ [ k ] Z _ k [ c X [ T ] X u k [ q k [ _ V _ X `<br>V u k q t V T V Z V k _ ] k V \ ] X ] k t ] [ X X q Z [ V T X [ ] T u T V  ¢     ¨ ´   Ã  ¤ e  ¢   ³    e   ´    Ï   £         <br>¤   ¢ ¢   §  ¢ ¢     ¢  ¥ ª Â     ª  Í ¢  e         ¢ ¡   ¢  ³   ¤    ¡   § ¢ £ ¤   ¢ ¢   §  ¢ ¢     ¢<br>] X u ] Z [ V T [ _ o V _ X i<br> e<br>¥    ¢  ¢   §   ¢ ¡   ¢          ³     £   ³   ¢    §  ¢      ¢ ¤ ¥     £ Ð   Ä   ¤   X<br>V z c ^ _ V h ] ^ _ X i<br>� � � � � � � � � � � � � � � � � � � � � � � � � �<br>� � � � � � �<br>!<br><!-- End of picture text -->
+Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
+
+——r—É ens
+DEL VALLES OCCIDENTAL MF / Gallifa
+
+CONVENI MARC DE COL-LABORACIÓ INTERADMINISTRATIVA ENTRE EL CONSELL
+COMARCAL DEL VALLES OCCIDENTAL Il 21 AJUNTAMENTS DE LA COMARCA DEL
+VALLES OCCIDENTAL PEL COFINANÇAMENT DELS EAIA
+
+El Vallès Occidental,
+
+D'una banda, l'Ilim. Sr. Ignasi Gimenez Renom, en qualitat de President, en virtut del
+nomenament aprovat en la sessió plenària del dia 19 de juliol de 2019, i amb les facultats
+atorgades per l'article 13 del text refós de la Llei de l'organització comarcal de Catalunya,
+aprovat pel Decret legislatiu 4/2003, de 4 de novembre. Actua en nom i en representació del
+CONSELL COMARCAL DEL VALLÈS OCCIDENTAL, amb NIF P5800007F, assistit pel
+secretari, el Sr. Victor Siles Marc, que dóna fe de l'acte.
+
+De l'altra, l'IlIm. Sr. Mateu Comalrena de Sobregrau i Esteve, alcalde de l'AJUNTAMENT
+DE GALLIFA que actua en nom i representació de l'Ajuntament, en virtut de les
+competències que li confereix l'art. 34 de la Llei 7/85, de 2 d'abril, reguladora de les bases
+de règim local, en relació amb l'article 90.3 del Decret legislatiu 2/2003, de 28 d'abril, pel
+qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, amb NIF
+P0811900J, assistit per la secretària accidental, la Sra. Mònica Comellas Cuenca.
+
+Els secretaris també intervenen per raó del càrrec i per donar fe de l'acte, d'acord amb
+l'article 3 del Reial Decret 128/2018 de 16 de març, pel que es regula el règim jurídic del
+funcionaris d'Administració Local amb habilitació de caràcter nacional,
+
+Les parts es reconeixen reciprocament la capacitat legal, el caràcter i la representació en
+què intervenen, i de manera especial, per l'atorgament d'aquest conveni i als efectes,
+
+MANIFESTEN
+
+l.- Que els Equips d'Atenció a la Infància i Adolescència (en endavant, EAIA) són equips
+interdisciplinaris integrats per diferents professionals dels àmbits de la psicologia, la
+pedagogia, el treball social i l'educació social. L'EAIA del Vallès Occidental és d'àmbit
+comarcal i actua a 21 municipis de la comarca, exceptuant els municipis de Sabadell i
+Terrassa que compten amb equips propis d'àmbit municipal.
+
+L'EAIA del Vallès Occidental està format per 25 professionals de les diferents disciplines.
+
+Els EAIA son considerats com a servei essencial que ha de donar cobertura com a
+competència delegada de la Generalitat de Catalunya.
+
+El Govern de la Generalitat, a través del departament competent, té el lideratge en matèria
+de normativa, planificació i programació general, estableix les directrius i les prioritats,
+aprova la cartera de serveis socials i el pla estratègic, i ha d'establir l'organització territorial
+dels serveis socials. Així mateix, és l'entitat responsable de la provisió dels serveis socials
+especialitzats.
+
+Aquest servei es presta en col-laboració amb els Serveis Socials d'Atenció Primària dels
+ajuntaments.
+
+Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
+cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 2 -->
 
-<!-- Start of picture text -->
-l l i Æ Ç c ] ] T  q ^ X ] T T  q h V k Z V T \ ] T U V T T W X Y Z Z [ \ ] ^ _ V T [ _ q _ X ] T X V z c ^ _ V h ] ^ _ X \ ] T V Z q h V k Z V `<br>]  Z ] u _ ] j V d V \ ] T T [  ] k k V X X V ` t V ^ X c d X Z k [ c k ] ] T x { \ ] h V k Ò \ ] x y y  ` c ^ Z q ^ t ] ^ [ \ ]<br> e<br>     ³     £   ³   ³ ¦     ¤  ©    Á     ¢ ¤  ¢ ¡  ¢  ¢ ¤   ¡   ¢      ¤ ¢ Z k [ _ V T V u T V ^ _ [ T T V \ ] T<br>¸   ¢    ¸        ¤   Ë    ¨ ¢ Ì   ¤      ¤  ¢       e Ê   ¡ ¤ e ¥     £    f  © Ä   <br> \ q T ] X Z W ^ Z [ V È S  l  É ` [ r c ] ^ q r c ] \ V t V Z q d ] k _ V h d ] T Z q ^ t ] ^ [ X [ m ^ V _ V h d ] T a ] u V k _ V h ] ^ _<br>Z q h u ] _ ] ^ _ ] ^ V r c ] T T h q h ] ^ _ \ ] T V n ] ^ ] k V T [ _ V _ \ ]  V _ V T c ^  V i  T V Z T w c X c T V X ] _ ] ^ V \ ] T<br>   §   ¢ e  ¢   ³        ¤ ©   ¨             ¢       ¤    ¢ ¤  ¢ ¡  ¢  ¢ ¤   ¢   §   e  ¡      £<br>\ ] T V n ] ^ ] k V T [ _ V _ \ ]  V _ V T c ^  V ] X k ] u V k _ [ k [ V ] ^ _ k ] ] T X { x h c ^ [ Z [ u [ X d ] ^ ] } [ Z [ V k [ X ` \ ] h V ^ ] k V<br>u k q u q k Z [ q ^ V T _ ] ^ [ ^ _ ] ^ Z q h u _ ] T V X ] t V u q d T V Z [ v _ q _ V T i<br>:+ $ l l l i Æ ­ e   ¹ ² ¶ ¶ ®    ¢   ¢ ¡   ¢  ³   ¢ ¡   Â   ¢ ¤   ¢  ¦         ¢ §       ¤        ¤ ¢   ³   £<br>9+.8 --3 \ ]  T  V Ó  n ]  ^  ]  k V  T [  _ V  _ ¡ \  ]  ¤   V _   V T c ¤ ^ ©  V  ¨ `  ]  X  k  ]  V  T  [ _  o V  k  [ V   V ¢ _  ]  ^  ]   ^  _ ¤ V  T  V  ¢ u ¤ q  d ¢ T V ¡ Z  [ ¢ v  ¢ \ ] ¤  |  Æ ¢ x    § V  ^  X  e  \ ¡ ]   Z   V  \ £ V<br>8) %'*-     ¡         Ï  ¤             ³   ¢ ¤  ¤  ¢ ¡  ³    ¤  ¢   e f  Ê  ¸ ¥ · <br>$$#3$$ 11 Ôl U  i Æ   Ç   c  ]   ]  T ¤   q ¸ ^ X  ]   T T     q ¹  h V Ã k  Z  V T  \  ]  T  U  V ¢ T  T  W ³ X   Y   Z Z ¤ [ \  ] ¢ ^ _ ¤ V e  T   [ ¢ ] Ã T  a   ] ¢ u  V  k _  V ^ h t ] ] ^ ^ [ _ X Z \ q ] h u Z ] q _ T ] g T ^ V _ d q \ k ] V Z T [ V v<br>88)) %'*7*4 {  |   | g    ` ¤ h  [ _  z V ¢ ^  Ò   V  ^ § _  ]  T ­   q ^   _ k  V   Z  _ ³ ]  s   k  q m £ k V  h   V  `  Z Ô q ^  t  ]  ^   [  r   c  V \ k  [ ]  ^ ¢ ^ V   T  \  ]  ¢ Z ¢ q e  q ¢ k \   [ ^ ³ V   Z [ ª v  ` ¤ Z  q ¢ q u ¤ ]  k V  Z e  [ v  ¹ [<br>6 Z q T T V d q k V Z [ v [ ^ _ ] k V \ h [ ^ [ X _ k V _ [ t V ] ^ h V _ W k [ V \ ] X ] k t ] [ X X q Z [ V T X ` V T _ k ] X u k q m k V h ] X k ] T V _ [ c X V T<br>- b<br>/- d ] ^ ] X _ V k X q Z [ V T [ u q T Å _ [ r c ] X \ [ m c V T _ V _ i S T  q ^ _ k V Z _ ] s k q m k V h V \ ] _ ] k h [ ^ V ` ] T ^ q h d k ] \ ]<br>+5+ $/ u ] k X q ^ V T _ W Z ^ [ Z [ T ] X X ] t ] X \ [ X Z [ u T [ ^ ] X ` ] T X q d z ] Z _ [ c X V V X X q T [ k ` T ] X V Z Z [ q ^ X V \ ] X ] ^ t q T c u V k [ ] T<br>) '3# } [ ^ V ^ Ò V h ] ^ _ \ ] T X ] k t ] [ ` [ V r c ] X _ ^ q Z q d k ] [  T V _ q _ V T [ _ V _ \ ] T Z q X _ \ ] T X ] k t ] [ i<br>4<br>) *' U i Æ Õ   ¤  ¢ ¤   e   ¹ ¿ µ µ °   ¢ ¡    ¢ Ã   ¢  ³ ¢     ¤ ¤   ¤  ¢      §        ¤   ¢      ¤ <br>)++)) -$('% X V _ [  X   } V ³ Z  _  q  k  [ i £   ³  e  ³ ¦     ¤    Æ ©    Á    e Ê ¥ f ¥   e  ª ¡   ¨        ¢      ¤       Ã   ¢   <br>-<br>- e e e<br>3' Ð       ¢  ¢     ¢ ¡      ¤  ¤  ¡           ´      ­   ¬ ¶ ¯ ² ¶ ¿ ±  ¤ ¿ ¤     ³     ¢<br>*- } q k h V T [ _ o V V r c ] X _ Z q ^ t ] ^ [ u ] k V T r c V \ k [ ] ^ ^ [ { | { | Æ ² ¶ ² «    ³  e  ³ ¦     ¤     ¢   ¤    <br>2) ('& 1 ¸Z q  T  g T ¢V  d  q  k ¸ V Z  [  v  ]  ^   ]  T ¤  Z ¢q }  [  ^  V  ^ Ò  V  h e Ê ]  ^  _ ¡ \ ] ¤ e ¥ T ]  X   \  ] £ X u  ] X   ] X f  © \ Ä ]  T  u  ] k X ¥ q ^ ¤ V  T   V ¢ \  X ¨ Z  k  [ _  V T  V   u T V  ^  _ [ T  T V   \ ¤ ]  T<br>-<br>+ $( Z q d ] k _ V h d ] T  q ^ _ k V Z _ ] u k q m k V h V i<br>0) $/<br>. ''  ] X u V k _ X X q _ V X [ m ^ V ^ _ X u q X ] ^ \ ] k ] T T ] c r c ] V r c ] X _ [ ^ X _ k c h ] ^ _ ] X } q ^ V h ] ^ _ V ] ^ T ] X X ] m Ö ] ^ _ X `<br>) -<br>(<br>+ ,*<br>) (' ; < = J @ D ? C B ; @ < = J N O C × D @ Ø O ? J<br>&<br>%<br>" #$ l i ­ e       ° ¬  ²        Ù ¤   e Ê ¢      ¤ e         ¤  ¸       ¹   ¡   §   ¡     ­  <br>q k m w ^ [ Z V Ú  { | | Ú ` \ ] x y \ ] z c T [ q T ` u k ] t ] c r c ] ] T X m q t ] k ^ X T q Z V T X \ ]  V _ V T c ^  V _ ] ^ ] ^<br>] ^ _ q _ Z V X Z q h u ] _ W ^ Z [ ] X u k ¼ u [ ] X ] ^ ] T X _ ] k h ] X r c ] \ ] _ ] k h [ ^ [ ^ T ] X T T ] [ X ] ^ h V _ W k [ V<br>\ ] k ] m c T V Z [ v [ u k ] X _ V Z [ v \ ] T X X ] k t ] [ X \ b V _ ] ^ Z [ v V T ] X u ] k X q ^ ] X ` \ ] T X X ] k t ] [ X X q Z [ V T X<br>u Û d T [ Z X \ b V X X [ X _ W ^ Z [ V u k [ h w k [ V [ } q h ] ^ _ \ ] T ] X u q T Å _ [ r c ] X \ b V Z q T T [ h ] ^ _ \ ] T X<br>[ h h [ m k V ^ _ X i<br>l l i ­ e  ¡ Â ´   © ¡     ¤    ¤ ¢ ¡  ¢  £  ¤ ¤             ¤    ­   ² ® ¯ ² ¶ ¿ «  ¤  ² ® ¤ <br>\ ] X ] h d k   ¤          Ï   £ ¢  ¢    ³     ¤   e  ¤   ¢     £       ¡   §        ¢<br>¤ ¢ ¡  ¢    ¢ ¤ e     ¢      ¢ £  ¤ e  ¡     £      ¢   ¢ ¸        ¢    Ó     ¢  ¢   ¢<br>u ] k z c \ [ Z [ \ ] T ] X X ] t ] X Z q h u ] _ W ^ Z [ ] X ]  Z T c X [ t ] X ] ^ h V _ W k [ V \ ] k W m [ h T q Z V T<br>V X X c h [ \ ] X ] ^ ] T X X ] c ¢  ¢      ¢ ¤ e                  ¤          §  ³ Ä ¢  <br>� � � � � � � � � � � � � � � � � � � � � � � � � �<br>� � � � � � �<br>Ñ<br><!-- End of picture text -->
+Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
+
+——r—É ens
+DEL VALLES OCCIDENTAL MF / Gallifa
+
+ll.- Que el Consell Comarcal del Vallès Occidental i tots els ajuntaments de la comarca,
+excepte Sabadell i Terrassa, van subscriure el 12 de març de 1998, un conveni de
+col-laboració amb l'objectiu de finançar les despeses del personal adscrit a la plantilla del
+Consell Comarcal del Vallès Occidental destinat a l'Equip d'Atenció a la Infància i
+Adolescència (EAIA), i que no quedava cobert amb el conveni signat amb el Departament
+competent en aquell moment de la Generalitat de Catalunya. A la clàusula setena del
+conveni s'establia que la diferència entre el cost total de les despeses del servei i l'aportació
+de la Generalitat de Catalunya es repartiria entre els 21 municipis beneficiaris, de manera
+proporcional tenint en compte la seva població total.
+
+lll.- L'any 2007, els responsables polítics dels ajuntaments van acordar que la distribució
+econòmica municipal de la diferència entre el cost total de les despeses del servei i l'aportació
+de la Generalitat de Catalunya, es realitzaria atenent a la població de 0-18 anys de cada
+municipi, actualitzada anualment amb les dades publicades a l'IDESCAT.
+
+IV.- Que el Consell Comarcal del Vallès Occidental i el Departament competent de la
+Generalitat de Catalunya han anat establint, des d'aleshores, convenis de col-laboració
+interadministrativa. La col-laboració entre Generalitat i ens locals s'estableix, des de l'any
+2008, mitjançant el Contracte Programa, conveni quadriennal de coordinació, cooperació i
+col-laboració interadministrativa en matèria de serveis socials, altres programes relatius al
+benestar social i polítiques d'igualtat. El Contracte Programa determina, el nombre de
+personal tècnic i les seves disciplines, els objectius a assolir, les accions a desenvolupar i el
+finançament del servei, i aquest no cobreix la totalitat del cost del servei.
+
+V.- Que des de l'any 1998 les parts han subscrit addendes al conveni interadministratiu de
+col-laboració amb l'objecte de co-finançar l'EAIA , l'experiència i el resultat del qual ha estat
+satisfactori.
+
+Per aquests motius i per tal d'adaptar el contingut a la Llei 40/2015, d'1 d'octubre, es
+formalitza aquest conveni per al quadrienni 2020-2023, amb l'objectiu de consolidar la
+col-laboració en el cofinançament de les despeses del personal adscrit a la plantilla del
+Consell Comarcal destinat a l'Equip d'Atenció a la Infància i Adolescència i que no queda
+cobert amb el Contracte programa.
+
+Les parts sotasignants posen de relleu que aquest instrument es fonamenta en les seguents,
+
+CONSIDERACIONS JURÍDIQUES
+
+I. L'article 84.2 lletra m) de l'Estatut d'autonomia de Catalunya aprovat per la Llei
+orgànica 6/2006, de 19 de juliol, preveu que els governs locals de Catalunya tenen
+en tot cas competències pròpies en els termes que determinin les lleis en matèria
+de regulació i prestació dels serveis d'atenció a les persones, dels serveis socials
+públics d'assistència primària i foment de les polítiques d'acolliment dels
+immigrants.
+
+I. L'epígraf primer de la disposició addicional tercera de la Llei 27/2013, de 27 de
+desembre, de racionalització i sostenibilitat de l'administració local, preveu que les
+disposicions d'aquesta llei són d'aplicació a totes les Comunitats autònomes, sens
+perjudici de les seves competències exclusives en matèria de règim local
+assumides en els seus estatuts d'autonomia, en el marc de la normativa bàsica
+
+Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
+cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 3 -->
 
-<!-- Start of picture text -->
- ¢        ³  ¢      ¢  ³ ¦    £   ¢ ¡    ¡ ¢ ¤ e  ¢   ³     ¡   ¢ ¢  ¡  ¢  Ä   <br>X q X _ ] ^ [ d [ T [ _ V _ } [ ^ V ^ Z ] k V [ k V Z [ q ^ V T [ _ o V Z [ v \ ] T ] X ] X _ k c Z _ c k ] X V \ h [ ^ [ X _ k V _ [ t ] X i<br>l l l i ­ e       ° ± ¤   ·  ª    © £ ¢ ¤    ­      [ Z [ u V T [ \ ] k W m [ h T q Z V T \ ]  V _ V T c ^  V ` V u k q t V _<br>¡           ´ ¢     ² ¯ ² ¶ ¶ «  ¤  ² ° ¤ e  ³      ¢       ¢ ² ± ² À ¤   ·  ª    © £ ¢ ¤   <br>­   ¤   e   ´    Ï   £         ¤  ¸       ¹    ¡   §     ¦   Á           <br>T ] m [ X T V _ [ c   { | | ~ ` \ ]  \ ] ^ q t ] h d k ] ` V [  Å Z q h ] T Ð   ´     ¤ e       £        <br>Ý ¤ e      ¤  §    Ð ¥ ¸ Ù ¡      ©     ¢    ¡   ¨    ¢ ¤   ¸   ¢    ¸        <br>l U i S T s   u k ] t ] c V T X ] c S [  x ` u ] T r c ] } V V T X X ] k t ] [ X Z q h V k Z V T X \ ] X ] k t ] [ X X q Z [ V T X ` V [  Å<br>     ¢ ¤ e      £       Ä     ¡   ¢    ¢   ³ ¤ ¢     £     §   T ] X V ` V T V<br> © Ä      e  ¤    ¢  ¨       ¤    <br>U i Ê  ¢       ¢ ¿ ° ¿ µ ¤    ­   ¿ ² ¯ ² ¶ ¶ ®  ¤ e ¿ ¿ ¤ e     ³    ¤  ¢   §  ¢ ¢     ¢      ¤  §   <br>:+ $ ­   ¤  ¢   §  ¢ ¢     ¢  ¡      ©    ¢   §  ¢ ¤ e      £  ¢ ¡      Ï  ¤  <br>9+. -- U l i S T X V k _ [ Z T ] X ~ x ` ~ { [ T V a [ X u q X [ Z [ v _ k V ^ X [ _ ¼ k [ V X ] m q ^ V \ ] T V  T ] [ \ ] X ] k t ] [ X X q Z [ V T X ` u ] T<br>8 3 r c ] } V V T ] X Z q h u ] _ W ^ Z [ ] X \ ] T X V z c ^ _ V h ] ^ _ X [ \ ] T  q ^ X ] T T  q h V k Z V T ] ^ ] T j [ X _ ] h V<br>%<br>8) '*-$$#3$ 1 U l l i ­ e  \  ] V  _  k  V W T m w ¿ à [ ® h \ ] ¤ T q j Z ]  V  k Tt ­ \ ] Þ ] [ X ¾  j ­ V q  _ Z V [ T V c ¢ T ^ X   i  V  `  V  u ¢ k q « t µ V _ ¢ u  ] ´ T ß a  ]  Z  k ¢ ] _ ¤ T  ]  m · [ X  T ª V  _ [ c   { © £  { ¢ | ¤ |  ~ `   \ ] ­  {    \ b  V  d k  [ T ` ¡ e u ] T<br>$ 1     ¢  ¡   §    ·  ª    © £ ¢ ¤    ­       ¡   ¤   ¨ ´       ¤  ¸       ¹  Ý ¤   <br>88))6 %'*7*4 r¢ e c  ¤ ] ¡   } §  V §  V   T  ] u ­ T V á p \ k ]¾ v m ­ h T ¸ V h c Ù ^ ] [  Z ^ e  [ _ u  \ V  ]  T i  u  q ° d ¿ T V ¤ Z  [ v  [ ¾ \  ]  h  V ¤ k  Z  V  Z  [ v  ¿ _ ] À k µ k [¶ _ ¯ q ¿ k [ µ V ° T À \  ] ¤ T e ] ¿ X ¿ ] ¤ ^  _ [ _ ¦ V  _  X  T  q  Z ¡ V  T  X `  u  ]  T <br>- e e<br>+5+ /-$/ U l l l i ­     ¢     ¤ ¿  ¶ °   « ¢  ¤         ­ ¢   ¡ â ² ³ À  ¯  ²  ¶  ¿ ¢ ¶  ¤  ¤  ¸   «   ¤     ´ ¹   ¢     e  ¤      ¨   ´ ¿  ± ¶ ¦  ¤  Â ¤     ¤   p ¡      [  ] ¤ T X  V  k  _ [ Z  T ¤ ]  X<br>) '3#4 h« ¶ [ _ « z V ^  Ò V « ^ ¿ _ ¿ ] ¤ T  a  ] Z¾ k  ] ´ _   x   y    x y  y ¤  e  ` ³ \  ]  ¢ x  ~  \  ]  § z c  ^    ¢ ` u ] ¢ T  r  c § ]  } ¢ V ¤ V  T  V ¢ [ ^  X  _ ¢ k c  h   ]  ^  _ ¢ V  Z [ v ¡ \   ] §  T V <br>))++)) *'-$('  e     ¤  Z  q ³ T g T V  d  ¢ q k V  Z ^ [ _ v ] Z [ ^ ] _ \ ] ] k V ^ \ _ X h [ [ ^ [ T X ] _ X k V _ Z [ t q V ^ X h [ \ [ _ ] z V k V ^ Z Ò [ V q ^ ^ _ X Z q z c ^ k t Å \ ] [ ^ r [ c i ] X ` ] T X Z q h u V k ] [  ] ^ _ X ` ] ^ T V<br>%- k ] u k ] X ] ^ _ V Z [ v r c ] ]  ] k Z ] [  ] ^ ` } q k h V T [ _ o ] ^ V r c ] X _ Z q ^ t ] ^ [ \ ] Z q T g T V d q k V Z [ v r c ] X c d z ] Z _ ] ^ V T X<br>-<br>3' X ] m Ö ] ^ _ X `<br>*<br>-<br>2<br>) ( 1 P B ; I ? J<br>'<br>&<br>+ -$( P C @ A ? C ã ä < G N ? ; I ?<br>0). $''/ Ê  ¡   ¢    ¸   §       ¢ e  ¢   ³   ª       ¢     ] ^ _ \ ] Z q T g T V d q k V Z [ v [ ^ _ ] k V \ h [ ^ [ X _ k V _ [ c<br>)+ ,-(* ¤   © ¢      Á         ¢   Ê      ¡ ¢    ¤ e ¤ ¥ e          £     ¢     f   © Ä       ¢     e ¥   ¤     ¢  ¢   ¤ ¨      ¢  ¤       Ë   ¢   ¨ ¢ ¢ ´  Ì      ¢ ¤ ¡          Ý ¤   <br>) (' ] ^ \ V t V ^ _ S  l  É ` ] ^ T V u V k _ ^ q } [ ^ V ^ Ò V \ V u ] k T V n ] ^ ] k V T [ _ V _ \ ]  V _ V T c ^  V V _ k V t ½ X \ ] T<br>&%  q ^ _ k V Z _ ] s k q m k V h V i<br>$<br>#<br>"<br>Ê  ¸   ¢    ¸         Í  ¤ ¢      ¢   §  ¤   e Ê ¥ f ¥ ¡   ¢      ¨     ¤   ¢         ¡   ¢   <br>¢   §     e Ä  ³      ¡   ¤   ¢  ¦         ¢ ¤             ª   ¡     ³  ¤    ·     ¢ ¢   Ê T<br>©    Á      ¤ e     ¢  ¡   ¢      ¢  Ä ¢  ³   ¤      ¸         Ð   ´          ¢  ¸   §   <br>Ð    ª Ó  ¢ e  ¢   ³       ¢      ¢   ¢    ¤    ¢ ´       ¢  ¢ ¡   Â ©    ¢     ¨  ¢ ¤   Ä <br>             ³     £ ¤ e     ¤   ³  e  ¢   ³       e       ¬ µ ¤    ­   ¬ ¶ ¯ ² ¶ ¿ ±  ¤ e ¿ ¤ e     ³   <br>\ ] p W m [ h  c k Å \ [ Z \ ] T j ] Z _ q k s Û d T [ Z i<br>� � � � � � � � � � � � � � � � � � � � � � � � � �<br>� � � � � � �<br>Ü<br><!-- End of picture text -->
+Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
+
+———— mei
+DEL VALLES OCCIDENTAL MF / Gallifa
+estatal i amb estricta subjecció als principis d'estabilitat pressupostària,
+
+sostenibilitat financera i racionalització de les estructures administratives.
+
+III. L'article 85 del Text refós de la Llei municipal i de règim local de Catalunya, aprovat
+pel Decret legislatiu 2/2003, de 28 d'abril, els articles 25 i 26 del Text refós de la
+Llei de l'organització comarcal de Catalunya, aprovat mitjançant el Decret
+legislatiu 4/2003, de 4 de novembre, així com el Programa d'actuació comarcal
+(d'ara endavant PAC) pel que fa a les competències del Consell Comarcal.
+
+IV. El PAC preveu al seu Eix 1, pel que fa als serveis comarcals de serveis socials, així
+com els d'atenció comunitària, a persones amb disminució, a la vellesa, a la
+infància i a l'adolescència i a la dona.
+
+V. Els articles 18 i 19 de la Llei 12/2007, d'11 d'octubre, de serveis socials, en endavant
+Llei de serveis socials, pel que fa al serveis d'atenció especialitzada.
+
+VI. Els articles 31, 32 i la Disposició transitòria segona de la Llei de serveis socials, pel
+que fa a les competències dels ajuntaments i del Consell Comarcal en el Sistema
+Català de Serveis Socials.
+
+VII. L'article 17 de la LBRL, els articles 39 i seguents del Text refós de la Llei municipal i
+de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d'abril, pel
+qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya (d'ara
+endavant LMRLC) i l'article 81 del Reial decret 1690/1986, d'11 de juliol, pel qual
+s'aprova el Reglament de població i demarcació territorial de les entitats locals, pel
+que fa al padró municipal.
+
+VIII. L'article 108.3 de la Llei 26/2010, del 3 d'agost, de règim jurídic i de procediment de
+les administracions públiques de Catalunya, l'article 150 de la LMRLC i els articles
+303 a 311 del Reglament d'obres, activitats i serveis dels ens locals, aprovat
+mitjançant el Decret 179/1995, de 13 de juny, pel que fa a la instrumentació de la
+col-laboració interadministrativa mitjançant conveni.
+
+D'acord amb els antecedents i les consideracions jurídiques, els compareixents, en la
+representació que exerceixen, formalitzen aquest conveni de col-laboració que subjecten als
+seguents,
+
+PACTES
+PRIMER.- OBJECTE
+
+El present Conveni marc s'estableix com un instrument de col-laboració interadministratiu
+destinat a crear un marc d'actuacions comunes entre les administracions signants per tal de
+cofinançar els Equips d'Atenció a la Infància i l'Adolescència del Vallès Occidental (en
+endavant EAIA), en la part no finançada per la Generalitat de Catalunya a través del
+Contracte Programa.
+
+El Consell Comarcal té adscrit al servei de l'EAIA personal tècnic i administratiu que presten
+servei en l'àmbit municipal dels ajuntaments de la comarca, excepte Sabadell i Terrassa. El
+finançament d'aquest personal està subordinat al Contracte Programa i a aquest Conveni.
+Per això, s'establiran els termes i les condicions generals i específiques en què es durà a
+terme la col-laboració d'acord amb l'establert a l'article 49 de la Llei 40/2015, d'1 d'octubre,
+de Règim Jurídic del Sector Públic.
+
+Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
+cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 4 -->
 
-<!-- Start of picture text -->
-J ? æ < = ã ä B ; I O B ; @ < = J B C ? B E @ I ç B C P ? C ; B D B B D A @ = @ J I C B ; @ H P è G E @ ; B<br>@ = I ? C > @ = ? = I<br>s ] k u V k _ \ ] T  q ^ X ] T T  q h V k Z V T é<br>x i Æ ¸          ¤  ´    ¡   ¢           ©      e Ê ¥ f ¥  ¢  ´   ¢  Ä             ¸  ^ _ k V Z _ ]<br>s k q m k V h V<br>{ i Æ Ô  ¢       e Ê ¥ f ¥ ¢  ´   ¢   ¢ ¤       ¢         ¤     Ô ¥ f ¥ <br>~ i Æ ¸    ¤     e Ê ¥ f ¥   ³   ¢ ¤ ©      ¢ ¢   §  ¢ ¢     ¢ ¤   ¢  ¦         ¢ ¢ ´     ¢  ª Â   <br>V h d T V k ] X _ V \ ] X ] k t ] [ X \ ] T V  V k  V [ ] T X \ ] u V k _ V h ] ^ _ X \ ] T V n ] ^ ] k V T [ _ V _ r c ] Z q k k ] X u q ^ m c [ i<br> i Æ Ê   ³                     ´   ¤    ¢  ¤ ¤   ¤  ¢     ¢     ¢ ¢ e  ¢   ³   ª   ¡   ¢ ¢  ¡  ¢ <br>:+ $ T ] X u k ] t [ X [ q ^ X \ ] } [ ^ V ^ Ò V h ] ^ _ \ ] Z V \ V X Z c ^ V i<br>9+. --  i Æ S T V d q k V k V ^ c V T h ] ^ _ T V h ] h ¼ k [ V _ W Z ^ [ Z V i<br>8 3%<br>8) '*- s ] k u V k _ \ ] T X V z c ^ _ V h ] ^ _ X é<br>$$#3 1 x i Æ U ] _ T T V k u ] k T V d q ^ V V k _ [ Z c T V Z [ v \   e Ê ¥ f ¥   ³   ¢ ¢   §  ¢ ¢     ¢ ¤ e      £ ¡   Ä     ¢<br>$<br>$ 1 V T _ k ] X X ] k t ] [ X \ ] T X X ] c X h c ^ [ Z [ u [ X i<br>%<br>88))6 '*7*4 ~q{ } ii Æ]Æ k  Y [ k V } c Z ] ^ [ k T [ [ k _ X V ] T k ] k t] X X ] Z u [ q V h ^ [ X ½ \ X [ V Z \ u [ q ] k ^ q r X u c ] V  k _ X  V  u  T ] ]  X k  } V  ¢ V T h Z  q Å  T ¢ k [ ] k ]  X ¨ Z i  _ ]  \  ] ¢ X ¤ ]  ^ t  q e Ê T c ¥ u f ¥ V h ¡ ]  ^  _  \  ]  T ¤ X  ] k ¡ t  ] ¤ [ `  V  h ¤ d  ¢ w  ^  [ h §  \   ] ¡  u  q \   ] ¢ k<br>-<br>/- _ V X r c ] X u k q } ] X X [ q ^ V T X È Z q ^ ^ ]  [ v ê [ } [ ` V Z Z ½ X V _ ] T W } q ^ i i i É i<br>+5+ $/  i Æ  u k q t V k V ^ c V T h ] ^ _ ] T Z q ^ _ [ ^ m c _ \ ] T ] X V \ \ ] ^ \ ] X r c ] k ] } T ] Z _ [ k V ^ T V u V k _ [ Z [ u V Z [ v ] ^ ] T<br>) '3# } [ ^ V ^ Ò V h ] ^ _ \ ] T ] X \ ] X u ] X ] X m ] ^ ] k V \ ] X i<br>4<br>*<br>'<br>))++) -$( I ? C ; ? C ã ä < G E @ æ B ; @ < = J @ ; < A P C < A @ J < J ? ; < = ë A @ ; J D ? E ? J P B C I J<br>) '%- S T X V z c ^ _ V h ] ^ _ X ] X Z q h u k q h ] _ ] ^ V V u q k _ V k ] T } [ ^ V ^ Ò V h ] ^ _ r c ] ] X \ ] t [ ^ m c [ \ ] T V \ [ } ] k W ^ Z [ V<br>- e<br>3'          ¢       ¤    ¢ ¤  ¢ ¡  ¢  ¢ ¤   ¢   §    ¡      £ ¤    Ô          ¤  ¸       ¹  <br>*-  r c ] X _ V \ [ X _ k [ d c Z [ v V _ ] ^ \ k w V Z k [ _ ] k [ X u q d T V Z [ q ^ V T X _ ] ^ [ ^ _ ] ^ Z q h u _ ] T V u q d T V Z [ v \ ] | Æ x  V ^  X \ ]<br>2 e e<br>) ( 1   ¤      ¡         Ï  ¤             ³   ¢ ¤  ¤  ¢ ¡  ³    ¤  ¢   f  Ê  ¸ ¥ · ¤          <br>'& V ^ _ ] k [ q k i<br>-<br>+0) $(/ Ê  ¸   ¢    ¸         ©      Ä            e  ¦         ¢  ³     ´  ¢  £ ¤   X S  l  V [  Å Z q h<br>. $'' ¤   e  ¢    ¤   ©    Á      ¤ e     ¢  ¢ <br>) -<br>+ ,(* Ê  ¸   ¢    ¸           ³     Ä  ¡    ¤   e  ¤ ¤   ¤      Ó                   Ó  <br>) (' _ W Z ^ [ Z V \ ] T X ] k t ] [ r c ] } V Z [ T [ _ V k w V Z V \ V h c ^ [ Z [ u [ \ c k V ^ _ ] T u k [ h ] k _ k [ h ] X _ k ] \ ] Z V \ V V ^  i<br>&<br>%<br>" #$ ­ e  ¦         ©   Ä  ©       ¡  ´          ¡  ¡   §  ¤   e  ¤ ¤   ¤      Ó    ¡     ³ ¤   ¢<br>u V k _ X i<br>  ¢ ¡   ¤   ª   ´    ¤            ¢  ¢      ¢   ¸   ¢    ¸            Ä  e  ª ¡  ¤   <br>¤     ¡   ¢   £  ¤     ©         ³      ¡   §       ´ ¢    £ § ´          e ¥ ¦        <br>X [ m c [ \ ] c _   ¤   ¸   ¢    ¸        ¡    e  ³ ¦     ¤ e     ¢     §   <br>� � � � � � � � � � � � � � � � � � � � � � � � � �<br>� � � � � � �<br>å<br><!-- End of picture text -->
+Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
+
+——r—É ens
+DEL VALLES OCCIDENTAL MF / Gallifa
+
+SEGON.-. ACTUACIONS A REALITZAR PER CADA ADMINISTRACIÓ PÚBLICA
+INTERVINENT
+
+Per part del Consell Comarcal:
+
+1.- Contractar i dirigir al personal que conforma l'EAIA, segons ràtio que marqui el Contracte
+Programa
+
+2.- Gestionar l'EAIA segons les directrius que emanin de la DGAIA.
+
+3.- Coordinar l'EAIA amb els diferents serveis socials dels ajuntaments signants així com
+amb la resta de serveis de la xarxa i els departaments de la Generalitat que correspongui.
+4.- Elaborar anualment el contingut de les addendes en les quals s'estableix el pressupost i
+les previsions de finançament de cadascuna.
+
+5.- Elaborar anualment la memòria tècnica.
+
+Per part dels ajuntaments:
+
+1.- Vetllar per la bona articulació de l'EAIA amb els serveis socials d'atenció primària i els
+altres serveis dels seus municipis.
+
+2.- Facilitar espais adequats per al correcte desenvolupament del servei, amb ànim de poder
+oferir un servei més proper a les famílies.
+
+3.- Oferir les condicions materials als tècnics de l'EAIA per tal de poder desenvolupar les
+tasques professionals (connexió vvifi, accés a telèfon...).
+
+4.- Aprovar anualment el contingut de les addendes que reflectiran la participació en el
+finançament de les despeses generades.
+
+TERCER.- OBLIGACIONS I COMPROMISOS ECONÒMICS DE LES PARTS
+
+Els ajuntaments es comprometen a aportar el finançament que esdevingui de la diferència
+entre el cost total de les despeses del servei i l'aportació de la Generalitat de Catalunya.
+Aquesta distribució atendrà a criteris poblacionals tenint en compte la població de 0-18 anys de
+cada municipi, actualitzada anualment amb les dades publicades a l'IDESCAT de l'anualitat
+anterior.
+
+El Consell Comarcal informarà anualment a l'ajuntament sobre la gestió dels EAIA així com
+de l'estat del finançament d'aquests.
+
+El Consell Comarcal elaborarà a part de l'addenda econòmica anualment una memòria
+tècnica del servei que facilitarà a cada municipi durant el primer trimestre de cada any.
+
+L'ajuntament farà efectiu el pagament un cop aprovada l'addenda econòmica per ambdues
+parts.
+
+Si es produeix alguna demora en aquests terminis el Consell Comarcal iniciarà l'expedient
+de compensació, de conformitat amb el que preveu la legislació vigent, quan l'Ajuntament
+sigui deutor del Consell Comarcal per l'objecte d'aquest conveni.
+
+Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
+cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 5 -->
 
-<!-- Start of picture text -->
-Ø O B C I ã ä ; < A @ J J @ H D ? J ? æ O @ A ? = I<br>Ð      ´  ¢  £    ¢  ´               ¤   e  ª     £  ª Â    ¡      ¤  ´        <br>\ ] X ] ^ t q T c u V h ] ^ _ [ ]  ] Z c Z [ v \ ] T  q ^ t ] ^ [ ] X Z q ^ X _ [ _ c ] [  c ^ V  q h [ X X [ v \ ] X ] m c [ h ] ^ _ ` \ ] T V<br>r c V T ] ^ } q k h V k V ^ u V k _ c ^ k ] u k ] X ] ^ _ V ^ _ _ W Z ^ [ Z \ ] Z V \ V V z c ^ _ V h ] ^ _ i s ] k u V k _ \ ] T  q ^ X ] T T<br>¸        Ã  ¢ ¢ ¢   Ä     ¡ ¤   e í    ¤      ¢ ¢     ¢  ­         £ ¤       §     Ó     ¢<br>Z ] k _ [ } [ Z V _ X \ ] T X V Z q k \ X \ ] T V  q h [ X X [ v ] X u q k _ V k w V _ ] k h ] u ] k c ^ V u ] k X q ^ V V h d T V Z V _ ] m q k [ V<br>¤ e  ¤   ¢     §  ¤   ¸   ¢    ¸        <br> r c ] X _ V  q h [ X X [ v ]  ] k Z [ k w T ] X } c ^ Z [ q ^ X X ] m Ö ] ^ _ X é<br>:+ $ �  ] k ] T X ] m c [ h ] ^ _ [ ] T Z q ^ _ k q T \ ] T ] X q d T [ m V Z [ q ^ X q d z ] Z _ ] \ ] T Z q ^ t ] ^ [ r c ] ] X _ [ h [<br>-<br>9+. - ^ ] Z ] X X w k [ ] X u ] k V T V X ] t V ]  ] Z c Z [ v i<br>8 3% � S T ] t V k T ] X V \ \ ] ^ \ ] X V ^ c V T X \ ] T Z q ^ t ] ^ [ V T X ¼ k m V ^ X Z q h u ] _ ] ^ _ X \ ] T V X ] t V  q k u q k V Z [ v<br>8) '*-$ 1 � p u ] ] k X Vq T \ T V k ] X ] ] t T X V u V k u q k d q T t ] V h Z ] [ v X i \ b [ ^ _ ] k u k ] _ V Z [ v [ Z q h u T [ h ] ^ _ r c ] ] X u c m c [ ^ u T V ^ _ ] z V k k ] X u ] Z _ ]<br>$<br>#3 \ ] T Z q ^ t ] ^ [ i<br>$<br>$% 1<br>' e e<br>88))6 *7*4 h­ ¨  V ´ ^ ¸  ]  k ¤  V  ] ¢ ©  ¢  _  £ k V  q ¤  k   \  [  ^  w   k ´ [  V   `  ¢ V e    u ¦   ] ¢ _ ¢ [ Z  Ã [  v  Ä \  ¤ ]   e  r  ¢  c   V   T ³ X   ]   t  ¤  q   T  \ ¢  ]   T X      X   ]   c ¿X  ±  h ¤ ]  ¢  h Ä ´  d ß  k   ]  X    ¢ q  ¤ \  § ]    ´ T V  ­ ¤  u   k ] ¬  X ¶ [ \ ¯  ²  W ¶  ^ ¿¹ Z ± [ V   i ¤ ¤ S e  ¿ T<br>-/- ¤ e     ³   ¤  ¾ ¨ ´  î   Â ¤  ¤         Ð â ³   <br>+5+ $/<br>'<br>3<br>) #<br>4 ; @ = Ø O K ã ä A < D @ Q @ ; B ; @ H D ? E ; < = > ? = @<br>*<br>'<br>))++)) -$('%    r  c   ] ¢ X ¡ _  Z  q  ^  t  ]  ^ ¤ [ ¤  u  q ¤ \  k w  h  ¤ q © \ [  } [  Z  V § k  Æ X ]    u ] ¢ k   V Ä Z q  k ¡ \   § c  ^ ¤ w  ^ [ h ¡  ]   e \ Ó ]  ´  T ]  X   u  V k ¡ _ X    V   _ ¤ k V  t ½  X  ¤  \ ]   T V<br>- \ ] T ] X V \ h [ ^ [ X _ k V Z [ q ^ X u Û d T [ r c ] X V u k q u q X _ V \ ] T V  q h [ X X [ v \ ] X ] m c [ h ] ^ _ i<br>-<br>3<br>'<br>*<br>-<br>2<br>) ( 1 J @ J K ã ä J O P ë J @ I J D ï ? ð I @ = ; @ H D ? E ; < = > ? = @<br>'<br>&<br>-<br>+ $( S T u k ] X ] ^ _ Z q ^ t ] ^ [ ] X u q _ ]  _ [ ^ m [ k u ] k T ] X Z V c X ] X X ] m Ö ] ^ _ X é<br>0) $/<br>. '' V É s ] k T V k ] V T [ _ o V Z [ v \ ] T X ] c q d z ] Z _ ] q ]  u [ k V Z [ v \ ] T X ] c _ ] k h [ ^ [ i<br>) -( d É s ] k V t [ ^ ] ^ Ò V \ ] T ] X u V k _ X X [ m ^ V _ w k [ ] X i<br>+) ,('* Z É Ts T ] ] t k V T _ ] X r Z c V ] c X X ] [ m X c X [ ^ c X Z [ ^ ] Z u q _ h [ d T u ] V X _ [ \ d ] T ] \ X ] _ V ] h k h d [ ^ T ] V X k T V ^ q k ] k h X q ] T c X Z [ [ v u \ k ] [ ^ T X Z [ Z u q [ X ^ _ k r V c Z ] _ ] X u k V ] \ X h [ \ [ ] ^ [ [  X ] _ k ^ V _ [ c T ] X X `<br>&<br>%$ k ] T V Z [ q ^ X [ ^ _ ] k V \ h [ ^ [ X _ k V _ [ t ] X [ \ ] Z q q u ] k V Z [ v i<br>" # \ É  V \ ] ^ Û ^ Z [ V u T V ^ _ ] z V \ V c ^ [ T V _ ] k V T h ] ^ _ \ V t V ^ _ ] T  q ^ X ] T T  q h V k Z V T V h d _ k ] X h ] X q X<br>¤ e        £  Â        Í ¢ ¡   §     Ä  ©     ¢  ª     ¢ ¡      ¡    ¤         <br>] É ­ e     ¡      ¡       ¢  §     ¤    ¢ ¡    ¢ ¤        ´   ¤   ¢ ¡     ¢    ¢     ª<br>Z V c X V X c } [ Z [ ] ^ _ u ] k r c W T ] X u V k _ X ^ q [ ^ Z q h u T [ \ q k ] X u c m c [ ^ [ ^ X _ V k T V k ] X q T c Z [ v \ ] T<br>Z q ^ t ] ^ [ i<br>} É  V h V ^ Z V \ ] } [ ^ V ^ Ò V h ] ^ _ u ] k u V k _ \ ] T V n ] ^ ] k V T [ _ V _ r c ] ] ^ m V k V ^ _ ] [  [ T V t [ V d [ T [ _ V _ i<br>m É  V u W k \ c V \ ] Z q h u ] _ W ^ Z [ V u ] k r c V T X ] t q T \ ] T ] X u V k _ X i<br>� � � � � � � � � � � � � � � � � � � � � � � � � �<br>� � � � � � �<br>ì<br><!-- End of picture text -->
+Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
+
+——r—É ens
+DEL VALLES OCCIDENTAL MF / Gallifa
+
+QUART.- COMISSIÓ DE SEGUIMENT
+
+Per a la gestió, el seguiment i el control de l'execució així com per tal de garantir el
+desenvolupament i execució del Conveni es constitueix una Comissió de seguiment, de la
+qual en formaran part un representant tècnic de cada ajuntament. Per part del Consell
+Comarcal hi assistirà la cap de l'Àrea de Drets socials. La tramitació de la convocatòria i els
+certificats dels acords de la Comissió es portarà a terme per una persona amb la categoria
+d'administrativa del Consell Comarcal.
+
+Aquesta Comissió exercirà les funcions seguents:
+
+— Fer el seguiment i el control de les obligacions objecte del conveni que estimi
+necessàries per a la seva execució.
+
+— Elevar les addendes anuals del conveni als òrgans competents de la seva Corporació
+per a la seva aprovació.
+
+— Resoldre els problemes d'interpretació i compliment que es puguin plantejar respecte
+del conveni.
+
+La Comissió de Seguiment s'ha de reunir, de manera ordinària, una vegada a l'any i, de
+manera extraordinària, a petició de qualsevol dels seus membres o de la presidència. El
+règim de funcionament s'ajustarà a l'establert als article 15 i seguents de la Llei 40/2015, d'1
+d'octubre de Règim Jurídic del Sector Públic.
+
+CINQUÈ.- MODIFICACIÓ DEL CONVENI
+
+Aquest conveni podrà modificar-se per acord unànime de les parts a través de la
+corresponent addenda modificativa que serà aprovada per l'òrgan competent de cada una
+de les administracions públiques a proposta de la Comissió de seguiment.
+
+SISÈ.- SUPÒSITS D'EXTINCIÓ DEL CONVENI
+El present conveni es pot extingir per les causes seguents:
+
+a) Perla realització del seu objecte o expiració del seu termini.
+
+b) Per avinença de les parts signatàries.
+
+c) Perles causes susceptibles de determinar la resolució dels contractes administratius,
+llevat que siguin incompatibles amb les normes i principis que presideixen les
+relacions interadministratives i de cooperació.
+
+d) La denúncia plantejada unilateralment davant el Consell Comarcal amb tres mesos
+d'antelació mínima, només provocarà efectes extintius per a la part denunciant.
+
+e) L'incompliment per qualsevulla de les parts del contingut dels pactes constitueix
+causa suficient perquè les parts no incomplidores puguin instar la resolució del
+conveni.
+
+f) La manca de finançament per part de la Generalitat que en garanteixi la viabilitat.
+
+g) La pèrdua de competència per qualsevol de les parts.
+
+Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
+cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 6 -->
 
-J ? I K ã ä I ? C A @ = @ D ? > @ æ K = ; @ B D ? E ; < = > ? = @ @ P C ë C C < æ B S T u k ] X ] ^ _  q ^ t ] ^ [ _ [ ^ \ k w c ^ V \ c k V \ V \ ] r c V _ k ] V ^  X [ ] ^ _ k V k w ] ^ t [ m q k T b ] ^ \ ] h w \ ] T V X ] t V X [ m ^ V _ c k V  ¢  Í    ¢ ¢   ¢  ©     ¢ ¤  ¢ ¤   « ¤ e     ³   ¤  ² ¶ ² ¶ ©  ¢   ² ¤ e     ³   ¤  { | { ~ i S ^ r c V T X ] t q T h q h ] ^ _ V d V ^ X \ ] T V } [ ^ V T [ _ o V Z [ v \ ] T _ ] k h [ ^ [ u k ] t [ X _ ` ] T X X [ m ^ V ^ _ X \ ] T Z q ^ t ] ^ [ u q \ k V ^ V Z q k \ V k T V X ] t V u k ¼ k k q m V u ] k V Z q k \ ]  u k ½ X \ ] T ] X u V k _ X ] ^ T ] X Z q ^ \ [ Z [ q ^ X r c ] ¢ e  ¢   ³   ª   ­ e     ¤ ¤ e  ¡   §   £     ©    £ ¤ e     ¢     §    ª Â    ¤    ¢  ¤ ¤   ¤  ¢ ¢     ¢ ¢ §  ¢ ¡    e Ó  ´      ¡      ¤    ¤  ¡     ¢    ¢    ¤   Ä    ¦   Á        ©    ¤    j ] Z k ] _ V k [ V \ ] T V Z q k u q k V Z [ v ` V T  q ^ X ] T T  q h V k Z V T ` ] T r c V T V Z _ c V k w Z q h V \ [ u q X [ _ V k [ i ­ e     ¤ ¤ e  ¡   §   £     ©    £ ¤ e     ¢     §    ª Â    ¤    ¢  ¤ ¤   ¤  ¢ ¢     ¢ ¢ §  ¢ ¡   :+ $  e Ó  ´      ¡      ¤    ¤  ¡     ¢    ¢    ¤   Ä    ¦   Á        ©    ¤             ¤    9+. -- Z q k u q k V Z [ v ` V T  q ^ X ] T T  q h V k Z V T ` ] T r c V T V Z _ c V k w Z q h V \ [ u q X [ _ V k [ i 8 3% ' 8) * -$$ 1 > O @ I K ã ä = B I O C B E ? J B N O C × D @ ; B D ? E ; < = > ? = @ # 3 $ $ 1 S T u k ] X ] ^ _ Z q ^ t ] ^ [ _ ½ Z V k w Z _ ] k V \ h [ ^ [ X _ k V _ [ c [ q d T [ m V V T ] X u V k _ X X [ m ^ V _ w k [ ] X \ ] Z q ^ } q k h [ _ V _ 88))6 %'*7*4 ²   ´ ¤  ³ e   ¢  ³  ò  ¢     ¡       § ´  ¢        ¤ ­ ¢    ´   ¢  ¤     ¤      ¤ ² ¢  ¯ ¢ ² ³  ¶   ¶ ¢  «    ¢  ¤   ¤   ²    ° Ó  ¤  ¨ e  ´  ³  ¡       §    ¢        ¢  e   ¡  ¢    ³  §   Ä     ¢    e   ª  ¢         ³ ¢ ©  ¡ £   ¢    ¤      V   ¢    T  ] [    ¤  ©  x   y      ¡ `   \   ] ¢ - e +5+ /-$/ ¸¤     ¨   ´   ¹       ¡     ¤ §    ¸ ¡            ¹    ò   ¿  ® ¾ µ ¯  ¿ ´ µ  µ  ±    ¤    ¤ ¿ «  ³ ¤    ¢ ¦    V ¹ Z _ [ t  [ _ V   _ X   [ ¢ X  ]  k t ¤ ] e  [ X  ¤ \  ]  T  X  ]  ^  X  T ¤ q  Z V  T ¨ X ´ \  ] ) '3#4 ^T q q Z k V h T ] V X u T Z [ Z q V h d c T ] ^ ` ] V X [  \ Å ] _ V T V h  d T ½ ] [ ]  X | k ] { m | [ ¿ k w ±  u ¤ ] e k ¿ T ¤ V e       j ³ s   [  ] ¤ ^   V ¾ T T ¼ ¨ ´ ^ q  u ¦  k ]  Â t ¤ [ X  _ ¤ ]  X  u ¢ ]  Z  Å }  [  Z V  h ¡ â ] ³ ^  _  `  u  ]  k ­ T ]   X ) *' ² À ¯ ² ¶ ¿ ¶  ¤  « ¤ e  ´  ¢   ¤   ¨ ´  ¦   Â ¤  ¤  ¡     ¤     ¤    ¢  ¤   ¢       ¢ ¡ â ³     ¢ ¤  )++)) -$('% Z¸ q  ^  t  ]  ^  [ i ¹   ¡       ¢   ¤          §     ¢ ´              ¡    ³     e  ³ ¦     ¤   - - e 3' Ê  ¸   ¢    ¸        ©   Ä ¡ â ³         § Í ¢ ¤   Þ Ì Ð Þ    ©       Ï   £ ¤     ¢     §     *-        Ä    ª   ¡            £ Ô       ¤ e ¥ ¤   ¢     £ ­     ¤    Ô          ¤  2 e ) ( 1 ¸       ¹  ¡     ¨     ´      ª       ­    ¢     £ ¤     ¢     §    ¢    Ä X q _ h ] X V V T '& h V _ ] [  k W m [ h \ ] u c d T [ Z [ _ V _ i - + $( 0). $''/ ¤ ] ©  X ¢ u £ k ] ¤ t e [  X  [ q  ^  X ¢  V ^  _ ¢ ]  k  [  q  k X   ^  q  T  [ h   [  _ V  k  V ^ ¡  T V ³   } V  Z £ c T _  V  _  \   ] ¢ ¢ T ]  X ¤  u V k _ X u ] k \ q ^ V k T V h w  [ h V u c d T [ Z [ _ V _ [ ) - ( + ,* ) ( = < > K ã ä P C < I ? ; ; @ H D ? D B D ? J D ? ; B C ó ; I ? C P ? C J < = B E ' & % $ " #  ] X u V k _ X ] X Z q h u k q h ] _ ] ^ V \ q ^ V k ] X _ k [ Z _ ] Z q h u T [ h ] ^ _ V T V ^ q k h V _ [ t V k ] m c T V \ q k V ] ^ h V _ W k [ V \ ] u k q _ ] Z Z [ v \ ] \ V \ ] X \ ] Z V k w Z _ ] k u ] k X q ^ V T [ ` ] ^ Z q ^ Z k ] _ ` V T V  T ] [ Y k m w ^ [ Z V ~  { | x  ` \ ]  \ ] \ ] X ] h d k ] ` \ ] s k q _ ] Z Z [ v \ ] a V \ ] X s ] k X q ^ V T X  n V k V ^ _ [ V \ ] T X a k ] _ X a [ m [ _ V T X ` T ] X \ [ X u q X [ Z [ q ^ X t [ m ] ^ _ X \ ] T V  T ] [ Y k m w ^ [ Z V x   x y y y ` \ ] x ~ \ ] \ ] X ] h d k ] ` \ ] s k q _ ] Z Z [ v \ ] a V \ ] X \ ]  V k w Z _ ] k s ] k X q ^ V T [ T ] X \ [ X u q X [ Z [ q ^ X \ ] T p ] [ V T a ] Z k ] _ x  { |  { | |  ` \ ] { x \ ] \ ] X ] h d k ] ` u ] T    ¢ e  ¡   §    ¾  ´       ¤  ¤  ¢   §    ¡      ¤    ­   Ì  ´ Ä    ¿ ± ¯ ¿ µ µ µ            ¤ ´   ¢ e  ¡  ¢      ¢         ¡   ³   ¢   ³   ¤ ¢ ¡  ¢      ­ Ì « ¯ ² ¶ ¿ °   ¾  ´       Ý ô Ê Ù ² ¶ ¿ À ¯ À ® µ ¤   Ð         Ê    ¡   ¤   ¸   ¢     ¤  ² ® ¤ e  ³   ¤  ² ¶ ¿ À           u k q _ ] Z Z [ v \ ] T ] X u ] k X q ^ ] X } Å X [ r c ] X u ] T r c ] } V V T _ k V Z _ V h ] ^ _ \ ] \ V \ ] X u ] k X q ^ V T X [ V T V T T [ c k ] Z [ k Z c T V Z [ v i � � � � � � � � � � � � � � � � � � � � � � � � � � � � � � � � � ñ
+Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
+
+——r—É ens
+DEL VALLES OCCIDENTAL MF / Gallifa
+
+SETÈ.- TERMINI DE VIGÈNCIA DEL CONVENI Il PRÒRROGA
+
+El present Conveni tindrà una durada de quatre anys i entrarà en vigor l'endemà de la seva
+signatura i estén els seus efectes des del 3 d'octubre de 2020 fins al 2 d'octubre de
+2023. En qualsevol moment abans de la finalització del termini previst, els signants del
+conveni podran acordar la seva pròrroga per acord exprés de les parts en les condicions que
+s'estableixin. L'acord d'aprovació o ratificació d'aquest conveni així com de les addendes
+successives per l'òrgan competent de cada part es traslladarà, mitjançant certificat de la
+Secretaria de la corporació, al Consell Comarcal, el qual actuarà com a dipositari.
+
+L'acord d'aprovació o ratificació d'aquest conveni així com de les addendes successives per
+l'òrgan competent de cada part es traslladarà, mitjançant certificat de la Secretaria de la
+corporació, al Consell Comarcal, el qual actuarà com a dipositari.
+
+VUITÈ.- NATURALESA JURÍDICA DEL CONVENI
+
+El present conveni té caràcter administratiu i obliga a les parts signatàries de conformitat
+amb les previsions acordades, en tot allò no previst, s'estarà a l'establert a la Llei 7/1985, de
+2 d'abril, reguladora de les bases del règim local, amb les corresponents modificacions
+legals, al Decret Legislatiu 2/2003, de 28 d'abril, que aprova el text refós de la llei municipal i
+de règim local de Catalunya, el Reglament d'obres, activitats i serveis dels ens locals de
+Catalunya, aprovat pel Decret 179/1995, de 13 de juny i a la resta d'ordenament de règim
+local aplicable, així també es regirà per la LCSP i en allò no previst específicament, per les
+normes comunes de la Llei 40/2015, d'1 d'octubre, del Règim jurídic del sector públic, la Llei
+26/2010, de 3 d'agost, de règim jurídic i de procediment de les administracions públiques de
+Catalunya, i per la resta de la normativa que sigui materialment aplicable a l'objecte del
+conveni.
+
+El Consell Comarcal farà pública, a través del BOPB, la formalització d'aquest conveni i en
+trametrà un exemplar a la Direcció General d'Administració Local de la Generalitat de
+Catalunya perquè en tingui coneixement. La resolució d'aquest conveni estarà sotmesa al
+mateix règim de publicitat.
+
+Les previsions anteriors no limitaran la facultat de les parts per donar la màxima publicitat i
+difusió d'aquest instrument entre la població interessada
+
+NOVÈ.- PROTECCIÓ DE DADES DE CARÀCTER PERSONAL
+
+Les parts es comprometen a donar estricte compliment a la normativa reguladora en matèria
+de protecció de dades de caràcter personal i, en concret, a la Llei Orgànica 3/2018, de 5 de
+desembre, de Protecció de Dades Personals y Garantia dels Drets Digitals, les disposicions
+vigents de la Llei Orgànica 15/1999, de 13 de desembre, de Protecció de Dades de
+Caràcter Personal i les disposicions del Reial Decret 1720/2007, de 21 de desembre, pel
+que s'aprova el Reglament de desenvolupament de la Llei Orgànica 15/1999 que no
+contradiguin s'oposin, o resultin incompatibles amb el disposat a la LO 3/2018 i al Reglament
+(UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016, relatiu a la
+protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure
+circulació.
+
+Carretera N-150, Rm. 15 - 08227 - Terrassa : Tel. 93 727 35 34
+cevocAccvoc.cat - http://vvvvyv.ccvoc.cat/
 
 <!-- pàgina 7 -->
 
-<!-- Start of picture text -->
-D ? J K ã ä N O C @ J D @ ; ; @ < ; < A P ? I ? = I<br> ] X \ [ X Z k ] u w ^ Z [ ] X r c ] u c m c [ ^ X q k m [ k \ ] T V [ ^ _ ] k u k ] _ V Z [ v [ ]  ] Z c Z [ v \ ] T Z q ^ t ] ^ [ X ] k V ^ k ] X q T _ ] X<br>u ] k h c _ c V Z q k \ \ ] T ] X u V k _ X [ ] X X q _ h ] _ k V ^ V T V k ] X q T c Z [ v \ ] T V  q h [ X X [ v \ ] X ] m c [ h ] ^ _ \ ] T<br> q ^ t ] ^ [ k ] m c T V \ V ] ^ T V Z T w c X c T V Z [ ^ r c ] ^ V [ ` X [ V [  ¼ ^ q } q X u q X X [ d T ] ` X ] X c d X _ V ^ Z [ V k V ^ \ V t V ^ _<br>\ ] T X z c _ z V _ X [ _ k [ d c ^ V T X Z q ^ _ ] ^ Z [ q X q X V \ h [ ^ [ X _ k V _ [ c X \ ] ö V k Z ] T q ^ V \ ] Z q ^ } q k h [ _ V _ V h d ] T r c ]<br>¡   §    e       ¿ ¿ ¶  ²  Ù ¤    ­   ² À ¯ ² ¶ ¿ ¶ <br>:+ $<br><!-- End of picture text -->
+Document signat electrònicament. La seva autenticitat es pot verificar a https://seu.ccvoc.cat/seu/validació
 
+Ajuntament de
+Gallifa
 
-<!-- Start of picture text -->
--<br>9+. -<br>8 3%<br>'<br>8) *-<br>$<br>$<br>#<br>3<br>$<br>$<br>%<br>'<br>88 *7*<br>))6 4<br>-<br>/-<br>+5+ $/<br>'<br>3<br>) #<br>4<br>*<br>'<br>))++) -$(<br>) '%<br>-<br>-<br>3<br>'<br>*<br>-<br>2<br>) (<br>'<br>&<br>-<br>+ $(<br>0) $/<br>. ''<br>) -<br>(<br>+ ,*<br>) (<br>'<br>&<br>%<br>$<br>#<br>"<br><!-- End of picture text -->
+DESÈ.- JURISDICCIÓ COMPETENT
 
+Les discrepàncies que puguin sorgir de la interpretació i execució del conveni seran resoltes
+per mutu acord de les parts i es sotmetran a la resolució de la Comissió de seguiment del
+Conveni regulada en la clàusula cinquena i, Si això no fos possible, se substanciaran davant
+dels jutjats i tribunals contenciosos administratius de Barcelona de conformitat amb el que
+preveu l'article 110.2 I) de la Llei 26/2010.
 
-<!-- Start of picture text -->
-2<br>1<br><!-- End of picture text -->
-
-
-<!-- Start of picture text -->
-Firmado digitalmente<br><!-- End of picture text -->
-
-
-<!-- Start of picture text -->
-� � � � � � � � � � � � � � � � � � � � � � � � � �<br>� � � � � � �<br>õ<br><!-- End of picture text -->
+Firmado digitalmente

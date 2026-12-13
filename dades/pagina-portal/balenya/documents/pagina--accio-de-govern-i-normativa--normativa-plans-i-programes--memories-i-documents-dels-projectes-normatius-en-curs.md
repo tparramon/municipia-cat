@@ -7,12 +7,10 @@ municipi: "08017"
 titol: "Memòries i documents dels projectes normatius en curs"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
 pagines: 1
-paraules: 102
+paraules: 74
 extraccio: "html"
 motor: "3"
 ---
-Quins procediments normatius (ordenances, reglaments, ordenances fiscals, planejament) estan en procés d'elaboració? Aquí pots veure l'estat de tramitació en què es troben i consultar-ne tots els documents relacionats.
-
 - [Descarrega Memòria servei Biblioteca 2021](https://seu-e.cat/documents/1953261/15186586/Mem%C3%B2ria+servei+Biblioteca+2021/c599e9e0-06dc-4f2f-90d1-ae2f162126bc)
 
 - [Descarrega Memòria servei Biblioteca 2022](https://seu-e.cat/documents/1953261/15486815/Mem%C3%B2ria+servei+Biblioteca+2022/b4250b35-455e-4426-b6f5-7eaef824405a)

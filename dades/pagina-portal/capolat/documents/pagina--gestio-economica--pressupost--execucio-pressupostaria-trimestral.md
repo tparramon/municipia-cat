@@ -7,19 +7,10 @@ municipi: "08045"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 pagines: 1
-paraules: 55
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-En aquest espai hi trobaràs la informació relativa als estats trimestrals d'execució dels pressupostos anuals de l'ens.
-
 Execució pressupostària 2026
 
 - [1r trimestre ](https://seu-e.cat/documents/1671857/19632880/ESTAT+EXECUCI%C3%93+PTO+31.03.2026.pdf/c2d85e48-bdcf-4965-99d3-ac323fe8f744)

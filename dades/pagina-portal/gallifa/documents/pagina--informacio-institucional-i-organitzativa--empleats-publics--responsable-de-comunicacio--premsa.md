@@ -7,17 +7,8 @@ municipi: "08087"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
 pagines: 1
-paraules: 71
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-Necessites contactar amb la persona responsable de comunicació de l'ens? Te'n facilitem les dades perquè ho puguis fer amb facilitat i rapidesa.
-
 No hi ha una persona concreta i específica com a responsable de comunicació i premsa. Parlar amb administració.

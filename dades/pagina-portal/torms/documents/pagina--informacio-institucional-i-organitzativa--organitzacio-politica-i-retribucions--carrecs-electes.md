@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Càrrecs electes"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
 pagines: 1
-paraules: 41
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,12 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-ITA 2017:
- Indicador 1.
-
-- Acció i òrgans de govern
-
-- Cartipàs Municipal
-
-Aquestes són totes les persones que han estat escollides democràticament per a representar la ciutadania i el partit al qual pertanyen.

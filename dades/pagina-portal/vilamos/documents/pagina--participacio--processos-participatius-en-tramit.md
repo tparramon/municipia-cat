@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Processos participatius en tràmit"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit"
 pagines: 1
-paraules: 61
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 36.
-
-- Acció i òrgans de govern
-
-- Participació ciutadana
-
-Si l'ens té actualment en marxa algun procés participatiu en què es permeti la intervenció de la ciutadania, aquest és el lloc on en podràs conèixer tots els detalls i de quina manera pots dir-hi la teva.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

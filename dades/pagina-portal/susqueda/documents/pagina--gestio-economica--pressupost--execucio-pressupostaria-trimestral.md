@@ -7,19 +7,10 @@ municipi: "17194"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 pagines: 1
-paraules: 131
+paraules: 100
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-En aquest espai hi trobaràs la informació relativa als estats trimestrals d'execució dels pressupostos anuals de l'ens.
-
 2025
 
 -[Execució del 4t trimestre](https://seu-e.cat/documents/5594529/20408053/execucio+pressupstaria+trimestral+4t+2025.pdf/1f5799e2-720f-42dc-a35a-c9b2b04ba476)
@@ -59,8 +50,6 @@ En aquest espai hi trobaràs la informació relativa als estats trimestrals d'ex
 - [Execució del 2n trimestre.](https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+2N+TRIM+2022/9c0fb04d-c809-4fba-885d-76e43d95ca81)
 
 - [Execució del 1r trimestre.](https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+1R+TRIM+2022/a9abfcb2-f2ad-43e7-b7f4-ffa72e690383)
-
-2021
 
 - [Execució del 4t trimestre.](https://www.seu-e.cat/documents/5594529/13215618/EXECUCIO+4T+TRIM+2021/a594e1d6-2285-4841-86ea-7f0d7178ac48)
 

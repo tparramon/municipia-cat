@@ -7,12 +7,10 @@ municipi: "08188"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
 pagines: 1
-paraules: 256
+paraules: 226
 extraccio: "html"
 motor: "3"
 ---
-Quina superfície té el terme municipal? A quina altitud sobre el nivell del mar està? Quants habitants té? Aquestes són algunes de les dades que pots descobrir en aquest apartat.
-
 El municipi de Sagàs té una superfície de 44,9 km2 i és de forma allargada. Es troba situat enmig de les rieres de Pontarró a l'oest i per la riera de Merlès al nord-est. Les Serres de Biure creuen el municipi, separant la vall de Merlès i la del Llobregat. El relleu és suau, amb una alçada mitjana de 730 m, amb planes i turons que donen una esplèndida panoràmica del Baix Berguedà.
 
 El clima és mediterrani humit amb tendència continental. La temperatura mitjana a l'estiu varia entre 21 i 22ºC, mentre que a l'hivern és de 6 o 7ºC. Les pluges són força irregulars, amb valors aproximats de 600-700mm, i la neu hi és poc freqüent.

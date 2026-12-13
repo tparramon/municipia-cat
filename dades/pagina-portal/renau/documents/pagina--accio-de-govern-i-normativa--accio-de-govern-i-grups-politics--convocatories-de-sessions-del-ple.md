@@ -7,19 +7,10 @@ municipi: "43122"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 86
+paraules: 47
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 16.
-
-- Acció i òrgans de govern
-
-- Ple
-
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 - [Descarrega Actes 2025](https://seu-e.cat/documents/2872209/0/Actes+2025/d1c732b7-f297-4106-a40b-461536b737b1)
 
 - [Descarrega Febrer 2025](https://seu-e.cat/documents/2872209/0/Febrer+2025/42f8b828-1f4f-41b1-86bd-682d5dc597c6)

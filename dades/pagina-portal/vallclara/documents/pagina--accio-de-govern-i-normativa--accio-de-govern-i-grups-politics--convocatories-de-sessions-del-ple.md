@@ -7,19 +7,10 @@ municipi: "43158"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 111
+paraules: 72
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 16.
-
-- Acció i òrgans de govern
-
-- Ple
-
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 - [Descarrega Convocatoria Ple 19 d'abril](https://seu-e.cat/documents/684826/4876036/Convocatoria+Ple+19+d%27abril/d197fd6c-5b7d-4528-bf91-e0cfae9a2770)
 
 - [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 31-MAIG-16](https://seu-e.cat/documents/684826/4876036/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+31-MAIG-16/956aa184-c1d8-4833-ac19-b31bb1643859)

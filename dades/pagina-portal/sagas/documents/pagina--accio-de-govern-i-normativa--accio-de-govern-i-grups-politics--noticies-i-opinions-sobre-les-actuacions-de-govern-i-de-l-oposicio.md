@@ -7,19 +7,10 @@ municipi: "08188"
 titol: "Notícies i opinions sobre les actuacions de govern i de l'oposició"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio"
 pagines: 1
-paraules: 80
+paraules: 17
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 5, 6.1 e) 16.1 i 19.3) de la LTC
-
-- Acció i òrgans de govern
-
-- Polítiques i programes de govern
-
-Vols saber l’actualitat sobre les actuacions de govern i de l’oposició? Aquest és el lloc on trobaràs aquesta informació.
-
 Actualment l'Ajuntament no té cap grup a l'oposició.
 
 Pots consultar les notícies del municipi al [portal web](https://www.sagas.cat/).

@@ -7,19 +7,10 @@ municipi: "43158"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 99
+paraules: 58
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 - [Descarrega Annex_inversions.pdf](https://seu-e.cat/documents/684826/4748114/Annex_inversions.pdf/ce5a77f1-8f02-4242-a3c2-18f92ceff2a0)
 
 - [Descarrega Estat_de_despeses_2016.pdf](https://seu-e.cat/documents/684826/4748114/Estat_de_despeses_2016.pdf/676cd58b-be23-4634-a64b-9bc03eae4eb9)

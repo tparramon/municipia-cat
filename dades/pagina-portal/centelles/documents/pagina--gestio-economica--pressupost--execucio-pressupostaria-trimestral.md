@@ -7,19 +7,10 @@ municipi: "08067"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 pagines: 1
-paraules: 569
+paraules: 537
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-En aquest espai hi trobaràs la informació relativa als estats trimestrals d'execució dels pressupostos anuals de l'ens.
-
 El pressupost és la previsió de despeses i ingressos per a un any.
 
 L’execució del pressupost es pot definir com la realització de les despeses aprovades i la recaptació dels ingressos previstos en el pressupost.
@@ -114,9 +105,6 @@ En aquest apartat podeu consultar les dades de l’execució pressupostària tri
 - [2n trimestre 2016](https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2016.pdf/e016b82c-1d41-4637-8236-2de506b688e8)
 
 - [1r trimestre 2016](https://seu-e.cat/documents/2691568/3840097/Ajuntament_1r_trimestre2016.pdf/760f91f3-eb31-446c-bc00-61e1cc29ef8a)
-
-|
- |
 
 - [4t trimestre 2025](https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2025.pdf/f7cef70a-f457-49fb-9867-1a50e6b3941d)
 

@@ -7,15 +7,11 @@ municipi: "17194"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
 pagines: 1
-paraules: 563
+paraules: 462
 extraccio: "html"
 motor: "3"
 ---
-Què és i com es governa el municipi?
-
 El municipi és la divisió bàsica del territori, el responsable de prendre les decisions i gestionar els assumptes municipals és l’Ajuntament, format per l’alcalde o alcaldessa i els regidors.
-
-Quines competències té l’Ajuntament?
 
 Els ajuntaments tenen assignades legalment unes competències bàsiques o serveis mínims a prestar obligatòriament, segons el nombre d’habitants del municipi.
 
@@ -49,12 +45,6 @@ També ha de garantir, en col·laboració amb les altres administracions locals 
 
 - Existeixen els recursos financers necessaris per assumir de manera adequada i efectiva les responsabilitats envers la ciutadania.
 
-Com exerceix l’Ajuntament les seves competències?
-
-L’Ajuntament actua de manera autònoma i sota la seva responsabilitat quan exerceix les competències que li atribueix la llei (competències pròpies). Malgrat això, sempre ha de mirar de coordinar-se amb altres administracions perquè els serveis públics s’executin de la millor manera possible.
-
-En el cas que una altra administració li assigni competències (competències delegades o atribuïdes), cal que aquesta administració estableixi:
-
 - Les directrius necessàries perquè l’Ajuntament les exerceixi. Aquestes directrius han de respectar la capacitat d'organització interna.
 
 - La finalitat, contingut, condicions i duració de les tasques.
@@ -63,13 +53,9 @@ En el cas que una altra administració li assigni competències (competències d
 
 - Com es controlarà que s’executen correctament.
 
-Per la seva banda, en el cas de les competències delegades, l’Ajuntament pot acceptar-les o rebutjar-les. Si les accepta, ha de:
-
 - Complir les instruccions de l’administració que delega, facilitar la informació que aquesta li demani i atendre els seus requeriments.
 
 - Exercir-les d'acord amb la legislació de l'Estat o de la comunitat autònoma, o bé amb la normativa establerta per l’administració que les assigna.
-
-Normativa
 
 [Reial decret legislatiu 781/1986, de 18 d’abril, pel qual s’aprova el text refós de les disposicions legals vigents en matèria de règim local. ](https://portaljuridic.gencat.cat/eli/es/rdlg/1986/04/18/781)
 

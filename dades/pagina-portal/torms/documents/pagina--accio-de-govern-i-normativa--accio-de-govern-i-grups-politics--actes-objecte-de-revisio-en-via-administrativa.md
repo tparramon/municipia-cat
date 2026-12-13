@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Actes objecte de revisió en via administrativa"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa"
 pagines: 1
-paraules: 37
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,9 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Organització i gestió administrativa
-
-- Actuacions juridico-administratives
-
-Hi ha algun acte que hagi estat objecte de procediment de revisió en via administrativa? Si és així, aquí és on està.

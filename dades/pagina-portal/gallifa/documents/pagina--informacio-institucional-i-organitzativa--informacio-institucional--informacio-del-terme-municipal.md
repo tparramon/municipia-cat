@@ -7,12 +7,10 @@ municipi: "08087"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
 pagines: 1
-paraules: 344
+paraules: 314
 extraccio: "html"
 motor: "3"
 ---
-Quina superfície té el terme municipal? A quina altitud sobre el nivell del mar està? Quants habitants té? Aquestes són algunes de les dades que pots descobrir en aquest apartat.
-
 Gallifa, és un petit municipi que forma part administrativament del Vallès Occidental però que, geogràficament, mira i viu de cara al Vallès Oriental. Val doncs el dit, tant tòpic, d’estar “a cavall” dels dos Vallès.
 
 El terme municipal és, comparativament a l’extensió de la part habitada, molt extens.

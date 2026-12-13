@@ -12,182 +12,158 @@ font:
   pagines_text: 3
   pagines: 3
   sha256: "57446a30cf26c1f6"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-���� ��
-��
-�
-�
-�
-������ �
-��
-�� !"�$%& ''� 
+ADDENDA DE PRÒRROGA CONVENI MARC CONSELL COMARCAL — AJUNTAMENTS/2020
+SERVEIS SOCIALS BÀSICS I POLÍTIQUES D'IGUALTAT
 
+CONSELL COMARCAL DEL BAGES
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+Addenda de pròrroga per al 2020 del Conveni marc de col-laboració entre el Consell
+Comarcal del Bages i els ajuntaments de menys de 20.000 habitants de la comarca per
+a l'organització i el finançament dels serveis socials bàsics i polítiques d'igualtat,
+2016-2019, de mesures extraordinàries en relació amb l'impacte social de la pandèmia
+de la COVID-19
 
-*++,-+.�+,�0121134.�0,1�.5�6767�+,5�83-9,-:�;.1<�+,�<35=5.>31.<:?�,-@1,�,5�83-A,55� 83;.1<.5�+,5�B.4,A�:�,5A�.CD-@.;,-@A�+,�;,-EA�+,�67F777�G.>:@.-@A�+,�5.�<3;.1<.�0,1� H�JKLMNHOPQRHSPT�P�UJ�VPOHOWHXUOQ�YUJZ�ZUM[UPZ�ZLSPHJZ�\]ZPSZ�P�^LJ_QP`aUZ�YKPNaHJQHQb� 67cde67cfg�YU�XUZaMUZ�UhQMHLMYPO]MPUZ�UO�MUJHSPT�HX\�JKPX^HSQU�ZL<:.5�+,�5.�0.-+i;:.� +,�5.�8jklmecf� 
+ANTECEDENTS
 
-# *nop8pmpnoq� 
+- Que en sessió plenària del Consell Comarcal del Bages de data 27 de gener de 2020
+es va aprovar l'Addenda de pròrroga per al 2020 del Contracte programa 2016-2019
+entre el Departament de Treball, Afers Socials i Famílies i el Consell Comarcal del
+Bages per la collaboració i cooperació en matèria de serveis socials i altres
+programes de benestar social, que conté els imports econòmics dels serveis inclosos
+al Contracte programa 2019, actualitzant les subvencions el 2020 pel que fa a la fitxa
+dels serveis socials bàsics.
 
-- r�stu�uv�wuwwxy�z{uv|}x~�u{�
-vwu{{�
-~}~{�u{�~uw�u�~~��u�uvu}�u��� ���%'��������z}}~~�(r(�� uv}u�u{�uz~}~uv�u�}u~{{��u}w�x~{w�x�~{xuw�x�u{�
-vwu{{�
-~}~{�u{� ~uw�zu}�{~�{{~}~xy�x�zu}~xy�uv�~}x~�u�wu} uxw�wx~{w�x�~{}uw� z}}~uw�u�uvuw~}�wx~{�¡tu�v¢�u{w�xz}w�uv£xw�u{w�wu} uxw�xv{ww� ~{�
-v}~u�z}}~~�(�~t~{x¤~v�{uw�wt uvxvw�u{��zu{�¡tu�~�~�{~�x¥~� u{w�wu} uxw�wx~{w�|wxw¦� 
+- Que en sessió plenària del Consell Comarcal del Bages de data 25 de maig de 2020
+es va aprovar la pròrroga per al 2020 del Conveni marc de col-laboració entre el
+Consell Comarcal del Bages i els ajuntaments de menys de 20.000 habitants de la
+comarca per a l'organització i el finançament dels serveis socials bàsics i polítiques
+d'igualtat, 2016-2019.
 
-- r�stu�uv�wuwwxy�z{uv|}x~�u{�
-vwu{{�
-~}~{�u{�~uw�u�~~�§�u�~x�u�� uw� ~�~z} ~}�{~�z}£}}~�zu}�~{��u{�
-v uvx�~}�u�{{~}~xy�uv}u�u{� vwu{{�
-~}~{�u{�~uw�x�u{w�~¨tv~uvw�u�uv©w�u�¦�ª~x~vw�u�{~� «���%¬­¬®�¬��¯¬°«��¬�¬�±²¬�¬�³¬´µ� %¬µ¶�·¸r(¦� 
+MANIFESTEN
 
-# ¹*nlºpqopn� 
+1. Que el Reial Decret 463/2020, de 14 de març pel qual es declara l'estat d'alarma per
+a la gestió de la situació de crisis Sanitària ocasionals per la COVID-19.
 
-- (¦�stu��»¬�$�¼¸½¾¶��·¼��«°��´µ���%�%«�� ~�{~�uwxy�u�{~�wxt~xy�u�}xwxw�w~vx|}x~�~wxv~{w�zu}�{~�
-r(¦� 
+2. Que en data 15 de juny de 2020 el Departament de Treball, Afers Socials i Famílies
+(ara endavant DTSF) resol flexibilitzar les condicions de prestació, execució i
+justificació dels serveis i programes inclosos en l'addenda de pròrroga 2020 del
+Contracte programa 2016-2019 per la col-laboració i cooperació en matèria de
+serveis socials i altres programes de benestar social.
 
-- ¦�stu�uv�~~�(§�u�¨tv©�u��u{�uz~}~uv�u�}u~{{��u}w�x~{w�x�~{xuw� ¿~}~�uv~ ~v�À�}uw{�{u¥xx{x¤~}�{uw�vxxvw�u�z}uw~xy�u¥utxy�x� ¨twxx~xy�u{w�wu} uxw�x�«�¬��%����� v}~u�z}}~~�(r(�zu}�{~�{{~}~xy�x�zu}~xy�uv�~}x~�u� wu} uxw�wx~{w�x�~{}uw�z}}~uw�u�uvuw~}�wx~{¦� 
+3. Que en sessió plenària de data 27 de juliol de 2020 el Consell Comarcal del Bages
+va aprovar la resolució de flexibilització de l'addenda de pròrroga per al 2020 del
+Contracte programa 2016-2019 per a la coordinació, la cooperació i la col-laboració
+entre el DTSF i el Consell Comarcal del Bages, en matèria de serveis socials, altres
+programes relatius al benestar social i polítiques d'igualtat.
 
-- Á¦�stu�uv�wuwwxy�z{uv|}x~�u�~~��u�¨t{x{�u��u{�
-vwu{{�
-~}~{�u{�~uw� ~�~z} ~}�{~�}uw{txy�u�{u¥xx{x¤~xy��%������� v}~u�z}}~~�(r(�zu}�~�{~�}xv~xy�{~�zu}~xy�x�{~�{{~}~xy� uv}u�u{��x�u{�
-vwu{{�
-~}~{�u{�~uw�uv�~}x~�u�wu} uxw�wx~{w�~{}uw� «�¬µ��±�¬�¬�³¬´µ�%¬µ¦� 
+4. Que el Reial Decret 8/2020, de 17 de març, de mesures urgents extraordinàries per
+fer front a l'impacte econòmic i social de la COVID-19.
 
-- Â¦�stu�u{�ux~{�u}u��Ã�u�(�u�~}Ä�u�uwt}uw�t}uvw�u¥}~}xv|}xuw�zu}� ¯�¯��%¬«�«¬�¬�¬���Å$r(¦� 
+5. Que la situació de crisi creada per la pandèmia de la COVID-19 està tenint un efecte
+de precarització dels col-lectius més vulnerables, ja sigui per la reducció d'ingressos
+de les persones que ha perdut la feina o perquè han vist dràsticament disminuit el
+volum d'activitat, com també per l'especial incidència que pot tenir la malaltia en els
+col-lectius amb més fragilitat perquè presenten malalties cròniques o també per raó
+de l'edat. Així mateix, és especialment vulnerable la situació de les persones sense
+llar que no disposen d'un habitatge on poder seguir les normes preventives de
+confinament.
 
-- §¦�stu�{~�wxt~xy�u�}xwx�}u~~�zu}�{~�z~vx~�u�{~�
-r(�uw|�uvxv�tv�uuu� �¬­¬®��Æ¬µ�«Ç�µ±¶�È�¬µ¬���µ¬®�%¬� u�{uw�zu}wvuw�¡tu�ª~�zu}t�{~�uxv~��zu}¡t�ª~v� xw�}|wx~uv�xwxvtÉ�u{� µ«�%¬¬¶�«�«±Ç��%wzux~{�xvxvx~�¡tu�z�uvx}�{~�~{~{x~�uv�u{w� {{uxtw�~�¢w�}~x{x~�zu}¡t�z}uwuvuv�~{~{xuw�}£vx¡tuw��~¢�zu}�}~y� �%Ê�'¬Ë³�«¬Ë¶�Ç�¬«�µ±��¬µ¬®����� �´µ��¬�%µ�Ì±¬�v�zu}�wutx}�{uw�v}uw�z}u uvx uw�u� vxv~uv¦� 
+Document signat digitalment per: 1
 
+I
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
-
-(�
+(04/11/2020 12:45), Estefania Torrente Guerrero (05/11/2020 07:35)
+(11/06/2021 11:33), Enric Armengou Vall de Vilaramó (11/06/2021 11:36)
 
 <!-- pàgina 2 -->
 
-- ���� 
- ��� 
-�����
-��
-� !"�$%$&'()"�*$%&$+%&$'� �!'�,$(!+%&$'�-'"&!$".'�&(%.)'�! "�(% "�$� !"�" /"�0$!!"�$�  �1�  �2�3��  � � �4 �3� 5���  � 
-5 �  �3
-� 
- �6�� 74�3��
-82�
-��7
- 5 � $�'-9!$')� !�0$%'%:'- %.� �!'�;$.<'�=�>?$". - "� �) "9(".'�/)@ %.�9 )�'�(% "�A/ � �
-8�� 
- �� (!+%&$'�-'"&!$".'�$� !"�" /"�0$!!"�$�0$!! "B�A/ �"*C',$'�9) ,$".� ��DEDE� 
+6. Que la situació perllongada de confinament de la COVID-19 ha provocat un augment
+dels indicadors d'incidència de la violència masclista contra les dones i els seus fills i
+filles. La previsió és que la crisi social i econòmica que seguirà a la crisi Sanitària
+agreugi aquesta situació. És per això que cal també adoptar mesures extraordinàries
+i ampliar el finançament de la Fitxa 6 "Sistemes de resposta urgent per a dones que
+es troben en situació de violència masclista i els seus fills i filles" que s'havia previst
+per al 2020.
 
-- F�G/ �!'�%(,'�) '!$.'.�"()@$'�'))'%� �!'�"$./'&$H�* - )@+%&$'�"(&$'!�$�"'%$.I)$'�0'� % & ""')$�A/ �"*C'@$%�*'9!$&')�- "/) "� <.)'()$%I)$ "�%(�9) ,$". "�'�!*J %'� � 4���DEDE��
+17. Que la nova realitat sorgida arran de la situació d'emergència social i sanitària fa
+necessari que s'hagin d'aplicar mesures extraordinàries no previstes a l'Addenda de
+pròrroga per al 2020 del Contracte programa o a redimensionar serveis i actuacions
+que ja hi estaven inclosos.
 
-����  � � �
- � 3�K� �
-� � 
+8. Que el DTSF amplia el suport amb la implementació de mesures extraordinàries
+adreçades a pal'liar els efectes relacionats amb l'impacte social de la pandèmia en
+quatre àmbits: Mesura 1 — Serveis d'Atenció Domiciliària (SAD), Mesura 2 — Atenció
+a persones sense llar, Mesura 3 — Accions de voluntariat, Mesura 4 — Sistemes de
+resposta urgent per a dones que es troben en situació de violència masclista i per als
+seus fills i filles.
 
-- L���MNO� ��
-�8�� 
- ���7
- 5 � ') :' "�'�9'!P!$')� !"� 0 &. "�) !'&$(%'."�'-Q�!*$-9'&. �"(&$'!� �!'�9'%R �� 3
-�58 
-S�T��U�? ), $"�*J. %&$H�V(-$&$!$I)$'�W?JVXY�Z "/)'�[�U�\
- � ���]�T�^�U�\ ��
- 
-]�T�_�U�N 
-�� 
-�
-����3��
-8�� 
- �� R � 
-� ��� � � � � 
+9. Que en data 27 de juliol de 2020 el Consell Comarcal del Bages en sessió plenària
+Va aprovar aquestes mesures extraordinàries esmentades a l'anterior paràgraf.
 
-- ���
-�DF��K ��DEDE�����`�� �5 � ,'�'9)(,')�'A/ ". "�- "/) "� <.)'()$%I)$ "� "- %.' "�'�!*'%. )$()�9')I@)'0a� 
+10. Que el DTSF a data 8 de setembre 2020 envia un esborrany d'ampliació de
+l'Addenda extraordinària de la COVID-19 amb dues noves mesures extraordinàries:
+Mesura 5 - Ajuts d'urgència social per a l'alimentació de la infància a l'estiu (AUS-IE),
+Mesura 6 - Ajudes d'urgència social per a garantir la cobertura de la cura i les
+necessitats bàsiques d'infants i adolescents durant els períodes d'aillament,
+quarantena i confinament en famílies en situació de precarietat econòmica i/o
+vulnerabilitat social (AUS-AQC). El Consell Comarcal del Bages resta a l'espera de la
+formalització i concreció del document per elaborar una única addenda amb els
+ajuntaments que inclogui les 6 mesures.
 
-- E�G/ � !�Vb?;�'�'.'�c� �" . -Q) �[d[d� %,$'�/%� "Q())'%e�*'-9!$'&$H�� !*J %'� <.)'()$%I)$'� �!'�fghiV�8����7
- 5 S� T�j��Jk/."�*/)@+%&$'�"(&$'!�9 )�'�!*'!$- %.'&$H� �!'�$%0I%&$'�'�!* ".$/�WJl?mn]� T����Jk/ "�*/)@+%&$'�"(&$'!�9 )�'�@')'%.$)�!'�&(Q )./)'� �!'�&/)'�$�! "� & ""$.'."�QI"$A/ "�*$%0'%."�$�'(! "& %."�/)'%.� !"�9 )o( "�*'p!!'- %.q� 3
-� � 
-��r �� 
- �� 
+11. En data 16 d'octubre de 2020 encara no s'ha rebut la formalització d'aquesta
+ampliació, i que per a aplicar les mesures en la pròrroga per al 2020 del Conveni
+marc de col-laboració entre el Consell Comarcal del Bages i els ajuntaments de
+menys de 20.000 habitants de la comarca per a l'organització i el finançament dels
+serveis socials bàsics i polítiques d'igualtat, 2016-2019, s'acorda subscriure la
+present Addenda de pròrroga per al 2020, de mesures extraordinàries en relació amb
+l'impacte social de la pandèmia de la COVID-19.
 
-�4 � s� 8  
+REUNITS
 
-� �t\uNJGfXa�v!�f(%" !!�f(-')&'!� !�w'@ "�) ".'�'�!* "9 )'� �!'�  
-x � � ��
-���8��y ��8�� K
+D'una banda, la il'lustríssima Sra. Estefania Torrente Guerrero, Presidenta del Consell
+Comarcal del Bages, assistida per la Secretària del Consell Comarcal del Bages, Sra
 
-�3�  ������� 
-
-- �v%�'.'�z=�*(&./Q) � �[d[d� %&')'�%(�"*C'�) Q/.�!'�0()-'!$.{'&$H�*'A/ ".'�   |� �3��� �����4���DEDE��� � -')&� �&(!}!'Q()'&$H� %.) � !�f(%" !!�f(-')&'!� !�w'@ "�$� !"�'k/%.'- %."� � - %e"� �[daddd�C'Q$.'%."� �!'�&(-')&'�9 )�'�!*()@'%$.{'&$H�$� !�0$%'%:'- %.� !"� " ), $"�"(&$'!"�QI"$&"�$�9(!o.$A/ "�*$@/'!.'.q�[dz=[dz~q�"*'&()'�"/Q"&)$/) �!'� 
-�\��4���DEDE|���7
- 5 �� �8� !*$-9'&. �"(&$'!� �!'�9'%+-$'� �!'�fghiV� 
-
-# � 
-
-V*/%'�8|�� 
-r �N�m
- �M
-�|� 
-��� ��`|� 
- ���N
-5 �����`|�N 
-
-i�*'!.)'�9').q�!*$!P!/".)o""$-�?)a�v%)$&�J)- %@(/�$�h'!!� �h$!')'-Hq�J!&'! � �!*Jk/%.'- %.� �  5|� 
- 
-���N
-5 |�N
+l d'altra part, l'il'lustríssim Sr. Enric Armengou i Vall de Vilaramó, Alcalde de l'Ajuntament de
+Gaià, assistit per la Secretària, Sra
 
 <!-- pàgina 3 -->
 
-���� ��
-��
-�
-�
-�
-������ �
-��
-�� !"�$%& ''� 
+ADDENDA DE PRÒRROGA CONVENI MARC CONSELL COMARCAL — AJUNTAMENTS/2020
+SERVEIS SOCIALS BÀSICS I POLÍTIQUES D'IGUALTAT
 
+CONSELL COMARCAL DEL BAGES
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+l amb l'objecte d'estructurar i coordinar les actuacions, ambdues parts han arribat als
+seguents:
 
-�)*+�,%-./0120�3%04256126575�8�1--538975�,04�7126718-94:�7;.3604�<7524�=79�7558.72�7,4� >?@A?BC>D� 
+ACORDS
+Primer
 
-# FGHIJK� 
+Oferir el suport per a l'exercici 2020 als ajuntaments de menys de 20.000 habitants de la
+comarca en relació a la pandèmia de la COVID-19 amb les mesures seguents:
 
-# LMNOPM� 
+- Mesura 1: SAD.
 
-Q?RSR�?T�>UVWRC�<05�7�,%0X051818��)T>�)YUBC)*?BC>�Z?�*?B[>�Z?�\�])+SC)BC>�Z?�T)� ^W*)R^)�?B�R?T)^S_�)�T)�V)BZ`*S)�Z?�T)�
-abc�)*+�T?>�*?>UR?>�>?@A?BC>D� 
+- Mesura 2: Atenció a persones sense llar.
 
-d�?>UR)�bD��\� 
+- Mesura 3: Accions de voluntariat.
 
-d�?>UR)�D��C?B^S_�)�V?R>WB?>�>?B>?�TT)R\� 
+- Mesura 4: Sistemes de resposta urgent per a dones que es troben es situació de
+violència masclista i pera als seus fills i filles.
 
-d�?>UR)�(D��^^SWB>�Z?�eWTUBC)RS)C\�� 
+Les condicions i concrecions de cada mesura consten a l'annex 1 de la present Addenda.
+Segon
 
-- d�?>UR)�fD�S>C?*?>�Z?�R?>VW>C)�UR@?BC�V?R�)�ZWB?>�gU?�?>�CRW+?B�?>�>SCU)^S_�Z?� eSWT`B^S)�*)>^TS>C)�S�V?R)�)T>�>?U>�QSTT>�S�QSTT?>\�� 
+Aplicar les mesures de flexibilitat de les condicions de prestació, execució i justificació dels
+serveis i programes inclosos en la pròrroga per al 2020 del Conveni marc de col-laboració
+entre el Consell Comarcal del Bages i els ajuntaments de menys de 20.000 habitants de la
+comarca per a l'organització i el finançament dels serveis socials bàsics i polítiques
+d'igualtat, 2016-2019.
 
-?>�^WBZS^SWB>�S�^WB^R?^SWB>�Z?�^)Z)�*?>UR)�^WB>C?B�7�,%7990X�h�30�,7�<504092�'330937i�� 
+Les condicions d'aquesta flexibilitat es detallen a l'annex 2 de la present Addenda.
 
-# KPjkl� 
-
-�VTS^)R�T?>�*?>UR?>�Z?�QT?mS+STSC)C�Z?�T?>�^WBZS^SWB>�Z?�VR?>C)^S_n�?m?^U^S_�S�YU>CSQS^)^S_�Z?T>� >?Re?S>�S�VRW@R)*?>�SB^TW>W>�?B�T)�VRoRRW@)�V?R�)T��Z?T�
-WBe?BS�*)R^�Z?�^WTpT)+WR)^S_� ?BCR?�?T�
-WB>?TT�
-W*)R^)T�Z?T�)@?>�S�?T>�)YUBC)*?BC>�Z?�*?B[>�Z?�\�])+SC)BC>�Z?�T)� ^W;7517�<05�7�,%-5q7982r718s�8�0,�t8979u7;092�30,4�405v084�4-187,4�.w4814�8�<-,x28y604� 3%8q67,272:�z{h|abc\� 
-
-04�1-93818-94�3%7y60427�t,0X8.8,8272�04�3027,,09�7�,%7990X�z�30�,7�<504092�'330937i�� 
-
-n�^W*�)�VRWe)�Z?�^WBQWR*SC)Cn�T?>�V)RC>�>S@B?B�?T?^CRoBS^)*?BC�T)�VR?>?BC��ZZ?BZ)\� 
-
-(�
+l, com a prova de conformitat, les parts signen electrònicament la present Addenda.

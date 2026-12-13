@@ -7,14 +7,10 @@ municipi: "08045"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
 pagines: 1
-paraules: 161
+paraules: 136
 extraccio: "html"
 motor: "3"
 ---
-Tens dubtes sobre els teus impostos? Consulta aquí les normes tributàries locals que regulen els preus públics, les taxes i les prestacions.
-
-Ordenances fiscals 2025
-
 - [OF1 - Impost sobre béns immobles](https://www.seu-e.cat/documents/1671857/19772831/1.IBI.pdf/aebff461-8bb4-4009-8feb-5c973cab520d)
 
 - [OF2 - Impost sobre activitats econòmiques](https://www.seu-e.cat/documents/1671857/19772831/2.IAE.pdf/28c0a48c-2f6f-45c4-9ea6-a756fac5c684)

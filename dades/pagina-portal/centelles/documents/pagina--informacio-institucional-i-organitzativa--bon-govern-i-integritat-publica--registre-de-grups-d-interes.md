@@ -7,12 +7,10 @@ municipi: "08067"
 titol: "Registre de grups d'interès"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes"
 pagines: 1
-paraules: 155
+paraules: 120
 extraccio: "html"
 motor: "3"
 ---
-Hi ha persones o organitzacions que influeixen o intervenen en l’elaboració de les polítiques públiques d’aquest ens? Aquest és l'espai on ho podràs estar al corrent de qui són i quina activitat duen a terme.
-
 - Lídia Clua Serra: Assessorament artístic en espectacles familiars.
 
 - Imma del Destí: Assessorament en Cau de Bruixes.

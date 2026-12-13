@@ -7,19 +7,10 @@ municipi: "08090"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
 pagines: 1
-paraules: 807
+paraules: 757
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 36.
-
-- Acció i òrgans de govern
-
-- Participació ciutadana
-
-Vols implicar-te en les qüestions del dia a dia que gestiona aquest ens? Prefereixes participar en grans projectes o esdeveniments especials? Doncs aquí trobaràs la informació i dades de contacte dels espais de participació ciutadana que existeixen.
-
 # Reglament de Participació Ciutadana
 
 L'Ajuntament de Gaià no disposa de cap reglament de participació ciutadana i per tant es regeix per la normativa general.

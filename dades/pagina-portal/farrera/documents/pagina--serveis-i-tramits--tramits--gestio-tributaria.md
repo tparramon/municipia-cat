@@ -7,7 +7,7 @@ municipi: "25089"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
 pagines: 1
-paraules: 83
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,12 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 1,8.1 b) i 11.1) de la LTC
-
-- Recursos econòmics i financers
-
-- Gestió tributària
-
-Informa't aquí sobre el lloc web del servei de gestió tributària del teu municipi. També hi trobaràs l'adreça, el telèfon, els horaris del servei i la informació sobre les taxes i tributs que tramita. OK

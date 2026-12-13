@@ -7,12 +7,10 @@ municipi: "17125"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
 pagines: 1
-paraules: 3986
+paraules: 3956
 extraccio: "html"
 motor: "3"
 ---
-Quina superfície té el terme municipal? A quina altitud sobre el nivell del mar està? Quants habitants té? Aquestes són algunes de les dades que pots descobrir en aquest apartat.
-
 Dades del terme municipal de Pardines
 
 | Pardines |

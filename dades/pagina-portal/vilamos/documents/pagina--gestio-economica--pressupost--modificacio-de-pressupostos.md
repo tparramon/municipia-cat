@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
 pagines: 1
-paraules: 47
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 38.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols conèixer els detalls de les tramitacions sobre pressupostos que s'han dut a terme en aquest ens els darrers anys? Pots consultar-los aquí.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

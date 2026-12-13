@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25094",
+  "nom": "Foradada",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.foradada.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-1684b8",
+   "titol": "1 plaça d'Auxiliar Administratiu",
+   "data": "2023-12-19",
+   "url": "https://cido.diba.cat/oposicions/13472900",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/242/2023242010467.pdf",
+   "fitxer": "documents/CP-2023-1684b8.md",
+   "pagines": 2,
+   "paraules": 588,
+   "sha256": "79956ff57296baab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-938ba0",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2023-12-19",
+   "url": "https://cido.diba.cat/oposicions/13472896",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/242/2023242010467.pdf",
+   "fitxer": "documents/CP-2023-938ba0.md",
+   "pagines": 2,
+   "paraules": 588,
+   "sha256": "79956ff57296baab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-6d1508",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-12-19",
+   "url": "https://cido.diba.cat/oposicions/13472921",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/242/2023242010467.pdf",
+   "fitxer": "documents/CP-2023-6d1508.md",
+   "pagines": 2,
+   "paraules": 588,
+   "sha256": "79956ff57296baab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

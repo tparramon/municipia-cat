@@ -7,17 +7,8 @@ municipi: "08152"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
 pagines: 1
-paraules: 31
+paraules: 5
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 14.
-
-- Patrimoni
-
-- Administració de béns i drets
-
-Vols saber quants béns immobles pertanyen a l'ens? Aquí en pots trobar la llista.
-
 - [Descarrega Inventari Patrimonial Orpí](https://seu-e.cat/documents/1993214/8373645/Inventari+Patrimonial+Orp%C3%AD/f936e362-62fc-418c-863c-bdc55be06b6d)

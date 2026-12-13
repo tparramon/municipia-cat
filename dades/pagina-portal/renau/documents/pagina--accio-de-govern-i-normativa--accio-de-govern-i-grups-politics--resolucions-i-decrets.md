@@ -7,12 +7,10 @@ municipi: "43122"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 66
+paraules: 54
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
 - [Descarrega Resolució Decrets d'Alcaldia 2022](https://seu-e.cat/documents/2872209/0/Resoluci%C3%B3+Decrets+d%27Alcaldia+2022/d1903597-fe06-44dd-b124-0c84fd87607f)
 
 - [Descarrega PRIMER SEMESTRE 2023 DECRETS I ACORDS](https://seu-e.cat/documents/2872209/21006664/PRIMER+SEMESTRE+2023+DECRETS+I+ACORDS/af870cc9-68ba-45c7-9e48-6d1463166a14)

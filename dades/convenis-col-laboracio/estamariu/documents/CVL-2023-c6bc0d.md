@@ -12,9 +12,8 @@ font:
   pagines_text: 3
   pagines: 3
   sha256: "6623e17ebe4e348c"
-  extraccio: "mixt"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
 CONVENI PER A LA REALITZACIÓ DE TASQUES D'INTERÈS GENERAL I SOCIAL
@@ -83,76 +82,110 @@ M. Pilar Melsió Bastida (11/04/2023 11:14)
 
 <!-- pàgina 2 -->
 
-��������������������������������������������������������� ������������� 
+en les tasques de manteniment, han d'anar a càrrec dels ajuntaments
+participants.
 
-- �� ���������������������������������������������������������������������� ������������������������������������������������������������������� ��������������������������������������������������������������� ������������������������������������������������������������������� ������������������������������������������������ 
+V. — L'article 67 de Decret legislatiu 2/2003, pel qual s'aprova el Text refós de la Llei
+municipal i de règim local de Catalunya , en perfecta concordança amb l'article
+26-1 a) de la Llei 7/1985 de 2 d'abril reguladora de les Bases de Règim Local,
+regula un conjunt de serveis que han de prestar, com a mínim, tots els municipis,
+d'entre els quals hi ha els accessos a nuclis de població.
 
-- ��� �������������������������������������������������������������������� ��������������������������������������������������������������������� ���������������������������������������������������������������� �������������������������������������������������������������������������� ��������������������������������������������������������� 
+VI. —En relació amb les activitats i els serveis de competència municipal, l'article
+25.1.b) i 26 del Decret legislatiu 4/2003 pel qual s'aprova el text refós de la Llei
+de l'Organització comarcal de Catalunya, preveu, entre d'altres fórmules
+d'intervenció, col-laboració i coordinació, la possibilitat que tenen les comarques
+d'exercir les dites competències mitjançant delegació o conveni.
 
-- ���� ���������������������������������������������������������������� ������������������������������������������������������������������ �������������������������������������������������������������������� �������������������������������������������������������������������� ����������������������������������������������������������������� ��������� 
+VII. — El Consell Comarcal de l'Alt Urgell, mitjançant el seu Programa d'Actuació
+Comarcal, i a través de les específiques delegacions atorgades per diferents
+ajuntaments, assumeix en l'actualitat les competències relatives a accessos a
+nuclis de població, camins i altres. Alhora el Consell comarcal té competències
+pròpies i concurrents amb els ajuntaments, en matèria d'arxiu i de patrimoni
+cultural,
 
-- ����� �������������������������������������������������������������� ������������������������������������������������������������� ����������������������������������������������������������������� ������������ 
+VIII. Per la gestió de les diferents tasques supramunicipals que realitzen els
+treballadors del programa del SOC de Treball i Formació, s'han fixar les
+competències que assumeix el Consell Comarcal per delegació o encàrrec dels
+ajuntaments,
 
-- ��� 
+X. — Als efectes d'instrumentar aquest acord és convenient formalitzar-lo a través d'un
+conveni i per tant, tenint en compte el disposat a l'article 11.3.b) i 47 i 48 de la
+Llei 40/2015 d'1 d'octubre, de Règim Jurídic del Sector Públic.
 
-- �� ������������������������������������������������������������������������ ������������������������������������������������������������������� ������������������������������������������������������ 
+XI. — Per tal que l'encàrrec per part de l'Ajuntament en favor del Consell Comarcal de
+l'Alt Urgell pugui produir efectes legals, s'estableix entre ambdues
+administracions locals aquest Conveni, Negoci Jurídic de base contractual, de
+naturalesa de Dret Públic i de relació interadministrativa.
 
-- ��� ������������������������������������������������������������������� ����� ������ ����� ������� ������� ������� ����������� ����� ������� �������������������������������������������������������������������� ���������������������������������������������������� 
+En la seva virtut,
 
-- ��������������� 
+CONVENEN:
 
-# **���������** 
+Primer. Objecte. Participació dels ajuntaments al programa Treball i Formació
 
-# **��������������������������������������������������������������������** 
+L'Ajuntament aprova la seva participació a l'execució del programa Treball i formació,
+promogut pel SOC i gestionat pel Consell Comarcal, i encarrega i en delega
+competències en manteniment de camins i conservació de patrimoni al Consell
+Comarcal en l'àmbit d'aquest programa.
 
-��������������������������������������������������������������������������� �������������������������������������������������������������� ����������������������������������������������������������������� ���������������������������������� 
+El Consell Comarcal de l'Alt Urgell realitza tasques de manteniment de camins públics,
+accessos a nuclis i conservació de patrimoni a l'Ajuntament en l'àmbit del programa de
+Treball i Formació.
 
-�������������������������������������������������������������������������� ������������������������������������������������������������������������� ����������������� 
+Totes les actuacions realitzades a través d'aquest Programa de Treball i Formació seran
+d'interès general i social.
 
-��������������������������������������������������������������������������� ������������������������ 
-
-# **���������������������������������**
+Segon. Cost i finançament del programa
 
 <!-- pàgina 3 -->
 
-���������������������������������������������������������������������� ���������������������������������������������������������������������������� ����������� 
+L'Ajuntament s'obliga a facilitar l'execució del programa i es compromet a posar a
+disposició del Consell Comarcal les eines, utillatge, maquinària i vehicles que es pugui
+necessitar.
 
-���������������������������������������������������������������������� ������������������������������������������������������������������������������ ������������������������������������������� 
+Alhora es compromet a cofinançar la part corresponent a la indemnització final del
+contracte, desplaçaments, compra o lloguer d'eines, utillatge, maquinària i vehicles pel
+cas que el posat a disposició resulti insuficient.
 
-����������������������������������������������������������������������� ������������������������������������������������������������������ 
+El criteri de repartiment de les despeses no finançades pel SOC serà el que resulti de
+repartir proporcionalment a les hores i tasques realitzades a cada municipi.
 
-# **����������������������������** 
+Tercer. Liquidacions i pagament
+El Consell Comarcal podrà emetre liquidacions semestrals o anuals.
 
-���������������������������������������������������������� 
+L'Ajuntament es compromet a pagar al Consell Comarcal en el termini màxim de trenta
+dies a comptar des de la notificació de la liquidació.
 
-���������������������������������������������������������������������� ��������������������������������������������� 
+Alhora l'Ajuntament faculta al Consell Comarcal a efectuar la compensació de l'import a
+pagar, amb el deute que pugui tenir per qualsevol concepte el Consell amb l'Ajuntament.
 
-��������������������������������������������������������������������������� �������������������������������������������������������������������������� 
+Quart. Comissió de seguiment
 
-# **�������������������������** 
+El Consell d'Alcaldes farà les funcions de comissió de seguiment d'aquest conveni als
+efectes de control i proposta de millora, i almenys un cop a l'any s'inclourà al seu ordre
+del dia la valoració del programa.
 
-������������������������������������������������������������������������� �������������������������������������������������������������������������� ����������������������������� 
+Cinquè. Vigència del conveni
 
-# **�������������������������** 
+La vigència inicial d'aquest conveni es preveu de l'1/5/2022 fins a la finalització del
+programa TIF 2025, si s'escau.
 
-�������������������������������������������������������������������������� �������������������������� 
+Sisè. Causes d'extinció
+Seran causes d'extinció del conveni les seguents:
 
-# **���������������������** 
+El transcurs de la vigència sense que se n'hagi acordat la pròrroga
+La finalització del programa TIF
 
-������������������������������������������� 
+La supressió del servei comarcal
 
-- �������������������������������������������������������� 
+L'acord unànime de les parts
 
-- ���������������������������� 
+L'incompliment de les obligacions i compromisos
 
-- ���������������������������� 
+El no pagament de les liquidacions
 
-- ������������������������ 
+Per decisió judicial de nul:litat del conveni
 
-- ������������������������������������������ 
-
-- ����������������������������� 
-
-- ��������������������������������������� 
-
-���������������������������������������������������������������������� �������������������������������������������������
+Il per a què consti i en prova de la seva conformitat se signa aquest document, amb data
+de vigència a la darrera de les signatures electròniques.

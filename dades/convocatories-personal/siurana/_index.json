@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "17052",
+  "nom": "Siurana",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.siuranaemporda.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/siurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2022-984f4f",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2022-12-30",
+   "url": "https://cido.diba.cat/oposicions/13435609",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904474.pdf",
+   "fitxer": "documents/CP-2022-984f4f.md",
+   "pagines": 2,
+   "paraules": 466,
+   "sha256": "46b9519587815035",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-83e194",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2022-12-30",
+   "url": "https://cido.diba.cat/oposicions/13435598",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904474.pdf",
+   "fitxer": "documents/CP-2022-83e194.md",
+   "pagines": 2,
+   "paraules": 466,
+   "sha256": "46b9519587815035",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

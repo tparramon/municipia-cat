@@ -7,19 +7,10 @@ municipi: "43158"
 titol: "Plans i programes destacats sobre les polítiques públiques"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
 pagines: 1
-paraules: 101
+paraules: 51
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 9, 69, 70.
-
-- Acció i òrgans de govern
-
-- Polítiques i programes de govern
-
-No saps si aquest ens té aprovat algun pla o programa, anual o pluriennal, que estableixi les directius estratègiques de les polítiques públiques? Si en té, aquest és el lloc on consultar-los.
-
 - [Descarrega Pla local de Joventut 2021-2024](https://seu-e.cat/documents/684826/0/Pla+local+de+Joventut+2021-2024/fdb63ede-d3e6-4bed-8099-b8b9e20e6953)
 
 - [Descarrega PLA DE MESURES ANTIFRAU AJUNTAMENT DE VALLCLARA](https://seu-e.cat/documents/684826/4876036/PLA+DE+MESURES+ANTIFRAU+AJUNTAMENT+DE+VALLCLARA/57d13941-ea0e-41f7-8742-19fc273e1a6e)

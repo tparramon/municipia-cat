@@ -7,7 +7,7 @@ municipi: "25221"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
 pagines: 1
-paraules: 47
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,12 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-ITA 2017:
- Indicador 25.
-
-- Patrimoni
-
-- Administració de béns i drets
-
-Aquest apartat detalla la relació d'equipaments de titularitat municipal que la ciutadania té a la seva disposició. Podràs veure'n l'adreça i la manera de gaudir-ne.

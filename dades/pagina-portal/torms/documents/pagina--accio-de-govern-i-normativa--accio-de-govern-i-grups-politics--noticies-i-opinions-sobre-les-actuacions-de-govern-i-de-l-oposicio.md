@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Notícies i opinions sobre les actuacions de govern i de l'oposició"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio"
 pagines: 1
-paraules: 70
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,12 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 5, 6.1 e) 16.1 i 19.3) de la LTC
-
-- Acció i òrgans de govern
-
-- Polítiques i programes de govern
-
-Vols saber l’actualitat sobre les actuacions de govern i de l’oposició? Aquest és el lloc on trobaràs aquesta informació.

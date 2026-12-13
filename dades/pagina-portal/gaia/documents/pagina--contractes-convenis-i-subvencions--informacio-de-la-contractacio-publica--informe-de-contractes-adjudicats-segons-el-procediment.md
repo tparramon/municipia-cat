@@ -7,28 +7,15 @@ municipi: "08090"
 titol: "Informe de contractes adjudicats segons el procediment"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment"
 pagines: 1
-paraules: 103
+paraules: 59
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 53.
-
-- Organització i gestió administrativa
-
-- Contractació administrativa
-
-Contractes menors? Contractes adjudicats per procediment obert? Per procediment negociat? Aquí trobaràs els percentatges, en volum pressupostari, dels contractes adjudicats per l'ens en cadascun dels procediments que preveu la llei.
-
 Quins contractes ha adjudicat aquesta administració?
 
 A sota, et facilitem tota la informació sobre:
 
--
-
 Quins contractes ha signat aquesta administració.
-
--
 
 Quins tipus de contractes són (obres, servei, subministraments, etc.).
 

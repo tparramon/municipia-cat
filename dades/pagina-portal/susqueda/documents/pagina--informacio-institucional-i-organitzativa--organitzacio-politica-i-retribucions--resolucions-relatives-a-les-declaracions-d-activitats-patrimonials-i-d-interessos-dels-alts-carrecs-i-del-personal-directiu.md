@@ -7,19 +7,10 @@ municipi: "17194"
 titol: "Resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu"
 pagines: 1
-paraules: 179
+paraules: 135
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 21.
-
-- Acció i òrgans de govern
-
-- Cartipàs municipal
-
-En aquest apartat podràs consultar aquelles decisions que ha pres l'òrgan competent amb relació als expedients sobre declaracions d'activitats, patrimonials i d'interessos d'alts càrrecs, i a la inscripció als registres corresponents.
-
 Models de documents
 
 A través d'acord del ple municipal del dia 25/10/2023 es va aprovar per unanimitat el nou formulari de declaració de béns i d'activitats dels regidors de l’Ajuntament de Susqueda, on s’amplia la informació contiguda en els models aprovats anteriorments, seguint les [recomanacions de la Xarxa de Governs Transparents](https://municat.gencat.cat/ca/Temes/Transparencia/Items-de-transparencia/1.2.6.Resolucions-declaracions-activitats-patrimonials-interessos). Pots consultar el nou model aprovat a continuació:

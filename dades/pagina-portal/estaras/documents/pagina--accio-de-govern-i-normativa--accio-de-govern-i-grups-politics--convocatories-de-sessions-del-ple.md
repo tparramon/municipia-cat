@@ -7,19 +7,10 @@ municipi: "25085"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 199
+paraules: 160
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 16.
-
-- Acció i òrgans de govern
-
-- Ple
-
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 CONVOCATÒRIES PLENS 2023
 
 [1.- Convocatòria Ple ordinària 01/2023](https://seu-e.cat/documents/1241843/0/Convocatoria+PLE+OR+09.02.2023.pdf/30ad98dd-93e3-4ca3-844a-6d82ab994ea2)

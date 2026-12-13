@@ -7,20 +7,8 @@ municipi: "08095"
 titol: "Normativa, reglaments i directrius de participació ciutadana"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana"
 pagines: 1
-paraules: 83
+paraules: 17
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 10.1 a) de la LTC
-
-ITA 2017:
- Indicador 34.
-
-- Acció i òrgans de govern
-
-- Activitat normativa (ordenances i reglaments)
-
-No saps com es regula la participació ciutadana en aquest ens? Aquí trobaràs les normes d'intervenció de la ciutadania en els assumptes públics.
-
 L'Ajuntament de Granera no disposa de cap normativa on es reguli l'intervenció ciutadana en els assumptes públics.

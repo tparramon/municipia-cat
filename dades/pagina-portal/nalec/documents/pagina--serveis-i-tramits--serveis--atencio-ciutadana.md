@@ -7,19 +7,10 @@ municipi: "25145"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 93
+paraules: 58
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
-No saps com pots comunicar-te amb aquest ens? Aquí trobaràs els diferents canals d'atenció ciutadana que tens al teu abast.
-
 Els canals d'accés als serveis de l'Ajuntament de Nalec són:
 
 - Accés electrònic a través d'Internet: [www.seu-e.cat](https://www.seu-e.cat/web/nalec)[/web/nalec](https://www.seu-e.cat/web/nalec)

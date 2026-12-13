@@ -12,38 +12,164 @@ font:
   pagines_text: 4
   pagines: 4
   sha256: "fef19686cce03e9f"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-� � � � � � � �
-� � � � <mark>� � � � � � � �</mark> !"# <mark>� �</mark> $%"&'( <mark>�</mark> %!%)  <mark>�</mark> !% <mark>�</mark> & <mark>�</mark> *%)  <mark>�</mark> &+  <mark>� �</mark> &,-% <mark>� �</mark> %.) <mark>�</mark> %&) <mark>��</mark> %)"# <mark>�</mark> +&( <mark>�</mark> &/&)%0)) <mark>�</mark> 1'% <mark>�</mark> 2&' <mark>�</mark> 34 <mark>�</mark> 3%%&&'( <mark>� �</mark> .% <mark>�</mark> & <mark>�</mark> 5 <mark>�</mark> )!') <mark>�</mark> &,!% <mark>�</mark> 678 9 <mark>� �</mark> & <mark>�</mark> :') <mark>�</mark> 7;<=<8 <mark>�</mark> )'>% <mark>�</mark> "'!?") <mark>��</mark> %>"') <mark>�</mark> &) <mark>�</mark> @%+) <mark>� �</mark> & <mark>�</mark> !"# <mark>� �</mark> $%"&'( <mark>�</mark> :%) <mark>�</mark> & <mark>�</mark> *&( <mark>�</mark> "'%%)!') <mark>�</mark> & <mark>� �</mark> <=<6A<=<B( <mark>�</mark> !%'.  <mark>�</mark> !% <mark>�</mark> "% <mark>� �</mark> & <mark>�</mark> *%) ?" <mark>�</mark> C <mark>�</mark> 7D6=E;<=<6 <mark>� �</mark> 7F <mark>� �</mark> L )>% <mark>� �</mark> <=<6 <mark>��</mark> !>&" <mark>� �</mark> & <mark>�</mark> $G*$ <mark>�</mark> & <mark>�</mark> <7;7<;<=<6( <mark>�</mark> )))  <mark>�</mark> !% <mark>�&�1'%�HC&� 2% '�
-%"(�)"%%� &+ (��.%� &� "%� �&�*%) ?"� �&�</mark> 3'%!'%"# <mark>�</mark> C <mark>�</mark> IE6B;<I( <mark>� � �</mark> <F <mark>�</mark> ,>%& <mark>� �</mark> <=<I <mark>��</mark> !>&" <mark>� �</mark> & <mark>�</mark> $G*$ <mark>�</mark> & <mark>�</mark> =<;=I;<=<I( <mark>�</mark> &) <mark>�</mark> :") <mark>� �</mark> '% <mark>�</mark> : <mark>�</mark> ,"'% <mark>�</mark> > <mark>�</mark> & <mark>�</mark> !%.) <mark>��</mark> &,%"& <mark>�</mark> 6<9 <mark>�</mark> & <mark>�</mark> & <mark>�</mark> "% <mark>�</mark> 7<E;<=7E( <mark>� �</mark> 7D <mark>� �</mark> %J( <mark>�</mark> !& <mark>�</mark> 5& <mark>�</mark> ) <mark>�</mark> %+& <mark>�</mark> & <mark>�</mark> %?+ <mark>�</mark> %0 " <mark>�</mark> &) <mark>�</mark> :"'%) <mark>� �</mark> &, )%"# <mark>�</mark> &'"& <mark>�</mark> > <mark>�</mark> K>&"# <mark>� �</mark> "%"% <mark>�</mark> "'& <mark>� � � �</mark> ( <mark>�</mark> %!%) <mark>�</mark> !% <mark>�</mark> &,&"&  <mark>�</mark> "" &( <mark>�</mark> &/&&)%0)) <mark>�</mark> 1'% <mark>�</mark> H' <mark>�</mark> 3'&& <mark>� �</mark> *%( <mark>�</mark> >�)))?"� �&�"% <mark>%�</mark> �&�3'%!'%" <mark>#(�1'%�3%)�'%%)�� )'%"K� � �</mark> 2� <mark>�</mark> MNOPQRSQ�TN�UQVWRPO�"'" �!% <mark>�</mark> & <mark>�</mark> !"#� �$%"&'( <mark>��</mark> &) <mark>�</mark> OMNXYOYMNW <mark>�</mark> ZTP <mark>�</mark> P[ <mark>�</mark> QP\YQSN] <mark>�� � �</mark> L <mark>�</mark> 3  <mark>��</mark> ^G3_ <mark>� � �</mark> H <mark>� �</mark> '.% <mark>� �</mark> & <mark>�</mark> !"# <mark>� �</mark> $%"&'( <mark>� �</mark> & <mark>�</mark> )))# <mark>� �</mark> 6=;7=;<=<I( <mark>�</mark> . <mark>�</mark> !% % <mark>�</mark> &L"'% <mark>�</mark> L'%+% <mark>��</mark> &L <mark>� � � �</mark> "%?  <mark>�</mark> > <mark>�</mark> "%%" <mark>��</mark> & <mark>�</mark> 3` <mark>� �</mark> 3%? ( <mark>�</mark> &) <mark>�</mark> "%"%0)5) <mark>�</mark> & <mark>�</mark> 5& <mark>�</mark> ) <mark>�</mark> && <mark>�</mark> & <mark>�</mark> !" <mark>�</mark> !%% <mark>� � � � � � �</mark> 7B;7<;<=<I( <mark>�</mark> . <mark>�</mark> ""!% <mark>�</mark> & <mark>�</mark> !%a)" <mark>��</mark> &) <mark>�</mark> "' "') <mark>�</mark> %:&" ) <mark>� �</mark> 5) <mark>�</mark> "'. <mark>� � � �</mark> bcdefghi
+o
+
+Diputació
+Barcelona Q
+
+Ajuntament de Gaià
+
+CONVENI
+I. ENTITATS QUE INTERVENEN
+
+La Diputació de Barcelona, representada per la Presidenta delegada de l'Àrea de Serveis
+Generals i Transició Digital, ll-lustríssima Senyora Filomena Cafiete Carrillo, en virtut del
+que disposa l'apartat 3.1.4.d) de la Refosa 1/2024 sobre competències i atribucions
+dels òrgans de la Diputació de Barcelona, diferents del Ple, corresponents al mandat
+2023-2027, aprovada per Decret de la Presidència núm. 16308/2023 de 19 de
+desembre de 2023 i publicat en el BOPB el 21/12/2023, assistida per la
+
+Corporació núm. 5837/25, de data 29 d'abril de 2025 i publicat en el BOPB el 02/05/2025,
+als efectes de donar fe d'acord amb el previst a l'article 3.2.i) del Reial Decret 128/2018,
+de 16 de març, pel qual es regula el règim jurídic dels funcionaris de l'administració local
+amb habilitació de caràcter nacional.
+
+L'Ajuntament de Gaià, representat per l'Alcalde accidental, ll-llustríssim Senyor Joan Coll
+i Prat, amb assistència de la Secretària de la Corporació,
+
+II. FINALITAT
+
+Concertar un préstec concedit per la Diputació de Barcelona, i les condicions que el
+regiran.
+
+ll. ANTECEDENTS I MOTIVACIÓ
+
+La Junta de Govern de la Diputació de Barcelona, en la sessió de 30/10/2025, va
+prendre l'acord d'atorgar a l'Ajuntament de Gaià un crèdit amb càrrec a la Caixa de
+
+Crèdit, les característiques del qual es detallen al pacte primer.
+
+L'Ajuntament de Gaià en data 17/12/2025, va acceptar el préstec i les condicions
+reflectides en aquest conveni.
+
+Pàgina 1
 
 <!-- pàgina 2 -->
 
-� � � � � � � �
-� � � � � ����������� � � !"# � $%�&'()**+,#-#.�/0� �1� ��2345'678)'6#9)#:7+;#� < �=����>� �>< ���� �?@AB?CDE?@#� � �F� �G0�HIJK)*#9)#8+22&K7#9)#*)KL)+*#J;*+(*#7#:72)K7M�=� �� N<� #OEOOP��GQ� ���?O#7'572+676*�=�� <�OOOCRSTOTC��� ��G���%� � U%�(()V67(+,#-�.G���< ���Q� ��� �=W��� �������X� ��>� �>< �����=%� � Y%�Z2+5K78)'6#-�.G�� �< ��G�� �'&#*5V)K7K;# 23+8V&K6�(&'()9+6���� �G0%�[�� �F��� W�� �=��� G0� �G0%� # \%�])L&25(+,#-�.N� ��� � 0� �< �� N� N<��=����  %�^�G�<��/0�  �_����=�G�Y<%� �X� ��>� � >< % <mark>�</mark> . <mark>� � � �</mark> `O <mark>#</mark> 9) <mark>#</mark> 45'a <mark>#</mark> 9) <mark>#</mark> (797 <mark>#</mark> 7'a <mark>�� � � � � �</mark> )'6K) <mark>#</mark> 2b? <mark>#</mark> 9) <mark>#</mark> 452+&2 <mark>#</mark> + <mark>#</mark> )2 <mark>#</mark> `O <mark>#</mark> 9) <mark>#</mark> *)6)8JK) <mark>�</mark> F <mark>�</mark> GW <mark>� � � � � �</mark> c <mark>� � �</mark> /0 <mark>� �</mark> 1% <mark>�</mark> .G <mark>�</mark> W <mark>�</mark> G=0 <mark>�</mark> G <mark>� �</mark> W <mark>� � ��</mark> 0 <mark>� ��</mark> /0% <mark>� #</mark> d% <mark>�</mark> &'*+e'7(+, <mark>#</mark> VK)**5V&*6;K+7 <mark>#</mark> - <mark>�</mark> .G <mark>� � �� � �</mark> G <mark>� � � � � � � � �</mark> < <mark>�</mark> GQ <mark>� � � �</mark> <  <mark>� � � � � � �� �</mark> /0 <mark>�</mark> G <mark>� � � �</mark>  % <mark>� #</mark> f% <mark>�</mark> :7K7'6+)* <mark>#</mark> _ <mark>�</mark> .N <mark>� � � � �</mark> 0 <mark>� � � �� � �</mark> F <mark>� � � �</mark> N <mark>� � � � � �</mark> 
+o
 
-<mark>�</mark> ghijklmn 
+Diputació
+Barcelona Q
 
-<mark>�</mark>
+Ajuntament de Gaià
+
+Per tot això, formalitzen aquest conveni, que es regirà pels seguents
+
+PACTES
+
+Concessió - La Diputació de Barcelona concedeix a l'Ajuntament de Gaià un
+crèdit amb càrrec a la Caixa de Crèdit, per un import de 167.158,16 euros, destinat
+al finançament de l'actuació "Obres de millora de serveis bàsics a Galera", amb
+un tipus d'interès del 0,0090, que s'haurà de tornar en 10 anualitats, amb la
+referència 00054/2025, segons les condicions que s'expressen en aquest conveni.
+
+Acceptació - L'Ajuntament accepta el crèdit esmentat i hi dona conformitat plena,
+com també a les condicions que el regulen, en particular al Reglament de la Caixa
+de Crèdit i la normativa legal aplicable.
+
+Lliurament - L'import final del crèdit que l'Ajuntament pot disposar no superarà
+l'import concedit ni el cost de l'actuació. El conjunt del finançament, inclòs el
+préstec, no podrà sobrepassar el cost d'execució de l'actuació.
+
+Devolució - L'import de les anualitats de devolució del crèdit resultarà d'aplicar
+l'interès fixat sobre la quantitat realment disposada. Si s'aplica interès, la Diputació
+podrà revisar-lo segons el que estableix l'article 3è. del Reglament de la Caixa de
+Crèdit. Les anualitats venceran el 30 de juny de cada any, i el seu pagament es
+realitzarà entre l'1 de juliol i el 30 de setembre, mitjançant l'ingrés del seu import
+a la Tresoreria de la Diputació de Barcelona. L'Ajuntament té l'obligació d'efectuar
+aquest ingrés sense esperar la notificació de la Diputació.
+
+Consignació pressupostària - L'Ajuntament es compromet a consignar en l'estat
+de despeses dels seus pressupostos dels exercicis en què s'hagi de reintegrar el
+crèdit les partides corresponents que permetin pagar a la Diputació l'import de les
+anualitats fixades.
+
+Garanties - L'Ajuntament, en garantia de la devolució del capital prestat i dels
+interessos vençuts, afectarà recursos suficients, d'entre qualsevol dels ingressos
+
+Pàgina 2
 
 <!-- pàgina 3 -->
 
-� � � � � � � �
-� � � � ���� �� � �  � ���� �� � ��� �� ��  ��� ���  ������  �!� � ������ ���� ������ ����"� � # <mark>�</mark> $%&'()*+,-./0(/0(12(*/3�4���� �5���� � 6 � �5�� � ������ �5 5 ��������57��� � � � <mark>�</mark> 8 <mark>�</mark> 9+,1:2+2* <mark>/</mark> 0(/:+ <mark>/</mark> ;-'12+,-. <mark>/</mark> 3 <mark>/ �</mark> �  <mark>� �</mark>  � <mark>� � � � � � � � �� � � � �</mark> 5 <mark>� � � �</mark> 5 <mark>�</mark> �  <mark>�</mark> 6  <mark>�� � �</mark> 5 <mark>� � � � �</mark> < <mark>� � �</mark> =�= <mark>� � � � � � � � � �</mark> 5 <mark>� � � � � � � � � �</mark> = <mark>� � � � �</mark> > <mark>� � � � � �</mark> ��" <mark>� � � � � � ��� � �</mark> "? <mark>@ @ NONNNPQQR cc</mark> i <mark>mnMop cc</mark> i <mark>STUVWXYE STUVWXYE XTZT[W\V]^[]E_YUE XTZT[W\V]^[]E_YUE ABCDEFBGGEHICJEE FUTj[T^WEJYUU]^[jE KELDMENONNNPQQRE kj[YU`aEKELDME S]`aWbE FUTj[T^WE lQQOcllNHEmnMopE PcPdefPefQE ABCDE JYUU]^[jE S]`aWbEPcPdefPefqE fgbPfbdfEhcf</mark> i <mark>fcbclbfdEhcf</mark> i <mark>FBGGEHICJE kj[YU`aEKELDME lQQOcllNHE KELDME</mark> 
+o
 
-<mark>�</mark> rstuvwxy 
+Diputació
+Barcelona
 
-<mark>�</mark>
+Ajuntament de Gaià
+
+que legalment té establerts, durant el període de durada del préstec. La Diputació
+de Barcelona quedarà facultada per requerir dels organismes pagadors o
+recaptadors la totalitat de les quantitats vençudes i no satisfetes. La Diputació
+podrà rescabalar-se dels deutes en primer lloc a través de la seva compensació
+per les subvencions o altres lliuraments dels quals sigui beneficiari l'Ajuntament.
+
+Compensació de deutes - Si en el moment de l'abonament parcial o total del
+crèdit concedit, l'Ajuntament tingués deutes vençuts amb la Diputació per qualsevol
+concepte, s'accepta sense que calgui cap més tràmit, que s'efectui la corresponent
+compensació de deutes.
+
+Facultats de la Diputació - La Diputació de Barcelona podrà en qualsevol moment
+comprovar el compliment de les obligacions i els compromisos contrets per l'ens
+prestatari, com també l'aplicació efectiva del crèdit al finançament de l'actuació per
+a la qual ha estat concedit. Així mateix, la Diputació es reserva la facultat
+d'interpretar les clàusules d'aquest conveni, com també la de resoldre els dubtes
+que sorgeixin del seu compliment.
+
+l, en prova de conformitat, les persones que l'atorguen signen aquest conveni, en el
+lloc i la data que s'assenyalen.
+
+Pàgina 3
 
 <!-- pàgina 4 -->
 
- ! $%% 3%% <mark>!D!</mark> !E! F �3  <mark>� � � � � �"#</mark> ) &'() <mark>*</mark> +(,-(./.012 &'() <u><mark>*</mark></u> +(,-(./.012 <u><mark>�</mark></u> 
-4 5 &6 <u><mark>*</mark></u> 7 <u><mark>*</mark></u> &89,(: <u><mark>*</mark></u> . <u><mark>*</mark></u> ;'< <u><mark>*</mark></u> ,=('< <u><mark>*</mark></u> 1 <u><mark>*</mark></u> '>819./'?:< <u><mark>*</mark></u> 0,?0'<<12 <u><mark>*</mark></u> @1('0:. <mark>ABC�</mark> ABC <u><mark>� �</mark></u> G,?H'?1 <u><mark>*</mark></u> @' <u><mark>*</mark></u> G.1I. <u><mark>*</mark></u> @' <u><mark>*</mark></u> G(J@1: <u><mark>*</mark></u> '?:(' <u><mark>*</mark></u> ;. <u><mark>*</mark></u> K198:.012 <u><mark>*</mark></u> @' <u><mark>*</mark></u> L.(0';,?. <u><mark>*</mark></u> 1 <u><mark>*</mark></u> ;MNO8?:./'?: <u><mark>*</mark></u> @' P.1Q) <u><mark>*</mark></u> N0:8.012R <u><mark>*</mark></u> S=('< <u><mark>*</mark></u> @' <u><mark>*</mark></u> /1;;,(. <u><mark>*</mark></u> @' <u><mark>*</mark></u> <'(H'1< <u><mark>*</mark></u> =Q<10< <u><mark>*</mark></u> . <u><mark>*</mark></u> P.;'(.) <u><mark>*</mark></u> 6I9) <u><mark>*</mark></u> GG $%
- <u>B%</u> [ <mark>T%�U�VWT NX)*PNYN*7*+DDZ6</mark> &1-?. [ <u><mark>� �</mark></u> %
-%C NXP <u><mark>*</mark></u> F <mark>&1-?.</mark> &1-?. \ <u><mark>� �</mark></u> B% <u><mark>��</mark></u> %4 <u><mark>�</mark></u> %] T <u><mark>�</mark></u> B% <u><mark>�</mark></u> %% XSN^ <u><mark>*</mark></u> GS__ <u><mark>*</mark></u> +`Na !E!b <u><mark>*</mark></u> !FR! <mark>G(1<:1?.*a,(('?:<*6<:,(0c*d&YPe !D!b*!R</mark> +('<1@'?:. <u><mark>*</mark></u> @';'-.:@.*@Mf('.g1;,/'?. <u><mark>*</mark></u> G.h':' <u><mark>*</mark></u> G.((1;;, <u><mark>*</mark></u> daGNae !D!b <u><mark>*</mark></u> RZ <mark>&'0(':.(1.*K';'-.@. i.(1.*X8;1.*g.O.(@,*P.(01.*daGNae K,?.*j' !Z!b*!!R</mark> 
+Diputació
+O Barcelona èÈDibaOberta
 
-klmnopqr
+Metadades específiques del document
+
+Núm. Exp. SIGC 2025/0042313
+
+Codi XGL
+
+Promotor Ser. Programació
+
+Tramitador Ser. Programació
+
+Codi classificació X0203SE25 - Suport a les obres i equipaments concessió directa
+
+Vigència del 18/12/2025
+
+Vigència fins al 17/12/2036
+
+Títol Conveni de Caixa de Crèdit entre la Diputació de Barcelona i l'Ajuntament de
+Gaià. Actuació: Obres de millora de serveis bàsics a Galera. Exp. CC
+54/2025.
+
+Destinataris - CIF/DNI AJ. GAIA - P0808900E
+
+Acte de referència AJG 565/2025
+
+Resum de signatures i tramitació administrativa
+
+Signatures requerides
+
+Perfil Signatari Acte Data acte
+JOAN COLL PRAT Signa 17/12/2025, 16:21
+President/a delegat/da d'ÀreaFilomena Cafiete Carrillo (TCAT) Signa 18/12/2025, 22:49
+
+Pàgina 4

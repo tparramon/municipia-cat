@@ -7,19 +7,10 @@ municipi: "25063"
 titol: "Despeses: classificació econòmica"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica"
 pagines: 1
-paraules: 63
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/canejan/indicadors-de-transparencia)
 
 Dades que evaluen aspectes de l'Ajuntament de Canejan

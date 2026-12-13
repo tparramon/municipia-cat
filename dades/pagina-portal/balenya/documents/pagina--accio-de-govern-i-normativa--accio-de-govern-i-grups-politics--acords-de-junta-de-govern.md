@@ -7,12 +7,10 @@ municipi: "08017"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
 pagines: 1
-paraules: 729
+paraules: 678
 extraccio: "html"
 motor: "3"
 ---
-Amb la funció d'assistir el màxim responsable de l'ens en l'exercici de les seves atribucions i d'exercir les competències que li han estat delegades pel Ple, la Junta de Govern pren decisions sobre diferents temes. Aquí pots consultar els acords presos en el marc d’aquestes reunions, que no inclouen dades personals.
-
 - [Descarrega JGL 01 24012022 anonim.pdf](https://seu-e.cat/documents/1953261/15250967/JGL+01+24012022+anonim.pdf/054e44a2-0c2a-46ac-a337-22b47521107a)
 
 - [Descarrega JGL 02 07022022 anonim.pdf](https://seu-e.cat/documents/1953261/15250967/JGL+02+07022022+anonim.pdf/93c920f9-f196-44c9-bfd3-c4b722e4ade0)

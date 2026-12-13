@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 27
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,9 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Acció i òrgans de govern
-
-- Alcaldia
-
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.

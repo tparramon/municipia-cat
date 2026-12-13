@@ -7,10 +7,8 @@ municipi: "43046"
 titol: "Llistes de personal per cada procés de formació i/o promoció"
 url: "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio"
 pagines: 1
-paraules: 48
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
-Quan l'ens creï una llista per accedir als processos de formació i promoció que convoqui, aquest és el lloc on la trobaràs. Consulta si n'hi ha alguna en aquests moments.
-
 L'Ajuntament de Conesa no disposa actualment de cap llista de personal per als processos de promoció i/o promoció.

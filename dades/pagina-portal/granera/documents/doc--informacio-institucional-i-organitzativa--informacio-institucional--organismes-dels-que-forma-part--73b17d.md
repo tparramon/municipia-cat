@@ -14,187 +14,187 @@ motor: "3"
 ---
 <!-- pàgina 1 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-N·m. 148 / Pαg. 14 
+Núm. 148 / Pàg. 14 
 
 22 / 6 / 2006 
 
-# Administraci≤ Local 
+# Administració Local 
 
-## DIPUTACI╙ DE BARCELONA 
+## DIPUTACIÓ DE BARCELONA 
 
 ## Secretaria 
 
 ## ANUNCI 
 
-En el BUTLLET═ OFICIAL DE LA PROV═NCIA de Barcelona n·mero 42, de 18 de febrer de 2006 es va publicar lÆanunci dÆaprovaci≤ inicial de la modificaci≤ dels Estatuts del ôConsorci per a la promoci≤ dels municipis del MoianΦs, publicant-se tambΘ una resenya en el Diari Oficial de la Generalitat de Catalunya n·mero 4579, de 23 de febrer de 2006. 
+En el BUTLLETÍ OFICIAL DE LA PROVÍNCIA de Barcelona número 42, de 18 de febrer de 2006 es va publicar l'anunci d'aprovació inicial de la modificació dels Estatuts del ôConsorci per a la promoció dels municipis del Moianès, publicant-se també una resenya en el Diari Oficial de la Generalitat de Catalunya número 4579, de 23 de febrer de 2006. 
 
-En el perφode dÆexposici≤ p·blica no es van presentar reclamacions ni al╖legacions, per la qual cosa la modificaci≤ ha esdevingut definitiva, procedint-se a publicar el text φntegre dels Estatuts. 
+En el període d'exposició pública no es van presentar reclamacions ni al·legacions, per la qual cosa la modificació ha esdevingut definitiva, procedint-se a publicar el text íntegre dels Estatuts. 
 
-La Diputaci≤ de Barcelona va acceptar lÆencαrrec fet pel consorci i per tots i cadascun dels ens i entitats consorciats, per realitzar la publicaci≤ dels anuncis dÆaprovaci≤ definitiva, la qual cosa implica que aquest anunci sigui de carαcter col╖lectiu i substitueixi el que haurien pogut publicar separadament els ens consorciats. 
+La Diputació de Barcelona va acceptar l'encàrrec fet pel consorci i per tots i cadascun dels ens i entitats consorciats, per realitzar la publicació dels anuncis d'aprovació definitiva, la qual cosa implica que aquest anunci sigui de caràcter col·lectiu i substitueixi el que haurien pogut publicar separadament els ens consorciats. 
 
-Tot aix≥ es fa p·blic per a coneixement general, amb la indicaci≤ que contra els actes i les disposicions esmentats anteriorment, que s≤n definitius en via administrativa, es podrα interposar recurs contenci≤s administratiu davant la Sala dÆaquesta jurisdicci≤ del Tribunal Superior de Justφcia de Catalunya, en el termini de dos mesos comptats a partir de la publicaci≤ en el BUTLLET═ OFICIAL DE LA PROV═NCIA de Barcelona, si bΘ es podrα interposar qualsevol altre recurs o dur a terme qualsevol altra acci≤ si es considera procedent. 
+Tot això es fa públic per a coneixement general, amb la indicació que contra els actes i les disposicions esmentats anteriorment, que són definitius en via administrativa, es podrà interposar recurs contenciós administratiu davant la Sala d'aquesta jurisdicció del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos comptats a partir de la publicació en el BUTLLETÍ OFICIAL DE LA PROVÍNCIA de Barcelona, si bé es podrà interposar qualsevol altre recurs o dur a terme qualsevol altra acció si es considera procedent. 
 
 ### ANNEX 
 
-ESTATUTS DEL CONSORCI PER A LA PROMOCI╙ DELS MUNICIPIS DEL MOIAN╚S 
+ESTATUTS DEL CONSORCI PER A LA PROMOCIÓ DELS MUNICIPIS DEL MOIANÈS 
 
-### PRE└MBUL 
+### PREÀMBUL 
 
-El Consorci per a la promoci≤ dels municipis del MoianΦs es va constituir formalment el 25 de febrer de 1997 a Moiα. Els seus promotors van ser els Ajuntaments de Calders, Castellcir, Castellterτol, Granera, LÆEstany, Moiα, Monistrol de Calders, Sant Quirze Safaja i Santa Maria dÆOl≤, i els Consells Comarcals del Bages i el VallΦs Oriental. 
+El Consorci per a la promoció dels municipis del Moianès es va constituir formalment el 25 de febrer de 1997 a Moià. Els seus promotors van ser els Ajuntaments de Calders, Castellcir, Castellterçol, Granera, L'Estany, Moià, Monistrol de Calders, Sant Quirze Safaja i Santa Maria d'Oló, i els Consells Comarcals del Bages i el Vallès Oriental. 
 
-LÆany 1997 lÆAjuntament de Collsuspina sol╖licita lÆadhesi≤ al Consorci, incorporantse lÆany 1998 com a membre de lÆens (segons autoritzaci≤ per la seva integraci≤ 15 de gener de 1998). 
+L'any 1997 l'Ajuntament de Collsuspina sol·licita l'adhesió al Consorci, incorporantse l'any 1998 com a membre de l'ens (segons autorització per la seva integració 15 de gener de 1998). 
 
-La finalitat del Consorci en la seva creaci≤, va ser, entre dÆaltres, la promoci≤ turφstica, la promoci≤ dÆactivitats econ≥miques, la creaci≤ dÆempreses i el foment de lÆocupaci≤, la informaci≤ i/o la gesti≤ de nous fons, subvencions i ajudes que poguessin ser dÆinterΦs per a les empreses i els municipis per assolir els objectius definits. 
+La finalitat del Consorci en la seva creació, va ser, entre d'altres, la promoció turística, la promoció d'activitats econòmiques, la creació d'empreses i el foment de l'ocupació, la informació i/o la gestió de nous fons, subvencions i ajudes que poguessin ser d'interès per a les empreses i els municipis per assolir els objectius definits. 
 
-El Consorci estα inscrit en el Registre dÆen- 
+El Consorci està inscrit en el Registre d'en- 
 
-titats locals de Catalunya mitjanτant resoluci≤ del Departament de Governaci≤ de 26 de maig de 1997 amb el n·mero 9811800000. 
+titats locals de Catalunya mitjançant resolució del Departament de Governació de 26 de maig de 1997 amb el número 9811800000. 
 
-AtΦs el funcionament de lÆentitat en aquest perφode, la incorporaci≤ de nous membres, les activitats portades a terme i dÆaltres que seÆn volen iniciar, sÆha considerat aconsellable la modificaci≤ dels Estatuts del Consorci, que sÆhan actualitzat tant en els aspectes normatius com dÆestructura, amb lÆobjectiu de millorar-ne el funcionament i assolir les fites que lÆens sÆha plantejat en aquesta nova etapa. 
+Atès el funcionament de l'entitat en aquest període, la incorporació de nous membres, les activitats portades a terme i d'altres que se'n volen iniciar, s'ha considerat aconsellable la modificació dels Estatuts del Consorci, que s'han actualitzat tant en els aspectes normatius com d'estructura, amb l'objectiu de millorar-ne el funcionament i assolir les fites que l'ens s'ha plantejat en aquesta nova etapa. 
 
-### T═TOL I 
+### TÍTOL I 
 
 ### DISPOSICIONS GENERALS 
 
 ### Article 1 
 
-### Denominaci≤ i objecte 
+### Denominació i objecte 
 
-El Consorci per a la promoci≤ dels municipis del MoianΦs Θs un ens consorcial p·blic que tΘ com a objectiu general: Dinamitzar econ≥micament el MoianΦs i promocionar el territori com un lloc atractiu per visitar i residir, generant noves iniciatives empresarials i nous llocs de treball, un creixement econ≥mic sostenible, respectant el medi natural, refermant la identitat col╖lectiva dels seus habitants i la seva qualitat de vida. 
+El Consorci per a la promoció dels municipis del Moianès és un ens consorcial públic que té com a objectiu general: Dinamitzar econòmicament el Moianès i promocionar el territori com un lloc atractiu per visitar i residir, generant noves iniciatives empresarials i nous llocs de treball, un creixement econòmic sostenible, respectant el medi natural, refermant la identitat col·lectiva dels seus habitants i la seva qualitat de vida. 
 
 ### Article 2 
 
-### Naturalesa i personalitat jurφdica 
+### Naturalesa i personalitat jurídica 
 
-El Consorci per a la promoci≤ dels municipis del MoianΦs Θs una entitat local sense finalitat de lucre, amb personalitat jurφdica pr≥pia, plena capacitat per lÆacompliment dels seus fins i de durada indefinida. 
+El Consorci per a la promoció dels municipis del Moianès és una entitat local sense finalitat de lucre, amb personalitat jurídica pròpia, plena capacitat per l'acompliment dels seus fins i de durada indefinida. 
 
 ### Article 3 
 
 ### Membres 
 
-El Consorci per a la promoci≤ dels municipis del MoianΦs lÆintegren: 
+El Consorci per a la promoció dels municipis del Moianès l'integren: 
 
 - Ajuntament de Calders. 
 
 - Ajuntament de Castellcir. 
 
-- Ajuntament de Castellterτol. 
+- Ajuntament de Castellterçol. 
 
 - Ajuntament de Collsuspina. 
 
 - Ajuntament de Granera. 
 
-- Ajuntament de lÆEstany. 
+- Ajuntament de l'Estany. 
 
-- Ajuntament de Moiα. 
+- Ajuntament de Moià. 
 
 - Ajuntament de Monistrol de Calders. 
 
 - Ajuntament de Sant Quirze Safaja. 
 
-- Ajuntament de Santa Maria dÆOl≤. 
+- Ajuntament de Santa Maria d'Oló. 
 
-- Diputaci≤ de Barcelona. 
+- Diputació de Barcelona. 
 
 - Consell Comarcal del Bages. 
 
-- Consell Comarcal del VallΦs Oriental. 
+- Consell Comarcal del Vallès Oriental. 
 
-- Associaci≤ de Serveis Turφstics del 
+- Associació de Serveis Turístics del 
 
-- MoianΦs. 
+- Moianès. 
 
-Tanmateix i en congruΦncia amb els seus fins, podrα ser ampliat amb la incorporaci≤ per adhesi≤ de qualsevol administraci≤ p·blica, tant de carαcter institucional com de base territorial amb competΦncies sobre lÆobjecte del Consorci i que mostri un interΦs com· amb les finalitats pr≥pies de lÆens, aixφ com per lÆadhesi≤ de qualsevol entitat privada sense afany de lucre que tingui una finalitat dÆinterΦs p·blic concurrent amb les finalitats pr≥pies del Consorci. 
+Tanmateix i en congruència amb els seus fins, podrà ser ampliat amb la incorporació per adhesió de qualsevol administració pública, tant de caràcter institucional com de base territorial amb competències sobre l'objecte del Consorci i que mostri un interès com· amb les finalitats pròpies de l'ens, així com per l'adhesió de qualsevol entitat privada sense afany de lucre que tingui una finalitat d'interès públic concurrent amb les finalitats pròpies del Consorci. 
 
-La incorporaci≤ de nous membres no 
+La incorporació de nous membres no 
 
-suposarα modificaci≤ dels Estatuts. 
+suposarà modificació dels Estatuts. 
 
-Sense perjudici de la projecci≤ externa que pugui adquirir el Consorci, el seu αmbit dÆactuaci≤ preferent serα el territori dels municipis consorciats. 
+Sense perjudici de la projecció externa que pugui adquirir el Consorci, el seu àmbit d'actuació preferent serà el territori dels municipis consorciats. 
 
 ### Article 4 
 
 ### Domicili 
 
-1. El Consorci per a la promoci≤ dels municipis del MoianΦs tindrα el seu domicili al carrer de les Joies n·m. 11-13 de Moiα. Aquest domicili podrα ser modificat per acord de la majoria dels membres del Consorci, representats en la seva Junta General; la qual cosa es notificarα a tots els ens consorciats i, alhora, es farα p·blic a travΘs del Diari Oficial de la Generalitat de Catalunya i dÆun diari de gran difusi≤. El canvi de domicili es comunicarα simultαniament a les administracions estatal i auton≥mica. 
+1. El Consorci per a la promoció dels municipis del Moianès tindrà el seu domicili al carrer de les Joies núm. 11-13 de Moià. Aquest domicili podrà ser modificat per acord de la majoria dels membres del Consorci, representats en la seva Junta General; la qual cosa es notificarà a tots els ens consorciats i, alhora, es farà públic a través del Diari Oficial de la Generalitat de Catalunya i d'un diari de gran difusió. El canvi de domicili es comunicarà simultàniament a les administracions estatal i autonòmica. 
 
-2. Independentment de la seu on radiquin els ≥rgans de govern, el Consorci podrα ubicar serveis administratius i tΦcnics aixφ com centres de treball en qualsevol dels municipis i dels ajuntaments que formen part del Consorci, quan sigui necessari per al correcte compliment de les seves finalitats. 
+2. Independentment de la seu on radiquin els òrgans de govern, el Consorci podrà ubicar serveis administratius i tècnics així com centres de treball en qualsevol dels municipis i dels ajuntaments que formen part del Consorci, quan sigui necessari per al correcte compliment de les seves finalitats. 
 
-3. La PresidΦncia del Consorci podrα disposar, si sÆescau, que les sessions dels ≥rgans col╖legiats se celebrin a la seu de qualsevol dels ens i entitats consorciades o en un indret diferent. 
+3. La Presidència del Consorci podrà disposar, si s'escau, que les sessions dels òrgans col·legiats se celebrin a la seu de qualsevol dels ens i entitats consorciades o en un indret diferent. 
 
 ### Article 5 
 
-### RΦgim jurφdic 
+### Règim jurídic 
 
-El Consorci en tant que entitat p·blica constitu∩da per temps indefinit, es regeix per aquests estatuts, pel reglament intern que en concreti lÆorganitzaci≤, funcionament i lÆordenaci≤ de les diverses activitats, i suplet≥riament, per les disposicions legals que li siguin aplicables en atenci≤ al carαcter local de lÆens. 
+El Consorci en tant que entitat pública constituïda per temps indefinit, es regeix per aquests estatuts, pel reglament intern que en concreti l'organització, funcionament i l'ordenació de les diverses activitats, i supletòriament, per les disposicions legals que li siguin aplicables en atenció al caràcter local de l'ens. 
 
 ### Article 6 
 
 ### Finalitats del Consorci 
 
-Constitueix lÆobjectiu general del Consorci per a la promoci≤ dels municipis del MoianΦs, com queda recollit a lÆarticle 1 dÆaquests Estatuts: 
+Constitueix l'objectiu general del Consorci per a la promoció dels municipis del Moianès, com queda recollit a l'article 1 d'aquests Estatuts: 
 
-Dinamitzar econ≥micament el MoianΦs i promocionar el territori com un lloc atractiu per visitar i residir, generant noves iniciatives empresarials i nous llocs de treball, un creixement econ≥mic sostenible, respectant el medi natural, refermant la identitat col╖lectiva dels seus habitants i la seva qualitat de vida, i per a aquesta finalitat pot dur a terme les funcions segⁿents: 
+Dinamitzar econòmicament el Moianès i promocionar el territori com un lloc atractiu per visitar i residir, generant noves iniciatives empresarials i nous llocs de treball, un creixement econòmic sostenible, respectant el medi natural, refermant la identitat col·lectiva dels seus habitants i la seva qualitat de vida, i per a aquesta finalitat pot dur a terme les funcions següents: 
 
 1. Diagnosticar les necessitats dels municipis integrants. 
 
-2. Promocionar el destφ turφstic ôEl MoianΦsö i posicionar-lo dins del turisme dÆinterior i crear una oferta turφstica de qualitat amb la rendibilitzaci≤ dels recursos turφstics existents al territori. 
+2. Promocionar el destí turístic ôEl Moianèsö i posicionar-lo dins del turisme d'interior i crear una oferta turística de qualitat amb la rendibilització dels recursos turístics existents al territori. 
 
-2.1. Promoure activitats destinades a incrementar la demanda turφstica. 
+2.1. Promoure activitats destinades a incrementar la demanda turística. 
 
-2.2. Gestionar, promoure i realitzar totes aquelles activitats que puguin beneficiar lÆin-
+2.2. Gestionar, promoure i realitzar totes aquelles activitats que puguin beneficiar l'in-
 
 <!-- pàgina 2 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 22 / 6 / 2006 
 
-N·m. 148 / Pαg. 15 
+Núm. 148 / Pàg. 15 
 
-# Administraci≤ Local 
+# Administració Local 
 
-crement de la qualitat i la quantitat de lÆoferta 
+crement de la qualitat i la quantitat de l'oferta 
 
-turφstica del MoianΦs. 
+turística del Moianès. 
 
-2.3. Promoure la presΦncia activa del MoianΦs com a destinaci≤ als mercats turφstics, procurant la coordinaci≤ dels sectors interessats en el turisme. 
+2.3. Promoure la presència activa del Moianès com a destinació als mercats turístics, procurant la coordinació dels sectors interessats en el turisme. 
 
-2.4. Afavorir, possibilitar i ajudar lÆadequaci≤ de les estructures i dels serveis a lÆoferta turφstica, donant suport a la iniciativa privada del sector. 
+2.4. Afavorir, possibilitar i ajudar l'adequació de les estructures i dels serveis a l'oferta turística, donant suport a la iniciativa privada del sector. 
 
-2.5. Afavorir i promoure la celebraci≤ de convencions, reunions i activitats anαlogues, al territori o a fora. 
+2.5. Afavorir i promoure la celebració de convencions, reunions i activitats anàlogues, al territori o a fora. 
 
-2.6. Potenciar el sector turφstic en aquells aspectes relacionats amb lÆallotjament, la restauraci≤, les activitats i els serveis complementaris, els recursos i els atractius del territori i lÆoferta turφstica de qualitat de tots ells. 
+2.6. Potenciar el sector turístic en aquells aspectes relacionats amb l'allotjament, la restauració, les activitats i els serveis complementaris, els recursos i els atractius del territori i l'oferta turística de qualitat de tots ells. 
 
-2.7. Estudiar, analitzar i diagnosticar els problemes turφstics de la comarca i adoptar o proposar les mesures mΘs adients per a resoldreÆls. 
+2.7. Estudiar, analitzar i diagnosticar els problemes turístics de la comarca i adoptar o proposar les mesures més adients per a resoldre'ls. 
 
-2.8.. Elaborar i difondre el material de divulgaci≤, de publicitat i dÆimatge necessari a fi de donar a conΦixer els recursos del MoianΦs i fomentar la captaci≤ de visitants. 
+2.8.. Elaborar i difondre el material de divulgació, de publicitat i d'imatge necessari a fi de donar a conèixer els recursos del Moianès i fomentar la captació de visitants. 
 
-2.9. Col╖laborar amb altres entitats p·bliques i privades en la promoci≤ del MoianΦs en benefici de lÆatracci≤ de visitants i la millora de lÆoferta. 
+2.9. Col·laborar amb altres entitats públiques i privades en la promoció del Moianès en benefici de l'atracció de visitants i la millora de l'oferta. 
 
-2.10. Promoure i participar, en el seu cas, en concerts i convenis amb altres organismes per a la realitzaci≤ dÆaccions de promoci≤ turφstica del territori. 
+2.10. Promoure i participar, en el seu cas, en concerts i convenis amb altres organismes per a la realització d'accions de promoció turística del territori. 
 
-2.11. Contribuir a la defensa dels recursos naturals i dels valors socio-culturals del territori, avanτant cap a un model de turisme sostenible. 
+2.11. Contribuir a la defensa dels recursos naturals i dels valors socio-culturals del territori, avançant cap a un model de turisme sostenible. 
 
-2.12. Estudiar i analitzar la situaci≤ del turisme a la comarca, oferint la informaci≤ obtinguda al sector. 
+2.12. Estudiar i analitzar la situació del turisme a la comarca, oferint la informació obtinguda al sector. 
 
 2.13. Coordinar, dinamitzar i ajudar a tots els sectors interessats en el foment del turisme. 
 
-2.14. Realitzar les actuacions necessαries per executar el projecte ôLÆEcomuseu del MoianΦs ô definit com lÆeina que ha de permetre el desenvolupament econ≥mic, cultural i social de la zona del MoianΦs. 
+2.14. Realitzar les actuacions necessàries per executar el projecte ôL'Ecomuseu del Moianès ô definit com l'eina que ha de permetre el desenvolupament econòmic, cultural i social de la zona del Moianès. 
 
-2.15. Gestionar equipaments i instal╖lacions dÆinterΦs turφstic per al territori. 3. Fomentar lÆautoocupaci≤ i la cultura emprenedora. 
+2.15. Gestionar equipaments i instal·lacions d'interès turístic per al territori. 3. Fomentar l'autoocupació i la cultura emprenedora. 
 
-4. Millorar la competitivitat del teixit empresarial amb lÆassessorament de les empreses existents. 
+4. Millorar la competitivitat del teixit empresarial amb l'assessorament de les empreses existents. 
 
-5. Fomentar lÆocupaci≤. 
+5. Fomentar l'ocupació. 
 
-6. Millorar la qualificaci≤ dels recursos humans. 
+6. Millorar la qualificació dels recursos humans. 
 
-7. Actuar en els αmbits necessaris per cobrir les necessitats de caire econ≥mic i social que requereixin dÆuna actuaci≤ mancomunada, que suposin una millora dels criteris dÆeficαcia i eficiΦncia en la prestaci≤ dels serveis. 
+7. Actuar en els àmbits necessaris per cobrir les necessitats de caire econòmic i social que requereixin d'una actuació mancomunada, que suposin una millora dels criteris d'eficàcia i eficiència en la prestació dels serveis. 
 
-8. Optimitzar els recursos humans i econ≥mics en benefici dels ens consorciats. 
+8. Optimitzar els recursos humans i econòmics en benefici dels ens consorciats. 
 
 9. Aquelles altres que les entitats consorciades li puguin encarregar. 
 
@@ -202,503 +202,503 @@ turφstica del MoianΦs.
 
 ### Atribucions 
 
-El Consorci gaudeix de personalitat jurφdica pr≥pia i de plena capacitat jurφdica i dÆobrar per tal de crear i gestionar serveis p·blics i realitzar activitats econ≥miques dÆinterΦs local o com·, en lÆαmbit de les seves finalitats estatutαries. 
+El Consorci gaudeix de personalitat jurídica pròpia i de plena capacitat jurídica i d'obrar per tal de crear i gestionar serveis públics i realitzar activitats econòmiques d'interès local o com·, en l'àmbit de les seves finalitats estatutàries. 
 
-Per tal de donar compliment a aquestes finalitats, el Consorci podrα realitzar o prestar, de forma unificada, tota mena de serveis o activitats susceptibles de ser assumides individualment pels seus membres, en el marc de la legislaci≤ de rΦgim local i de la normativa sectorial aplicable. 
+Per tal de donar compliment a aquestes finalitats, el Consorci podrà realitzar o prestar, de forma unificada, tota mena de serveis o activitats susceptibles de ser assumides individualment pels seus membres, en el marc de la legislació de règim local i de la normativa sectorial aplicable. 
 
-En lÆαmbit de les seves competΦncies, el Consorci, dÆacord amb lÆordenament jurφdic, podrα adquirir, posseir, reivindicar, permutar, gravar i alienar tota classe de bΘns, celebrar contractes, obligar-se, interposar recursos i exercitar les accions previstes en les lleis. 
+En l'àmbit de les seves competències, el Consorci, d'acord amb l'ordenament jurídic, podrà adquirir, posseir, reivindicar, permutar, gravar i alienar tota classe de béns, celebrar contractes, obligar-se, interposar recursos i exercitar les accions previstes en les lleis. 
 
-T═TOL II 
+TÍTOL II 
 
-### ╥RGANS, COMPET╚NCIES I R╚GIM DE 
+### ÚRGANS, COMPETÈNCIES I RÈGIM DE 
 
 FUNCIONAMENT DEL CONSORCI 
 
 ### Article 8 
 
-### ╥rgans de govern i dÆadministraci≤ 
+### Úrgans de govern i d'administració 
 
-El govern, lÆadministraci≤ i la representaci≤ de lÆorganisme estα a cαrrec dels ≥rgans segⁿents: 
+El govern, l'administració i la representació de l'organisme està a càrrec dels òrgans següents: 
 
 1. La Junta General. 
 
-2. La Comissi≤ Executiva. 
+2. La Comissió Executiva. 
 
-3. La PresidΦncia. 
+3. La Presidència. 
 
-4. Les VicepresidΦncies. 
+4. Les Vicepresidències. 
 
-5. La Direcci≤-gerΦncia. 
+5. La Direcció-gerència. 
 
-TambΘ podran crear-se comissions informatives per a la preparaci≤ i lÆestudi dels assumptes que corresponguin a la competΦncia de la Junta General i comissions especials de carαcter transitori per atendre assumptes concrets. 
+També podran crear-se comissions informatives per a la preparació i l'estudi dels assumptes que corresponguin a la competència de la Junta General i comissions especials de caràcter transitori per atendre assumptes concrets. 
 
-### Secci≤ primera La Junta General. 
+### Secció primera La Junta General. 
 
 ### Article 9 
 
 ### Concepte 
 
-La Junta General Θs lÆ≥rgan que assumeix el govern, la direcci≤ superior i lÆorientaci≤ i fixaci≤ de les grans lφnies dÆactuaci≤ del Consorci. 
+La Junta General és l'òrgan que assumeix el govern, la direcció superior i l'orientació i fixació de les grans línies d'actuació del Consorci. 
 
 ### Article 10 
 
-### Composici≤ 
+### Composició 
 
-La Junta General estarα constitu∩da per: 1. Dues vocalies representants de la Diputaci≤ de Barcelona (una dÆelles ocuparα la Vice-presidΦncia primera). 
+La Junta General estarà constituïda per: 1. Dues vocalies representants de la Diputació de Barcelona (una d'elles ocuparà la Vice-presidència primera). 
 
-2. Dues vocalies representants de cada ens p·blic consorciat (dÆentre elles, una ocuparα la PresidΦncia i altres dues les Vice-presidΦncies Segona i Tercera). 
+2. Dues vocalies representants de cada ens públic consorciat (d'entre elles, una ocuparà la Presidència i altres dues les Vice-presidències Segona i Tercera). 
 
-3. Una vocalia en representaci≤ de cadascuna de les entitats privades representades (dÆentre elles, una ocuparα la Vice-presidΦncia quarta). 
+3. Una vocalia en representació de cadascuna de les entitats privades representades (d'entre elles, una ocuparà la Vice-presidència quarta). 
 
-El nombre de representants dels ens p·blics no podrα ser inferior al nombre de representants de les entitats privades. 
+El nombre de representants dels ens públics no podrà ser inferior al nombre de representants de les entitats privades. 
 
-En el cas que existeixen diferents entitats privades sense αnim de lucre de la mateixa activitat sectorial, aquestes entraran a formar part del Consorci del MoianΦs amb veu per≥ nomΘs amb un vot. 
+En el cas que existeixen diferents entitats privades sense ànim de lucre de la mateixa activitat sectorial, aquestes entraran a formar part del Consorci del Moianès amb veu però només amb un vot. 
 
-4. Una Direcci≤-gerΦncia del Consorci, que assistirα amb veu per≥ sense vot. 
+4. Una Direcció-gerència del Consorci, que assistirà amb veu però sense vot. 
 
-5. La representaci≤ de les organitzacions o entitats que poguessin incorporar-se al Consorci, respectant el criteris de representaci≤ anteriors. 
+5. La representació de les organitzacions o entitats que poguessin incorporar-se al Consorci, respectant el criteris de representació anteriors. 
 
-Els membres de la Junta General s≤n nomenats i substitu∩ts lliurement per les entitats integrants del Consorci, coincidint amb el nomenament de representants dels ens locals als diferents organismes com a conseqⁿΦncia de les eleccions locals, incloses les entitats privades. Quan la representaci≤ dÆun ens vingui donada pel carαcter electiu del cαrrec dins dÆaquell, el nomenament i el cessament hauran de tenir necessαriament aquest carαcter. La durada mαxima del mandat serα de quatre anys i podrα ser renovat per perφodes de temps iguals. 
+Els membres de la Junta General són nomenats i substituïts lliurement per les entitats integrants del Consorci, coincidint amb el nomenament de representants dels ens locals als diferents organismes com a conseqüència de les eleccions locals, incloses les entitats privades. Quan la representació d'un ens vingui donada pel caràcter electiu del càrrec dins d'aquell, el nomenament i el cessament hauran de tenir necessàriament aquest caràcter. La durada màxima del mandat serà de quatre anys i podrà ser renovat per períodes de temps iguals. 
 
-Els ens consorciats nomenaran els seus representants per acord del seu ≥rgan competent i dÆentre els seus membres. Pel mateix sistema podran designar un suplent, que substituirα el titular en sup≥sits dÆabsΦncia, amb els mateixos drets i obligacions que la persona substitu∩da. 
+Els ens consorciats nomenaran els seus representants per acord del seu òrgan competent i d'entre els seus membres. Pel mateix sistema podran designar un suplent, que substituirà el titular en supòsits d'absència, amb els mateixos drets i obligacions que la persona substituïda. 
 
-En tot cas, en qualsevol moment els ens i les entitats consorciades podran remoure qualsevol de les vocalies per ells designades i procedir a una nova designaci≤. 
+En tot cas, en qualsevol moment els ens i les entitats consorciades podran remoure qualsevol de les vocalies per ells designades i procedir a una nova designació. 
 
-Quan algun dels membres que formin part de la Junta General cessi en el seu cαrrec o lloc dels organisme que integren el Consorci, cessarα automαticament del seu cαrrec en els ≥rgans del Consorci. El substitut, que es nomeni, realitzarα les seves funcions fins que es renovi la Junta General. 
+Quan algun dels membres que formin part de la Junta General cessi en el seu càrrec o lloc dels organisme que integren el Consorci, cessarà automàticament del seu càrrec en els òrgans del Consorci. El substitut, que es nomeni, realitzarà les seves funcions fins que es renovi la Junta General. 
 
-Quan es produeixi la renovaci≤ dels membres dels ens locals consorciats, com a conseqⁿΦncia dÆun procΘs electoral, els ≥rgans del consorci prorrogaran llur competΦncia, solament pels actes dÆadministraci≤ ordinαria, fins que es constitueixi la nova Junta General. 
+Quan es produeixi la renovació dels membres dels ens locals consorciats, com a conseqüència d'un procés electoral, els òrgans del consorci prorrogaran llur competència, solament pels actes d'administració ordinària, fins que es constitueixi la nova Junta General. 
 
 ### Article 11 
 
-### CompetΦncies 
+### Competències 
 
-Seran competΦncies de la Junta General: 1. Dirigir i supervisar les diferents lφnies dÆactuaci≤ del Consorci, en ordre a la consecuci≤ de les finalitats de lÆens. 
+Seran competències de la Junta General: 1. Dirigir i supervisar les diferents línies d'actuació del Consorci, en ordre a la consecució de les finalitats de l'ens. 
 
-2. Aprovar el pressupost i les bases dÆexecuci≤. 
+2. Aprovar el pressupost i les bases d'execució. 
 
 3. Aprovar el Compte General. 
 
-4. Disposar i alienar bΘns i drets del Con- 
+4. Disposar i alienar béns i drets del Con- 
 
 sorci i transigir sobre ells. 
 
-5. Establir les formes de gesti≤ de serveis que el Consorci assumeixi i aprovar els corresponents reglaments. 
+5. Establir les formes de gestió de serveis que el Consorci assumeixi i aprovar els corresponents reglaments. 
 
-6. Aprovar la plantilla de personal i la relaci≤ de llocs de treball, aixφ com la fixaci≤ de les retribucions dels treballadors de lÆens. 
+6. Aprovar la plantilla de personal i la relació de llocs de treball, així com la fixació de les retribucions dels treballadors de l'ens. 
 
-7. Nomenar la PresidΦncia del Consorci. 
+7. Nomenar la Presidència del Consorci. 
 
-8. Nomenar les vice-presidΦncies del Consorci.
+8. Nomenar les vice-presidències del Consorci.
 
 <!-- pàgina 3 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-N·m. 148 / Pαg. 16 
+Núm. 148 / Pàg. 16 
 
 22 / 6 / 2006 
 
-# Administraci≤ Local 
+# Administració Local 
 
 9. Designar i nomenar els membres de la 
 
-Comissi≤ Executiva. 
+Comissió Executiva. 
 
-10. Aprovar la mem≥ria anual de les activitats realitzades. 
+10. Aprovar la memòria anual de les activitats realitzades. 
 
-11. Aprovar les propostes dÆintegraci≤ de nous membres. 
+11. Aprovar les propostes d'integració de nous membres. 
 
-12. Aprovar la proposta de modificaci≤ dels estatuts. 
+12. Aprovar la proposta de modificació dels estatuts. 
 
-13. Proposar a les entitats consorciades la dissoluci≤ i la liquidaci≤ del Consorci. 
+13. Proposar a les entitats consorciades la dissolució i la liquidació del Consorci. 
 
-14. ConΦixer dels convenis que el Consorci hagi de formalitzar amb altres persones o entitats, p·bliques o privades. 
+14. Conèixer dels convenis que el Consorci hagi de formalitzar amb altres persones o entitats, públiques o privades. 
 
-15. Ser informat de les actuacions de la resta dÆ≥rgans i de la gesti≤ ordinαria de lÆorganisme, i efectuar-ne el seguiment. 
+15. Ser informat de les actuacions de la resta d'òrgans i de la gestió ordinària de l'organisme, i efectuar-ne el seguiment. 
 
-16. Aprovar la concertaci≤ dÆoperacions de crΦdit, dÆacord amb el previst en les bases dÆexecuci≤ del pressupost. 
+16. Aprovar la concertació d'operacions de crèdit, d'acord amb el previst en les bases d'execució del pressupost. 
 
-17. Aprovar les modificacions pressupostαries, de conformitat amb all≥ que disposin les bases dÆexecuci≤ del pressupost. 
+17. Aprovar les modificacions pressupostàries, de conformitat amb allò que disposin les bases d'execució del pressupost. 
 
-18. Nomenar i cessar la persona que ocupi la Direcci≤ gerΦncia, a proposta de la PresidΦncia i/o les VicepresidΦncies. 
+18. Nomenar i cessar la persona que ocupi la Direcció gerència, a proposta de la Presidència i/o les Vicepresidències. 
 
-19. Nomenar les persones que exerciran les tasques de Secretaria, Intervenci≤ i Tresoreria, les quals hauran de reunir els requisits de titulaci≤ i idone∩tat. 
+19. Nomenar les persones que exerciran les tasques de Secretaria, Intervenció i Tresoreria, les quals hauran de reunir els requisits de titulació i idoneïtat. 
 
-20. Aprovar el Reglament de rΦgim intern. 
+20. Aprovar el Reglament de règim intern. 
 
-21. Aprovar i adjudicar els expedients de contractaci≤ quan se superi el que estableix lÆart. 14 1) i autoritzar i disposar les despeses quan se superi el que estableix lÆarticle 14.8). 
+21. Aprovar i adjudicar els expedients de contractació quan se superi el que estableix l'art. 14 1) i autoritzar i disposar les despeses quan se superi el que estableix l'article 14.8). 
 
 22. Crear les Comissions de treball que es considerin oportunes. 
 
-23. Crear la Comissi≤ especial de Comptes i nomenar-ne els seus representants que estarα formada per cinc membres de la Junta General, diferents dels que ostenten els carrecs de PresidΦncia i VicepresidΦncies. 
+23. Crear la Comissió especial de Comptes i nomenar-ne els seus representants que estarà formada per cinc membres de la Junta General, diferents dels que ostenten els carrecs de Presidència i Vicepresidències. 
 
-24. Exercir aquelles altres competΦncies que, essent inherents a les comeses pr≥pies del Consorci, la llei 7/1985 atribueixi al Ple de lÆentitat local amb carαcter dÆindelegables. Secci≤ segona. La Comissi≤ Executiva 
+24. Exercir aquelles altres competències que, essent inherents a les comeses pròpies del Consorci, la llei 7/1985 atribueixi al Ple de l'entitat local amb caràcter d'indelegables. Secció segona. La Comissió Executiva 
 
 ### Article 12 
 
 ### Concepte 
 
-La Comissi≤ Executiva Θs lÆ≥rgan col╖legiat que assumeix el govern i la gesti≤ ordinαries del Consorci. 
+La Comissió Executiva és l'òrgan col·legiat que assumeix el govern i la gestió ordinàries del Consorci. 
 
 Article 13 
 
-### Composici≤ 
+### Composició 
 
-S≤n membres de la Comissi≤ Executiva, dÆentre els membres de la Junta General, els segⁿents: 
+Són membres de la Comissió Executiva, d'entre els membres de la Junta General, els següents: 
 
-1. La PresidΦncia del Consorci. 
+1. La Presidència del Consorci. 
 
-2. La VicepresidΦncia primera del Consor- 
-
-ci. 
-
-3. La VicepresidΦncia segona del Consor- 
+2. La Vicepresidència primera del Consor- 
 
 ci. 
 
-4. La VicepresidΦncia tercera del Consorci. 
+3. La Vicepresidència segona del Consor- 
 
-5. La VicepresidΦncia quarta del Consorci. 
+ci. 
 
-6. La Direcci≤-gerΦncia i la Secretaria del Consorci que assistiran amb veu per≥ sense vot. 
+4. La Vicepresidència tercera del Consorci. 
 
-Els membres de la Comissi≤ Executiva dei- 
+5. La Vicepresidència quarta del Consorci. 
 
-xen de ser-ho quan deixen de pertαnyer a la Junta General. 
+6. La Direcció-gerència i la Secretaria del Consorci que assistiran amb veu però sense vot. 
 
-Exercirα la PresidΦncia de la Comissi≤ Executiva la mateixa persona que ostenti la PresidΦncia de la Junta General i del Consorci. 
+Els membres de la Comissió Executiva dei- 
 
-Els membres de la Comissi≤ Executiva podran constituir-se com a grup de treball a fi de preparar les decisions e la Junta General. A les sessions de la Comissi≤ Executiva i dels seus grups de treball podran assistir la resta de membres de la Junta General del Consorci, amb veu per≥ sense vot. 
+xen de ser-ho quan deixen de pertànyer a la Junta General. 
+
+Exercirà la Presidència de la Comissió Executiva la mateixa persona que ostenti la Presidència de la Junta General i del Consorci. 
+
+Els membres de la Comissió Executiva podran constituir-se com a grup de treball a fi de preparar les decisions e la Junta General. A les sessions de la Comissió Executiva i dels seus grups de treball podran assistir la resta de membres de la Junta General del Consorci, amb veu però sense vot. 
 
 ### Article 14 
 
-### CompetΦncies 
+### Competències 
 
-Seran competΦncia de la Comissi≤ Executiva: 
+Seran competència de la Comissió Executiva: 
 
-1. Aprovar i adjudicar els expedients de contractaci≤ els imports dels quals siguin superiors a les quantitats segⁿents: a. En els dÆobres, mΘs de cent cinquanta mil dos-cents cinquanta-tres EUR amb tres cΦntims (150.253Æ03 EUR). 
+1. Aprovar i adjudicar els expedients de contractació els imports dels quals siguin superiors a les quantitats següents: a. En els d'obres, més de cent cinquanta mil dos-cents cinquanta-tres EUR amb tres cèntims (150.253'03 EUR). 
 
-b. En els de gesti≤ de serveis p·blics, en els de serveis, en els de subministraments, en els administratius especials i en els privats, mΘs de seixanta mil cent un EUR amb vint-iun cΦntims (60.101Æ21 EUR). 
+b. En els de gestió de serveis públics, en els de serveis, en els de subministraments, en els administratius especials i en els privats, més de seixanta mil cent un EUR amb vint-iun cèntims (60.101'21 EUR). 
 
-c. En els de consultoria i assistΦncia, mΘs de trenta mil cinquanta EUR amb seixanta-un cΦntims (30.050Æ61 EUR). 
+c. En els de consultoria i assistència, més de trenta mil cinquanta EUR amb seixanta-un cèntims (30.050'61 EUR). 
 
-Aquesta competΦncia inclou lÆautoritzaci≤ i la disposici≤ de despeses, incloses les plurianuals, sempre que en aquest cas no sÆampli∩ el nombre de quatre anualitats. Aquesta limitaci≤ no regirα en lÆarrendament dÆimmobles. 
+Aquesta competència inclou l'autorització i la disposició de despeses, incloses les plurianuals, sempre que en aquest cas no s'ampliï el nombre de quatre anualitats. Aquesta limitació no regirà en l'arrendament d'immobles. 
 
-2. Aprovar les modificacions pressupostαries, de conformitat amb all≥ que disposin les bases dÆexecuci≤ de pressupost. 
+2. Aprovar les modificacions pressupostàries, de conformitat amb allò que disposin les bases d'execució de pressupost. 
 
-3. Aprovar convenis amb persones i entitats, p·bliques o privades. 
+3. Aprovar convenis amb persones i entitats, públiques o privades. 
 
-4. Fixar els preus p·blics corresponents als 
+4. Fixar els preus públics corresponents als 
 
-serveis a cαrrec de lÆorganisme. 
+serveis a càrrec de l'organisme. 
 
-5. Exercitar tot tipus dÆaccions, recursos i peticions en defensa dels drets i interessos de lÆorganisme davant de qualsevol autoritat o tribunal de qualsevol jurisdicci≤. 
+5. Exercitar tot tipus d'accions, recursos i peticions en defensa dels drets i interessos de l'organisme davant de qualsevol autoritat o tribunal de qualsevol jurisdicció. 
 
-6. Adoptar les mesures necessαries per a la provisi≤ de les places i llocs de treball del personal no permanent de lÆorganisme. 
+6. Adoptar les mesures necessàries per a la provisió de les places i llocs de treball del personal no permanent de l'organisme. 
 
-7. Acceptar o refusar les donacions, herΦncies i deixes a favor del Consorci. 
+7. Acceptar o refusar les donacions, herències i deixes a favor del Consorci. 
 
-8. En lÆαmbit de les seves competΦncies, lÆautoritzaci≤ i la disposici≤ de despeses, incloses les plurianuals, sempre que en aquest darrer cas sÆobservin les prescripcions segⁿents: 
+8. En l'àmbit de les seves competències, l'autorització i la disposició de despeses, incloses les plurianuals, sempre que en aquest darrer cas s'observin les prescripcions següents: 
 
-a. Que no sÆampli∩ el nombre de quatre anualitats. 
+a. Que no s'ampliï el nombre de quatre anualitats. 
 
-b. Que, en relaci≤ amb les inversions i les transferΦncies de capital i amb les transferΦncies corrents que en derivin de convenis subscrits amb entitats p·bliques o privades sense αnim de lucre, no se superin els percentatges del 70 per cent per a lÆexercici segⁿent immediat, del 60 per cent per al segon exercici, i del 50 per cent, per al tercer i quart exercicis, percentatges tots ells referits al crΦdit corresponent a lÆany en quΦ va com- 
+b. Que, en relació amb les inversions i les transferències de capital i amb les transferències corrents que en derivin de convenis subscrits amb entitats públiques o privades sense ànim de lucre, no se superin els percentatges del 70 per cent per a l'exercici següent immediat, del 60 per cent per al segon exercici, i del 50 per cent, per al tercer i quart exercicis, percentatges tots ells referits al crèdit corresponent a l'any en què va com- 
 
-### prometreÆs lÆobligaci≤. 
+### prometre's l'obligació. 
 
-9. Exercir aquelles altres competΦncies que, essent inherents a les comeses pr≥pies del Consorci, la llei 7/1985 atribueix al Ple de lÆentitat local amb carαcter de delegables. Secci≤ tercera. La PresidΦncia 
+9. Exercir aquelles altres competències que, essent inherents a les comeses pròpies del Consorci, la llei 7/1985 atribueix al Ple de l'entitat local amb caràcter de delegables. Secció tercera. La Presidència 
 
 ### Article 15 
 
 ### Concepte 
 
-La PresidΦncia del Consorci, i per extensi≤ de la Junta General i de la Comissi≤ Executiva, Θs lÆ≥rgan que ostenta la mαxima representaci≤ de lÆens i en dirigeix el govern i lÆadministraci≤. 
+La Presidència del Consorci, i per extensió de la Junta General i de la Comissió Executiva, és l'òrgan que ostenta la màxima representació de l'ens i en dirigeix el govern i l'administració. 
 
-El mandat tindrα una durada de quatre anys, coincidint amb el mandat corporatiu dels Ajuntaments. 
+El mandat tindrà una durada de quatre anys, coincidint amb el mandat corporatiu dels Ajuntaments. 
 
-La PresidΦncia del Consorci serα elegida per i dÆentre els membres de la Junta General en una votaci≤ secreta. El/la candidat/a haurα dÆobtenir majoria absoluta en una primera votaci≤; si no sÆaconsegueix, en una segona votaci≤ serα suficient una majoria simple. 
+La Presidència del Consorci serà elegida per i d'entre els membres de la Junta General en una votació secreta. El/la candidat/a haurà d'obtenir majoria absoluta en una primera votació; si no s'aconsegueix, en una segona votació serà suficient una majoria simple. 
 
-La PresidΦncia nomΘs la podrα ostentar un representant dels Ajuntaments. 
+La Presidència només la podrà ostentar un representant dels Ajuntaments. 
 
-La PresidΦncia representarα el Consorci a tots els efectes, i podrα comparΦixer sense necessitat de poder previ i especial davant tota classe dÆautoritats, tribunals i jutjats de qualsevol ordre o jurisdicci≤, aixφ com davant tot tipus dÆinstαncies administratives i altres persones, p·bliques i privades, fφsiques i jurφdiques. 
+La Presidència representarà el Consorci a tots els efectes, i podrà comparèixer sense necessitat de poder previ i especial davant tota classe d'autoritats, tribunals i jutjats de qualsevol ordre o jurisdicció, així com davant tot tipus d'instàncies administratives i altres persones, públiques i privades, físiques i jurídiques. 
 
 ### Article 16 
 
-### CompetΦncies 
+### Competències 
 
-Seran competΦncies de la PresidΦncia: 
+Seran competències de la Presidència: 
 
-1. Representar lÆorganisme en els actes que ho requereixin i subscriure, en lÆesmentada qualitat, qualsevol tipus de documents que siguin necessaris per a la consecuci≤ de les seves finalitats. 
+1. Representar l'organisme en els actes que ho requereixin i subscriure, en l'esmentada qualitat, qualsevol tipus de documents que siguin necessaris per a la consecució de les seves finalitats. 
 
-2. Proposar amb les VicepresidΦncies el nomenament de la persona que ocupi la Direcci≤-gerΦncia. 
+2. Proposar amb les Vicepresidències el nomenament de la persona que ocupi la Direcció-gerència. 
 
-3. Formar lÆOrdre del dia i convocar, presidir, suspendre i aixecar les reunions dels ≥rgans col╖legiats, dirigir les deliberacions i dirimir els empats amb vot de qualitat. 
+3. Formar l'Ordre del dia i convocar, presidir, suspendre i aixecar les reunions dels òrgans col·legiats, dirigir les deliberacions i dirimir els empats amb vot de qualitat. 
 
-4. Aprovar i adjudicar els expedients de contractaci≤ lÆimport dels quals estigui comprΦs entre els lφmits quantitatius segⁿents: 
+4. Aprovar i adjudicar els expedients de contractació l'import dels quals estigui comprès entre els límits quantitatius següents: 
 
-a. En els dÆobres, mΘs de trenta mil cinquanta EUR amb seixanta-un cΦntims (30.050Æ61 EUR) i que no superin els cent cinquanta mil dos-cents cinquanta-tres EUR amb tres cΦntims (150.253Æ03 EUR). 
+a. En els d'obres, més de trenta mil cinquanta EUR amb seixanta-un cèntims (30.050'61 EUR) i que no superin els cent cinquanta mil dos-cents cinquanta-tres EUR amb tres cèntims (150.253'03 EUR). 
 
-b. En els de serveis i subministraments, mΘs de dotze mil vint EUR amb vint-i-quatre cΦntims (12.020Æ24 EUR) i que no superin els seixanta mil cent un EUR amb vint-i-un cΦntims (60.101Æ21 EUR). 
+b. En els de serveis i subministraments, més de dotze mil vint EUR amb vint-i-quatre cèntims (12.020'24 EUR) i que no superin els seixanta mil cent un EUR amb vint-i-un cèntims (60.101'21 EUR). 
 
-c. En els de gesti≤ de serveis p·blics, en els administratius especials i en els privats, mΘs de sis mil deu EUR amb 12 cΦntims (6.010,12 EUR) i que no superin els seixanta mil cent un EUR amb vint-i-un cΦntims (60.101Æ21 EUR). 
+c. En els de gestió de serveis públics, en els administratius especials i en els privats, més de sis mil deu EUR amb 12 cèntims (6.010,12 EUR) i que no superin els seixanta mil cent un EUR amb vint-i-un cèntims (60.101'21 EUR). 
 
-d. En els de consultoria i assistΦncia, mΘs
+d. En els de consultoria i assistència, més
 
 <!-- pàgina 4 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 22 / 6 / 2006 
 
-N·m. 148 / Pαg. 17 
+Núm. 148 / Pàg. 17 
 
-# Administraci≤ Local 
+# Administració Local 
 
-de dotze mil vint EUR amb vint-i-quatre cΦntims (12.020Æ24 EUR) i que no superin trenta mil cinquanta EUR amb 61 cΦntims (30.50Æ61 EUR). 
+de dotze mil vint EUR amb vint-i-quatre cèntims (12.020'24 EUR) i que no superin trenta mil cinquanta EUR amb 61 cèntims (30.50'61 EUR). 
 
-Aquesta competΦncia inclou lÆautoritzaci≤ i la disposici≤ de despeses, incloses les plurianuals, sempre que en aquest cas no sÆampli∩ el nombre de quatre anualitats. 
+Aquesta competència inclou l'autorització i la disposició de despeses, incloses les plurianuals, sempre que en aquest cas no s'ampliï el nombre de quatre anualitats. 
 
-5. ReconΦixer les obligacions i ordenar els pagaments. 
+5. Reconèixer les obligacions i ordenar els pagaments. 
 
-6. Retre els estats de comptes de lÆorganisme. 
+6. Retre els estats de comptes de l'organisme. 
 
-7. Aprovar la liquidaci≤ del pressupost. 
+7. Aprovar la liquidació del pressupost. 
 
-8. Aprovar les modificacions pressupostα- 
+8. Aprovar les modificacions pressupostà- 
 
-ries, quan aquestes no siguin competΦncia dÆun altre ≥rgan, segons el que disposin les corresponents bases dÆexecuci≤. 
+ries, quan aquestes no siguin competència d'un altre òrgan, segons el que disposin les corresponents bases d'execució. 
 
-9. Aprovar la concertaci≤ dÆoperacions de crΦdit dÆacord amb el previst en les bases dÆexecuci≤ del pressupost. 
+9. Aprovar la concertació d'operacions de crèdit d'acord amb el previst en les bases d'execució del pressupost. 
 
-10. LÆobertura i cancel╖laci≤ de tota mena de comptes corrents. 
+10. L'obertura i cancel·lació de tota mena de comptes corrents. 
 
-11. Exercir aquelles altres competΦncies que, essent inherents a les comeses pr≥pies de lÆens, la legislaci≤ estatal o auton≥mica atribueixin a la PresidΦncia de lÆentitat local i no siguin indelegables o no estiguin atribu∩des a un altre ≥rgan pels presents estatuts. 
+11. Exercir aquelles altres competències que, essent inherents a les comeses pròpies de l'ens, la legislació estatal o autonòmica atribueixin a la Presidència de l'entitat local i no siguin indelegables o no estiguin atribuïdes a un altre òrgan pels presents estatuts. 
 
-12. Exercir en casos dÆurgΦncia les funcions encomanades als ≥rgans col╖legiats, donant compte de les resolucions adoptades en la propera reuni≤ dels respectius ≥rgans. 
+12. Exercir en casos d'urgència les funcions encomanades als òrgans col·legiats, donant compte de les resolucions adoptades en la propera reunió dels respectius òrgans. 
 
-13. Qualsevol altre assumpte de naturalesa anαloga que sigui competΦncia del Consorci i que no estigui reservat de forma expressa a altres dels seus ≥rgans, aixφ com les competΦncies que siguin previstes en els estatuts o li siguin delegades. 
+13. Qualsevol altre assumpte de naturalesa anàloga que sigui competència del Consorci i que no estigui reservat de forma expressa a altres dels seus òrgans, així com les competències que siguin previstes en els estatuts o li siguin delegades. 
 
-Secci≤ quarta. Les VicepresidΦncies 
+Secció quarta. Les Vicepresidències 
 
 ### Article 17 
 
 ### Concepte i atribucions 
 
-Les VicepresidΦncies, en nombre de quatre, substituiran la PresidΦncia i assumiran les seves atribucions, per ordre de designaci≤, en els casos de vacant, absΦncia, malaltia o deure legal dÆabstenci≤ i exerciran les funcions que els delegui la PresidΦncia. 
+Les Vicepresidències, en nombre de quatre, substituiran la Presidència i assumiran les seves atribucions, per ordre de designació, en els casos de vacant, absència, malaltia o deure legal d'abstenció i exerciran les funcions que els delegui la Presidència. 
 
 Article 18 
 
-### Representaci≤ 
+### Representació 
 
-1. La Vice-presidΦncia primera lÆexercirα un dels representants de la Diputaci≤ de Barcelona amb carαcter permanent. 
+1. La Vice-presidència primera l'exercirà un dels representants de la Diputació de Barcelona amb caràcter permanent. 
 
-2. La Vice-presidΦncia segona lÆexercirα un representat dÆun ajuntament diferent del que ostenta la PresidΦncia. SÆescollirα pel mateix sistema que la PresidΦncia. 
+2. La Vice-presidència segona l'exercirà un representat d'un ajuntament diferent del que ostenta la Presidència. S'escollirà pel mateix sistema que la Presidència. 
 
-3. La Vice-presidΦncia tercera lÆexercirα un representat dÆun Ajuntament diferent del que ostenta la PresidΦncia i la Vice-presidΦncia segona. SÆescollirα pel mateix sistema que la PresidΦncia. 
+3. La Vice-presidència tercera l'exercirà un representat d'un Ajuntament diferent del que ostenta la Presidència i la Vice-presidència segona. S'escollirà pel mateix sistema que la Presidència. 
 
 4. Les vocalies representants dels ens pri- 
 
-vats consorciats elegiran, dÆentre elles, la persona que ocuparα la Vice-presidΦncia Quarta. 
+vats consorciats elegiran, d'entre elles, la persona que ocuparà la Vice-presidència Quarta. 
 
-Secci≤ cinquena. La Direcci≤-gerΦncia 
+Secció cinquena. La Direcció-gerència 
 
 ### Article 19 
 
 ### Concepte 
 
-La Direcci≤-gerΦncia Θs lÆ≥rgan dÆadministraci≤ que assumeix la direcci≤ i la coordinaci≤ de la gesti≤ del Consorci. 
+La Direcció-gerència és l'òrgan d'administració que assumeix la direcció i la coordinació de la gestió del Consorci. 
 
-La Comissi≤ Executiva, pel qu≥rum de majoria absoluta, i a proposta de la PresidΦncia i/o de les VicepresidΦncies proposarα la persona per ocupar la Direcci≤-gerΦncia del Consorci. El nomenament serα competΦncia de la Junta General. 
+La Comissió Executiva, pel quòrum de majoria absoluta, i a proposta de la Presidència i/o de les Vicepresidències proposarà la persona per ocupar la Direcció-gerència del Consorci. El nomenament serà competència de la Junta General. 
 
-La provisi≤ de la Direcci≤-gerΦncia seguirα els requeriments previstos per al sistema de lliure designaci≤ i la relaci≤ jurφdica dÆocupaci≤ amb la persona proposada es formalitzarα dÆacord amb les normes aplicables a la naturalesa del cαrrec. 
+La provisió de la Direcció-gerència seguirà els requeriments previstos per al sistema de lliure designació i la relació jurídica d'ocupació amb la persona proposada es formalitzarà d'acord amb les normes aplicables a la naturalesa del càrrec. 
 
 ### Article 20 
 
-### CompetΦncies i funcions 
+### Competències i funcions 
 
-### Seran competΦncies de la Direcci≤-gerΦn- 
+### Seran competències de la Direcció-gerèn- 
 
 cia: 
 
-1. Executar i fer complir els actes dels ≥rgans de govern i adoptar les disposicions particulars que exigeixi el seu millor compliment. 
+1. Executar i fer complir els actes dels òrgans de govern i adoptar les disposicions particulars que exigeixi el seu millor compliment. 
 
-2. Organitzar, dirigir, administrar i inspeccionar els programes i serveis de lÆens, de conformitat amb les directrius dels ≥rgans de govern, en els seus aspectes econ≥mics, administratius i de gesti≤. 
+2. Organitzar, dirigir, administrar i inspeccionar els programes i serveis de l'ens, de conformitat amb les directrius dels òrgans de govern, en els seus aspectes econòmics, administratius i de gestió. 
 
-3. Elaborar els projectes de pressupost, liquidaci≤ i compte general, les propostes de plantilla i la relaci≤ i la classificaci≤ de llocs de treball. 
+3. Elaborar els projectes de pressupost, liquidació i compte general, les propostes de plantilla i la relació i la classificació de llocs de treball. 
 
-4. Adoptar les disposicions de rΦgim interior necessαries per al funcionament de lÆorganisme, proposar la instrucci≤ dÆexpedients disciplinaris i exercir el control del personal. 
+4. Adoptar les disposicions de règim interior necessàries per al funcionament de l'organisme, proposar la instrucció d'expedients disciplinaris i exercir el control del personal. 
 
-5. Aprovar i adjudicar contractes menors amb els imports segⁿents: 
+5. Aprovar i adjudicar contractes menors amb els imports següents: 
 
-a. DÆobres, fins a trenta mil cinquanta EUR amb seixanta-un cΦntims (30.050Æ61EUR). 
+a. D'obres, fins a trenta mil cinquanta EUR amb seixanta-un cèntims (30.050'61EUR). 
 
-b. De subministraments, de serveis i de consultoria i assistΦncia, fins a dotze mil vint EUR amb vint-i-quatre cΦntims (12.020Æ24 EUR). 
+b. De subministraments, de serveis i de consultoria i assistència, fins a dotze mil vint EUR amb vint-i-quatre cèntims (12.020'24 EUR). 
 
-6. Aprovar i adjudicar la resta de contractes administratius i els privats, fins al lφmit de sis mil deu EUR amb dotze cΦntims (6.010,12 EUR). 
+6. Aprovar i adjudicar la resta de contractes administratius i els privats, fins al límit de sis mil deu EUR amb dotze cèntims (6.010,12 EUR). 
 
-7. Prendre les mesures necessαries per coordinar i dirigir les actuacions administratives. 
+7. Prendre les mesures necessàries per coordinar i dirigir les actuacions administratives. 
 
-8. Contractar les suplΦncies en cas de vacances, malaltia o altres substitucions del personal del Consorci. 
+8. Contractar les suplències en cas de vacances, malaltia o altres substitucions del personal del Consorci. 
 
 9. Coordinar el funcionament del grup de competitivitat. 
 
-10. Qualsevol altra que li deleguin els ≥rgans de govern. Secci≤ sisena. RΦgim de delegaci≤ de 
+10. Qualsevol altra que li deleguin els òrgans de govern. Secció sisena. Règim de delegació de 
 
-competΦncies 
+competències 
 
 ### Article 21 
 
-### Delegaci≤ de competΦncies 
+### Delegació de competències 
 
-1. Les competΦncies atribu∩des als ≥rgans del Consorci seran susceptibles de delegaci≤ 
+1. Les competències atribuïdes als òrgans del Consorci seran susceptibles de delegació 
 
-de conformitat amb el rΦgim general que la regula. 
+de conformitat amb el règim general que la regula. 
 
-2. En tot cas, la delegaci≤ de lÆexercici de les competΦncies assignades als diferents ≥rgans exigirα el compliment dels requisits segⁿents: 
+2. En tot cas, la delegació de l'exercici de les competències assignades als diferents òrgans exigirà el compliment dels requisits següents: 
 
-a) Que es disposi mitjanτant un acte administratiu de lÆ≥rgan que tingui assignada la competΦncia. 
+a) Que es disposi mitjançant un acte administratiu de l'òrgan que tingui assignada la competència. 
 
-b) Que es fixi lÆαmbit dÆassumptes, les facultats delegades i les condicions especials. 
+b) Que es fixi l'àmbit d'assumptes, les facultats delegades i les condicions especials. 
 
-c) Que es publiqui en el BUTLLET═ OFICIAL DE LA PROV═NCIA. 
+c) Que es publiqui en el BUTLLETÍ OFICIAL DE LA PROVÍNCIA. 
 
-Secci≤ setena. RΦgim de sessions dels ≥rgans col╖legiats 
+Secció setena. Règim de sessions dels òrgans col·legiats 
 
 ### Article 22 
 
-### Constituci≤ i celebraci≤ de les sessions 
+### Constitució i celebració de les sessions 
 
-1. En primera convocat≥ria, el qu≥rum per a la vαlida celebraci≤ de les sessions dels ≥rgans col╖legiats serα de la meitat mΘs · del nombre total dels seus membres. 
+1. En primera convocatòria, el quòrum per a la vàlida celebració de les sessions dels òrgans col·legiats serà de la meitat més · del nombre total dels seus membres. 
 
-2. En segona convocat≥ria, mitja hora desprΘs, serα suficient la presΦncia dÆun terτ del nombre legal de membres. Aquest qu≥rum haurα de mantenir-se al llarg de la sessi≤. 
+2. En segona convocatòria, mitja hora després, serà suficient la presència d'un terç del nombre legal de membres. Aquest quòrum haurà de mantenir-se al llarg de la sessió. 
 
-3. En qualsevol cas, no es podrα celebrar cap sessi≤ sense lÆassistΦncia de les persones que ocupin la PresidΦncia i la Secretaria, o de les persones que dÆacord amb les previsions dÆaquests estatuts els substitueixin. 
+3. En qualsevol cas, no es podrà celebrar cap sessió sense l'assistència de les persones que ocupin la Presidència i la Secretaria, o de les persones que d'acord amb les previsions d'aquests estatuts els substitueixin. 
 
-4. En el cas que, per no assolir-se el qu≥rum exigit, no se celebrΘs la sessi≤, podrα tenir lloc una reuni≤ informativa per donar compte als presents dels assumptes que havien estat inclosos en lÆordre del dia. 
+4. En el cas que, per no assolir-se el quòrum exigit, no se celebrés la sessió, podrà tenir lloc una reunió informativa per donar compte als presents dels assumptes que havien estat inclosos en l'ordre del dia. 
 
-De conc≤rrer les circumstαncies indicades en el parαgraf anterior, quedaran acreditades les raons dÆurgΦncia per tal que la PresidΦncia, si aixφ ho considera oport·, exerceixi les competΦncies de lÆ≥rgan col╖legiat, al qual seÆn donarα compte, en la sessi≤ segⁿent que celebri, a lÆefecte de ratificaci≤. 
+De concórrer les circumstàncies indicades en el paràgraf anterior, quedaran acreditades les raons d'urgència per tal que la Presidència, si així ho considera oport·, exerceixi les competències de l'òrgan col·legiat, al qual se'n donarà compte, en la sessió següent que celebri, a l'efecte de ratificació. 
 
-5. A les sessions dels ≥rgans col╖legiats hi assistiran, amb veu i sense vot, les persones que exerceixin els cαrrecs de secretaria i intervenci≤, o les persones en qui hagin delegat. A criteri de la PresidΦncia podran ser convocades altres persones del Consorci o persones alienes que informaran o assessoraran a lÆ≥rgan col╖legiat sobre els assumptes per als quals es requereix la seva presΦncia. Article 23 
+5. A les sessions dels òrgans col·legiats hi assistiran, amb veu i sense vot, les persones que exerceixin els càrrecs de secretaria i intervenció, o les persones en qui hagin delegat. A criteri de la Presidència podran ser convocades altres persones del Consorci o persones alienes que informaran o assessoraran a l'òrgan col·legiat sobre els assumptes per als quals es requereix la seva presència. Article 23 
 
-### Carαcter i periodicitat de les sessions 
+### Caràcter i periodicitat de les sessions 
 
-1. La Junta General es reunirα, com a mφnim, una vegada al quadrimestre en sessi≤ ordinαria. 
+1. La Junta General es reunirà, com a mínim, una vegada al quadrimestre en sessió ordinària. 
 
-2. La Comissi≤ Executiva es reunirα, com a mφnim, una vegada cada dos mesos. 
+2. La Comissió Executiva es reunirà, com a mínim, una vegada cada dos mesos. 
 
-3. La Junta General i la Comissi≤ Executiva es reuniran en sessi≤ extraordinαria sempre que ho consideri necessari la PresidΦncia o a petici≤ dÆuna quarta part dels membres. 
+3. La Junta General i la Comissió Executiva es reuniran en sessió extraordinària sempre que ho consideri necessari la Presidència o a petició d'una quarta part dels membres. 
 
-4. La fixaci≤ de les dates de les sessions es determinarα per la PresidΦncia, vetllant per mantenir una periodicitat regular pel que fa a les ordinαries.
+4. La fixació de les dates de les sessions es determinarà per la Presidència, vetllant per mantenir una periodicitat regular pel que fa a les ordinàries.
 
 <!-- pàgina 5 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-N·m. 148 / Pαg. 18 
+Núm. 148 / Pàg. 18 
 
 22 / 6 / 2006 
 
-# Administraci≤ Local 
+# Administració Local 
 
-5. En tot all≥ no previst en aquests estatuts, regiran les prescripcions establertes per la legislaci≤ local sobre el funcionament dels ≥rgans col╖legiats. 
+5. En tot allò no previst en aquests estatuts, regiran les prescripcions establertes per la legislació local sobre el funcionament dels òrgans col·legiats. 
 
 ### Article 24 
 
-### Adopci≤ dÆacords dels ≥rgans de govern 
+### Adopció d'acords dels òrgans de govern 
 
-1. Llevat dels assumptes que requereixen majories especials, els acords seran adoptats per majoria simple dels membres presents, entenent com a tal la que es produeix quan els vots a favor superen els vots en contra. Caldrα el vot favorable dels 2/3 del nombre legal dels membres per la validesa dels acords que sÆadoptin sobre les matΦries segⁿents: 
+1. Llevat dels assumptes que requereixen majories especials, els acords seran adoptats per majoria simple dels membres presents, entenent com a tal la que es produeix quan els vots a favor superen els vots en contra. Caldrà el vot favorable dels 2/3 del nombre legal dels membres per la validesa dels acords que s'adoptin sobre les matèries següents: 
 
-* Proposta de modificaci≤ dels estatuts. 
+* Proposta de modificació dels estatuts. 
 
-- Proposta dÆintegraci≤ o separaci≤ dels 
+- Proposta d'integració o separació dels 
 
 - ens consorciats. 
 
-- Proposta de dissoluci≤ i liquidaci≤ del 
+- Proposta de dissolució i liquidació del 
 
 - Consorci. 
 
-2. Quan es produeixi empat, es repetirα la votaci≤ i si seÆn torna a produir de nou decidirα la PresidΦncia amb el seu vot de qualitat. 
+2. Quan es produeixi empat, es repetirà la votació i si se'n torna a produir de nou decidirà la Presidència amb el seu vot de qualitat. 
 
-3. El vot podrα emetreÆs en sentit afirmatiu o negatiu. Els membres de lÆ≥rgan tambΘ podran abstenir-se de votar. 
+3. El vot podrà emetre's en sentit afirmatiu o negatiu. Els membres de l'òrgan també podran abstenir-se de votar. 
 
-### T═TOL III 
+### TÍTOL III 
 
 PERSONAL AL SERVEI DEL CONSORCI 
 
 ### Article 25 
 
-### Secretaria, Intervenci≤ i Tresoreria 
+### Secretaria, Intervenció i Tresoreria 
 
-El Consorci estarα assistit per una Secretaria, una Intervenci≤ i una Tresoreria. 
+El Consorci estarà assistit per una Secretaria, una Intervenció i una Tresoreria. 
 
-La Secretaria lÆocuparα la persona que designi la Junta General del Consorci, o persona en qui delegui. 
+La Secretaria l'ocuparà la persona que designi la Junta General del Consorci, o persona en qui delegui. 
 
-La Intervenci≤ lÆocuparα la persona que designi la Junta General del Consorci, o persona en qui delegui. 
+La Intervenció l'ocuparà la persona que designi la Junta General del Consorci, o persona en qui delegui. 
 
-La Tresoreria lÆocuparα la persona que designi la Junta General del Consorci, o persona en qui delegui. 
+La Tresoreria l'ocuparà la persona que designi la Junta General del Consorci, o persona en qui delegui. 
 
-La Secretaria assistirα amb veu per≥ sense vot a les reunions de la Junta General i de la Comissi≤ Executiva i aixecarα les actes corresponents. Aixφ mateix, la Intervenci≤ i la Tresoreria podran assistir a les sessions dels dits ≥rgans amb veu per≥ sense vot. 
+La Secretaria assistirà amb veu però sense vot a les reunions de la Junta General i de la Comissió Executiva i aixecarà les actes corresponents. Així mateix, la Intervenció i la Tresoreria podran assistir a les sessions dels dits òrgans amb veu però sense vot. 
 
 ### Article 26 
 
 ### Plantilla de personal del Consorci 
 
-El Consorci disposarα del personal necessari per al compliment del seu objecte i finalitats. El seu nombre, categories i funcions vindran determinades en la plantilla i en la relaci≤ de llocs de treball. 
+El Consorci disposarà del personal necessari per al compliment del seu objecte i finalitats. El seu nombre, categories i funcions vindran determinades en la plantilla i en la relació de llocs de treball. 
 
-Les places de la plantilla i els llocs de treball seran establerts i modificats atenent els principis dÆeficαcia, economia i racionalitzaci≤ de recursos, en el marc de la legislaci≤ aplicable a lÆadministraci≤ local. 
+Les places de la plantilla i els llocs de treball seran establerts i modificats atenent els principis d'eficàcia, economia i racionalització de recursos, en el marc de la legislació aplicable a l'administració local. 
 
-La selecci≤ del personal, amb independΦncia del seu rΦgim jurφdic, es farα dÆacord amb els principis dÆigualtat, publicitat, mΦrit i capacitat. 
+La selecció del personal, amb independència del seu règim jurídic, es farà d'acord amb els principis d'igualtat, publicitat, mèrit i capacitat. 
 
-El personal al servei del Consorci, sÆintegrarα en la plantilla aprovada per la Junta 
+El personal al servei del Consorci, s'integrarà en la plantilla aprovada per la Junta 
 
 ### General. 
 
 ### Article 27 
 
-### Incorporaci≤ de personal al Consorci 
+### Incorporació de personal al Consorci 
 
-La selecci≤ del personal del Consorci es farα a travΘs de convocat≥ria, segons les bases que la Comissi≤ Executiva elabori i aprovi i on es garantiran en tot cas els principis constitucionals dÆigualtat, mΦrit, capacitat i publicitat. 
+La selecció del personal del Consorci es farà a través de convocatòria, segons les bases que la Comissió Executiva elabori i aprovi i on es garantiran en tot cas els principis constitucionals d'igualtat, mèrit, capacitat i publicitat. 
 
-La contractaci≤ del personal del Consorci serα prioritαriament de carαcter laboral en qualsevol de les seves modalitats. Les entitats i les administracions p·bliques consorciades tambΘ podran adscriure personal al Consorci, dÆacord amb la normativa dÆaplicaci≤, atenent a la seva procedΦncia i la naturalesa de la seva relaci≤ dÆocupaci≤. 
+La contractació del personal del Consorci serà prioritàriament de caràcter laboral en qualsevol de les seves modalitats. Les entitats i les administracions públiques consorciades també podran adscriure personal al Consorci, d'acord amb la normativa d'aplicació, atenent a la seva procedència i la naturalesa de la seva relació d'ocupació. 
 
-### T═TOL IV 
+### TÍTOL IV 
 
-R╚GIM ECON╥MIC-FINANCER 
+RÈGIM ECONÚMIC-FINANCER 
 
 ### Article 28 
 
-Pressupost, comptabilitat i control de la gesti≤ econ≥mica 
+Pressupost, comptabilitat i control de la gestió econòmica 
 
-La Junta General aprovarα anualment el pressupost del Consorci, que sÆajustarα a lÆestructura prevista en la legislaci≤ de rΦgim local. 
+La Junta General aprovarà anualment el pressupost del Consorci, que s'ajustarà a l'estructura prevista en la legislació de règim local. 
 
-El rΦgim de comptabilitat, aprovaci≤ i rendici≤ de comptes serα el de la comptabilitat p·blica, adaptat a la legislaci≤ de rΦgim local. A aquests efectes, la Junta General crearα i nomenarα els representants de la Comissi≤ Especial de Comptes i assumirα lÆaprovaci≤ definitiva del Compte General. 
+El règim de comptabilitat, aprovació i rendició de comptes serà el de la comptabilitat pública, adaptat a la legislació de règim local. A aquests efectes, la Junta General crearà i nomenarà els representants de la Comissió Especial de Comptes i assumirà l'aprovació definitiva del Compte General. 
 
-El control i fiscalitzaci≤ de la gesti≤ econ≥mica del consorci correspondrα a la Intervenci≤ de Fons, en la seva triple accepci≤ de funci≤ interventora, funci≤ de control financer i funci≤ de control dÆeficαcia. 
+El control i fiscalització de la gestió econòmica del consorci correspondrà a la Intervenció de Fons, en la seva triple accepció de funció interventora, funció de control financer i funció de control d'eficàcia. 
 
 ### Article 29 
 
 ### Recursos del Consorci 
 
-Per a la realitzaci≤ dels seus objectius, el Consorci disposarα dels recursos segⁿents: 
+Per a la realització dels seus objectius, el Consorci disposarà dels recursos següents: 
 
 a) Les aportacions dels organismes i de les entitats consorciades. 
 
-b) Taxes, preus p·blics i altres rendiments que obtingui per la prestaci≤ directa o indirecta de serveis. 
+b) Taxes, preus públics i altres rendiments que obtingui per la prestació directa o indirecta de serveis. 
 
-c) Subvencions, ajudes, herΦncies i donatius. 
+c) Subvencions, ajudes, herències i donatius. 
 
-d) Operacions de crΦdit. 
+d) Operacions de crèdit. 
 
 e) Productes del seu patrimoni. 
 
-f) Qualsevol altres que puguin correspondre al Consorci dÆacord amb els estatuts i les lleis. 
+f) Qualsevol altres que puguin correspondre al Consorci d'acord amb els estatuts i les lleis. 
 
 ### Article 30 
 
 Aportacions dels ens i entitats consorciades 
 
-Els ens i entitats consorciades acordaran la seva aportaci≤ al Consorci amb carαcter anual. Aquestes aportacions es consideraran a tots els efectes legals com a ingressos p·blics. 
+Els ens i entitats consorciades acordaran la seva aportació al Consorci amb caràcter anual. Aquestes aportacions es consideraran a tots els efectes legals com a ingressos públics. 
 
 Els ens i entitats membres i els que en el futur puguin adherir-se al Consorci consignaran anualment en el seus pressupostos les 
 
@@ -710,85 +710,85 @@ quantitats que conformin les seves aportacions al Consorci.
 
 1. Constitueix el patrimoni del Consorci: 
 
-a) Els bΘns i els drets que li aportin les entitats consorciades. 
+a) Els béns i els drets que li aportin les entitats consorciades. 
 
-b) Els bΘns i els drets que adquireixi o rebi per qualsevol tφtol. 
+b) Els béns i els drets que adquireixi o rebi per qualsevol títol. 
 
-2. El patrimoni del Consorci quedarα reflectit al corresponent inventari que revisarα i aprovarα la Junta General de forma anual. 
+2. El patrimoni del Consorci quedarà reflectit al corresponent inventari que revisarà i aprovarà la Junta General de forma anual. 
 
 ### Article 32 
 
-Els bΘns de domini p·blic i els patrimonials que els membres del Consorci li adscriguin, conserven llur qualificaci≤ jurφdica i titularitat originαria i en els bΘns que li hagin estat cedits, les facultats de disposici≤ del Consorci estaran limitades a les finalitats estatuαries concretades en cada acord de cessi≤. 
+Els béns de domini públic i els patrimonials que els membres del Consorci li adscriguin, conserven llur qualificació jurídica i titularitat originària i en els béns que li hagin estat cedits, les facultats de disposició del Consorci estaran limitades a les finalitats estatuàries concretades en cada acord de cessió. 
 
-### T═TOL V 
+### TÍTOL V 
 
-MODIFICACI╙DELS ESTATUTS, SEPARACI╙I INCORPORACI╙DE MEMBRES I DISSOLUCI╙DEL CONSORCI 
+MODIFICACIÓDELS ESTATUTS, SEPARACIÓI INCORPORACIÓDE MEMBRES I DISSOLUCIÓDEL CONSORCI 
 
 ### Article 33 
 
-### Modificaci≤ dels estatuts 
+### Modificació dels estatuts 
 
-La Junta General, com a ≥rgan superior de govern adoptarα lÆacord previ de modificaci≤ dels estatuts del Consorci. Aquest acord previ haurα de ser ratificat per a la seva validesa pels ens i entitats consorciats. La modificaci≤ haurα de ser acordada amb les mateixes formalitats i requisits que per lÆaprovaci≤ dÆaquests estatuts. 
+La Junta General, com a òrgan superior de govern adoptarà l'acord previ de modificació dels estatuts del Consorci. Aquest acord previ haurà de ser ratificat per a la seva validesa pels ens i entitats consorciats. La modificació haurà de ser acordada amb les mateixes formalitats i requisits que per l'aprovació d'aquests estatuts. 
 
 ### Article 34 
 
-### Separaci≤ de membres 
+### Separació de membres 
 
-Cadascun dels ens i entitats consorciades podrα separar-se del Consorci donant el corresponent preavφs, amb un mφnim de sis mesos dÆantelaci≤. Haurα dÆestar al corrent en el compliment de les obligacions i els compromisos anteriors i haurα de garantir el compliment dels pendents, inclosos els referents a la liquidaci≤ de lÆentitat, si seÆn deriven. 
+Cadascun dels ens i entitats consorciades podrà separar-se del Consorci donant el corresponent preavís, amb un mínim de sis mesos d'antelació. Haurà d'estar al corrent en el compliment de les obligacions i els compromisos anteriors i haurà de garantir el compliment dels pendents, inclosos els referents a la liquidació de l'entitat, si se'n deriven. 
 
-Rebut el preavφs de separaci≤ dÆalgun membre es reunirα la Junta General per tal dÆimpulsar, si sÆescau, les modificacions estatutαries i pressupostαries oportunes o, eventualment, la dissoluci≤ del Consorci. 
+Rebut el preavís de separació d'algun membre es reunirà la Junta General per tal d'impulsar, si s'escau, les modificacions estatutàries i pressupostàries oportunes o, eventualment, la dissolució del Consorci. 
 
-La Junta General podrα acordar, per majoria de dos terτos dels seus membres, lÆexpulsi≤ dÆalgun membre del Consorci sempre que concorri justa causa. 
+La Junta General podrà acordar, per majoria de dos terços dels seus membres, l'expulsió d'algun membre del Consorci sempre que concorri justa causa. 
 
-LÆacord dÆexpulsi≤ serα executiu quan hagi estat notificat a lÆinteressat, sens perjudici dels recursos que pugui interposar. Malgrat lÆexpulsi, lÆentitat separada del Consorci continuarα obligada a satisfer les seves obligacions pendents. 
+L'acord d'expulsió serà executiu quan hagi estat notificat a l'interessat, sens perjudici dels recursos que pugui interposar. Malgrat l'expulsi, l'entitat separada del Consorci continuarà obligada a satisfer les seves obligacions pendents. 
 
 Article 35 
 
-Incorporaci≤ de membres
+Incorporació de membres
 
 <!-- pàgina 6 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
 22 / 6 / 2006 
 
-N·m. 148 / Pαg. 19 
+Núm. 148 / Pàg. 19 
 
-# Administraci≤ Local 
+# Administració Local 
 
-La incorporaci≤ de nous membres del Consorci interessats en les seves finalitats i que vulguin col╖laborar en la consecuci≤ dels seus objectius requerirα el compliment de la normativa legal vigent i la formalitzaci≤ dÆun conveni dÆadhesi≤ on sÆespecificaran les condicions dÆintegraci≤, les obligacions adquirides i lÆacceptaci≤ dels estatuts. 
+La incorporació de nous membres del Consorci interessats en les seves finalitats i que vulguin col·laborar en la consecució dels seus objectius requerirà el compliment de la normativa legal vigent i la formalització d'un conveni d'adhesió on s'especificaran les condicions d'integració, les obligacions adquirides i l'acceptació dels estatuts. 
 
 ### Article 36 
 
-### Dissoluci≤ del Consorci 
+### Dissolució del Consorci 
 
-El Consorci es dissoldrα per les causes segⁿents: 
+El Consorci es dissoldrà per les causes següents: 
 
 a) Per compliment de les seves finalitats. 
 
-b) Per acord de la Junta General, adoptat amb el vot favorable dÆun mφnim de les dues terceres parts dels ens consorciats. Cas de no assolir-se els acords esmentats, cada ens consorciat conservarα el seu dret de separaci≤, dÆacord amb lÆestablert a lÆarticle 34. 
+b) Per acord de la Junta General, adoptat amb el vot favorable d'un mínim de les dues terceres parts dels ens consorciats. Cas de no assolir-se els acords esmentats, cada ens consorciat conservarà el seu dret de separació, d'acord amb l'establert a l'article 34. 
 
 c) Per impossibilitat de continuar en funcionament. 
 
-d) Per la separaci≤ dÆun o diversos membres, si amb aix≥ el Consorci esdevΘ inoperant. 
+d) Per la separació d'un o diversos membres, si amb això el Consorci esdevé inoperant. 
 
-e) Per incompliment de lÆobjecte. 
+e) Per incompliment de l'objecte. 
 
-f) Per transformaci≤ del consorci en un altre ens. 
+f) Per transformació del consorci en un altre ens. 
 
-LÆacord de la Junta General sobre dissoluci≤ del Consorci especificarα la forma de liquidar el seu actiu i passiu i revertir les seves obres i instal╖lacions als ens i entitats consorciades, basant-se en la ponderaci≤ dels criteris de preservaci≤ de lÆinterΦs p·blic i dÆequitat respecte a les aportacions que hagi efectuat cada ens consorciat al llarg de la durada del Consorci. 
+L'acord de la Junta General sobre dissolució del Consorci especificarà la forma de liquidar el seu actiu i passiu i revertir les seves obres i instal·lacions als ens i entitats consorciades, basant-se en la ponderació dels criteris de preservació de l'interès públic i d'equitat respecte a les aportacions que hagi efectuat cada ens consorciat al llarg de la durada del Consorci. 
 
-T═TOL VI 
+TÍTOL VI 
 
-R╚GIM JUR═DIC DE LA IMPUGNACI╙DELS ACORDS I 
+RÈGIM JURÍDIC DE LA IMPUGNACIÓDELS ACORDS I 
 
 DE LES RESOLUCIONS 
 
 ### Article 37 
 
-Els acords i les resolucions dels ≥rgans de govern del Consorci exhaureixen la via administrativa i contra aquests es podrα interposar recurs potestatiu de reposici≤, dÆacord amb el que estableix lÆarticle 116 de la Llei 30/1992, i aixφ mateix podrα ser interposat recurs directament en via contenciosa administrativa. En matΦria tributαria aquest recurs de reposici≤ tindrα carαcter preceptiu. 
+Els acords i les resolucions dels òrgans de govern del Consorci exhaureixen la via administrativa i contra aquests es podrà interposar recurs potestatiu de reposició, d'acord amb el que estableix l'article 116 de la Llei 30/1992, i així mateix podrà ser interposat recurs directament en via contenciosa administrativa. En matèria tributària aquest recurs de reposició tindrà caràcter preceptiu. 
 
-DÆacord amb la matΦria objecte de recurs es podran interposar les accions en la via jurisdiccional que sigui competent per ra≤ de la matΦria. 
+D'acord amb la matèria objecte de recurs es podran interposar les accions en la via jurisdiccional que sigui competent per raó de la matèria. 
 
 Barcelona, 15 de juny de 2006. 
 
@@ -796,109 +796,109 @@ El Secretari, Josep M. Esquerda Roset.
 
 022006017392 A 
 
-## Servei de Patrimoni i Contractaci≤ 
+## Servei de Patrimoni i Contractació 
 
 ## ANUNCI 
 
-En virtut de la resoluci≤ adoptada per decret de lÆIl╖lm. Sr. diputat adjunt de lÆ└rea de Govern Local, de data 9 de juny de 2006, 
+En virtut de la resolució adoptada per decret de l'Il·lm. Sr. diputat adjunt de l'Àrea de Govern Local, de data 9 de juny de 2006, 
 
-sÆanuncia concurs p·blic dÆacord amb el segⁿent detall: 
+s'anuncia concurs públic d'acord amb el següent detall: 
 
 1. Entitat adjudicadora 
 
-a) Organisme: Diputaci≤ de Barcelona. 
+a) Organisme: Diputació de Barcelona. 
 
-b) DependΦncia que tramita lÆexpedient: Servei de Patrimoni i Contractaci≤. Unitat de Contractaci≤ General. 
+b) Dependència que tramita l'expedient: Servei de Patrimoni i Contractació. Unitat de Contractació General. 
 
-c) N·mero de lÆexpedient: 2006/5304. 
+c) Número de l'expedient: 2006/5304. 
 
 2. Objecte del contracte 
 
-a) Descripci≤ de lÆobjecte: Homologaci≤ dÆun mαxim de 5 empreses o professionals per a la realitzaci≤ de reportatges fotogrαfics dÆactes protocol╖laris, recepcions, jornades, reportatges periodφstics per a les publicacions de la Diputaci≤ i altres activitats que realitzi la Diputaci≤ tant a Barcelona capital com a la resta de la provφncia. 
+a) Descripció de l'objecte: Homologació d'un màxim de 5 empreses o professionals per a la realització de reportatges fotogràfics d'actes protocol·laris, recepcions, jornades, reportatges periodístics per a les publicacions de la Diputació i altres activitats que realitzi la Diputació tant a Barcelona capital com a la resta de la província. 
 
-b) Divisi≤ per lots i n·m.: -. 
+b) Divisió per lots i núm.: -. 
 
-c) Lloc dÆexecuci≤/lliurament del servei: Veure clαusula 2e) del Plec de Clαusules Administratives Particulars. 
+c) Lloc d'execució/lliurament del servei: Veure clàusula 2e) del Plec de Clàusules Administratives Particulars. 
 
-d) Termini dÆexecuci≤: Veure clαusula 1e) del Plec de Clαusules Administratives Particulars. 
+d) Termini d'execució: Veure clàusula 1e) del Plec de Clàusules Administratives Particulars. 
 
-3. Tramitaci≤, procediment i forma dÆadjudicaci≤ 
+3. Tramitació, procediment i forma d'adjudicació 
 
-a) Tramitaci≤: Ordinαria. 
+a) Tramitació: Ordinària. 
 
 - b) Procediment: Obert. 
 
-c) Forma: Concurs p·blic. 
+c) Forma: Concurs públic. 
 
-4. Pressupost base de licitaci≤ 
+4. Pressupost base de licitació 
 
-El pressupost estimatiu mαxim de la contractaci≤ es fixa en la quantitat anual de 90.000 EUR (IVA incl≥s) com a xifra global. El tipus de licitaci≤ sÆestableix per preus unitaris amb els imports mαxims segⁿents: 
+El pressupost estimatiu màxim de la contractació es fixa en la quantitat anual de 90.000 EUR (IVA inclòs) com a xifra global. El tipus de licitació s'estableix per preus unitaris amb els imports màxims següents: 
 
-- Reportatge de fins a 2 hores: 130 EUR (IVA incl≥s). 
+- Reportatge de fins a 2 hores: 130 EUR (IVA inclòs). 
 
-- Reportatge de mitja jornada fins a 4 hores: 240 EUR (IVA incl≥s). 
+- Reportatge de mitja jornada fins a 4 hores: 240 EUR (IVA inclòs). 
 
 - Reportatge de jornada sencera fins a 8 
 
-- hores: 380 EUR (IVA incl≥s). 
+- hores: 380 EUR (IVA inclòs). 
 
-Dins del preu de cada reportatge sÆengloba la fotografia digital, la transmissi≤ electr≥nica i el lliurament en suport fφsic del reportatge. 
+Dins del preu de cada reportatge s'engloba la fotografia digital, la transmissió electrònica i el lliurament en suport físic del reportatge. 
 
-- Preus de les c≥pies de les fotografies sobre paper fotogrαfic: 
+- Preus de les còpies de les fotografies sobre paper fotogràfic: 
 
-Color/blanc-negre 15 x 20: 3 EUR (IVA incl≥s). 
+Color/blanc-negre 15 x 20: 3 EUR (IVA inclòs). 
 
-Color/blanc-negre 18 x 24: 4 EUR (IVA incl≥s). 
+Color/blanc-negre 18 x 24: 4 EUR (IVA inclòs). 
 
-- Increment del preu del reportatge que es realitzi en festius o que el 50% del temps de realitzaci≤ del reportatge transcorri en la franja horαria de 22h a 8h: 20%. 
+- Increment del preu del reportatge que es realitzi en festius o que el 50% del temps de realització del reportatge transcorri en la franja horària de 22h a 8h: 20%. 
 
-Els licitadors hauran dÆigualar o disminuir en la seva oferta les quantitats esmentades. 
+Els licitadors hauran d'igualar o disminuir en la seva oferta les quantitats esmentades. 
 
 5. Garantia provisional 
 
-Queda dispensada la constituci≤ de garantia provisional, ja que no es tracta dÆadjudicar en aquest moment la realitzaci≤ dÆuns treballs concrets, sin≤ que els encαrrecs sÆinstrumentaran mitjanτant contractes menors o procediments negociats sense publicitat. 
+Queda dispensada la constitució de garantia provisional, ja que no es tracta d'adjudicar en aquest moment la realització d'uns treballs concrets, sinó que els encàrrecs s'instrumentaran mitjançant contractes menors o procediments negociats sense publicitat. 
 
-6. Obtenci≤ de documentaci≤ i informaci≤ 
+6. Obtenció de documentació i informació 
 
-a) Entitat: Diputaci≤ de Barcelona. b) Domicili: C/ Londres, 55, planta baixa. c) Localitat i codi postal: Barcelona 08036. 
+a) Entitat: Diputació de Barcelona. b) Domicili: C/ Londres, 55, planta baixa. c) Localitat i codi postal: Barcelona 08036. 
 
-d) TelΦfon: 93 402.25 64. e) Telefax: 93 402.06. 47. 
+d) Telèfon: 93 402.25 64. e) Telefax: 93 402.06. 47. 
 
-f) Data lφmit dÆobtenci≤ de documents i informaci≤: Tots els dies feiners de 10 a 12 hores del matφ, a la Secci≤ de Contractaci≤ del Servei de Patrimoni i Contractaci≤ i durant el termini de 16 dies naturals comptadors des de lÆendemα de la publicaci≤ de lÆanunci al BUTLLET═ OFICIAL DE LA PROV═NCIA de Barcelona. En el cas que el termini finalitzi en dissabte, diumenge o festiu, finalitzarα el primer dia hαbil segⁿent. 
+f) Data límit d'obtenció de documents i informació: Tots els dies feiners de 10 a 12 hores del matí, a la Secció de Contractació del Servei de Patrimoni i Contractació i durant el termini de 16 dies naturals comptadors des de l'endemà de la publicació de l'anunci al BUTLLETÍ OFICIAL DE LA PROVÍNCIA de Barcelona. En el cas que el termini finalitzi en dissabte, diumenge o festiu, finalitzarà el primer dia hàbil següent. 
 
-7. Requisits especφfics del contractista 
+7. Requisits específics del contractista 
 
-a) Classificaci≤: No resulta necessαria. 
+a) Classificació: No resulta necessària. 
 
-b) SolvΦncia econ≥mica i financera i solvΦncia tΦcnica professional: Veure clαusula 2b) del Plec de Clαusules Administratives Particulars. 
+b) Solvència econòmica i financera i solvència tècnica professional: Veure clàusula 2b) del Plec de Clàusules Administratives Particulars. 
 
-8. Presentaci≤ de les ofertes o de les sol╖licituds de participaci≤ 
+8. Presentació de les ofertes o de les sol·licituds de participació 
 
-a) Data lφmit de presentaci≤: Fins a les 12 hores del dia que acabi el termini, a la Secci≤ de Contractaci≤ del Servei de Patrimoni i Contractaci≤. 
+a) Data límit de presentació: Fins a les 12 hores del dia que acabi el termini, a la Secció de Contractació del Servei de Patrimoni i Contractació. 
 
-La presentaci≤ de les ofertes es podrα efectuar tots els dies feiners de 10 a 12 hores del matφ a la Secci≤ de referΦncia i durant el termini de 16 dies naturals comptadors des de lÆendemα de la publicaci≤ de lÆanunci al BUTLLET═ OFICIAL DE LA PROV═NCIA de Barcelona. En el cas que el termini finalitzi en dissabte, diumenge o festiu, finalitzarα el primer dia hαbil segⁿent. 
+La presentació de les ofertes es podrà efectuar tots els dies feiners de 10 a 12 hores del matí a la Secció de referència i durant el termini de 16 dies naturals comptadors des de l'endemà de la publicació de l'anunci al BUTLLETÍ OFICIAL DE LA PROVÍNCIA de Barcelona. En el cas que el termini finalitzi en dissabte, diumenge o festiu, finalitzarà el primer dia hàbil següent. 
 
-Les proposicions enviades per correu, sÆhauran de lliurar a lÆoficina de correu dins del termini de presentaci≤, i es comunicarα el mateix dia del seu enviament mitjanτant telex, telegrama o fax a aquest Servei de Patrimoni i Contractaci≤. 
+Les proposicions enviades per correu, s'hauran de lliurar a l'oficina de correu dins del termini de presentació, i es comunicarà el mateix dia del seu enviament mitjançant telex, telegrama o fax a aquest Servei de Patrimoni i Contractació. 
 
-b) Documentaci≤ a presentar: La documentaci≤ per a prendre part en la licitaci≤ es presentarα en 2 sobres, de conformitat amb el que sÆestipula al Plec de Clαusules Administratives Particulars. 
+b) Documentació a presentar: La documentació per a prendre part en la licitació es presentarà en 2 sobres, de conformitat amb el que s'estipula al Plec de Clàusules Administratives Particulars. 
 
-c) Lloc de presentaci≤: 
+c) Lloc de presentació: 
 
-1. Entitat: Diputaci≤ de Barcelona. 
+1. Entitat: Diputació de Barcelona. 
 
 2. Domicili: C/ Londres, 55, planta baixa. 
 
 3. Localitat i codi postal: Barcelona 08036. 
 
-d) Termini durant el qual el licitador restarα obligat a mantenir la seva oferta: Tres mesos a comptar des de la data dÆobertura de les pliques de lÆoferta econ≥mica. 
+d) Termini durant el qual el licitador restarà obligat a mantenir la seva oferta: Tres mesos a comptar des de la data d'obertura de les pliques de l'oferta econòmica. 
 
-- e) Admissi≤ de variants: No. 
+- e) Admissió de variants: No. 
 
 9. Obertura de les ofertes 
 
-- a) Entitat: Diputaci≤ de Barcelona. b) Domicili: C/ Londres, 55, planta baixa. c) Localitat: 08036 Barcelona. 
+- a) Entitat: Diputació de Barcelona. b) Domicili: C/ Londres, 55, planta baixa. c) Localitat: 08036 Barcelona. 
 
-d) Data: LÆobertura de la documentaci≤ serα el primer dimecres hαbil desprΘs de la finalitzaci≤ del termini de presentaci≤ de les pliques, i lÆecon≥mica aixφ com la de les referΦncies tΦcniques tindrα lloc el dimecres segⁿent al de lÆobertura de la documentaci≤. En el cas que fos festiu, lÆobertura tindrα lloc el primer dia hαbil segⁿent. Aquesta darrera sessi≤ serα oberta al p·blic. 
+d) Data: L'obertura de la documentació serà el primer dimecres hàbil després de la finalització del termini de presentació de les pliques, i l'econòmica així com la de les referències tècniques tindrà lloc el dimecres següent al de l'obertura de la documentació. En el cas que fos festiu, l'obertura tindrà lloc el primer dia hàbil següent. Aquesta darrera sessió serà oberta al públic. 
 
 e) Hora: A partir de les 12.30h.
 

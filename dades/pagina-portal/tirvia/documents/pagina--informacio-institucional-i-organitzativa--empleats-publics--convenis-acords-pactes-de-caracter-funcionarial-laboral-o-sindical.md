@@ -7,7 +7,7 @@ municipi: "25221"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
 pagines: 1
-paraules: 34
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,9 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Personal
-
-- Relacions laborals
-
-Vols conèixer algun conveni col·lectiu? En aquest apartat hi pots trobar tots aquells que tenen relació amb aquest ens.

@@ -7,19 +7,10 @@ municipi: "17125"
 titol: "Òrgans de contractació"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
 pagines: 1
-paraules: 257
+paraules: 207
 extraccio: "html"
 motor: "3"
 ---
-Article 43.
- Apartat 1.
-
-- Organització i gestió administrativa
-
-- Contractació administrativa
-
-Quina entitat o òrgan és responsable de la contractació a l'ens? Aquí pots consultar les dades que hi fan referència, incloent-hi el telèfon i l'adreça electrònica de la persona de contacte, i on s'han de presentar les ofertes.
-
 Els òrgans de contractació són els següents:
 
 - ALCALDIA - comptencies regulades per l'article 21 de la llei 7/1985, de 2 d'abril, reguladora de les bases del règim local

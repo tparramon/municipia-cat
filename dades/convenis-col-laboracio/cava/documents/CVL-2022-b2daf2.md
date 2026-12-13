@@ -12,339 +12,157 @@ font:
   pagines_text: 3
   pagines: 3
   sha256: "f152e3d6987071af"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-# ��� 
-�  ��
- �   �
-��
-� � � 
-��
-��
-�  � 
+CONVENI PER AL FINANÇAMENT DE L'OBRA "ARRANJAMENT DEL FERM DEL
+CAMÍ RURAL ENTRE TOLORIU I EL QUERFORADAT"
 
-���� !"� 
+Núm. Exp. CNV 2022/195
+IDENTIFICACIÓ DE LES PARTS
 
-� �$��
-%� %� 
+A. Per l'Ajuntament del Pont de Bar
 
-�&'�() *+,-.&,-�/&(�0,-�/&�.'� 
+Nom Ajuntament del Pont de Bar
 
-|0�|1234567845�98:�;<45�98�=6>�|
-|---|---|
-|�|;?@AAAB@C�|
-|0DED(D�|;:F�G62<>H�I��?@J?B��KL�;MNO�PK�=1Q�|
-|&'&R&,-.,-�|Q<S6�149<>>T�NUV<:6H�6:V6:98SS6�|
-|&/.-W'D.�|�S8V>856>U�|
-|+-0'D-_.ED`�|P8V>85�9a1:V6:9U6�IAb?A??�98�I@�98�76U^�98�?A??�|
+NIF P2500035G
 
+Domicili Pl. Major, 1 25723 EL PONT DE BAR
+Representant Rosa Andorrà Nicola, alcaldessa
 
-�&'�() *+,-.&,-�/&��.c.� 
+Fedatària secretari
+Autorització Decret d'Alcaldia 10/2022 de 15 de maig de 2022
+B. Per l'Ajuntament de Cava
 
-|0�|1234567845�98�d6e6�|
-|---|---|
-|�|;?@AfBAAC�|
-|0DED(D�|;:F�98�:aKS^:gSU6�Sb4��?@J??��d1h1�|
-|&'&R&,-.,-�|CUS8:6�i8::gS�QUj656::696H�6:V6:98SS6�|
-|&/.-W'D.�|�S8V>85T>U6�|
-|+-0'D-_.ED`�|P8V>85�9a1:V6:9U6�Ikb?A??�98�I?�98�76U^�98�?A??�|
+Nom Ajuntament de Cava
 
+NIF P2508300G
 
-# ��&(��0,R&((��0.'E.(�/&�() (-�'l&((� 
+Domicili Pl. de l'Església s/n 25/22 CAVA
 
-|0�|d<4S8::�d<76>V6:�98�:m<br>1:5�n>^8::�|
-|---|---|
-|�|;J@AAAAoC��|
-|0DED(D�|;^F�X<64�=>39U83H�I@��?@JAA�L1�iKn�PanQCKLL�|
-|&'&R&,-.,-�|G6>5]�QU8>6�Q<eU>6H�p>8SU9845�|
-|&/.-.'D�|�S8V>856>U�|
-|+-0'D-_.ED`�|P8V>85�98�;>8SU9s4VU6�?A??b?IA�98�k�98�76U^�98�?A??�|
+Representant Gisela Sellés Ribatallada, alcaldessa
 
+Fedatària secretària
 
-1:�::<V�U�9656�U49UV65S�6�:a84V6pt6:67845� 
+Autorització Decret d'Alcaldia 19/2022 de 12 de maig de 2022
 
-�%��������u��� 
+C. Pel Consell Comarcal de l'Alt Urgell
 
-:8S�p8>S<48S�VU5698S�6458>U<>7845H�v38�8S�>8V<48Uw84�7x5367845�V6p6VU565�p8>�6�<j:U^6>y S8�84�6v38S5�6V58�U�� 
+Nom Consell Comarcal de l'Alt Urgell
 
-# � �����%���� 
+NIF P7500006G
 
-17j938S�p6>5SH�84�:6�>8p>8S8456VUz�67j�:6�v36:�6V5384H� 
+Domicili Pg. Joan Brudieu, 15 25700 LA SEU D'URGELL
+Representant Martí Riera Rovira, president
 
-�u���%��� 
+Fedatari secretari
 
-IF�Lm6>5UV:8�oJ�98�P8V>85�:8^US:65U3�?b?AABH�p8:�v36:�Sa6p><e6�8:�O8w5�>8{zS�98�:6�L:8U�734UVUp6:� U�98�>s^U7�:<V6:�98�d656:34|6H�84�p8>{8V56�V<4V<>964t6�67j�:m6>5UV:8�?oyI�6}�98�:6�L:8U�JbIkf@� 98�?�9m6j>U:�>8^3:69<>6�98�:8S�=6S8S�98�Qs^U7�L<V6:H�>8^3:6�34�V<42345�98�S8>e8US�v38�r64� 98�p>8S56>H�V<7�6�7]4U7H�5<5S�8:S�734UVUpUSH�9m845>8�8:S�v36:S�V6:�6SS84|6:6>H�6:S�8{8V58S�98:� p>8S845�V<4e84UH8:�98:S�6VV8SS<S�6�43V:US�98�p<j:6VUzF� 
+Autorització Decret de Presidència 2022/210 de 9 de maig de 2022
 
+Al lloc i data indicats a l'encapçalament
+ES REUNEIXEN
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+les persones citades anteriorment, que es reconeixen mútuament capacitat per a obligar-
+se en aquest acte i
+
+MANIFESTEN
+Ambdues parts, en la representació amb la qual actuen,
+EXPOSEN
+
+1. L'article 67 de Decret legislatiu 2/2003, pel qual s'aprova el Text refós de la Llei municipal
+i de règim local de Catalunya, en perfecta concordança amb l'article 26-1 a) de la Llei 7/1985
+de 2 d'abril reguladora de les Bases de Règim Local, regula un conjunt de serveis que han
+de prestar, com a mínim, tots els municipis, d'entre els quals cal assenyalar, als efectes del
+present conveni,el dels accessos a nuclis de població.
+
+Document signat digitalment per:
+Martin Riera Rovira (16/05/2022 10:17)
+(16/05/2022 10:19)
+GISELA SELLES RIBATALLADA (16/05/2022 10:20)
+Rosa Andorrà Nicola (16/05/2022 12:40)
+- (16/05/2022 12:42)
+(16/05/2022 12:43)
 
 <!-- pàgina 2 -->
 
-��� 
-��� 
+2. En relació amb les activitats i els serveis de competència municipal, l'article 25.1.b) i 26
+del Decret legislatiu 4/2003 pel qual s'aprova el text refós de la Llei de l'Organització
+comarcal de Catalunya, preveu, entre d'altres fórmules d'intervenció, col-laboració i
+coordinació, la possibilitat que tenen les comarques d'exercir les dites competències
+mitjançant delegació o conveni.
 
-�
-��
-��  
-�
- 
-�
- ���
-��� � �
+3. El Consell Comarcal de l'Alt Urgell, mitjançant el seu Programa d'Actuació Comarcal, i a
+través de les específiques delegacions atorgades per diferents ajuntaments, assumeix en
+l'actualitat les competències relatives a accessos a nuclis de població
 
-��  !��"�#��$�%���&
-��#'
-( 
-� ��)*����%� 
-� + 
-�
-� 
- 
-��
+4. El Consell Comarcal té previst incloure aquesta actuació al Conveni del Pla de Camins
+amb el Departament de Territori i Sostenibilitat, pel cofinançament de l'obra "Arranjament
+del ferm del camí rural entre Toloriu i el Querforadat", de tal manera que el
+finançament previst fóra el seguent:
 
+- — Pressupost de l'obra IVA inclòs 21 90: 19.060,59 €
+- — Aportació Consell Comarcal (75 90): 59.295,44 €
+- — Aportació Ajuntament del Pont de Bar (21,31 90): 16.851,41 €
+- — Aportació Ajuntament de Cava (3,69 99): 2.913,74 €
 
-�"��� "�$ 
-��
-�  
-� ,-� 
-�� 
-�� 
+Les aportacions dels ajuntaments, que correspon al 2590 del cost de l'obra executada en
+el seu terme municipal, és la seguent:
 
-!��)�) ��.�/�
-,-���0�.  
-�) �
-�� 1��� 2%
-"� 
-���
-%�,�
-$��  
-��  
-� ��  �� 
-�� 
-� 
+- — Ajuntament del Pont de Bar: 2590 de 67.405,64 16.851,41 €
+- — Ajuntament de Cava: 2590 de 11.654,95 2.913,/4 €
 
-��)�) �1�
-�
- �"�  
-��)
-��0��)
-� ����3
+5. Per tal que la delegació d'aquesta competència per part dels Ajuntament en favor del
+Consell Comarcal de l'Alt Urgell pugui produir efectes legals, s'estableix entre les
+administracions locals implicades aquest Conveni, Negoci Jurídic de base contractual, de
+naturalesa de Dret Públic i de relació interadministrativa.
 
-�
-�4
+En la seva virtut,
+CONVENEN
 
+PRIMER. Els ajuntaments del Pont de Bar i de Cava deleguen les competències a favor del
+Consell Comarcal de l'Alt Urgell per l'exercici de les competències municipals en matèria
+d'accessos a nuclis de població i concreten la delegació per a l'obra del projecte titulat
+Arranjament del ferm del camí rural entre Toloriu i el Querforadat" que els atribueix
+l'article 6/7 de Decret legislatiu 2/2003, pel qual s'aprova el Text refós de la Llei municipal i de
+règim local de Catalunya, en relació amb l'article 26-1-a) de la Llei 7/1985 de bases de
+Règim Local, i fan l'encàrrec de gestió per a la seva execució.
 
-�� %
--��#�567789:8;<9=� ?<@�A<7;�?<@�B8;C�7D78@�<9=7<�EF@F7GD�G�<@�HD<7AF78?8=I����"�� %
--�
-�%��JK� 
+SEGON. El Consell Comarcal de l'Alt Urgell accepta expressament aquestes delegacions
+en virtut de les atribucions que per a exercir competències municipals per delegació o per
+conveni li atribueix l'article 25.1.b) de la Decret legislatiu 4/2003 pel qual s'aprova el text
+refós de la Llei de l'Organització comarcal de Catalunya.
 
-- L�0��#�MN.�
- O���PK��������������� � QR  R�S� L�. 
-�)�) �TQ�PK��������������� � R�R�S� L�. 
-�.,��0��U�T�!�PK�� V�S������������� L�. 
-�.,��)�T!R�PK��������������������� ���R!Q�S� 
-
-&� 
-��,�"� ���P�� ��#�$ �� ���
- 
-�1��JK� 
-
-- L�.,��0��UK��P��Q � � V�S� L�.,��)K��P��R�������������������������������������R!Q�S� 
-
-�0��"�� 
-�"�  
-����.,��%�� )�) ��.�/�
-�
-�% ��
-$��� 
- 
-� �
-
- �"�)
-�W 
-�X2
- ���  �� ���0Y
- �
-�� 
-�
-
-
-� 
-
-���
-� 
-
-# Z�[�\�]�^�\�^�\� 
-
-_`ab^`c��,��0��U�
-��)���  
-��%�� )�) ��.�/��$ 
- 
-���  
-�
- 
-��
-�   �� 
-�� 
-�
-�  �� 
-���#��, �
-� 567789:8;<9=�?<@�A<7;�?<@�B8;C�7D78@�<9=7<�EF@F7GD�G�<@�HD<7AF78?8=d�"���
-
-$� �Q�� �
-
-���  !��"�#��3$�%���&
-�
- 
-�
-�� � ��)*�� 
-�� ��LL���&
-�QRV���� e
-�& �
-�%�# f ��
-�����$  
-� 
-
-g^h[\c��)�) ��.�/�  �$�"� 
-� �
-���
- 
-�"���$ 
-�  
-�
- 
-�� 
-��� �
-�
-
-$� ����� ��
-
-��  !��"�#��$� %���&
-��#'
-( 
-�  ��)*� 
-
-E^`Z^`c��)�) ��.�/� ��
-�$ ���  
-� "�1�, ��� 
-�
-f����% �
-i���  
-� 
- 
-�
-�$  
-����  
-�
-��� �$ 
- 
-���
+TERCER. El Consell Comarcal de l'Alt Urgell, com a organisme executor de la competència
+que és objecte del present conveni, gaudirà de totes les facultats inherents a la
+programació, coordinació i execució de les actuacions previstes per a cada exercici en la
 
 <!-- pàgina 3 -->
 
-���� 
-� 
-��
-����� ��
-�   ��� 
-�� �
+xarxa de camins veinals i rurals de la comarca i contribuirà al seu finançament que per
+aquesta obra concreta s'estableix el seguent cofinançament segons percentatge:
 
-���
- �   �
- 
-� �� 
+- — Pressupost de l'obra IVA inclòs 21 90: 19.060,59 €
+- — Aportació Consell Comarcal (75 90): 59.295,44 €
+- — Aportació Ajuntament del Pont de Bar (21,31 90): 16.851,41 €
+- — Aportació Ajuntament de Cava (3,69 99): 2.913,/4 €
 
-�
+QUART. Als efectes de regularitzar de manera efectiva l'aportació municipal, els
+ajuntaments del Pont de Bar i de Cava es comprometen a garantir la seva aportació al
+finançament d'aquesta obra com pel que afecta a la disponibilitat dels terrenys necessaris
+per a la seva realització.
 
+Per aquesta obra en concret, els ajuntaments del Pont de Bar i de Cava faran l'aportació
+dinerària de la part corresponent a fons propis municipals al Consell Comarcal un cop se
+certifiqui l'execució de l'obra. Per la part corresponent a l'aportació del finançament de la
+Generalitat aquesta serà pagada directament al Consell Comarcal.
 
-����  
-�!"�#��������������� �,�- 
-�-�.$*�#/��������������� 
+CINQUÈ. Així mateix els ajuntaments del Pont de Bar i de Cava es comprometen a posar a
+disposició del Consell Comarcal de l'Alt Urgell, amb una antelació mínima d'un mes de la
+data fixada per a la iniciació de l'obra, els terrenys, servituds, energia, concessions,
+permisos i autoritzacions tant oficials com particulars, que són necessaris per a la normal
+realització de les obres que afectin a aquests municipis, i aportar els documents acreditatius
+de la seva obtenció
 
-$%&'(')*%�+� 
-
-*%&!%*)00�+� 
-
-- �,�1  �� ��2�.!")3"�#/�� "(&4*")0"�+������������� �,�1  ��-�.3)(%�#/��������������������� ��!&%"3)$0�+� 
-
-56789:�
-�
-��<�� ��=,�  )�
-�� 1  
-�� ��2���-�
-� �� ��
-�,��    �
-��������
- �
-� >
-� 
-
-
-� ���
-�<,&� � �
-�� � )�
-�1  
-�� ��2���-� �,� ����
-  �� 
-�
-� 
-��- 
-�-� ��
-� ��,��&����
-  ��,��   ��� ? �
-�
-�� ��- 
-�-&� 
-
-@AB56C:��D���
-�1  
-�� ��2���-�
-� ��
-�� 
-
-,��- 
-�-���E)�� � ,�D � �
-��� ������ ,��)�
-� >
-)�
-
-)� )� 
-
- 
-)� 
-
-��< 
-� �
-��
-)��
-, � 
-
-
-���� � <,��
-�
-�� ��
-
-� 
-)���
-� 
-�
-� ��
-� ,� 
-
-)�F��D� 
-)�
-�
-�
-  �
-� )��1 
-�  
-)���� �����
-�
- 
-�  
-�
+l, perquè així consti, les parts signen aquest document, per mitjans electrònics, al lloc i
+data de la darrera de les signatures electròniques

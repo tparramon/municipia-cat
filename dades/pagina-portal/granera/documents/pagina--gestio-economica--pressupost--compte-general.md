@@ -7,21 +7,10 @@ municipi: "08095"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
 pagines: 1
-paraules: 128
+paraules: 87
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 43.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-- Compte general i liquidació del pressupost
-
-El Compte general és l'expedient que reflecteix la situació econòmica, patrimonial i financera de l'ens. Aquí pots consultar-ne tota la informació.
-
 - Informació dels [comptes generals de Granera](https://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=080958000&l=ca_ES) tramitats a la Sindicatura de Comptes de Catalunya.
 
 - Informes d’Auditoria i Fiscalització:

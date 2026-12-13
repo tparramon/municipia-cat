@@ -7,12 +7,10 @@ municipi: "17194"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
 pagines: 1
-paraules: 90
+paraules: 67
 extraccio: "html"
 motor: "3"
 ---
-Vols saber quant cobren els empleats públics d'aquest ens? En aquest apartat trobaràs aquesta informació, detallada en funció de les categories dels treballadors.
-
 2026
 
 - [Retribucions dels empleats públics (arxiu en pdf)](https://seu-e.cat/documents/5594529/13286188/2026+RETRIBUCIONS+EMPLEATS.pdf/051e9b33-5bc3-49a8-a8e4-ada1072ddebb)

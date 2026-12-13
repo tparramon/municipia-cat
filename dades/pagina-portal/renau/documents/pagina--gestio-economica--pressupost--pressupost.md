@@ -7,19 +7,10 @@ municipi: "43122"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 63
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 - [Descarrega Bases_execucio_pressupost_2016_Ajuntament_de_Renau](https://seu-e.cat/documents/2872209/4629122/Bases_execucio_pressupost_2016_Ajuntament_de_Renau/5cf76a8d-963a-447b-9634-1310313e2a1a)
 
 - [Descarrega Annex_Inversions_2016_Ajuntament_de_Renau](https://seu-e.cat/documents/2872209/4629122/Annex_Inversions_2016_Ajuntament_de_Renau/5acb379c-ed2a-4316-b89a-f526d997edf0)

@@ -7,19 +7,10 @@ municipi: "25097"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/fulleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 760
+paraules: 704
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-T'agradaria saber més detalls sobre la història del municipi? No els busquis més. Des d'aquí pots accedir a un recorregut pel passat de la localitat.
-
 INFORMACIÓ HISTÒRICA SOBRE FULLEDA
 
 Fulleda és un [municipi](https://ca.wikipedia.org/wiki/Municipi) català de la [comarca](https://ca.wikipedia.org/wiki/Comarca) de les [Garrigues](https://ca.wikipedia.org/wiki/Garrigues), situat a l'extrem est de la comarca administrativa de les Garrigues, al territori de la Segarra històrica, fronterer amb la [Conca de Barberà](https://ca.wikipedia.org/wiki/Conca_de_Barber%C3%A0). El poblament és agrupat en el nucli urbà (560 m) a l'interfluvi de les valls o "fondos" de la Granada i els Escortals (antigament anomenats "Cortals"). A la localitat hi ha un monument a Agustina Saragossa i Domènech, [Agustina d'Aragó](https://ca.wikipedia.org/wiki/Agustina_d%27Arag%C3%B3), els pares de la qual eren de la població, on també hi van néixer diferents germans seus.[[2]](https://ca.wikipedia.org/wiki/Fulleda#cite_note-2) La base econòmica del poble és l'agricultura de secà, basada fonamentalment en la vinya, l'olivera i l'ametller, amb alguna presència que sembla minvar del cereal, tot i que també hi ha un parell de granges i alguna petita indústria (fusteria i productes químics, recentment tancada).

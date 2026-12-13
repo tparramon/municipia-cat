@@ -7,12 +7,10 @@ municipi: "43046"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/conesa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 36
+paraules: 24
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
 - [Descarrega Decrets i resolucions 2016](https://seu-e.cat/documents/2730530/5031966/Decrets+i+resolucions+2016/90403c5a-bccd-4aef-a165-b8c743e26981)
 
 - [Descarrega Decrets 2017 actualitzat](https://seu-e.cat/documents/2730530/5031966/Decrets+2017+actualitzat/3d0ef35f-bfac-4647-94ae-7652b99eb3a2)

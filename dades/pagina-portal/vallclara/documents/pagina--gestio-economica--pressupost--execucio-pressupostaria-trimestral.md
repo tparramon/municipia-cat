@@ -7,19 +7,10 @@ municipi: "43158"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 pagines: 1
-paraules: 83
+paraules: 53
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-En aquest espai hi trobaràs la informació relativa als estats trimestrals d'execució dels pressupostos anuals de l'ens.
-
 - [Descarrega Execucions_pressupost _2T_2016](https://seu-e.cat/documents/684826/4748114/Execucions_pressupost+_2T_2016/dbfa572a-8ec3-4100-8d99-7e3e1b384953)
 
 - [Descarrega Execucio_pressupostaria_1er_trimestre_2016](https://seu-e.cat/documents/684826/4748114/Execucio_pressupostaria_1er_trimestre_2016/1bb98244-a8d7-476b-84e9-346eaba6645d)

@@ -7,12 +7,10 @@ municipi: "43146"
 titol: "Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/ca/web/senan/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge"
 pagines: 1
-paraules: 70
+paraules: 50
 extraccio: "html"
 motor: "3"
 ---
-Vols saber quantes persones treballen de forma temporal o interina en els departaments d'aquest ens? Aquí en tens els detalls.
-
 En aquests moments no hi ha cap empleat públic amb contracte temporal o interinatge.
 
 - [Descarrega 2022 Relació de contractes temporals i d'interinatge.pdf](https://seu-e.cat/documents/2339107/3238424/2022+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/e351e9f8-93bd-42da-869d-2fbd160dbc44)

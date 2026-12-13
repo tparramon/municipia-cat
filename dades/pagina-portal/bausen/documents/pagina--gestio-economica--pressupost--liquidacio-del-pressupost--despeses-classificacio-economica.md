@@ -7,19 +7,10 @@ municipi: "25045"
 titol: "Despeses: classificació econòmica"
 url: "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica"
 pagines: 1
-paraules: 65
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 43.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Quin ha estat el resultat de l'execució dels pressupostos relatius als anys anteriors a l'any en curs? Aquí pots consultar les dades dels drets i obligacions reconeguts nets de la liquidació del pressupost consolidat de l’ens amb els organismes autònoms locals.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Bausen

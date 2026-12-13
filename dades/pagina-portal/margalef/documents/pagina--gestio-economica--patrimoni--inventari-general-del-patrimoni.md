@@ -7,19 +7,10 @@ municipi: "43075"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
 pagines: 1
-paraules: 223
+paraules: 197
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 14.
-
-- Patrimoni
-
-- Administració de béns i drets
-
-Vols saber quants béns immobles pertanyen a l'ens? Aquí en pots trobar la llista.
-
 - [Descarrega Fitxa 01_Casa Consistorial.pdf](https://seu-e.cat/documents/1068919/2457436/Fitxa+01_Casa+Consistorial.pdf/9459a7a6-cbf6-43fa-aeab-0c7bdfe2c66b)
 
 - [Descarrega Fitxa 02_ Tormo del Gall.pdf](https://seu-e.cat/documents/1068919/2457436/Fitxa+02_+Tormo+del+Gall.pdf/df80173d-7a4f-4ed3-acb2-a29944ba50ea)

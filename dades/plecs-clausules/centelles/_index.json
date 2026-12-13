@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 1,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 1228
  },
  "documents": [
   {
@@ -32,7 +33,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_11_20021107_BOPB_20021107_033_033.pdf",
    "fitxer": "documents/PC-2003-d8a7d1.md",
    "pagines": 1,
-   "paraules": 1198,
+   "paraules": 1228,
    "sha256": "708866afb38fe594",
    "extraccio": "text-natiu",
    "estat": "extret",

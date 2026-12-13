@@ -7,19 +7,10 @@ municipi: "17076"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/garrigoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
 pagines: 1
-paraules: 154
+paraules: 79
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 17.
-
-- Acció i òrgans de govern
-
-- Ple
-
-La majoria de les decisions més rellevants que es porten a terme en un ens es prenen a les sessions plenàries, ja que el Ple és l'òrgan de màxima representació política de la ciutadania. Aquí hi ha tots els documents que deixen constància de la presa de decisions que tenen lloc en el marc d'aquestes reunions, això sí, sense dades de caràcter personal.
-
 [Acta Ple Ordinari 30 de Setembre de 2020](https://www.seu-e.cat/documents/2688100/11652688/PLE+ORDINARI+30-9-2020.pdf/ab7d97e7-d042-4f48-9dd2-b63087779f9e)
 
 [Acta Ple Ordinari 9 de desembre de 2020](https://www.seu-e.cat/documents/2688100/11652688/ACTA+PLE+ORDINARI+9+DESEMBRE+2020.pdf/b398e44a-aeea-4c14-8da7-e2837ecb5588)

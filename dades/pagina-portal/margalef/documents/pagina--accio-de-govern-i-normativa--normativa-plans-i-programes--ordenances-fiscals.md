@@ -7,12 +7,10 @@ municipi: "43075"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
 pagines: 1
-paraules: 190
+paraules: 168
 extraccio: "html"
 motor: "3"
 ---
-Tens dubtes sobre els teus impostos? Consulta aquí les normes tributàries locals que regulen els preus públics, les taxes i les prestacions.
-
 Ordenança fiscal número 8: Reguladora de la taxa per ocupació del subsòl, sol i volada.
 
 Ordenança fiscal número 9: Reguladora de la taxa per l’ocupació dels terrenys amb mercaderies.

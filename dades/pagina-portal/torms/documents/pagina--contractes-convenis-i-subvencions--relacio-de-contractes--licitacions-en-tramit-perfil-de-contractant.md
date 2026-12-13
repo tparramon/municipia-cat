@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Licitacions en tràmit (perfil de contractant)"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
 pagines: 1
-paraules: 60
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,14 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-ITA 2017:
- Indicador 51, 52, 65, 67.
-
-Article 43.
-
-- Organització i gestió administrativa
-
-- Contractació administrativa
-
-Si busques l'activitat contractual de l'ens, aquest és el lloc on la trobaràs. Licitacions, adjudicacions provisionals, acords, resolucions... A més, també hi ha els plecs de clàusules administratives particulars i informació essencial sobre cadascun dels procediments.

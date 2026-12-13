@@ -7,12 +7,10 @@ municipi: "25045"
 titol: "Contractes programats"
 url: "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats"
 pagines: 1
-paraules: 24
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-En aquest apartat trobaràs el detall sobre els contractes que l'ens tingui programats.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Bausen

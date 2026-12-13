@@ -7,19 +7,10 @@ municipi: "25223"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/tora/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 798
+paraules: 759
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 16.
-
-- Acció i òrgans de govern
-
-- Ple
-
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 En sessió ordinària de ple de data 14 de gener de 2022 s'ha adoptat el següent acord:
 
 4.- APROVACIÓ, SI S’ESCAU, DE LA MODIFICACIÓ DEL RÈGIM DE SESSIONS ORDINÀRIES DEL PLE DE LA CORPORACIÓ I EL CALENDARI DE PLENS PER L’ANY 2022

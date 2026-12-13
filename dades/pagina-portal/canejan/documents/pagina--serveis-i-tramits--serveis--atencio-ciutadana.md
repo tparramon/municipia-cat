@@ -7,19 +7,10 @@ municipi: "25063"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 104
+paraules: 69
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
-No saps com pots comunicar-te amb aquest ens? Aquí trobaràs els diferents canals d'atenció ciutadana que tens al teu abast.
-
 Els canals d'accés als serveis de l'Ajuntament de Canejan són:
 
 - Atenció presencial a les oficines:

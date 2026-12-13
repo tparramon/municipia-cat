@@ -7,19 +7,10 @@ municipi: "08067"
 titol: "Compliment dels objectius d’estabilitat pressupostària"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria"
 pagines: 1
-paraules: 389
+paraules: 347
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 41, 45.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-En aquest apartat pots consultar els informes d'intervenció en relació amb el compliment per part de l'ens dels objectius d'estabilitat pressupostària que marca la llei.
-
 En aquest apartat s'informa del compliment dels objectius derivats de la normativa en estabilitat pressupostària que determina la Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pressupostària i Sostenibilitat Financera, del compliment dels objectius d’estabilitat pressupostària.
 
 A continuació podeu consultar els informes trimestrals d’intervenció emesos al Ministeri d’Hisenda i Administracions Públiques (MINHAP).
@@ -46,8 +37,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 
 - [Execucions 1r trimestre 2022](https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2022.pdf/7cbb57ef-b8fb-4879-a94f-3b2cb446e81f)
 
-2021
-
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2021](https://seu-e.cat/documents/2691568/5458560/2021-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/d1d65bfd-e6b3-4540-8acb-b31fd524cd60)
 
 - [Execucions 4t trimestre 2021](https://seu-e.cat/documents/2691568/5458560/4trimestre2021-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/66db30dd-daa0-4a9d-8261-7176a21659f0)
@@ -58,8 +47,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 
 - [Execucions 1r trimestre 2021](https://seu-e.cat/documents/2691568/5458560/1trimestre2021-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/15d19443-c1c9-42cf-96c6-b5396e7c46b3)
 
-2020
-
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2020](https://seu-e.cat/documents/2691568/5458560/2020-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/966f04b2-40b0-4a27-bcc5-b0f578b2ae00)
 
 - [Execucions 4t trimestre 2020](https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2020.pdf/ac157e26-cc92-481b-8e6c-efe955651f5a)
@@ -69,8 +56,6 @@ A continuació podeu consultar els informes trimestrals d’intervenció emesos 
 - [Execucions 2n trimestre 2020](https://seu-e.cat/documents/2691568/5458560/2trimestre2020-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/917a23ca-1220-4bfd-8392-183b91534c0d)
 
 - [Execucions 1r trimestre 2020](https://seu-e.cat/documents/2691568/5458560/1trimestre2020-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/8262d47f-3f37-44d8-8bb5-de9ad80b1279)
-
-2019
 
 - [Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2019](https://seu-e.cat/documents/2691568/5458560/2019-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/52148970-9428-42a8-b2a2-37aba3d0050f)
 

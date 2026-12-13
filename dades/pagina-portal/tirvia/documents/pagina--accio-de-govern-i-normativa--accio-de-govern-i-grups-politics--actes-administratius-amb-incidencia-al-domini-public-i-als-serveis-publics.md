@@ -7,7 +7,7 @@ municipi: "25221"
 titol: "Actes administratius amb incidència al domini públic i als serveis públics"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics"
 pagines: 1
-paraules: 52
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,9 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Organització i gestió administrativa
-
-- Actuacions juridico-administratives
-
-Si existeix algun acte administratiu, declaració responsable o comunicació prèvia amb incidència sobre el domini públic o la gestió dels serveis públics, aquí les podràs llegir. També hi trobaràs altra documentació d'interès públic especial.

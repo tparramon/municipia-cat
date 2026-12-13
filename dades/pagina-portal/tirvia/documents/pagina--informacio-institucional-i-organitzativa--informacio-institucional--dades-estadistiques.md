@@ -7,7 +7,7 @@ municipi: "25221"
 titol: "Dades estadístiques"
 url: "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques"
 pagines: 1
-paraules: 49
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,9 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Acció i òrgans de govern
-
-- Comunicació, Protocol i Relacions Externes
-
-Població, habitatges, impostos, sectors econòmics, treball, cultura i esports, eleccions o medi ambient són alguns dels temes sobre els quals pots trobar estadístiques si consultes aquest apartat.

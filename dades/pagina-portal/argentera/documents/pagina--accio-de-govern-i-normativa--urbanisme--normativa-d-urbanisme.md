@@ -7,19 +7,10 @@ municipi: "43017"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 pagines: 1
-paraules: 47
+paraules: 15
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 60, 61.
-
-- Urbanisme, obres i mobilitat
-
-- Planejament urbanístic
-
-Vols conèixer les normes vigents en matèria urbanística que segueix l'ens? Aquest és el lloc des d'on pots consultar-les.
-
 Modificació Poum 2021
 
 - [Descarrega ARG-2021.66_MP_ETAP_signat.pdf](https://seu-e.cat/documents/3121306/12854204/ARG-2021.66_MP_ETAP_signat.pdf/2ba60919-b318-4a34-8efa-ac713b663e5a)

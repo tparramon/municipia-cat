@@ -7,17 +7,8 @@ municipi: "17194"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 50
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 16.
-
-- Acció i òrgans de govern
-
-- Ple
-
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 [Consulta la informació de les convocatòries anteriors a l'any 2022 aquí.](http://www.susqueda.cat/lajuntament/sessions/plens/)

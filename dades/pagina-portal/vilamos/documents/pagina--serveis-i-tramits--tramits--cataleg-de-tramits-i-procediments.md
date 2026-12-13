@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Catàleg de tràmits i procediments"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments"
 pagines: 1
-paraules: 61
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 26.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
-No saps on trobar la llista de tràmits que l'ens té a disposició de la ciutadania? Aquest és el lloc on els pots localitzar tots, així com també la informació necessària per dur-los a terme.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

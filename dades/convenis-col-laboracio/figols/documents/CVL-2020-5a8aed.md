@@ -12,9 +12,8 @@ font:
   pagines_text: 5
   pagines: 5
   sha256: "a9423bc58432084d"
-  extraccio: "mixt"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
 ny
@@ -100,9 +99,49 @@ millora i manteniment de camins de la xarxa veinal i rural 2020".
 
 <!-- pàgina 3 -->
 
-<u>�</u> � <u>� � � � � � � ��� �!"# $�$� � %�</u> &'�())*�)�+#*� <u>�*#),�</u> --,�#)�� *�**� .))/�0#0*$)�1#�0#"#)�")2�1#� � <u>�3� �1#�1#*�)"#)�+#* ,�</u> &&&'�4�0*� <u>�**�*� �5#**� �**�)6)/�*).��� � � �</u> *#)� <u>�)�)�*)*� �)� ��++�.7�</u> )�#� ,� <u>� � 8��.�0*�</u> %� 9:�())*$�� )/�);�)*<$� � �05*�*=)�+)**,� !:�())*$�� ))/� <u>�05*�)�#6"$�� 0� � )/�)� ))/� �</u> 05*,� >?�4�0�)*5$� <u>�0*�.)2�*"�����0@�</u> )�0�� � �05*�3��++� �)� �*)*#)**� #))0,� A?�B3*) $� <u>� � ))*)�0**��*� �0)�1#�)"#)�</u> )�C*2�992�*,:�)� �0���)*<)/� ��*#),� D?�9#)$��� �1#�� 0� �#0)� �6)E*�0�� � �!"# $2��0*� )6),� F?�9#*)*<$�)��6$�$� �� .))/�0#0*$)�1#�� ).)� � � �05*�C0* �0=.)*���.�)*<)/:,� � �G�HIJ� (�*#)�1#� ���5#*� 9*#)� �)�)�*)*� � )� ��++�.7�)�#�KLKL�/%� � 
+sa
 
-� �
+Consell Comarca
+
+Berguedà
+
+4 Segon. Obligacions de les parts
+
+El Consell Comarcal del Berguedà serà l'encarregat de:
+
+I. Licitar i executar les actuacions.
+
+ll. Comunicar a l'Ajuntament tota desviació pressupostària que pugui sorgir, que l'haurà
+d'autoritzar abans de que aquesta sigui executada.
+
+HI. Donar compte en tot moment als ajuntaments de tota informació relativa a la
+l'execució de les "Actuacions de millora i manteniment de camins de la xarxa veinal
+i rural 2020".
+
+Per la seva part l'Ajuntament:
+
+A) Licitarà la redacció i/o realitzarà l'actualització dels projectes tècnics existents.
+
+B) Licitarà la direcció de projectes i sufragarà les despeses de redacció i direcció dels
+projectes.
+
+C) Declara per mitjà del present Conveni, atorgar al Consell Comarcal el permís
+necessari per a l'execució dels projectes sobre la xarxa de camins de titularitat
+municipal.
+
+D) Obtindrà de les administracions competents la resta de permisos que siguin
+necessaris (carreteres, ACA, etc.) si s'escau, per a la realització de les actuacions.
+
+E) Assumirà en cas de que la despesa d'execució superi l'import finançat pel Consell
+Comarcal del Berguedà, el corresponent diferencial.
+
+F) Autoritzarà i es farà càrrec de la desviació pressupostària que es derivi de l'execució
+del projecte (acceptada prèviament a la seva realització).
+
+de Tercer. Finançament
+Les actuacions que s'emparen en el conjunt d'Actuacions de millora i manteniment de
+
+camins de la xarxa veinal i rural 2020 són:
 
 <!-- pàgina 4 -->
 

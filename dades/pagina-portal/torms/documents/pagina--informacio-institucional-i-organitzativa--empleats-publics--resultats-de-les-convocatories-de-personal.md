@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
 pagines: 1
-paraules: 31
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,9 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Personal
-
-- Selecció de personal
-
-En quin punt es troben els processos de selecció de personal? Aquí pots trobar-hi tota la informació relacionada.

@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius"
 pagines: 1
-paraules: 59
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,12 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-ITA 2017:
- Indicador 47.
-
-- Organització i gestió administrativa
-
-- Actuacions juridico-administratives
-
-En el cas que la Comissió Jurídica Assessora, és a dir, l'alt òrgan consultiu de la Generalitat i dels ens locals en matèria jurídica, hagi emès algun dictamen que faci referència a aquest ens, el podràs consultar en aquest apartat.

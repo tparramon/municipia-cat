@@ -7,19 +7,10 @@ municipi: "43061"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 59
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 - [Descarrega Annex_inversions](https://seu-e.cat/documents/1273875/4603955/Annex_inversions/42b99c9b-ea2c-404d-a890-ab2653b619f7)
 
 - [Descarrega Bases_execucio](https://seu-e.cat/documents/1273875/4603955/Bases_execucio/9fac29ce-827f-414d-a8e5-853185dbe634)

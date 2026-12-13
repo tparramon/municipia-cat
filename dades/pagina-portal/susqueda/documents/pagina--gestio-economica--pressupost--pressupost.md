@@ -7,19 +7,10 @@ municipi: "17194"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 274
+paraules: 232
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 El pressupost de l’Ajuntament de Susqueda es composa de la següent manera:
 
 Dins els pressupost d’ingressos, trobem;
@@ -67,7 +58,5 @@ A continuació tens disponible diversa documentació del pressupost municipal.
 2022
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2022/22/2022220633.pdf)
-
-2021
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2021/29/20212901018.pdf)

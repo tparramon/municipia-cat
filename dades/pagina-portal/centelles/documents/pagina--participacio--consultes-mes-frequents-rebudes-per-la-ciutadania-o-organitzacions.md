@@ -7,19 +7,10 @@ municipi: "08067"
 titol: "Consultes més freqüents rebudes per la ciutadania o organitzacions"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
 pagines: 1
-paraules: 210
+paraules: 171
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 30.
-
-- Acció i òrgans de govern
-
-- Participació ciutadana
-
-Quines són les preguntes que la ciutadania i les organitzacions fan a aquest ens amb més freqüència? Aquí podràs veure-les i també en coneixeràs les respostes.
-
 Durant el 2017 les consultes més freqüents han estat:
 
 - Consultes per Serveis socials

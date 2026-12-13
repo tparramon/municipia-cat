@@ -7,19 +7,10 @@ municipi: "08087"
 titol: "Codi de conducta dels alts càrrecs i de bon govern"
 url: "https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern"
 pagines: 1
-paraules: 1664
+paraules: 1607
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 15.
-
-- Acció i òrgans de govern
-
-- Polítiques i programes de govern
-
-Consulta a quins valors, principis i normes de conducta han d'atenir-se els alts càrrecs de l'ens, i quines són les obligacions i regles sobre la qualitat dels serveis i el funcionament de l'Administració d’acord amb les quals ha d'actuar tot personal.
-
 1.Introducció
 
 La Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern estableix que els ens locals han d’elaborar un codi de conducta de llurs alts càrrecs que concreti i desenvolupi els principis d’actuació establerts en aquesta llei, n’estableixi altres d’addicionals, si escau, i determini les conseqüències d’incomplir-los.

@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 4,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 4550
  },
  "documents": [
   {
@@ -32,7 +33,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2003_02_20030208_BOPB_20030208_020_021.pdf",
    "fitxer": "documents/ET-2023-489439.md",
    "pagines": 2,
-   "paraules": 2145,
+   "paraules": 2224,
    "sha256": "ccefdd4203d1df9c",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -50,7 +51,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_12_20011218_BOPB_20011218_040_040.pdf",
    "fitxer": "documents/ET-2004-9b9e89.md",
    "pagines": 1,
-   "paraules": 1079,
+   "paraules": 1119,
    "sha256": "2de192072dc2bcb2",
    "extraccio": "text-natiu",
    "estat": "extret",

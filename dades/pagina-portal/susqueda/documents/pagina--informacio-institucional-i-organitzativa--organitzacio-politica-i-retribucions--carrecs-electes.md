@@ -7,19 +7,10 @@ municipi: "17194"
 titol: "Càrrecs electes"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
 pagines: 1
-paraules: 383
+paraules: 346
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 1.
-
-- Acció i òrgans de govern
-
-- Cartipàs Municipal
-
-Aquestes són totes les persones que han estat escollides democràticament per a representar la ciutadania i el partit al qual pertanyen.
-
 MÉS INFORMACIÓ SOBRE ELS REGIDORS
 
 En les eleccions del 28 de maig de 2023 va ser elegida regidora la Pepi Muñoz Martos i va exercir com a regidora de l'equip de govern pel grup municipal ERC-AM fins el dia 30 de novembre de 2023, dia en que va presentar la seva renúncia voluntària.
@@ -48,11 +39,7 @@ DETALL DE LES RETRIBUCIONS DELS REGIDORS
 
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](https://www.seu-e.cat/documents/5594529/14599041/DIETES+REGIDORS+2022.pdf/c9a58fd1-1914-4a53-b4bd-fa186760e087)
 
-2021
-
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](http://www.susqueda.cat/media/sites/224/despeses-2021.pdf)
-
-2020
 
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](http://www.susqueda.cat/media/sites/224/retribucions-2020.pdf)
 
@@ -77,8 +64,6 @@ Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventua
 2022
 
 Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventual ni de confiança contractat.
-
-2021
 
 Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventual ni de confiança contractat.
 

@@ -7,12 +7,10 @@ municipi: "43091"
 titol: "Tauler d'edictes i anuncis"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
 pagines: 1
-paraules: 78
+paraules: 55
 extraccio: "html"
 motor: "3"
 ---
-A través d'aquest apartat pots accedir a la informació relativa als edictes, anuncis i altres procediments normatius que es troben actualment en tràmit.
-
 - [Descarrega Projecte anella elèctrica](https://seu-e.cat/documents/734735/8729385/Projecte+anella+el%C3%A8ctrica/4e33b238-159c-4f0f-8de3-d0176cb9934f)
 
 - [Descarrega Projecte anella elèctrica](https://seu-e.cat/documents/734735/8729385/Projecte+anella+el%C3%A8ctrica/4e33b238-159c-4f0f-8de3-d0176cb9934f)

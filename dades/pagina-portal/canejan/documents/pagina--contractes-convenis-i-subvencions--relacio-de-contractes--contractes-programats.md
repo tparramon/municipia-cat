@@ -7,12 +7,10 @@ municipi: "25063"
 titol: "Contractes programats"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats"
 pagines: 1
-paraules: 35
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-En aquest apartat trobaràs el detall sobre els contractes que l'ens tingui programats.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/canejan/indicadors-de-transparencia)
 
 Dades que evaluen aspectes de l'Ajuntament de Canejan

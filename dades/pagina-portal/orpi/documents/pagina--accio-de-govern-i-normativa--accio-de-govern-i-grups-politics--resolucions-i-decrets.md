@@ -7,12 +7,10 @@ municipi: "08152"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 36
+paraules: 24
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
 - [Descarrega Resolucions i decrets 2017](https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2017/f87a10e0-99a3-4739-9fa6-5203963de271)
 
 - [Descarrega Resolucions i decrets 2018](https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2018/896f792f-233e-40e0-8c2a-d4ba93b3bd7e)

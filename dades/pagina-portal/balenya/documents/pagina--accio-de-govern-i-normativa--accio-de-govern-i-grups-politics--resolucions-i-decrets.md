@@ -7,12 +7,10 @@ municipi: "08017"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 257
+paraules: 245
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
 Decrets d'alcaldia 2022-2023-2024-2025-2026
 
 - [Descarrega Decrets 1 a 25](https://seu-e.cat/documents/1953261/14219219/Decrets+1+a+25/49d89eee-55af-4742-8460-0b5ed664d209)

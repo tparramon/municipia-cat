@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 pagines: 1
-paraules: 51
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Organització i gestió administrativa
-
-- Estructura administrativa i organigrama
-
-Quina és l'estructura de l'administració i qui són les persones responsables? Coneix com s’organitza l'ens i la informació més rellevant sobre aquelles persones que la dirigeixen.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

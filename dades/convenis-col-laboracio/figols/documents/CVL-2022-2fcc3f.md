@@ -12,250 +12,225 @@ font:
   pagines_text: 4
   pagines: 4
   sha256: "10ef2b27fad58af4"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-�� 
- �� �  � � � ����  �!��"##$%�$�&$'�  �!(�)! �� �� �� ��� ! *+�� ��� �,,��!� �� �� �!�� � 
+CONVENI DE COL:LABORACIÓ ENTRE EL CONSELL COMARCAL DEL
+BERGUEDÀ I L'AJUNTAMENT DE FÍGOLS PER A L'EXECUCIÓ I FINANÇAMENT
+DEL PROJECTE "IMPULS DE LA GESTIÓ DIGITAL Il EL GOVERN OBERT
+MUNICIPAL", EN EL MARC DE LA XARXA DE SUPORT AL GOVERN DIGITAL DE
+LA DIPUTACIÓ DE BARCELONA
 
-# �-�� 
+ENTITATS QUE INTERVENEN
 
-./012�42567�89�:81;<5�=<:84�>252�?5@:62168A�BC�DEFGHIFI�JB�KLBMHJBCI�JBG�NOCMBGG�NOPFLQFG� JBG�RBLSEBJTU�� 
+D'una part, el senyor Josep Lara Tristante, en qualitat de President del Consell Comarcal
+del Berguedà.
 
-./29652�42567�89�:81;<5�VCIOCHO�WFLQHF�XYFZ7�81�[029@626�\/]9^29\8�\8�9/]_0162`816�\8� aYSOGMU� 
+D'altra part, el senyor Antonio Garcia Díaz, en qualitat d'Alcalde de l'Ajuntament de
+Figols.
 
-VPbJEBM�cFLIM�BM�LBQOCBHdBCA�BC�GF�LBcLBMBCIFQHe�BC�DEf�FQIEBCA�GF�QFcFQHIFI�GBSFG� CBQBMMTLHF�cBL�F�GF�gOLPFGHIZFQHe�JBG�cLBMBCI�NOChBCHA�H� 
+Ambdues parts es reconeixen, en la representació en què actuen, la capacitat legal
+necessària per a la formalització del present Conveni, i
 
-# ,!� 
+EXPOSEN
 
-i�jkF�XHcEIFQHe�JB�RFLQBGOCF�OgBLBHdA�BC�BG�MBE�NFITGBS�lmlnolmlp�JB�GF�qFLdF�JB� r<s851�><^29:7�485�9/8\@^@t�\8�uvuw7�89�58^05:�8^<1x`@^�yiPcEGM�JB�GF�SBMIHe�JHSHIFG�H�BG� SOhBLC�ObBLI�PECHQHcFG�F�ILFhzM�JB�GBM�QOPFLDEBM{|�][08:6�58^05:�8:6}�81~<^26�2�\<125� MEcOLI�JB�cLOdHPHIFI�DEFGHgHQFI�FGM�PECHQHcHM�JB�GF�QOPFLQFA�H�JB�PFCBLF�BMcBQHFG�FGM�JB� PBCM�JB�Ummm�FbHIFCIMA�BC�BGM�TPbHIM�JB�GF�SBMIHe�JHSHIFG�H�GF�ILFCMcFLfCQHF�PECHQHcFGA� IOI�HPcEGMFCI�BG�ILBbFGG�QOOLJHCFI�H�PFCQOPECFI�BCILB�GBM�FJPHCHMILFQHOCMU�GM�TPbHIM�JB� QOOLJHCFQHe�H�QOGGFbOLFQHe�BCILB�XHcEIFQHe�H�QOCMBGGM�QOPFLQFGM�MeC�BGM�MBSBCIM� 
+l —La Diputació de Barcelona ofereix, en el seu Catàleg 2021-2023 de la Xarxa de
+Govern Locals, per l'edició de 2021, el recurs econòmic "Impuls de la gestió digital i el
+govern obert municipal a través de les comarques". Aquest recurs està enfocat a donar
+suport de proximitat qualificat als municipis de la comarca, i de manera especial als de
+menys de 5.000 habitants, en els àmbits de la gestió digital i la transparència municipal,
+tot impulsant el treball coordinat i mancomunat entre les administracions. Els àmbits de
+coordinació i col-laboració entre Diputació i consells comarcals són els seguents:
 
-o�FCIBCHPBCI�JBGM�QOCIHCSEIM�MObLB�ILFPHIFQHe�FJPHCHMILFIHhF�BC�GBM�MBEM�BGBQILCHDEBM� H�JB�cEbGHQHIFI�FQIHhF�BC�BGM�cOLIFGM�JB�ILFCMcFLfCQHF�JBGM�FECIFPBCIMU� 
+- Manteniment dels continguts sobre tramitació administrativa en les seus electròniques
+i de publicitat activa en els portals de transparència dels ajuntaments.
 
-o�KFLIHQHcFQHe�BC�BGM�MBLhBHM�JB�ILFCMgOLPFQHe�JHSHIFG�BXiRVA�IFCI�BC�BG�cLOQzM� JHPcGFCIFQHe�QOP�BC�GF�QFcFQHIFQHe�JB�COEM�PJEGM�H�BhOGEIHEMU� 
+- Participació en els serveis de transformació digital SeTDIBA, tant en el procés
+d'implantació com en la capacitació de nous mòduls i evolutius.
 
-o�EcOLI�GOSYMIHQ�H�IfQCHQ�F�GF�XHcEIFQHe�cBL�F�GF�cLBMIFQHe�JBGM�MBLhBHM�ObBQIB�JBG�LBQELMU� o�EcOLI�BC�BG�ILBbFGG�QOGGFbOLFIHE�FGM�FECIFPBCIM�H�BC�GF�LBGFQHe�HCIBLFJPHCHMILFIHhF�BC� POJFGHIFI�JB�IBGBILBbFGGU� 
+- Suport logístic i tècnic a la Diputació per a la prestació dels serveis objecte del recurs.
+- Suport en el treball col-laboratiu als ajuntaments i en la relació interadministrativa en
+modalitat de teletreball.
 
-o�BSEHPBCI�JB�GBhOGEQHe�JBG�SOhBLC�JHSHIFG�BC�BGM�FECIFPBCIM�JB�GF�QOPFLQFU� 
+- Seguiment de l'evolució del govern digital en els ajuntaments de la comarca.
 
-ii�j�G�NOCMBGG�NOPFLQFG�JBG�RBLSEBJT�hF�MOGGHQHIFL�FDEBMI�LBQELM�BG�PFHS�JB�lmlnA�H�GF� XHcEIFQHe�JB�RFLQBGOCF�hF�FcLOhFL�GF�MBhF�QOCQBMMHe�BG�n�JB�EC�JB�lmln�MOIF�GF� QOCJHQHe�JB7�81658�\/29658:7�\8:6@125�29�45<_8^68�u�6^1@^:[08:�2`�\8\@^2^@t�6<629|� 
+ll — El Consell Comarcal del Berguedà va sol:licitar aquest recurs el maig de 2021, i la
+Diputació de Barcelona va aprovar la seva concessió el 17 de juny de 2021 sota la
+condició de, entre d'altres, destinar al projecte 2 tècnics/ques amb dedicació total.
 
-iii�j�>/]_0162`816�\8�aYSOGM�Iz�HCIBLfM�BC�DEf�BG�NOCMBGG�NOPFLQFG�GH�cLBMIH�FMMHMIfCQHF� BC�FDEBMIM�TPbHIMU� 
+lIl — L'Ajuntament de Fígols té interès en què el Consell Comarcal li presti assistència
+en aquests àmbits.
 
-
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+Document signat digitalment per:
+Josep Lara Tristante (31/03/2022 12:11)
+Antonio Garcia Díaz (06/04/2022 13:45)
 
 <!-- pàgina 2 -->
 
-� 
-�� 
-�����
-����  �!"#�$"%#&#'�#'�#$�$#()#'&$� 
+D'acord amb això, ambdues institucions tenen interès a subscriure aquest conveni de
+col-laboració, que subjecten en les seguents
 
-# +,-./0123+/,-.�45260/751.� 
+CONSIDERACIONS JURÍDIQUES
 
-- 89�:;<=>�?��@@�AB�@�C�>D��@�:@��@E=FD� @�#� G&"'H �IJ&�I#�K##&�#($&"�LMNOOP �Q#�L�Q#�'J#R# �I#J#"�!"#� ;��@� �@��@� ;��@�
-�� S#�#'�R&T�Q#�I# �$$#$$R#'&��Q'�Q#$�%"'&R#'&$9� U<� �@;<=>�?��@�;� �� ;��@�  �@@��@�@=��=��=�@U D�� �V#'#&&��#$�R"'I$9� 
+1. L'epigraf a) de l'article 25 del Text refós de la Llei de l'organització comarcal de
+Catalunya, aprovat pel Decret legislatiu 4/2003, de 4 de novembre, preveu que
+correspon a la comarca l'exercici de les competències que li atribueix aquesta
+Llei en matèria de cooperació, assessorament i coordinació dels ajuntaments.
+Així mateix, l'epígraf c) d'aquest article, preveu com a competència de la
+comarca aquelles que li deleguin o encarreguin de gestionar l'Administració de
+la Generalitat i els municipis.
 
-- N9�:@�ABWA�@�C�>D��@�:@��@E=FD� @��X@Y� IJ&�;@��@=@�Z[A\\]��Z�� 
-�;���@^ 
-�� @�� ;�@� �;�;��� 
-�@�� !"#�#$&#_��I`I�#9� 
+2. L'article 25.2 del Text refós de la Llei de l'organització comarcal de Catalunya,
+aprovat pel Decret legislatiu 4/2003, de 4 de novembre, preveu que en l'àmbit de
+les seves competències, la comarca pot prestar serveis d'acord amb els requisits
+que estableix la pròpia llei.
 
-- P9�:@�AaWb�@@�?�@�C�>D��@�:@��@E=FD� �Q#� G&"'H �IJ&�I#�K##&�#($&"�LMNOOP �Q#�L�Q#�'J#R# �Q$I$�!"#� #$I'��#$�R!"#$�I#$&�$$$&T'�&T' �%"cQ��#'`R�$� R"'I$9� 
+3. L'article 28.1 lletra a) del Text refós de la Llei de l'organització comarcal de
 
-- L9�S�S#�LOMNO8d �Qe8�Qe&"# �Q#�T(R�%"cQ�Q#�$#&�If9� 
+Catalunya, aprovat pel Decret legislatiu 4/2003, de 4 de novembre, disposa que
 
-- d9�g�h#��][A\b\��a��=�;@�@�;�@i �@�� =��@^ 
-��@ D�@W� 
+correspon a les comarques prestar assistència tècnica, jurídica i econòmica als
 
-- j9�S�S#�8kMNO8L �Q#�Nk�Q#�Q#$#R# �Q#�&'$IT' �l$���'mR� If��'�(J#'9� 
+municipis.
 
-� 
-�@� >��#$�'$Q#'$�%"cQ!"#$�#_I$Q#$ ��&#''&�#'� RI&#�!"#��I#�#'&#�#$�QR'$&'$�If!"#$�&'#$�l$� 'Q$I#'$#�I#��&�$"'$�R"'#$�$�I#R#$��$�#I&#$�!"#�RI&� e#_&#'$�Q#�ef$�Q#$�R&%'$�##&`'$�&'&�#'�#$�#'$�#'&#�#$�QR'$&'$� If!"#$��#$�#'$�R�#$�"&Q'$�R�#'��(#$&�'&#'�Q#�#$�  �;n
-@�@�;�;�@��@�
-@��� Q#�I#�!"#�$"%#&#'�$�$#()#'&$� 
+La Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic.
 
-# o3+p1.�� 
+El Reial decret 3/2010, de 8 de gener, pel qual s'aprova l'Esquema nacional de
 
-�oqrstqu�,vwtxyt�zt{�x|}~t}ru� 
+seguretat en l'àmbit de l'administració electrònica.
 
-g�I#$#'&�'J#'�Q#��#'&#�#�G'$#�GR�Q#�#("#Q �#'� #'QJ'&�#�GgSS�GhGS ��@U ��c($ �#'�#'QJ'&� @UCUiC��;�
-�@@
-��@�;� ;@��@�(#$&�Q(&��#� (J#'�#&�R"'IW� 
+6. La Llei 19/2014, de 29 de desembre, de transparència, accés a la informació
+pública i bon govern.
 
-# .t|}u�,v{rxr|}�zt{�+,-.1�+,32+3� 
+gh
 
-#$&��@UCUiC�#@�=���@^ 
-��@ D��@�=D� Q(&�
+D'acord amb les manifestacions i les consideracions jurídiques exposades, i tenint en
+compte que la cooperació entre les administracions públiques catalanes és
+indispensable per a trobar solucions comunes als problemes i als reptes que comporta
+l'extensió de l'ús dels mitjans electrònics tant en les relacions entre les administracions
+públiques i les relacions amb els ciutadans com en la gestió interna de les
+administracions públiques, les parts expressen la seva voluntat d'establir aquest conveni
+de cooperació que subjecten als seguents
+
+PACTES
+
+Primer. Objecte del conveni.
+
+El present conveni de col-laboració entre el Consell Comarcal del Berguedà, en
+endavant el CONSELL COMARCAL, i l'Ajuntament de Fígols, en endavant
+l'AJUNTAMENT, té per objecte col-laborar en el projecte "Impuls de la gestió digital i el
+govern obert municipal".
+
+Segon. Obligacions del CONSELL COMARCAL
+
+Prestar a l'AJUNTAMENT els seguents serveis en l'àmbit de l'administració i la gestió
+digital:
 
 <!-- pàgina 3 -->
 
-- ��
+e Suport, assistència i assessorament al personal de l'ajuntament en l'us d'eines i
+serveis d'administració digital, incloent:
 
-��
+Gestors d'expedients.
 
-�
-�
-��
+Eines del Consorci AOC.
 
-����� �
+Eines de la Diputació de Barcelona.
+Certificats digitals.
 
-�
-�� 
+o OC OC O
 
-��� 
+Aquest suport inclou assistència en el seu ús, resolució d'incidències,
+configuració d'equips informàtics per a l'ús d'aquestes eines i interlocució amb el
+proveidor del servei en cas de ser necessari.
 
-- � !"�#!$�%& "&'(�)*%+� 
+e — Difondre i informar sobre les eines i serveis d'administració digital disponibles
+per a l'AJUNTAMENT.
 
-- � !"�#!�$,�-./0,(1�#!�2,'(!$& ,+� �%!'03(,0"�#40,$"+� 
+e Suport en la implantació de noves eines i serveis d'administració digital.
 
-56���
+e Assessorament en normativa d'administració digital.
 
-����7��� (& 34/',(1�6�89��
-�7�
-6�! !"�� 0!'$&(/(1�,:;�!$� .'&<!=#&'�#!$�"!'<!�! �(,"�#!�"!'� !(!"",'+� 
+e Seguiment i assistència tècnica en l'actualització dels continguts del portal de
+transparència i la seu electrònica de l'AJUNTAMENT.
 
-- �-3& #'!�� 3&':,'�>�����
+Tercer. Obligacions de l'AJUNTAMENT
 
-�
-�>� �
-�5?@AB5CDAB� 
+e — Facilitar l'accés a tota aquella informació, documentació i dades necessàries per
+a complir satisfactòriament les funcions assistencials acordades.
 
-- �E/.&'0�! �$,�:.$, 0,(1�#!� &<!"�!���
+e Collaborar i participar amb el CONSELL COMARCAL en tot allò que sell
+requereixi en relació amb l'objecte d'aquest conveni.
 
-�
-� 
+e —Consignar en els seus pressupostos les dotacions necessàries per a finançar el
+servei d'assistència que li sigui prestat pel CONSELL COMARCAL.
 
-- �5
-��
+e Abonar al CONSELL COMARCAL la quantitat que resulta del pacte quart
+d'aquest conveni.
 
-�,#: "0',(1�#40,$+� 
+e Complir totes les altres obligacions que resultin d'aquest conveni.
 
-- ���
+Quart. Règim econòmic
+La contraprestació econòmica a satisfer, per part de l'AJUNTAMENT, per gaudir dels
+serveis establerts en aquest conveni es defineix en funció del nombre d'habitants del
+municipi, prenent com a referència la xifra del padró continu per l'any 2020. Les xifres
+per cada municipi consten a l'ANNEX 1 d'aquest conveni.
+El preu anual serà de:
 
-�
-��
+e —250€ per als municipis amb menys de 250 habitants.
 
-F
-����
-�� 
+e —500€ per als municipis d'entre 250 i 1.499 habitants.
 
+e (50€ per als municipis d'entre 1500 i 4.999 habitants.
 
-��
-��G
-��5?@AB5CDAB� 
+Per tant, l'Ajuntament de Fígols haurà de satisfer la quantia de 250€
 
-# HIJKIJL�NOPQRSKQTUV�WX�Z[\]^_H`ab_H� 
-
-- �c
-
-�
-d�
-�
-�
-6
-�8
-�
-��
-�9�� ,�(&:.$'�",0"3,(0e',:! 0�$!"�3/ (& "�,"""0! (,$"�,(&'#,#!"+� 
-
-- �fg
->
-��
-
-�
->��fhADii�fhC5jf5i���
-G�6�� 6��
-�
->�>�
-6�� 
-
-- �%& "4 ,'�! �!$"�"!/"�.'!""/.&"0&"�$!"�#&0,(& "� !(!""k'!"�.!'�,�3 , l,'�!$� �
-
-�6���
-��fhADii�%*m)n%)o+� 
-
-- �);& ,'�,$�%*pEoo�%*m)n%)o�$,�q/, 00,0�q/!�'!"/$0,�#!$�.,(0!�q/,'0� 
-6�� 
-
-�%&:.���
-�>
-�6��
-6�� 
-
-# rsSJtL�uvRQw�IKTUxwQK� 
-
-i
-�
-
-�G
-�
-�
-8��
-��5?@AB5CDAB��
-�� "!'<!"�
->��
-6���8��8��>�y
->
-�� :/ (.z�.'! ! 0�(&:�,�'!3!'{ (,�$,�|3',��
-���, }�~~+�o!"�|3'!"� �
-
-���
-�5AAD��
-6�� 
-
-$�.'!/�, /,$�"!'k�#!� 
-
-- ���,$"�:/ (."�,:;�:! }"�#!�~�,;0, 0"+� 
-
-- ���
-������y
->
-� 
-
-- ���
-������y
->
-� 
-
-�
-�5
-��4&$"�,/'k�#!�",0"3!'�$,�q/, 0,�#!�� 
-
-i5?@AB5CDAB�8
-'k�,q/!"0�.,4,:! 0�#/', 0�!$�.':!'�0':!"0'!�#!�~~~+�
+L'AJUNTAMENT farà aquest pagament durant el primer trimestre de 2022.
 
 <!-- pàgina 4 -->
 
-# � 
-� 
+Cinquè. Vigència
+La vigència d'aquest conveni és de l'1 de gener fins el 31 de desembre de 2022.
+Sisè. Extinció
 
-������ ��!�"��# ��$%!��&'&&(� 
+El present conveni es pot extingir per alguna de les causes seguents:
 
-# )*�+,-.� 
+a) Per l'acompliment del termini pactat.
 
-/0�1234356�785935:�34�186�3;6:5<:2�132�=0<>5=�?3�034�7=>434�43<@3564A� 
+b) Per la realització del seu objecte.
 
-=B� C!�$D$��632E:5:�1=76=6F� GB� H32�0=�23=0:6I=7:J�?30�43>�8GK3763F� 
+C) Per denúncia de qualsevol de les parts signatàries.
 
-7B� H32�?35L57:=�?3�M>=043980�?3�034�1=264�4:<5=6N2:34F� 
+d) Per incompliment per qualsevol de les parts signatàries. La resolució del conveni
 
-?B� H32�:578E10:E356�132�M>=043980�?3�034�1=264�4:<5=6N2:34F�O=�23480>7:J�?30�785935:� 23M>323:;�M>3�0=�1=26�:5632344=?=�8�M>3�34�7854:?32:�034:85=?=�P82E>0:�>5=�480Q0:7:6>?�35� ���!�D!(� 
+requereix que la part interessada o que es consideri lesionada formuli una sol-licitud en
+aquest sentit davant l'altra part.
 
-3B� H32�=9:535R=�?3�034�1=264�4:<5=6N2:34F� PB� H32�304�7=>434�4>47316:G034�?3�?3632E:5=2�0=�23480>7:J�?304�78562=7634� =?E:5:462=6:>4S�0039=6�M>3�4:<>:5�:578E1=6:G034�=EG�034�582E34�:�12:57:1:4�M>3� 1234:?3:;35�034�230=7:854�:5632=?E:5:462=6:934�:�?3�788132=7:JF� 
+e) Per avinença de les parts signatàries.
 
-# )T-�UVW-T.�XT�XXT*� 
+1) Per els causes susceptibles de determinar la resolució dels contractes
+administratius, llevat que siguin incompatibles amb les normes i principis que
+presideixen les relacions interadministratives i de cooperació.
 
-���!Y!�D!��%�D!�!Z����!!� !�$%��D!����!Y�#[&' \]��^��$%!]��1286377:J� ?3�?=?34�132485=04�:�<=2=56:=�?304�?2364�?:<:6=04�:�30�_3<0=E356�`a/B�bcdefegh�?30� C!$�!D���i��&j�%!��&' k�!���D!Z��� 13248534�Pl4:M>34�130�M>3�P=�=0�62=76=E356�?3�?=?34�132485=04�:�=�0=�00:>23�7:27>0=7:J� ���D!����!��m!�n^[ok[ip�qr$�!�� 1286377:J�?3�?=?34BF� 
+Setè. Protecció de dades
 
-# -�sV*X.� 
+Les dades de caràcter personal que s'obtinguin per raó d'aquest conveni es tractaran
+d'acord amb les previsions de la Llei orgànica 3/2018, de 5 de desembre, de protecció
+de dades personals i garantia dels drets digitals i el Reglament (UE) 2016/679 del
+Parlament europeu i del Consell de 27 d'abril de 2016 relatiu a la protecció de les
+persones físiques pel que fa al tractament de dades personals i a la lliure circulació
+d'aquestes dades i per la qual es deroga la Directiva 95/46/CE (Reglament general de
+protecció de dades).
 
-/0�1234356�785935:�6t�5=6>2=034=�=?E:5:462=6:9=S�132�0=�M>=0�784=�782234185?2N�=�0=� K>2:4?:77:J�?30�7856357:J4�=?E:5:462=6:>�30�7853:;3E356�?3�034�M@346:854�0:6:<:8434�M>3� 1><>:5�482<:2�35�0=�:56321236=7:JS�E8?:P:7=7:JS�23480>7:J�:�3P37634�?30�E=63:;F� 
+Vuitè. Jurisdicció
+El present conveni té naturalesa administrativa, per la qual cosa correspondrà a la
 
-O34�1=264S�?3412t4�?3�003<:2�30�1234356�785935:�?3�788132=7:JS�E846235�0=�439=� 785P82E:6=6S�2=6:P:M>35�30�43>�7856:5<>6�:�30�4:<535F� 
+jurisdicció del contenciós administratiu el coneixement de les questions litigioses que
+puguin sorgir en la interpretació, modificació, resolució i efectes del mateix.
 
-u8431�O=2=�v2:46=563�� � � � w5685:8�x=27:=�yl=I� H234:?356�?30�z854300�z8E=27=0�?30�{32<>3?N� w07=0?3�?3�|l<804�
+Les parts, després de llegir el present conveni de cooperació, mostren la seva
+conformitat, ratifiquen el seu contingut i el signen.
+
+Josep Lara Tristante Antonio Garcia Díaz
+President del Consell Comarcal del Berguedà Alcalde de Figols

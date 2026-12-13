@@ -7,21 +7,10 @@ municipi: "17194"
 titol: "Subvencions atorgades"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
 pagines: 1
-paraules: 418
+paraules: 267
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 56.
-
-- Recursos econòmics i financers
-
-- Subvencions
-
-- Subvencions atorgades
-
-Vols saber quantes i quines subvencions ha atorgat l'ens? Aquí hi són totes. Pots veure a qui i a què s'han destinat.
-
 2025:
 
 Num
@@ -33,35 +22,15 @@ Num
 
 Subvenció (i acció)
 
-|
- |
-
 Beneficiari
-
-|
- |
 
 Import concedit
 
-1
-
-|
- |
-
 X2025000291
-
-|
- |
 
 Ajut per a la finalització d'estudis
 
-|
- |
-
 ***6124**
-
-|
- |
 
 300,00 €
 
@@ -76,145 +45,65 @@ Num
 
 Subvenció (i acció)
 
-|
- |
-
 Beneficiari
-
-|
- |
 
 Import concedit
 
-1
-
-|
- |
-
 X2024000288
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***8559**
-
-|
- |
 
 550,00 €
 
 2
 
-|
- |
-
 X2024000288
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***8934**
-
-|
- |
 
 505,00 €
 
 3
 
-|
- |
-
 X2024000288
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***4127**
-
-|
- |
 
 550,00 €
 
 4
 
-|
- |
-
 X2024000288
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***4555**
-
-|
- |
 
 598,06 €
 
 5
 
-|
- |
-
 X2024000288
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***1503**
-
-|
- |
 
 550,00 €
 
 6
 
-|
- |
-
 X2024000288
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2024-2025.
 
-|
- |
-
 ***9241**
-
-|
- |
 
 550,00 €
 
@@ -222,133 +111,59 @@ Ajut destinat a despeses pel curs escolar 2024-2025.
 
 Num
 
-|
- |
-
 Data de la concessió
-
-|
- |
 
 Subvenció (i acció)
 
-|
- |
-
 Beneficiari
-
-|
- |
 
 Import concedit
 
-1
-
-|
- |
-
 14/12/2023
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2023-2024.
 
-|
- |
-
 ***8934**
-
-|
- |
 
 550,00 €
 
 2
 
-|
- |
-
 14/12/2023
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2023-2024.
 
-|
- |
-
 ***8559**
-
-|
- |
 
 700,00 €
 
 3
 
-|
- |
-
 14/12/2023
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2023-2024.
 
-|
- |
-
 ***1503**
-
-|
- |
 
 550,00 €
 
 4
 
-|
- |
-
 14/12/2023
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2023-2024.
 
-|
- |
-
 ***4555**
-
-|
- |
 
 679,00 €
 
 5
 
-|
- |
-
 14/12/2023
-
-|
- |
 
 Ajut destinat a despeses pel curs escolar 2023-2024.
 
-|
- |
-
 ***4127**
-
-|
- |
 
 550,00 €
 

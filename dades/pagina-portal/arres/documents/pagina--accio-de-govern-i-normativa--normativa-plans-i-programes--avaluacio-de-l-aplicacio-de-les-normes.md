@@ -7,12 +7,10 @@ municipi: "25031"
 titol: "Avaluació de l'aplicació de les normes"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/avaluacio-de-l-aplicacio-de-les-normes"
 pagines: 1
-paraules: 39
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-En aquest apartat podràs consultar aquelles dades relatives a l'aplicació de les normes de l'ens, si n'hi ha.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/arres/indicadors-de-transparencia)
 
 Dades que evaluen aspectes del l'Ajuntament d'Arres

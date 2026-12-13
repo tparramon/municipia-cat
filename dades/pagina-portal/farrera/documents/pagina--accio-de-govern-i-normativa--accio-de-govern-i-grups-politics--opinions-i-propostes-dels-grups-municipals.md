@@ -7,7 +7,7 @@ municipi: "25089"
 titol: "Opinions i propostes dels grups municipals"
 url: "https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals"
 pagines: 1
-paraules: 60
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,15 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-ITA 2017:
- Indicador 31.
-
-- Acció i òrgans de govern
-
-- Grups municipals
-
-Què opinen els grups municipals del Govern i de l'oposició? I quines són les seves propostes? Consulta-les aquí.

@@ -7,19 +7,10 @@ municipi: "43039"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
 pagines: 1
-paraules: 139
+paraules: 64
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 17.
-
-- Acció i òrgans de govern
-
-- Ple
-
-La majoria de les decisions més rellevants que es porten a terme en un ens es prenen a les sessions plenàries, ja que el Ple és l'òrgan de màxima representació política de la ciutadania. Aquí hi ha tots els documents que deixen constància de la presa de decisions que tenen lloc en el marc d'aquestes reunions, això sí, sense dades de caràcter personal.
-
 - [Descarrega PLE 15032018](https://seu-e.cat/documents/1075995/8936003/PLE+15032018/1fd1d1e0-8627-48eb-8d92-9b231cde6c33)
 
 - [Descarrega PLE 16082018](https://seu-e.cat/documents/1075995/8936003/PLE+16082018/347f28a6-3cf4-4249-ad2e-ca2c318fefb9)

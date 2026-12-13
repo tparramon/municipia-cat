@@ -7,19 +7,10 @@ municipi: "17076"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/garrigoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 102
+paraules: 63
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 16.
-
-- Acció i òrgans de govern
-
-- Ple
-
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 [Convocatòria Ple Extraordinari 30 de desembre de 2020](https://www.seu-e.cat/documents/2688100/0/CONVOCAT%C3%92RIA+PLE+30+DESEMBRE+2020%2C+19+hores.pdf/78e0c21e-51c5-4abf-9da4-3a1556ee3b82)
 
 [Convocatòria Ple Extraordinari 18 de febrer de 2021](https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+18+DE+FEBRER.pdf/45069174-ded2-48a4-b20f-c238b072e553)

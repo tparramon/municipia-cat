@@ -7,19 +7,10 @@ municipi: "08090"
 titol: "Auditories de comptes"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes"
 pagines: 1
-paraules: 239
+paraules: 186
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 47.
-
-- Recursos econòmics i financers
-
-- Fiscalització econòmico-financera
-
-Els recursos públics de l'ens es destinen a les finalitats previstes al Pressupost? Es porten a terme de forma correcta els processos relacionats amb les subvencions, la contractació o els convenis? Aquí podràs trobar les auditories de comptes que s'hagin realitzat.
-
 D’acord amb el que preveuen els articles 42 i 44 de la Llei 18/2010, de la Sindicatura de Comptes i l’article 41 del text refós del Reglament de règim interior de la Sindicatura de Comptes, podeu accedir a l’informe 36/2023 amb el següent enllaç, relatiu al seguiment de les recomanacions dels informes del Compte general de les corporacions locals, exercicis
 
 2004-2021.

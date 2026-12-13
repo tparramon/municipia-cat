@@ -12,685 +12,535 @@ font:
   pagines_text: 9
   pagines: 9
   sha256: "23acd581134c473d"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
-� 
-�
- 
- �� 
- �
-��� 
- � ���� !" !���#$"#�%��&$ !'#(�� ) * ��
-� +�+�   ��,
- +�,  +��� -�./012./03�� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-# � 
+CONVENI MARC INTERADMINISTRATIU DE COL-LABORACIÓ ENTRE EL CONSELL COMARCAL
+DEL BERGUEDÀ l ELS AJUNTAMENTS DE LA COMARCA PER A L'ORGANITZACIÓ I
+FINANÇAMENT DELS SERVEIS SOCIALS, INCLUSIÓ, CIUTADANIA I IMMIGRACIÓ, IGUALTAT, I
+JOVENTUT 2016-2019
 
-45678�:87;8<�=5>=?=6@ABC@@>D�EBF�48G>;�HI7A�E>DI7�J�KLMNOPMQR�PMS�TUQNMSS�TUVWLXWS�PMS�YMLZ[MP\J� O�;58=AB8�]8BA<�=5>=?=6@ABC@@>V�^L_�`UWQ�UL�aUV\N�bSXWSPM�;c�=5de67RWVMQR�PM�fONXSWLMQgJ�� 
+REUNITS
 
-#  )� 
+D'una banda, l'il-lustríssim Sr. David Font Simon , President del Consell Comarcal del Berguedà,
+i d'altra part, l'il-lustríssim Sr. Joan or Tomàs Alcalde de l'Ajuntament de Gisclareny,
 
-4c�=5cGI=6h>i�;c=@�hI7AB8hAc@�]BIjB8D8�kc7�c7;8G87A�lmn�c7�D8AoB>8�;c�@cBGc>@�@Ih>8=@<�8=ABc@� pLUZLWVMN�PM�qMQMNRWL�NUXOWS�MQRLM�MS�rMpWLRWVMQR�PM�aLMqWSSJ�bsMLN�NUXOWSN�O�tWVuSOMN�vMQ� MQPWwWQR�a^tx�O�MSN�TUQNMSS�TUVWLXWS�PMS�YMLZ[MP\�O�Wy[MNR�WVq�XWPW�[Q�PMSN�bz[QRWVMQRN�PM� SW�TUVWLXWJ�XULLMNpUQMQRN�WSN�pMLuUPMN�{||}~{|�O�{|{~{|J�SMN�pWLRN�XUQNOPMLMQ�y[M� 86c@A8�c>78�@58�cB>j>A�hUV�[Q�OQNRL[VMQR�OPUQO�pML�WLROX[SWL�MSN�XUVpLUVONUN�MQ�SMN�LMSWXOUQN� PM�XUULPOQWXO�O�XUUpMLWXO�W�sO�PM�VOSSULWL�SW�y[WSORWR�PMSN�NMLwMON�pqSOXN�WPLMWRN�W�SW� h>6A8;87>8�>�=5c>h>o7h>8�c7�=5@�;c�Bch6B@I@�]:=>h@F�8�c@;cG>7j6A�c=�Dch87>@Dc�Bc=8h>I78=�[M� W�pMLVN�LMNpUQPLM�PM�VWQMLW�XUQz[QRW�W�SMN�QMXMNNORWRN�NUXOWSN�PMSN�XO[RWPWQN�O�XO[RWPWQMN� PM�SW�TUVWLXW_�MNpUNRMN�y[MJ�MNpMXOWSVMQR�MSN�SROVN�WQgNJ�WQ�LMy[MLOR�PM�VWzULN�O�VN� OQRMQNMN�NOQMLZOMN�PM�XUUpMLWXO�pML�pUPML�WRMQPLM�VN�pMLNUQMN�O�WVq�VWzUL�OQRMQNORWR�WVq� c=@�Bch6B@I@�;>@]I7>:=c@�A87A�;c�=5d;D>7>@AB8h>i�86AI7D>h8�hID�;c�=8�=Ih8=F��� 
+MANIFESTEN
 
-6c�=8�=c>�<�;5�;5IhA6:Bc<�]cB�=8�68=�@58]BIG8�=8�=c>�;c�@cBGc>@�@Ih>8=@<�hI7>j6B8�c=� ;BcA�8�=58hh@�8=@�@cBGc>@�@Ih>8=@�hID�67�;BcA�@6:echA>6�;M�XWL\XRML�[QOwMLNWS�y[M�MNPMw�[Q� ]B>7h>]>�:@>h�;c=�E>@AcD8<�IB>c7A8A�8�=8�hIc@>i�@Ih>8=<�=8�>j68=A8A�;5I]IBA67>A8A@�>�c=�]BIjB@� @Ih>8=�;c�=c@�]cB@I7c@<�8=�@c6�D8Ac>�AcD]@�IBj87>A8�c=@�@cBGc>@�@Ih>8=@�;c@�;5678�;c>7>h>i� XUVpMRMQXOWS�qWNWPW�MQ�SW�PMNXMQRLWSORWXO�O�MQ�SW�N[qNOPOWLOMRWRJ�WVq�VN�pWLROXOpWXOJ� XUULPOQWXO�O�XUUpMLWXO�POQN�MS�NMXRUL_� 
+De l'evolució dels contractes programa (en endavant CP) en matèria de serveis socials, altres
+programes de benestar social entre el Departament de Treball, Afers socials i Famílies (en
+endavant TSF) i els Consell Comarcal del Berguedà i aquest amb cada un dels Ajuntaments de
+la Comarca, corresponents als períodes 2008-2011 i 2012-2015, les parts consideren que
+aquesta eina s'ha erigit com un instrument idoni per articular els compromisos en les relacions
+de coordinació i cooperació a fi de millorar la qualitat dels serveis públics adreçats a la
+ciutadania i l'eficiència en l'ús de recursos públics. Ha esdevingut el mecanisme relacional que
+ha permès respondre de manera conjunta a les necessitats socials dels ciutadans i ciutadanes
+de la Comarca. Respostes que, especialment els últims anys, han requerit de majors i més
+intenses sinergies de cooperació per poder atendre més persones i amb major intensitat amb
+els recursos disponibles tant de l'Administració autonòmica com de la local.
 
-[M�MSN�^MLwMON�^UXOWSN�Y\NOXN�NQ�MS�pLOVML�QOwMSS�PMS�NONRMVW�pqSOX�PM�NMLwMON�NUXOWSN�O�SW� ZWLWQROW�PM�VN�pLUOVORWR�WSN�[N[WLON\LOMN�O�WSN�\VqORN�sWVOSOWL�O�NUXOWSJ�W�VN�PM�NML�[Q� ;>@]I@>A>6�]IAc7A�;5>7IBD8h>i<�;>8j7@A>h<�IB>c7A8h>i<�@6]IBA�>7AcBGc7h>i�>�8@@c@@IB8Dc7A� >7;>G>;68=�>�hID67>A8B>�6c<�8�D@�;5@@cB�=8�]IBA8�;5c7AB8;8�8:>A68=�8=�@>@AcD8�;c�@cBGc>@� @Ih>8=@<�@�=5c>�GcBAc:B8;IB�;c�AIA8�SW�WLW�PM�NMLwMON� 
+Que la Llei 12/2007, d'11 d'octubre, per la qual s'aprova la Llei de serveis socials, configura el
+dret a l'accés als serveis socials com un dret subjectiu de caràcter universal que esdevé un
+principi bàsic del Sistema, orientat a la cohesió social, la igualtat d'oportunitats i el progrés
+social de les persones, al seu mateix temps organitza els serveis socials des d'una definició
+competencial basada en la descentralització i en la subsidiarietat, amb més participació,
+coordinació i cooperació dins el sector.
 
-6c�c=�EcBGc>@�EIh>8=@�@5IBj87>Ac7�AcBB>AIB>8=Dc7A�;58hIB;�8D:�c=@�]B>7h>]>@�@cjc7A@� PMNXMQRLWSORWXOJ�PMNXUQXMQRLWXOJ�pLUOVORWRN�WSN�XO[RWPWQNJ�MsOX\XOW�O�MsOXOQXOW�MQ�SW� NWRONsWXXO�PM�SMN�QMXMNNORWRN�NUXOWSNJ�My[OSOqLO�O�UVUZMQMRWR�RMLLORULOWSJ�WXXMNNOqOSORWR�W�SW��
+Que els Serveis Socials Bàsics són el primer nivell del sistema públic de serveis socials i la
+garantia de més proximitat als usuaris/àries i als àmbits familiar i social, a més de ser un
+dispositiu potent d'informació, diagnòstic, orientació, suport intervenció i assessorament
+individual i comunitari que, a més d'ésser la porta d'entrada habitual al sistema de serveis
+socials, és l'eix vertebrador de tota la xarxa de serveis
+
+Que el Serveis Socials s'organitzen territorialment d'acord amb els principis seguents,
+descentralització, desconcentració, proximitats als ciutadans, eficàcia i eficiència en la
+satisfacció de les necessitats socials, equilibri i homogeneitat territorial, accessibilitat a la
 
 <!-- pàgina 2 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
- ��
-��
-� ��
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-����
-����
-�� �� �!"#$��"!%&'%�"!(�$#�%)#)�*(#��$+#)%",�!"#$�#$�&")� � �
-��
-��-.���
- �/���
-� 01� 
+informació i als serveis socials, coordinació i treball en xarxes, i al seu mateix temps les àrees
+bàsiques de serveis socials es configuren com la unitat primària de l'atenció social als efectes
+de prestació del serveis socials bàsics, organitzada sobre una població mínima de vint mil
+habitants.
 
-2�$�&%#%3#(%)�$� �!"#$�"�4�"!(*#))�%)�$�#5%)#(%)6�$+%))#)� $!"#$�))$#��$+#�"#�� �!"#$��$+7(%)#",��$#�8
-��9
-:� 
-;<�$�*�� �!"#$6�$�*!'#(��*!5")6�$� �+#5#�#�!("$� �
-�
-��=�����1�>�?�=�
-��
-�� 0����
-�
-��$#�'#)@)#)6�$+#�*!)�<# ��"!&%#%3#�$�"!)��$#� )$#)A%"#��$� �+#5#�#�!("$B� 
+Que el finançament dels serveis socials bàsics és compartit entre els ajuntaments, l'entitat
+local titular de l'àrea bàsica de serveis socials i l'Administració de la Generalitat de Catalunya,
+incloent-hi els equips de serveis socials, els programes i projectes, els serveis d'ajuda a domicili
+i els altres serveis que es determinin com a bàsics. Sens perjudici que els serveis socials bàsics
+han de tendir a la universalitat i la gratuitat, l'usuari pot haver de cofinançar el cost de la
+teleassistència i dels serveis d'ajuda a domicili.
 
-2�)!)�$�#"!�+#)�"!% %�%)#(%)#)�,%�!)(!�#�$#�%!(#) #� '%)� 
+Que tots els acords d'aquest conveni interadministratiu són sotmesos a la normativa vigent
+aplicable en cada moment i respon a les previsions contingudes en el Contracte Programa
+2016-2019 per la coordinació, cooperació i col-laboració entre el Departament de Treball,
+Afers socials i Famílies i el Consell Comarcal del Berguedà, en matèria de serveis socials i altres
+programes relatius al benestar social i polítiques d'igualtat.
 
-�������
-��-��
-�9�C-� DEFG;DEFH��
-� � ��
-I
- ��
-�J��K
+Que el present conveni és un conveni marc que regula els aspectes generals i que es
+desenvoluparà en la pràctica mitjançant convenis específics o mitjançant annexos entre el
+Consell Comarcal del Berguedà i els Ajuntaments.
 
-� L�
-��M/
-��
-�9
+FONAMENTACIÓ JURÍDICA
 
-�9
-�
-�N-��O���
-��
-� -�
-�
-�#�!"#$��*!$P)�+'#$)#)B� 
+-Reial Decret Legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el Text Refós de les
+disposicions legals vigents en matèria de règim local.
 
-Q�
-���R����=�-
-�
-��-
-��=�� 
-��
-��?S��/��?S���
-� 9
+-Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis
+dels ens locals de Catalunya.
 
-�9
-�
-�N-���
-�L?1� 
+-Decret 284/1996, de 23 de juliol, de regulació del Sistema Català de Serveis Socials.
 
-# UVWXYZW[X\]^�_`abc]\X�� 
+-Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de
+règim local de Catalunya.
 
-;d#$�e")�f'$#)�ghijikhl6��ih�+#$6�*$�#$�+#*! #�$�mn)�d&,��$� �
--
-�-��O��O-�
+-Decret Legislatiu 4/2003, de 4 de novembre, pel qual s'aprova el Text refós de la Llei de
+l'Organització comarcal de Catalunya.
 
-1� 
+-Llei 12/2007, d'11 d'octubre, de serveis socials de Catalunya.
 
-;e")�igkjikko6��ip��5%q6�*$�#$�+#*! #�$�d'$#(%)�+!6�#") )#)��� 
-��
+-Llei 39/2006, de 14 de desembre, de Promoció de l'Autonomia Personal y Atenció a las
+persones en situació de dependència.
 
-��9
-:1�� 
+-Llei 5/2008, del 24 d'abril, del dret de les dones a eradicar la violència masclista.
 
-;J�DrstFHHG��Du��?
-
-��-
- �
-�>�9
-��>�>
-1� 
-
-;e")�f'$#)�vjvwwp6��vh�+#$6�*$�#$�+#*! #�$�mn)�&,��$#�f$�(%"*#$��� O-�
-
-��9
-:1� 
-
-;J")�f'$#)�xjvwwp6��x��%! (6�*$�#$�+#*! #�$�mn)�&,��$#�f$�� $+y'#%)z#",�"!(#"#$��{#)#$%q#B� 
-
-;f$�ivjvwwg6�+ii�+!")6�� �!"#$��{#)#$%q#B� 
-
-;f$�pkjvwwl6��ix��(6��|!(!",��$+7)!%!(#�|
-�:�L ��
-� �� ��O1�� 
-
-;f$�ojvwwh6�$�vx�+#$6�$�)��$�!%�#�#"#�$#� !$A%"#�(#"$)#B� 
-
-;}
-�-�utDEE~
-�DD��S����
-�-
-�����01�
+-Llei orgànica 3/2007,del 22 de març, per a la igualtat efectiva de dones i homes.
 
 <!-- pàgina 3 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
-� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-��� ���� 
+-Llei 14/2010, de 27 de maig de 2010, dels drets i les oportunitats en la infància i
+l'adolescència.
 
-�����������  !"#$"%&� 
+-Llei 24/2015 de 29 de juliol, de mesures urgents per afrontar l'emergència en l'àmbit de
+l'habitatge i la pobresa energètica.
 
-' %�)*+),-.� �)/� �01%2� �3 !14 !�145 $6!�7 4�84$64� 3 45#$"%� $�93:%6� � ;:%665 �%��7:4 !� $ 45#6%"&� 
+-Llei —11/2014, de 10 d'octubre, per garantir els drets de lesbianes, gais, bisexuals,
+transgèneres i intersexuals i per eradicar l'homofòbia, la bifòbia i la transfòbia. Llei que s'ha de
+promoure des dels ens locals.
 
-' %��--+),-*2� �-,�"61:4 2�7 4�54$6%4� !�4��<��<=� 64$!5#$ 4 !�%�%$6 4! >1!�%�7 4� 4%"4�;38?:%2��:%8?:%�%��64$!8?:%&�' %�@1 �!;� � ����A� 
+l amb l'objecte d'estructurar i coordinar les actuacions, ambdues parts han arribat als
+seguents:
 
-B�3:�:0 "6 � !641"6144�%�"4%$4� !�"61"%$!2�3:1 !�746!�;$�44%:6�!� CD� 
+ACORDS
+Primer.- Objecte
 
-# EFGHIJ� 
+L'objecte d'aquest conveni pel període 2016-2019 és articular els mecanismes de coordinació,
+cooperació i col-laboració entre el Consell Comarcal del Berguedà i els Ajuntaments de la
+Comarca del Berguedà, quan a la prestació i finançament dels Serveis Socials, i altres
+programes com Ciutadania i immigració, Igualtat, Inclusió i Joventut, d'acord amb els annexos
+que consten en el present conveni.
 
-# LMNOPMQR�GSTPUVP��� 
+Segon.- Principis rectors
 
-':0 "6 �@1 !6�"$W $%�7 �7 4X �),-Y 
-Z�[�����\� \��]<\���^�^��_���`a��� ^��_�b���\��c��de�d���� 74543 !�"3�f%16$%�%�%33%54"%g2�B51662�B$"1!%g�%�hW $6162�"4�3:� !�$$ >!� b�����eA� 
+-Donar Prioritat a l'atenció a les persones en situació d'especial necessitat social i de
+dependència des de la proximitat dels seus municipis. Les parts signatàries volen que les
+persones siguin el centre de les seves polítiques i tot i la ratificació del principi d'universalitat
+dels serveis socials, cal prioritzar l'atenció a les persones i famílies que es troben en situació
+d'especial vulnerabilitat social. Aquesta atenció és més eficaç i eficient des de la proximitat,
+des de on es coneix de manera més precisa les seves necessitats i es pot donar una resposta
+més immediata.
 
-# JPijkQR�LMNkUNlNm�MPUVjMm� 
+-La Lleialtat institucional i la consecució d'una major fluidesa en les relacions
+interadministratives. El sistema català de serveis socials es configura al voltant d'una
+distribució de competències entre l'administració autonòmica i la local i a la necessitat i
+obligació que ambdues administracions cooperin en benefici de l'atenció a les persones. Més
+enllà de les obligacions legals, es vol promoure espais de reflexió, d'anàlisi, d'implementació
+d'instruments i de protocols que afavoreixin la millora contínua dels serveis públics.
 
-n$4�o4%4%66��6 $"%g�� !�7 4!$ !� $�!%61"%g� !7 "%�$ " !!%66�!"%�%� � p����=���A����e�b�� 7 4!$ !�!%51%$� �" $64 � � !�! W !�7X6%@1 !�%�66�%��46%8%""%g� �74%$"%7%�1$%W 4!%66� �e���74%4%6q4�6 $"%g�� !�7 4!$ !�%�83X% !�@1 � !�64: $� $�!%61"%g� !7 "%�W1$ 4:%%66�!"%&�r@1 !6��6 $"%g�s!�3s!� 8%"t�%� 8%"%����=� ����=���[����e�������� [�A�� 
+-L'Optimització dels recursos d'ambdues parts. Cal que entre administracions s'alinein la
+disponibilitat d'aquests recursos envers objectius comuns per obtenir-ne una major rendibilitat
+social.
 
-'�' %66�%$!6%61"%$�%��"$! "1"%g�1$�304�81u !� $� !�4 "%$!� %$6 43%$%!646%W !&�v�!%!6 3�"69� �! 4W %!�!"%!� !�"$8%514��W6$6�1$� %!64%:1"%g� �"37 6#$"% !� $64 �3%$%!64"%g�16$?3%"��������� :%5"%g�@1 �3:1 !�3%$%!64"%$!�"7 4%$� $�: $ 8%"%� �6 $"%g�� !�7 4!$ !&�ws!� $9� � !�:%5"%$!� 5!2� !�W�74314 � !7%!� �4 8 >%g2�$9%!%2�%37 3 $6"%g� %$!6413 $6!�%� �746"!�@1 �8W=���x��e�y<A�� 
+-EL desenvolupament de sistemes sostenibles de provisió de serveis socials.
 
-'z76%3%6q"%g� !�4 "14!!�3:1 !�746!&�f�@1 � $64 �3%$%!64"%$!�!%$ u$�� %!7$%:%%66�@1 !6!�4 "14!!� $W 4!�:0 "6%1!�"31$!�7 4�:6 $%4��a�<� A�� 
-
-{�e���<��e\��e�A�� 
-
-'z:0 "6%W"%g�%�;35 $ u6q"%g� � !�"$%"%$!� �74 !6"%g�%�8%$$t3 $6� !�! 4W %!&� | !7 "6$6� �74%$"%7%�16$3%�"�%��"37 6#$"%� ��} $ 4%66� �f61$~� $��
+-L'Objectivació i homogeneització de les condicions de prestació i finançament dels serveis.
+Respectant el principi d'autonomia local i la competència de la Generalitat de Catalunya en
 
 <!-- pàgina 4 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
- 
-��
-� 
-�
-�
-��� 
-� �
-���� �� 
-� ��
-��
-�
-������
-� 
- 
-�
-�� � ! "#�$%�&'(# "#%�)*� � �)*%# +,�$ -(%#%�%*.
-�
-�� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-� /
-� 
+l'ordenació dels serveis socials i polítiques de benestar social, cal garantir a tota la Comarca un
+mínim comú de serveis que puguin gaudir totes les persones en unes mateixes condicions i que
+el finançament dels Ajuntaments per a la prestació d'aquests serveis respongui a criteris
+homogenis
 
-01231245��712819:�9�;2<=2>?1:�9@3A<:<:�� 
+Tercer.- Serveis i programes inclosos
 
-B%�%*.%��)*CD* "%�-(�%,�CE'+#�$�+CC)* +,F�%+C*)C*�� -(%#�+C.� 
-GH�I
-������� 
- 
-��I
- 
+Els serveis i programes que són objecte de cooperació, s'incorporen en aquest conveni
+mitjançant fitxes on es detallen el nom, la descripció, els beneficiaris, els professionals, el
+finançament i s' s'escau, l'aportació econòmica municipal:
 
-��I
-�� ! "#��%�%%+ (F� )C*# +,�+CJ"+ �"(+) K� � 
+e — Fitxa 1 — Professionals dels Equips Bàsics de Serveis Socials
 
-- L�N
-�O�P�QI
-��R
-�ST
- ��U
-�U 
-� 
+e — Fitxa 2.1 — Servei d'Atenció Domiciliària Social (SAD SOCIAL)
 
-- L�N
-�VWO�P�X*.�$&#+,�YC"+Z* �XC+ �[X&Y�X\]^&_`� 
+e — Fitxa 2.2 - Servei d'Atenció Domiciliària amb Dependència (SAD DP)
 
-- L�N
-�VWV�a�X*.�$&#+,�YC"+Z* � "E�Y)$b+ �[X&Y�Yc`� 
+e — Fitxa 2.3- Berguedà Ajudes Tècniques (BAT)
 
-- L�N
-�VWda�ST�eG�fg 
-�hSefi� 
+e — Fitxa 3 — Referent Comunitari (Dependència)
 
-- L�N
-�d�P�jI�
+e — Fitxa 4 — Programa de Prestacions Econòmiques de Caràcter Social
 
-�hkg 
-i� 
+e — Fitxa 5 Centre Obert (Berga)
 
-- L�N
-�l�P�Q��Q 
-�R m
-��T �U 
-� 
+e — Fitxa 6.1- Servei Socioeducatiu Itinerant del Berguedà (SSIB) (Avià, Bagà, Gironella,
+Guardiola i Puig-reig)
 
-- L�N
-�n��o�hSi� 
+e — Fitxa 6.2 — Servei de Suport a les Famílies (SSF)
 
-- L�N
-�pWOa�U
-�U 
- 
-�q
-��ST�hUUqSi�he
-T�ST�r
-� r
-�
-�Q
-a
-i� 
+e — Fitxa 7 — Migracions i Ciutadania
 
-- L�N
-�pWV�P�U
-��U���N
-�hUUNi� 
+e — Fitxa 8 — Programa d'Inclusió Social
 
-- L�N
-�s�P�t
- 
-�
-�
+e — Fitxa 9 — Servei de Transport Adaptat
 
-� 
+e — Fitxa 10 — Programa de Desenvolupament Comunitari (PDC) (Berga)
 
-- L�N
-�u�P�c*CD* " �$^+(%,�XC+ � 
+e — Fitxa 11.1- Polítiques de Joventut (Personal)
 
-- L�N
-�v�P�U
-��f�e� 
+e Fitxa 11.2 - Polítiques de Joventut (inspecció d'instal-lacions)
 
-- L�N
-�Ow�P�Q��k�
+e Fitxa 11.3 - Polítiques de Joventut (seguiment d'activitats d'educació en el lleure)
 
-�hQki�hSi� 
+e — Fitxa 12 — Oficines Joves i serveis especialitzats d'emancipació
 
-- L�N
-�OOWOa�Q
-��x�hQi� 
+e — Fitxa 13 - Suport als Plans Locals de Joventut
 
-- L�N
-�OOWV�a�cCy#-(%�$�zC.#(#�[%)++,�$%# { +C%`� 
+e — Fitxa 14 — Activitats o projectes adreçats a joves
 
-- L�N
-�OOWd�a�cCy#-(%�$�zC.#(#�[%D("#�$ +#.# #%�$$(+ +,���(*`� 
+e — Fitxa 15.1 — Servei d'Informació i Atenció a les Dones (SIAD)
 
-- L�N
-�OV�P�\+%�zC.%��%*.%�%)+ #| #%�$" +) +� 
+e — Fitxa 15.2 — Servei d'atenció Psicològica a Infants i Adolescents (SAPIA)
 
-- L�N
-�Od�a��U��Q�} ��x� 
+e — Fitxa 16 — Plans d'igualtat
 
-- L�N
-�Ol�P�e 
+e Fitxa 17 — LGTBI
 
-��G �H��G� 
+Quart.- Condicions dels programes i serveis
 
-- L�N
-�OnWO�P�X*.�$^C*" +,��&#+,� �%�YC%�[X^&Y`� 
+El Consell Comarcal del Berguedà assumeix la direcció, coordinació i execució de la majoria de
+programes i serveis supramunicipals.
 
-- L�N
-�OnWV�P�X*.�$ #+,�c%+CJD+ � �^ #%��&$C%+#%�[X&c^&`� 
-
-- L�N
-�Op�P�c %�$
-� 
-
-- L�N
-�Os�P�}rfSq�� 
-
-# ~>245�<@939<@:�1A:�;2<=2>?1:�9�:12819:� 
-
-R�� ��ST�
-��
-  
-� 
- 
-�
-�  
-���G
-�� �
-�
-�
- 
-W� 
-
-_�&'(# "#�%D #�%�+C")*C"#�$�+C{ EC* *���� 
-�
-I
-��� *+C$ �$�$ $%�)*� � EC* +,�$�%�""J*%��*+(%�$�$ $%�%# $y%#+%� �+#%�$� ) + +,� "E�% +C*Z� �%�$*+#(%�$�(+C "#�$�+ $ �(�$%�)*CD* "%F�# �� +C"�%%)++ �� �I
-�heiW�
+L'Ajuntament signant es compromet de col-laborar en els suport documental,i informatiu, a la
+recollida de dades per a l'elaboració de les memòries i reculls de dades estadístics a efectes de
+planificació. També s'acollirà a les directius de funcionament de cada un dels programes, tal i
+com s'especifica en cada fitxa (Annex).
 
 <!-- pàgina 5 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
-#  �
-�� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-������� !�"#"�$%�&��"�&� '� (�'�"#�)�$%�&���"&��*+$�"&� ,-./01/2-31�4-�50-6/778�9:-0;�;<=&��>$?&)��&�"$)��#@��A&�� /BC31/2-31;�D/C0/3�4-�BC;1E:E=/0�7/�=<00-;.<3-31�4-;.-;/�8�=<2�/�4/1/�7F2E1�-7�GH�4-�I-3-0�4-� &#'�+J@�A�&��"���&�"$K�"�&�$)�&�&&� L<2/0=/7�4-7�M-0IC-4N�3<�.<40N�I/0/31E0�7/�;C6O-3=EPQ� 
+Cinquè.- Finançament
 
-R��#&S�T&$)�U$�$%�&#K�"�&�V+�"&� =<3O-3E8�E�;-2.0-�-3�:C3=EP�4-�7-;�4E;.<3E6E7E1/1;�.0-;;C.<;1N0E-;�4-�7-;�./01;Q� 
+Les actuacions previstes en aquest Conveni es finançaran d'acord amb els criteris de les fitxes
+i/o annexes d'aquest conveni, amb els recursos provinents del Contracte Programa del
+Departament de Treball, Afers socials i Famílies, i altres administracions, si s'escau. Els
+ajuntaments hauran de justificar la corresponent despesa , com a data límit el 15 de gener de
+l'exercici seguent. En el cas de no presentar la documentació dins el termini, el Consell
+Comarcal del Berguedà no podrà garantir la subvenció.
 
-W-;�/.<01/=E<3;�.0-OE;1-;�.-7�L<3;-77�L<$&��""��&#K��&S� &�X$�"�Y%&&)�R �&��>$?&�Z�[&��>$?&)�"#"�$%�&� L<310/=1-�\�]0<I0/2/�^C-�;EI3-3�/^C-;1-;�4C-;�/42E3E;10/=E<3;Q�_�1/26`�/�7-;�/.<01/=E<3;�4-� 7/�,E.C1/=EP�4-�M/0=-7<3/8�-3�4-1-02E3/1;�;-0O-E;Q� 
+Aquestes quantitats s'actualitzaran anyalment, juntament amb l'aprovació de la pròrroga del
+conveni, i sempre en funció de les disponibilitats pressupostàries de les parts.
 
-#RU$�a�%&+�� �&��V$��� '��&�� :E1b/�4-�7/�4<=C2-31/=EP�/33-b/8�=<00-;.<3-31�/7;�.0<I0/2-;�<�;-0O-E;�^C-�0-6E�=<2�/� 6-3-:E=E/0EQ� 
+Les aportacions previstes pel Consell Comarcal resten condicionades a l'aportació que realitzi
+el Departament de Treball, Afers socials i Famílies Benestar Social i Família, d'acord amb el
+Contracte - Programa que signen aquestes dues administracions. I també a les aportacions de
+la Diputació de Barcelona, en determinats serveis.
 
-9^C-;1-;�/.<01/=E<3;�-;�.<40/3� �� ��� ���%�"#&� /42E3E;10/=E<3;�<�-31E1/1;Q� 
+L'Ajuntament està obligat a fer les aportacions econòmiques que es fixen en la corresponent
+fitxa de la documentació annexa, corresponent als programes o serveis que rebi com a
+beneficiari.
 
-A�&�V��"�&#'��)�c�c+d��$" K�"�&� �"� :E3/3e/2-31�<�7-;�=<34E=E<3;�-=<3f2E^C-;�4-7;�.0<I0/2-;�E�;-0O-E;8�/^C-;1-;�;-0E-3� =<2C3E=/"���"&�&&�$&��&#RU$)��c�"��"@�� 
+Aquestes aportacions es podran fer en fons propi o fons que es percebin d'altres
+administracions o entitats.
 
-W/�BC;1E:E=/=EP�4-�7/�4-;.-;/�-;�.<01/0N�/�1-02-�2E1B/3e/31�7/�;-Ig-31�4<=C2-31/=EPh� 
+En el supòsit que durat l'exercici en curs, hi hagués una modificació de les fonts de
+finançament o les condicions econòmiques dels programes i serveis, aquestes serien
+comunicades per part del Consell Comarcal a l'Ajuntament, i haurien de ser acceptades.
 
-ij $�"�&#���$&�)�"#"�$%�&�$"&�� &E� -7�L<3;-77�L<2/0=/78�;-ICE31�-7;�=0E1-0E;�^C-�2/0^CE�-7�,-./01/2-31�4-�5klQ� 
+La justificació de la despesa es portarà a terme mitjançant la seguent documentació:
 
-�mn-7/=EP�4-�.0<:-;;E<3/7;�4-;1E3/1;�/7;�.0<I0/2-;�E�;-0O-E;�4-7�L]� 
+tInforme de l'interventor o interventora municipal , d'acord amb el model que faciliti
+el Consell Comarcal, seguint els criteris que marqui el Departament de TSF.
 
-5-02E3E;h�W/�4<=C2-31/=EP�BC;1E:E=/1EO/�4-�7/�4-;.-;/�-;�.0-;-31/0N�=/4/�/3o8�4C0/31�-7�2-;�4-� I-3-08�/26�7-;�4/1-;��"$�&�Z@��"$K�&��&#�pqrXAs�� .0-;-31/0N�4C0/31�-7�G0�10E2-;10-�4-�=/4/�/3oQ�5<1/�7/�4<=C2-31/=EP�-;�.0-;-31/0N�/�10/O`;�4-� 7#t9L95Q� 
+"Relació de professionals destinats als programes i serveis del CP
 
-]-7�^C-�:/�/7�k9,�,t]tu,vuL_98�1/31�.-7�^C-�:/�/�7-;�4/4-;�-=<3f2E^C-;�=<2�.-0�7-;� /=1EOE1/1;8�-;�;-ICE0/3�-7;�=0E1-0E;�E�-7�.0<=-4E2-31�^C-�2/0^CE�-7�,-./01/2-31�4-�5klQ�� 
+Terminis: La documentació justificativa de la despesa es presentarà cada any, durant el mes de
+gener, amb les dates que determini el CCB. La documentació relativa a l'activitat (RUDEL) es
+presentarà durant el 1r trimestre de cada any. Tota la documentació es presentarà a través de
+l'EACAT.
 
-# wx �yxxz�{�x|� 
+Pel que fa al SAD DEPENDÈNCIA, tant pel que fa a les dades econòmiques com per les
+activitats, es seguiran els criteris i el procediment que marqui el Departament de TSF.
 
-t;�=0-/0N�C3/�=<2E;;EP�4-�;-ICE2-31�4-7�=<3O-3E8�/26�0-.0-;-31/=EP�4-7�L<3;-77�L<2/0=/7�E�4-� .0<.E�9BC31/2-31Q�
+Sisè.- Comissió de seguiment
+
+Es crearà una comissió de seguiment del conveni, amb representació del Consell Comarcal i de
+propi Ajuntament.
 
 <!-- pàgina 6 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
-�� 
- �
-��
-������� �!�!�!�"� #� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-# %&'(#)�*+,(-.+/�+�0123+.+'/'�4&3�.5-6&-+� 
+Aquesta es reunirà un cop l'any i sempre que sigui necessari a petició de cadascuna de les
+parts.
 
-7�89��
-�:; �� �<�
-<=�<� :>�<� <�?� � @ ;
-�=
-�<� �A
-=
-��
-< ���B�B��CD�!�!E� <�FGHIJ�=K�?�
-@=�<�<�H�<�;
- �<�FGHLM�N <�< :>�?� � @ ;
-�=
-J�� < �=A
-O
-� ?�<��P  >��P
-�P= J�� "�Q�8��!8���!8Q�""��"�"�R�7"S��8!Q��"� :>J�T>�� :>J��J�<�
+Setè.- Vigència i publicitat del conveni
 
-U��?U�<� ; =��
+Aquest conveni entrarà en vigor a parit de l'endemà de l'aprovació de l'acord efectuat per
+l'òrgan competent del respectiu Ajuntament i estendrà els seus efectes fins a 31 de desembre
+de 2019, amb efectes econòmics des de l'1 de gener de 2016. L'acord d'aprovació efectuat per
+l'òrgan competent, es traslladarà mitjançant certificat de la Corporació al Consell Comarcal, el
+qual actuarà com a dipositari i en donarà trasllat a les altres parts. Anualment, es procedirà a la
+revisió, actualització i aprovació, si s'escau, dels annexos i fitxes dels programes que continguin
+ajustos econòmics i programàtics necessaris per al correcte desenvolupament del conveni.
 
-;
-� V8�8W��8Q���"�8�!98"�!"�89R� 
+Vuitè.- Compromisos de les parts
+Funcions del Consell Comarcal del Berguedà , en l'àmbit dels serveis socials bàsics:
 
-# *1+'(#)�X5Y0Z5Y+[5[�4&�3&[�0/Z'[� 
+a) Coordinar, respectant en tot cas les competències municipals establertes a la legislació
+sobre règim local, les actuacions establertes que es prevegin en el Pla Estratègic de Serveis
+Socials, en els Plans Sectorials així com en els Plans d' actuació Local que s'elaborin, per a
+l'execució de les quals pot emprar qualsevol de les formes de gestió de serveis públics
+establertes a la legislació local.
 
-\]^_`a^b�def�ga^beff�gahij_if�def�kejl]edm�n�e^�fomhp`q�defb�bejre`b�ba_`ifb�pmb`_bs� 
+b) Cooperar en la implantació, el desenvolupament i la millora dels serveis socials de la Xarxa
+de Serveis Socials d' Atenció Pública i dels equipaments d'interès social.
 
-t�u88!S���8��"�8v�"�E"��"�"" � 8E�v�"8"S�"�8�E"���9��"�w"�xv�!�y9� zJ�
-��{
-�z �U|�=�
-��{
-�<�>�N��K 
-J� �� U>�<����=  �:�<��? =�<�;>�<� :�}K� E"��"�"" �"8"R� 
+c) Promoure i gestionar els serveis, les prestacions i els recursos propis de l'atenció social
+especialitzada per a garantir la cobertura de les necessitats socials de la població de llur àmbit
+territorial.
 
-Et�u88��"�" S�"�!98"��"�""8�!"�9�8"�!�"�~� <�z :�z�<�
->�{}K��<�=
-�<
- �M� 
+d) Portar a terme les tasques d'informació, d'avaluació i de dades estadístiques consensuades
+amb els ajuntaments que, especialment, serveixin a les tasques d'ordenació i planificació, tant
+del Consell Comarcal com de l'administració de la Generalitat, per tal d'estudiar i detectar les
+necessitats en llur àmbit territorial.
 
-t�w88��8�"�9S�"�8��"�8�8�<�
->�� "!����"�8E�!�"��8"�!�"�8E" �!�""�QE� 8"#� 
+e) Donar suport a les tasques d'inspecció i de control en matèria de Serveis Socials quan
+l'Administració de la Generalitat sol-liciti col-laboració.
 
-<�{  �� =���<
-? =>J�<:>��<�<<�<|�
+f) Oferir al personal dels Serveis Socials Bàsics de la comarca la formació continuada, supervisió
+de casos, coordinacions tècniques i documentació necessària que els permeti donar una
+resposta adequada a les necessitats i les demandes de la població.
 
-<� E�"�V�S�=
-J� :U
-����< <
->��
-?>J�
-� <�P
-�P= �=�<�<=
- >�<��
- J� ��<< ��< �� ��""�QE�8"R� 
+g)Desenvolupar iniciatives d'informació i orientació als ciutadans que es promoguin i fomentar
+la participació ciutadana en els àmbits d'actuació social i solidaritat social.
 
-�
- � ����<
->��<�
- 8"��v�!�y9�y8"�� <=
- >�<��
- ��K >M� 
-
-Bt�B�"�8"�!"�y9�y8"�Q�!�"�8�"�B8 �8!S�9 � !�8S�88!8�v��!8 �Q��"��!8�� 8�!!��"���"�!!�!�"�8E" R� 
-
-;
-: �
-:�<
-? =>�� 
->��<
-��� =;
-��?=
- � � >�<
-�
-��=K�<>���< �8"R� 
-
-t�u8""E8�E�"�7V�!���"�8� �!�8�"�  
-����
-
-�< �� M�
-: �
-:�<
-? =>�� 
->��
+h) Col-laborar amb els Ajuntaments adherits per a la correcta tramitació de totes les
+prestacions a les que tenen dret els usuaris. Desenvolupar iniciatives d'informació i orientació
 
 <!-- pàgina 7 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
-� �
-�� �� ������� !!"� ���#� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-$�%��&'  � ���
-�(� )*(�+)  �� ,�-�./0!��1�!212!�� /�2/3�2�4!25� 
+als ciutadans que es promoguin i fomentar la participació ciutadana en els àmbits d'actuació
+social i solidaritat social.
 
-'$�6+��7� �8!!"�92!� !2/���/!2���9�:;<==:���� > �?�7��@&A>#� 
+i) Facilitar als Ajuntaments informació de tots aquells recursos, convocatòries, subvencions i
+ajudes que periòdicament es van convocant des d'altres organismes o Institucions.
 
-BC�DE//� 2/�F!!� !"�2!��./2E2��G/1�H!5� 
+j) Elaborar el Pla d' Actuació Local d'acord amb les determinacions de la Llei 7/2007 i el
+Contracte - Programa del DASC.
 
-$�I��� ��J��� 1� !"���.F!� ��./22!"�� 22�./25� 
+I) Oferir l'assessorament tècnic d'atenció social als professionals dels Serveis Bàsics.
 
-C�K2//�./22!2� !!"�./2E2� �!2/!L�12F!�!M�E!M� 3�3/�/� /5� 
+I) Oferir suport als municipis per executar els programes individuals d'atenció a la dependència
+i de promoció de l'autonomia personal.
 
-C�N//��/1��N� �4E2/!"��8!"���@ �� ���
-�  ) #� 
+m) Elaborar protocols d'actuació professional d'àmbit comarcal: violència masclista, infància,
+gent gran entre d'altres.
 
-$�O�� ��� )�) ������7�6P��A)� G2!M���N�G!2/�QR�!2���N� �!!"�92!�-� 2/��2E//M�� ����)� +(���P � ��� �
-��  
- ��'  #� 
+n) Prestar el servei del Punt d' Informació i Atenció a les Dones dels municipis adscrits a aquest
+conveni.
 
-.C�82/3/��!2/!M�QR�!2� ���/!2��!2S2/!"��!22./!"� +��  (�
-� � �./� Q!!"���!!2�-�� ) �+�� �� � ��
-� ) #� 
+o) Vetllar pel compliment de la normativa vigent i de les directrius del Pla Estratègic de Serveis
+Socials, en els Plans Sectorials així com en els Plans d' actuació Local que s'elaborin i oferir, en
+la mesura de les seves disponibilitats, el suport tècnic adient a les necessitats que li
+comuniquin els ajuntaments.
 
--C�N/22/�!!2��T!"��./!.!"�!�� ���!.!5� 
+p) Atorgar els contractes, així com l'establiment de les relacions de col-laboració i cooperació
+amb altres administracions, que siguin necessaris per l'execució de les actuacions que es
+prevegin amb la finalitat de donar compliment a aquest conveni.
 
-$�U ��+���  V ���@ ��W+(�&��� XR��,�� 8HGG�!2/!M� !2/���!//�/!2/���!2!2� ��  ��� ���J#� 
+q) Promoure actuacions de sensibilització i participació ciutadana en l'àmbit de la discapacitat.
 
-# YZ[\]^[_�abc_�deZ[fghb[f_�ij�lmnopqr�silt�tiuviqt�twxqylt�pntqxtz� 
+r) Gestionar i distribuir el finançament atorgat pel Departament de Treball, Afers socials i
+Famílies als ajuntaments de l'ABSS comarcal, d'acord amb els criteris rectors i les condicions
+que es concreten a cada una de les fitxes.
 
-6�'  �{ ����)��+|��}�J���+�� ~+����P �� *��> �>��|(��J � � �  � 
+Funcions dels Ajuntaments en l'àmbit dels serveis socials bàsics:
 
-- $�@�� �� � (��� |� ��|+� #� 
+Els ajuntaments hauran de prestar els serveis socials bàsics per sí mateixos o agrupats amb la
+col-laboració i cooperació tècnica i/o econòmica del Consell Comarcal del Berguedà, i exercint
+les seguents funcions:
 
-- +$�I� (� �� ��� �+������ ����� ���
-P� � �#� 
+a) Detectar les situacions de necessitat personal, familiar i comunitària en llur àmbit
+territorial.
 
-- $�O���� *�(���+��� �� �������|(���  �(� )) ��
+b) Oferir informació, orientació i assessorament a les persones amb relació als drets i els
+recursos socials i a les actuacions socials a què poden tenir accés.
+
+c) Valorar i fer els diagnòstics social, socioeducatiu i sociolaboral de les situacions de
+necessitat social a petició de l'usuari o usuària, del seu entorn familiar, convivencial o
 
 <!-- pàgina 8 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
-�� 
-�������� 
-�� ��� ��
-��� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
 
-- ��
-������ 
-������ �� 
-��
-���
-����� 
-����
-���
-����� 
+08600 BERGA
 
-- ���
-�
-��
+d)
 
+1)
 
-���
-��� 
-� ��
-��
+g)
 
-���!"� � 
+h)
 
-- !�#
-����!����
-����
-� �$�$�� 
+j
 
-- �#�%
-�
-���
-�
-���� �
-���
-������!&��
+h)
 
-�� �����
-��� 
+social, o d'altres serveis de la Xarxa de Serveis Socials d'Atenció Pública, d'acord amb la
+legislació de protecció de dades.
 
-- $�
-�� %���
+Proposar, establir i revisar el programa individual d'atenció a la dependència i de
+promoció de l'autonomia personal, excepte en aquelles situacions en què la persona
+estigui ingressada de manera permanent en un centre de la xarxa pública.
 
-��
-���
+Acomplir les actuacions preventives, el tractament social o socioeducatiu i les
+intervencions necessàries en situacions de necessitat social i fer-ne l'avaluació.
 
-�!��� ��%���!���
-��� 
+Intervenir en els nuclis familiars o convivencials en situació de risc social, especialment
+si hi ha menors.
 
-- �
-�� 
-�
-�����!
-��
-� 
+Impulsar projectes comunitaris i programes transversals, especialment els que cerquen
+la integració i la participació socials de les persones, les famílies, les unitats de
+convivència i els grups en situació de risc.
 
-- %�'
-� (����
-)
-�
-�� 
-�*� +��� 
+Prestar serveis d'ajuda a domicili, teleassistència i suport a la unitat familiar o de
+convivència, sens perjudici de les funcions dels serveis sanitaris a domicili.
 
-- ,��� �����
-� 
+Prestar serveis d'intervenció socioeducativa no residencial per a infants i adolescents.
 
-- �-
-�
-� ���� ���� 
-� 
+Orientar l'accés als serveis socials especialitzats, especialment els d'atenció diúrna,
+tecnològica i residencial.
 
-- ��
-��������.����� /01234567�/19142�/3�:1;2<1521:342=�1�>3<=?43=�/3;=�5?;@;3526A=�:B=�9A;43<1C;3=D� 
+Promoure mesures d' inserció social, laboral i educativa.
 
-- �-
-��
+Gestionar prestacions d'urgència social. Promoure mesures d'inserció social, laboral i
+educativa.
 
-���
-�+� 
+m) Aplicar protocols, municipals i en la seva absència el Comarcal, de prevenció i
 
-- �."�����
-)
-����!�� 
-�
-��
-����
+p)
 
+q)
 
-���
-����� 
-��  
-���� 
+d'atenció davant de maltractaments a persones dels col-lectius més vulnerables.
+Gestionar la tramitació de les prestacions econòmiques.
 
-- �#!��
-��%
-��!���
-���!��� !
-���%�."�����
-)
-�� ��!��
-�
-��
-����
+Coordinar-se amb els serveis socials especialitzats, amb els equips professionals dels
+altres sistemes de benestar social, amb les entitats del món associatiu i amb les que
+actuen en l'àmbit dels serveis socials.
 
+Informar a petició de jutges i fiscals sobre la situació personal i familiar de persones
+afectades per causes judicials. Coordinar-se amb els serveis socials especialitzats, amb
+els equips professionals dels altres sistemes de benestar social, amb les entitats del
+món associatiu i amb les que actuen en l'àmbit dels serveis socials.
 
-�� �
-�����
-��  
-���� 
-
-- �.���.�.�4�;06423<51496�/064E?<:1567F�/0191;A1567�6�/3�/1/3=� 3=21/G=26HA3=�HA3�=3<936I64�1�;3=�21=HA3=�/0?</341567�6�>;146E651567�2142�/3;�J?4=3;;� .����-
-
-�&��!
-��.�.��+� ��
-(��K���������� HA3�=?;@;65621�3;�L1C6432�MN5465�/0O=2A/6=�6�P;146E651567�/3�;1�L343<1;6212�/3�J121;A4Q1� ��
-�
-
-�
+Cooperar amb el Consell Comarcal en l'intercanvi d'informació, d'avaluació i de dades
+estadístiques que serveixin a les tasques d'ordenació i planificació tant del Consell
+Comarcal com de la Generalitat, així com facilitar al Consell Comarcal la memòria
+anual, a través del Dossier únic de recollida de dades dels serveis socials municipals
+que sol:licita el Gabinet Tècnic d'Estudis i Planificació de la Generalitat de Catalunya
+dins el termini establert.
 
 <!-- pàgina 9 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+CONSELL COMARCAL
+DEL BERGUEDÀ
 
-- � 
-��� �� � �����
-��� � ! "# $�%&�'( � &� '()*�+)%�#)*,)�# &�(*,-"�#!))"-")($�# &� !)".�!" -)&� % -)�)�# ��%,#)%),�&,-&�# '(# $�/ "&&"�* -�&� /� 0(- ""1� 
+CI Barcelona, 49 3r.
+Telèfon 821 35 53 - Fax 822 09 55
+08600 BERGA
 
-345678�9:;<=<�?@=ABCDECF�?=G�EHDI=DC� 
+r) D'acord amb la normativa vigent, per acomplir amb eficàcia i eficiència de les funcions
+abans esmentades, cal que els equips bàsics disposin del suport administratiu, del
+mitjans materials necessaris i de condicions laborals adequades, vetllant per la seva
+seguretat.
 
-J
-� ��
-KL�
-M�/ )N� 
+Novè.- Causes d'extinció del conveni
 
-- OP�Q)&)"R%)S�# &�* -T,# �# �/)0U%)� 
+Poden ser causes d'extinció d'aquest conveni:
+-La finalització del període de vigència
+-El mutu acord de les parts
 
-- OV&�!("(�%,-#�# �& �*-"� 
+-L' incompliment dels seus pactes, amb denúncia prèvia amb tres mesos d'antelació
+-Per aprovació de modificacions normatives que puguin contradir el present conveni.
 
-- OW��
-����
-X� �� ��
-L� OY -�*-,/%)S�# �!,#)Q)%%),�,-!")/ �'( �*(0()�%,"-#)-� &�*-  "�%,/ )1� 
+Desè.- Seguretat i protecció de dades de caràcter personal
 
-# Z[\678�][^_[`a`�b�c4`[ddbe�f[�faf[\�f[�dagd`[�c[\4hai� 
+Les parts signades es comprometen a complir els requeriments de la normativa vigent en
+matèria de protecció de dades de caràcter personal
 
-P �*-"�)0# � �%,!*-,! " ��%,!*&)-� &�- '( -)! "�# �&�,-!")/�/)0 "� � !"U-)�# �*-," %%)S�# �## �# �%-+%" -�* -,&� 
+Onzè.- Jurisdicció competent
+Les questions litigioses que puguin sorgir de la interpretació i el compliment del conveni seran
 
-# jhk678�l_b\fbddbe�d4mc[`[h`� 
+resoltes per acords de les parts, en el marca de la Comissió de seguiment. En cas contrari, es
+podran sotmetre a la jurisdicció contenciosa administrativa.
 
-P �'n "),�&)")0), �'( �*(0()�,-0)-�# �&�)" -*- "%)S�)� &�%,!*&)! "�# &�%,/ )� -� - ,&" �* -�%,-#�# �& �*-"$� � &�!-%�# �&�o,!))S�# � 0()! "1�V�%�%,"--)$� � *,#-�,"! "- ��&�.(-)#)%%)S�%," %),�#!))"-")/1� 
+Il com a prova de conformitat, les parts signen el present contracte programa.
 
-p�%,!��*-,/�# �%,Q,-!)""$�& �*-"�)0 � &�*-  "�%,"-%" �*-,0-!1� 
+David Font Simon Joan Tor Tomàs
+President del Consell Comarcal Alcalde de l'Ajuntament de
+del Berguedà Gisclareny
 
-� q/)#�r,"��s)!,� � � � � � t,�u,-�u,!+� Y- )# "�# &�o, &&�o,!-%&� **�** � � � v&%&
-�
-�wx�# �� # &�y -0( #+�� � � � � � z)%&- {� 
-
-y -0$�|�# �,/ !- �# �}~�
+Berga, 9 de novembre de 2016

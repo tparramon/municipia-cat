@@ -7,12 +7,10 @@ municipi: "17194"
 titol: "Informació de les campanyes institucionals"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 pagines: 1
-paraules: 110
+paraules: 79
 extraccio: "html"
 motor: "3"
 ---
-Quants diners costen les campanyes institucionals? Aquí trobaràs els costos detallats de cadascuna: les campanyes de publicitat institucional als mitjans de comunicació, dels anuncis així com els convenis i/o acords subscrits.
-
 Consulta aquí la relació de despeses de publicitat que ha tingut l'Ajuntament de Susqueda
 
 2025

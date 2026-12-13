@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
 pagines: 1
-paraules: 58
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 12.
-
-- Patrimoni
-
-- Administració de béns i drets
-
-Vols saber com es gestiona el patrimoni d'aquest ens? Aquí hi trobaràs especificats tots els béns, classificats i amb les seves operacions (ja siguin compra, venda, arrendament, etc.) detallades. També hi trobaràs l'import d'aquestes operacions.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

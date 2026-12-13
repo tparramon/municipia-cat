@@ -7,12 +7,10 @@ municipi: "25031"
 titol: "Avaluacions de les polítiques públiques"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques"
 pagines: 1
-paraules: 47
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-Estan ben valorades les polítiques públiques? Si l'ens ha dut a terme alguna iniciativa per poder-ho saber, aquest és el lloc on en trobaràs els resultats.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/arres/indicadors-de-transparencia)
 
 Dades que evaluen aspectes del l'Ajuntament d'Arres

@@ -7,7 +7,7 @@ municipi: "25089"
 titol: "Avaluacions de les polítiques públiques"
 url: "https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques"
 pagines: 1
-paraules: 48
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,9 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Acció i òrgans de govern
-
-- Polítiques i programes de govern
-
-Estan ben valorades les polítiques públiques? Si l'ens ha dut a terme alguna iniciativa per poder-ho saber, aquest és el lloc on en trobaràs els resultats.

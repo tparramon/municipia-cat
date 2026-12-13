@@ -7,19 +7,10 @@ municipi: "25085"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
 pagines: 1
-paraules: 162
+paraules: 87
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 17.
-
-- Acció i òrgans de govern
-
-- Ple
-
-La majoria de les decisions més rellevants que es porten a terme en un ens es prenen a les sessions plenàries, ja que el Ple és l'òrgan de màxima representació política de la ciutadania. Aquí hi ha tots els documents que deixen constància de la presa de decisions que tenen lloc en el marc d'aquestes reunions, això sí, sense dades de caràcter personal.
-
 ACTES 2021
 
 [Núm: 1/2021 20 de gener de 2021](https://seu-e.cat/documents/1241843/0/ACTA+1+PEU+20.01.2021.pdf/83848057-98ab-4526-8158-d2482b524b1e)

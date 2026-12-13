@@ -7,19 +7,10 @@ municipi: "43122"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 pagines: 1
-paraules: 78
+paraules: 48
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-En aquest espai hi trobaràs la informació relativa als estats trimestrals d'execució dels pressupostos anuals de l'ens.
-
 - [Descarrega Execucions trimestrals. Trimestre 1. Exercici 2021](https://seu-e.cat/documents/2872209/14890864/Execucions+trimestrals.+Trimestre+1.+Exercici+2021/0f9777a9-5a69-4729-8f56-5eba479dffdf)
 
 - [Descarrega Execucions trimestrals. Trimestre 1. Exercici 2022](https://seu-e.cat/documents/2872209/14890864/Execucions+trimestrals.+Trimestre+1.+Exercici+2022/c8d5be72-172f-419d-94fc-ce29085785bf)

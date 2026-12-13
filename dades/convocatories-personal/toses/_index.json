@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "17201",
+  "nom": "Toses",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.toses.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/toses/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2024-683dc0",
+   "titol": "1 plaça d'Oficial de 1a de manteniment",
+   "data": "2024-12-10",
+   "url": "https://cido.diba.cat/oposicions/18743547",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/236/2024236010640.pdf",
+   "fitxer": "documents/CP-2024-683dc0.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "d4aaaa51f5c162cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-e35f48",
+   "titol": "1 plaça d'Auxiliar administratiu de Secretaria",
+   "data": "2024-12-10",
+   "url": "https://cido.diba.cat/oposicions/18743487",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/236/2024236010640.pdf",
+   "fitxer": "documents/CP-2024-e35f48.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "d4aaaa51f5c162cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-01f3ac",
+   "titol": "1 plaça d'Arquitecte tècnic",
+   "data": "2024-12-10",
+   "url": "https://cido.diba.cat/oposicions/18554516",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/236/2024236010640.pdf",
+   "fitxer": "documents/CP-2024-01f3ac.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "d4aaaa51f5c162cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2016-1447f7",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2016-10-04",
+   "url": "https://cido.diba.cat/oposicions/6571773",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/183/201618307887.pdf",
+   "fitxer": "documents/CP-2016-1447f7.md",
+   "pagines": 6,
+   "paraules": 3590,
+   "sha256": "29cf4dcfb486a492",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}

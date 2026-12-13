@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25094",
+  "nom": "Foradada",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://www.foradada.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2020-9c355b",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Foradada, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Foradada en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1204/2020_5_1204_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1204/2020_5_1204_0.pdf",
+   "fitxer": "documents/CVL-2020-9c355b.md",
+   "pagines": 8,
+   "paraules": 4222,
+   "sha256": "01c258e085004898",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-31100c",
+   "titol": "Conveni de col·laboració entre el Servei Català de Trànsit i l'Ajuntament de Foradada sobre l'assumpció de les facultats de denúncia i sanció per infraccions a normes de circulació en vies urbanes.",
+   "data": "2020-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_0155/2020_5_0155_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_0155/2020_5_0155_0.pdf",
+   "fitxer": "documents/CVL-2020-31100c.md",
+   "pagines": 5,
+   "paraules": 1815,
+   "sha256": "fb3ff546b8adaa88",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}

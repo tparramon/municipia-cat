@@ -7,12 +7,10 @@ municipi: "08017"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
 pagines: 1
-paraules: 219
+paraules: 197
 extraccio: "html"
 motor: "3"
 ---
-Tens dubtes sobre els teus impostos? Consulta aquí les normes tributàries locals que regulen els preus públics, les taxes i les prestacions.
-
 - [Descarrega Impost Béns Immobles](https://seu-e.cat/documents/1953261/14827760/Impost+B%C3%A9ns+Immobles/270ec687-092f-4dea-9aa0-0b217b61c674)
 
 - [Descarrega Impost Activitat Econòmica](https://seu-e.cat/documents/1953261/14827760/Impost+Activitat+Econ%C3%B2mica/79703ca2-eb4b-4d01-839e-63b92932b218)

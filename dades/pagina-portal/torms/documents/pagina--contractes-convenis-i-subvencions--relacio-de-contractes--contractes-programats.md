@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Contractes programats"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats"
 pagines: 1
-paraules: 28
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,9 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Organització i gestió administrativa
-
-- Contractació administrativa
-
-En aquest apartat trobaràs el detall sobre els contractes que l'ens tingui programats.

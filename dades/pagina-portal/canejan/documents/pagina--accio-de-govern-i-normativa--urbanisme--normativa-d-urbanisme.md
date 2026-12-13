@@ -7,19 +7,10 @@ municipi: "25063"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 pagines: 1
-paraules: 54
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 60, 61.
-
-- Urbanisme, obres i mobilitat
-
-- Planejament urbanístic
-
-Vols conèixer les normes vigents en matèria urbanística que segueix l'ens? Aquest és el lloc des d'on pots consultar-les.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/canejan/indicadors-de-transparencia)
 
 Dades que evaluen aspectes de l'Ajuntament de Canejan

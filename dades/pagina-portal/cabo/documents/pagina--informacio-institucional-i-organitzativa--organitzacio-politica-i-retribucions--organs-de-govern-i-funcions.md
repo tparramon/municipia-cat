@@ -7,17 +7,10 @@ municipi: "25061"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 pagines: 1
-paraules: 187
+paraules: 155
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Acció i òrgans de govern
-
-En aquest apartat trobaràs la descripció dels òrgans de govern de l’ens, quines competències tenen cadascun d'ells i qui en forma part.
-
 Els òrgans de govern de l'Ajuntament de Cabó son:
 
 El Ple : Les seves funcions bàsiques són les descrites a l'article 52 del Decret legilatiu 2/2003 pel qual s'aprova el text refós de la Llei municipal i de Règim local de Catalunya.

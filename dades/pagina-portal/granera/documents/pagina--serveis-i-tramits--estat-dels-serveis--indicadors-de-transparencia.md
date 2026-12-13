@@ -7,12 +7,10 @@ municipi: "08095"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 pagines: 1
-paraules: 266
+paraules: 254
 extraccio: "html"
 motor: "3"
 ---
-En aquest apartat trobareu els indicadors que reflecteixen la transparència de l'ens.
-
 El Segell amb el qual la Universitat Autònoma de Barcelona (UAB) avalua anualment la informació pública que es comunica als webs corporatius dels ajuntaments catalans que voluntàriament se sotmeten a l’escrutini d’experts. Consulta els resultats dels últims anys:
 
 Informe de resultats 2024 : 17,31%

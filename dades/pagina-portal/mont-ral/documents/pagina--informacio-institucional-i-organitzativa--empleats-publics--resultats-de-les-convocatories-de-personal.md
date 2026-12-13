@@ -7,12 +7,10 @@ municipi: "43091"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
 pagines: 1
-paraules: 891
+paraules: 810
 extraccio: "html"
 motor: "3"
 ---
-En quin punt es troben els processos de selecció de personal? Aquí pots trobar-hi tota la informació relacionada.
-
 ACTA DE CONSTITUCIÓ DEL TRIBUNAL I REALITZACIÓ DEL PROCÉS SELECTIU PER A LA CONSTITUCIÓ D’UNA BOSA DE TREBALL DE FUNCIONARI INTERI, D’ADMINISTRATIU/IVA, PER CONCURS OPOSICIÓ DE L’AJUNTAMENT DE MONT-RAL.
 
 A la seu de l’Ajuntament de Mont-ral, a les 8.30h, del dia 7 de setembre de 2023, reunits el Tribunal qualificador de la convocatòria del procés per constituir una borsa de treball de personal funcionari interí, amb denominació d’administratiu/va, subgrup C1, mitjançant concurs-oposició, que té la composició següent:
@@ -55,36 +53,21 @@ A les 11.05 finalitza la prova de coneixements teòrics. El Tribunal es reuneix 
 
 Aspirants
 
-|
- |
-
 Puntuació
 
 Ribé Canyellas, Meritxell
-
-|
- |
 
 6,5
 
 Conde Juncosa, Maria Rosa
 
-|
- |
-
 5,0
 
 Medina Carmona, Francesca
 
-|
- |
-
 NO APTE
 
 De la Peña Manjón, Juan Antonio
-
-|
- |
 
 NO APTE
 
@@ -102,22 +85,13 @@ A les 13.15h finalitza la prova de coneixements pràctics. El Tribunal es reunei
 
 Aspirants
 
-|
- |
-
 Puntuació
 
 Ribé Canyellas, Meritxell
 
-|
- |
-
 5,32
 
 Conde Juncosa, Maria Rosa
-
-|
- |
 
 6,78
 
@@ -125,22 +99,13 @@ L’òrgan tècnic de selecció acorda aprovar i fer públiques les qualificacio
 
 Aspirants
 
-|
- |
-
 Puntuació total fase d’oposició
 
 Ribé Canyellas, Meritxell
 
-|
- |
-
 11,82
 
 Conde Juncosa, Maria Rosa
-
-|
- |
 
 11,78
 
@@ -154,82 +119,27 @@ El resultat total, de la fase de concurs, és el següent:
 
 Aspirants
 
-|
- |
-
 Entrevista
-
-|
- |
 
 Experiència laboral
 
-|
- |
-
 Formació
 
-|
- |
-
 Titulació superior
-
-|
- |
 
 TOTAL
 
 Conde Juncosa, Maria Rosa
 
-|
- |
-
 1,75
-
-|
- |
-
-0
-
-|
- |
-
-0
-
-|
- |
-
-0
-
-|
- |
 
 1,75
 
 Ribé Canyellas, Meritxell
 
-|
- |
-
 2,25
 
-|
- |
-
-0
-
-|
- |
-
 0,40
-
-|
- |
-
-0
-
-|
- |
 
 2,65
 
@@ -241,22 +151,13 @@ Atesa la puntuació global obtinguda pels aspirants en el procés selectiu, el T
 
 Aspirants
 
-|
- |
-
 Puntuació
 
 Ribé Canyellas, Meritxell
 
-|
- |
-
 14,47
 
 Conde Juncosa, Maria Rosa
-
-|
- |
 
 13,53
 

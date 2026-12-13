@@ -7,12 +7,10 @@ municipi: "25247"
 titol: "Suggeriments, queixes i propostes"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
 pagines: 1
-paraules: 32
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-Vols fer-nos arribar alguna queixa? Has pensat propostes o suggeriments que consideres adients plantejar-nos perquè puguem millorar? Aquí t'indiquem com fer-ho.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

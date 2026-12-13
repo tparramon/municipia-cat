@@ -12,1293 +12,882 @@ font:
   pagines_text: 16
   pagines: 16
   sha256: "4acfcd901590e65c"
-  extraccio: "text-natiu"
+  extraccio: "ocr"
 ---
-
 <!-- pàgina 1 -->
 
-<!-- Start of picture text -->
-�<br><!-- End of picture text -->
+ajuntament de
 
- 
-��
- ������ ����� � �� 
-�� � 
+Capolat
 
-## �
-�� 
+Diputació
+Barcelona
 
-!"#$�%�&"'#%()*"+�,-.,-/-01232�.-,�4546478�9,8�:;/-.�",<720=�>20/; <mark>+�<.?121</mark> � <mark>.,-/<3-01�3-�45@,-2�3500;A2B<C+�D;A-,0/�(;B24/�<�#;E-/<C�!-,,<1;,<24</mark> �3-�42�<.?12B<C�3-� &2,B-4;02�2//</1<1�.-,�42�9, 2+�9-B,-1I,<2�3-4-J2328� 
+CONVENI-TIPUS SOBRE L'ASSUMPCIÓ DE LA GESTIÓ INFORMATITZADA DEL
+PADRÓ D'HABITANTS DELS ENS LOCALS (AGIPH) PER LA DIPUTACIÓ DE
+BARCELONA.
 
-2+�9-B,-1I,<2�3-4-J2328� 
+ENTITATS QUE INTERVENEN
 
-": *!">%*!�%�#")("!+�,-.,-/-0121�.-,�45"4B243-�46478�9,8�:;/-.�>2,<2�>;/;44�9201+� 2//</1<1�.-,�42�9, �9-B,-1I,<2�3-�45"H?0127-018� 
+DIPUTACIÓ DE BARCELONA, representada per l'Il-im. Sr. Josep Arimany Manso, Diputat
+president de l'Àrea d'Innovació, Governs Locals i Cohesió Territorial de la Diputació de
+Barcelona assistit per la Sr a, Secretària delegada.
 
-## ���
-��� 
+AJUNTAMENT DE CAPOLAT, representat per l'Alcalde ll-Iim. Sr. Josep Maria Mosoll Sant,
+assistit per la Sr Secretària de l'Ajuntament.
 
-%4�,-.,-/-01201�3-�42�<.?12B<C�3-�&2,B-4;02+�.-,�A<,1?1�3-�452.4<B2B<C�3-�452.2,121�M8N8M8-O�3-� 42�'-P;/2�NQRSRS+�/;T,-�0;7-027-01/�<�3-4-J2B<C�3-�B;7.-1U0B<-/�<�21,<T?B<;0/�3-4/� V,J20/�3-�42�<.?12B<C+�3<P-,-01/�3-4�4-+�2.,;A232�.-,�3-B,-1�3-�42�,-/<3U0B<2�3-�42� <.?12B<C�3-�&2,B-4;02+�0F78�NMWSSQNX+�3-�NW�3-�3-/-7T,-�3-�RSNX+�<�.?T4<B232�24�&)&� 3-�NX�3-�3-/-7T,-�3-�RSNX8� 
+ACTUEN
 
-%4�,-.,-/-01201�3-�45"H?0127-01�3-�#2.;421+�.-,�A<,1?1�3-�4-/�P?0B<;0/�21,<T?Y3-/�.-,�42� 4-J</42B<C8� 
+El representant de la Diputació de Barcelona, per virtut de l'aplicació de l'apartat 4.1.4.e) de
+la Refosa 1/2020, sobre nomenaments i delegació de competències i atribucions dels
+òrgans de la Diputació, diferents del Ple, aprovada per decret de la Presidència de la
+Diputació de Barcelona, núm. 14600/19, de 16 de desembre de 2019, i publicada al BOPB
+de 19 de desembre de 2019.
 
-(-/�.2,1/�-/�,-B;0-<Z-0�7F1?27-01�42�K?24<121�27T�K?U�B232/B?02�<01-,AL+�2<Z[�B;7� B2.2B<121�4-J24�/?P<B<-01�.-,�2�4521;,J27-01�352K?-/1�#;0A-0<+�<�2�45-P-B1-� 
+El representant de l'Ajuntament de Capolat, per virtut de les funcions atribuides per la
+legislació.
 
-## �\� ����� 
+Les parts es reconeixen mútuament la qualitat amb què cadascuna intervé, així com
+capacitat legal suficient per a l'atorgament d'aquest Conveni, i a l'efecte
 
-## � ]� 
+EXPOSEN
 
-## ^�^�_`abcd^efg�hi�d ]� 
+. ANTECEDENTS:
 
-(2�#;7<//<C�3-�D;A-,0�3-�42�<.?12B<C�3-�&2,B-4;02�j2B1?247-01+�3-0;7<0232�:?012�3-� D;A-,0O+�-0�/-//<C�3-�3212�RW�3-�H?0=�3-�NXXk+�A2�2.,;A2,�?0�#;0A-0<l1<.?/�K?-�2,1<B?42A2� H?,[3<B27-01�45-0B;72032�3-�J-/1<C�3-�45"Dm�j"//?7.B<C�3-�42�D-/1<C�0P;,721<1n232�3-4� 23,C�35m2T<1201/�3-4/�-0/�4;B24/O+�.?T4<B21�24�&)&�0F7-,;�NWX�3-�NW�3-�H?4<;4�3-�NXXk8� 
+a) La formulació de l'AGIPH:
+La Comissió de Govern de la Diputació de Barcelona (actualment, denominada Junta de
+Govern), en sessió de data 26 de juny de 1997, va aprovar un Conveni-tipus que articulava
+jurídicament l'encomanda de gestió de l'AGIPH (Assumpció de la Gestió Informatitzada del
+Padró d'Habitants dels ens locals), publicat al BOPB número 169 de 16 de juliol de 1997.
 
-"K?-/12�2//?7.B<C�3-�J-/1<C�-/�A2�T2/2,�-0�-4/�P;027-01/�H?,[3<B/�/-Jo-01/p� 
+Aquesta assumpció de gestió es va basar en els fonaments jurídics seguents:
 
-z �|�¡| �¢| �£|{�¤�¡|�¥|�{�¦z||�¡| 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-qrstuv�x
+Pàgina 1
 
 <!-- pàgina 2 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-- �� 
-�����
-��
-���
-����� ��������
-�
-� 
-!���"�� ���
-#!��$��#
-�� 
+Diputació
+Barcelona
 
-- ���
-��&�'
-���
-��  (�����
+i. En l'exercici de les competències de cooperació local establert en els articles 31 i 36 de
+la LBRL, en base als quals, la Diputació presta suport jurídic, tècnic i econòmic als
+municipis de la província en àmbits molt diversos.
 
+i. En la concreció d'aquestes funcions genèriques d'assistència i cooperació local
+mitjançant el que disposa el darrer paràgraf de l'article 17.1 de la LBRL que va ser
+introduit per la L 4/1996, de 10 de gener, i que estableix el seguent:
 
-�
-$'
-&��
-�)�����#�
-� 
-*�
-���+,--��.��'
-��� ��'/0� 
+"La gestión del Padrón municipal se llevarà por los Ayuntamientos con medios
+informàticos. Las Diputaciones Provinciales, Cabildos y Consejos insulares asumiràn la
+gestión informatizada de los padrones de los municipios que, por su insuficiente
+capacidad económica y de gestión, no puedan mantener los datos de forma
+automatizada."
 
-�123�456789:�;5<�=3;>9:�?@:8A8B3<�65�<<5C3>D�BE>�<E6�FG@:73?85:7E6�AE:�?5;8E6� 8:HE>?D78AE6I�236�J8B@73A8E:56�=>EC8:A83<56K�L3M8<;E6�G�LE:65NE6�8:6@<3>56�36@?8>D:�<3� 456789:�8:HE>?378O3;3�;5�<E6�B3;>E:56�;5�<E6�?@:8A8B8E6�P@5K�BE>�6@�8:6@H8A85:75� A3B3A8;3;�5AE:9?8A3�G�;5�456789:K�:E�B@5;3:�?3:75:5>�<E6�;37E6�;5�HE>?3� 3@7E?378O3;3IQ� 
+L'esmentada assumpció de la gestió informatitzada del Padró d'habitants formulada per la
+LBRL comportava que la Diputació de Barcelona hagués de posar a disposició dels ens
+locals els mitjans adients per dur a terme totes actuacions necessàries per fer-la efectiva,
+per això, es va considerar que l'institut jurídic més adient per subsumir aquesta funció de
+l'AGIPH era l'encomanda de gestió, prevista a l'anterior Llei estatal 30/1992, de 26 de
+novembre (de règim jurídic de les administracions públiques i del procediment administratiu
+comú), actualment, derogada per la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector
+públic,
 
-����'�&
-R��S
-�T�&
-�
-�� �
-#�����
-�T'U��
-����� �� ��
-�
-��
-���$
-�
-�&
-V�&#� 
-� "��#�
+Així, l'encomanda de gestió suposa, en aquest cas, la realització d'activitats de caràcter
+material o tècnic de la competència d'una entitat local (el municipi, en relació amb el padró
+d'habitants) que s'encomana a una altra Administració (la Diputació de Barcelona), per
+raons d'eficàcia o quan no es disposin els mitjans idonis per al seu exercici.
 
-��� 
-!�U��
-�
-��&�� WXYSZ�
-���'�
-#��
+Atesa la incidència en matèria de protecció de dades de caràcter personal, durant els
+treballs preparatoris de l'AGIPH es van demanar els informes seguents:
 
-���.,--[��[�� #
-�\�
-'� 
-!���
-�]���
-�
-� ]^_��
-'�
-���+.,[.`��
-��
-'� 
-!��
-� ]� 
+- A l'Agència de Protecció de Dades: va emetre informe en data 27 d'abril de 1997
+concloent que el Conveni es troba legalment emparat per les normes aplicables i no
+vulnera l'establert per la LO 5/1992 i en la Directiva 95/46/CE.
 
-W !���'������
-R�#��
-$
-� 
-���������\���
-���
-� T^�����
-�W
-�\���
-^�
-� �&$������� ��
-��� 
-�� 
+- —Al "Consejo de Empadronamiento", formulada sol:licitud d'informe a l'Institut
+Nacional d'Estadística, aquest es va trametre al Consejo de Empadronamiento. La
 
-W����
-��
-����
-$
-�
-�
-�� 
-�
+Comissió permanent d'aquest Consell, en data 19 de juny de 1997, es va
+manifestar de manera favorable al Conveni-tipus.
 
+Dit Conveni-tipus aprovat va servir de base per formalitzar els convenis específics amb tots
+els ajuntaments que han encomanat la gestió del padró a la Diputació de Barcelona.
 
-��WXYSZ��#�
-��&
-�'/0� 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-- V�W�W'��S
-��0�#�
-�&
-���[)�
-��--)� ���a#��
-�'�
-�
-��
-���� #
-�
-�
-��b�`,--[����
-#�-`,+,a� 
-
-- V�W�ca ��
-d_�&
-�e�&
-��Y� f�!���#�
-
-��a ��
-�� a�
-��a���-�� g��--)��#� &
-��
-�&#
-��a#V�� 
-
-�a#V�
-#�#�
-#
-���
-�&
-R
-��#�!&��� � ��T���'��
-�����
-� 
-
-q|xv�sw}�vv|ys|}v�syv�srv��|s}�}xs|}�rv�qysws}�vv|ys| 
-
-hijklm�o
+Pàgina 2
 
 <!-- pàgina 3 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-## � 
+Diputació
+Barcelona
 
-���� 
+b) Modificacions posteriors del Conveni-tipus:
 
-���� !"#��$$$�%&'�('")*+�)�,)*�-#./*+�01$$$2��3#&++*4�� 5 ��6#/+#�3# &)2�)�7')�#&.8�)9#*&#�,)*�01$$:2��:$�9&+'"#2�� ;.')+*4�)�#+!�'&!*<��) � ��+#/+#�(# &)�=,-;>?5@A�� 
+En data 14 de desembre de 1999 fou publicada la Llei Orgànica 15/1999, de Protecció de
+Dades de Caràcter Personal, la qual derogava l'anterior Llei 5/1992, de 29 d'octubre, de
+Regulació del tractament automatitzat de les dades de caràcter personal (LORTAD).
 
-3#�+&#��6&!*  *4��B&8#2���:$��!#C��:DD2� �!&*%*+�)�+&8*E *(' �=?BF3G@2�+&+#!��)� '" *'+*4��) �+*+*& ��)�,)*�-#./*+�01$$:�(#� ) �#%#H+* ��)�,)*�-#./*+�01$$$A� 
+Per acord de Comissió de Govern, de data 29 de març de 2001, es modifica el conveni-
+tipus (AGIPH), concretament en la substitució de les citacions a la Llei Orgànica 5/1992 per
+les referències a la Llei Orgànica 15/1999.
 
-3& #*&#!2�)9#��8*.&#�)�;*)�5+#�I:D1:DDI2��I�� !"#2�7'� (#&88�)�;.)!�� 8&)'(!��)�,)*�-#./*+�01$$$2��J��  !"#2��3#&++*4��5 �=,-35@2�8�%#�+  /#*�'�+')*<+*4�)�6&8*E *(' �(#&8���:$��!#C��:DD2�(#�)�9(#E)&�) �#7'#*! ��)�&8� &#!*82�*��+&+#2�(#�*#&'*#�).' �+8* ��) �#/!* �)�(#&+*!� 9(#&8+*4��+#+*4�&�!&*%*++*4�)�%*K#�(#�(#��)9?L'!2�*�)�('")*++*4� 97' �+&#A� 
+Posteriorment, l'entrada en vigor del Reial Decret 1720/2007, de 17 de desembre, que
+aprovava el Reglament de desenvolupament de la Llei Orgànica 15/1999, de 13 de
+desembre, de Protecció de Dades (LOPD), va fer necessària una actualització del Conveni-
+tipus aprovat en data 29 de març de 2001, per tal d'adaptar-lo als requeriments de la nova
+normativa, i en concret, per introduir alguns canvis en els tràmits del procediment
+d'aprovació de creació o modificació del fitxer per part de l'Ajuntament, i la publicació
+d'aquest acord.
 
-�+& 7MH+*2�(#�+&#��)�N'��B&8#�����!#C��:DD2�)9 !� +&8*E*(' � �8�7'#�) �&' �#7'#*! �L'#O*+ �*!(&  �(#�*�&#!*8� #)+*&�!"�)�(#&++*4�� ��+#/+#�(# &)A�?7' �+')*<+*4�%&'� ('")*+�)�P-3P�Q!#&�IR2�?K�F2���JD��!#��:DDA� 
+En conseqúència, per acord de la Junta de Govern de data 11 de març de 2010, l'esmentat
+conveni-tipus es va adequar als nous requeriments jurídics imposats per dita normativa
+relacionada amb la protecció de dades de caràcter personal. Aquesta actualització fou
+publicada al BOPB número 76, Annex I, de data 30 de mar de 2010.
 
-## SST� UVWXSYSZS[�\]ZXVZ^SX_ZS[�\`^�abc`bS�XSdVW� 
+Il. JUSTIFICACIÓ D'ACTUALITZACIÓ DEL CONVENI TIPUS:
 
-��:I�9"#*)��:DR2�8� #�(#&8�)�;.)!�=e@�:DR1RI$�)�3#)!� '#&('�*�)�6& ))2�#)*'��)�(#&++*4��) �(# & �%O *7' ��))f�7'�# (+�)� #+!��) � 8 � �(# &) �*��)�))*'#�+*#+')+*4�97'  � �=;B35@� =5-e����!*.��:DR@A� 
+En data 27 d'abril de 2016, va ser aprovat el Reglament (UE) 2016/679 del Parlament
+Europeu i del Consell, relatiu a la protecció de les persones físiques en allò que respecta al
+tractament de les seves dades personals i a la lliure circulació d'aquestes dades (RGPD)
+(DOUE de 4 de maig de 2016).
 
-?7' �&8�#.')+*42�7'�(#�(#*!#�8.� �%��#8g �h'�#.)!�'#&('2� # ')�9&")*.�+&!()*!�(#�) �  �!!"# � �)�:0��!*.��:Di�*�#&.� )�5*#+*8�$01R16�7'�8�&#�))&+2�!*LC�)� 8�# (& *+*4��)9&#!� (j&)2��)9 !�,-35A�� 
+Aquesta nova regulació, que per primera vegada es fa a través d'un reglament europeu,
+resulta d'obligat compliment per als Estats membres des del 25 de maig de 2018 i deroga
+la Directiva 95/46/CE que va donar lloc, mitjançant la seva transposició a l'ordenament
+espanyol, a l'esmentada LOPD.
 
-58��)�+  *�9(#�)�#� (j&)�)�!&)� ")#�()�;B352�)� (#&((  �I�� !"#��:Di�8�##��8*.&#�)�&8�,)*�-#./*+�J1:Di2��0� � !"#2��3#&++*4�� �(# &) �*�.#*�) �# �*.*) A� 
+Davant de la necessitat d'adaptar el dret espanyol al model establert pel RGPD, el
+proppassat 7 de desembre de 2018 va entrar en vigor la nova Llei Orgànica 3/2018, de 5
+de desembre, de Protecció de dades personals i garantia dels drets digitals.
 
-?7' �,)*�+&!()!2�+)#*%*+�*� 8&)'(�).' � (+ ��.#�#))8/+*�� )�(#&++*4�� ��+#/+#�(# &)2�� �)�('��8* �) �# ��) � (# & �+&!��) �&")*.+*& ��) �(# & �*�* �7'�#+� ��+#/+#� (# &)�*�#&.�)9#*&#�,)*�-#./*+�01$$$2��J�� !"#2��3#&++*4��  ��+#/+#�(# &)A�� 
+Aquesta Llei complementa, clarifica i desenvolupa alguns aspectes de gran rellevància en
+la protecció de dades de caràcter personal, tant des del punt de vista dels drets de les
+persones com de les obligacions de les persones i entitats que tracten dades de caràcter
+personal i deroga l'anterior Llei Orgànica 15/1999, de 13 de desembre, de Protecció de
+dades de caràcter personal.
 
-t{y�vz�yy|vy�v|y�vuy��v�{v�uy� t|vzv�yy|v 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-klmnop�r
+Pàgina 3
 
 <!-- pàgina 4 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-�� 
- ��������� � ��� � �  � �
-� �������� �������
-� ��� � ������ ��� �� �� �  ��� ������!� �"#� �
-$%&'(���
-)�*+,+�� 
+Diputació
+Barcelona
 
-$-��� ��� ��.��/��� � �!�� ���������� 
-�� � � �0������� �' �� 
+En principi, d'acord amb el que es preveu a la clàusula desena del conveni anterior,
+aquestes modificacions derivades de l'aplicació de la normativa vigent, la Diputació les ha
+dut a terme automàticament. No obstant això, s'ha considerat que aquesta modificació
+normativa afecta substancialment a les obligacions dels responsables i dels encarregats
+dels tractaments de dades i això és el que fa necessari una actualització del Conveni-tipus
+de l'AGIPH, aprovat a l'any 2010.
 
-## 2223� 4567892:8�8;<2=8><?� 
+Així mateix, existeixen també altres raons de caràcter tècnic que justifiquen la necessitat de
+dita actualització, com és el canvi en el programari i en els sistemes d'interoperabilitat entre
+les diferents administracions públiques que hi participen en la gestió del Padró.
 
-��� � 
-@� 
+III. NORMATIVA APLICABLE
 
-- #�A��BC*+,D� �E� � � �'� � �'��� � � �FAG'%H�FIG�0�*JK� �L� � � �*+,DH� 
+En relació al padró d'habitants:
 
-- #�M�FNH�*+,LCLOJ� �'��� �"� �*O� 
-��� �� ���-������� ��� ������� 
-�  �FM%'H�FGN� �K� �� �*+,LH� 
+- — Llei orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i garantia
+dels drets digitals (LOPDGDD) (BOE número 294, de 6 de desembre de 2018).
 
-- #�M�� �'���P� ����� �M�,LJ+C,JDL� 
-,,� �/��� � ��P-�&&�  ��M� *L,*C,JJL� �*+� � �FIG�0�,K� �,L� �� �,JJOH� 
+- — Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril, relatiu a
+la protecció de les persones físiques en allò que respecta al tractament de les seves
+dades personals i a la lliure circulació d'aquestes dades (RGPD) (DOUE de 4 de maig
+de 2016)
 
-- #�M� �,L� �Q� �*+,E� ��R������� M� �B+� �� �*+,E� ��' .� �
-&��  -�� ���%� �" � �".��� "�$����A���.�� $/��� � ��FIG�0�O,� �*K� �Q� � *+,E� 
+- — Reglament estatal de Població i Demarcació Territorial de les Entitats locals, aprovat
+pel RD 1690/1986, d'11 de juliol, segons la redacció del seu Títol II disposada pel RD
+2612/1996, de 20 de desembre (BOE número. 14, del 16 de gener de 1997).
 
-- #�M��BC*+,+�D� ������
-�� �R� �
-� �
-$ ��FIG�0�*E� �*J� ��� �*+,+H� 
+- — Resolució de 16 de març de 2015, de la Subsecretaria, per la que es publica la
+Resolució de 30 de gener de 2015, de la Presidència de l'Institut Nacional
+d'Estadística i de la Direcció General de Coordinació de Competències amb les
+Comunitats Autònomes i les Entitats Locals, sobre instruccions tècniques als
+Ajuntaments sobre gestió del padró municipal (BOE número. 71, de 24 de març de
+2015.
 
-- #�$������ 
-� 
+- — Reial Decret 3/2010, 8 de gener, pel que es regula l'Esquema Nacional de Seguretat
+en l'àmbit de l'Administració Electrònica (BOE núm. 25, de 29 de gener de 2010).
 
-S��
- � �@� 
+- — Altra normativa sectorial que pugui resultar d'aplicació.
 
-- #�A�K+C*+,D� 
-,� 
-� �.�/- � ��0�F�,,H� 
+Quant a l'encomanda de gestió:
 
-]hdb{�}_ci{�bybh{e_hib{�_eb}�xy_^b}�}�h|_i�id{{_hi�^b�y]e_c_iy�bybh{e_h 
+- — Llei 40/2018, d'1 d'octubre, de règim jurídic del sector públic (article 11).
 
-TUVWXY�[
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
+
+Pàgina 4
 
 <!-- pàgina 5 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-- �� 
-�������������   �� ! ��!" � 
+Diputació
+Barcelona
 
-#�$�%���&��'(')� 
+- — Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local (LBRL) (article 17.1,
+31 i 36).
 
-- �� 
-* +��
-����,'&'�-���'%.�&/�� '�('�� + � 
+Pel que fa a la publicitat del conveni:
 
-- �'��(��(��'��012�&(�&�3� 
- 
+- — Llei 19/2014, de 29 de desembre, de Transparència, accés a la informació pública i
+bon govern (article 14).
 
-�� !��4'5 ��!*
-� 
+- e Reglament d'obres, activitats i serveis dels ens locals (ROAS), aprovat pel Decret
+179/1995, de 13 de juny. (article 309)
 
-## 789� :;<=>?�:><@A:A?�7�A=BC7A?�DEF�G:E=:H�>F�?FIE7=J?F9� 
+IV. ACORDS ADOPTATS I TRÀMITS QUE HAURAN DE SEGUIR-SE.
+a) Per part de la Diputació:
 
-- �#�&���3&.)� 
+1) Aprovació de l'actualització de les actuacions d'assistència i cooperació local, que
+es concreten en l'assumpció de la gestió informatitzada del padró d'habitants dels
+ens locals (AGIPH) i en la formalització de l'encomanda de gestió.
 
-   - �1&(.��K.���'�'��&.��$� �''�'�&.���.�'%K��&.�L'�� '��1MN#O��'��%K.��''��. � 
+2) Aprovació del Conveni-tipus actualitzat i la seva publicació al Butlletí Oficial de la
+Província de Barcelona.
 
-   - �1&(.��P'('&�K���(�&.��Q�0%��� #(Q'��' � 
+b) Per part de l'Ajuntament:
 
-- �#�&��14'')� 
+1) Aprovació de l'encomanda de gestió en favor de la Diputació i del conveni a
+formalitzar d'acord amb el conveni-tipus actualitzat per la Diputació.
+2) Comunicació a la Diputació d'aquesta aprovació.
 
-   - �1&(.��''��.�'�%(���3&.���'('�� %K����'('&�K�&��3&. � 
+c) Actuacions posteriors:
 
-   - �P'.���3&.�$�&(. � 
+1) Signatura del Conveni entre la Diputació i l'Ajuntament que encomana.
 
-- �1'�&)� 
+2) L'Ajuntament haurà de trametre el Conveni formalitzat al registre de convenis de
+col-laboració i cooperació de la Generalitat de Catalunya.
 
-   - �2'��P'('�'��3&.��14''�$�'' � 
+3) Sol:licitud d'alta a l'eina IDA Padrón de l'INE per part de Diputació de Barcelona,
+en el seu cas.
 
-   - �14''�LR����P'('�%K����'('�� S.��&.���M'��P'5 � 
+4) Designació de l'interlocutor operatiu, que serà format i que tindrà els drets i
+accessos corresponents per dur a terme les obligacions que corresponen a l'ens.
 
-   - !�2S���'�N31T#.'��NUV�&�&��3&.��'� '��� � 
+5) Migració de les dades de la base de dades municipals a la de Diputació de
+Barcelona, en el seu cas.
 
-   - +��3'.���'�&�$�R�%���$�'R���� �&''�&�����'�$�&''��' � 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-   - �W.���������'&����3&.�� '�'��� � 
-
-alhf�cgm�f}fliclmf�cif�|}cbf��lcm�mhclm�bf�}aicgcm}�f}flicl 
-
-XYZ[\]�_
+Pàgina 5
 
 <!-- pàgina 6 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-## � 
+Diputació
+Barcelona
 
-� �
+V. ACTUALITZACIÓ DEL CONVENI-TIPUS
 
-� 
+La Diputació de Barcelona aprovà per Acord de Ple, de data 31 d'octubre de 2019, i
+publicat al BOPB de data 18 de novembre de 2019, l'actualització del Conveni-tipus per a
+l'Assumpció de la Gestió Informatitzada del Padró d'Habitants (AGIPH).
 
-��� !"#� "$%� �&" ��'!(���)*�+", ��-.*/(�� ,!�!�0'���*1��#"$2, ��-.*/(�!+!3�!�4"#$#56� �� !+&662��!�76�8#9" 23�!�' �+:,#6�;&78':<=� 
+Atès que per l'Ajuntament de Capolat s'ha donat compliment als tràmits necessaris, les
+Administracions que intervenen formalitzen aquest Conveni d'acord amb les seguents
 
-&>6�?� �!+&@#2#��4"!�6+A�"#�"2!2#�!6� %26�#66 6(�!6� &2#6 "#6�?�# $##�9" 2!3#�?6�4"#$#�+" �2,�!6�6BC#6� 
+CLÀUSULES
 
-## � �D���� ��� 
+Primera.- OBJECTE
 
-EFGHEI�JK� 
+1. L'objecte d'aquest Conveni el constitueix l'assumpció per la Diputació de Barcelona de
+la gestió informatitzada del Padró d'habitants del municipi de Capolat.
 
-- L�+",@�+?6�4"#$#�!�"#6M�!+662� �!��� !"#�� !�B6�#9" 23�!�' �+A,#6�!�2#��4"!=� 
+2. L'assumpció de la gestió informatitzada del Padró d'habitants (per acrònim, AGIPH) es
+durà a terme per virtut de l'encomanda de gestió que, en favor de la Diputació de
+Barcelona, ha aprovat l'Ajuntament del municipi titular del Padró d'habitants.
 
-- N�+662��!�B6�#9" 23�!�' �+A,#6�; � O#2(�&78':<�6�  %�� 2� �$ ��!+#"2#��B6�?(�#�9$" ��!���  !"#(�A� "$�!+&@#2#�!�2#�! �!�' �+A,#6=� 
+Segona.- RAONS QUE JUSTIFIQUEN L'ENCOMANDA DE GESTIÓ
 
-## HPQRI�S�T�K
-U
-T� VW��X
-� 
+Les raons que justifiquen l'encomanda de gestió de l'AGIPH són les seguents:
 
-6� "#6�?�@69?#�!+#"2#��B6��!+&78':�6#�!6�6BC#6Y� 
+a) Insuficient capacitat econòmica i de gestió del municipi per mantenir les dades del
+padró de forma automatitzada (article 17.1, tercer paràgraf LBRL).
 
-- <�8#69#��"#O2���B6�!�2#� �2## �!6�6�!�  ��9" 2�"23�; !�*Z=*(�  � %B 9�[<=� 
+b) Mancança dels mitjans tècnics idonis per a la gestió automatitzada del padró d'habitants
+(article 11 de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic).
+Tercera.- NATURALESA DE LA GESTIÓ ENCOMANADA
+1. Per virtut de l'encomanda, la Diputació durà a terme les activitats de caràcter material,
+tècnic i de serveis que s'indicaran, totes elles integrants de la gestió informatitzada del
 
-- ,<��\##]�!6�2@#6�>#6�"#6� ��!�B6�"23�!� �+A,#6� ; !�**��!�!�^._-.*`(�+*�+", (�� >B2�@ a�!�6" �b,!<=�� 
+Padró d'habitants del municipi.
 
-## HEcHEI�S �� �X
-�W� 
+2. L'encomanda no suposa cessió de titularitat de la competència municipal ni dels
+elements substantius del seu exercici.
 
-- L�' �$ ��!+#"2#(�!�� %�� 2�!6�$6�� % �2 !(� >#���6 $6�?�6+# #(�"6�!!6�#B #6��!�B6�#9" 23�!� ' �+A,#6�!�2#=� 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-- N�+#"2#�#"�6"6�66��! ��!�"2>#�2#!�#�!6� !2#6�6,6#6�!�6�M =� 
-
-mxtr�osy�rrxuoxyr�our�onr��xoy�ytoxy�nr�muosoy�rrxuox 
-
-defghi�k
+Pàgina 6
 
 <!-- pàgina 7 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-- ��� 
-�����  ���
-� ��
-� ��� � 
- �� �
- �
-�� 
-��� �
- � �� �
- � ��
- !���
-�" #� 
+Diputació
+Barcelona
 
-## $%&'(&)�+,-./01.02�0�343-5�+,�63�7,-502�,8.9:383+3� 
+3. Amb el suport tècnic, material i de serveis de la Diputació, correspondrà a l'Ajuntament
+que encomana dictar les resolucions o actes jurídics que donin suport o en els quals
+s'integrin la formalització, actualització, revisió i custòdia del padró municipal d'habitants.
 
-;�
-���� ��
-��� 
-���
-��� �  � < =� 
+Quarta.- DESCRIPCIÓ I ABAST DE LA GESTIÓ ENCOMANADA
 
-- >�?��� 
+Per virtut de l'encomanda de gestió, la Diputació tindrà al seu càrrec i durà a terme les
+activitats seguents:
 
-����
- �  #� 
+a) Manteniment de la infraestructura informàtica i de comunicacions necessària.
+b) Centralització d'una base de dades.
 
-- >�@ �
-� �� #� 
+c) Recepció i processament de dades provinents d'altres Administracions o Organismes,
+d'acord amb la normativa vigent sobre padró d'habitants i cens electoral.
 
-- >�A��  �� � � �  ��B  � ����� ��" �� �#� 
+d) Emissió de les dades per a l'actualització del cens electoral.
 
-- >�C  �� � ���
- �� �#� 
+e) Conservació de les dades històriques des que la Diputació de Barcelona tingui
+assumida la gestió del Padró.
 
-- >�@ �� � �" !
- � �
-��
-��D�
-�   
-�� ��;#�� 
+f) Descentralització de determinades operacions (com ara, l'obtenció de documents
+impresos, la mecanització del registre de població o altres), mitjançant l'accés
+telemàtic dels Ajuntaments, subordinada en tot cas al nivell d'implementació i a la
+concurrència de raons tècniques que ho facin aconsellable.
 
-- >�  �� � �E����
- �   �� �� ���� >�F�G � � �
- � 
-��� ������� 
-�� �
- �
-�"�� #� 
+g) Totes aquelles altres activitats de materialització dels intercanvis d'informació digital
+amb altres Administracions que derivin de la gestió del padró d'habitants.
 
-- >��H �
- � � �� � � ��� � �  �
-���� ���" #� 
+h) En general, totes aquelles actuacions formals que resultin necessàries i vinculades
+amb la gestió del padró d'habitants.
 
-- ">��C�� �
- �
- � �
-� 
-�   ��
- � �� ���" #� 
+Per tal de dur a terme l'encomanda de gestió, l'Ajuntament que encomana es compromet
+a:
 
-- ;���
-����� �
-�
-�� �� =�� 
+a) Adoptar tots els actes administratius i dur a terme les actuacions que siguin necessaris
+perquè la Diputació pugui realitzar el seguit d'activitats en què consisteix l'encomanda
+de gestió.
 
-- >�� � � � 
- ��
-��� �
- �
-� 
-�   � 
-��
-�
+b) Seguir els protocols d'actuació que s'estableixin per la Diputació en aplicació de la
+normativa i de les instruccions aprovades, o com a consequència dels sistemes
+informàtics utilitzats.
 
-� �� 
-� ��
-�  I�� � #� 
+c) Lliurar a la Diputació les dades necessàries per a la correcta realització de
+l'encomanda.
 
-- >�J
-� � �
-�
-�  I���
-����� ��� � 
- � ���� <� �   �  �
-  #� 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-- >�K
-���
-� � �   ����� �� #� 
-
-zU`\{Zws�uW[was�ZqZ`s]|wW`a{Zwsx�}W]{Zu�p~qWVZux�u�`|tWa�a\swsW`a�VZ�qU]W[Wwaq�ZqZ`s]|wW`x 
-
-LMNOPQ�S
+Pàgina 7
 
 <!-- pàgina 8 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-##  
-�������� 
+Diputació
+Barcelona
 
--  �� !"#�$%&'$(�)%*�+%* $%*�&%"%**($%*�%$�,$&!$�)�*%, $%!!�'%�)�&-.$+"#� %++,!/%+'�%&�)�0*%�'%�''%*1�2+03�%*�$%&'$&�)%*�+%* $%*��&%"%**($%*�%$� ,$&!$�)�*%, $%!!�%&�)%*�".+ &"".&*4�!&!�%&�)%*�.%$".&*�'5&!%$"&6�+0�)!$%*� '+&*!$".&*�70)8 %*�.�%&!!!*�$6'%*�".+�%&�)%*�".&* )!%*�.�!$&*"".&*�8 %� , �%-%"! $�%)�$.�9&*�.")�%$�6�!%)%+(!"4�!.!�:;�'5".$'�+0�)%*�$%6*.&*� &").*%*��)59*8 %+�<".&)�'%�=%, $%!!1� 
+Cinquena.- MESURES DE SEGURETAT ADOPTADES PER LA DIPUTACIÓ
 
-- � !"#�'.!$(�!.!%*�8 %))%*�+%* $%*��+%"&*+%*�%$�>� 
+1. La Diputació prendrà les mesures necessàries per garantir la seguretat de la informació
+emmagatzemada en la base de dades. També es prendran les mesures necessàries per
+garantir la seguretat en les comunicacions, tant en les operacions d'intercanvi amb altres
+administracions públiques o entitats privades com en les consultes o transaccions que
+pugui efectuar el propi Ens Local per via telemàtica, tot això d'acord amb les previsions
+incloses a l'Esquema Nacional de Seguretat.
 
-   - ?�@$&!$�)�".&-'%&")!!4�&!%,$!!4�'*.&0)!!��$%*)A&"�%$+&%&!*�'%)*� **!%+%*��*%$6%*�'%�!$"!+%&!1� 
+La Diputació adoptarà totes aquelles mesures i mecanismes per a:
 
-   - 0?�B%*! $$�)�'*.&0)!!��)C""3*��)%*�''%*�%$*.&)*�'%�-.$+�$('4�%&� "*�'C&"'%&!�-D*"�.�!A"&"1� 
+a) Garantir la confidencialitat, integritat, disponibilitat i resiliència permanents dels
+sistemes i serveis de tractament.
 
-   - "?�E%$-"$4�6) $��6).$$4�'%�-.$+�$%, )$4�)C%-"("�'%�)%*�+%* $%*�!A"&8 %*�� .$,&!/!6%*�+)&!'%*�%$�,$&!$�)�*%, $%!!�'%)�!$"!+%&!1� 
+b) Restaurar la disponibilitat i l'accés a les dades personals de forma ràpida, en
+cas d'incident físic o tècnic.
 
-F �9)�&6%))�'%�6).$"#�'%�)�"!%,.$�'%)�**!%+�$%)! ��)5G***!A&"�%&�)�,%*!#�'%)� '$#�+ &")�'CH0!&!*�%*�".&*'%$�'%�&6%))�+,4�+%&!$%�8 %�%)�'%)�*% �*%$6%� '5!%&"#��)5 * $�H.�3*�'%�&6%))�0(*"1� 
+c) Verificar, avaluar i valorar, de forma regular, l'eficàcia de les mesures tècniques i
+organitzatives implantades per garantir la seguretat del tractament.
 
-I �9)*�*%$6%*�'%�*)6, $'�8 %�%*�$..$".&$&�*%$&�%)*�*%,J%&!*>� 
+2. El nivell de valoració de la categoria del sistema relatiu a l'Assistència en la gestió del
+padró municipal d'habitants es considera de nivell mig, mentre que el del seu servei
+d'atenció a l'usuari ho és de nivell bàsic.
 
-- K�@%*!#�'5 &�**!%+�'%�".&!$.)�'5""%**.*�)*�+!L&*��* .$!*�'5&-.$+"#1� 
+3. Els serveis de salvaguarda que es proporcionaran seran els seguents:
 
-- K�M$%6*#�".&!$�)�'6 ),"#�&.� !.$!/'�'5&-.$+"#1� 
+e Gestió d'un sistema de control d'accessos als mitjans i suports d'informació.
 
-- K�M$.!%""#�'%�)�&!%,$!!�'%�)�&-.$+"#�%++,!/%+'�%&�%)�**!%+1� 
+e Previsió contra la divulgació no autoritzada d'informació.
 
-- K�@$&!�'%�)�'*.&0)!!�'%�)�&-.$+"#4�+!L&N&!�)5'."#�'%�+%* $%*�'%� *%, $%!!�-D*"�'%�)%*�&*!)O)".&*��%)*�%8 *�4�%&�%)�*% �"*4�)5%*!0)+%&!�'5 &�*%$6%� '5!%&"#�)*� * $*� !.$!/!*�%$�)5GL &!+%&!1� 
+e Protecció de la integritat de la informació emmagatzemada en el sistema.
 
-- K�G'."#�'%�)%*�+%* $%*�'%�".&*"%&""#�'%)�%$*.&)�8 %� !)!/�%)*�**!%+%*� &-.$+(!"*�'%)�'$#1� 
+e Garantia de la disponibilitat de la informació, mitjançant l'adopció de mesures de
+seguretat física de les instal-lacions i els equips i, en el seu cas, l'establiment d'un servei
+d'atenció als usuaris autoritzats per l'Ajuntament.
 
-- K�G'."#�'%�)�$%*!�'%�+%* $%*�&%"%**($%*�%$��+&+!/$�%)*�.**0)%*�$*".*� '%!%"!!*1�� 
+e Adopció de les mesures de conscienciació del personal que utilitzi els sistemes
+informàtics del padró.
 
-P �5GL &!+%&!�%&".+&&!�.'$(�*.)O)"!$��)� !"#�'%�Q$"%).&�%&�!.!�+.+%&!4�%)� )) $+%&!�'%)�M)�'5'%8 "#��)59<=1� 
+e Adopció de la resta de mesures necessàries per a minimitzar els possibles riscos
+detectats.
 
-[fb`}y�{]a}gy�`w`fyc}]fg`}y~�]c`{�vw]\`{~�{�fz]g�gby}y]fg�\`�w[c]a]}gw�`w`fyc}]f~ 
+4. L'Ajuntament encomanant podrà sol:licitar a la Diputació de Barcelona en tot moment, el
+lliurament del Pla d'adequació a l'ENS.
 
-RSTUVW�Y
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
+
+Pàgina 8
 
 <!-- pàgina 9 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
- �������� ���� 
+Diputació
+Barcelona
 
-!�"#$%&'$(!)�*(�&+,-)'"&(�./�*(&�01234�&,�3'%5),"'6�*(�7,-"(&#!,�%#*-8�9(-�(:%&#),"'#!;� ,$<�9'!,&'),);�(;),*=;)'>5(;�*(�&(;�*,*(;�%;(5*#!'$')?,*(;�*(&�%,*-6�*+@,<'),!);�*(&� $5!'"'%'�'�9,"'&'),-�*,*(;�,A-(A,*(;�,�&(;�*'9(-(!);�8-((;�*(�&,�B#-%#-,"'6�>5(�@,A'!� *+(&,<#-,-�'!9#-$(;�%(-�,&;�,C5!),$(!);�>5(�,':=�&'�@#�(!",--(A5'!D� 
+Sisena.- UTILITZACIÓ DE LES DADES PSEUDONIMITZADES DEL PADRÓ
+D'HABITANTS AMB FINALITATS ESTADÍSTIQUES
 
-## E �F��G������ 
+En compliment de l'article 89 del RGPD, la Diputació de Barcelona podrà fer explotacions
+amb finalitats estadístiques de les dades pseudonimitzades del padró d'habitants del
+municipi i facilitar dades agregades a les diferents àrees de la Corporació que hagin
+d'elaborar informes per als ajuntaments que així li ho encarreguin.
 
-HI�F�FJ� 
+Setena.- OBLIGACIONS EN MATÈRIA DE PROTECCIÓ DE DADES
+7.1. — OBLIGACIONS GENERALS:
 
-- ,K�L(;�%,-);�;+#<&'A5(!�,�"#$%&'-�(&�0(A&,$(!)�(5-#%(5�MNOPQPR/4�*(�MR�*+,<-'&4�A(!(-,&� *(�%-#)(""'6�*(�*,*(;�S0123K�'�&,�L&('�#-A8!'",�TQMNO.4�*(�U�*(�*(;($<-(4�*(� 2-#)(""'6�*(�3,*(;�2(-;#!,&;�'�*(�A,-,!)'(;�*'A'),&;�SLV23133KD�� 
+a) Les parts s'obliguen a complir el Reglament europeu 2016/679, de 27 d'abril, general
+de protecció de dades (RGPD) i la Llei orgànica 3/2018, de 5 de desembre, de
+Protecció de Dades Personals i de garanties digitals (LOPDGDD).
 
-- <K�2(-�,�>W(;)'#!;�-(&,"'#!,*(;�,$<�&,�%-#)(""'6�*(�*,*(;�&(;�%(-;#!(;�3(&(A,*(;�*(� 2-#)(""'6�*(�3,*(;�*(�&(;�%,-);�(!�;(-,!�&(;�'!)(-&#"5)#-(;D� 
+b) Per a questions relacionades amb la protecció de dades les persones Delegades de
+Protecció de Dades de les parts en seran les interlocutores.
 
-- "K�X)(;,�&,�)')5&,-'),)�$5!'"'%,&�*(&�2,*-6�*+@,<'),!);4�"#--(;%#!*-8�,�&+XC5!),$(!)4�(!�),!)� >5(�0(;%#!;,<&(�*(&�)-,"),$(!)4�>5(�(!"#$,!,4�&+(:(-"'"'�*(�&(;�"#$%()Y!"'(;�'�(&� "#$%&'$(!)�*(�&(;�#<&'A,"'#!;�,;;(!Z,&,*(;�,&�0123�'�,�&,�LV23133D� 
+c) Atesa la titularitat municipal del Padró d'habitants, correspondrà a l'Ajuntament, en tant
+que Responsable del tractament, que encomana, l'exercici de les competències i el
+compliment de les obligacions assenyalades al RGPD i a la LOPDGDD.
 
-- *K�L,�3'%5),"'6�,")5,-8�"#$�,� !",--(A,*,�*(&�)-,"),$(!)�'�;(A5'-8�&(;�#<&'A,"'#!;� (;),<&(-)(;�(!�,>5(;)�"#![(!'4�*+,"#-*�,$<�&+,-)'"&(�M.�*(&�0123�'��TT�*(�&,� LV231334�'�&+ ;>5($,�\,"'#!,&�*(�](A5-(),)D�L+(:(-"'"'�*+,>5(;)(;�"#$%()Y!"'(;�'�(&� "#$%&'$(!)�*(�&(;�#<&'A,"'#!;�;+(!)(!(!�;(!;(�%(-C5*'"'�*(�&+,*@(;'6�,�&(;�$(;5-(;�*(� "##-*'!,"'6�[#&5!)8-',�>5(4�%-#%#;,*(;�%(-�&,�3'%5),"'64�9#;;'!�,""(%),*(;�%(-� &+XC5!),$(!)�>5(�(!"#$,!,D� 
+d) La Diputació actuarà com a Encarregada del tractament i seguirà les obligacions
+establertes en aquest conveni, d'acord amb l'article 28 del RGPD i 33 de la
+LOPDGDD, i l'Esquema Nacional de Seguretat. L'exercici d'aquestes competències i el
+compliment de les obligacions s'entenen sense perjudici de l'adhesió a les mesures de
+coordinació voluntària que, proposades per la Diputació, fossin acceptades per
+l'Ajuntament que encomana.
 
-- (K�X)(;,�&,�!,)5-,&(;,�'�&+#<C(")(�*(�&+(!"#$,!*,�*(�A(;)'64�&(;�)-,!;9(-Y!"'(;�*(�*,*(;� %(-;#!,&;�*(&�2,*-6�>5(�&,�3'%5),"'6�(9(")5^�%(-�,�&,�"#--("),�-(,&')?,"'6�*(�&(;�),;>5(;� (!"#$,!,*(;4�"#$�%(-�(:($%&(�,�&+_\ �#�,�&+XVB4�(;�"#!;'*(-,-,!�,")5,"'#!;� $,)(-',&;4�)Y"!'>5(;�#�*(�;(-[(';�>5(�(;�-(,&')?(!�%(-�"#$%)(�*(�&+XC5!),$(!)�>5(� (!"#$,!,D� 
+e) Atesa la naturalesa i l'objecte de l'encomanda de gestió, les transferències de dades
+personals del Padró que la Diputació efectui per a la correcta realització de les tasques
+encomanades, com per exemple a l'INE o a l'AOC, es consideraran actuacions
+materials, tècniques o de serveis que es realitzen per compte de l'Ajuntament que
+encomana.
 
-   - 2(-�,�-(,&')?,-�,>5(;)(;�"#$5!'","'#!;�&,�3'%5),"'6�@,�*+'*(!)'9'",-4�%-Y[',$(!)�'�%(-� (;"-')4�&`(!)'),)�,�&,�>5,&�;`@,!�*(�"#$5!'",-�&(;�*,*(;4�&,�9'!,&'),)4�;'�(:';)(':�#<&'A,"'6� &(A,&4�&(;�*,*(;�,�"#$5!'",-�'�&(;�$(;5-(;�*(�;(A5-(),)�>5(�",&�,%&'",-�%(-�%-#"(*'-�,�&,� "#$5!'","'6D� 
+Per a realitzar aquestes comunicacions la Diputació ha d'identificar, prèviament i per
+escrit, l'entitat a la qual s'han de comunicar les dades, la finalitat, si existeix obligació
+legal, les dades a comunicar i les mesures de seguretat que cal aplicar per procedir a la
+comunicació.
 
-- 9K�L&([,)�*(&�;5%a;')�%-([';)�(!�(&�!b$(-#�,!)(-'#-4�&,�3'%5),"'6�!#�)-,!;9(-'-8�!'�"(*'-8� *,*(;�%(-;#!,&;�*(&�2,*-6�*+@,<'),!);4�;'!6�%(-�"#$%)(�'�,�;#&c&'"')5*�*(�&+XC5!),$(!)� >5(�(!"#$,!,4�'�*+,"#-*�,$<�(&�>5(�(;�%-([(5�,�&+,-)'"&(�OPDT�*(�&,�L70L�#�%(-�,&)-(� #<&'A,"'6�&(A,&D� 
+f) Llevat del supòsit previst en el número anterior, la Diputació no transferirà ni cedirà
+dades personals del Padró d'habitants, sinó per compte i a sol-licitud de l'Ajuntament
+que encomana, i d'acord amb el que es preveu a l'article 16.3 de la LBRL o per altre
+obligació legal.
 
-mxtr�osy�rrxuoxyr�our�onr��xoy�ytoxy�nr�muosoy�rrxuox 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-defghi�k
+Pàgina 9
 
 <!-- pàgina 10 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-�� 
- � �� �
- ��
-� �
-� 
+Diputació
+Barcelona
 
-�
-��
-�
-���
-�  �
-�
-�� ����� 
+Les cessions derivades de les sol:licituds formulades a l'empara d'aquesta norma
+requeriran sempre la resolució prèvia que ho autoritzi, adoptada per l'òrgan competent
+de l'Ajuntament que encomana.
 
-!�"�
-��
+g) Els tractaments que realitzarà la Diputació consistiran en:
 
-#��$�
-�%�� 
+X Acarament X Interconnexió
+X Conservació X Limitació
+X Consulta X Modificació
+X Comunicació X Organització
+X Comunicació per transmissió Recollida
+X Destrucció X Registre
+Difusió X Supressió
+X Extracció X Altres: Còpies de seguretat i
 
-'�
-�� �������� '� (
-)������� '�*
-�� � � '� �� '�*� � � � '� + �� '�*�� � � '� ,
-�� '�*�
-�
- **�** �� . �� '�$
-�� � � '� .
-�� ��$�� � � � '� /
-� '�")
-� � � � '� 
-%�*� �
-��� �� � � � � 
- � �
+procediment de recuperació de dades.
+h) Identificació de la informació afectada:
 
-� �  � 
+Per executar les prestacions derivades del compliment de l'objecte d'aquest conveni,
+l'Ajuntament, responsable del tractament, posa a disposició de la Diputació,
+encarregada del tractament, les dades personals que inclou per a cada persona el full
+del Padró d'habitants així com les necessàries per a la seva correcta gestió:
 
-!�( � ��
-� %� 
+e Nom i cognoms, adreça postal, telèfon, número document identificació (DNI,
+passaport, permís de residència o previstos a la normativa d'estrangeria) ,
+sexe, lloc i data de naixement i nivell d'estudis.
 
-1
-�)
-��
-� 
- � �� �2� �� �
-2� �
-��� � ��$� 
+e — Data d'alta, baixa i/o modificació de les dades i causa de la variació.
 
- � �
-��  �
-���
-�� �
-��� �1 
-� 2�)3���#
-�
-����
+e Data de caducitat de la inscripció d'un estranger no comunitari sense
+autorització de residència permanent.
 
-�%���� 
+e — Data d'adquisició i pèrdua de la residència permanent.
 
-- 4�5��� 
-6���7
-� � �8$5(� 
-��
-3� �
- ��
-���
-� 
+7.2. OBLIGACIONS DE LA DIPUTACIÓ DE BARCELONA, ENCARREGADA DEL
+TRACTAMENT:
 
-!�� )��� � �)���  � 
+a) La Diputació utilitzarà les dades personals objecte de tractament, només per a la
+finalitat objecte d'aquest encàrrec. En cap cas pot utilitzar les dades personals per a
+finalitats pròpies.
 
-- 4�$� �2)�9� � ��  ��� ��
-� 
+b) Sila Diputació considera que alguna de les instruccions infringeix el RGPD o qualsevol
+altra disposició en matèria de protecció de dades de la Unió o dels estats membres,
 
-- 4�$� � � ��
-� �
+informarà immediatament el responsable.
 
-��
-�� 
-� �
- �
-�� 
+c) La Diputació portarà, per escrit, un registre de totes les categories d'activitats de
+tractament efectuades per compte del responsable, que contingui:
 
-- 4�$�  ��
- � ��
- �
-� 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-## :;<;�=>?@ABC@=DE�FG�?B�F@HIJBC@K�FG�>BLCG?=DBM�GDCBLLGABFB�FG?� JLBCJBNGDJO� 
-
-- !��$�
-#��  �
-�2� �
-�P�
-��� �2� Q�#
-
-�"����
-��  �
-�
-�� �
-� 
-
-- 2!�/��$� 
-��� ��
-�
-)��.R1$��� 
-� ��
-� �
-� �  � ��S�� ��2
-� 
-
-#� ��
-2� 
-
-- !��$�
-
-#�
-�
-��
-
-� ���
-� � � 
-� �
-�� �
-2��%�� 
-
-^iec|�~`dj|�czci|f`ijc|�`fc~�yz`_c~�~�i}`j�je||`ij�_c�z^f`d`jz�czci|f`i 
-
-TUVWXY�[\
+Pàgina 10
 
 <!-- pàgina 11 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-   - ���� 
-� 
-� � � �  �� 
-�  
-�� ��  
+Diputació
+Barcelona
 
- � � � ���  ��
-� 
-� �  
- � � 
+i. o El nom i les dades de contacte de l'encarregat o dels encarregats i de cada
+responsable per compte del qual actua l'encarregat i, si escau, del representant
+del responsable o de l'encarregat i del delegat de protecció de dades.
 
- �� �  �� �  � � � � 
-� 
+ii. o Les categories de tractaments efectuats per compte de cada responsable.
 
-   - � 
-�  
-� � 
-�  
-� � � �� 
+ii. OO Una descripció general de les mesures tècniques i organitzatives de seguretat,
+segons el Pla d'adequació de l'ENS, relatives a:
 
- � 
+e La pseudonimització i el xifrat de dades personals.
 
-   - �� 
-�  � � 
-� 
- 
-� 
-�� 
-� �
-  � 
-� �� � � !�  
-�"� 
+e La capacitat de garantir la confidencialitat, la integritat, la disponibilitat i
+la resiliència permanents dels sistemes i serveis de tractament.
 
-      - #��
- �� �$� � 
-� 
+e La capacitat de restaurar la disponibilitat i l'accés a les dades personals
+de forma ràpida, en cas d'incident físic o tècnic.
 
-� 
+e — El procés de verificació, avaluació i valoració regulars de l'eficàcia de les
+mesures tècniques i organitzatives que garanteixen l'eficàcia del
+tractament.
 
-      - #��� ��� �� ��
-�� � 
-�  
-� 
-�
+d) Vetllar perquè el formulari de recollida de dades inclogui la informació que cal facilitar
+als ciutadans que s'inscriguin al Padró segons l'article 13 del RGPD i l'article 11 de
+l'LOPDGDD (Model resolució INE).
 
-  
-��
-  
-� � � 
+e) Si la Diputació ha de transferir dades personals a un tercer país o a una organització
+internacional, en virtut del dret de la Unió o dels estats membres que li sigui aplicable,
+ha d'informar el responsable d'aquesta exigència legal de manera prèvia, tret que
+aquest dret ho prohibeixi per raons importants d'interès públic.
 
-      - #��� � 
-��
-��%
-�� 
-� 
-� 
+f) El personal de la Diputació que tingui accés als sistemes d'informació que tractin les
+dades del Padró, mantindrà el deure de confidencialitat respecte de les dades de
+caràcter personal a les quals hagi tingut accés en virtut d'aquest encàrrec, de manera
+indefinida.
 
-� ��&� ��
-� �'
-��� 
+g) Garantirà la formació necessària en matèria de protecció de dades personals de les
+persones autoritzades per tractar dades personals.
 
-      - #��%
-� � ���� 
-� � &� � 
-�  
- 
-� 
-�� 
-� � $ � &� �  � 
+h) Assistirà al responsable del tractament en la resposta a l'exercici dels drets seguents:
 
-- )�* � � �� � � � 
-���� ��� 
-�
-� �
+e Accés, rectificació, supressió i oposició
+e — Limitació del tractament
 
-���
- 
-� �+,� �-./�� �++� � 0/.//�12 � 
-�3 )� 
+Quan les persones afectades exerceixin els drets d'accés, rectificació, supressió i
+oposició, i limitació del tractament davant la Diputació, encarregada del tractament,
+aquesta ho comunicarà per correu electrònic a l'adreça de correu electrònic del Delegat
+de Protecció de dades de l'Ajuntament de referència. La comunicació es farà de forma
+immediata i en cap cas més enllà de l'endemà del dia laborable en què s'ha rebut la
+sol-licitud, juntament, si escau, amb altres informacions que puguin ser rellevants per
+resoldre la sol:licitud.
 
-- )�!��/�4� �
- � 
-� 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-���  �'
-�����  � �� � � ���� 
-� 
-
-�  
-� ��
-� � 4�� � 
-
- � 
-� $� � � �� � �  
-� �4�4 $� �
-�
-� 
-�5� 
-
-- )�� 
-� ��/� ��%
-�
-�
-
-  
-�� �� 
-� � ��&� �  � � � 
-  � � 
-� 
-� � & � 
-�� 
-�
-�4��%
-� �� 
-� & � � �  �� 
-
-- )�.&���  
-
-&� �� � � � 
-� 
-
-� � 
-�  
- 
-� 
-� �� 
-� 
-
-� 
-
-- 4)�6
-
-
-&�� 
-
- � � � �� 
-
-�� $ � 
-� 
-�
- 7 
-"� 
-
-   - #�6%
-� �
- 
-
-��
-� #�� � � 
-
-8� 
-� 
- 
-�  
-� $  $� 
-� 
-�%
-� �
- 
-
-�� 
-��� � ���/�  � � �  
-�4�&� � �  9�� :� � �  9� �/  � � � � 
-� �6; � �  ��� 
-�&� ��  �� ��
-�%
-� &� �  &� �� � ��
-4� �� <�; �
-� 
-�� 
-�
-� ��
- �  
-� �  
- ��
-<� 
-
-kFQMlKhd�fHLhRd�KbKQdNmhHQRlKhdi�nHNlKf�aobHGKfi�pf�QmeHR�RMdqhdHQR�GK�brFNHLHhRb�KbKQdNmhHQi 
-
-=>?@AB�DD
+Pàgina 11
 
 <!-- pàgina 12 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-� 
-�� �� ��� � 
+Diputació
+Barcelona
 
- � 
-� � � ��  �� 
-� ���  � �  ������� �  ���!�� �  �  ��
-�� ��" # ��� �� �  ��� � � ����� ��� # � � � � 
-� �� �� � �$ %� 
+i) Notificació de violacions de seguretat de les dades
 
- � 
-�� � & � �� ��  � 
-�� �  ����� ���� ����'%� 
+La Diputació informarà al responsable del tractament, sense dilació indeguda i en
+qualsevol cas abans del termini màxim de 48 hores a través del correu electrònic de la
+persona Delegada de protecció de dades de l'ajuntament, de les violacions de la
+seguretat de les dades personals al seu càrrec de les quals tingui coneixement,
+juntament amb tota la informació rellevant per documentar i comunicar la incidència.
 
-(�"� ��  �� �'� � 
-�)*� 
+La notificació no és realitzarà quan sigui improbable que aquesta violació de la
+seguretat constitueixi un risc per als drets i les llibertats de les persones físiques.
 
-- %�
-�� �   �� � 
-�� � ��� �  �� ���� ����  � , �  ��� ����  ���� � �  %� 
+Si se'n disposa, es facilitarà, com a mínim, la informació seguent:
 
-- %��� �� �� ��
-�� �� � 
-�� ,� ��� ��� ���� � 
-%� 
+i. o Descripció de la naturalesa de la violació de la seguretat de les dades
+personals, incloses, quan sigui possible, les categories i el nombre aproximat
+d'interessats afectats i les categories i el nombre aproximat de registres de
+dades personals afectats.
 
-- %�
-����)$�� � 
-�� � ��� � %� 
+il. o Nom i dades de contacte del delegat de protecció de dades de la Diputació o
+d'un altre punt de contacte en el qual es pugui obtenir més informació.
 
-- %�
-����  �� �� �� � �  
-�� � ��� � ��� ���  �� ���� %�� 
+ii. o Descripció de les possibles consequències de la violació de la seguretat de les
+dades personals.
 
-(�� ��  � � 
-� ��� � ��$��� � � 
-��  ��  �  �� 
-� %� 
+iv. Descripció de les mesures adoptades o proposades per posar remei a la
+violació de la seguretat de les dades personals, incloses, si escau, les mesures
+adoptades per mitigar els possibles efectes negatius.
 
-- #� � 
-� �� � ��  � �" ����   � " � � � �
-�� � � %� 
+Si no és possible facilitar la informació simultàniament, i en la mesura en què no ho
+sigui, la informació es facilitarà de manera gradual sense dilació indeguda.
 
-- -� �� � ��  � �" �����$� � "  ��� � %� 
+j) La Diputació donarà suport al responsable del tractament a l'hora de fer les avaluacions
+d'impacte relatives a la protecció de dades, quan escaigui.
 
-- �. � �
-�� � � � 
-� �� �� ��� � '��� & �� ���� �/�� ��� � � & ��%� 
+R) Donarà suport al responsable del tractament a l'hora de fer les consultes prèvies a
+l'autoritat de control, quan escaigui.
 
-- � � 
-� � �
-� �0 �� � �  ��.
-�� � 1.�  2 % �� � � 
-�� �   ���%�(��  ��� � � 
-� �� .�� # %� 
+I) Posarà a disposició del responsable tota la informació necessària per demostrar que
+compleix les seves obligacions, així com per realitzar les auditories o les inspeccions
+que efectuin el responsable o un altre auditor autoritzat per ell.
 
-b=HDcB_[�]?C_I[�BYBH[Ed_?HIcB_[`�e?EcB]�XfY?>B]`�g]�Hd\?I�ID[h_[?HI�>B�Yi=E?C?_IY�BYBH[Ed_?H` 
+m) La Diputació posa a disposició la bústia de la persona Delegada de Protecció de dades
+(DPD) delegatprotecdadesQdiba.cat per a qualsevol comunicació o necessitat
+derivada del present conveni. Sent el canal preferent per a la comunicació amb els
+DPD dels ajuntaments.
 
-345678�:;
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
+
+Pàgina 12
 
 <!-- pàgina 13 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-- �� 
-�
-����
+Diputació
+Barcelona
 
+n) La Diputació retornarà al responsable del tractament les dades de caràcter personal i,
+si escau, els suports on constin, una vegada complerta la prestació tal i com s'indica a
+la clàusula onzena sobre extinció del conveni.
 
-����
-��� � �� 
-��
-� ��
-��
-�
-����� �  ���
-��� 
+La devolució comportarà l'esborrat total de les dades existents en els equips informàtics
+utilitzats per l'encarregada.
 
-� �
-�
-�
+No obstant això, la Diputació podrà conservar-ne una còpia, amb les dades
+degudament bloquejades, mentre es puguin derivar responsabilitats de l'execució de la
+prestació.
 
-����
+o) Incompliments i responsabilitats. L'incompliment del que s'estableix en les presents
+clàusules, pot donar lloc a què la Diputació de Barcelona, encarregada del tractament,
 
-��� �
-� 
+sigui considerada responsable del tractament, als efectes d'aplicar el règim
+sancionador i de responsabilitats previst a la normativa de protecció de dades.
 
-���� 
+7.3. — OBLIGACIONS DE L'AJUNTAMENT, RESPONSABLE DEL TRACTAMENT:
 
-�
+Correspon a l'Ajuntament, responsable del tractament:
 
-�!�� 
-��"� �!����  
-� #�
-��  ��
+a) Facilitar el dret d'informació en el moment de recollir les dades.
 
-�� ��� 
-� 
+b) Realitzar una avaluació de l'impacte en la protecció de dades personals de les
+operacions de tractament que ha d'efectuar l'encarregada, tan sols en el cas que
+pertoqui.
 
-- �$
-��
+c) Ferles consultes prèvies que correspongui, tan sols en el cas que pertoqui.
 
-�
-�� �
-���
-�   �
-���� %�� 
-��&����
+d) Vetllar, abans i durant tot el tractament, perquè l'encarregada compleixi el RGPD.
 
+e) Supervisar el tractament, inclosa l'execució d'inspeccions i auditories.
 
-�  ����
+f) Autoritzar a la Diputació:
 
+i. o Dur a terme el tractament fora dels locals del responsable del tractament
+únicament pels usuaris o perfils d'usuaris assignats a la prestació de serveis
+contractada.
 
-��
-���%� ���
+ii. Ò L'entrada i sortida dels suports i documents que continguin dades de
+caràcter personal, inclosos els compresos i/o annexes a un correu
 
-�
-���
-��
-��� 
+electrònic, fora dels locals sota el control del responsable del tractament.
 
-## ()*)�+,-./01.+23�45�-6078290:529;�<53=+230,-5�45-�9<0190:529>�� 
+ii. OO L'execució dels procediments de recuperació de dades que l'encarregat del
+tractament es vegi en l'obligació d'executar.
 
-?��@# 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-���
-
-
-A� 
-
-�B
-��
-����
-����� 
-
-- �C
-� � ��
-���
-������ ��
-
-
-� �D�
- ��
-����� � 
- � 
-
-- �B�� 
-�%� � �
-����� �
- � 
-
-- �E
-��� 
-�
-
-��
-
-
-� %����CFG� 
-
-- �H ��
-
-
-�� ��� 
-� 
-
-- �@ 
-
-��� 
-A� 
-
-   - � ��
-��
-
-
-�������
-
-
-� J
-��  ���  �
-���
-��� 
-
-� 
-
-   - �
-��
-�� 
-�� 
-� �
- ��� 
-�����K��� � � 
-!����
-��
-����
-
-
-� 
-
-   - � ��
-�� ��� �
-�� 
-
-����� 
-� 
-
-{Va]|[xt�vX\xbt�[r[at^}xXab|[xty�~X^|[v�qrXW[vy�v�a}uXb�b]txtXab�W[�rV^X\Xxbr�[r[at^}xXay 
-
-LMNOPQ�ST
+Pàgina 13
 
 <!-- pàgina 14 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-- � 
-��
+Diputació
+Barcelona
 
-�
-�
-��
-� � ��
-�� 
-�������
-�� ���� �
-� �� �������� 
-�� 
+g) Correspondrà a l'Ajuntament comunicar en el menor temps possible als interessats les
+violacions de la seguretat de les dades, quan sigui probable que la violació suposi un
+alt risc per als drets i les llibertats de les persones físiques.
 
-���
-���� !�
-�������" �� #
-���
-�
-�� 
+Tal i com s'indica a la clàusula 7.2.i), en cas de violació de seguretat, la Diputació de
+Barcelona facilitarà la informació necessària.
 
-## $%&'()*+,�./0123456146178� 
+Vuitena.- SUBCONTRACTACIÓ
 
-9
-:
-�� 
-�
+Mitjançant el present conveni, s'autoritza a la Diputació de Barcelona a subcontractar les
+prestacions que siguin necessàries per l'assoliment de l'objecte del conveni amb l'empresa
+que resulti adjudicatària del corresponent procediment aplicable de conformitat amb la
+normativa de contractació del sector públic.
 
-�;���" ��#
-��
-��� 
-��
-�
-� �
-����
+Un cop adjudicat el servei, la Diputació de Barcelona comunicarà per escrit al responsable,
+identificant de forma clara i inequívoca l'empresa subcontractista, les seves dades de
+contacte i les prestacions concretes contractades. En cas de disconformitat, el responsable
+podrà instar la resolució del conveni.
 
-�� � ���� 
+El subcontractista, que també té la condició d'encarregat del tractament, està obligat
+igualment a complir les obligacions establertes en aquest document per l'encarregat del
+tractament i les instruccions que dicti el responsable. La Diputació inclourà en el contracte
+les clàusules corresponents, de forma que el nou encarregat quedi subjecte a les mateixes
+condicions i amb els mateixos requisits formals que ella, en tot allò relatiu a l'adequat
+tractament de dades personals i a la garantia de les persones afectades.
 
-� 
-� ��
-��� ��
-��� <�� 
+Novena.- FINANÇAMENT
 
-=
-� �����" ��#
-�
-� ��� 
-� 
+Es finançaran amb càrrec als Pressupostos de la Diputació de Barcelona el conjunt
+d'activitats en què consisteix la gestió informatitzada del Padró del municipi al qual
+correspon l'Ajuntament que encomana.
 
-�����
-� �
-����� 
-��� 
-�
-�
-�>
-���
-�� 
-� �
-����
+Desena.- VIGÈNCIA DEL CONVENI
 
-� 
+1. Sense perjudici del que es preveu en l'apartat relatiu a l'extinció, aquest Conveni es
+preveu de vigència indefinida.
 
->�
-��?�?��
-�
-��
-��� 
-�� ��
-��
-��
-� �
-�� 
-���
+2. No s'entendran modificacions del règim previst en aquest Conveni les actuacions que,
+diferents de les previstes, hagin de dur a terme la Diputació o l'Ajuntament que
+encomana en compliment de la normativa aplicable, llevat del cas que les alteracions
+fossin tan substancials que exigissin la formalització d'un nou Conveni.
 
-���� 
-�@�" �
-�
-��
-� �� 
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
 
-�����
-�
-�����A� 
-
-����A�����
-��B���� 
-��� 
-����
-��� 
-��� 
-
-## 3CD()*+,�E7363F6GH34� 
-
->�
-
-:
-����I ���" ��#
-��
-
-� �
-�J�
-A���
-;��I��
- ���  
-�
-
-��
-
-� 
-
-## K(L()*+,�$7MN3176�KHO�123$H37� 
-
-- P+�Q
-� ���� �
-� ���A
-��
-
-�� ��J
-�
-
-� 
-
-- R+�S�
-
-
-�
-��J� �
-��
-
-��
-�� 
-��� �T
-������" ��
-
-�� 
-
-�
-� 
-���
-� ������
-� 
-�
-�
-��A
-��;�
-�
-�
-
-� 
-
-_jfd}�aek}�d{dj}gajkd}�agd�z{a`d��j~ak�kf}}ajk�`d�{_gaeak{�d{dj}gaj 
-
-k} 
-
-UVWXYZ�\]
+at
+Pàgina 14
 
 <!-- pàgina 15 -->
 
-<!-- Start of picture text -->
-�<br>�<br><!-- End of picture text -->
+ajuntament de
 
+cdpolat
 
-## �
-�
-�
-� 
+Diputació
+Barcelona
 
-- ��� !�"!#$%�#&'$�((�) �*�+(&,�&)!$&-#�#*� .#$,�#/0&(� !#��*�1&" &,2� 
+Onzena.- EXTINCIÓ DEL CONVENI
 
-   - � (( &,�#�* !#�$$&$%�*#!" &,�#�*� !$$("!�$(!* &,�"$� *3$+� !"�#�*�&�"$!#&$%�) (��*�$&&��(�#&("!(&4�*� *�!�($%4�"$34�&)$&!$���(4� !"�#(�#�*�!&)&  &,�#**�$(!* &,2� 
+1. L'Ajuntament que encomana podrà deixar sense efecte la gestió informatitzada del
+Padró d'habitants encomanada a la Diputació.
 
-- 5�6�*� (��*�!�#!7(� !"*&��*(�!0*&+ &!(��*&� !$$("!�&� &'3�#$&7(�*�&"!((&0&*&��*�1&" &,�"+&�#$��$�*�+(&,� &)!$&-#�#*�.#$,�#/0&(�#*�& &"&4�*�.*�#�*�1&" &,�#�8$ *!� "!#$%�# &$�*�9!:&�)!$*&-�0�*�� !2� 
+La cessació de l'encomanda requerirà l'adopció de la corresponent resolució per
+l'òrgan competent de l'Ajuntament i produirà efectes en el termini que es disposi, el
+qual no serà, però, inferior a un mes, comptat des de la notificació d'aquella resolució.
 
-   - �#; &�#*�9!:&�"$!#&$%�) (��*�$&&��( !$#&4�*�*�!�($%4� "$34�&)$&!$��$(�(!(4� !"(�#(�#�*#%�#�*�!&)&  &,�#�* !$#2� 
+2. En el cas que l'Ajuntament no donés compliment a les obligacions que li corresponen i
+això determinés la impossibilitat que la Diputació pugui dur a terme la gestió
+informatitzada del Padró d'habitants del municipi, el Ple de la Diputació de Barcelona
+podrà denunciar el Conveni formalitzat amb l'Ajuntament que encomana.
 
-- <��0�*='& &,�#*� !:&4�*�1&" &,�#�8$ *!�"$! #&$%��$!$$��*=(�*! *� *�!*&�#�*(�##(4�*(�#! (�&�*$(�("!$(��� !&+&�0�*�!$� *$&�"!((&0*�&���)!$�#;(� !$$2�>� !"�$&*&-#�*=  &,�(#� (�"$! #&$%��*=*&& &,�)?(& �(+$�#*(�$+&($(�'&((��*�0(�#�##(4�#� *�*� !(�(='"#&$%�*� !$$("!� $#& &,2�@!�!0(�&'34�*�1&" &,�"!� !($:$A�� 3"&4�0�*(�##(�#+#�0*!#(4�$�(�"+&� #$&:$�$("!(0&*&(�#�*='  &,�#�*�"$( &,2��"$&$�#=(�!�*� 1&" &,�#�8$ *!�#$%�#(:& *#�#*�$ ��#�*(�#&(�##(� �"+&�)$�*=(�*! *�!��$ $� !�� $$+�#*�$ 2� 
+La denúncia del Conveni produirà efectes en el termini que s'acordi, el qual no serà,
+però, inferior a tres mesos, comptats des de l'endemà de la notificació de l'acord.
 
-qLWSrQnj�lNRnXj�QhQWjTsnNWXrQnjo�tNTrQl�guhNMQlo�vl�WskNX�XSjwnjNWX�MQ�hxLTNRNnXh�QhQWjTsnNWo 
+3. Amb l'extinció del conveni, la Diputació de Barcelona procedirà a retornar a l'ens local
+la totalitat de les dades, els documents i altres suports que en continguin amb la major
+celeritat possible i en un format d'ús corrent. Un cop materialitzada l'acció esmentada
+es procedirà a l'eliminació física segura dels registres existents a la base de dades, de
+la qual cosa s'expedirà la corresponent acreditació. No obstant això, la Diputació pot
+conservar-ne una còpia, amb les dades degudament bloquejades, mentre es puguin
+derivar responsabilitats de l'execució de la prestació. A partir d'aquest moment la
+Diputació de Barcelona quedarà desvinculada del tractament que de les dites dades
+en pugui fer l'ens local o un tercer com a encarregat del tractament.
 
-BCDEFG�IJ
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
+
+Pàgina 15
 
 <!-- pàgina 16 -->
 
-# ��� 
- 
+Diputació
+Barcelona
 
-|<br>� |||
-|---|---|---|
-|****� 
-<br>� 
-<br>|||
-|!<br>�#$%&'�(�#)*�+,-+.|||
-|/
-0|||
-|/0|1 |2� |
-|3456&�7#8%#�745499�5#:;<br><5%$=|5>+|?�@|
-|&%58(�<br>AD|5>+|E?�@F|
-|3B,�#GH+I�7+B�<#J;=|5>+|K?�L@?|
-|5MG.NG+�O->+O+<br>&%58(�<br>$+GM+|5>+|?�K@|
-|Q R�S 0T �� 
-|||
-|U�VU/QW<br>10X��Y R||[\|
+Metadades del document
 
+Núm. expedient 2019/0011510
 
-itpn�kou�nntqktun�kqn�kjn��tku�upktu�jn�iqkoku�nntqkt 
+Tipus documental Conveni
 
-_`abcd�fg
+Títol Conveni AGIPH - Aj. Capolat
+
+Signatures
+
+Signatari Acte Data acte
+JOSEP MARIA MOSOLL SANT Signa 20/04/2020 12:52
+(SIG)
+
+CPISR-1 C ué Signa 21/04/2020 15:26
+Josep Arimany Manso (AUT) Signa 28/04/2020 13:04
+CPISR-1 C Secretària delegada Signa 29/04/2020 18:05
+Garcia
+
+Validació Electrònica del document
+Codi (CSV) Adreça de validació
+
+QR
+
+Document signat electrònicament. Firmes vàlides. És còpia autèntica de l'original electrònic.
+
+Pàgina 16

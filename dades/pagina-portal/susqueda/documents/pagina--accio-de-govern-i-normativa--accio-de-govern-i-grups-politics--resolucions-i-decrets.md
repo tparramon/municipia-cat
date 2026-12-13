@@ -7,12 +7,10 @@ municipi: "17194"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 48
+paraules: 36
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
 [Relació de decrets de l'any 2025](https://seu-e.cat/documents/5594529/13649329/DECRETS+ANY+2025.pdf/fed9d49b-c34b-476e-9035-17cb0226f688)
 
 [Relació de decrets de l'any 2024](https://www.seu-e.cat/documents/5594529/13649329/2024_TRANSPARENCIA_DECRETS/cbd57b50-6c68-471d-a368-9eb85c826c48)

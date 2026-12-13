@@ -7,19 +7,10 @@ municipi: "17125"
 titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
 pagines: 1
-paraules: 1448
+paraules: 1416
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 2.
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-Quines activitats tenen els alts càrrecs a la seva agenda? Aquest és el lloc on trobar-los.
-
 AGENDA INSTITUCIONAL DE L'IL·LMA. SRA. ALCADESSA DE PARDINES. ANY 2017
 
 10/01/17: Assitència al Consell d’alcaldes.

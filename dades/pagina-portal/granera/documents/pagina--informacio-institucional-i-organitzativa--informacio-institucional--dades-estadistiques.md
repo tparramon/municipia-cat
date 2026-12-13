@@ -7,12 +7,10 @@ municipi: "08095"
 titol: "Dades estadístiques"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques"
 pagines: 1
-paraules: 335
+paraules: 308
 extraccio: "html"
 motor: "3"
 ---
-Població, habitatges, impostos, sectors econòmics, treball, cultura i esports, eleccions o medi ambient són alguns dels temes sobre els quals pots trobar estadístiques si consultes aquest apartat.
-
 Actualment disposem d'un ampli ventall de dades estadístiques que ens serveixen per analitzar la situació actual d’un municipi determinat amb un ampli vessant d’indicadors de tot tipus: econòmics, demogràfics, socials, polítics...Ens possibilita si més no de quantificar la realitat i disposar dels elements que ens en permetin l'anàlisi.
 
 La base de les actuacions polítiques i administratives és l'estudi de les dades estadístiques, perquè conèixer la realitat ens permet actuar de manera més coherent (amb coneixement de causa). Per tal de facilitar aquest coneixement estadístic es disposa de diversos enllaços directes amb portals que mostren dades estadístiques de Monistrol de Calders en diferents àmbits per tal d’aportar una visió més complerta de la situació actual (a més a més de la passada i per tant, poder visualitzar-ne la futura) del municipi.

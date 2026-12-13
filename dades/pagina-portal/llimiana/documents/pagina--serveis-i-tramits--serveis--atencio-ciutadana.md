@@ -7,19 +7,10 @@ municipi: "25128"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/llimiana/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 47
+paraules: 12
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
-No saps com pots comunicar-te amb aquest ens? Aquí trobaràs els diferents canals d'atenció ciutadana que tens al teu abast.
-
 Plaça Major, 1, Llimiana - 25639
 
 Telèfon: 973650773

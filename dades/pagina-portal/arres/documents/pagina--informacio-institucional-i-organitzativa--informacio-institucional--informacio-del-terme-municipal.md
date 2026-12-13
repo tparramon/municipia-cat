@@ -7,12 +7,10 @@ municipi: "25031"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
 pagines: 1
-paraules: 51
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-Quina superfície té el terme municipal? A quina altitud sobre el nivell del mar està? Quants habitants té? Aquestes són algunes de les dades que pots descobrir en aquest apartat.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/arres/indicadors-de-transparencia)
 
 Dades que evaluen aspectes del l'Ajuntament d'Arres

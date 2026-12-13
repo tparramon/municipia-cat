@@ -7,19 +7,10 @@ municipi: "43091"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 62
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 - [Descarrega Informe_economic_financer](https://seu-e.cat/documents/734735/5036463/Informe_economic_financer/8f171541-724a-4c64-9509-aa5afb37f81d)
 
 - [Descarrega Detall_despeses](https://seu-e.cat/documents/734735/5036463/Detall_despeses/ba8c11b3-93f0-445d-b788-3208eb535082)

@@ -7,19 +7,10 @@ municipi: "25055"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
 pagines: 1
-paraules: 100
+paraules: 47
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-Necessites contactar amb la persona responsable de comunicació de l'ens? Te'n facilitem les dades perquè ho puguis fer amb facilitat i rapidesa.
-
 Tècnica de Comunicació del Consell Comarcal que dóna suport a l'Ajuntament de Biosca a través del Conveni de Cooperació interadministrativa entre el Consell Comarcal i l'Ajuntament.
 
 Carlota Bartra

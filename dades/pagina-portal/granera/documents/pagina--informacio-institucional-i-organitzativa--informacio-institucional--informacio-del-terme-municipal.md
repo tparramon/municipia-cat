@@ -7,12 +7,10 @@ municipi: "08095"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
 pagines: 1
-paraules: 197
+paraules: 167
 extraccio: "html"
 motor: "3"
 ---
-Quina superfície té el terme municipal? A quina altitud sobre el nivell del mar està? Quants habitants té? Aquestes són algunes de les dades que pots descobrir en aquest apartat.
-
 | Codi |
  | 80958 |
 | Comarca |

@@ -7,7 +7,7 @@ municipi: "25089"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
 pagines: 1
-paraules: 41
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
@@ -18,9 +18,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/farrera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-- Personal
-
-- Sistema retributiu i previsió social
-
-Vols saber quant cobren els empleats públics d'aquest ens? En aquest apartat trobaràs aquesta informació, detallada en funció de les categories dels treballadors.

@@ -7,19 +7,10 @@ municipi: "17194"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
 pagines: 1
-paraules: 83
+paraules: 48
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 57.
-
-- Acció i òrgans de govern
-
-- Grups municipals
-
-No estàs al cas de quins són els grups polítics/municipals representats dins l'ens? Doncs mira-ho aquí i consulta'n la informació més rellevant.
-
 GRUPS MUNICIPALS A L'OPOSICIÓ
 
 2023-2027

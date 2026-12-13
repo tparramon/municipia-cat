@@ -7,17 +7,10 @@ municipi: "25247"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 pagines: 1
-paraules: 43
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Acció i òrgans de govern
-
-En aquest apartat trobaràs la descripció dels òrgans de govern de l’ens, quines competències tenen cadascun d'ells i qui en forma part.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

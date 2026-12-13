@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Informació geogràfica d'urbanisme"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme"
 pagines: 1
-paraules: 40
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 60.
-
-- Urbanisme, obres i mobilitat
-
-- Informació del territori
-
-Aquest apartat et derivarà al mapa que et permetrà visualitzar la informació urbanística de manera gràfica.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

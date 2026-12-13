@@ -7,12 +7,10 @@ municipi: "25063"
 titol: "Inventari de béns mobles de valor històric i artístic"
 url: "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
 pagines: 1
-paraules: 49
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-Tots els ens tenen al seu poder algun bé moble de valor històric i artístic. Aquí trobaràs la llista dels que formen part del patrimoni d'aquesta institució.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/canejan/indicadors-de-transparencia)
 
 Dades que evaluen aspectes de l'Ajuntament de Canejan

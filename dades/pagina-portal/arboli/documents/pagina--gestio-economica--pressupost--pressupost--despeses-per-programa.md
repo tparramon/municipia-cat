@@ -7,19 +7,10 @@ municipi: "43015"
 titol: "Despeses per programa"
 url: "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa"
 pagines: 1
-paraules: 59
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 - [Descarrega Bases_execucio](https://seu-e.cat/documents/1359533/4913869/Bases_execucio/a3718ed2-e938-4d03-a036-a0160b0e460d)
 
 - [Descarrega Estats_ingressos_despeses](https://seu-e.cat/documents/1359533/4913869/Estats_ingressos_despeses/d5d266bd-ae07-4dd1-a9b4-f63ce734be86)

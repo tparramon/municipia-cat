@@ -7,19 +7,10 @@ municipi: "25031"
 titol: "Indicadors de gestió econòmica"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/gestio-economica/gestio-economica/indicadors-de-gestio-economica"
 pagines: 1
-paraules: 65
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 40, 44, 71.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
-Et preguntes quines són les variables de gestió econòmica de l'ens? En aquest apartat hi ha publicades les que fan referència als ingressos i a les despeses.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/arres/indicadors-de-transparencia)
 
 Dades que evaluen aspectes del l'Ajuntament d'Arres

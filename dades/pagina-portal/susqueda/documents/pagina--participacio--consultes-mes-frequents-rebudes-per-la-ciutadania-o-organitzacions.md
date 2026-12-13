@@ -7,19 +7,10 @@ municipi: "17194"
 titol: "Consultes més freqüents rebudes per la ciutadania o organitzacions"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
 pagines: 1
-paraules: 408
+paraules: 369
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 30.
-
-- Acció i òrgans de govern
-
-- Participació ciutadana
-
-Quines són les preguntes que la ciutadania i les organitzacions fan a aquest ens amb més freqüència? Aquí podràs veure-les i també en coneixeràs les respostes.
-
 Puc anar amb el meu cotxe al Castell de Fornils?
 
 No. A causa de l’allau de demandes per accedir a la Vall de Fornils amb vehicle, ja no s’expedeixen autoritzacions. L’accés és possible a peu o amb bicicleta però caldrà deixar el vehicle aparcat a Sant Martí Sacalm, abans de travessar la portallera.

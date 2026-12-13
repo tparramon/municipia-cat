@@ -7,12 +7,10 @@ municipi: "08067"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
 pagines: 1
-paraules: 297
+paraules: 272
 extraccio: "html"
 motor: "3"
 ---
-Vols saber quant cobren els empleats públics d'aquest ens? En aquest apartat trobaràs aquesta informació, detallada en funció de les categories dels treballadors.
-
 2025
 
 - [Retribucions del personal funcionari i laboral](https://seu-e.cat/documents/2691568/7485968/relacio-llocs-treball-2025.pdf/c9bfea45-d7f4-4c4b-b3ff-63c666fcb901)
@@ -37,13 +35,9 @@ Vols saber quant cobren els empleats públics d'aquest ens? En aquest apartat tr
 
 - [Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives (juliol 2019)](https://seu-e.cat/documents/2691568/7485968/2019-retribucions-carrecs-electes-assistencia-ple-junta-govern.pdf/66b1b248-20dd-4874-a744-beacba6820a2)
 
-2021
-
 - [Retribucions del personal funcionari i laboral](https://seu-e.cat/documents/2691568/7485968/relacio-llocs-treball-2021.pdf/5e2332a0-084b-4efd-9b06-44b9e4436ef5)
 
 - [Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives (juliol 2019)](https://seu-e.cat/documents/2691568/7485968/2019-retribucions-carrecs-electes-assistencia-ple-junta-govern.pdf/66b1b248-20dd-4874-a744-beacba6820a2)
-
-2020
 
 - [Retribucions càrrecs electes i del personal funcionari i laboral](https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics)
 

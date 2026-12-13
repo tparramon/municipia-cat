@@ -7,19 +7,10 @@ municipi: "43122"
 titol: "Plans i programes destacats sobre les polítiques públiques"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
 pagines: 1
-paraules: 214
+paraules: 164
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 9, 69, 70.
-
-- Acció i òrgans de govern
-
-- Polítiques i programes de govern
-
-No saps si aquest ens té aprovat algun pla o programa, anual o pluriennal, que estableixi les directius estratègiques de les polítiques públiques? Si en té, aquest és el lloc on consultar-los.
-
 ## SUBVENCIONS DIPUTACIÓ DE TARRAGONA ANY 2025
 
 ## L'Ajuntament de Renau rep finançament del Pla ImpulsDipta de la Diputació de Tarragona per l'any 2025

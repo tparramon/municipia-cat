@@ -7,12 +7,10 @@ municipi: "08017"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 pagines: 1
-paraules: 45
+paraules: 28
 extraccio: "html"
 motor: "3"
 ---
-En aquest espai hi trobaràs la informació relativa als estats trimestrals d'execució dels pressupostos anuals de l'ens.
-
 - [Descarrega 1T 2020](https://seu-e.cat/documents/1953261/12855949/1T+2020/4814bb2f-ffb5-4666-ad01-ce3540fdadbe)
 
 - [Descarrega 2T 2020](https://seu-e.cat/documents/1953261/12855949/2T+2020/e134764d-fa93-4675-848d-ece733e162f7)

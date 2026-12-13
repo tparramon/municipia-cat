@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 8,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 3562
  },
  "documents": [
   {
@@ -140,7 +141,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_07_20080718_BOPB_20080718_055_056.pdf",
    "fitxer": "documents/OR-2008-610093.md",
    "pagines": 2,
-   "paraules": 2392,
+   "paraules": 2353,
    "sha256": "7e59aae6f054150a",
    "extraccio": "text-natiu",
    "estat": "extret",

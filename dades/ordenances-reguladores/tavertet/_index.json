@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 0,
   "pagines": 18,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 13361
  },
  "documents": [
   {
@@ -104,7 +105,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_05_20100517_BOPB_20100517_016_020.pdf",
    "fitxer": "documents/OR-2023-852d39.md",
    "pagines": 5,
-   "paraules": 5970,
+   "paraules": 5886,
    "sha256": "38f1bff9bc453b80",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -194,7 +195,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_03_20090324_BOPB_20090324_101_101.pdf",
    "fitxer": "documents/OR-2011-69ccd7.md",
    "pagines": 1,
-   "paraules": 1140,
+   "paraules": 1166,
    "sha256": "77469dbd62c6712d",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -212,7 +213,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_07_20060724_BOPB_20060724_118_119.pdf",
    "fitxer": "documents/OR-2009-c7d534.md",
    "pagines": 2,
-   "paraules": 2004,
+   "paraules": 2069,
    "sha256": "b3b41103ded43468",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -248,7 +249,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_06_20060630_B903_20060630_127_127.pdf",
    "fitxer": "documents/OR-2006-6322bf.md",
    "pagines": 1,
-   "paraules": 1026,
+   "paraules": 1080,
    "sha256": "8d9f4ed22e2200aa",
    "extraccio": "text-natiu",
    "estat": "extret",

@@ -7,19 +7,10 @@ municipi: "08095"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
 pagines: 1
-paraules: 102
+paraules: 68
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 39.
-
-- Acció i òrgans de govern
-
-- Creació, participació i dissolució d'organismes
-
-Consulta quina és la relació dels organismes dels quals forma part l’ens, com ara associacions, consorcis, fundacions, etc.
-
 Enllaços a les webs dels organismes dels que forma part l'Ajuntament:
 
 [Consorci per a la Gestió de Residus del Vallès Oriental](https://cresidusvo.cat/)

@@ -7,19 +7,10 @@ municipi: "43061"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
 pagines: 1
-paraules: 94
+paraules: 46
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 55.
-
-- Organització i gestió administrativa
-
-- Convenis
-
-Aquests són tots els convenis i encàrrecs de gestió que ha subscrit l'ens amb persones públiques i privades, és a dir, qui els signa i quan han estat signats i també fins a quina data són vigents.
-
 - [Descarrega Conveni concertació Pla ImpulsDipta](https://seu-e.cat/documents/1273875/4609812/Conveni+concertaci%C3%B3+Pla+ImpulsDipta/39a66d54-70f4-4284-a0e4-885be29d8228)
 
 - [Descarrega Conveni La Ruta del Cister i el Consell Comarcal de la Conca de Barberà](https://seu-e.cat/documents/1273875/4609812/Conveni+La+Ruta+del+Cister+i+el+Consell+Comarcal+de+la+Conca+de+Barber%C3%A0/9a528e58-d3bd-498c-80e1-f35f2378a694)

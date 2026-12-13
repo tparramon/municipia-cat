@@ -7,12 +7,10 @@ municipi: "08067"
 titol: "Informació de les campanyes institucionals"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 pagines: 1
-paraules: 194
+paraules: 163
 extraccio: "html"
 motor: "3"
 ---
-Quants diners costen les campanyes institucionals? Aquí trobaràs els costos detallats de cadascuna: les campanyes de publicitat institucional als mitjans de comunicació, dels anuncis així com els convenis i/o acords subscrits.
-
 - [Primer semestre de 2017 ](http://www.centelles.cat/transparencia/campanyes-institucionals-2017.asp)
 
 2n semestre de 2016

@@ -7,19 +7,10 @@ municipi: "25114"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/ivorra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 455
+paraules: 399
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-T'agradaria saber més detalls sobre la història del municipi? No els busquis més. Des d'aquí pots accedir a un recorregut pel passat de la localitat.
-
 ## ORIGEN DEL POBLE
 
 [Foto ](http://ivorra.ddl.net/fotos/ivorra//historia/historia1.jpg)

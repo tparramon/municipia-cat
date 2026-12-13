@@ -7,17 +7,10 @@ municipi: "08297"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 pagines: 1
-paraules: 108
+paraules: 76
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Acció i òrgans de govern
-
-En aquest apartat trobaràs la descripció dels òrgans de govern de l’ens, quines competències tenen cadascun d'ells i qui en forma part.
-
 Alcaldia
 
 Regidor d'Urbanisme, Cultura, Festes i la resta de responsabilitats no delegades.

@@ -7,19 +7,10 @@ municipi: "17194"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
 pagines: 1
-paraules: 141
+paraules: 105
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 38.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols conèixer els detalls de les tramitacions sobre pressupostos que s'han dut a terme en aquest ens els darrers anys? Pots consultar-los aquí.
-
 A més de les modificacions que apareixen recollides a l'apartat de sobre, l'Ajuntament de Susqueda realitza també al llarg de l'any, modificacions internes del pressupost, que no impliquen increments ni disminucions del pressupost, però sí transferències entre partides.
 
 Les modificacions d'aquest tipus per l'any 2022 han estat les següents:

@@ -7,19 +7,10 @@ municipi: "25218"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/tarres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 513
+paraules: 457
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-T'agradaria saber més detalls sobre la història del municipi? No els busquis més. Des d'aquí pots accedir a un recorregut pel passat de la localitat.
-
 ## TARRÉS I LA SEVA HISTÒRIA
 
 Tarrés és un poble de la comarca de les Garrigues situat a la zona de contacte amb la Conca de Barberà. El terme, amb una extensió de 13,2 km2, és una perllongació de la serra del Tallat i la serra de Vilobí, aquesta orografia accidentada conforma un terreny ple de desnivells. Dues terceres parts del terme és superfície forestal, dominant el pi blanc. Els conreus són de secà, en terrasses, amb imponents marges de pedra, on predominen els cultius de cereals, oliveres, ametlles i residualment, la vinya, en altres temps fruit preeminent.

@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25150",
+  "nom": "Oliola",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "http://oliola.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-4ea8a0",
+   "titol": "1 plaça de Peó de la Brigada municipal",
+   "data": "2024-11-21",
+   "url": "https://cido.diba.cat/oposicions/13500036",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/05/pdfs/BOE-A-2022-20446.pdf",
+   "fitxer": "documents/RP-2024-4ea8a0.md",
+   "pagines": 1,
+   "paraules": 189,
+   "sha256": "eeac7a094d3615af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-2159fc",
+   "titol": "1 plaça de Peó de la Brigada municipal",
+   "data": "2024-11-21",
+   "url": "https://cido.diba.cat/oposicions/17749221",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/134/202413405857.pdf",
+   "fitxer": "documents/RP-2024-2159fc.md",
+   "pagines": 11,
+   "paraules": 4868,
+   "sha256": "3a71cf69855d302b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  }
+ ]
+}

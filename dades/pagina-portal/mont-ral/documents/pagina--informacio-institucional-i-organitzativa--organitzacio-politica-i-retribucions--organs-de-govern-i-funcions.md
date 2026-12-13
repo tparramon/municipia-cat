@@ -7,17 +7,10 @@ municipi: "43091"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 pagines: 1
-paraules: 77
+paraules: 45
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Acció i òrgans de govern
-
-En aquest apartat trobaràs la descripció dels òrgans de govern de l’ens, quines competències tenen cadascun d'ells i qui en forma part.
-
 - [Descarrega Organs_de_govern_i_funcions](https://seu-e.cat/documents/734735/5036452/Organs_de_govern_i_funcions/78da3325-5cd3-418d-832e-e8e02cd4a6c4)
 
 - [Descarrega COMPOSICIÓ DE LA COMISSIÓ ESPECIAL DE COMPTES](https://seu-e.cat/documents/734735/5036452/COMPOSICI%C3%93+DE+LA+COMISSI%C3%93+ESPECIAL+DE+COMPTES/f7e004b7-94d5-4289-b74c-65eebcc6c064)

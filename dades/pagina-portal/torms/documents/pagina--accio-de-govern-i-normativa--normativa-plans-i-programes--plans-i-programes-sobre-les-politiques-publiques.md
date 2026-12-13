@@ -7,7 +7,7 @@ municipi: "25224"
 titol: "Plans i programes destacats sobre les polítiques públiques"
 url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
 pagines: 1
-paraules: 57
+paraules: 7
 extraccio: "html"
 motor: "3"
 ---
@@ -16,12 +16,3 @@ motor: "3"
 [Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
 
 [Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
-ITA 2017:
- Indicador 9, 69, 70.
-
-- Acció i òrgans de govern
-
-- Polítiques i programes de govern
-
-No saps si aquest ens té aprovat algun pla o programa, anual o pluriennal, que estableixi les directius estratègiques de les polítiques públiques? Si en té, aquest és el lloc on consultar-los.

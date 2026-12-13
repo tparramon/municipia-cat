@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Consultes més freqüents rebudes per la ciutadania o organitzacions"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
 pagines: 1
-paraules: 50
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 30.
-
-- Acció i òrgans de govern
-
-- Participació ciutadana
-
-Quines són les preguntes que la ciutadania i les organitzacions fan a aquest ens amb més freqüència? Aquí podràs veure-les i també en coneixeràs les respostes.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

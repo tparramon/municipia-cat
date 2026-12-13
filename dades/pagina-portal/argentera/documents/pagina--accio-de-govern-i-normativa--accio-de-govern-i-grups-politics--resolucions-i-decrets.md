@@ -7,14 +7,10 @@ municipi: "43017"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 28
+paraules: 15
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
-.
-
 - [Descarrega Resolucions_i_Decrets_07-2016](https://seu-e.cat/documents/3121306/5460185/Resolucions_i_Decrets_07-2016/6cc90fb5-2504-4ff6-a963-4bd87527cf97)
 
 - [Descarrega Resolucions i Decrets 2019-1](https://seu-e.cat/documents/3121306/0/Resolucions+i+Decrets+2019-1/71fbd097-c2fe-441f-9216-2f460c477ff0)

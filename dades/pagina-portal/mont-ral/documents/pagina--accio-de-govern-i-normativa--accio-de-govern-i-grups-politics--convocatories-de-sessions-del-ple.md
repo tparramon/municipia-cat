@@ -7,19 +7,10 @@ municipi: "43091"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 pagines: 1
-paraules: 133
+paraules: 94
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 16.
-
-- Acció i òrgans de govern
-
-- Ple
-
-No saps quan se celebra la propera sessió plenària? Aquí te n'indiquem la data, el lloc, l'hora i els punts que s'han inclòs a l'ordre del dia.
-
 - [Descarrega 2021.02.23 Convocatòria Ple Extraordinari](https://seu-e.cat/documents/734735/0/2021.02.23+Convocat%C3%B2ria+Ple+Extraordinari/9ca7563a-c8ea-4882-9083-cc042ce7c4b3)
 
 - [Descarrega 2021.02.02 Convocatòria Ple Extraordinari](https://seu-e.cat/documents/734735/0/2021.02.02+Convocat%C3%B2ria+Ple+Extraordinari/b345d4f5-bdbe-4ee3-9352-6e04cffa8ad2)

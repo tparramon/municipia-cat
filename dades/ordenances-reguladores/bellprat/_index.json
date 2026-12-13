@@ -21,7 +21,8 @@
   "sense_text": 0,
   "errors": 2,
   "pagines": 4,
-  "ocr": 0
+  "ocr": 0,
+  "paraules": 2202
  },
  "documents": [
   {
@@ -68,7 +69,7 @@
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_01_20090128_BOPB_20090128_028_028.pdf",
    "fitxer": "documents/OR-2009-42800b.md",
    "pagines": 1,
-   "paraules": 1168,
+   "paraules": 1146,
    "sha256": "49295f083f0056cb",
    "extraccio": "text-natiu",
    "estat": "extret",

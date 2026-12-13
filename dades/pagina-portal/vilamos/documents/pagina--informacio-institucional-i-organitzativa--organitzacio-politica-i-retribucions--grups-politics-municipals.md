@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
 pagines: 1
-paraules: 46
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 57.
-
-- Acció i òrgans de govern
-
-- Grups municipals
-
-No estàs al cas de quins són els grups polítics/municipals representats dins l'ens? Doncs mira-ho aquí i consulta'n la informació més rellevant.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

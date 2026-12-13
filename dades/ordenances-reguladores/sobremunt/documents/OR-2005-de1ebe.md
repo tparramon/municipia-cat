@@ -17,45 +17,45 @@ font:
 
 <!-- pàgina 1 -->
 
-BUTLLET═ <u>OFICIAL</u> DE LA PROV═NCIA DE BARCELONA 
+BUTLLETÍ <u>OFICIAL</u> DE LA PROVÍNCIA DE BARCELONA 
 
-N·m. 239 / Pαg. 62 
+Núm. 239 / Pàg. 62 
 
 5 / 10 / 2004 
 
-# Administraci≤ Local 
+# Administració Local 
 
 e) Fax: 93 813 70 77. 
 
-5. Presentaci≤ dÆofertes 
+5. Presentació d'ofertes 
 
-a) Data lφmit de presentaci≤: Vint-i-sis dies naturals posteriors al de la publicaci≤ dÆaquest Anunci en el BUTLLET═ OFICIAL DE LA PROV═NCIA i Diari Oficial de la Generalitat de Catalunya. 
+a) Data límit de presentació: Vint-i-sis dies naturals posteriors al de la publicació d'aquest Anunci en el BUTLLETÍ OFICIAL DE LA PROVÍNCIA i Diari Oficial de la Generalitat de Catalunya. 
 
-b) Les proposicions es presentaran en les oficines municipals de lÆAjuntament de Santa Eulαlia de Riuprimer, C/ Major, n·mero 30, de 11 a 14 hores. 
+b) Les proposicions es presentaran en les oficines municipals de l'Ajuntament de Santa Eulàlia de Riuprimer, C/ Major, número 30, de 11 a 14 hores. 
 
-6. Documentaci≤ a presentar 
+6. Documentació a presentar 
 
-La establerta en la clαusula 39 del plec de clαusules administratives i dÆexplotaci≤. 
+La establerta en la clàusula 39 del plec de clàusules administratives i d'explotació. 
 
 7. Obertura de les ofertes 
 
-LÆacte p·blic dÆobertura de les proposicions tindrα lloc a la Sala dÆActes de la Corporaci≤, a les 13 hores del dia que faci sis o, si aquest Θs festiu o dissabte, el primer dia hαbil segⁿent, comptat a partir de lÆendemα del dÆacabament del termini de presentaci≤ de proposicions. 
+L'acte públic d'obertura de les proposicions tindrà lloc a la Sala d'Actes de la Corporació, a les 13 hores del dia que faci sis o, si aquest és festiu o dissabte, el primer dia hàbil següent, comptat a partir de l'endemà del d'acabament del termini de presentació de proposicions. 
 
-8. Criteris dÆadjudicaci≤ 
+8. Criteris d'adjudicació 
 
-Els establerts a la clαusula 41 del plec de clαusules administratives i dÆexplotaci≤. 
+Els establerts a la clàusula 41 del plec de clàusules administratives i d'explotació. 
 
-9. Termini de validesa de la proposici≤ 
+9. Termini de validesa de la proposició 
 
-Noranta dies des de lÆobertura de proposicions. 
+Noranta dies des de l'obertura de proposicions. 
 
 10. Despeses dels anuncis 
 
-Les despeses de publicaci≤ dels anuncis seran a cαrrec de lÆadjudicatari. 
+Les despeses de publicació dels anuncis seran a càrrec de l'adjudicatari. 
 
-Santa Eulαlia de Riuprimer, 28 de setembre de 2004. 
+Santa Eulàlia de Riuprimer, 28 de setembre de 2004. 
 
-LÆAlcalde Josep Musull Parramon. 
+L'Alcalde Josep Musull Parramon. 
 
 022004019089 
 
@@ -65,43 +65,43 @@ A
 
 ## EDICTE 
 
-En data 5 de juliol de 2004 el Ple de la Corporaci≤, en sessi≤ ordinαria, va ratificar lÆaprovaci≤ del reglament regulador del funcionament del pαrking soterrani de lÆAntic Escorxador i Estatuts reguladors de la Comunitat de concessionaris del mateix. Es va sotmetre a informaci≤ p·blica i la publicaci≤ del seu articulat φntegre va ser al BUTLLET═ OFICIAL DE LA PROV═NCIA n·mero 174 de data 21.07.04 i Diari Oficial de la Generalitat de Catalunya n·mero 4.186 de data 30.07.04. 
+En data 5 de juliol de 2004 el Ple de la Corporació, en sessió ordinària, va ratificar l'aprovació del reglament regulador del funcionament del pàrking soterrani de l'Antic Escorxador i Estatuts reguladors de la Comunitat de concessionaris del mateix. Es va sotmetre a informació pública i la publicació del seu articulat íntegre va ser al BUTLLETÍ OFICIAL DE LA PROVÍNCIA número 174 de data 21.07.04 i Diari Oficial de la Generalitat de Catalunya número 4.186 de data 30.07.04. 
 
-En data 13 de setembre del 2004 el Ple de la Corporaci≤, en sessi≤ ordinαria, va adoptar lÆacord dÆaprovaci≤ definitiva amb la introducci≤ dÆofici de la segⁿent: 
+En data 13 de setembre del 2004 el Ple de la Corporació, en sessió ordinària, va adoptar l'acord d'aprovació definitiva amb la introducció d'ofici de la següent: 
 
-La modificaci≤ del redactat del reglament regulador queda de la segⁿent manera: 
+La modificació del redactat del reglament regulador queda de la següent manera: 
 
-* Art. 17: en el segon parαgraf 
+* Art. 17: en el segon paràgraf 
 
 On diu: 
 
-ôTambΘ, formarα part del Consell Rector, el Regidor de Governaci≤ o aquell en qui deleguiö 
+ôTambé, formarà part del Consell Rector, el Regidor de Governació o aquell en qui deleguiö 
 
 Ha de dir: 
 
-ôTambΘ, formarα part del Consell Rector, 
+ôTambé, formarà part del Consell Rector, 
 
-el Regidor de lÆ└rea de Prevenci≤ i Seguretat o aquell en qui deleguiö 
+el Regidor de l'Àrea de Prevenció i Seguretat o aquell en qui deleguiö 
 
 * Art. 26, punt 3) eliminant-lo 
 
 On diu: 
 
-3) Cada plaτa es grafiarα amb el n·mero de matrφcula corresponent al vehicle de lÆusuari. Els canvis de vehicle seran comunicats a lÆAdministrador de la Comunitat, per procedir amb cαrrec a lÆusuari, a la senyalitzaci≤ de la nova matrφcula corresponent. Recursos: 
+3) Cada plaça es grafiarà amb el número de matrícula corresponent al vehicle de l'usuari. Els canvis de vehicle seran comunicats a l'Administrador de la Comunitat, per procedir amb càrrec a l'usuari, a la senyalització de la nova matrícula corresponent. Recursos: 
 
-Contra aquest acord, que Θs definitiu en via administrativa, es podrα interposar amb carαcter potestatiu recurs de reposici≤ davant lÆ≥rgan que lÆha dictat, en el termini dÆun mes a comptar des del dia segⁿent a la recepci≤ dÆaquesta notificaci≤. 
+Contra aquest acord, que és definitiu en via administrativa, es podrà interposar amb caràcter potestatiu recurs de reposició davant l'òrgan que l'ha dictat, en el termini d'un mes a comptar des del dia següent a la recepció d'aquesta notificació. 
 
-Contra la desestimaci≤ expressa de recurs de reposici≤, en el seu cas, o bΘ directament contra aquest acord, es podrα interposar recurs contenci≤s administratiu davant la Sala del Contenci≤s Administratiu del Tribunal Superior de Justφcia de Catalunya de la provφncia de Barcelona, dÆacord amb all≥ que disposa lÆarticle 8 de la Llei 29/1998, de 13 de juliol, en el termini de dos mesos a comptar des de el dia segⁿent al de la recepci≤ de la notificaci≤ corresponent. 
+Contra la desestimació expressa de recurs de reposició, en el seu cas, o bé directament contra aquest acord, es podrà interposar recurs contenciós administratiu davant la Sala del Contenciós Administratiu del Tribunal Superior de Justícia de Catalunya de la província de Barcelona, d'acord amb allò que disposa l'article 8 de la Llei 29/1998, de 13 de juliol, en el termini de dos mesos a comptar des de el dia següent al de la recepció de la notificació corresponent. 
 
-En el cas que la desestimaci≤ del recurs de reposici≤ es produφs per silenci administratiu (pel transcurs dÆun mes a comptar des de la data de la seva interposici≤ sense que sÆhagi notificat la seva resoluci≤), el termini per la interposici≤ del recurs contenci≤s administratiu serα de sis mesos a comptar des de lÆendemα del dia en quΦ el referit recurs de reposici≤ sÆentengui desestimat. 
+En el cas que la desestimació del recurs de reposició es produís per silenci administratiu (pel transcurs d'un mes a comptar des de la data de la seva interposició sense que s'hagi notificat la seva resolució), el termini per la interposició del recurs contenciós administratiu serà de sis mesos a comptar des de l'endemà del dia en què el referit recurs de reposició s'entengui desestimat. 
 
-No obstant aix≥, podreu interposar-ne qualsevol altre si ho considereu convenient. 
+No obstant això, podreu interposar-ne qualsevol altre si ho considereu convenient. 
 
-La qual cosa es fa p·blica per al coneixement general. 
+La qual cosa es fa pública per al coneixement general. 
 
 Sitges, 27 de setembre de 2004. 
 
-LÆAlcalde, Jordi Baijet Vidal. El Secretari general, Isidre Martφ i Sardα. 
+L'Alcalde, Jordi Baijet Vidal. El Secretari general, Isidre Martí i Sardà. 
 
 022004019317 
 
@@ -113,21 +113,21 @@ A<br><!-- End of picture text -->
 
 ## ANUNCI 
 
-El Ple de lÆAjuntament de Sobremunt, en la sessi≤ del dia 1 de setembre de 2004, ha adoptat, entre altres, els acords segⁿents: 
+El Ple de l'Ajuntament de Sobremunt, en la sessió del dia 1 de setembre de 2004, ha adoptat, entre altres, els acords següents: 
 
-ôPrimer. - Aprovar inicialment lÆOrdenanτa municipal reguladora de lÆatorgament de les llicΦncies de primera ocupaci≤ dels edificis. 
+ôPrimer. - Aprovar inicialment l'Ordenança municipal reguladora de l'atorgament de les llicències de primera ocupació dels edificis. 
 
-Segon. - El text dÆaquesta ordenanτa Θs el mateix que apareix publicat en el BUTLLET═ OFICIAL DE LA PROV═NCIA de Barcelona n·mero 99, del 24 dÆabril de 2004, pαgines 39 a 41 i al Butlletφ Oficial de la Provφncia de Girona n·mero 80, del 27 dÆabril de 2004, pαgines 32 a 35. 
+Segon. - El text d'aquesta ordenança és el mateix que apareix publicat en el BUTLLETÍ OFICIAL DE LA PROVÍNCIA de Barcelona número 99, del 24 d'abril de 2004, pàgines 39 a 41 i al Butlletí Oficial de la Província de Girona número 80, del 27 d'abril de 2004, pàgines 32 a 35. 
 
-Tercer. - Sotmetre lÆexpedient als trαmits dÆinformaci≤ p·blica i audiΦncia dels possi- 
+Tercer. - Sotmetre l'expedient als tràmits d'informació pública i audiència dels possi- 
 
-bles interessats, mitjanτant una publicaci≤ en el BUTLLET═ OFICIAL DE LA PROV═NCIA, en el Diari Oficial de la Generalitat de Catalunya i en el tauler municipal dÆanunci, per un perφode de trenta dies, als efectes de presentaci≤ de reclamacions i suggeriments. 
+bles interessats, mitjançant una publicació en el BUTLLETÍ OFICIAL DE LA PROVÍNCIA, en el Diari Oficial de la Generalitat de Catalunya i en el tauler municipal d'anunci, per un període de trenta dies, als efectes de presentació de reclamacions i suggeriments. 
 
-Quart. - En cas de no haver-hi cap reclamaci≤ o suggeriment lÆacord inicial esdevindrα definitiu, es trametrα el text φntegre de lÆOrdenanτa a la Subdelegaci≤ del Govern de lÆEstat i a la Direcci≤ General dÆAdministraci≤ Local del Departament de Governaci≤ i Administracions P·bliques de la Generalitat de Catalunya i es procedirα a la publicaci≤ de lÆanunci dÆaprovaci≤ definitiva, fent referΦncia al text φntegre publicat pel Consell Comarcal dÆOsonaö. 
+Quart. - En cas de no haver-hi cap reclamació o suggeriment l'acord inicial esdevindrà definitiu, es trametrà el text íntegre de l'Ordenança a la Subdelegació del Govern de l'Estat i a la Direcció General d'Administració Local del Departament de Governació i Administracions Públiques de la Generalitat de Catalunya i es procedirà a la publicació de l'anunci d'aprovació definitiva, fent referència al text íntegre publicat pel Consell Comarcal d'Osonaö. 
 
-LÆexpedient podrα consultar-se a la Secretaria de lÆAjuntament durant el termini de trenta dies hαbils, a comptar des del segⁿent a la data en quΦ es produeixi la darrera publicaci≤ oficial dÆaquest anunci de les dues previstes: al BUTLLET═ OFICIAL DE LA PROV═NCIA de Barcelona i al Diari Oficial de la Generalitat de Catalunya. 
+L'expedient podrà consultar-se a la Secretaria de l'Ajuntament durant el termini de trenta dies hàbils, a comptar des del següent a la data en què es produeixi la darrera publicació oficial d'aquest anunci de les dues previstes: al BUTLLETÍ OFICIAL DE LA PROVÍNCIA de Barcelona i al Diari Oficial de la Generalitat de Catalunya. 
 
-Sobremunt, 20 de setembre de 2004. LÆAlcaldessa, Joaquima Casas ParΘs. 
+Sobremunt, 20 de setembre de 2004. L'Alcaldessa, Joaquima Casas Parés. 
 
 022004019143 
 
@@ -137,16 +137,16 @@ A
 
 ## EDICTE DE NOTIFICACIONS DE RESOLUCIONS SANCIONADORES 
 
-DÆacord amb el que preveuen els articles 59.4 i 61 de la Llei 30/1992, de 26 de novembre, de rΦgim jurφdic de les administracions p·bliques i del procediment administratiu com·, es notifica a les persones fφsiques o jurφdiques que figuren a lÆannex dÆaquest edicte, que lÆautoritat competent ha dictat resoluci≤ sancionadora en els expedients que sÆhi esmenten i que s≤n a la unitat de sancions de la Policia Local. La notificaci≤ sÆefectua mitjanτant aquest edicte ja que no sÆha pogut dur a terme personalment, bΘ perquΦ es desconeix el domicili actual dels interessats o bΘ per absΦncia dÆaquests en el moment de la notificaci≤. 
+D'acord amb el que preveuen els articles 59.4 i 61 de la Llei 30/1992, de 26 de novembre, de règim jurídic de les administracions públiques i del procediment administratiu com·, es notifica a les persones físiques o jurídiques que figuren a l'annex d'aquest edicte, que l'autoritat competent ha dictat resolució sancionadora en els expedients que s'hi esmenten i que són a la unitat de sancions de la Policia Local. La notificació s'efectua mitjançant aquest edicte ja que no s'ha pogut dur a terme personalment, bé perquè es desconeix el domicili actual dels interessats o bé per absència d'aquests en el moment de la notificació. 
 
-Contra aquesta resoluci≤, que exhaureix la via administrativa, es pot interposar recurs contenci≤s administratiu en el termini de dos mesos a comptar del dia segⁿent al de la publicaci≤ del present edicte al BUTLLET═ OFICIAL DE LA PROV═NCIA. (exp. 769/04) 
+Contra aquesta resolució, que exhaureix la via administrativa, es pot interposar recurs contenciós administratiu en el termini de dos mesos a comptar del dia següent al de la publicació del present edicte al BUTLLETÍ OFICIAL DE LA PROVÍNCIA. (exp. 769/04) 
 
 ANNEX 
 
-Expedient: 020 a.16/04. Normativa infringida: Llei 2/2202, de 14 de marτ, dÆUrbanisme, Art. 207 d). 
+Expedient: 020 a.16/04. Normativa infringida: Llei 2/2202, de 14 de març, d'Urbanisme, Art. 207 d). 
 
-Infractor: JosΘ L≤pez JimΘnez. DNI. 33.892.820C. 
+Infractor: José López Jiménez. DNI. 33.892.820C. 
 
-C. Mallorca 3, 3r B, 08214 Badia del VallΦs. 
+C. Mallorca 3, 3r B, 08214 Badia del Vallès. 
 
-Data den·ncia: 18.02.04. Data resoluci≤: 05.06.04. Resoluci≤: imposici≤ de multa de 1.000
+Data denúncia: 18.02.04. Data resolució: 05.06.04. Resolució: imposició de multa de 1.000

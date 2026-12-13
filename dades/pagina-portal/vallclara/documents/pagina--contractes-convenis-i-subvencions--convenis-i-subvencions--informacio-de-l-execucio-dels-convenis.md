@@ -7,12 +7,10 @@ municipi: "43158"
 titol: "Informació de l'execució dels convenis"
 url: "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis"
 pagines: 1
-paraules: 164
+paraules: 130
 extraccio: "html"
 motor: "3"
 ---
-Aquí trobaràs la informació sobre l'estat de compliment i execució dels convenis de col·laboració subscrits per l'ens. Podràs saber, doncs, si estan pendents de formalitzar, si han conclòs o si es troben en execució.
-
 - [Descarrega Addenda conveni prestació dels serveis tècnics urbanístics.pdf](https://seu-e.cat/documents/684826/4748265/Addenda+conveni+prestaci%C3%B3+dels+serveis+t%C3%A8cnics+urban%C3%ADstics.pdf/f7290dcc-503a-4555-9d1c-2a4405544a26)
 
 - [Descarrega Conveni de gestió de vehicle fora d'ús o abonats.pdf](https://seu-e.cat/documents/684826/4748265/Conveni+de+gesti%C3%B3+de+vehicle+fora+d%27%C3%BAs+o+abonats.pdf/6168ab11-2618-4092-b1c7-09ade63cd404)

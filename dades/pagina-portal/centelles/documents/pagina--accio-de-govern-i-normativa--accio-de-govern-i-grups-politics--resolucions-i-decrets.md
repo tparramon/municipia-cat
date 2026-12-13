@@ -7,12 +7,10 @@ municipi: "08067"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 134
+paraules: 122
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
 El Decret d'Alcaldia és un acte administratiu resolutori que reflecteix les decisions de l'Ajuntament sobre un tema determinat i en virtut d'una potestat administrativa.
 
 Un decret d'alcaldia no és una norma reglamentària, sinó que és un acte administratiu. En conseqüència, el seu règim de publicitat no és el previst per a les disposicions generals sinó l'establert per als actes administratius. Així que es tindrà en compte el que disposa la normativa reguladora de la protecció de les dades personals.

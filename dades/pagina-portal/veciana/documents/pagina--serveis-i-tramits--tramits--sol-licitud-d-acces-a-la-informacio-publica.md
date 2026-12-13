@@ -7,21 +7,10 @@ municipi: "08297"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 pagines: 1
-paraules: 815
+paraules: 749
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 72, 73, 74, 75, 76.
-
-- Organització i gestió administrativa
-
-- Gestió dels documents i de la informació
-
-- Accés a la documentació i la informació
-
-No has trobat la informació que necessites i vols sol·licitar l'accés a la informació pública de l'ens? Si tens més de 16 anys, aquí trobaràs l'enllaç al tràmit que et permetrà exercir el teu dret a fer-ho.
-
 Aquest tràmit us permet exercir el vostre dret d'accés a la informació pública -tant a títol individual com en nom i representació de qualsevol persona jurídica legalment constituïda- de què disposa aquests ens.
 
 La sol·licitud la podreu presentar per qualsevol mitjà que permeti tenir constància de la vostra identitat, la informació sol·licitada, una adreça de contacte (preferentment electrònica) a efectes de comunicacions i la forma en què preferiu accedir a la informació sol·licitada. Tot i que no és necessari que motiveu la vostra sol·licitud d'accés a la informació ni cal que tingueu un interès personal, si exposeu els motius pels quals la sol·liciteu aquests podran ser tinguts en compte a l'hora de resoldre la vostra sol·licitud.

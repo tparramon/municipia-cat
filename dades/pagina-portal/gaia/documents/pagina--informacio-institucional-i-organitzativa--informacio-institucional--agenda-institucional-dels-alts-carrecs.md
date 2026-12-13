@@ -7,19 +7,10 @@ municipi: "08090"
 titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
 pagines: 1
-paraules: 206
+paraules: 174
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 2.
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
-Quines activitats tenen els alts càrrecs a la seva agenda? Aquest és el lloc on trobar-los.
-
 La publicació de l'agenda institucional dels alts càrrecs és un principi d'actuació, i esdevé una obligació, que aquests han de seguir perquè la ciutadania pugui conèixer l’activitat institucional que duen a terme i que també pugui identificar les persones que hi interactuen en defensa dels seus interessos (grups d'interès) segons la vigent normativa de transparència (article 55.1.c de la Llei 19/2014 i article 33 del Decret 8/2021).
 
 Us facilitem la informació corresponent a l'agenda dels alts càrrecs d'aquesta corporació on trobarem les reunions realitzades i programades amb la informació sobre:

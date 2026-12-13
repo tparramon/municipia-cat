@@ -7,12 +7,10 @@ municipi: "08095"
 titol: "Tipus impositius"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius"
 pagines: 1
-paraules: 663
+paraules: 638
 extraccio: "html"
 motor: "3"
 ---
-Quin és el preu o el percentatge que s'aplica a determinats impostos, com el d'activitats econòmiques o el de béns immobles? Pots consultar-los aquí.
-
 IBI (Impost sobre els Béns Immobles)
 
 L’Impost sobre béns immobles està regulat en els articles 60 a 77 del text refós de la Llei Reguladora de les Hisendes Locals, aprovat per Reial Decret Legislatiu 2/2004, de 5 de març, i concretat a les ordenances fiscals de cada ajuntament.
@@ -70,8 +68,6 @@ Deute tributari: 112,00 x 1,6 = 179,20 €
 [Tràmit d’autoliquidació IVTM](https://orgt.diba.cat/ca/TramitsPagaments/AutoliquidacioIVTM/autoliqvehinici?idTramit=abb13f87-8b9c-4b44-97a2-f6dd9e7c0611)
 
 IAE (Impost sobre Activitats Econòmiques)
-
-Normativa
 
 - Articles 78 al 91 del text refós de la Llei reguladora de les Hisendes Locals, aprovat per Reial Decret Legislatiu 2/2004, de 5 de març (TRLRHL).
 

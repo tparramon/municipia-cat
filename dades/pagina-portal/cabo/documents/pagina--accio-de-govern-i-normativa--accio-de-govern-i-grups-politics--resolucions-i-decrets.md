@@ -7,12 +7,10 @@ municipi: "25061"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
 pagines: 1
-paraules: 272
+paraules: 260
 extraccio: "html"
 motor: "3"
 ---
-Aquí pots consultar les resolucions i els decrets aprovats per aquest ens.
-
 DECRETS D’ALCALDIA -2016
 
 Retuts al Ple de 17 de març de 2016

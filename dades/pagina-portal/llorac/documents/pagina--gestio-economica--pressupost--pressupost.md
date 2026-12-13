@@ -7,19 +7,10 @@ municipi: "43073"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 62
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 37.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-Vols saber una mica més sobre el Pressupost de l'ens? Aquí pots consultar les dades de previsions i crèdits inicials del Pressupost consolidat amb els organismes autònoms locals.
-
 - [Descarrega Bases_execucio_pressupost_2016_Ajuntament_de_Llorac.pdf](https://seu-e.cat/documents/1582453/3771187/Bases_execucio_pressupost_2016_Ajuntament_de_Llorac.pdf/2f55407a-4fc5-4d73-985e-7fe5229ace6a)
 
 - [Descarrega annex_inversions_pressupost_2016_Ajuntament_de_Llorac.pdf](https://seu-e.cat/documents/1582453/3771187/annex_inversions_pressupost_2016_Ajuntament_de_Llorac.pdf/0b899381-8e20-481c-a65f-fe7f9c3e15ab)

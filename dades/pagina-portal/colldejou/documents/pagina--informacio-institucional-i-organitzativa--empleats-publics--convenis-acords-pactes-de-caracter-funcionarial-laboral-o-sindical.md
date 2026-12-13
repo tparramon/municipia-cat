@@ -7,10 +7,8 @@ municipi: "43045"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
 pagines: 1
-paraules: 35
+paraules: 16
 extraccio: "html"
 motor: "3"
 ---
-Vols conèixer algun conveni col·lectiu? En aquest apartat hi pots trobar tots aquells que tenen relació amb aquest ens.
-
 L'Ajuntament de Colldejou no disposa de de convenis ni acords en matèria funcionarial, laboral ni sindical

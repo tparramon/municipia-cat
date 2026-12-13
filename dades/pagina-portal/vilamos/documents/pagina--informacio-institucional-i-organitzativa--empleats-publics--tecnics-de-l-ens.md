@@ -7,19 +7,10 @@ municipi: "25247"
 titol: "Tècnics/es de l'ens"
 url: "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens"
 pagines: 1
-paraules: 60
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Personal
-
-- Organització dels recursos humans
-
-Vols saber si aquest organisme disposa de secretari/ària, interventor/ora i/o tresorer/era i qui són? Aquest és el lloc on en trobaràs més detalls.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/vilamos/atencio-ciutadana)
 
 Les diverses formes de contactar amb l'Ajuntament de Vilamòs

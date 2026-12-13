@@ -7,12 +7,10 @@ municipi: "08090"
 titol: "Registre de grups d'interès"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes"
 pagines: 1
-paraules: 238
+paraules: 203
 extraccio: "html"
 motor: "3"
 ---
-Hi ha persones o organitzacions que influeixen o intervenen en l’elaboració de les polítiques públiques d’aquest ens? Aquest és l'espai on ho podràs estar al corrent de qui són i quina activitat duen a terme.
-
 Els grups d'interès són persones i organitzacions que volen influir en les decisions, la definició o execució de les polítiques públiques o en l’elaboració de propostes normatives de les administracions públiques catalanes.
 
 El Registre de grups d’interès és l’instrument que serveix per identificar les persones físiques o jurídiques i organitzacions sense personalitat jurídica que actuen davant els poders públics, de manera directa o indirecta, per influir en les seves decisions. Aquests lobbies han d'inscriure’s i informar de:

@@ -7,19 +7,10 @@ municipi: "25031"
 titol: "Informació geogràfica d'urbanisme"
 url: "https://seu-e.cat/ca/web/arres/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme"
 pagines: 1
-paraules: 50
+paraules: 21
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 60.
-
-- Urbanisme, obres i mobilitat
-
-- Informació del territori
-
-Aquest apartat et derivarà al mapa que et permetrà visualitzar la informació urbanística de manera gràfica.
-
 [Indicadors de transparència](https://seu-e.cat/ca/web/arres/indicadors-de-transparencia)
 
 Dades que evaluen aspectes del l'Ajuntament d'Arres
