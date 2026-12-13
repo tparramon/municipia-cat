@@ -70,11 +70,11 @@ El Pla Local de Joventut que presentem en aquest document és el resultat de la 
 
 De la revisió i anàlisi de l’experiència hem obtingut conclusions clares, les quals vertebren un sistema estable de gestió de les polítiques de joventut que sigui útil per, com a mínim, un període de dos anys. 
 
-###### � **Un pla estratègic** 
+###### **Un pla estratègic** 
 
 Aquest Pla Local proposa objectius a mig i llarg termini, concreta actuacions a curt termini per avançar de forma immediata en la direcció fixada, proposa línies estratègiques a seguir, disposa recursos de tot tipus (infrastructurals, econòmics i humans), estableix una metodologia concreta de treball, fixa terminis d’execució per a les mesures que hi són integrades i posa en relació tots aquests elements en un sistema complex d’organització. 
 
-###### � **Un pla de promoció juvenil** 
+###### **Un pla de promoció juvenil** 
 
 Desenvolupem aquest projecte des de la certesa que les polítiques de joventut han de buscar prioritàriament el desenvolupament integral de les capacitats i potencialitats dels seus destinataris. Cal fer-ho des de la garantia que tots els joves disposaran de les mateixes oportunitats per fer-ho, disposant dels recursos necessaris per tal que cap jove no hagi de renunciar a projectes personals per dificultats econòmiques o de qualsevol altre tipus i assegurant que no hi haurà cap element de discriminació que dificulti el creixement personal dels joves. 
 
@@ -1376,13 +1376,13 @@ Es preveuen a priori dues eines tècniques bàsiques, el **Fòrum Jove** i el **
 
 A partir d'aquestes constatacions es proposen tres nivells clars d'avaluació, amb concrecions diverses. Són els següents. 
 
-###### � **Avaluació continuada** 
+###### **Avaluació continuada** 
 
 Es realitza de forma estable durant el desenvolupament de les accions. L'avaluació té lloc en les trobades periòdiques del Servei de Joventut, amb el trasllat corresponent als responsables polítics de joventut. Es basa en l’anàlisi dels resultats de cada acció per cada edició realitzada (si són periòdiques o de caire puntual) o de forma trimestral (si són estables). Es recullen dades numèriques i valoratives dels diferents agents que hi han intervingut. 
 
 Per a facilitar la recollida d'informació, es dissenyarà una fitxa d’avaluació per a cada acció del pla desenvolupada, en la qual es reflectiran dades numèriques, aspectes fonamentals del desenvolupament, nivell de participació, resultat objectiu de l’acció i valoracions dels seus responsables tècnics i dels agents que hi han col·laborat. 
 
-###### � **Avaluació per programes** 
+###### **Avaluació per programes** 
 
 Aquest nivell d'avaluació pren per referència el grau d'assoliment dels objectius establerts per programes de forma anual. Es produeix quan finalitza l’aplicació de les accions anuals que constitueixen cadascun dels programes recollits al pla. Cada programa té la seva valoració específica, amb indicadors determinats sorgits a partir de l'avaluació continuada. A banda de les dades numèriques i valoratives que s’hi inclogui, hi haurà sempre una proposta de consolidació o reorientació del programa, mitjançant la millora, canvi, supressió o ampliació de les accions que la composen per a una nova edició (proper projecte anual). 
 
@@ -1400,7 +1400,7 @@ El conjunt d'avaluacions per programes configurarà un informe anual sobre el fu
 
 necessitat de modificar nivells de recursos per a l’any següent o en la necessitat de modificar prioritats en funció de les dificultats detectades. 
 
-###### � **Revisió del pla local** 
+###### **Revisió del pla local** 
 
 És l’avaluació final i global del període complet d’aplicació del pla, tal com es preveu aquí, o sigui, al cap de dos anys. Es fa per acumulació de valoracions de cadascun dels anys d’aplicació, i per reflexió general dels responsables tècnics i polítics municipals de joventut, complementat per les valoracions realitzades a través dels canals de participació juvenil. 
 

@@ -16,9 +16,9 @@ motor: "3"
 <!-- pàgina 1 -->
 
 <!-- Start of picture text -->
-�����������������������������������������<br>���������������������������<br><!-- End of picture text -->
+<br> <br><!-- End of picture text -->
 
-<mark>�����������</mark>
+<mark> </mark>
 
 <!-- pàgina 2 -->
 
@@ -128,9 +128,9 @@ Pàgina 2 de 81
 <!-- pàgina 4 -->
 
 <!-- Start of picture text -->
-�����������������������������������������<br>���������������������������<br>�������<br><!-- End of picture text -->
+<br> <br> <br><!-- End of picture text -->
 
-<mark>�����������</mark>
+<mark> </mark>
 
 <!-- pàgina 5 -->
 
@@ -3392,9 +3392,9 @@ Pàgina 80 de 81
 <!-- pàgina 83 -->
 
 <!-- Start of picture text -->
-�����������������������������������������<br>���������������������������<br>�������<br><!-- End of picture text -->
+<br> <br> <br><!-- End of picture text -->
 
-<mark>�����������</mark>
+<mark> </mark>
 
 <!-- pàgina 84 -->
 

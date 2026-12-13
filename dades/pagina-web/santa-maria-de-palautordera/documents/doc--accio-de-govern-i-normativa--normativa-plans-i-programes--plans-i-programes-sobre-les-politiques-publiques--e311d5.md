@@ -458,7 +458,7 @@ L’Auditoria consta de sis documents organitzats de manera que puguin ser un el
 
 - **DOCUMENT III. PLA D’ACCIÓ AMBIENTAL I PLA DE SEGUIMENT** 
 
-- � **DOCUMENT IV. DOCUMENT DE SÍNTESI** 
+- **DOCUMENT IV. DOCUMENT DE SÍNTESI** 
 
 - **DOCUMENT V. ANNEXOS** 
 
