@@ -227,37 +227,32 @@ try {
   /* encara no hi ha cap municipi amb plens */
 }
 
-for (const entrada of await readdir(DADES, { withFileTypes: true })) {
-  if (!entrada.isDirectory()) continue
-  const tipus = entrada.name
-  if (tipus === 'plens') continue
-  for (const munEntrada of await readdir(resolve(DADES, tipus), { withFileTypes: true })) {
-    if (!munEntrada.isDirectory()) continue
-    const origen = resolve(DADES, tipus, munEntrada.name)
-    let index
-    let meta
-    let taula = null
-    try {
-      index = JSON.parse(await readFile(resolve(origen, '_index.json'), 'utf8'))
-      meta = yamlPla(await readFile(resolve(origen, '_municipi.yaml'), 'utf8'))
-    } catch {
-      continue
-    }
-    try {
-      taula = JSON.parse(await readFile(resolve(origen, '_taula.json'), 'utf8'))
-    } catch {
-      taula = null
-    }
-    const ine = index.municipi?.ine ?? meta.ine
-    if (!ine) continue
-    if (!municipis.has(ine)) {
-      municipis.set(ine, {
-        slug: munEntrada.name,
-        municipi: index.municipi ?? { ine, nom: meta.nom, comarca: meta.comarca, provincia: meta.provincia },
-        tipus: [],
-      })
-    }
-    municipis.get(ine).tipus.push({
+// Un tipus d'un municipi: els seus dos o tres fitxers, llegits i preparats. És
+// una feina independent de les altres, així que es pot fer en paral·lel; el que
+// no pot canviar és l'ordre en què després s'apliquen (vegeu més avall).
+async function llegeixTipus(tipus, slug) {
+  const origen = resolve(DADES, tipus, slug)
+  let index
+  let meta
+  let taula = null
+  try {
+    index = JSON.parse(await readFile(resolve(origen, '_index.json'), 'utf8'))
+    meta = yamlPla(await readFile(resolve(origen, '_municipi.yaml'), 'utf8'))
+  } catch {
+    return null
+  }
+  try {
+    taula = JSON.parse(await readFile(resolve(origen, '_taula.json'), 'utf8'))
+  } catch {
+    taula = null
+  }
+  const ine = index.municipi?.ine ?? meta.ine
+  if (!ine) return null
+  return {
+    ine,
+    slug,
+    municipi: index.municipi ?? { ine, nom: meta.nom, comarca: meta.comarca, provincia: meta.provincia },
+    tipus: {
       id: tipus,
       nom: NOMS_TIPUS[tipus] ?? nomDeSeccio(meta.seccio ?? index.font?.seccio) ?? tipus,
       seccio: meta.seccio ?? index.font?.seccio ?? null,
@@ -267,8 +262,39 @@ for (const entrada of await readdir(DADES, { withFileTypes: true })) {
       grups: taula || tipus === 'pagina-portal' ? [] : await grupsDe(tipus, origen, index),
       origen,
       taula,
-    })
+    },
   }
+}
+
+// La llista de feines, en l'ordre de sempre: per tipus i, dins del tipus, per
+// municipi (el que torna `readdir`).
+const feines = []
+for (const entrada of await readdir(DADES, { withFileTypes: true })) {
+  if (!entrada.isDirectory()) continue
+  const tipus = entrada.name
+  if (tipus === 'plens') continue
+  for (const munEntrada of await readdir(resolve(DADES, tipus), { withFileTypes: true })) {
+    if (munEntrada.isDirectory()) feines.push({ tipus, slug: munEntrada.name })
+  }
+}
+
+// Es llegeixen en tandes (llegir dos mil fitxers d'un en un és mitja vida) però
+// s'apliquen en l'ordre de la llista: l'ordre dels tipus d'un municipi decideix
+// quina secció mana quan n'hi ha dues amb el mateix nom.
+const PARALLEL = Number(process.env.PARALLEL ?? 8)
+const llegits = new Array(feines.length)
+for (let i = 0; i < feines.length; i += PARALLEL) {
+  const tanda = feines.slice(i, i + PARALLEL)
+  const fets = await Promise.all(tanda.map(({ tipus, slug }) => llegeixTipus(tipus, slug)))
+  for (const [j, fet] of fets.entries()) llegits[i + j] = fet
+}
+
+for (const fet of llegits) {
+  if (!fet) continue
+  if (!municipis.has(fet.ine)) {
+    municipis.set(fet.ine, { slug: fet.slug, municipi: fet.municipi, tipus: [] })
+  }
+  municipis.get(fet.ine).tipus.push(fet.tipus)
 }
 
 // 2. Escriure la sortida.
@@ -322,6 +348,9 @@ for (const [ine, dadesMunicipi] of municipis) {
     }
   }
 
+  // Un document el poden enllacar tres seccions: es llegeix des de les tres
+  // i compta una vegada al municipi. Aixo es el que fa el set.
+  const vistosText = new Set()
   let seccionsAmbDades = 0
   let seccionsAmbPagina = 0
   let seccionsPaginaBuida = 0
@@ -333,6 +362,7 @@ for (const [ine, dadesMunicipi] of municipis) {
   // guarden a part de les que posen les plataformes que li publiquen dades.
   const datesPortal = []
   const datesPropies = []
+  const datesExternes = []
   let documentsTotals = 0
   let paginesTotals = 0
   // Quants tipus de document diferents tenen contingut: la "varietat" d'un
@@ -454,10 +484,9 @@ for (const [ine, dadesMunicipi] of municipis) {
             if (jaHiEs.has(net.url)) continue
             if (net.ruta) totalDocs += 1
             docsPortal.push(net)
-            // Un document que surt a tres seccions es llegeix des de les tres,
-            // pero compta una vegada: la seva seccio de casa es `doc.seccio`.
-            if ((net.estat === 'extret' || net.estat === 'duplicat') && doc.seccio === seccio.id) {
+            if (net.estat === 'extret' || net.estat === 'duplicat') {
               nPortal += 1
+              if (net.ruta) vistosText.add(net.ruta)
             }
           }
           if (docsPortal.length > 0) {
@@ -486,7 +515,10 @@ for (const [ine, dadesMunicipi] of municipis) {
             if (jaHiEs.has(net.url)) continue
             if (net.ruta) totalDocs += 1
             docsWeb.push(net)
-            if (net.estat === 'extret' || net.estat === 'duplicat') nPortal += 1
+            if (net.estat === 'extret' || net.estat === 'duplicat') {
+              nPortal += 1
+              if (net.ruta) vistosText.add(net.ruta)
+            }
           }
           if (docsWeb.length > 0) {
             grups.push({ nom: 'Documents del web municipal', documents: docsWeb })
@@ -500,7 +532,10 @@ for (const [ine, dadesMunicipi] of municipis) {
           if (t.id === 'planejament-rpuc') continue
           if ((nDocuments > 0 || nPortal > 0) && t.id) tipusAmbContingut.add(t.id)
         }
-        documentsTotals += nDocuments + nPortal - nDocumentsRpuc
+        // Els del dataset compten per seccio (cada tipus viu en una seccio);
+        // els del portal, en canvi, poden sortir a tres i es compten al final
+        // una sola vegada (`vistosText`).
+        documentsTotals += nDocuments - nDocumentsRpuc
         paginesTotals += resumPortal?.pagines ?? 0
         for (const doc of pagina?.documents ?? []) {
           if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
@@ -540,6 +575,7 @@ for (const [ine, dadesMunicipi] of municipis) {
           datesPortal.push(actualitzat)
           const font = pagina?.pagina?.font_ens ?? null
           if (font && /^\s*propi/i.test(font)) datesPropies.push(actualitzat)
+          else if (font) datesExternes.push(actualitzat)
         }
 
         seccions.push({
@@ -587,6 +623,7 @@ for (const [ine, dadesMunicipi] of municipis) {
   // ensenya la portada; abans estava fixat a zero.
   const vistos = new Set()
   let paraulesTotals = 0
+  documentsTotals += vistosText.size
   for (const familia of families) {
     for (const bloc of familia.blocs) {
       for (const seccio of bloc.seccions) {
@@ -632,6 +669,9 @@ for (const [ine, dadesMunicipi] of municipis) {
       // soles des d'un dataset (actes de la Generalitat, CIDO, Hisenda).
       actualitzat_propi: [...datesPropies].sort().at(-1) ?? null,
       seccions_propies_amb_data: datesPropies.length,
+      // La mes recent de les que alimenta una plataforma. Serveix per dir que
+      // aquesta part del portal no la manté l'ajuntament.
+      actualitzat_extern: [...datesExternes].sort().at(-1) ?? null,
       // Repartiment per tipus (nomes compten documents amb text) i el tipus
       // que aquest ajuntament publica més, que es el que diu de que va el seu
       // portal. Es calcula aqui perque NOMS_TIPUS viu en aquest fitxer.
