@@ -1,0 +1,141 @@
+# Graf de fonts de Balenyà (Osona).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08017"
+nom: "Balenyà"
+comarca: "Osona"
+codi_ens: "801740003"
+revisat: "2026-12-13"
+
+# La resta de seccions es resolen amb el catàleg (dataset de l'AOC, si en tenen).
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/balenya"
+    nota: "Portal de transparència. També serveix els documents manuals a /documents/1953261/…"
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.balenya.cat"
+    nota: "Web municipal. No s'ha recorregut: cap document de l'_index.json hi viu."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC; el codi d'ens és 801740003."
+
+arengades:
+  # Ordenances fiscals: 30 PDFs enllaçats a mà des de la pàgina del portal.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "30 enllaços a /documents/1953261/14827760/…, un per ordenança publicada; tots amb text extret."
+
+  # El dataset només porta el resum anual.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-n-ordenances-fiscals"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-n-ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "3 exercicis (2025, 2026, 2027). És el resum anual; els 30 PDFs són a l'arengada manual."
+
+  # Ordenances reguladores i reglaments: dataset complet.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-n-ordenances-reguladores-i-reglaments"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-n-ordenances-reguladores-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "42 fitxes, totes amb text extret."
+
+  # Actes de ple: dataset propi, però els PDFs són a l'Acteca, no a /documents/.
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-ag-actes-de-ple"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-ag-actes-de-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "178 actes; els PDFs pengen de media.seu-e.cat/acteca/801740003/…, no de /documents/1953261/…"
+
+  # Convocatòries, acords i resolucions: enllaços manuals de Liferay.
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "49 documents a /documents/1953261/…; tots amb text extret."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "113 documents a /documents/1953261/…: 110 amb text, 2 errors de lectura i 1 duplicat per hash."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "39 documents a /documents/1953261/…; tots amb text extret."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "11 documents a /documents/1953261/…; tots amb text extret."
+
+  # Altres pàgines amb enllaços manuals, menys voluminoses.
+  - seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "7 documents a /documents/1953261/…; tots amb text extret."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "4 documents a /documents/1953261/…; tots amb text extret. El dataset ge-p-pressupostos-i-plantilles també alimenta aquesta secció."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "4 documents a /documents/1953261/…; tots amb text extret."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    node: "aoc"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "1 document a /documents/1953261/21472575/…; text extret."
+
+notes: >
+  Balenyà publica tot el que hem trobat al portal AOC. Hi ha 258 enllaços
+  manuals a /documents/1953261/… repartits en nou seccions: 113 acords de junta,
+  49 convocatòries de ple, 39 resolucions, 30 ordenances fiscals, 11 memòries,
+  7 execucions pressupostàries, 4 pressupostos, 4 declaracions d'alts càrrecs i
+  1 RLT. Les actes de ple no pengen d'aquest prefix: surten de l'Acteca
+  (media.seu-e.cat/acteca/801740003/…) i són 178. El web municipal no s'ha
+  recorregut perquè cap document de l'_index.json hi viu.

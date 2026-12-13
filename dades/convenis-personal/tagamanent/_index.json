@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08276",
+  "nom": "Tagamanent",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.tagamanent.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 24,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2024-ea5f51",
+   "titol": "Ajuntament de Tagamanent, empleats públics",
+   "data": "2024-12-23",
+   "url": "https://cido.diba.cat/convenis_collectius/18628995",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713985",
+   "fitxer": "documents/CV-2024-ea5f51.md",
+   "pagines": 24,
+   "paraules": 13213,
+   "sha256": "951b3b6e3055096c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3"
+  }
+ ]
+}

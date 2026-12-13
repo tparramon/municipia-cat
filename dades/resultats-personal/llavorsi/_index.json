@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25126",
+  "nom": "Llavorsí",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://www.llavorsi.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/llavorsi/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 25,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-38d1e9",
+   "titol": "1 plaça d'Administratiu - Sector elèctric",
+   "data": "2025-02-18",
+   "url": "https://cido.diba.cat/oposicions/14814418",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/102/202410204286.pdf",
+   "fitxer": "documents/RP-2025-38d1e9.md",
+   "pagines": 24,
+   "paraules": 10514,
+   "sha256": "32af890760178bd9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-0c54e9",
+   "titol": "2 places de Socorrista per a la piscina municipal (estiu 2021)",
+   "data": "2021-06-09",
+   "url": "https://cido.diba.cat/oposicions/11752939",
+   "pdf": "https://www.llavorsi.cat/actualitat/noticies/edicte-resultat-proces-seleccio-socorristes/edicte-resultat-proces.pdf/@@download",
+   "fitxer": "documents/RP-2021-0c54e9.md",
+   "pagines": 1,
+   "paraules": 99,
+   "sha256": "1b6f41765e15def7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

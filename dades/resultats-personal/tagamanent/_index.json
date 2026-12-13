@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "08276",
+  "nom": "Tagamanent",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.tagamanent.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2023-d332fe",
+   "titol": "1 plaça de Peó de Brigada - Manteniment Servei d'Aigua Municipal",
+   "data": "2023-09-07",
+   "url": "https://cido.diba.cat/oposicions/15290547",
+   "pdf": "https://www.boe.es/boe/dias/2023/06/14/pdfs/BOE-A-2023-14145.pdf",
+   "fitxer": "documents/RP-2023-d332fe.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "e6012244e99fbdd1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-7eb2cc",
+   "titol": "1 plaça d'Arquitecte",
+   "data": "2022-08-01",
+   "url": "https://cido.diba.cat/oposicions/12817817",
+   "pdf": "https://www.boe.es/boe/dias/2022/05/31/pdfs/BOE-A-2022-8873.pdf",
+   "fitxer": "documents/RP-2022-7eb2cc.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "ad0440ddee4a8610",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+# Graf de fonts de Centelles (Osona).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08067"
+nom: "Centelles"
+comarca: "Osona"
+codi_ens: "806730008"
+revisat: "2026-12-13"
+
+# La resta de seccions es resolen amb el catàleg (dataset de l'AOC, si en tenen).
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/centelles"
+    nota: "Portal de transparència del municipi."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.centelles.cat"
+    nota: "Web municipal, amb una secció pròpia d'ordenances."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC; el codi d'ens és 806730008."
+  - id: "wayback"
+    tipus: "wayback"
+    url: "https://web.archive.org"
+    nota: "Recuperació. No substitueix la font viva."
+
+arengades:
+  # Ordenances fiscals: el portal no en publica cap PDF; el web municipal sí.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.centelles.cat/ajuntament/informacio-oficial/ordenances-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "32 PDFs únics a docs/ordenances/ (HTTP 200). La pàgina del portal és sense-text i el dataset no porta cap PDF."
+
+  # El dataset només porta el resum anual; els documents són al web.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-n-ordenances-fiscals"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-n-ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "3 exercicis (2025, 2026, 2027) i cap document. Només el resum anual; els PDFs són a l'arengada de crawl-web."
+
+  # Còpia de la pàgina d'ordenances al web municipal.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "wayback"
+    metode: "wayback"
+    url: "https://web.archive.org/web/20260608202846/https://www.centelles.cat/ajuntament/informacio-oficial/ordenances-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "Instantània del 2026-06-08 20:28:46 amb els mateixos 32 PDFs. Si el web cau, es pot recuperar d'aquí."
+
+  # Ordenances reguladores i reglaments: sí que són al dataset de l'AOC.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-n-ordenances-reguladores-i-reglaments"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-n-ordenances-reguladores-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "46 fitxes: 44 amb text, 1 sense document i 1 error de lectura del CIDO. La pàgina del portal és sense-text (0 paraules pròpies); el dataset és l'única font."
+
+  # Documents enllaçats a mà des de les pàgines del portal.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "web"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "La pàgina enllaça 5 documents: 3 al web municipal (2 amb text, 1 amb 404), 1 a osonaacciosocial.cat (amb text) i 1 a gencat (error)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+    node: "web"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "1 PDF enllaçat (convenis-collaboracio-vigents_gen18.pdf); el 2026-12-13 respon 500 i l'_index.json el marca error."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+    node: "web"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "1 PDF enllaçat (retribucions-consistori-2024.pdf); HTTP 200 i text extret."
+
+  - seccio: "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana"
+    node: "web"
+    metode: "enllac-manual"
+    url: "https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "1 PDF enllaçat (reglament-consell-cooperacio.pdf); el 2026-12-13 respon 404 i l'_index.json el marca error."
+
+notes: >
+  Centelles separa les dues capes. Les ordenances fiscals no són al portal:
+  la pàgina és sense-text, el dataset només porta el resum anual i els 32 PDFs són
+  al web municipal. Les ordenances reguladores i reglaments, en canvi, sí que
+  surten del dataset de l'AOC. Els documents enllaçats a mà des de les pàgines
+  del portal viuen majoritàriament al web municipal. A la secció de plans, un
+  document és en un web aliè (osonaacciosocial.cat) i dos enllaços són morts;
+  a les altres tres seccions, retribucions respon i convenis i participació no.

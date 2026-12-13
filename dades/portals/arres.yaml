@@ -1,0 +1,116 @@
+# Graf de fonts d'Arres (Aran).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "25031"
+nom: "Arres"
+comarca: "Aran"
+codi_ens: "2503130008"
+revisat: "2026-12-13"
+
+# Les 135 seccions es resolen amb el catàleg. Les arengades de sota confirmen
+# les que tenen dades; no són excepcions al mapeig, sinó el recompte del dia.
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/arres"
+    nota: "Portal de transparència. Les 135 pàgines no enllacen cap document; 129 són navegació de 21 paraules."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "http://www.arres.cat"
+    nota: "Web viva (HTTP 200). El directori urls-municipis.json encara diu http://arres.ddl.net, que no respon (2026-12-13). No s'ha recorregut."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC; el codi d'ens és 2503130008."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-ag-actes-de-ple"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-ag-actes-de-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "2 actes (2015 i 2019), totes amb text. Els PDFs són a media.seu-e.cat/acteca/2503130008/…"
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-ag-calendaris-i-padrons-fiscals"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-ag-calendaris-i-padrons-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "17 registres: 9 amb text i 8 sense document."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "registre-de-convenis-de-col-laboracio-i-cooperacio"
+    url: "https://dadesobertes.seu-e.cat/dataset/registre-de-convenis-de-col-laboracio-i-cooperacio"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "1 conveni, amb text."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "ge-p-pressupostos-i-plantilles"
+    url: "https://dadesobertes.seu-e.cat/dataset/ge-p-pressupostos-i-plantilles"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "24 registres: 13 amb text i 11 sense document."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-npp-tipus-impositius"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-npp-tipus-impositius"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "160 files a la taula."
+
+  - seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "liquidacio-del-pressupost-execucio-per-capitols"
+    url: "https://dadesobertes.seu-e.cat/dataset/liquidacio-del-pressupost-execucio-per-capitols"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "195 files a la taula."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "iio-op-carrecs-electes"
+    url: "https://dadesobertes.seu-e.cat/dataset/iio-op-carrecs-electes"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "3 files a la taula."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "aoc-dades"
+    metode: "dataset"
+    dataset: "agn-n-ordenances-reguladores-i-reglaments"
+    url: "https://dadesobertes.seu-e.cat/dataset/agn-n-ordenances-reguladores-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "2 fitxes: 1 error de lectura del CIDO (SSL) i 1 sense document. Cap text."
+
+sense_font:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    confianca: "deduit"
+    comprovat: "2026-12-13"
+    nota: "El dataset agn-n-ordenances-fiscals té 0 files per a Arres (consulta CKAN amb CODI_ENS 2503130008, 2026-12-13) i la pàgina del portal només té la navegació. Falta recórrer http://www.arres.cat per confirmar-ho."
+
+notes: >
+  Arres separa les capes encara més que Centelles: el portal té les 135 pàgines,
+  però no hi ha cap document penjat a les pàgines. 129 pàgines tenen exactament 21
+  paraules (els enllaços a «Indicadors de transparència» i «Atenció ciutadana»),
+  2 tenen contingut propi (47 i 85 paraules) i 4 són sense text; el total de
+  documents de pagina-portal és 0. Per tant, la capa de pàgines no és una font:
+  les dades surten dels datasets del catàleg. El web municipal (www.arres.cat)
+  viu, però no s'ha recorregut; si hi ha documents, faltarà una arengada de
+  crawl-web.

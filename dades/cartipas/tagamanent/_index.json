@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "08276",
+  "nom": "Tagamanent",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.tagamanent.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2026-e6b697",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2026-10-29",
+   "url": "https://cido.diba.cat/normativa_local/15836891",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3497166",
+   "fitxer": "documents/CT-2026-e6b697.md",
+   "pagines": 3,
+   "paraules": 1138,
+   "sha256": "59c27edd592a5eb4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2022-987a42",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2022-01-26",
+   "url": "https://cido.diba.cat/normativa_local/9145673",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015190.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CT-2022-987a42.md",
+   "pagines": 1,
+   "paraules": 340,
+   "sha256": "5d3a0a3e46805e62",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2016-4a8842",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2016-12-14",
+   "url": "https://cido.diba.cat/normativa_local/6148771",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018646.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CT-2016-4a8842.md",
+   "pagines": 2,
+   "paraules": 1173,
+   "sha256": "f5ff75db60cc99c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

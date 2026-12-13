@@ -1,0 +1,64 @@
+# Plantilla comentada del graf de fonts d'un municipi.
+# No és un municipi: no la copiïs sense canviar ine, nom i URLs.
+# Contracte: README.md · Model: ../docs/graf-portals.md
+---
+esquema: 1
+ine: "00000"                  # 5 dígits, amb zero a l'esquerra
+nom: "Nom del municipi"
+comarca: "Comarca"            # opcional; dades/municipis.json
+codi_ens: "000000000"         # opcional; dades/codis-ens.json
+revisat: "AAAA-MM-DD"
+
+base: "cataleg"               # cataleg | cap
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"       # portal-aoc | web-municipal | gestiona | etauler | sede | dataset-aoc | wayback
+    url: "https://seu-e.cat/ca/web/<slug>"
+    nota: "..."               # opcional
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.<domini>.cat"
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+  - id: "wayback"
+    tipus: "wayback"
+    url: "https://web.archive.org"
+
+arengades:
+  # Una arengada uneix una secció del catàleg amb un node.
+  # `seccio` ha d'existir a cataleg/transparencia.json.
+  - seccio: "<familia>/<bloc>/<seccio>"
+    node: "aoc-dades"
+    metode: "dataset"         # dataset | enllac-manual | crawl-web | wayback
+    dataset: "<id-del-dataset>"  # obligatori si metode: dataset
+    url: "https://dadesobertes.seu-e.cat/dataset/<id-del-dataset>"  # opcional en dataset
+    confianca: "verificat"    # verificat | deduit
+    comprovat: "AAAA-MM-DD"
+    nota: "Què s'ha vist i com es confirma."
+
+  - seccio: "<familia>/<bloc>/<seccio>"
+    node: "web"
+    metode: "enllac-manual"   # o crawl-web
+    url: "https://..."
+    confianca: "deduit"
+    comprovat: "AAAA-MM-DD"
+    nota: "Com es confirmaria."
+
+  - seccio: "<familia>/<bloc>/<seccio>"
+    node: "wayback"
+    metode: "wayback"
+    url: "https://web.archive.org/web/<timestamp>/<url>"
+    confianca: "verificat"
+    comprovat: "AAAA-MM-DD"
+    nota: "Instantània; no substitueix la font viva."
+
+sense_font:                   # opcional: seccions comprovades sense cap font
+  - seccio: "<familia>/<bloc>/<seccio>"
+    confianca: "deduit"       # verificat | deduit
+    comprovat: "AAAA-MM-DD"
+    nota: "Què s'ha mirat i què falta."
+
+notes: >
+  Context que no cap en un camp.
