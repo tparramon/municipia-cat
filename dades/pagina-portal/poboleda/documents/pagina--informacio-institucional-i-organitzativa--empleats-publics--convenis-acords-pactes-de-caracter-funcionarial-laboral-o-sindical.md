@@ -9,8 +9,14 @@ url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/informacio-
 data: "2026-05-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 22
+paraules: 162
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 L'Ajuntament estpa adscrit a l'’Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants
+
+| Resum | Data publicació | Enllaç |
+| --- | --- | --- |
+| RESOLUCIÓ EMT/3893/2021, de 25 de novembre, per la qual es disposa la inscripció i la publicació de l’Acord de modificació de diversos articles de l’Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants (codi de conveni núm. 79100015072015) | 07-01-2022 | [https://portaldogc.gencat.cat/utilsEADOP/PDF/8579/1885795.pdf](https://portaldogc.gencat.cat/utilsEADOP/PDF/8579/1885795.pdf) |
+| CORRECCIÓ D'ERRADES a la Resolució TSF/3150/2018, de 26 de novembre, per la qual es disposa la inscripció i la publicació de l’Acord de modificació de diversos articles de l’Acord comú de condicions per als empleats públics dels ens locals de menys de 20.000 habitants | 18-04-2019 | [https://portaldogc.gencat.cat/utilsEADOP/PDF/7857/1739011.pdf](https://portaldogc.gencat.cat/utilsEADOP/PDF/7857/1739011.pdf) |
+| Acord comú de condicions per als empleats públics dels ens locals de menys de 20.000 habitants | 01-02-2019 | [https://portaldogc.gencat.cat/utilsEADOP/PDF/7801/1724565.pdf](https://portaldogc.gencat.cat/utilsEADOP/PDF/7801/1724565.pdf) |

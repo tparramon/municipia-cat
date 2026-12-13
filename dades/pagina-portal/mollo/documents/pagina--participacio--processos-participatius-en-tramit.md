@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Consulta quins processos participatius estan en tràmit al web [https://www.mollo.cat/participa](https://www.mollo.cat/participa)

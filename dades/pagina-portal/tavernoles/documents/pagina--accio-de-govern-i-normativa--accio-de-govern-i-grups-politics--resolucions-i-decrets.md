@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 53
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Accés als [acords de govern](https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/acords-de-govern/).
 

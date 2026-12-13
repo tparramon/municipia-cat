@@ -11,6 +11,6 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 14
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Tota la informació sobre convocatòries i processos de selecció de personal al web [https://www.mollo.cat/recursoshumans](https://www.mollo.cat/recursoshumans)

@@ -11,7 +11,7 @@ font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
 paraules: 20
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 També podeu consultar el calendari fiscal al [web de l'Organisme de Gestió Tributaria](https://orgt.diba.cat/ca/Home/selecciomunicipi?concepteTramit=NO&codiError=WEB00011&parametre=VT&IDSessionReturn=f69fb1d6-534c-40db-9d0c-42a99bf04b45&keyModel=modelCALENDARI_).
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Actualment l'Ajuntament de Poboleda no ha convocat cap procés de formació ni promoció.
 

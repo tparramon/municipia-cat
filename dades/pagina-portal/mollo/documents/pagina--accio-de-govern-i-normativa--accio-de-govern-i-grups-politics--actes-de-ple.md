@@ -11,6 +11,6 @@ font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 20
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Per a més informació i consultar les actes del Ple de l'Ajuntament de Molló us podeu dirigir al web: [http://www.mollo.cat/#!actes-del-ple/cibm](http://www.mollo.cat/#!actes-del-ple/cibm)

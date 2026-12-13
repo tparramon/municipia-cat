@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/serveis-i-tram
 data: "2016-04-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 415
+paraules: 429
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Clica sobre l’equipament per obtenir-ne més informació:
 
@@ -23,6 +23,8 @@ Carrer de Sant Sebastià, 2, 2a planta
 
 Telf. 972.74.03.87 Fax. 972.13.01.29
 
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 Centre Social i Cultural Migjorn
 
 Espai de trobada de les entitats i veïns del municipi. Possibilitat de llogar el centre per empreses o particulars.
@@ -30,6 +32,8 @@ Espai de trobada de les entitats i veïns del municipi. Possibilitat de llogar e
 Plaça Migjorn, 3
 
 Telf. 972.74.03.87 Fax. 972.13.01.29
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 ​
 
@@ -41,6 +45,8 @@ Carrer de Sant Sebastià, 2, 2a planta
 
 Telf. 972.74.03.87 Fax. 972.13.01.29
 
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 Espai d’Entitats
 
 Espai ubicat a la segona planta de la Casa de la Vila, d’accés només per a les entitats del municipi que ho sol·liciten. Possibilitat de llogar les sales per empreses o particulars. Es divideix en l’Espai Nord (utilitzat en aquests moments per l’Ass. De Noves Tecnologies de la Vall del Ritort) i l’Espai Sud (utilitzat per la Comissió de Festes de Molló i l’Ass. Cultural Juvenil de Molló).
@@ -48,6 +54,8 @@ Espai ubicat a la segona planta de la Casa de la Vila, d’accés només per a l
 Carrer de Sant Sebastià, 2, 2a planta
 
 Telf. 972.74.03.87 Fax. 972.13.01.29
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 ​
 
@@ -59,6 +67,8 @@ Passatge del Serrat, s/n
 
 Telf. 972.74.03.87 Fax. 972.13.01.29
 
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 ​
 
 Pista Poliesportiva Municipal
@@ -68,6 +78,8 @@ Instal·lació esportiva que compta amb camp de futbol pavimentat i pista de bà
 Passatge del Serrat, s/n
 
 Telf. 972.74.03.87 Fax. 972.13.01.29
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 ​
 
@@ -79,6 +91,8 @@ Plaça Migjorn, 1
 
 Telf. 972.74.03.87 Fax. 972.13.01.29
 
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
 [​Refugi Els Estudis d'Espinavell](http://www.mollo.cat/#!refugi-municipal-els-estudis-despinavell/cx24)
 
 Refugi de muntanya.
@@ -87,7 +101,7 @@ C/ d'Ençà, 5
 
 ESPINAVELL
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2c5e494a594b4549405f495f585948455f6c4b414d4540024f4341135f594e46494f581165424a435e414d4f45096f1f096e1f)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cfbdaaa9baa8a6aaa3bcaabcbbbaaba6bc8fa8a2aea6a3e1aca0a2f0bcbaada5aaacbbf286a1a9a0bda2aeaca6ea8cfcea8dfc)
 
 Telf. +0034 666.57.74.47 (informació i reserves)
 

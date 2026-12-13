@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 No hi ha convenis, acords ni pactes de naturalesa funcionarial, laboral o sindical que afectin a l'Ajuntament.

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega 1r trimestre 2022](https://seu-e.cat/documents/27701/14160971/1r+trimestre+2022/f23c8fc9-89c5-4929-ac4b-f3438e50b807)
 

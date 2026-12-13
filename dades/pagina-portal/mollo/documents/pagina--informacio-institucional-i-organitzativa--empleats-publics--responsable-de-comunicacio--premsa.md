@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 20
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Aquest Ajuntament no té nomenat cap responsable de comunicació/premsa.
 
@@ -19,4 +19,4 @@ Si voleu contactar amb comunicació:
 
 Telf. 972740387
 
-Correu: [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#3a53545c557a575556565514595b4e)
+Correu: [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#1b72757d745b767477777435787a6f)

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 No hi ha personal adscrit per les empreses adjudicatàries de contractes subscrits amb l'ajuntament, per dur a terme una activitat, un servei o una obra, amb caràcter permanent i que durant l'execució del contracte treballi a les dependències públiques per portar a terme l'objecte del contracte.

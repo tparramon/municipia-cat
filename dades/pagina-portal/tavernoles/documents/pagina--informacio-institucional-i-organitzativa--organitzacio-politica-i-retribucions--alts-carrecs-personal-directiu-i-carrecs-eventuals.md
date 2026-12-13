@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 19
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Retribucions dels càrrecs electes](https://www.tavernoles.cat/ajuntament-seu-electronica/ajuntament/retribucions-carrecs-electes-i-grups-municipals/)
 

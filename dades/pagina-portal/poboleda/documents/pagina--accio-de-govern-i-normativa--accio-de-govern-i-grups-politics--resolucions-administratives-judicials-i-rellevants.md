@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 53
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Aquest ens local no ha tingut resolucions administratives i judicials rellevants, en els quals l’ens en sigui part i, per l’altra banda, les resolucions judicials definitives que afectin a les persones obligades al compliment de la Llei 19/2014 del 29 de desembre, de transparència, accés a la informació pública i bon govern (LTAIPBG).

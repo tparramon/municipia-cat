@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 15
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [Retribucions, indemnitzacions i dietes dels empleats públics](https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/relacio-de-llocs-de-treball).
 

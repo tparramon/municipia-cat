@@ -1,0 +1,20 @@
+---
+id: "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25079"
+titol: "Convocatòries de sessions del Ple"
+url: "https://seu-e.cat/ca/web/cubells/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+data: "2017-06-21"
+pagines: 1
+paraules: 553
+extraccio: "html"
+motor: "5"
+---
+| Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PLE | 4/2017 | 01-06-2017 | 2100 | SALA DE PLENS | Extraordinària | 1r.- Proposta d’aprovació del pla econòmic financer 2017-2018 2n.- Proposta d’aprovació de l’expedient de reconeixement extrajudicial de crèdits. 3r.- Proposta d’aprovació de l’expedient de modificació de crèdit 04/2017 4rt.- Proposta d’aprovació de la desagrupació amb Foradada pel manteniment del lloc de secretaria intervenció. 5è.- Proposta d’aprovació de l’expedient i ple de clàusules que ha de regir l’adjudicació de l’aprofitament cinegètic del vedat. |  |
+| PLE | 3/2017 | 06-04-2017 | 21,00 | SALA DE PLENS | Ordinària | 1r.- Aprovació i lectura si escau d’actes anteriors. 2n.- Decrets d’alcaldia. 3r.- Proposta d’aprovació del conveni de cooperació interadministrativa, entre el Consell Comarcal de la Noguera i l’Ajuntament de Cubells per a l’execució del programa de Treball i Formació. 4rt.- Proposta d’aprovació del conveni de col·laboració entre la Diputació de Lleida i l’Ajuntament de Cubells per a la disposició de cartografia digital. 5è.- Proposa d’aprovació de la modificació de la periodicitat de les sessions de ple ordinari. 6è.- Proposta d’aprovació del padró d’escombraries 2017. 7è.- Proposta d’aprovació del padró de cementiri 2017. 8è.- Proposta d’aprovació del padró de clavegueram 2017. 9è.- Donar compte al ple de la liquidació de l’exercici 2016. 10è.- Proposta d’aprovació de l’ordenança reguladora de la taxa i funcionament de la piscina. 11è.- Proposta d’aprovació de la delegació de cobrança en període voluntari i executiu de la taxa de clavegueram a OAGRTL. 12è.- Rendició de comptes. 13è.- Precs i preguntes. |  |
+| PLE | 272017 | 23-02-2017 | 21,00 | SALA DE PLENS | Extraordinària | 1r.- Donar compte de l’informe de morositat anual 2016. 2n.- Donar compte de l’execució trimestral 4rt trimestre 2016. 3r.- Donar compte del PMP 4rt trimestre 2016. 4rt.- Proposta d’aprovació de la moció d’adhesió al pacte nacional pel referèndum. 5è.-Proposta d’aprovació de la tercera certificació i última de l’obra “Rehabilitació dels graners” per import de 88.611,29€. 6è.- Proposta d’aprovació del conveni marc de delegació de competències municipals entre el Consell Comarcal de la Noguera i l’Ajuntament de Cubells, per a la gestió dels serveis de recollida selectiva, de transport, de valorització, de deposició i tractament del rebuig dels residus municipals, de recollida d’objectes voluminosos i de deixalleria. 7è.- Proposta d’aprovació del conveni marc de col·laboració entre el Consell Comarcal de la Noguera i l’Ajuntament de Cubells, en matèria de serveis socials i altres programes relatius al benestar social i polítiques d’igualtat per al període 2016-2019. 8è.- Proposta d’aprovació del conveni de col·laboració entre el servei català de trànsit i l’Ajuntament de Cubells sobre l’assumpció de les facultats de denúncia i sanció per infraccions a normes de circulació en vies urbanes. 9è.- Proposta d’aprovació de la sol··licitud al Departament de Territori i Sostenibilitat que tot el municipi es classifiqui com a zona de protecció màxima envers la contaminació lumínica, E1. |  |
+| PLE | 1/2107 | 25-01-2017 | 12,00 | SALA DE PLENS | Extraordinària | 1r.- Proposta d’estimació o desestimació de les al·legacions al pressupost 2017 i aprovació definitiva del pressupost. |  |

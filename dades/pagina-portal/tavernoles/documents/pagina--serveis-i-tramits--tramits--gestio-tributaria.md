@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/tavernoles/govern-obert-i-transparencia/serveis-i
 data: "2026-08-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 156
+paraules: 164
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 L'Organisme de Gestió Tributària de la Diputació de Barcelona té delegades les funcions de gestió i de cobrament dels principals tributs municipals.
 
@@ -19,7 +19,13 @@ L'Organisme de Gestió Tributària de la Diputació de Barcelona té delegades l
 
 Per realitzar qualsevol tràmit presencial a la xarxa d'oficines de l'ORGT, és necessari demanar cita prèvia. Si no us voleu desplaçar, també podeu contactar amb les oficines mitjançant el [telèfon o correu electrònic](https://orgt.diba.cat/ca/Informacio/Xarxaofi/XarxaofiLlista?idTramit=ef61dd8b-b614-40a9-b182-03028f2fdc72).
 
+VIC
+
+Telèfon: 934 729 200
+
 Adreça: C/ H.R. Abadal, 5 (El Sucre)
+
+Email: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Persones jurídiques
 

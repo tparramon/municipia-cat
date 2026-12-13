@@ -11,7 +11,7 @@ font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 428
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 # El municipi
 

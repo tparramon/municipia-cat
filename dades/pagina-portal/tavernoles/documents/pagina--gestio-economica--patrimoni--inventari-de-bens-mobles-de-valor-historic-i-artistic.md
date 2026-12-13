@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 L'Ajuntament no disposa en el seu inventari de patrimoni de cap bé moble de valor històric i/o artístic.

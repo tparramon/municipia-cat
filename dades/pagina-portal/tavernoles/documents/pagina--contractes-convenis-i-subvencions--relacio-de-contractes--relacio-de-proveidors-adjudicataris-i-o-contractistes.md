@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Podeu consultat la relació de proveïdors en els següents enllaços:
 

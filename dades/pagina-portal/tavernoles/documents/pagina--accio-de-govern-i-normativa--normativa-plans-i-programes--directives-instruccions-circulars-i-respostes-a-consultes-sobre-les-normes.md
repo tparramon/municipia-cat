@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 En l'actualitat l'Ajuntament no disposa de cap directiva, instrucció, circular i/o resposta a consultes sobre les normes.

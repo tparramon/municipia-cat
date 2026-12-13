@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Aquí podeu consultar la [Guia d'entitats i associacions del municipi.](https://www.tavernoles.cat/adreces-i-telefons/entitats-i-associacions)
 

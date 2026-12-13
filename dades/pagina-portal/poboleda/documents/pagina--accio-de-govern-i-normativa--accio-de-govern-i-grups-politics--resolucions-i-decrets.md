@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 300
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega Decrets octubre 2021](https://seu-e.cat/documents/27701/12656866/Decrets+octubre+2021/0ae3324a-be75-4a28-9d32-dee68355dc49)
 

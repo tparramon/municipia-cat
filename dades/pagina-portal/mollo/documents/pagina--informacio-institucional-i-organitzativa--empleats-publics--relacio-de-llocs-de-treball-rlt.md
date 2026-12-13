@@ -11,6 +11,6 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 3
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega RLT.pdf](https://seu-e.cat/documents/609853/3649411/RLT.pdf/23300229-24c6-41ad-940f-be6df69066fe)

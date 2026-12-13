@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega gestio econòmica patrimoni.pdf](https://seu-e.cat/documents/27701/14162597/gestio+econ%C3%B2mica+patrimoni.pdf/be64a007-3d32-457e-aea8-0fdf87d1a690)

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1181
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Molló és un municipi situat al nord-est de la comarca del Ripollès, a la demarcació de Girona. Per la seva configuració física, el municipi forma part de l'anomenada Vall de Camprodon, a la capçalera del riu Ritort, afluent del Ter. El terme limita al nord amb el municipi de Prats de Molló-La Presta (Vallespir, França), a l'est i al sud amb el municipi de Camprodon, i a ponent amb els termes de Llanars i Setcases. El municipi té una extensió de 43 Km2 i està format per nou entitats de població. Els pobles de Molló i Espinavell (de població agrupada), el llogarret de Fabert, i els veïnats de Ginestosa, Els Grells, Can Solà, Moixons, El Riberal i Favars (de població disseminada en masos i cases rurals).
 

@@ -1,0 +1,55 @@
+{
+ "municipi": {
+  "ine": "43008",
+  "nom": "Alfara de Carles",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.alfaracarles.cat",
+  "slug_portal": "alfaradecarles"
+ },
+ "font": {
+  "plataforma": "seu-e",
+  "tipus": "plens",
+  "origen": "taules"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "sessions": 1,
+  "amb_documents": 1,
+  "documents": 1,
+  "amb_ordre_del_dia": 0,
+  "sense_data": 0,
+  "data_no_plausible": 0,
+  "anys": {
+   "2016": 1
+  }
+ },
+ "avisos": [],
+ "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-03-31",
+   "any": "2016",
+   "hora": "21:00",
+   "lloc": "Alfara de Carles",
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Convocatoria_Ple_31_març_2016",
+     "url": "https://seu-e.cat/documents/1222386/4579934/Convocatoria_Ple_31_mar%C3%A7_2016/93ab545a-2628-438e-9ffb-953153afa8b7",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fe1391",
+     "paraules": 647
+    }
+   ],
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "titol_seccio": "Convocatòries de sessions del Ple",
+   "url": "https://seu-e.cat/ca/web/alfaradecarles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
+   "id": "2016-03-31--ple"
+  }
+ ]
+}

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 Consultar a [https://tauler.seu.cat/inici.do?idens=1710770005](https://tauler.seu.cat/inici.do?idens=1710770005)

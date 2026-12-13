@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega Anunci liquidació 2024](https://seu-e.cat/documents/27701/0/Anunci+liquidaci%C3%B3+2024/e2f53121-e652-4e2f-b046-30f554862917)
 

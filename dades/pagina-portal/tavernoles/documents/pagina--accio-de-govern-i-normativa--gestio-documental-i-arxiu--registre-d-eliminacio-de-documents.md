@@ -11,6 +11,6 @@ font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
 pagines: 1
 paraules: 16
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 No s'ha fet cap tipus d'eliminació de documentació en aplicació de Taules d'Accés i Avaluació Documental.

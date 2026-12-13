@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 En aquest ens local no existeixen resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs

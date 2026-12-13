@@ -11,6 +11,6 @@ font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 5
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [M](http://www.mollo.cat/#!equip-de-govern/cylc)és informació al web [https://www.mollo.cat/govern](https://www.mollo.cat/govern)

@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 255
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 - [Descarrega Ordenanca_fiscal_num.1.Reguladora_de_impost_bens_immobles.pdf](https://seu-e.cat/documents/27701/4975739/Ordenanca_fiscal_num.1.Reguladora_de_impost_bens_immobles.pdf/22347ab1-b274-45be-8c01-41621dfced33)
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 [https://municat.gencat.cat/ca/Temes/hisendes-locals/inventari_public/cercador.html](https://municat.gencat.cat/ca/Temes/hisendes-locals/inventari_public/cercador.html)
 

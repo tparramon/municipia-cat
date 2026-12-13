@@ -9,15 +9,19 @@ url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/informacio-ins
 data: "2020-04-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 538
+paraules: 541
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
+Història
+
 El primer document escrit on apareix el nom de Molló (Mollione) data del 936, any de la consagració de l'església de Santa Cecília, però es té coneixement de l’existència d’un poblament anterior, segurament d’origen celta.
 
 A finals dels segles IX i X es va realitzar la repoblació de les valls del Ter sota el domini dels comtes de Besalú, i finalment el 1141 passà sota la protecció del monestir de Ripoll. L'any 1428, el municipi va ser sacsejat per un fort terratrèmol, que va destruir moltes cases i part de l’església de Santa Cecília, que posteriorment es va reconstruir.
 
 Al 1659, en virtut del Tractat dels Pirineus, Molló passa a ser un municipi fronterer. Durant la Guerra Civil, el gener i febrer de 1939, Molló va ser testimoni dels més de 100.000 exiliats que es calcula que van creuar el Coll d’Ares per refugiar-se cap a França. L’entrada a la UE (1986) i la desaparició de la duana a Coll d’Ares (1992) van permetre recuperar la relació de veïnatge amb el Vallespir i la Catalunya Nord.
+
+El municipi
 
 Molló (a 1.182 metres d’altitud) i Espinavell (1.250 m) són els dos nuclis de població que conformen el municipi. La resta de la població del municipi es troba disseminada en forma de masos pels set veïnats: Can Solà, Fabert, Favars, Ginestosa, Els Grells, Moixons i El Riberal. El terme municipal, de 43 km², comprèn tota la capçalera del riu Ritort, afluent del Ter.
 

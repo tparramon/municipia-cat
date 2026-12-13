@@ -1,0 +1,71 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--63abba"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08282"
+titol: "Estat d'execució de despeses i ingressos per capítols"
+url: "https://seu-e.cat/documents/2558596/16782562/4t_2022_capitols.pdf/e8aabc59-9593-49f6-ab3b-86358818119a"
+pdf: "https://seu-e.cat/documents/2558596/16782562/4t_2022_capitols.pdf/e8aabc59-9593-49f6-ab3b-86358818119a"
+pagines: 1
+paraules: 674
+extraccio: "text-natiu"
+motor: "5"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 03/01/2024 10:46:49AM_ 
+
+**Ajuntament de Tiana** 
+
+**ESTAT D´EXECUCIÓ DES DE** 
+
+_1_ 
+
+2022 
+
+**31/12/2022** 
+
+# PRESSUPOST D´INGRESSOS 
+
+# **1/1/2022** 
+
+# **FINS A** 
+
+_Pàg._ 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES|4.523.667,00||4.523.667,00|3.993.838,57|4.395.026,43|591.625,33|3.803.401,10|190.437,47|-529.828,43|
+|2|IMPOSTOS INDIRECTES|562.426,00||562.426,00|579.938,74|399.755,19||399.755,19|180.183,55|17.512,74|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS|2.247.100,00|4.000,00|2.251.100,00|2.312.771,48|1.987.260,28|109.091,37|1.878.168,91|434.602,57|61.671,48|
+|4|TRANSFERÈNCIES CORRENTS|2.900.113,00|285.513,99|3.185.626,99|2.959.400,22|2.970.099,21|45.134,63|2.924.964,58|34.435,64|-226.226,77|
+|5|INGRESSOS PATRIMONIALS|214.816,00||214.816,00|167.292,71|115.256,71||115.256,71|52.036,00|-47.523,29|
+|6|ALIENACIÓ D´INVERSIONS||||||||||
+|7|TRANSFERÈNCIES DE CAPITAL|400,00|1.309.960,31|1.310.360,31|118.919,88|118.919,88||118.919,88||-1.191.440,43|
+|8|ACTIUS FINANCERS|15.000,00|2.700.944,02|2.715.944,02|3.500,00|184,00||184,00|3.316,00|-2.712.444,02|
+|9|PASSIUS FINANCERS|200.000,00||200.000,00|120.000,00|120.000,00||120.000,00||-80.000,00|
+||Suma total ingressos|10.663.522,00|4.300.418,32|14.963.940,32|10.255.661,60|10.106.501,70|745.851,33|9.360.650,37|895.011,23|-4.708.278,72|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2022 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL|3.347.262,00|137.312,99|3.484.574,99|3.048.260,41|2.998.151,82||2.998.151,82|50.108,59|436.314,58|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS|5.570.126,00|660.083,81|6.230.209,81|5.160.525,04|4.493.272,44|518,13|4.492.754,31|667.770,73|1.069.684,77|
+|3|DESPESES FINANCERES|119.000,00||119.000,00|85.182,58|85.226,30|43,72|85.182,58||33.817,42|
+|4|TRANSFERÈNCIES CORRENTS|1.110.807,00|74.038,21|1.184.845,21|961.739,61|372.130,75|1.012,21|371.118,54|590.621,07|223.105,60|
+|5|FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS|10.000,00|-10.000,00||||||||
+|6|INVERSIONS REALS|200.000,00|2.684.972,82|2.884.972,82|1.195.930,34|1.146.163,85||1.146.163,85|49.766,49|1.689.042,48|
+|7|TRANSFERÈNCIES DE CAPITAL|19.317,00|765.010,49|784.327,49|728.123,86|708.806,86||708.806,86|19.317,00|56.203,63|
+|8|ACTIUS FINANCERS|15.000,00|-11.000,00|4.000,00|3.500,00|3.500,00||3.500,00||500,00|
+|9|PASSIUS FINANCERS|272.010,00||272.010,00|235.033,10|235.033,10||235.033,10||36.976,90|
+||**Suma total despeses**|10.663.522,00|4.300.418,32|14.963.940,32|11.418.294,94|10.042.285,12|1.574,06|10.040.711,06|1.377.583,88|3.545.645,38|
+
+
+|**Diferència. . .**|-1.162.633,34|64.216,58|744.277,27|-680.060,69|-482.572,65|-1.162.633,34|
+|---|---|---|---|---|---|---|
+

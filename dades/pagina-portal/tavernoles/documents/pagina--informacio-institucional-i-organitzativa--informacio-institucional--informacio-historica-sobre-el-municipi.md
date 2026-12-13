@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1679
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 La presència humana al municipi de Tavèrnoles es documenta des d’època prehistòrica.
 

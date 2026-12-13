@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 L'Ajuntament de Tavèrnoles no ha concedit cap subvenció a persones jurídiques que superi els 10.000 €.

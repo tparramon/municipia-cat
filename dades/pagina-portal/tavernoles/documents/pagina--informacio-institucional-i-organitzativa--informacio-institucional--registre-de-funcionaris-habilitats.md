@@ -11,7 +11,7 @@ font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 84
 extraccio: "html"
-motor: "3"
+motor: "5"
 ---
 El Registre de funcionaris habilitats mostra les dades dels treballadors que poden d'una banda fer còpies autèntiques de documents públics i d'una altra, assistir als ciutadans que no disposen de mitjans per a presentar tràmits de forma electrònica.
 
