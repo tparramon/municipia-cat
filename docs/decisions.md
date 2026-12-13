@@ -888,3 +888,58 @@ el portal per última vegada cada any, comptant només el que mantenen ells), qu
 `pagina-buida` amb el `motiu` (punter o plantilla) visible a la fitxa de la
 secció, i no compten a la cobertura. Al corpus: 863 pàgines més marcades com a
 buides, 543.451 → 531.722 paraules de pàgina.
+
+## 40. Una taula del portal és una taula, també dins del text
+
+**El problema.** La pàgina del calendari de conservació de Santa Maria de
+Palautordera té una graella de quatre columnes (codi, sèrie, TAAD i criteri) i al
+document es llegia com una llista de paraules soltes: «Codi Classificació»,
+«Títol sèrie», «TAAD»… una per paràgraf, i a més la mateixa taula sortia dues
+vegades, la segona sense la fila de guions que fa que el markdown sigui una
+taula. Una secció de transparència que ningú no pot llegir no és un document.
+
+**Decisió.** Tres regles, a `portal.py` i `taules.py`:
+
+1. **Dins d'una taula el text va a la cel·la.** El parser de blocs tallava el
+   paràgraf a cada `<p>`, i dins d'una cel·la n'hi ha un per línia. Ara, quan hi
+   ha una taula oberta, el text només omple la cel·la.
+2. **Markdown vàlid o res.** `markdown_de` sempre escriu capçalera i la fila de
+   guions (`| --- |`). Sense ella no és una taula, és text amb barres.
+3. **Una empremta per no duplicar.** `signatura()` compara taules sense espais
+   ni puntuació, perquè el parser de blocs i `taules.taules_de` veuen la mateixa
+   i el document no ha de quedar duplicat.
+
+Què fa de capçalera: la primera fila només si va tota en negreta (el portal marca
+els títols amb `<td><b>`) o si hi ha `<thead>`. Si no, la capçalera surt buida.
+Convertir la primera fila de dades en títol és pitjor que una franja buida: als
+ajuts atorgats de Torà la taula passaria a dir que la capçalera és «Associació de
+Joves | 850,00€». I una fila d'una sola cel·la en una taula ampla és un títol de
+secció («Calendari d'accés»), no una fila: surt com a paràgraf.
+
+**Conseqüències.** `MOTOR_PAGINA` puja a 5 i les pàgines es tornen a transcriure
+(`scripts/refes-pagines.sh`). El visor deixa la taula ampla dins del marc i la
+desplaça en horitzontal si no hi cap (`web/src/views/Document.vue`). I com que
+una mateixa pàgina en blanc no és l'únic soroll del portal: el peu de navegació
+(`#prefooter`) i el bloc de contacte (`accessdirecte_element`) ja no compten com
+a contingut de l'ens.
+
+## 41. Un PDF que surt a tres seccions es transcriu una vegada i es llegeix des de les tres
+
+**El problema.** A Centelles, els quatre PDFs de l'inventari de béns estan
+transcrits amb OCR (2.904, 505, 2.862 i 451 paraules) i, en canvi, la secció
+«Inventari de vehicles oficials» semblava buida: només hi havia els enllaços. El
+motiu és que el portal enllaca el mateix PDF des de tres seccions de patrimoni i
+la ingesta es quedava el document a la primera que el crawler trobava
+(`informacio-relativa-a-la-gestio-del-patrimoni`).
+
+**Decisió.** El document té una secció de casa (`seccio`, on viu el `.md` i el
+seu `id`) i una llista de les altres que l'enllacen (`seccions`). L'índex derivat
+el reparteix a totes, i els comptes del municipi el compten una vegada: les
+paraules i els documents amb text es deduïen per `ruta` i per secció de casa.
+
+**Per què no es transcriu tres vegades.** Tres còpies del mateix text entrarien
+tres vegades a l'índex de cerca del municipi, i el corpus és el que és perquè
+cada document hi és un cop.
+
+**Cost de canviar-ho.** Si algun dia un document ha de tenir metadades diferents
+per a cada secció, `seccions` no n'hi ha prou i caldrà una entrada per secció.

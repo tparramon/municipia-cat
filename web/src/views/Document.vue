@@ -702,24 +702,39 @@ const metode = computed(() => {
   margin-bottom: 0.35rem;
 }
 
+/* Les taules del portal arriben com a taula markdown de veritat (calendari de
+   conservació, plans territorials, ajuts atorgats...). Una graella de quatre
+   columnes dins de 70ch no hi cap: es deixa fer-se ampla dins del marc i, si
+   no hi ha lloc, es desplaça en horitzontal en lloc de trencar-se. */
 .text :deep(table) {
-  width: 100%;
   border-collapse: collapse;
-  margin: 1.25rem 0;
-  font-size: 0.875rem;
+  margin: 1.4rem 0;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.text :deep(thead) {
+  background: var(--crema);
 }
 
 .text :deep(th),
 .text :deep(td) {
   border-bottom: 1px solid var(--rule);
-  padding: 0.4rem 0.6rem;
+  padding: 0.45rem 0.65rem;
   text-align: left;
   vertical-align: top;
+  overflow-wrap: break-word;
+  min-width: 6rem;
 }
 
 .text :deep(th) {
   font-weight: 700;
   border-bottom-color: var(--ink);
+  white-space: normal;
 }
 
 .text :deep(blockquote) {

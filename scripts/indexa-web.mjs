@@ -303,15 +303,22 @@ for (const [ine, dadesMunicipi] of municipis) {
     if (tipus.id !== 'pagina-portal' && tipus.id !== 'pagina-web') continue
     for (const doc of tipus.index?.documents ?? []) {
       if (!doc.seccio) continue
-      const entrada = pagines.get(doc.seccio) ?? {
-        pagina: null,
-        documents: [],
-        web: [],
+      // Un document el pot enllacar mes d'una pagina del mateix municipi (els
+      // PDFs de patrimoni surten a «Inventari general», «Bens mobles» i
+      // «Vehicles oficials»). Es transcriu una vegada i es llegeix des de cada
+      // seccio: si nomes sortis a la primera, les altres semblarien buides.
+      const seccions = doc.classe === 'pagina' ? [doc.seccio] : [doc.seccio, ...(doc.seccions ?? [])]
+      for (const seccio of new Set(seccions)) {
+        const entrada = pagines.get(seccio) ?? {
+          pagina: null,
+          documents: [],
+          web: [],
+        }
+        if (doc.classe === 'pagina') entrada.pagina = doc
+        else if (tipus.id === 'pagina-web') entrada.web.push(doc)
+        else entrada.documents.push(doc)
+        pagines.set(seccio, entrada)
       }
-      if (doc.classe === 'pagina') entrada.pagina = doc
-      else if (tipus.id === 'pagina-web') entrada.web.push(doc)
-      else entrada.documents.push(doc)
-      pagines.set(doc.seccio, entrada)
     }
   }
 
@@ -447,7 +454,11 @@ for (const [ine, dadesMunicipi] of municipis) {
             if (jaHiEs.has(net.url)) continue
             if (net.ruta) totalDocs += 1
             docsPortal.push(net)
-            if (net.estat === 'extret' || net.estat === 'duplicat') nPortal += 1
+            // Un document que surt a tres seccions es llegeix des de les tres,
+            // pero compta una vegada: la seva seccio de casa es `doc.seccio`.
+            if ((net.estat === 'extret' || net.estat === 'duplicat') && doc.seccio === seccio.id) {
+              nPortal += 1
+            }
           }
           if (docsPortal.length > 0) {
             grups.push({ nom: 'Documents de la pàgina oficial', documents: docsPortal })
