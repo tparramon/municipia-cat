@@ -22,16 +22,19 @@ onMounted(async () => {
 
 const resum = computed(() => dades.value?.resum ?? null)
 
-// Anys sencers des de la darrera actualitzacio que declara el portal.
-const anys = computed(() => {
-  const iso = resum.value?.actualitzat
+// Anys sencers des d'una data ISO. S'usa amb la data propia de l'ajuntament i
+// amb la del portal sencer, que no sempre son la mateixa.
+function anysDesDe(iso) {
   if (!iso) return null
   const [any, mes, dia] = iso.split('-').map(Number)
   const avui = new Date()
   let n = avui.getFullYear() - any
   if (avui.getMonth() + 1 < mes || (avui.getMonth() + 1 === mes && avui.getDate() < dia)) n -= 1
   return Math.max(n, 0)
-})
+}
+
+const anys = computed(() => anysDesDe(resum.value?.actualitzat))
+const anysPropi = computed(() => anysDesDe(resum.value?.actualitzat_propi))
 
 const pctAntigues = computed(() => {
   const ambData = resum.value?.seccions_amb_data
@@ -164,10 +167,30 @@ async function copia() {
           <p>
             <strong>{{ formataNombre(resum.pagines) }}</strong> pàgines transcrites
           </p>
-          <p v-if="resum.actualitzat" class="manteniment" :class="{ oblidat: anys >= 3 }">
+          <!-- La data que importa es la que posa l'ajuntament. La del portal
+               sencer la sol fixar un dataset que es refresca sol. -->
+          <p
+            v-if="resum.actualitzat_propi"
+            class="manteniment"
+            :class="{ oblidat: anysPropi >= 3 }"
+          >
+            <strong>{{ formataData(resum.actualitzat_propi) }}</strong>
+            darrera actualització feta per l'ajuntament
+            <span v-if="anysPropi >= 1" class="anys">(fa {{ anysPropi }} anys)</span>
+          </p>
+          <p v-else-if="resum.actualitzat" class="manteniment" :class="{ oblidat: anys >= 3 }">
             <strong>{{ formataData(resum.actualitzat) }}</strong>
             darrera actualització del portal
             <span v-if="anys >= 1" class="anys">(fa {{ anys }} anys)</span>
+          </p>
+          <p
+            v-if="resum.actualitzat_extern && resum.actualitzat_extern !== resum.actualitzat_propi"
+            class="manteniment nota"
+          >
+            Les seccions que venen d'un dataset oficial es refresquen totes soles
+            <template v-if="resum.actualitzat">
+              (la més recent, {{ formataData(resum.actualitzat) }})
+            </template>.
           </p>
           <p v-if="pctAntigues" class="manteniment">
             <strong>{{ pctAntigues }}%</strong> de les seccions amb data no s'han tocat des de
@@ -502,6 +525,11 @@ async function copia() {
 /* Manteniment: quan fa mes de tres anys que el portal no es toca, es un senyal. */
 .cobertura-xifres p.manteniment.oblidat strong {
   color: var(--vermell);
+}
+
+.cobertura-xifres p.manteniment.nota {
+  font-size: 0.85em;
+  opacity: 0.75;
 }
 
 .cobertura-xifres p.manteniment .anys {
