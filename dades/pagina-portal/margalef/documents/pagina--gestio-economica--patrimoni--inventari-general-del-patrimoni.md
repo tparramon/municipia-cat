@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "43075"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2018-07-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 197
 extraccio: "html"

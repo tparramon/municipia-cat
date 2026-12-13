@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "17192"
 titol: "Consultes més freqüents sobre contractació"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/consultes-mes-frequents-sobre-contractacio"
+data: "2024-11-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 92
 extraccio: "html"

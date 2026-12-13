@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "43159",
+  "nom": "Vallfogona de Riucorb",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.vallfogonaderiucorb.cat",
+  "slug_portal": "vallfogonaderiucorb"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/vallfogonaderiucorb/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 2,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2021-dbc614",
+   "titol": "Subvencions als hotels de més de 50 habitacions, amb motiu de la COVID-19",
+   "data": "2021-12-28",
+   "url": "https://cido.diba.cat/subvencions/12470016",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2020-2cba24",
+   "titol": "Subvencions als hotels de més de 50 habitacions, amb motiu de la COVID-19",
+   "data": "2020-11-18",
+   "url": "https://cido.diba.cat/subvencions/10716014",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

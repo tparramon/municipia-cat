@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "17153"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/rupia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2016-02-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 118
 extraccio: "html"

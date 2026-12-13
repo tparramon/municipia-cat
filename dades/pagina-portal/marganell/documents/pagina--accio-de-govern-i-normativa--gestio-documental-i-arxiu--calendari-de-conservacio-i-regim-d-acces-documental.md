@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-cons
 municipi: "08242"
 titol: "Calendari de conservació i règim d'accés documental"
 url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental"
+data: "2026-04-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 70
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-de
 municipi: "08109"
 titol: "Instruments de descripció documental"
 url: "https://seu-e.cat/ca/web/lluca/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+data: "2024-02-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 13
 extraccio: "html"

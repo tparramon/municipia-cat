@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-pai
 municipi: "17192"
 titol: "Estudis d'impacte ambiental i paisatgístic"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic"
+data: "2024-11-26"
 pagines: 1
 paraules: 28
 extraccio: "html"

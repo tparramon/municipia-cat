@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25179"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2016-04-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

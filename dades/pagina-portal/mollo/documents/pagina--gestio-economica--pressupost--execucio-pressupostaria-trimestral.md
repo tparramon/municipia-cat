@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17107"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2019-05-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

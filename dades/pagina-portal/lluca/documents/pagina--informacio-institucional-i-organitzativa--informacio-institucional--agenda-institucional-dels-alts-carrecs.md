@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "08109"
 titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/lluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
+data: "2026-07-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 54
 extraccio: "html"

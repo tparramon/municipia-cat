@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "43122"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2026-03-12"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

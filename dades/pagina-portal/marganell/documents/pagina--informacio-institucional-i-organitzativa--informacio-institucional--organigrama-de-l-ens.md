@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08242"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2026-02-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 56
 extraccio: "html"

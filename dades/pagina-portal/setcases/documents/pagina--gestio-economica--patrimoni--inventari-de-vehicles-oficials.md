@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "17192"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2024-11-25"
 pagines: 1
 paraules: 28
 extraccio: "html"

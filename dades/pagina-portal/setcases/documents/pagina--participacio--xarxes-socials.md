@@ -6,6 +6,7 @@ seccio: "participacio/xarxes-socials"
 municipi: "17192"
 titol: "Xarxes socials"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/participacio/xarxes-socials"
+data: "2024-11-29"
 pagines: 1
 paraules: 28
 extraccio: "html"

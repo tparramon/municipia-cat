@@ -1,0 +1,70 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b5cf5b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43046"
+titol: "Ple 20170628"
+url: "https://seu-e.cat/documents/2730530/8622482/Ple+20170628/36cd7769-791e-44f5-81f8-cd1dc1ee574c"
+data: "2017-06-28"
+pdf: "https://seu-e.cat/documents/2730530/8622482/Ple+20170628/36cd7769-791e-44f5-81f8-cd1dc1ee574c"
+pagines: 1
+paraules: 236
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Conesa** Plaça Major, 2, baixos 43427 Conesa. Tfn. I fax : 977898235 
+
+<u>http://www.conesa.altanet.org</u> aj.conesa@altanet.org 
+
+Núm Exp: 2017-038 
+
+
+x 
+
+# **<u>CONVOCATÒRIA SESSIÓ ORDINÀRIA DEL PLE DE L’AJUNTAMENT</u>** 
+
+DIA 28 DE JUNY DE 2017 – 20:00 HORES 
+
+<u>ORDRE DEL DIA</u> 
+
+1. APROVACIÓ ACTA ORDINÀRIA 13 /03/2017 
+
+2. DONAR COMPTE DELS DECRETS D’ALCALDIA 
+
+3. PROPOSTA PER LA PRESA DE POSSESSIÓ DE LA REGIDORA ROSER DE L’ALBA RUIZ I CERDÀ. 
+
+4. DONAR COMPTE DE LA RENÚNCIA DEL REGIDOR ELECTE DEL PARTIT POPULAR. 
+
+5. PROPOSTA PER APROVAR LA XIFRA DEL PADRÓ MUNICIPAL. 
+
+6. PROPOSTA PER APROVAR LES BASES PER DONAR AJUDES PER L’ESTERILITZACIÓ DE GATS. 
+
+7. CONVENI DE COOPERACIÓ AMB L’ORGANISME AUTÒNOM DE LA CONCA DE BARBERA. 
+
+8. DONAR COMPTE DE LA LIQUIDACIÓ DE L’ANY 2016. 
+
+9. PROPOSTA PER APROVAR LA DISTRIBUCIÓ DEL SUPERAVIT. 10.DONAR COMPTE D’ UNA MODIFICACIÓ DE CRÈDIT PER INCORPORACIÓ DE ROMANENTS. 
+
+- 11.PROPOSTA PER APROVAR LA BAIXA DE DECRETS D’EXERCISIS 
+
+TANCATS 
+
+- 12.MOCIÓ DE SUPORT ALS ARXIUS. 
+
+- 13.PROPOSTA PER APROVAR LA SOL·LICITUD DEL PAM. 
+
+- 14.DONAR COMPTE DE L’APROVACIÓ DEL PLA PRESSUPOSTARI A MIG TERMINI 2018-2020. 
+
+- 15.PROPOSTA PER APROVAR LES FESTES LOCALS. 16.RENÚNCIA DE L’ALCALDESSA, LA SRA. JUDIT TREPAT AMPURDANÉS. 
+
+- 17.PRECS I PREGUNTES. 
+
+CONESA, 22 DE JUNY DE 2017 
+
+L’ALCALDESSA 
+
+JUDIT TREPAT AMPURDANÉS.
+

@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "43073"
 titol: "Relació de proveïdors, adjudicataris i/o contractistes"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+data: "2016-07-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

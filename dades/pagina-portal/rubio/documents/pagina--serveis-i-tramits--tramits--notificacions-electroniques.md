@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/notificacions-electroniques"
 municipi: "08185"
 titol: "Notificacions electròniques"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/tramits/notificacions-electroniques"
+data: "2025-12-01"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 81
 extraccio: "html"

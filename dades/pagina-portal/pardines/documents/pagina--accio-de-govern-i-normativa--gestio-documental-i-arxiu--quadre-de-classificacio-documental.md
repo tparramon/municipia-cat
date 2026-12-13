@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classif
 municipi: "17125"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
+data: "2026-09-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 63
 extraccio: "html"

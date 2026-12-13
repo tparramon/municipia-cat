@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17194"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+data: "2026-12-11"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 48
 extraccio: "html"

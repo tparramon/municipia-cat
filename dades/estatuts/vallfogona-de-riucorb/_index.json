@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "43159",
+  "nom": "Vallfogona de Riucorb",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.vallfogonaderiucorb.cat",
+  "slug_portal": "vallfogonaderiucorb"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/vallfogonaderiucorb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2011-eef683",
+   "titol": "Estatuts del Consorci per al Desenvolupament de la Vall del Corb",
+   "data": "2011-03-14",
+   "url": "https://cido.diba.cat/normativa_local/357576",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2010_05_20100506_BOPT_20100506_015_015.pdf",
+   "fitxer": "documents/ET-2011-eef683.md",
+   "pagines": 1,
+   "paraules": 1106,
+   "sha256": "8c24ddf6deb9db46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

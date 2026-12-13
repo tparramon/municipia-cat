@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/auditories-de-comptes"
 municipi: "17192"
 titol: "Auditories de comptes"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes"
+data: "2024-11-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"

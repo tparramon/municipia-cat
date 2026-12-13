@@ -6,6 +6,8 @@ seccio: "participacio/agenda-i-activitats-de-les-associacions"
 municipi: "08242"
 titol: "Agenda i activitats de les associacions"
 url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/participacio/agenda-i-activitats-de-les-associacions"
+data: "2026-04-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"

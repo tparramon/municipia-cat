@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17121"
 titol: "Subvencions atorgades"
 url: "https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+data: "2021-07-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 14
 extraccio: "html"

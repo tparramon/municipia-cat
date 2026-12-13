@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/d
 municipi: "17192"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2024-11-22"
 pagines: 1
 paraules: 28
 extraccio: "html"

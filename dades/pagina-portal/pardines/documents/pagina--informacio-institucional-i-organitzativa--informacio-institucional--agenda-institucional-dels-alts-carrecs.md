@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "17125"
 titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
+data: "2017-07-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1416
 extraccio: "html"

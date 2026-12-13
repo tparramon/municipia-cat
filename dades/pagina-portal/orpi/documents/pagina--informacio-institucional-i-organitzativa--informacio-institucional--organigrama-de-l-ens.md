@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08152"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2025-11-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

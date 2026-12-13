@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "43141"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
+data: "2025-02-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 24
 extraccio: "html"

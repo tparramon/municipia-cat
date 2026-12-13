@@ -6,12 +6,18 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-admi
 municipi: "17194"
 titol: "Actes administratius amb incidència al domini públic i als serveis públics"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics"
+data: "2025-09-12"
+font_ens: "Propi ens"
 pagines: 1
-paraules: 67
+paraules: 69
 extraccio: "html"
 motor: "3"
 ---
+2025
+
 En aquest moment, l'Ajuntament de Susqueda no ha emès cap acte administratiu que afecti al domini públic.
+
+2024
 
 Durant aquest any, l'Ajuntament de Susqueda no va emetre cap acte administratiu que afectés al domini públic.
 

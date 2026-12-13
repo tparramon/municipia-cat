@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-de
 municipi: "08185"
 titol: "Instruments de descripció documental"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+data: "2025-06-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 13
 extraccio: "html"

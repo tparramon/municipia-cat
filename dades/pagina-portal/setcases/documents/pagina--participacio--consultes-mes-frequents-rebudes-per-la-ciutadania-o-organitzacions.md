@@ -6,6 +6,7 @@ seccio: "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organi
 municipi: "17192"
 titol: "Consultes més freqüents rebudes per la ciutadania o organitzacions"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
+data: "2024-11-29"
 pagines: 1
 paraules: 28
 extraccio: "html"

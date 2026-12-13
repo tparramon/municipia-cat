@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17192"
 titol: "Organismes que el formen"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-que-el-formen"
+data: "2026-11-17"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 28
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "17144"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
+data: "2022-09-30"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 82
 extraccio: "html"

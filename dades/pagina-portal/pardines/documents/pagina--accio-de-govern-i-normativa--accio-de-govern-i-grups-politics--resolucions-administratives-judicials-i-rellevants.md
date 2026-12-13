@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17125"
 titol: "Resolucions administratives i judicials rellevants"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
+data: "2026-09-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 15
 extraccio: "html"

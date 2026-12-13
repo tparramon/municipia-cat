@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/accio-de-g
 data: "2026-12-13"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
-paraules: 64
+paraules: 235
 extraccio: "html"
 motor: "3"
 ---
@@ -44,3 +44,12 @@ motor: "3"
 - [Descarrega Acta 15062019.pdf](https://seu-e.cat/documents/1075995/0/Acta+15062019.pdf/a93b2a7a-1427-4b25-ac2b-b92287d3e7d3)
 
 - [Descarrega Acta 28062019](https://seu-e.cat/documents/1075995/0/Acta+28062019/e5b35089-51c2-435f-afd5-f6a22ba42117)
+
+| Data d'inici de la sessió | Hora d'inici | Data de fi de la sessió | Hora de fi | Número de sessió | Tipus de sessió | Enllaç | Documents | Més informació |
+|---|---|---|---|---|---|---|---|---|
+| 20-01-2021 | 19:30 | 20-01-2021 |  |  | Extraordinària |  | Acta del Ple 20012021 [Acta del Ple 20012021](https://seu-e.cat/documents/1075995/11660488/Acta+del+Ple+20012021/109b8e93-c22f-4361-a837-f2f5ec69ca38) |  |
+| 22-12-2020 | 19:30 | 22-12-2020 |  |  | Ordinària |  | Acta del Ple 22122020 [Acta del Ple 22122020](https://seu-e.cat/documents/1075995/11660303/Acta+del+Ple+22122020/163fdda0-c433-4fa4-aa90-0b698382a6e7) |  |
+| 25-11-2020 | 18:00 | 25-11-2020 | 18:19 |  | Extraordinària |  | Acta del Ple 25112020 [Acta del Ple 25112020](https://seu-e.cat/documents/1075995/11660303/Acta+del+Ple+25112020/b6826e67-0fba-4b50-9a6d-10758c4b51a8) |  |
+| 23-10-2020 | 19:00 | 23-10-2020 | 19:56 |  | Ordinària |  | Acta del Ple 23102020 [Acta del Ple 23102020](https://seu-e.cat/documents/1075995/11660303/Acta+del+Ple+23102020/9aaa4547-f4f3-42fc-900e-bf064f37947e) |  |
+| 05-10-2020 | 19:30 | 05-10-2020 |  |  | Extraordinària |  | Acta del Ple 05102020 [Acta del Ple 05102020](https://seu-e.cat/documents/1075995/11660303/Acta+del+Ple+05102020/8bf1f5c2-a4d6-40d1-951d-97fab79f9603) |  |
+| 08-09-2020 | 16:00 | 08-09-2020 |  |  | Extraordinària |  | Acta del Ple 08092020 [Acta del Ple 08092020](https://seu-e.cat/documents/1075995/11660303/Acta+del+Ple+08092020/dde8ae2c-7089-4589-adaf-d006871e587c) |  |

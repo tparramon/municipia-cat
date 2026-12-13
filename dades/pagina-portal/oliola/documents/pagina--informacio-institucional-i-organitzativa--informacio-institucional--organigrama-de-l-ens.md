@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "25150"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2018-01-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 65
 extraccio: "html"

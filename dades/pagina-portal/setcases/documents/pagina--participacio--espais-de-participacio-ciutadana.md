@@ -6,6 +6,8 @@ seccio: "participacio/espais-de-participacio-ciutadana"
 municipi: "17192"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
+data: "2024-11-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 68
 extraccio: "html"

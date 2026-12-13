@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "25179"
 titol: "Memòries i documents dels projectes normatius en curs"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+data: "2025-03-28"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 191
 extraccio: "html"

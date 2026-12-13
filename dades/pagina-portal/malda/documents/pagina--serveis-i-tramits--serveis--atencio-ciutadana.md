@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "25130"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2025-12-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 63
 extraccio: "html"

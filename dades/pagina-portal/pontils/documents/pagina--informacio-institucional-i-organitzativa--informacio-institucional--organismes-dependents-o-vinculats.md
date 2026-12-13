@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43141"
 titol: "Organismes dependents o vinculats"
 url: "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats"
+data: "2022-07-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

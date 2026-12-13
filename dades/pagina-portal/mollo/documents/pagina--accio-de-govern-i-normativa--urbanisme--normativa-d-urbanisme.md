@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "17107"
 titol: "Normativa d'urbanisme"
 url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+data: "2016-02-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1
 extraccio: "html"

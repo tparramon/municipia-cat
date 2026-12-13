@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17144"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2021-10-08"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 72
 extraccio: "html"

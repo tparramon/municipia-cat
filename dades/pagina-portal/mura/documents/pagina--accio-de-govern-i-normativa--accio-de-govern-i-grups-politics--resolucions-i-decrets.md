@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08139"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2026-03-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"

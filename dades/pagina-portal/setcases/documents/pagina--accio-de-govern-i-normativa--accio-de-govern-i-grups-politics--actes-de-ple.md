@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+data: "2026-12-13"
+font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 80
 extraccio: "html"

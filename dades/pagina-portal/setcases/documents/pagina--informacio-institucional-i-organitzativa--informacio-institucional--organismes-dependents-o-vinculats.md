@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17192"
 titol: "Organismes dependents o vinculats"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats"
+data: "2026-11-21"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 28
 extraccio: "html"

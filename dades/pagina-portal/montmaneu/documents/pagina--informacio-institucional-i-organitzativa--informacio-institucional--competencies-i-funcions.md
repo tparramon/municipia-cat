@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08133"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2025-04-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2553
 extraccio: "html"

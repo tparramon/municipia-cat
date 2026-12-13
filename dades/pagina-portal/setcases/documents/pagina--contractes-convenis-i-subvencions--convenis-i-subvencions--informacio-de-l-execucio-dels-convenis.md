@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-
 municipi: "17192"
 titol: "Informació de l'execució dels convenis"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis"
+data: "2024-11-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 89
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada"
 municipi: "08188"
 titol: "El meu espai personal"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada"
+data: "2025-03-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"

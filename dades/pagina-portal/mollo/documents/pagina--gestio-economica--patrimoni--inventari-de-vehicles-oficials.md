@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "17107"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2019-05-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"

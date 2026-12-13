@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "17192"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
+data: "2026-12-11"
+font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 28
 extraccio: "html"

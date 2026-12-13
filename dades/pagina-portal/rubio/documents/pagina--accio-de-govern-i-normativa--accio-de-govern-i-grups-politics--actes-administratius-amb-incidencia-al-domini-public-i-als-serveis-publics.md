@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-admi
 municipi: "08185"
 titol: "Actes administratius amb incidència al domini públic i als serveis públics"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics"
+data: "2026-03-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

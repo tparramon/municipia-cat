@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats
 municipi: "08152"
 titol: "Ajuts atorgats"
 url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+data: "2026-12-10"
+font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 5
 extraccio: "html"

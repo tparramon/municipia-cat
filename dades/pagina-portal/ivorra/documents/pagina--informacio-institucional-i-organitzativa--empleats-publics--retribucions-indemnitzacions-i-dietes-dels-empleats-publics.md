@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ivorra/govern-obert-i-transparencia/informacio-in
 data: "2016-11-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 84
 extraccio: "html"
 motor: "3"
 ---
@@ -25,3 +25,10 @@ motor: "3"
  | 5.867,00 |
 | TOTAL |
  | 22.729,00 |
+
+| RETRIBUCIONS ALCALDIA | 6.296,00 |
+| PERSONAL LABORAL | 7.466,00 |
+| DESPESES PERSONAL EVENTUAL PISCINES | 3.000,00 |
+| FORMACIÓ PERSONAL LABORAL | 100,00 |
+| APORTACIÓ AJUNTAMENT SS.SS | 5.867,00 |
+| TOTAL | 22.729,00 |

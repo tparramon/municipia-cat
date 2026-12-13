@@ -6,6 +6,8 @@ seccio: "participacio/directori-d-associacions-i-entitats"
 municipi: "43091"
 titol: "Directori d'associacions i entitats"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats"
+data: "2019-07-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"

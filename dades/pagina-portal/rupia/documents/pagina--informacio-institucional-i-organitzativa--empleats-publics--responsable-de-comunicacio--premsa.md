@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "17153"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/rupia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
+data: "2016-02-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

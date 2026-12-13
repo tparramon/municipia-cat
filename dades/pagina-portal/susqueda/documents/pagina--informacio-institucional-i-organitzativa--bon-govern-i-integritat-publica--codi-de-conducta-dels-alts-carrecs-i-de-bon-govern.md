@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/bon-govern-i-integritat-public
 municipi: "17194"
 titol: "Codi de conducta dels alts càrrecs i de bon govern"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern"
+data: "2022-10-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"

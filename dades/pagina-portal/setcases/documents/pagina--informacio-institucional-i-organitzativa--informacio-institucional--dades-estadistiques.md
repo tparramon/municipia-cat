@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/dades
 municipi: "17192"
 titol: "Dades estadístiques"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques"
+data: "2024-11-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 43
 extraccio: "html"

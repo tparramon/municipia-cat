@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "43112"
 titol: "Personal adscrit pels concessionaris i retribucions"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/personal-adscrit-pels-concessionaris-i-retribucions"
+data: "2024-05-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"

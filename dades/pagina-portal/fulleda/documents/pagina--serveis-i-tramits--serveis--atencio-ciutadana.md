@@ -29,4 +29,4 @@ Horari d’atenció al públic dilluns 16:00h a 19:00h, dimarts, dijous i divend
 
 Horari d’oficina dilluns 16:00h a 19:00h, dimarts, dijous i divendres de 09:00h a 14:00h.
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dcbdb6a9b2a8bdb1b9b2a89cbaa9b0b0b9b8bdf2bfbda8)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a7c6cdd2c9d3c6cac2c9d3e7c1d2cbcbc2c3c689c4c6d3)

@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "43072",
+  "nom": "Lloar",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.lloar.altanet.org",
+  "slug_portal": "ellloar"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ellloar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 1,
+  "sense_document": 2,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-83adef",
+   "titol": "Borsa de treball de places de Vigilant municipal",
+   "data": "2025-06-23",
+   "url": "https://cido.diba.cat/oposicions/19601213",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-a9c28a",
+   "titol": "1 plaça de Secretari interventor de l'agrupació de les entitats locals del Lloar i la Vilella",
+   "data": "2024-01-09",
+   "url": "https://cido.diba.cat/oposicions/16367146",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-6aac44",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-11-27",
+   "url": "https://cido.diba.cat/oposicions/13589104",
+   "pdf": "https://www.boe.es/boe/dias/2023/08/10/pdfs/BOE-A-2023-18253.pdf",
+   "fitxer": "documents/RP-2023-6aac44.md",
+   "pagines": 1,
+   "paraules": 185,
+   "sha256": "69845a56d8b55429",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-3f749d",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis del Lloar-Gratallops-Torroja",
+   "data": "2021-05-05",
+   "url": "https://cido.diba.cat/oposicions/11403502",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/11403502 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=895542&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

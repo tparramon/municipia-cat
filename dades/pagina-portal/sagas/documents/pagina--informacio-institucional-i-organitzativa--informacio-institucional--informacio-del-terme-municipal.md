@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08188"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2026-12-13"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 226
 extraccio: "html"

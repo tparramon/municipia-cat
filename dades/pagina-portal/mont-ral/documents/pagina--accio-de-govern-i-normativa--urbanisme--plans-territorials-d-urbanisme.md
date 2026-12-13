@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
 municipi: "43091"
 titol: "Plans territorials d'urbanisme"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
+data: "2019-09-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

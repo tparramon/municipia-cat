@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17125"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2019-04-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

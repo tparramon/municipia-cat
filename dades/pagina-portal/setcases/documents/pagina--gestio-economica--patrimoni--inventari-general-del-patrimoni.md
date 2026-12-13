@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "17192"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2024-11-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 50
 extraccio: "html"

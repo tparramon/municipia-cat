@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "25179"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2022-06-01"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"

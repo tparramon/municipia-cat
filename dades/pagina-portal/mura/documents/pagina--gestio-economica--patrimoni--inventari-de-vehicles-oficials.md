@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "08139"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2026-03-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 11
 extraccio: "html"

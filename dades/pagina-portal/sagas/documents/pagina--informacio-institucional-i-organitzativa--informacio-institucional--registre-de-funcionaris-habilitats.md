@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "08188"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
+data: "2025-04-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 23
 extraccio: "html"

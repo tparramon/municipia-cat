@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "43112"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+data: "2026-12-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"

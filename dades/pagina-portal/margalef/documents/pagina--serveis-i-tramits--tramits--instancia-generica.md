@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "43075"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
+data: "2015-12-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

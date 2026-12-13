@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "08139"
 titol: "Plans i programes destacats sobre les polítiques públiques"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+data: "2026-03-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 56
 extraccio: "html"

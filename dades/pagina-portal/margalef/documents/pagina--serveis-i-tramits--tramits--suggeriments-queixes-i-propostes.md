@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
 municipi: "43075"
 titol: "Suggeriments, queixes i propostes"
 url: "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
+data: "2015-12-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 22
 extraccio: "html"

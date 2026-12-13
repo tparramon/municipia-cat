@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "25132"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/massoteres/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2023-01-31"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

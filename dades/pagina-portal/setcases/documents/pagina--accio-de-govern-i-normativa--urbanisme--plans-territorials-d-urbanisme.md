@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
 municipi: "17192"
 titol: "Plans territorials d'urbanisme"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
+data: "2024-11-26"
 pagines: 1
 paraules: 28
 extraccio: "html"

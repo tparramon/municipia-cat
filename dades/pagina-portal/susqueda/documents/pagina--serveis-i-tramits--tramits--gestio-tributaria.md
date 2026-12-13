@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/gestio-tributaria"
 municipi: "17194"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
+data: "2025-08-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

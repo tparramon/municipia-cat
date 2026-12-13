@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/calendari-dies-inhabils"
 municipi: "17192"
 titol: "Calendari dies inhàbils"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils"
+data: "2025-12-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 70
 extraccio: "html"

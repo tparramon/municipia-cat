@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "43073"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
+data: "2020-04-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 17
 extraccio: "html"

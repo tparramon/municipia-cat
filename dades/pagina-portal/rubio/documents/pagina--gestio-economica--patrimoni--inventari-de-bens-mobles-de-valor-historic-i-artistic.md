@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i
 municipi: "08185"
 titol: "Inventari de béns mobles de valor històric i artístic"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic"
+data: "2025-06-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

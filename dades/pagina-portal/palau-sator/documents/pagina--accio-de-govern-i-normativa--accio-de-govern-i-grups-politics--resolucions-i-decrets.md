@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17121"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+data: "2020-12-28"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 14
 extraccio: "html"

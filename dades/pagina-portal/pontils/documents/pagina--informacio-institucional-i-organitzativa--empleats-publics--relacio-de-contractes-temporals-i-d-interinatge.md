@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "43141"
 titol: "Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge"
+data: "2022-07-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats
 municipi: "25150"
 titol: "Ajuts atorgats"
 url: "https://seu-e.cat/ca/web/oliola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+data: "2018-01-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 48
 extraccio: "html"

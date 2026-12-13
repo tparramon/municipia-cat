@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43073"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2016-08-01"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

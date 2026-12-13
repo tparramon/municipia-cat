@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17121"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2023-10-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 68
 extraccio: "html"

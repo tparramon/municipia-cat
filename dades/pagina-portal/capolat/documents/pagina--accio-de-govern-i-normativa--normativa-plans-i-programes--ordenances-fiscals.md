@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/accio-de-gov
 data: "2026-12-11"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 136
+paraules: 139
 extraccio: "html"
 motor: "3"
 ---
+Ordenances fiscals 2025
+
 - [OF1 - Impost sobre béns immobles](https://www.seu-e.cat/documents/1671857/19772831/1.IBI.pdf/aebff461-8bb4-4009-8feb-5c973cab520d)
 
 - [OF2 - Impost sobre activitats econòmiques](https://www.seu-e.cat/documents/1671857/19772831/2.IAE.pdf/28c0a48c-2f6f-45c4-9ea6-a756fac5c684)

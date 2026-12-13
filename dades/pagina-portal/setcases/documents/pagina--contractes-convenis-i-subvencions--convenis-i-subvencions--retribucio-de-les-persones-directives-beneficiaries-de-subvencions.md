@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/retribucio-de-
 municipi: "17192"
 titol: "Retribució de les persones directives beneficiàries de subvencions"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/retribucio-de-les-persones-directives-beneficiaries-de-subvencions"
+data: "2024-11-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 100
 extraccio: "html"

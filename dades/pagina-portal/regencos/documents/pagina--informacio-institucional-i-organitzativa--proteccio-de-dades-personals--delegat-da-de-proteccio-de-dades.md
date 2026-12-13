@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/d
 municipi: "17144"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2025-07-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"

@@ -69,4 +69,4 @@ Tiurana i el seu entorn disposen, a més, d’un ample ventall gastronòmic on d
 
 A més de les festes més tradicionals com la festa major (últim cap de setmana d’agost), a Tiurana s’organitzen diferents festes i esdeveniments com la Concentració aeronàutica (segona quinzena de maig), la Caminada a la llum de la lluna, que té lloc cada agost; el Festival del conte, que convida a petits i grans a participar en activitats vinculades amb el món del conte (penúltim cap de setmana d'agost); la Fira del Bitxo i la Mongeta de Tiurana, organitzada per oferir la degustació i venda dels productes que li donen nom i la Trobada motera, que es realitza anualment i conjuntament amb la Fira del Bitxo, el primer diumenge de setembre.
 
-Per a més informació: Ajuntament de Tiurana: Plaça l’Alzinera, 1 25791 Tiurana (Lleida) Tel. 973 056 046 [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8cf8f9fee5ffe1e9ccf8e5f9feede2eda2efedf8).
+Per a més informació: Ajuntament de Tiurana: Plaça l’Alzinera, 1 25791 Tiurana (Lleida) Tel. 973 056 046 [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f38786819a809e96b3879a8681929d92dd909287).

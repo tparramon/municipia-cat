@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43112"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2026-12-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08242"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-02-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 422
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-inst
 municipi: "17192"
 titol: "Directives, instruccions, circulars i respostes a consultes sobre les normes"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
+data: "2024-11-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 52
 extraccio: "html"

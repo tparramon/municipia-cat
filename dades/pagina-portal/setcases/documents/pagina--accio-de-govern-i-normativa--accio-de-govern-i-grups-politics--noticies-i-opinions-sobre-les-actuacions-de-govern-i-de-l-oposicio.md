@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i
 municipi: "17192"
 titol: "Notícies i opinions sobre les actuacions de govern i de l'oposició"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio"
+data: "2024-11-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 71
 extraccio: "html"

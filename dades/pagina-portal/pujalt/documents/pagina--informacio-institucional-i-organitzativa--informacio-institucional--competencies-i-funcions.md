@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08176"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2025-04-17"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2488
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08185"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+data: "2026-12-12"
+font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 2
 extraccio: "html"

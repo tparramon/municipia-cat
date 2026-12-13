@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "08139"
 titol: "Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge"
+data: "2026-05-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 29
 extraccio: "html"

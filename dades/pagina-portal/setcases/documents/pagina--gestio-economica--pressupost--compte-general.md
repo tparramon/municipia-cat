@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "17192"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
+data: "2025-01-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 404
 extraccio: "html"

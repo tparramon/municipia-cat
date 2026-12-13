@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "17194"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
+data: "2022-01-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 33
 extraccio: "html"

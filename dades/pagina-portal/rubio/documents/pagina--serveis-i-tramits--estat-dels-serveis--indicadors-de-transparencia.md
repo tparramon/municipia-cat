@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08185"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
+data: "2026-03-31"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2
 extraccio: "html"

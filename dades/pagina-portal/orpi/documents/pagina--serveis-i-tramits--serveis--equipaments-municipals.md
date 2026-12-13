@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "08152"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
+data: "2025-11-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

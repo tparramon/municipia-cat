@@ -6,6 +6,8 @@ seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
 municipi: "17192"
 titol: "Indicadors de gestió econòmica"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+data: "2024-11-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"

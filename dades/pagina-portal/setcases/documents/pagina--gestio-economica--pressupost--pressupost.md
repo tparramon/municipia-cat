@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17192"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2024-11-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1148
 extraccio: "html"

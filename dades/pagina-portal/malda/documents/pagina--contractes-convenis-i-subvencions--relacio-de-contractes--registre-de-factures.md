@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "25130"
 titol: "Registre de factures"
 url: "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+data: "2019-02-18"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 8
 extraccio: "html"

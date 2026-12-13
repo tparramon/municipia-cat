@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/llistes-de-pe
 municipi: "43112"
 titol: "Llistes de personal per cada procés de formació i/o promoció"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio"
+data: "2026-05-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"

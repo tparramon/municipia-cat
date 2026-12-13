@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 municipi: "17194"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+data: "2022-12-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

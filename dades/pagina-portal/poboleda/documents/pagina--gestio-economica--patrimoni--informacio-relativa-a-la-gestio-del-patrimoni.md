@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43112"
 titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+data: "2026-05-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 5
 extraccio: "html"

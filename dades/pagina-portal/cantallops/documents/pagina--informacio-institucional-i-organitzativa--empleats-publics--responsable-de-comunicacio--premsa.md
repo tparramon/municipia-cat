@@ -15,6 +15,6 @@ motor: "3"
 ---
 El senyor Josep Campsolinas, Primer Tinent d'Alcalde, en l'exercici de les seves funcions, és el responsable de comunicació, premsa i xarxes socials de l'Ajuntament de Cantallops.
 
-Podeu contactar-hi a l'adreça de correu electrònic de l'[Ajuntament](https://seu-e.cat/cdn-cgi/l/email-protection#76171c031802171b1318023615171802171a1a19060558151702).
+Podeu contactar-hi a l'adreça de correu electrònic de l'[Ajuntament](https://seu-e.cat/cdn-cgi/l/email-protection#4829223d263c29252d263c082b29263c29242427383b662b293c).
 
 L'Ajuntament de Cantallops no disposa d'empleats públics per a la realització exclusiva d'aquestes tasques.

@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 municipi: "08185"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+data: "2025-05-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2
 extraccio: "html"

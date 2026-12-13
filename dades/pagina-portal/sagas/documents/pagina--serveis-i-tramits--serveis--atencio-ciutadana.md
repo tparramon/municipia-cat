@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08188"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2022-05-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 24
 extraccio: "html"

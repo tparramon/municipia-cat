@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/gestio-tributaria"
 municipi: "25179"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
+data: "2016-04-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 20
 extraccio: "html"

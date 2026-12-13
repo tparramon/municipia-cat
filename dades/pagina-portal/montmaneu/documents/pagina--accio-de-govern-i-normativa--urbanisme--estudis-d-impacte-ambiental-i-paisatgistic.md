@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-pai
 municipi: "08133"
 titol: "Estudis d'impacte ambiental i paisatgístic"
 url: "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic"
+data: "2026-02-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

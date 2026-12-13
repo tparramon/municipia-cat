@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "25913",
+  "nom": "Riu de Cerdanya",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "http://www.riucerdanya.cat",
+  "slug_portal": "riudecerdanya"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/riudecerdanya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-5c79e1",
+   "titol": "Conveni de col·laboració interinstitucional i de delegació de competències entre el Consell Comarcal de la Cerdanya i l'Ajuntament de Riu de Cerdanya per a la licitació i gestió dels ajuts als ens locals de les zones rurals i zones de muntanya per a la millora d'infraestructures viàries (ref. BDNS 636736).",
+   "data": "2024-07-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3439/2024_11_3439_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3439/2024_11_3439_0.pdf",
+   "fitxer": "documents/CVL-2024-5c79e1.md",
+   "pagines": 8,
+   "paraules": 3863,
+   "sha256": "54ef802d938cca45",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-4808e0",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Riu de Cerdanya per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2022-05-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1497/2022_5_1497_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1497/2022_5_1497_0.pdf",
+   "fitxer": "documents/CVL-2022-4808e0.md",
+   "pagines": 7,
+   "paraules": 2971,
+   "sha256": "fc0838f16132d9a7",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}

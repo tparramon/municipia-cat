@@ -6,6 +6,8 @@ seccio: "participacio/directori-d-associacions-i-entitats"
 municipi: "17107"
 titol: "Directori d'associacions i entitats"
 url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats"
+data: "2019-05-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 188
 extraccio: "html"

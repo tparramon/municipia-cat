@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08185"
 titol: "Liquidació del pressupost"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost"
+data: "2025-07-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2
 extraccio: "html"

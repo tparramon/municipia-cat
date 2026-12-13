@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08185"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
+data: "2026-11-17"
+font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 2
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "43112"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
+data: "2026-05-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 43
 extraccio: "html"

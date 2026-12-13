@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17153"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/rupia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2016-04-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"

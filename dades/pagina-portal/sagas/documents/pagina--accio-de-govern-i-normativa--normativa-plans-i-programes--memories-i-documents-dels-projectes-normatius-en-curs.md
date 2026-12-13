@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08188"
 titol: "Memòries i documents dels projectes normatius en curs"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs"
+data: "2025-03-24"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 15
 extraccio: "html"

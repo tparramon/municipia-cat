@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-elimin
 municipi: "08242"
 titol: "Registre d'eliminació de documents"
 url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents"
+data: "2026-09-16"
+font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
 pagines: 1
 paraules: 24
 extraccio: "html"

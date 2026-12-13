@@ -1,0 +1,101 @@
+{
+ "municipi": {
+  "ine": "08150",
+  "nom": "Orís",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "http://www.oris.cat",
+  "slug_portal": "oris"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/oris/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-dbef3d",
+   "titol": "1 plaça d'Auxiliar administratiu. Pla d'Ocupació",
+   "data": "2026-09-22",
+   "url": "https://cido.diba.cat/oposicions/21823415",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3962347",
+   "fitxer": "documents/RP-2026-dbef3d.md",
+   "pagines": 8,
+   "paraules": 4411,
+   "sha256": "824ea3d96647880a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-411844",
+   "titol": "1 plaça de Professor d'anglès",
+   "data": "2023-12-01",
+   "url": "https://cido.diba.cat/oposicions/13297252",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/29/pdfs/BOE-A-2022-23263.pdf",
+   "fitxer": "documents/RP-2023-411844.md",
+   "pagines": 1,
+   "paraules": 209,
+   "sha256": "128649968226112f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-137bd0",
+   "titol": "1 plaça d'Operari de neteja",
+   "data": "2023-12-01",
+   "url": "https://cido.diba.cat/oposicions/13297255",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/29/pdfs/BOE-A-2022-23263.pdf",
+   "fitxer": "documents/RP-2023-137bd0.md",
+   "pagines": 1,
+   "paraules": 209,
+   "sha256": "128649968226112f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-182cee",
+   "titol": "1 plaça de Professor de llengua anglesa (PFO)",
+   "data": "2022-12-29",
+   "url": "https://cido.diba.cat/oposicions/12669267",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3163743",
+   "fitxer": "documents/RP-2022-182cee.md",
+   "pagines": 2,
+   "paraules": 586,
+   "sha256": "56e0b7ad7386ff2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

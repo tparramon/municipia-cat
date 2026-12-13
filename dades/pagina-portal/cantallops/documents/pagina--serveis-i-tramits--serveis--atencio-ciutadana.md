@@ -29,6 +29,6 @@ L'Alcalde també us atendrà habitualment al mateix Ajuntament, els dimarts de 1
 
 Així mateix, podreu concertar reunions amb el mateix Alcalde en horaris alternatius, mitjançant cita prèvia.
 
-També podeu adreçar-vos a l'Ajuntament a través del correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d6b7bca3b8a2b7bbb3b8a296b5b7b8a2b7babab9a6a5f8b5b7a2) i del telèfon 972 55 48 85.
+També podeu adreçar-vos a l'Ajuntament a través del correu electrònic [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a8c9c2ddc6dcc9c5cdc6dce8cbc9c6dcc9c4c4c7d8db86cbc9dc) i del telèfon 972 55 48 85.
 
 Trobareu més informació de l'Ajuntament i del municipi al nostre [web](http://www.cantallops.cat), a la pàgina [Facebook](https://www.facebook.com/ajuntamentcantallops/?fref=ts) i al perfil de [Twitter](https://twitter.com/AjCantallops).

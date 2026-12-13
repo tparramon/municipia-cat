@@ -6,6 +6,8 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "17192"
 titol: "Processos participatius en tràmit"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit"
+data: "2024-11-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 68
 extraccio: "html"

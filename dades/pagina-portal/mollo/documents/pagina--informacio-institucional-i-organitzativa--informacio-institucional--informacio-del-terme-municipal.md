@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "17107"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2020-04-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1181
 extraccio: "html"

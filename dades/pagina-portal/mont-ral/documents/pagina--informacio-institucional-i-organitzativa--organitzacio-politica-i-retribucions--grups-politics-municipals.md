@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43091"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+data: "2019-11-26"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 11
 extraccio: "html"

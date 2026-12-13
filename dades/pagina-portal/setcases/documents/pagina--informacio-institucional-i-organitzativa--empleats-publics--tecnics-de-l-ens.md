@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-
 municipi: "17192"
 titol: "Tècnics/es de l'ens"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens"
+data: "2024-11-22"
 pagines: 1
 paraules: 28
 extraccio: "html"

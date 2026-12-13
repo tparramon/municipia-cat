@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25130"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
+data: "2018-12-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 257
 extraccio: "html"

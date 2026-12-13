@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43073"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2016-08-01"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

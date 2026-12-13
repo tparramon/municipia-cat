@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/serveis/calendari-dies-inhabils"
 municipi: "43122"
 titol: "Calendari dies inhàbils"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils"
+data: "2022-11-09"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

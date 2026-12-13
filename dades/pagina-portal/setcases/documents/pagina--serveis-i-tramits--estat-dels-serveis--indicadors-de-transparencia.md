@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "17192"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
+data: "2024-11-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 58
 extraccio: "html"

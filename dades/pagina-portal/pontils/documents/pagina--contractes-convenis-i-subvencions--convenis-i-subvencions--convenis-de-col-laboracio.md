@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43141"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2025-12-02"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 19
 extraccio: "html"

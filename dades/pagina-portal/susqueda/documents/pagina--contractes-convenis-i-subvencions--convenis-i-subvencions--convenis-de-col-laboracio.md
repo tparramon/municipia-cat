@@ -6,12 +6,16 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17194"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2022-12-21"
+font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 37
 extraccio: "html"
 motor: "3"
 ---
 Convenis aprovats en anys anteriors:
+
+2021
 
 - [Relació de convenis aprovats per l'Ajuntament (versió pdf)](https://www.seu-e.cat/documents/5594529/13196152/CONVENIS+2021/7a18ee87-b1e5-42af-bc6c-9364205c3b2c)
 

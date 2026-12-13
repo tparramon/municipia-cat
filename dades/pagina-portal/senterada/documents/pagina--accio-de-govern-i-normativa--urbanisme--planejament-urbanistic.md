@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25202"
 titol: "Planejament urbanístic"
 url: "https://seu-e.cat/ca/web/senterada/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+data: "2016-04-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 57
 extraccio: "html"

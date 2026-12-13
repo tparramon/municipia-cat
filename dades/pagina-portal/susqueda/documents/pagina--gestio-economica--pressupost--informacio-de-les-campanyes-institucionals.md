@@ -6,14 +6,20 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "17194"
 titol: "Informació de les campanyes institucionals"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+data: "2026-01-31"
+font_ens: "Propi ens"
 pagines: 1
-paraules: 77
+paraules: 79
 extraccio: "html"
 motor: "3"
 ---
 Consulta aquí la relació de despeses de publicitat que ha tingut l'Ajuntament de Susqueda
 
+2025
+
 - [Relació de despeses de publicitat (en format pdf)](https://seu-e.cat/documents/5594529/18628129/publicitat+institucional+2025.pdf/82d89a7b-0d25-40f2-ab9f-f245ff2a9c87)
+
+2024
 
 - [Relació de despeses de publicitat (en format pdf)](https://www.seu-e.cat/documents/5594529/18300144/2024_TRANSPARENCIA_PUBLICITAT_INSTITUCIONAL/e63f4a6a-6235-4f31-8100-2663480c10b2)
 

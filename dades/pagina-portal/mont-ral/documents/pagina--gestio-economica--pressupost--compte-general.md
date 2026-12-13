@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "43091"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
+data: "2019-09-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 7
 extraccio: "html"

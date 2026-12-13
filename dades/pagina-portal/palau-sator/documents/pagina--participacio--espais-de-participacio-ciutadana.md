@@ -6,6 +6,8 @@ seccio: "participacio/espais-de-participacio-ciutadana"
 municipi: "17121"
 titol: "Espais de participació ciutadana"
 url: "https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana"
+data: "2018-03-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 360
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "17107"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2016-04-15"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 12
 extraccio: "html"

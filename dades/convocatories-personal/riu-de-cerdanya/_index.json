@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "25913",
+  "nom": "Riu de Cerdanya",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "http://www.riucerdanya.cat",
+  "slug_portal": "riudecerdanya"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/riudecerdanya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2022-0a2dc5",
+   "titol": "1 plaça d'Operari de manteniment",
+   "data": "2022-12-30",
+   "url": "https://cido.diba.cat/oposicions/14675471",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/14675471 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929606&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-1cb02e",
+   "titol": "1 plaça d'Operari de manteniment",
+   "data": "2022-12-30",
+   "url": "https://cido.diba.cat/oposicions/13542670",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13542670 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929606&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2022-b0bd18",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2022-12-30",
+   "url": "https://cido.diba.cat/oposicions/13542656",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13542656 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929606&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

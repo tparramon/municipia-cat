@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/d
 municipi: "08188"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+data: "2022-05-04"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 101
 extraccio: "html"

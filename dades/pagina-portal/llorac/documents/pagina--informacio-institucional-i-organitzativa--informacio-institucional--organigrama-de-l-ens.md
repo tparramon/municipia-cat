@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43073"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2020-03-23"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 8
 extraccio: "html"

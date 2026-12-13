@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43112"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-05-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 1085
 extraccio: "html"

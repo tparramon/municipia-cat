@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "08139"
 titol: "Personal adscrit pels concessionaris i retribucions"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/personal-adscrit-pels-concessionaris-i-retribucions"
+data: "2026-04-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 18
 extraccio: "html"

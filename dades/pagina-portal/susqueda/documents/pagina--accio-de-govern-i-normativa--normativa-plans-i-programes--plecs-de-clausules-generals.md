@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausu
 municipi: "17194"
 titol: "Plecs de clàusules generals"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+data: "2022-02-16"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08185"
 titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
+data: "2025-06-06"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 13
 extraccio: "html"

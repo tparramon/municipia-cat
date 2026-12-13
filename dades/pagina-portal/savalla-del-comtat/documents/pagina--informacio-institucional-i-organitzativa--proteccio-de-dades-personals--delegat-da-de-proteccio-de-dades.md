@@ -17,7 +17,7 @@ Per donar compliment a l’article 37.7 del RGPD i a l’article 31 de la Llei o
 
 Nom: Diputació de Tarragona. Subunitat de Protecció de dades i Transparència
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1e6d7f73306e6c716a7b7d7d77717a7f7a7b6d5e7a776e6a7f307d7f6a)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b2c1d3df9cc2c0ddc6d7d1d1dbddd6d3d6d7c1f2d6dbc2c6d39cd1d3c6)
 
 Telèfon: 977.29.66.99
 

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "17134"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/planoles/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
+data: "2016-03-10"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 10
 extraccio: "html"

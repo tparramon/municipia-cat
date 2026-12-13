@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-d
 municipi: "08109"
 titol: "Modificacions de contractes"
 url: "https://seu-e.cat/ca/web/lluca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-de-contractes"
+data: "2024-07-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 9
 extraccio: "html"

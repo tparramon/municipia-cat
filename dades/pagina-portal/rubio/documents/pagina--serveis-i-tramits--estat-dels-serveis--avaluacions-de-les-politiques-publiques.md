@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publ
 municipi: "08185"
 titol: "Avaluacions de les polítiques públiques"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques"
+data: "2026-03-31"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 2
 extraccio: "html"

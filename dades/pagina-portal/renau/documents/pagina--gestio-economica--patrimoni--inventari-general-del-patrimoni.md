@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "43122"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2026-05-11"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 3
 extraccio: "html"

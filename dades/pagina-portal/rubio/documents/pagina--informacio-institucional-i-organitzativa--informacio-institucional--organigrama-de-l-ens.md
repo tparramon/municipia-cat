@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08185"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2025-12-01"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

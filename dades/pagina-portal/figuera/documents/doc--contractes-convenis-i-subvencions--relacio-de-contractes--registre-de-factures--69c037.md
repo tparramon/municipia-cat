@@ -1,0 +1,87 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--69c037"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "43058"
+titol: "FACTURES 162-195 DEL 2026"
+url: "https://seu-e.cat/documents/1521845/21126674/FACTURES+162-195+DEL+2026/7383b8d0-cf21-4c6c-bed8-26aafb8d003a"
+data: "2026"
+pdf: "https://seu-e.cat/documents/1521845/21126674/FACTURES+162-195+DEL+2026/7383b8d0-cf21-4c6c-bed8-26aafb8d003a"
+pagines: 3
+paraules: 830
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT DE LA FIGUERA** 
+
+<mark>Exercici comptable: 2026</mark> 
+
+## **FACTURES ABRIL-MAIG** 
+
+|**Núm. Reg.**<br>**Núm Doc**|**Data Reg.**|**Núm. Fac.**|**Data Fac.**|**Descripció Fac.**<br>**Import fac.**|
+|---|---|---|---|---|
+|**. .**<br>**Tercer**|**Nom Tercer**||||
+|`000162`|`13/04/2026`|`A-26028607`|`01/04/2026`|`Quota Contracte : CT2302514  // Període:`<br>`54,45`<br>|
+|`B55688410`|`E-PORTS AMPLE`|`DE BANDA I INTERNET,`|`SL`|`01/04/26`|
+|`000163`|`13/04/2026`|`TM-26033033`|`08/04/2026`|`Quota Contracte : CT2203648  // Període:`<br>`27,75`<br>`01/03/26`|
+|`B55688410`|`E-PORTS AMPLE`|`DE BANDA I INTERNET,`|`SL`||
+|`000164`|`13/04/2026`|`TM-26033034`|`08/04/2026`|`Quota Contracte : CT2203650  // Període:`<br>`54,45`<br>|
+|`B55688410`|`E-PORTS AMPLE`|`DE BANDA I INTERNET`|`SL`|`01/03/26`|
+|`000165`|<br>`13/04/2026`|<br>`TM-26039795`|<br>`08/04/2026`|`Quota Contracte : CT2300120  // Període:`<br>`23,55`<br>`01/03/26`|
+|`B55688410`|`E-PORTS AMPLE`|`DE BANDA I INTERNET,`|`SL`||
+|`000166`|`13/04/2026`<br>`MANTENIMENT`|`41`|`13/04/2026`|`ARRANJAMENTS VARIS`<br>`300,69`|
+|`000167`|`13/04/2026`|`A`|`31/03/2026`|`Limpieza semanal instalaciones ayuntamiento`<br>`393,25`|
+|||`751`||`marzo`|
+|`B43481688`|`LIMPIEZAS R. B`|`URGUEÑO SL`|||
+|`000168`|`13/04/2026`|`F260073`|`07/04/2026`|`ACTUACIO: NIVELLAT I REFINAT DE CAMINS T.M. LA`<br>`6.461,40`<br>`FIG`|
+|`B25654492`|`EXCAVACIONS BO`|`RRELL SL`|||
+|`000169`|<br>`14/04/2026`<br>`GESTORIA`|<br>`2600638`|`14/04/2026`|`ASSESSORAMENT LABORAL **FEBRER**`<br>`163,77`|
+|`000170`|`17/04/2026`|`193`|`17/04/2026`|`DF CONSTRUCCIÓN CUBIERTA  PISTA CERTF. 2`<br>`1.502,36`|
+|`B65260051`|`ALOTARK ARQUIT`|`ECTOS Y CONSULTORES`|`SL`||
+|`000171`<br>`G43730050`|`20/04/2026`<br>`COMUNITAT REGA`|`4`<br>`NTS`|`15/04/2026`|`QUOTA MANTENIMENT CTAT REGANTS 2026`<br>`72,00`|
+|<br>`000172`|<br>`21/04/2026`|<br>`1380`|`20/04/2026`|`APLICACIONS DE MICROSOFT 365 Q. ANUAL`<br>`143,00`|
+|`B43475714`<br>|`INFORMATICA I`<br>|`OFIMATICA CRC, SL`<br>||`'  ""`<br>|
+|`000173`|`23/04/2026`<br>`GESTORIA`|`2600728`|`22/04/2026`|`DECLARACIO D IVA 1T`<br>`76,32`|
+|`000174`|`24/04/2026`|`P26CON016687604`|`20/04/2026`|`CONSUM ELECTRIC POLIGON 6 14/02-28/02`<br>`48,19`|
+|`A81948077`|`ENDESA ENERGIA`||||
+|`000175`|`24/04/2026`<br>`GESTORIA`|`2600830`|`24/04/2026`|`I.R.P.F. TRIMESTRAL, MODEL 111 **1T-2026*`<br>`66,78`|
+|`000176`|`26/04/2026`|`P26CON016988437`|`21/04/2026`|`CONSUM ELÈCTRIC POLIG.  6 28/02-31/03`<br>`81,03`|
+|`A81948077`|`ENDESA ENERGIA`||||
+|`000177`|`26/04/2026`|`P26CON017319408`|`22/04/2026`|`CONSUM ELÈCTRIC POLIG. 6 12/0525-31/05/25`<br>`-1,38`|
+|`A81948077`|`ENDESA ENERGIA`||||
+|`000179`|`27/04/2026`|`0041`|`27/04/2026`|`Tractament Rebuig GENER 2026`<br>`1.091,73`|
+|`P9300009I`|`CONSELL COMARC`|`AL DEL PRIORAT`|||
+|`000180`|`28/04/2026`|`0058`|`28/04/2026`|`Conveni assistència tècnica 1er trimestre 2026`<br>`1.470,00`|
+|`P9300009I`|`CONSELL COMARC`|`AL DEL PRIORAT`|||
+|`000181`|`30/04/2026`|`F-26-00923553`|`28/04/2026`|`CONSUM ELECTRIC PLAÇA VILA 4 01/03-13/03`<br>`4,50`|
+|`A61893871`|`FACTOR ENERGIA`|`SA`|||
+|`000182`<br>`B43442474`|`02/05/2026`<br>`TALLERS GONGAR`|`175241`|`30/04/2026`|`COMMENT|*A MOTOSERRA STIHL MS170`<br>`106,59`|
+|`000183`|<br>`04/05/2026`|`P26CON018158278`|`29/04/2026`|`CONSUM ELÈCTRIC CR. GARCIA 31/03-24/04`<br>`75,77`|
+|`A81948077`|`ENDESA ENERGIA`<br>||<br>||
+|`000184`|`05/05/2026`<br>`LA BOTIGA`|`A00000004`|`03/05/2026`|`CÀPSULES CAFÈ`<br>`19,34`|
+|`000185`<br>`B43524131`|`05/05/2026`<br>`CAPELGE, SL`|`260006`|`05/05/2026`|`PRODUCTES HABILITACIÓ PISCINA`<br>`190,43`|
+|`000186`|<br>`06/05/2026`|`A`|`30/04/2026`|`NETEJA SETMANAL INST. AJUNT. ABRIL`<br>`393,25`|
+|||`1007`<br>`Ñ`|||
+|`B43481688`<br>`000187`|`LIMPIEZAS R. B`<br>`06/05/2026`|`RGUEO SL`<br>`217`|`24/04/2026`|`Quota anual associat 2026`<br>`150,00`|
+|`G43948629`|`PRORAT PRIORIT`|`AT`|||
+|`000188`|<br>`06/05/2026`|<br>`2026-0223`|`06/05/2026`|`(AL-2026-0195) Vinil per cartell Generalitat`<br>`90,75`<br>`Imr`|
+|`B43995448`|`DISSENY I PUBL`|`ICITAT OPTIM.GR, SL`||`p`|
+|`000189`|`06/05/2026`|`2026-0251`|`06/05/2026`|`(AL-2026-0266) Llibre Les coses pel seu nom 2`<br>`46176`|
+|`B43995448`|`DISSENY I PUBL`|`ICITAT OPTIM.GR, SL`||<br>`,`|
+|`000190`|`07/05/2026`|`2608680101713`|`06/05/2026`|`CANON RENT M_IRADVC5535I XVF15600   20260401`<br>`20,45`|
+|`A28122125`|`CANON ESPAÑA S`|`AU`||`202`|
+
+<!-- pàgina 2 -->
+
+|`000191`<br>`A28122125`|`07/05/2026`<br>`CANON ESPAÑA`|`2608680101892`<br>`SAU`|`06/05/2026`|`COLOR 106740 107150 M_IRADVC5535I XVF15600`<br>`20260`|`15,20`|
+|---|---|---|---|---|---|
+|`000192`|`04/05/2026`|`033735/V/26/000167`||`GASOLINA 95 I.O  DIA 30/04/2026`|`60,63`|
+|`A80298839`|`REPSOL COMERC`|`IAL DE PRODUCTOS PETR`|`OLIFEROS, SA`|||
+|`000193`|`08/05/2026`|`601440`|`08/05/2026`|`Publicitat. El Punt Avui Nacional - Contracte`<br>`núme`|`96,80`|
+|`B17374547`|`HERMES COMUNI`|`CACIONS, SL`||||
+|`000194`<br>`A43049956`|`11/05/2026`<br>`EMATSA`|`2621301431`|`11/05/2026`|`Texto Posición:`<br>`Mostra:221447 Font C. de la Bassa`|`150,81`|
+|`000195`|`11/05/2026`|`2621301432`|`11/05/2026`|`Texto Posición:`<br>`Mostra:222406 Captació Font de l'`<br>**`SUMA`**|`96,40`<br>**`13962,02`**|
+

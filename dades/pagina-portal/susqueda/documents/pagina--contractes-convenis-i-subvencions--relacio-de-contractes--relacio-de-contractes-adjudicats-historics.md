@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-cont
 municipi: "17194"
 titol: "Relació de contractes adjudicats (històrics)"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics"
+data: "2026-10-18"
+font_ens: "https://economia.gencat.cat"
 pagines: 1
 paraules: 25
 extraccio: "html"

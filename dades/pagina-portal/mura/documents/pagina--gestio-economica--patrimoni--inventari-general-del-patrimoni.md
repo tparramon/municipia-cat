@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "08139"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2026-04-29"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

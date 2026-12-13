@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-
 municipi: "43091"
 titol: "Informació de l'execució dels convenis"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis"
+data: "2016-06-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"

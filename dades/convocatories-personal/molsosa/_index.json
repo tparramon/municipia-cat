@@ -1,0 +1,48 @@
+{
+ "municipi": {
+  "ine": "25136",
+  "nom": "Molsosa",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "http://molsosa.ddl.net",
+  "slug_portal": "lamolsosa"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/lamolsosa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-df4cf7",
+   "titol": "1 plaça de Personal administratiu",
+   "data": "2023-12-21",
+   "url": "https://cido.diba.cat/oposicions/13491169",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13491169 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929409&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

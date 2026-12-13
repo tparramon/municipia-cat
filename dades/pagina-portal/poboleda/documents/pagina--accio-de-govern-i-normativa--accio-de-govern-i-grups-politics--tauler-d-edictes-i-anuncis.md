@@ -6,6 +6,8 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "43112"
 titol: "Tauler d'edictes i anuncis"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+data: "2025-03-05"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"

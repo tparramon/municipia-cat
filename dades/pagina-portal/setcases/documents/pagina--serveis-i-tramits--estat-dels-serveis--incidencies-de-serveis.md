@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
 municipi: "17192"
 titol: "Incidències de serveis"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
+data: "2024-11-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 89
 extraccio: "html"

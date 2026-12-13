@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "25913",
+  "nom": "Riu de Cerdanya",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "http://www.riucerdanya.cat",
+  "slug_portal": "riudecerdanya"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/riudecerdanya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 2,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-2b1ea5",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-08-29",
+   "url": "https://cido.diba.cat/normativa_local/15884090",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/148/202314806656.pdf",
+   "fitxer": "documents/CT-2025-2b1ea5.md",
+   "pagines": 5,
+   "paraules": 1072,
+   "sha256": "3dcc5d047375abae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2019-372a4a",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-07-18",
+   "url": "https://cido.diba.cat/normativa_local/9055742",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2015-26618b",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2015-07-01",
+   "url": "https://cido.diba.cat/normativa_local/6118375",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

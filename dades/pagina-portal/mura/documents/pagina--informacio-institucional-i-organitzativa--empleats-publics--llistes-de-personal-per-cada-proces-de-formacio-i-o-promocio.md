@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/llistes-de-pe
 municipi: "08139"
 titol: "Llistes de personal per cada procés de formació i/o promoció"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio"
+data: "2026-04-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

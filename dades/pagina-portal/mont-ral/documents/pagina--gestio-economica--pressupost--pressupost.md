@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43091"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
+data: "2016-08-03"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 21
 extraccio: "html"

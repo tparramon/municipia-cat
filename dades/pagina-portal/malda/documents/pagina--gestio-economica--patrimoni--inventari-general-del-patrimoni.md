@@ -6,6 +6,8 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "25130"
 titol: "Inventari general del patrimoni"
 url: "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2017-01-13"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 351
 extraccio: "html"

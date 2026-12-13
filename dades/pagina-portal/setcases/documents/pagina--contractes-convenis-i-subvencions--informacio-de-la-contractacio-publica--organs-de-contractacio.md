@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "17192"
 titol: "Òrgans de contractació"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+data: "2024-11-26"
 pagines: 1
 paraules: 28
 extraccio: "html"

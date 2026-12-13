@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08242"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
+data: "2026-04-20"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 171
 extraccio: "html"

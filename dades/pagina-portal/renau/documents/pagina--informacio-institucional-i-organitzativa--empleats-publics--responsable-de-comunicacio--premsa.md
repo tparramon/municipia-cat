@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/responsable-d
 municipi: "43122"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
+data: "2026-03-12"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"

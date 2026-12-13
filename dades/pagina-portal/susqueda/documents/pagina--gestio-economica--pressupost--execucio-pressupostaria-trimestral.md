@@ -6,11 +6,15 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2026-01-30"
+font_ens: "Propi ens"
 pagines: 1
-paraules: 98
+paraules: 101
 extraccio: "html"
 motor: "3"
 ---
+2025
+
 -[Execució del 4t trimestre](https://seu-e.cat/documents/5594529/20408053/execucio+pressupstaria+trimestral+4t+2025.pdf/1f5799e2-720f-42dc-a35a-c9b2b04ba476)
 
 -[Execució del 3r trimestre](https://seu-e.cat/documents/5594529/20408053/INF_EXECUCIO_TRIMESTRAL_3.pdf/65428b96-92ed-4f8e-8534-d6e294d6974c)
@@ -18,6 +22,8 @@ motor: "3"
 -[Execució del 2n trimestre](https://seu-e.cat/documents/5594529/20408053/INF_EXECUCIO_TRIMESTRAL_2.pdf/b2c2c868-ce3f-421b-9dda-b7b5a705d626)
 
 -[Execució del 1r trimestre](https://seu-e.cat/documents/5594529/20408053/INF_EXECUCIO_TRIMESTRAL_1.pdf/c4bc640d-cdb7-452e-bbed-8cc55c7098a3)
+
+2024
 
 - [Execució del 4t trimestre.](https://www.seu-e.cat/documents/5594529/18300144/INF+EXEC+PRESSUP+4T+TRIM+2024.pdf/9b36fe07-0ccc-4467-9805-68f434931559)
 
@@ -46,6 +52,8 @@ motor: "3"
 - [Execució del 2n trimestre.](https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+2N+TRIM+2022/9c0fb04d-c809-4fba-885d-76e43d95ca81)
 
 - [Execució del 1r trimestre.](https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+1R+TRIM+2022/a9abfcb2-f2ad-43e7-b7f4-ffa72e690383)
+
+2021
 
 - [Execució del 4t trimestre.](https://www.seu-e.cat/documents/5594529/13215618/EXECUCIO+4T+TRIM+2021/a594e1d6-2285-4841-86ea-7f0d7178ac48)
 

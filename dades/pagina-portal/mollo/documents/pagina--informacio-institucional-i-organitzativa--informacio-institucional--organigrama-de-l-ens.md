@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17107"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+data: "2023-06-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 233
 extraccio: "html"

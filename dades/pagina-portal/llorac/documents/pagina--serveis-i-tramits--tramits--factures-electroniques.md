@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/tramits/factures-electroniques"
 municipi: "43073"
 titol: "Factures electròniques"
 url: "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques"
+data: "2019-08-19"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 16
 extraccio: "html"

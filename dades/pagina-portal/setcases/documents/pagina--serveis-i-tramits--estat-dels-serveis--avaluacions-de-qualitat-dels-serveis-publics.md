@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serve
 municipi: "17192"
 titol: "Avaluacions de qualitat dels serveis públics"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics"
+data: "2024-11-27"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 113
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08139"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
+data: "2026-07-14"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 202
 extraccio: "html"

@@ -6,6 +6,8 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17192"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+data: "2024-11-22"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 61
 extraccio: "html"

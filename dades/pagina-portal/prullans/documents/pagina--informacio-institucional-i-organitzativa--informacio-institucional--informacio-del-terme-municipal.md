@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "25179"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2016-04-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 65
 extraccio: "html"

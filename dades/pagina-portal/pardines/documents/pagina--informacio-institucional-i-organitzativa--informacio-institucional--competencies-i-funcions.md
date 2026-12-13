@@ -6,6 +6,8 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17125"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/pardines/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+data: "2026-09-21"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 457
 extraccio: "html"

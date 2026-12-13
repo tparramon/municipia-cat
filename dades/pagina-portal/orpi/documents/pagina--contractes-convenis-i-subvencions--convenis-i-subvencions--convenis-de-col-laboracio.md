@@ -6,6 +6,8 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08152"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+data: "2018-05-25"
+font_ens: "Propi ens"
 pagines: 1
 paraules: 6
 extraccio: "html"
