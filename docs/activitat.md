@@ -31,19 +31,19 @@ cada ajuntament, i no per embellir la cobertura.
 
 ## Cobertura (13 de desembre de 2026)
 
-- **282** municipis amb el portal ingerit.
-- **238** tenen alguna pàgina amb text i data; **216** tenen data pròpia.
-- **2.103** seccions amb data, de les quals **1.438** són pròpies.
+- **283** municipis amb el portal ingerit.
+- **239** tenen alguna pàgina amb text i data; **217** tenen data pròpia.
+- **2.113** seccions amb data, de les quals **1.445** són pròpies.
 - **44** municipis no tenen cap data perquè no tenen cap pàgina amb text que
   digui res: el portal els dona buit (Cistella, Fontanilles, Gombrèn, Juià,
   Madremanya…). No és una fallada d'extracció; és el que hi ha.
 - Els documents dels tipus (actes, decrets, contractes, ordenances…) tenen
-  data al **100%** de les 48.541 entrades transcrites. Les 4.300 entrades
+  data al **100%** de les 58.194 entrades transcrites. Les 4.300 entrades
   sense data són del planejament (RPUC), on la data la dona el registre i no
   sempre hi és.
 
 Any de l'última actualització pròpia: 80 municipis el 2026, 28 el 2025, 15 el
-2024, 10 el 2023 i 83 abans del 2023 (31 encara són al 2016). La corba surt de
+2024, 10 el 2023 i 84 abans del 2023 (31 encara són al 2016). La corba surt de
 `manteniment.per_any` d'`estadistiques.json`.
 
 ## Què vol dir «omplert»
@@ -61,7 +61,7 @@ quan la pàgina té text propi de debò (`amb-pagina`). **No** compta quan:
   (decisió 45). Són 170 seccions, gairebé totes d'ajuntaments petits.
 
 Amb aquests tres filtres cap municipi passa del **59%** (Sora), la mitjana dels
-282 ingerits és del **21,3%** i la mediana del 21%: el 90% de cobertura que
+283 ingerits és del **21,3%** i la mediana del 21%: el 90% de cobertura que
 ensenyaven alguns portals era, en bona part, plantilla, enllaços i frases
 d'una línia.
 
