@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "25094"
 titol: "Execució trimestral 2n trimestre 2020"
 url: "https://seu-e.cat/documents/28399/0/Execuci%C3%B3+trimestral+2n+trimestre+2020/823111d3-18a6-4855-961f-64aa9d3d2dcf"
+data: "2020"
 pdf: "https://seu-e.cat/documents/28399/0/Execuci%C3%B3+trimestral+2n+trimestre+2020/823111d3-18a6-4855-961f-64aa9d3d2dcf"
 pagines: 2
 paraules: 920

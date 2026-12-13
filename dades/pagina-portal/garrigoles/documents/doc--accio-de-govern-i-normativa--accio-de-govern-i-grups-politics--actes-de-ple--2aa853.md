@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Ordinari 22 de juliol de 2021"
 url: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+ORDINARI+22+DE+JULIOL+DE+2021+SIGNADA.pdf/3b6521c5-2128-4228-a904-65475ada8822"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+ORDINARI+22+DE+JULIOL+DE+2021+SIGNADA.pdf/3b6521c5-2128-4228-a904-65475ada8822"
 pagines: 4
 paraules: 2341

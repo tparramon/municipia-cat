@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17194"
 titol: "Anunci d'aprovació definitiva del pressupost"
 url: "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011575.pdf"
+data: "2022"
 pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011575.pdf"
 pagines: 2
 paraules: 494

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decret de 19 juliol de 2022 a 20 d'octubre de 2022"
 url: "https://www.seu-e.cat/documents/2611557/6185778/0+RELACIO+DECRETS+19+JULIOL+A+20+OCTUBRE+2022.pdf/81128030-a30f-48e6-92ab-8cb0565718a0"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/0+RELACIO+DECRETS+19+JULIOL+A+20+OCTUBRE+2022.pdf/81128030-a30f-48e6-92ab-8cb0565718a0"
 pagines: 1
 paraules: 142

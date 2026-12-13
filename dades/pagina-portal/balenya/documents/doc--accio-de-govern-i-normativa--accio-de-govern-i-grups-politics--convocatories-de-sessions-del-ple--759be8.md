@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 9 d'octubre 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+9+d%27octubre+2023/e620917e-48db-49aa-90c7-d544ca68b95e"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+9+d%27octubre+2023/e620917e-48db-49aa-90c7-d544ca68b95e"
 pagines: 1
 paraules: 269

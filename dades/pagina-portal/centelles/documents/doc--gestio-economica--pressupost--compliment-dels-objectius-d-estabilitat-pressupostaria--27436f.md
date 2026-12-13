@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 3r trimestre 2021"
 url: "https://seu-e.cat/documents/2691568/5458560/3trimestre2021-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/3f601afd-1b68-4c5f-8b4a-3f37c88f6f29"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2691568/5458560/3trimestre2021-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/3f601afd-1b68-4c5f-8b4a-3f37c88f6f29"
 pagines: 1
 paraules: 287

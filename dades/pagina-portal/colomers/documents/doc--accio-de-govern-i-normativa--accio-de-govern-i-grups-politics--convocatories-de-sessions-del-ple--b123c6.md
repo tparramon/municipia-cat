@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria de Ple, novembre 2017"
 url: "https://www.seu-e.cat/documents/5753460/7785132/Convocat%C3%B2ria+ple+novembre+17.pdf/a21ebaeb-ea22-4f3d-ba80-4179429a1d3d"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/7785132/Convocat%C3%B2ria+ple+novembre+17.pdf/a21ebaeb-ea22-4f3d-ba80-4179429a1d3d"
 pagines: 1
 paraules: 226

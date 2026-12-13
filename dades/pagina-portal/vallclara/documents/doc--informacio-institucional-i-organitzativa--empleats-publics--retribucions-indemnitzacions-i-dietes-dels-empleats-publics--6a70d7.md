@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "43158"
 titol: "RETRIBUCIONS EMPLEATS PÚBLICS DE L’AJUNTAMENT DE VALLCLARA EXERCICI 2026"
 url: "https://seu-e.cat/documents/684826/4742719/RETRIBUCIONS+EMPLEATS+P%C3%9ABLICS+DE+L%E2%80%99AJUNTAMENT+DE+VALLCLARA+EXERCICI+2026/426ed5ea-6ded-4266-baca-00051e879093"
+data: "2026"
 pdf: "https://seu-e.cat/documents/684826/4742719/RETRIBUCIONS+EMPLEATS+P%C3%9ABLICS+DE+L%E2%80%99AJUNTAMENT+DE+VALLCLARA+EXERCICI+2026/426ed5ea-6ded-4266-baca-00051e879093"
 pagines: 1
 paraules: 144

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Extraordinari 30 de desembre de 2020"
 url: "https://www.seu-e.cat/documents/2688100/11652688/Acta+Ple+extraordinari+30+de+desembre+de+2020/7e4c6b62-930f-48ee-b5c1-e4294061610a"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2688100/11652688/Acta+Ple+extraordinari+30+de+desembre+de+2020/7e4c6b62-930f-48ee-b5c1-e4294061610a"
 pagines: 9
 paraules: 3774

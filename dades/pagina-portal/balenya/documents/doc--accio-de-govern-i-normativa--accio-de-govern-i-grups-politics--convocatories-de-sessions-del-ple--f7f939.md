@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 5 de juliol 2023 (II)"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+5+de+juliol+2023+%28II%29/c75efa4b-45fc-4752-83e2-21eae3235693"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+5+de+juliol+2023+%28II%29/c75efa4b-45fc-4752-83e2-21eae3235693"
 pagines: 1
 paraules: 260

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 27 d'octubre 2025"
 url: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+extraordinari+27+d%27octubre+2025/f9695bc0-7bc7-461e-aec4-38a74641ec77"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+extraordinari+27+d%27octubre+2025/f9695bc0-7bc7-461e-aec4-38a74641ec77"
 pagines: 1
 paraules: 260

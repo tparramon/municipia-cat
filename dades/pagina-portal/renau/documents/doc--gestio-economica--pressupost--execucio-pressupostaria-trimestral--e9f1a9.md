@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43122"
 titol: "Execucions trimestrals. Trimestre 2. Exercici 2021"
 url: "https://seu-e.cat/documents/2872209/14890864/Execucions+trimestrals.+Trimestre+2.+Exercici+2021/06621e24-3ef5-4e0a-9afc-74f4329041c1"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2872209/14890864/Execucions+trimestrals.+Trimestre+2.+Exercici+2021/06621e24-3ef5-4e0a-9afc-74f4329041c1"
 pagines: 2
 paraules: 1254

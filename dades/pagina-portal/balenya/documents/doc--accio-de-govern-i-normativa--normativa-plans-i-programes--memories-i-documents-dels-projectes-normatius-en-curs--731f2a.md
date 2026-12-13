@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei de Medi Ambient 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+de+Medi+Ambient+2020.pdf/32a6485c-ea33-4ca3-ab12-5aa8923f0770"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+de+Medi+Ambient+2020.pdf/32a6485c-ea33-4ca3-ab12-5aa8923f0770"
 pagines: 18
 paraules: 3424

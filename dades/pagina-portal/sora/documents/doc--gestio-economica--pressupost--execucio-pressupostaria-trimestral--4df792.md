@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08272"
 titol: "ESTAT D'EXECUCIÓ DE DESPESES PRESSUPOST MUNICIPAL 2025 29 SETEMBRE"
 url: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+DE+DESPESES+PRESSUPOST+MUNICIPAL+2025+29+SETEMBRE/b87f7d2f-34ce-4069-9458-2caa74247e72"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+DE+DESPESES+PRESSUPOST+MUNICIPAL+2025+29+SETEMBRE/b87f7d2f-34ce-4069-9458-2caa74247e72"
 pagines: 4
 paraules: 1747

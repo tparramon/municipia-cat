@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Febrer 2025"
 url: "https://seu-e.cat/documents/2872209/0/Febrer+2025/42f8b828-1f4f-41b1-86bd-682d5dc597c6"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/0/Febrer+2025/42f8b828-1f4f-41b1-86bd-682d5dc597c6"
 pagines: 5
 paraules: 1712

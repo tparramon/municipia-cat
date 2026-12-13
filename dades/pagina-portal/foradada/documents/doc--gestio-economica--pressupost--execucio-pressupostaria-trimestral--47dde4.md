@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "25094"
 titol: "Execució trimestral 1r trimestre 2020"
 url: "https://seu-e.cat/documents/28399/0/Execuci%C3%B3+trimestral+1r+trimestre+2020/05884095-c9f8-48d3-84ae-511f6e244661"
+data: "2020"
 pdf: "https://seu-e.cat/documents/28399/0/Execuci%C3%B3+trimestral+1r+trimestre+2020/05884095-c9f8-48d3-84ae-511f6e244661"
 pagines: 2
 paraules: 918

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Maig 2025"
 url: "https://seu-e.cat/documents/2872209/0/Maig+2025/5717fb85-13eb-4b37-bccd-be557a7dd28e"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/0/Maig+2025/5717fb85-13eb-4b37-bccd-be557a7dd28e"
 pagines: 56
 paraules: 13043

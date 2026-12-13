@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 29 de gener 2024"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+29+de+gener+2024/29ab36ae-0bd1-468e-a134-d03fd3d0878f"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+29+de+gener+2024/29ab36ae-0bd1-468e-a134-d03fd3d0878f"
 pagines: 1
 paraules: 322

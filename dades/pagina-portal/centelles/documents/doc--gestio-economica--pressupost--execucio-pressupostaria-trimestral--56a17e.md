@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2019"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2019.pdf/e58ae8b3-3bad-4b64-94f0-c47600d7adac"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2019.pdf/e58ae8b3-3bad-4b64-94f0-c47600d7adac"
 pagines: 31
 paraules: 15894
@@ -2342,9 +2343,12 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/De
 ���� 
 
  
- ����� ����  �� 
+ 
+����
+� ����  �� 
 
-     !�"#$%&$'(&) 
+   
+  !�"#$%&$'(&) 
 
 **
 
@@ -2453,9 +2457,14 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales201 9/aspx/Re
 ���� 
 
  
- ����� ����  �� 
+ 
+����
+� ����  �� 
 
-     !�"# 
+   
+  !�"
+
+# 
 
 
 <!-- pàgina 21 -->
@@ -2672,7 +2681,11 @@ https://serviciostelematicosext.hacienda.gob.es/sgcief/trimestrales2019/aspx/Ane
 
 ���� 
 
-     !�"#$�$�$"% &' 
+   
+  !�"
+#$�$�$"% 
+&
+' 
  
 
 <!-- pàgina 25 -->

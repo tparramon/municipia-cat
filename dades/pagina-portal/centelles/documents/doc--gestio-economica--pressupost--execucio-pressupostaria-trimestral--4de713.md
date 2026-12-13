@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2023"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2023.pdf/f1143f1a-6f51-43a2-b94a-e6bacddf435d"
+data: "2023"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2023.pdf/f1143f1a-6f51-43a2-b94a-e6bacddf435d"
 pagines: 35
 paraules: 11288

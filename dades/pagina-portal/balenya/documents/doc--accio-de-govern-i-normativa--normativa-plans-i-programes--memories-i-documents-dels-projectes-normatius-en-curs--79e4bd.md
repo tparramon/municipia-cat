@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei de Serveis Socials Bàsics 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+de+Serveis+Socials+B%C3%A0sics+2020.pdf/441ce37e-319b-4bf1-a58b-632abe927012"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+de+Serveis+Socials+B%C3%A0sics+2020.pdf/441ce37e-319b-4bf1-a58b-632abe927012"
 pagines: 20
 paraules: 3476

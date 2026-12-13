@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatoria Ple extraordinari 20 de juny de 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocatoria+Ple+extraordinari+20+de+juny+de+2022/f667b00b-b721-4f94-b1b2-6c9f8553b0c0"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocatoria+Ple+extraordinari+20+de+juny+de+2022/f667b00b-b721-4f94-b1b2-6c9f8553b0c0"
 pagines: 1
 paraules: 263

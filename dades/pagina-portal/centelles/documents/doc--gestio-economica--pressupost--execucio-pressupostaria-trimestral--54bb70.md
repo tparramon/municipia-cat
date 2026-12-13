@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "4t trimestre 2017"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2017.pdf/f7f000e9-92c1-4ecb-96f3-541ddea9d99c"
+data: "2017"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2017.pdf/f7f000e9-92c1-4ecb-96f3-541ddea9d99c"
 pagines: 2
 paraules: 991

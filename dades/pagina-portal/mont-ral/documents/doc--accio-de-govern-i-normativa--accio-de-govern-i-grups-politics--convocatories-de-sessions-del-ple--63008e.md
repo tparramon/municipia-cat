@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "Convocatòria de 'Ple extrardinari i urgent' 24.04.2020"
 url: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+de+%27Ple+extrardinari+i+urgent%27+24.04.2020/1448cdd7-d594-45a3-a54d-7e0a0f63b6d0"
+data: "2020"
 pdf: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+de+%27Ple+extrardinari+i+urgent%27+24.04.2020/1448cdd7-d594-45a3-a54d-7e0a0f63b6d0"
 pagines: 46
 paraules: 15947

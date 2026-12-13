@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei Biblioteca 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+Biblioteca+2020/0549f39c-4b98-4a57-9bea-c00521f08457"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+Biblioteca+2020/0549f39c-4b98-4a57-9bea-c00521f08457"
 pagines: 75
 paraules: 14545

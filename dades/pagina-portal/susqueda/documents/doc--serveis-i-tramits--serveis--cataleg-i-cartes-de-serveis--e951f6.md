@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
 municipi: "17194"
 titol: "ple municipal del dia 22 de març de 2019"
 url: "https://media.seu-e.cat/acteca/1719460009/2019/2e9514fe-587f-4724-8770-5ad66be64fff/ACTA_2_PLE_ORDINARI_PRORROGAT_22.03.2019.pdf"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2019/2e9514fe-587f-4724-8770-5ad66be64fff/ACTA_2_PLE_ORDINARI_PRORROGAT_22.03.2019.pdf"
 pagines: 17
 paraules: 8367

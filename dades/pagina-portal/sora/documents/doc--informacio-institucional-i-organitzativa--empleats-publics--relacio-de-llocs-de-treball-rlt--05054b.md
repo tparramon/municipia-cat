@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "08272"
 titol: "RELACIÓ DE LLOCS DE TREBALL 2025"
 url: "https://seu-e.cat/documents/5153065/0/RELACI%C3%93+DE+LLOCS+DE+TREBALL+2025/ffb5ee07-77f6-4b79-b34f-83d6fa2775f5"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/0/RELACI%C3%93+DE+LLOCS+DE+TREBALL+2025/ffb5ee07-77f6-4b79-b34f-83d6fa2775f5"
 pagines: 2
 paraules: 544

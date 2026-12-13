@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple Extraordinari 16.01.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/16+01+2021+convocatoria+ple+extr..pdf/4a219ec3-6e37-414e-9816-8aae490b564e"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/16+01+2021+convocatoria+ple+extr..pdf/4a219ec3-6e37-414e-9816-8aae490b564e"
 pagines: 1
 paraules: 156

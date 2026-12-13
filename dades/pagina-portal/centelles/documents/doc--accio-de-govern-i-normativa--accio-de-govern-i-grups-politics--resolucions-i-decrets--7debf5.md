@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08067"
 titol: "Ple 08.04.2024"
 url: "https://seu-e.cat/documents/2691568/18982763/01.+Relacil%C3%B3+decrets_20240408PM_Censurado.pdf/da2dcaba-e138-4b30-9a3f-a4693f4d0e7d"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2691568/18982763/01.+Relacil%C3%B3+decrets_20240408PM_Censurado.pdf/da2dcaba-e138-4b30-9a3f-a4693f4d0e7d"
 pagines: 5
 paraules: 1998

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "25109"
 titol: "plantilla 2016 9.1d"
 url: "https://seu-e.cat/documents/892669/0/plantilla+2016+9.1d.pdf/7e4d2756-036b-481b-90b0-24c6f7b37063"
+data: "2016"
 pdf: "https://seu-e.cat/documents/892669/0/plantilla+2016+9.1d.pdf/7e4d2756-036b-481b-90b0-24c6f7b37063"
 pagines: 1
 paraules: 126

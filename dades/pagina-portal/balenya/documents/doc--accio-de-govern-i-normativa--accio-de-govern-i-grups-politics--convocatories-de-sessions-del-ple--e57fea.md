@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 25 de maig 2026"
 url: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+25+de+maig+2026/b6e0d369-31da-476d-ad01-8be4378ee465"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+25+de+maig+2026/b6e0d369-31da-476d-ad01-8be4378ee465"
 pagines: 1
 paraules: 464

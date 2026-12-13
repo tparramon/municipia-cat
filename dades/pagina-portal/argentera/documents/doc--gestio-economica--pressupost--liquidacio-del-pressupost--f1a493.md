@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43017"
 titol: "Decret aprovació Liq 2021"
 url: "https://seu-e.cat/documents/3121306/13756349/Decret+aprovaci%C3%B3+Liq+2021/4421e8a4-150d-4f1c-80b1-d36652f9e98c"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3121306/13756349/Decret+aprovaci%C3%B3+Liq+2021/4421e8a4-150d-4f1c-80b1-d36652f9e98c"
 pagines: 41
 paraules: 5793

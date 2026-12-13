@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 3r trimestre 2022"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3t_trimestre2022.pdf/c6928381-e2bb-4f6c-aafb-b2242a5b1c75"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3t_trimestre2022.pdf/c6928381-e2bb-4f6c-aafb-b2242a5b1c75"
 pagines: 33
 paraules: 14728

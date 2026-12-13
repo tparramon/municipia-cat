@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 28 de setembre 2026"
 url: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+28+de+setembre+2026/4bfc7b06-1f24-44bc-ad76-87674acd1c27"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+28+de+setembre+2026/4bfc7b06-1f24-44bc-ad76-87674acd1c27"
 pagines: 1
 paraules: 331

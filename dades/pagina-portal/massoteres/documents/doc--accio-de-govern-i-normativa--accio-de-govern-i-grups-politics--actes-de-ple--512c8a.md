@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 6 23.10.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+6+23.10.2020.pdf/90445be1-3d5a-478b-ada0-236d0a717606"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+6+23.10.2020.pdf/90445be1-3d5a-478b-ada0-236d0a717606"
 pagines: 3
 paraules: 907

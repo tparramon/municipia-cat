@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43158"
 titol: "Cartipàs Municipal 2019-2023"
 url: "https://seu-e.cat/documents/684826/4742719/Cartip%C3%A0s+Municipal+2019-2023/1266add4-bf3f-490c-95f7-9b773782957e"
+data: "2019"
 pdf: "https://seu-e.cat/documents/684826/4742719/Cartip%C3%A0s+Municipal+2019-2023/1266add4-bf3f-490c-95f7-9b773782957e"
 pagines: 2
 paraules: 181

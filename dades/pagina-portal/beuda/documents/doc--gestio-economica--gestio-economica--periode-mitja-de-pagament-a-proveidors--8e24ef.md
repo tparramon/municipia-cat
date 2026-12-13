@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "17021"
 titol: "INFORME ESTABILITAT 4T TRIM 2025"
 url: "https://seu-e.cat/documents/1775428/20698289/INFORME+ESTABILITAT+4T+TRIM+2025/d8625ead-4fac-4706-b87d-b8c5a2b1cc66"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1775428/20698289/INFORME+ESTABILITAT+4T+TRIM+2025/d8625ead-4fac-4706-b87d-b8c5a2b1cc66"
 pagines: 3
 paraules: 892

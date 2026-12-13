@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "17055"
 titol: "Plantilla de Personal 2021."
 url: "https://www.seu-e.cat/documents/5753460/12396495/Publicacio_Plantilla_Colomers_BOP.pdf/548ed2ed-5806-444a-861c-70ac7e2c1342"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/12396495/Publicacio_Plantilla_Colomers_BOP.pdf/548ed2ed-5806-444a-861c-70ac7e2c1342"
 pagines: 1
 paraules: 173

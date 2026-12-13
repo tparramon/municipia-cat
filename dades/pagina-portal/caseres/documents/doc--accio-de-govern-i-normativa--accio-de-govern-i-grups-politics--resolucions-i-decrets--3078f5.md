@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43041"
 titol: "Decrets 2016"
 url: "https://seu-e.cat/documents/1256129/2723851/Decrets+2016/0c590fa4-932a-40b8-a449-1a6aec7459f5"
+data: "2016"
 pdf: "https://seu-e.cat/documents/1256129/2723851/Decrets+2016/0c590fa4-932a-40b8-a449-1a6aec7459f5"
 pagines: 2
 paraules: 1096

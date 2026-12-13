@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "17134"
 titol: "Annex de personal 2021"
 url: "https://seu-e.cat/documents/1982343/12391562/Annex+de+personal+2021/0c2536de-0b16-49ae-a694-00b5d16bc220"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1982343/12391562/Annex+de+personal+2021/0c2536de-0b16-49ae-a694-00b5d16bc220"
 pagines: 2
 paraules: 398

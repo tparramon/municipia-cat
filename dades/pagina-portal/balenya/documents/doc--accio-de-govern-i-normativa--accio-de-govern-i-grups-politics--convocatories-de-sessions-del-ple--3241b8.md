@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 27 de juny 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+27+de+juny+2023/f06379e3-867e-4738-bbe1-f2d80252dfa3"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+27+de+juny+2023/f06379e3-867e-4738-bbe1-f2d80252dfa3"
 pagines: 1
 paraules: 258

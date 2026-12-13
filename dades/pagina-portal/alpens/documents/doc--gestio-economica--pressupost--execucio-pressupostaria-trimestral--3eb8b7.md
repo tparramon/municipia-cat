@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08004"
 titol: "Estat execució 1r trim 2026"
 url: "https://seu-e.cat/documents/3206435/21286922/estat+execuci%C3%B3+1r+trim+2026.pdf/656f891c-ba83-42cc-82fa-b121b08fa3ad"
+data: "2026"
 pdf: "https://seu-e.cat/documents/3206435/21286922/estat+execuci%C3%B3+1r+trim+2026.pdf/656f891c-ba83-42cc-82fa-b121b08fa3ad"
 pagines: 1
 paraules: 456

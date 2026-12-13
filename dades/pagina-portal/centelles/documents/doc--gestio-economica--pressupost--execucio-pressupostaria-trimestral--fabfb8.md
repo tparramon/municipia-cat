@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "3r trimestre 2021"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3r_trimestre2021.pdf/8baf827c-9d6c-498a-8128-719ed503855b"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3r_trimestre2021.pdf/8baf827c-9d6c-498a-8128-719ed503855b"
 pagines: 32
 paraules: 16407

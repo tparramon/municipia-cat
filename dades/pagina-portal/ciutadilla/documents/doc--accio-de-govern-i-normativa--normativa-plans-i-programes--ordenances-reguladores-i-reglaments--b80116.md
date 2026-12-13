@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25074"
 titol: "Ordenances 2026"
 url: "https://seu-e.cat/documents/920379/0/Ordenances+2026/66824de8-6068-44d2-a05d-abb57e6aac7e"
+data: "2026"
 pdf: "https://seu-e.cat/documents/920379/0/Ordenances+2026/66824de8-6068-44d2-a05d-abb57e6aac7e"
 pagines: 114
 paraules: 43839

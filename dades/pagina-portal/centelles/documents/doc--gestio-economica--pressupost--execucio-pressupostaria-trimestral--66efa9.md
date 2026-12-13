@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "3r trimestre 2016"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3r_trimestre2016.pdf/b998d19b-2b8e-4809-a789-e44b6ed9addb"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_3r_trimestre2016.pdf/b998d19b-2b8e-4809-a789-e44b6ed9addb"
 pagines: 24
 paraules: 13198

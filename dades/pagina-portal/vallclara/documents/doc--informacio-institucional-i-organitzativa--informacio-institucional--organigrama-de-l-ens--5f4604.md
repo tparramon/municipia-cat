@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43158"
 titol: "Organigrama de l'Ens 2019-2023"
 url: "https://seu-e.cat/documents/684826/4742719/Organigrama+de+l%27Ens+2019-2023/d49ac44b-02f7-4d2f-beb1-b16d6c05af5d"
+data: "2019"
 pdf: "https://seu-e.cat/documents/684826/4742719/Organigrama+de+l%27Ens+2019-2023/d49ac44b-02f7-4d2f-beb1-b16d6c05af5d"
 pagines: 1
 paraules: 42

@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/serveis/calendari-dies-inhabils"
 municipi: "25094"
 titol: "CALENDARI 2019"
 url: "https://seu-e.cat/documents/28399/0/CALENDARI+2019.pdf/93a07e02-d6c7-4b28-8bab-121dd45e251e"
+data: "2019"
 pdf: "https://seu-e.cat/documents/28399/0/CALENDARI+2019.pdf/93a07e02-d6c7-4b28-8bab-121dd45e251e"
 pagines: 2
 paraules: 643

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "Convocatòria Ple Ordinària 4/2021"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria+P+O+17+06+2021.pdf/4c7930d4-f6b8-4909-887c-6f7231dc8633"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria+P+O+17+06+2021.pdf/4c7930d4-f6b8-4909-887c-6f7231dc8633"
 pagines: 1
 paraules: 252

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Ordinari 25 de març de 2021"
 url: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+25+DE+MAR%C3%87+DE+2021.pdf/a066afce-ddde-4ac8-af8e-ce4a6f5397c1"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+25+DE+MAR%C3%87+DE+2021.pdf/a066afce-ddde-4ac8-af8e-ce4a6f5397c1"
 pagines: 1
 paraules: 406

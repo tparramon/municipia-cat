@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "17021"
 titol: "INFORMES 1R TRIMESTRE 2025"
 url: "https://seu-e.cat/documents/1775428/19506367/INFORMES+1R+TRIMESTRE+2025/ab6cb4d8-c05c-4ffc-a1c7-e396669521a8"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1775428/19506367/INFORMES+1R+TRIMESTRE+2025/ab6cb4d8-c05c-4ffc-a1c7-e396669521a8"
 pagines: 20
 paraules: 6680

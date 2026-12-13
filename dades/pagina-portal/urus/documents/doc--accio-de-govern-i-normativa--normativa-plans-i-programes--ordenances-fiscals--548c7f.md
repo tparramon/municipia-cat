@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17206"
 titol: "OF. 4 IMPOST SOBRE CONSTRUCCIONS, INSTAL LACIONS I OBRES 2023"
 url: "https://seu-e.cat/documents/1761372/0/OF.+4+IMPOST+SOBRE+CONSTRUCCIONS%2C+INSTAL+LACIONS+I+OBRES+2023/9c8f37ec-35e8-40b5-b114-99254a17db8e"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1761372/0/OF.+4+IMPOST+SOBRE+CONSTRUCCIONS%2C+INSTAL+LACIONS+I+OBRES+2023/9c8f37ec-35e8-40b5-b114-99254a17db8e"
 pagines: 6
 paraules: 3149

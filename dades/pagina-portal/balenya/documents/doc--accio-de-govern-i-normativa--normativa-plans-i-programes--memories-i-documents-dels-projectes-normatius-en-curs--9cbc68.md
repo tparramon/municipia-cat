@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei Gent Gran 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+Gent+Gran+2020/fa55b8c4-7beb-4b74-9d28-da37d520ca31"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+Gent+Gran+2020/fa55b8c4-7beb-4b74-9d28-da37d520ca31"
 pagines: 6
 paraules: 1336

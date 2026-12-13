@@ -7,7 +7,7 @@ municipi: "43122"
 titol: "Plans i programes destacats sobre les polítiques públiques"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
 pagines: 1
-paraules: 164
+paraules: 163
 extraccio: "html"
 motor: "3"
 ---
@@ -18,8 +18,6 @@ motor: "3"
 ## Aquest conveni del Pla ImpulsDipta, es basa en una iniciativa de la Diputació de Tarragona destinada a donar suport als municipis en diversos àmbits, rebent finançament subvencionat per a diverses àrees.
 
 ## Les àrees que han rebut finançament i els imports assignats per l'anualitat 2025 són els següents:
-
-##
 
 ## *Cultura: S'han atorgat 5.322,83 € per impulsar activitats i projectes culturals.
 

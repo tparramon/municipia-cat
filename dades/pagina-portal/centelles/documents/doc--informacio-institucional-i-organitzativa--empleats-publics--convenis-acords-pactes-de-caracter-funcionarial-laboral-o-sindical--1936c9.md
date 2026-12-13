@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "08067"
 titol: "Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants (2015-2017)"
 url: "https://seu-e.cat/documents/2691568/7605831/Conveni+treballadors+consolidat+gener22.pdf/58281389-98f1-4051-b574-df74c475bb9f"
+data: "2015"
 pdf: "https://seu-e.cat/documents/2691568/7605831/Conveni+treballadors+consolidat+gener22.pdf/58281389-98f1-4051-b574-df74c475bb9f"
 pagines: 40
 paraules: 23662

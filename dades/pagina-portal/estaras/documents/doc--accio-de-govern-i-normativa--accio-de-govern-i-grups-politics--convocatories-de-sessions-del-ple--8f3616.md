@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "Convocatòria Ple núm. 4/2017"
 url: "https://seu-e.cat/documents/1241843/6653426/201706201352.pdf/995eb6ea-f351-4241-ae9b-9f15c8a9db1f"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1241843/6653426/201706201352.pdf/995eb6ea-f351-4241-ae9b-9f15c8a9db1f"
 pagines: 1
 paraules: 104

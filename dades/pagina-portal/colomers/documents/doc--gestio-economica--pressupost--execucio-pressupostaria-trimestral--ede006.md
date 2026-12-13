@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17055"
 titol: "2n Trimestre"
 url: "https://www.seu-e.cat/documents/5753460/12765033/2T+Calendari+i+press.+tresoreria+Colomers+2019.pdf/70e8e43b-350d-444f-8ff2-8268f19d2760"
+data: "2019"
 pdf: "https://www.seu-e.cat/documents/5753460/12765033/2T+Calendari+i+press.+tresoreria+Colomers+2019.pdf/70e8e43b-350d-444f-8ff2-8268f19d2760"
 pagines: 2
 paraules: 1056

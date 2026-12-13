@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08067"
 titol: "Ple 25.11.2024"
 url: "https://seu-e.cat/documents/2691568/18982763/05.+RELACI%C3%93+decrets+Alcaldia_20241125PM++_Censurado.pdf/1b278cd9-90b9-4b0e-9474-0f85e2b9a31c"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2691568/18982763/05.+RELACI%C3%93+decrets+Alcaldia_20241125PM++_Censurado.pdf/1b278cd9-90b9-4b0e-9474-0f85e2b9a31c"
 pagines: 5
 paraules: 1743

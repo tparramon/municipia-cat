@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 31 de gener 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+31+de+gener+2022/2cbe9a1c-7222-4fda-9da0-3538c733ce15"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+31+de+gener+2022/2cbe9a1c-7222-4fda-9da0-3538c733ce15"
 pagines: 1
 paraules: 419

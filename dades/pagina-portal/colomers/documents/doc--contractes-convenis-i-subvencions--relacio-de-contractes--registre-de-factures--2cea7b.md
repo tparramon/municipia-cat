@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "17055"
 titol: "Relació de factures 15-2015"
 url: "http://www.seu-e.cat/documents/5753460/7108694/Relaci%C3%B3+de+factures+15-2015.pdf/4caf9a4d-b1e2-4d5f-b744-093b8361d9ed"
+data: "2015"
 pdf: "http://www.seu-e.cat/documents/5753460/7108694/Relaci%C3%B3+de+factures+15-2015.pdf/4caf9a4d-b1e2-4d5f-b744-093b8361d9ed"
 pagines: 1
 paraules: 466

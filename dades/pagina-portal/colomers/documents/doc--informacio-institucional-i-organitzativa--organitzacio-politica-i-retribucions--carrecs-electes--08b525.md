@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17055"
 titol: "2022"
 url: "https://www.seu-e.cat/documents/5753460/13852563/Dietes+%C3%92rgans+de+Govern+2022.pdf/cc08888d-f0a2-43e9-a3f7-505a27b592ad"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5753460/13852563/Dietes+%C3%92rgans+de+Govern+2022.pdf/cc08888d-f0a2-43e9-a3f7-505a27b592ad"
 pagines: 3
 paraules: 3410

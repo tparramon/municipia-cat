@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 3 08.07.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+3++08.07.2020.pdf/ce03364b-9cc0-4396-8e9a-fde1d8e6b974"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+3++08.07.2020.pdf/ce03364b-9cc0-4396-8e9a-fde1d8e6b974"
 pagines: 18
 paraules: 5570

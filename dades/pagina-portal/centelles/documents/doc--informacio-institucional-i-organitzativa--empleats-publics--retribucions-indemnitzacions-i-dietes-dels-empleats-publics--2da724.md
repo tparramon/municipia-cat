@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "08067"
 titol: "Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives"
 url: "https://www.centelles.cat/ajuntament/docs/retribucions-consistori-2024.pdf"
+data: "2024"
 pdf: "https://www.centelles.cat/ajuntament/docs/retribucions-consistori-2024.pdf"
 pagines: 2
 paraules: 532

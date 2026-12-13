@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "17194"
 titol: "Retribucions dels empleats (arxiu en pdf)."
 url: "https://www.seu-e.cat/documents/5594529/13286188/RETRIBUCIONS+EMPLEATS+2022+PDF/c3e0a6fd-fc1c-4f6c-8087-741bb381026b"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13286188/RETRIBUCIONS+EMPLEATS+2022+PDF/c3e0a6fd-fc1c-4f6c-8087-741bb381026b"
 pagines: 1
 paraules: 82

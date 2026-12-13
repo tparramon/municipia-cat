@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43146"
 titol: "Liquidació del pressupost de l'exercici 2020"
 url: "https://seu-e.cat/documents/2339107/14156307/Liquidaci%C3%B3+del+pressupost+de+l%27exercici+2020.pdf/cfcb3171-ef17-48b6-a61d-d44e094b7ae1"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2339107/14156307/Liquidaci%C3%B3+del+pressupost+de+l%27exercici+2020.pdf/cfcb3171-ef17-48b6-a61d-d44e094b7ae1"
 pagines: 1
 paraules: 470

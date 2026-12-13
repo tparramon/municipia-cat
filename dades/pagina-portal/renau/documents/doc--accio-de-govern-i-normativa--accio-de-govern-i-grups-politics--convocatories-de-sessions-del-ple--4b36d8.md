@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Desembre 2025"
 url: "https://seu-e.cat/documents/2872209/0/Desembre+2025/49438ae5-1cfa-4602-bc1f-95670e30fea0"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/0/Desembre+2025/49438ae5-1cfa-4602-bc1f-95670e30fea0"
 pagines: 18
 paraules: 7970

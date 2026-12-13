@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "17194"
 titol: "Informe sobre el compliment dels objectius d'estabilitat pressupostària"
 url: "https://www.seu-e.cat/documents/5594529/15834965/INF+OBJEC+ESTABIL+PRESSUP+2023.pdf/c132a20d-4396-4ab3-818f-9ccccf233a25"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/15834965/INF+OBJEC+ESTABIL+PRESSUP+2023.pdf/c132a20d-4396-4ab3-818f-9ccccf233a25"
 pagines: 10
 paraules: 2751

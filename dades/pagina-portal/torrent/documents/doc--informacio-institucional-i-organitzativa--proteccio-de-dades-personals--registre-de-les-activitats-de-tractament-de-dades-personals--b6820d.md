@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/r
 municipi: "17197"
 titol: "RAT 2023"
 url: "https://seu-e.cat/documents/4857178/0/RAT+2023/49611031-a46c-4526-a0d7-04b2ddfd03bf"
+data: "2023"
 pdf: "https://seu-e.cat/documents/4857178/0/RAT+2023/49611031-a46c-4526-a0d7-04b2ddfd03bf"
 pagines: 26
 paraules: 7506

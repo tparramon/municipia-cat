@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17055"
 titol: "Dietes Òrgans de Govern 202"
 url: "https://www.seu-e.cat/documents/5753460/12393314/dietes+2020+%28c%C3%A0rrecs+p%C3%BAblics%29.pdf/04c13624-a66e-4d01-8e00-f84f470c7230"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/5753460/12393314/dietes+2020+%28c%C3%A0rrecs+p%C3%BAblics%29.pdf/04c13624-a66e-4d01-8e00-f84f470c7230"
 pagines: 1
 paraules: 1466

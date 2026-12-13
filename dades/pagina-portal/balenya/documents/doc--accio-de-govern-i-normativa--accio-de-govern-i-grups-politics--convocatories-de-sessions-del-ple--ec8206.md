@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 28 de novembre 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+28+de+novembre+2022/4b68358f-ead0-4d64-b6c3-b33bf735e287"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+28+de+novembre+2022/4b68358f-ead0-4d64-b6c3-b33bf735e287"
 pagines: 1
 paraules: 370

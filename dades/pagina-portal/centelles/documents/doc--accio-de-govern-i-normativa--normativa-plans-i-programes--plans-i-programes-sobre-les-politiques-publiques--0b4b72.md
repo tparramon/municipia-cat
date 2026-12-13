@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "08067"
 titol: "I Pla Feminista de la Comarca d’Osona i Lluçanès"
 url: "https://www.osonaacciosocial.cat/wp-content/uploads/2024/11/2024_PlaFeministaOsonaLlucanes.pdf"
+data: "2024"
 pdf: "https://www.osonaacciosocial.cat/wp-content/uploads/2024/11/2024_PlaFeministaOsonaLlucanes.pdf"
 pagines: 130
 paraules: 32106

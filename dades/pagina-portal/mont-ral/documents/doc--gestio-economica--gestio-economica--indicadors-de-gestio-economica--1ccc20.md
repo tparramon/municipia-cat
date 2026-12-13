@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
 municipi: "43091"
 titol: "Exposició pública compte general 2018"
 url: "https://seu-e.cat/documents/734735/5036463/Exposici%C3%B3+p%C3%BAblica+compte+general+2018/3b79d8e9-660c-4763-aa1c-e0df3b8fbea7"
+data: "2018"
 pdf: "https://seu-e.cat/documents/734735/5036463/Exposici%C3%B3+p%C3%BAblica+compte+general+2018/3b79d8e9-660c-4763-aa1c-e0df3b8fbea7"
 pagines: 145
 paraules: 23853

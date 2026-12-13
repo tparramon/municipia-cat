@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "43146"
 titol: "2020 Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/documents/2339107/3238424/2020+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/dd2cff9a-d45e-4576-ae97-9f0920d5f7ed"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2339107/3238424/2020+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/dd2cff9a-d45e-4576-ae97-9f0920d5f7ed"
 pagines: 1
 paraules: 34

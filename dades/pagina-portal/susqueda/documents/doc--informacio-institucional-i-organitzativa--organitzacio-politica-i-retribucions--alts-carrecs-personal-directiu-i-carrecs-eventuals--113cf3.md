@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17194"
 titol: "Relacio d'indemnitzacions per raó de servei i assistències any 2024"
 url: "https://www.seu-e.cat/documents/5594529/16976152/2024_TRANSPARENCIA_INDEMNITZACIONS/778a9234-116c-4167-84db-5656f8f8e837"
+data: "2024"
 pdf: "https://www.seu-e.cat/documents/5594529/16976152/2024_TRANSPARENCIA_INDEMNITZACIONS/778a9234-116c-4167-84db-5656f8f8e837"
 pagines: 1
 paraules: 213

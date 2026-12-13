@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets 2n trimestre de 2021"
 url: "https://www.seu-e.cat/documents/2611557/6185778/DECRETS+2N+TRIMESTRE+2021.pdf/da6e3e8e-cc9c-42d9-b8b4-72adaa6a61c3"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/DECRETS+2N+TRIMESTRE+2021.pdf/da6e3e8e-cc9c-42d9-b8b4-72adaa6a61c3"
 pagines: 2
 paraules: 263

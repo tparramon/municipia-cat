@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 6 04.08.2021"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+6+04.08.2021.pdf/680522d0-dc7f-4f6f-bdbe-9ebe27415e76"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+6+04.08.2021.pdf/680522d0-dc7f-4f6f-bdbe-9ebe27415e76"
 pagines: 18
 paraules: 4405

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "2019-07-25 Convocatòria Ple"
 url: "http://www.seu-e.cat/documents/5753460/9647815/20190725convocat%C3%B2ria+Ple/173062df-ab88-4388-bb4c-e2edb11bd782"
+data: "2019-07-25"
 pdf: "http://www.seu-e.cat/documents/5753460/9647815/20190725convocat%C3%B2ria+Ple/173062df-ab88-4388-bb4c-e2edb11bd782"
 pagines: 1
 paraules: 257

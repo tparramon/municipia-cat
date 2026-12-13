@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "2019-06-13 Convocatòria Ple"
 url: "http://www.seu-e.cat/documents/5753460/9647815/2019-06-13+Convocat%C3%B2ria.pdf/04063354-3c8e-4fe8-b672-d9dcadf0a2a6"
+data: "2019-06-13"
 pdf: "http://www.seu-e.cat/documents/5753460/9647815/2019-06-13+Convocat%C3%B2ria.pdf/04063354-3c8e-4fe8-b672-d9dcadf0a2a6"
 pagines: 1
 paraules: 156

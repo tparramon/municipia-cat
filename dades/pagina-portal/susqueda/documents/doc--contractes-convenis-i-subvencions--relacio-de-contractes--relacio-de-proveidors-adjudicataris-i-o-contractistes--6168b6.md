@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "17194"
 titol: "Relació de proveïdors (en format pdf)"
 url: "https://www.seu-e.cat/documents/5594529/13174700/RELACI%C3%93+PROVE%C3%8FDORS+2021+PDF/10be2341-58b8-479e-9959-00406e86f8c3"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5594529/13174700/RELACI%C3%93+PROVE%C3%8FDORS+2021+PDF/10be2341-58b8-479e-9959-00406e86f8c3"
 pagines: 19
 paraules: 8087

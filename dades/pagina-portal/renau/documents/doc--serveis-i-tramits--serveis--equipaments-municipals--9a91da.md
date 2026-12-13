@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/serveis/equipaments-municipals"
 municipi: "43122"
 titol: "Equipament de Renau 2022"
 url: "https://seu-e.cat/documents/2872209/0/Equipament+de+Renau+2022.pdf/ccae50e3-d107-491c-8283-6104442ccb15"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2872209/0/Equipament+de+Renau+2022.pdf/ccae50e3-d107-491c-8283-6104442ccb15"
 pagines: 1
 paraules: 153

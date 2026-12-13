@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Certificat de compliment dels objectius d'estabilitat pressupostària de la Residència Sant Gabriel 2017"
 url: "https://seu-e.cat/documents/2691568/5458560/2017-certificat-compliment-objectiu-estabilitat-pressupostaria-residencia-sant-gabriel.pdf/57cf64df-7b20-4354-884e-1e65b3955a3d"
+data: "2017"
 pdf: "https://seu-e.cat/documents/2691568/5458560/2017-certificat-compliment-objectiu-estabilitat-pressupostaria-residencia-sant-gabriel.pdf/57cf64df-7b20-4354-884e-1e65b3955a3d"
 pagines: 4
 paraules: 1055

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 28 de juliol 2025"
 url: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+28+de+juliol+2025/b2de41c1-b491-443a-a7a8-fed50e50bfc6"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+28+de+juliol+2025/b2de41c1-b491-443a-a7a8-fed50e50bfc6"
 pagines: 1
 paraules: 321

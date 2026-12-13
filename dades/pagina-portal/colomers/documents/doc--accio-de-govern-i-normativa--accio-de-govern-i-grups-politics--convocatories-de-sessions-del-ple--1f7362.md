@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 27.05.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/2021+27+05+Ple/0cbd0d86-309e-4ba5-b942-03c06e15705f"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/2021+27+05+Ple/0cbd0d86-309e-4ba5-b942-03c06e15705f"
 pagines: 1
 paraules: 276

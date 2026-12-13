@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17055"
 titol: "Decret aprovació de factures 7-2017"
 url: "http://www.seu-e.cat/documents/5753460/7108694/Decret+aprovaci%C3%B3+de+factures+7-2017.pdf/feeece40-e46f-42bd-9842-ff9ea81aba02"
+data: "2017"
 pdf: "http://www.seu-e.cat/documents/5753460/7108694/Decret+aprovaci%C3%B3+de+factures+7-2017.pdf/feeece40-e46f-42bd-9842-ff9ea81aba02"
 pagines: 2
 paraules: 1239

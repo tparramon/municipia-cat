@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "2019-04-28 Convocatòria Ple"
 url: "http://www.seu-e.cat/documents/5753460/9647815/2019-04-28+Convocat%C3%B2ria.pdf/15a9fabb-eeb9-4d73-bfb9-8baf139d5bd3"
+data: "2019-04-28"
 pdf: "http://www.seu-e.cat/documents/5753460/9647815/2019-04-28+Convocat%C3%B2ria.pdf/15a9fabb-eeb9-4d73-bfb9-8baf139d5bd3"
 pagines: 1
 paraules: 155

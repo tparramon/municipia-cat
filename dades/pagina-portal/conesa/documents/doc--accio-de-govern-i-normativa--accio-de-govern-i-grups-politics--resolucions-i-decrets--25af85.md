@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43046"
 titol: "Decrets 2017 actualitzat"
 url: "https://seu-e.cat/documents/2730530/5031966/Decrets+2017+actualitzat/3d0ef35f-bfac-4647-94ae-7652b99eb3a2"
+data: "2017"
 pdf: "https://seu-e.cat/documents/2730530/5031966/Decrets+2017+actualitzat/3d0ef35f-bfac-4647-94ae-7652b99eb3a2"
 pagines: 4
 paraules: 939

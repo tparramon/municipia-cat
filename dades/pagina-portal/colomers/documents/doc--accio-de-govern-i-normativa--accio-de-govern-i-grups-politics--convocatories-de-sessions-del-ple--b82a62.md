@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria de Ple extraordinari, setembre 2017"
 url: "https://www.seu-e.cat/documents/5753460/7785132/Convocat%C3%B2ria+ple+extraord+setembre+17.pdf/43bdb7c1-024a-4036-a3bf-c6bd26004176"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/7785132/Convocat%C3%B2ria+ple+extraord+setembre+17.pdf/43bdb7c1-024a-4036-a3bf-c6bd26004176"
 pagines: 1
 paraules: 155

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "25100"
 titol: "Relació de llocs de treball any 2023"
 url: "https://seu-e.cat/documents/3110043/16739321/ANNEX+DE+PERSONAL+2023.pdf/e654e02a-f321-428d-a7c9-7f393d928e72"
+data: "2023"
 pdf: "https://seu-e.cat/documents/3110043/16739321/ANNEX+DE+PERSONAL+2023.pdf/e654e02a-f321-428d-a7c9-7f393d928e72"
 pagines: 3
 paraules: 596

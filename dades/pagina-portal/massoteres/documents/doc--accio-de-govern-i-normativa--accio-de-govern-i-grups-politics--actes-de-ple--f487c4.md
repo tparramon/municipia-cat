@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 2 20.01.2021"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+2+20.01.2021.pdf/1b4a3dc4-00c9-4ea9-9b95-3c10167099b6"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+2+20.01.2021.pdf/1b4a3dc4-00c9-4ea9-9b95-3c10167099b6"
 pagines: 2
 paraules: 519

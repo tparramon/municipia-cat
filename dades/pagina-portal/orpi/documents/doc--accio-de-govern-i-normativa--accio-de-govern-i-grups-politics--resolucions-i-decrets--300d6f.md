@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08152"
 titol: "Resolucions i decrets 2017"
 url: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2017/f87a10e0-99a3-4739-9fa6-5203963de271"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2017/f87a10e0-99a3-4739-9fa6-5203963de271"
 pagines: 2
 paraules: 910

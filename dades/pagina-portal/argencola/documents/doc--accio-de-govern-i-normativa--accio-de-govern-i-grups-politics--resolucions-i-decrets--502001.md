@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08008"
 titol: "Resolucions i decrets 2026 fins a la data"
 url: "https://seu-e.cat/documents/3888710/21935345/Resolucions+i+decrets+2026+fins+a+la+data.pdf/ea5836e4-6fcc-4591-9439-a6ddef2ece1b"
+data: "2026"
 pdf: "https://seu-e.cat/documents/3888710/21935345/Resolucions+i+decrets+2026+fins+a+la+data.pdf/ea5836e4-6fcc-4591-9439-a6ddef2ece1b"
 pagines: 6
 paraules: 3234

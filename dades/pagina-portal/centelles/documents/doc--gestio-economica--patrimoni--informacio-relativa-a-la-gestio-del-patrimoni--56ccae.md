@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08067"
 titol: "Rectificació inventari de béns any 2015"
 url: "https://seu-e.cat/documents/2691568/3931978/inventari+any+2015.pdf/f3f7d95c-bf19-42aa-b5c0-1c106be7c3ee"
+data: "2015"
 pdf: "https://seu-e.cat/documents/2691568/3931978/inventari+any+2015.pdf/f3f7d95c-bf19-42aa-b5c0-1c106be7c3ee"
 pagines: 3
 paraules: 2904

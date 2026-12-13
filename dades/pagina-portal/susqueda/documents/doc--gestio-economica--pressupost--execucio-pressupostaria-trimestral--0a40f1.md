@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 4t trimestre."
 url: "https://www.seu-e.cat/documents/5594529/13215618/EXECUCIO+4T+TRIM+2021/a594e1d6-2285-4841-86ea-7f0d7178ac48"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5594529/13215618/EXECUCIO+4T+TRIM+2021/a594e1d6-2285-4841-86ea-7f0d7178ac48"
 pagines: 4
 paraules: 664

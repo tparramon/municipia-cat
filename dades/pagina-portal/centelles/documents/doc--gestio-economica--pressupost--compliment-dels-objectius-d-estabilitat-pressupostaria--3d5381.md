@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 4t trimestre 2016"
 url: "https://seu-e.cat/documents/2691568/5458560/4trimestre2016-compliment-objectius-estabilitat-pressupostaria.pdf/49f33e61-03a0-4350-a7ca-70bb646be532"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2691568/5458560/4trimestre2016-compliment-objectius-estabilitat-pressupostaria.pdf/49f33e61-03a0-4350-a7ca-70bb646be532"
 pagines: 3
 paraules: 986

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "17194"
 titol: "Relació de llocs de treball provisional (modificació abril 2025)."
 url: "https://www.seu-e.cat/documents/5594529/13286188/RLT+2025+MODIFICACIO+ABRIL/0257cd23-abd3-405a-af56-981a91580b06"
+data: "2025"
 pdf: "https://www.seu-e.cat/documents/5594529/13286188/RLT+2025+MODIFICACIO+ABRIL/0257cd23-abd3-405a-af56-981a91580b06"
 pagines: 1
 paraules: 99

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatoria Ple extraordinari 9 de maig de 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocatoria+Ple+extraordinari+9+de+maig+de+2022/54ea9748-c342-4c75-a350-07e88f2280a7"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocatoria+Ple+extraordinari+9+de+maig+de+2022/54ea9748-c342-4c75-a350-07e88f2280a7"
 pagines: 1
 paraules: 326

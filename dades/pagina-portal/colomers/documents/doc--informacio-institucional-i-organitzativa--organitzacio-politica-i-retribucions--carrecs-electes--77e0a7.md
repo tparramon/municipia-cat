@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17055"
 titol: "2019"
 url: "https://www.seu-e.cat/documents/5753460/13852548/Dietes+c%C3%A0rrecs+electes+2019.pdf/6e1b33dd-540e-4d8b-b1fa-4a5270adbff0"
+data: "2019"
 pdf: "https://www.seu-e.cat/documents/5753460/13852548/Dietes+c%C3%A0rrecs+electes+2019.pdf/6e1b33dd-540e-4d8b-b1fa-4a5270adbff0"
 pagines: 1
 paraules: 897

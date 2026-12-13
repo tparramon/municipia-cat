@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Ordinari 25 de març de 2021"
 url: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE++SESSIO+ORDINARIA+25+MAR%C3%87+2021.pdf/e51f8316-e3be-4e6a-98d4-81ac830e9463"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE++SESSIO+ORDINARIA+25+MAR%C3%87+2021.pdf/e51f8316-e3be-4e6a-98d4-81ac830e9463"
 pagines: 8
 paraules: 4524

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "4.- Convocatòria Ple núm. 4/2018"
 url: "https://seu-e.cat/documents/1241843/6653426/cv-20181122.pdf/efc97c68-6f44-482e-8451-496623dc3c08"
+data: "2018"
 pdf: "https://seu-e.cat/documents/1241843/6653426/cv-20181122.pdf/efc97c68-6f44-482e-8451-496623dc3c08"
 pagines: 2
 paraules: 460

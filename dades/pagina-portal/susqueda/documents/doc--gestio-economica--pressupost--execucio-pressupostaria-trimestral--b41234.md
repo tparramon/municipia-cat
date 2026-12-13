@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 4t trimestre."
 url: "https://www.seu-e.cat/documents/5594529/15834965/EXEC+PRESSUP+4T+TRIM+2023.pdf/bf86d2ed-6248-4d67-af3d-0fcd494010df"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/15834965/EXEC+PRESSUP+4T+TRIM+2023.pdf/bf86d2ed-6248-4d67-af3d-0fcd494010df"
 pagines: 2
 paraules: 703

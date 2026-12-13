@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17194"
 titol: "Relacio d'indemnitzacions per raó de servei i assistències any 2025"
 url: "https://seu-e.cat/documents/5594529/16976152/2025+RETRIBUCIONS+REGIDORS.pdf/a422a269-4b0b-42b3-8433-e3e68078cc3d"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5594529/16976152/2025+RETRIBUCIONS+REGIDORS.pdf/a422a269-4b0b-42b3-8433-e3e68078cc3d"
 pagines: 1
 paraules: 217

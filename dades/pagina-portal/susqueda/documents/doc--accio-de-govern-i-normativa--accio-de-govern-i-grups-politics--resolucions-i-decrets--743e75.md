@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17194"
 titol: "Relació de decrets de l'any 2023"
 url: "https://www.seu-e.cat/documents/5594529/13173362/RELACIO+RESOL+ALCALDIA+2023.pdf/27d73deb-bec6-42e5-b38c-8a8d07391582"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/13173362/RELACIO+RESOL+ALCALDIA+2023.pdf/27d73deb-bec6-42e5-b38c-8a8d07391582"
 pagines: 6
 paraules: 2885

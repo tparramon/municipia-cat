@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "3.- Convocatòria Ple núm: 3/2020"
 url: "https://seu-e.cat/documents/1241843/6653426/Convocat%C3%B2ria+3.12.2020.pdf/ca71d36f-116d-470b-b510-59dfa5defb55"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/6653426/Convocat%C3%B2ria+3.12.2020.pdf/ca71d36f-116d-470b-b510-59dfa5defb55"
 pagines: 1
 paraules: 235

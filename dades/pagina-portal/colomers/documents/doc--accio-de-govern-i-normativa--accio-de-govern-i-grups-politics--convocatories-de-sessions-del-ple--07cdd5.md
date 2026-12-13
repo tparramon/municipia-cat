@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "2019-04-04 Convocatòria Ple Extraordinari"
 url: "http://www.seu-e.cat/documents/5753460/7785127/2019-04-04+PLE+EXTRAORDINARI+ABRIL/5fc4550d-693c-4568-83ce-8ba1a13a8be4"
+data: "2019-04-04"
 pdf: "http://www.seu-e.cat/documents/5753460/7785127/2019-04-04+PLE+EXTRAORDINARI+ABRIL/5fc4550d-693c-4568-83ce-8ba1a13a8be4"
 pagines: 1
 paraules: 153

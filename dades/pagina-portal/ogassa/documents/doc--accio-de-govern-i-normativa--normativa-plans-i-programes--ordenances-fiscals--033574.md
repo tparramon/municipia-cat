@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17112"
 titol: "TR Ordenances Fiscals 2024"
 url: "https://seu-e.cat/documents/2916226/0/TR+Ordenances+Fiscals+2024/2c57a619-36a7-413e-b74e-7d4beab8e8a7"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2916226/0/TR+Ordenances+Fiscals+2024/2c57a619-36a7-413e-b74e-7d4beab8e8a7"
 pagines: 63
 paraules: 35891

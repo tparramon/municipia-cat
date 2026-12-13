@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "08185"
 titol: "Inventari béns mpals. Rubió 2014"
 url: "https://seu-e.cat/documents/1215400/5799025/Inventari+b%C3%A9ns+mpals.+Rubi%C3%B3+2014.pdf/759b87f0-835f-45ff-8c61-3c08495de9e6"
+data: "2014"
 pdf: "https://seu-e.cat/documents/1215400/5799025/Inventari+b%C3%A9ns+mpals.+Rubi%C3%B3+2014.pdf/759b87f0-835f-45ff-8c61-3c08495de9e6"
 pagines: 3
 paraules: 2020

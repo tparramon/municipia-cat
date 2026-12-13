@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 1r trimestre 2022"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2022.pdf/7cbb57ef-b8fb-4879-a94f-3b2cb446e81f"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2022.pdf/7cbb57ef-b8fb-4879-a94f-3b2cb446e81f"
 pagines: 35
 paraules: 15463

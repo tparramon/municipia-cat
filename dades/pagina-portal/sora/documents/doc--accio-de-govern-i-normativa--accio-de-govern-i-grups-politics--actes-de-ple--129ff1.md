@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA DE PLE EXTRAORDINÀRIA 13 D'OCTUBRE 2025"
 url: "https://seu-e.cat/documents/5153065/20207379/ACTA+DE+PLE+EXTRAORDIN%C3%80RIA+13+D%27OCTUBRE+2025/d70b3006-7db2-4ca8-8237-a7c73e66ce17"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/20207379/ACTA+DE+PLE+EXTRAORDIN%C3%80RIA+13+D%27OCTUBRE+2025/d70b3006-7db2-4ca8-8237-a7c73e66ce17"
 pagines: 8
 paraules: 2411

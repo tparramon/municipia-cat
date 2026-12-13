@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA ORDINÀRIA DE 18 DE MARÇ DE 2025"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+DE+18+DE+MAR%C3%87+DE+2025/7bdf9ba2-54d6-4882-8b45-2bebc93a737a"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+DE+18+DE+MAR%C3%87+DE+2025/7bdf9ba2-54d6-4882-8b45-2bebc93a737a"
 pagines: 72
 paraules: 25939

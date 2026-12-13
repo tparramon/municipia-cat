@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25094"
 titol: "EQUIP DE GOVERN 2019-2023"
 url: "https://seu-e.cat/documents/28399/0/EQUIP+DE+GOVERN+2019-2023.pdf/6f87d7c4-45c3-4ee7-ab21-156239753afb"
+data: "2019"
 pdf: "https://seu-e.cat/documents/28399/0/EQUIP+DE+GOVERN+2019-2023.pdf/6f87d7c4-45c3-4ee7-ab21-156239753afb"
 pagines: 5
 paraules: 610

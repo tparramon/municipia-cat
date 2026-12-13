@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "4t trimestre 2019"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2019.pdf/61bf33f3-24b0-44d9-9bad-e81eb1f91e48"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2019.pdf/61bf33f3-24b0-44d9-9bad-e81eb1f91e48"
 pagines: 38
 paraules: 18087

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "4t trimestre 2018"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2018.pdf/4245bf79-b9fc-4e6d-a9f7-9257ecfbce75"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2018.pdf/4245bf79-b9fc-4e6d-a9f7-9257ecfbce75"
 pagines: 28
 paraules: 12480

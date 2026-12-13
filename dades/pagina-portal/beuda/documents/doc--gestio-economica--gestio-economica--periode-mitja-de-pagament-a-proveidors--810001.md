@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "17021"
 titol: "INFORME RECONEIXAMENT OBLIGACIONS 4T TRIMESTRE 2025"
 url: "https://seu-e.cat/documents/1775428/20698289/INFORME+RECONEIXAMENT+OBLIGACIONS+4T+TRIMESTRE+2025/b5e9fc39-387f-401f-b3fd-f5e3c166fe7c"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1775428/20698289/INFORME+RECONEIXAMENT+OBLIGACIONS+4T+TRIMESTRE+2025/b5e9fc39-387f-401f-b3fd-f5e3c166fe7c"
 pagines: 2
 paraules: 494

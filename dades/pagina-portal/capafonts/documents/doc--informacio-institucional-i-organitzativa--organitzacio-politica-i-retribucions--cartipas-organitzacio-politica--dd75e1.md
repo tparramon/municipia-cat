@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43039"
 titol: "CARTIPÀS MUNICIPAL 2019-2023"
 url: "https://seu-e.cat/documents/1075995/3715002/CARTIP%C3%80S+MUNICIPAL+2019-2023/e892cb93-818c-4c4e-9037-88fb57c5692f"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1075995/3715002/CARTIP%C3%80S+MUNICIPAL+2019-2023/e892cb93-818c-4c4e-9037-88fb57c5692f"
 pagines: 2
 paraules: 230

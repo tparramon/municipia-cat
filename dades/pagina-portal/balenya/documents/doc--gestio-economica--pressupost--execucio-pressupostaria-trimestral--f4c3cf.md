@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08017"
 titol: "1T 2021"
 url: "https://seu-e.cat/documents/1953261/12855949/1T+2021/50e34d76-873b-4f60-bdca-1b148568052e"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1953261/12855949/1T+2021/50e34d76-873b-4f60-bdca-1b148568052e"
 pagines: 1
 paraules: 528

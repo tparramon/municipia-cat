@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte decrets 3t 2018"
 url: "https://www.seu-e.cat/documents/2611557/6185778/Decrets+3t+2018/d3ac6ca3-6a8d-49e9-af96-f6c90c04893e"
+data: "2018"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/Decrets+3t+2018/d3ac6ca3-6a8d-49e9-af96-f6c90c04893e"
 pagines: 1
 paraules: 109

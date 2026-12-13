@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "25130"
 titol: "FACTURES 2017"
 url: "https://seu-e.cat/documents/2997177/0/FACTURES+2017/25f6882a-2451-4aab-9dd9-3258085d6f8e"
+data: "2017"
 pdf: "https://seu-e.cat/documents/2997177/0/FACTURES+2017/25f6882a-2451-4aab-9dd9-3258085d6f8e"
 pagines: 92
 paraules: 60695

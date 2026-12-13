@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Extraordinari 18 de febrer de 2021"
 url: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+18+DE+FEBRER.pdf/45069174-ded2-48a4-b20f-c238b072e553"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+18+DE+FEBRER.pdf/45069174-ded2-48a4-b20f-c238b072e553"
 pagines: 1
 paraules: 159

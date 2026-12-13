@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43141"
 titol: "Organigrama 2019-2023"
 url: "https://seu-e.cat/documents/1277457/9710628/Organigrama+2019-2023/4b664719-15b3-414f-bc4e-fcc6e686ee39"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1277457/9710628/Organigrama+2019-2023/4b664719-15b3-414f-bc4e-fcc6e686ee39"
 pagines: 1
 paraules: 75

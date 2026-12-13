@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets de 21 abril de 2022 a 18 de juliol de 2022"
 url: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+21+ABRIL+A+18+DE+JULIOL+2022.pdf/d942e339-814c-4dc0-9fe4-c56a77498cf9"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+21+ABRIL+A+18+DE+JULIOL+2022.pdf/d942e339-814c-4dc0-9fe4-c56a77498cf9"
 pagines: 1
 paraules: 369

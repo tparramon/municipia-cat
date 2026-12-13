@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "Convocatòria Ple ordinària 7/2021"
 url: "https://seu-e.cat/documents/1241843/0/CONVOCATORIA+PLE+OR+16+12+2021.pdf/7ab88ab8-987c-4f3a-bf05-74195e205dcd"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/CONVOCATORIA+PLE+OR+16+12+2021.pdf/7ab88ab8-987c-4f3a-bf05-74195e205dcd"
 pagines: 1
 paraules: 272

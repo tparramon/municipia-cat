@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08272"
 titol: "DECRET D'ALCADIA-PRESIDÈNCIA NÚM. 28_2025 APROVACIÓ DE NÒMINES DEL MES DE FEBRER DE 2025"
 url: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+28_2025+APROVACI%C3%93+DE+N%C3%92MINES+DEL+MES+DE+FEBRER+DE+2025/ba7a17f6-bd25-4125-bf53-4a7f781fc4c4"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+28_2025+APROVACI%C3%93+DE+N%C3%92MINES+DEL+MES+DE+FEBRER+DE+2025/ba7a17f6-bd25-4125-bf53-4a7f781fc4c4"
 pagines: 6
 paraules: 690

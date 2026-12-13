@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2019"
 url: "https://seu-e.cat/documents/2691568/5458560/2019-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/52148970-9428-42a8-b2a2-37aba3d0050f"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2691568/5458560/2019-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/52148970-9428-42a8-b2a2-37aba3d0050f"
 pagines: 7
 paraules: 1980

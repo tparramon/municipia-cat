@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17055"
 titol: "1r Trimestre"
 url: "https://www.seu-e.cat/documents/5753460/12765028/1T+Calendari+i+press.+tresoreria+Colomers++2018.pdf/a87e9b79-c6a1-4f3d-960a-79335ff2aebd"
+data: "2018"
 pdf: "https://www.seu-e.cat/documents/5753460/12765028/1T+Calendari+i+press.+tresoreria+Colomers++2018.pdf/a87e9b79-c6a1-4f3d-960a-79335ff2aebd"
 pagines: 2
 paraules: 1117

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "1r trimestre 2023"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_1r_trimestre2023.pdf/233bfaf1-4052-4be6-ad09-5e7a61a4b756"
+data: "2023"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_1r_trimestre2023.pdf/233bfaf1-4052-4be6-ad09-5e7a61a4b756"
 pagines: 34
 paraules: 10703

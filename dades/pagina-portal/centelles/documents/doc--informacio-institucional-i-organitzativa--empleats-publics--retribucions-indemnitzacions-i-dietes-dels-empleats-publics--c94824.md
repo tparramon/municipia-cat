@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "08067"
 titol: "Retribucions del personal funcionari i laboral"
 url: "https://seu-e.cat/documents/2691568/7485968/relacio-llocs-treball-2025.pdf/c9bfea45-d7f4-4c4b-b3ff-63c666fcb901"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2691568/7485968/relacio-llocs-treball-2025.pdf/c9bfea45-d7f4-4c4b-b3ff-63c666fcb901"
 pagines: 2
 paraules: 579

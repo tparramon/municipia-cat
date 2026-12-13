@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA PLE SESIÓ EXTRAORDINÀRIA 22 DE DESEMBRE DE 2025"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+PLE+SESI%C3%93+EXTRAORDIN%C3%80RIA+22+DE+DESEMBRE+DE+2025/1cf95076-51e1-4aa6-a623-5c72703fa7d2"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+PLE+SESI%C3%93+EXTRAORDIN%C3%80RIA+22+DE+DESEMBRE+DE+2025/1cf95076-51e1-4aa6-a623-5c72703fa7d2"
 pagines: 15
 paraules: 7020

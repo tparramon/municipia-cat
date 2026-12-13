@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17055"
 titol: "Llistat de convenis 4t trimestre 2016"
 url: "https://www.seu-e.cat/documents/5753460/6845817/Convenis+4T+2016/7aa41613-215a-471a-93eb-2307e26947f6"
+data: "2016"
 pdf: "https://www.seu-e.cat/documents/5753460/6845817/Convenis+4T+2016/7aa41613-215a-471a-93eb-2307e26947f6"
 pagines: 1
 paraules: 96

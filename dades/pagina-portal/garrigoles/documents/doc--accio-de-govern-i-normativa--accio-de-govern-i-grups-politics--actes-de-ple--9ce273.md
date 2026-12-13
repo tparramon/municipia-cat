@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Ordinari 30 de Setembre de 2020"
 url: "https://www.seu-e.cat/documents/2688100/11652688/PLE+ORDINARI+30-9-2020.pdf/ab7d97e7-d042-4f48-9dd2-b63087779f9e"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2688100/11652688/PLE+ORDINARI+30-9-2020.pdf/ab7d97e7-d042-4f48-9dd2-b63087779f9e"
 pagines: 7
 paraules: 1909

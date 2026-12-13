@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 30 de gener 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+30+de+gener+2023/27c14cb3-f09b-4dd7-a2ad-4c7bc4d76d48"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+30+de+gener+2023/27c14cb3-f09b-4dd7-a2ad-4c7bc4d76d48"
 pagines: 1
 paraules: 321

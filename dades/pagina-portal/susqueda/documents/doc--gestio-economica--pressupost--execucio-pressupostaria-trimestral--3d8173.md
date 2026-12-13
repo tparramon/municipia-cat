@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 3r trimestre"
 url: "https://www.seu-e.cat/documents/5594529/18300144/EPT+3R+TRIMESTRE+2024/723cc0e7-884d-4876-9dfd-3d6dc79eb420"
+data: "2024"
 pdf: "https://www.seu-e.cat/documents/5594529/18300144/EPT+3R+TRIMESTRE+2024/723cc0e7-884d-4876-9dfd-3d6dc79eb420"
 pagines: 2
 paraules: 105

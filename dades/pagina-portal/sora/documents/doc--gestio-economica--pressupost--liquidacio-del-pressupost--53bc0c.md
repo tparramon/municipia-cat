@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08272"
 titol: "ESTAT DE FLUXOS D'EFECTIU 2024"
 url: "https://seu-e.cat/documents/5153065/18711266/ESTAT+DE+FLUXOS+D%27EFECTIU+2024/193435cd-85b3-4650-bda8-d6c9b40314d1"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18711266/ESTAT+DE+FLUXOS+D%27EFECTIU+2024/193435cd-85b3-4650-bda8-d6c9b40314d1"
 pagines: 1
 paraules: 337

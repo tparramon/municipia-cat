@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2019-01-31 Ple"
 url: "http://www.seu-e.cat/documents/5753460/9647799/Ple.31.01.19.pdf/83e0263f-084f-43a2-9bfc-00b8412ef26e"
+data: "2019-01-31"
 pdf: "http://www.seu-e.cat/documents/5753460/9647799/Ple.31.01.19.pdf/83e0263f-084f-43a2-9bfc-00b8412ef26e"
 pagines: 36
 paraules: 16240

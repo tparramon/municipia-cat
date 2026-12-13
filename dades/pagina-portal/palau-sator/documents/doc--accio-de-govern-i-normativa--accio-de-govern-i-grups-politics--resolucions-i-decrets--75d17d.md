@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17121"
 titol: "Relació Decrets de l'Alcaldia 2019"
 url: "https://seu-e.cat/documents/1596898/0/Relaci%C3%B3+Decrets+de+l%27Alcaldia+2019/f17cba45-925b-415e-9eef-8d0811f5b7d3"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1596898/0/Relaci%C3%B3+Decrets+de+l%27Alcaldia+2019/f17cba45-925b-415e-9eef-8d0811f5b7d3"
 pagines: 12
 paraules: 3209

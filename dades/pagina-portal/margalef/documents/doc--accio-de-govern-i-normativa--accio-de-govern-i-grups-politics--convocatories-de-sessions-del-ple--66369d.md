@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43075"
 titol: "Convocatòria Ple 28 juny 2018"
 url: "https://seu-e.cat/documents/1068919/8625990/Convocat%C3%B2ria+Ple+28+juny+2018.pdf/86a60c2d-9b07-403c-be86-22a32765960f"
+data: "2018"
 pdf: "https://seu-e.cat/documents/1068919/8625990/Convocat%C3%B2ria+Ple+28+juny+2018.pdf/86a60c2d-9b07-403c-be86-22a32765960f"
 pagines: 2
 paraules: 279

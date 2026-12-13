@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 6/2019 15 de juny de 2019"
 url: "https://seu-e.cat/documents/1241843/0/20190915.pdf/5b58aba5-74ae-42db-97b4-8e3b13aa3194"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/0/20190915.pdf/5b58aba5-74ae-42db-97b4-8e3b13aa3194"
 pagines: 4
 paraules: 1704

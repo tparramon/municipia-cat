@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 31 de març 2025"
 url: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+31+de+mar%C3%A7+2025/384d8314-b66e-4ccc-bfad-6e635963aca3"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+31+de+mar%C3%A7+2025/384d8314-b66e-4ccc-bfad-6e635963aca3"
 pagines: 1
 paraules: 432

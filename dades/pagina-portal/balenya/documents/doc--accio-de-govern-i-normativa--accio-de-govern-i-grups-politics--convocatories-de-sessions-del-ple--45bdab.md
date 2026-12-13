@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 31 de juliol de 2023"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+31+de+juliol+de+2023/4470d972-bccb-4e08-a31d-7e897f9b9df2"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+31+de+juliol+de+2023/4470d972-bccb-4e08-a31d-7e897f9b9df2"
 pagines: 1
 paraules: 324

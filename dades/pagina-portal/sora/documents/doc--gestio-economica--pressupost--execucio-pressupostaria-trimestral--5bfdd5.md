@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08272"
 titol: "ESTAT D'EXECUCIÓ D'INGRESSOS PRESSUPOST MUNICIPAL 2026 - MARÇ"
 url: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+D%27INGRESSOS+PRESSUPOST+MUNICIPAL+2026+-+MAR%C3%87/12724c1b-7dba-404f-8c49-59a7c18963bc"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+D%27INGRESSOS+PRESSUPOST+MUNICIPAL+2026+-+MAR%C3%87/12724c1b-7dba-404f-8c49-59a7c18963bc"
 pagines: 4
 paraules: 1468

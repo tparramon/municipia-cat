@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "3.- Convocatòria Ple núm. 3/2019"
 url: "https://seu-e.cat/documents/1241843/6653426/CVPLEEX-20190606.pdf/5a2eaa91-3434-4c9c-b587-95f4cdac3b1a"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/6653426/CVPLEEX-20190606.pdf/5a2eaa91-3434-4c9c-b587-95f4cdac3b1a"
 pagines: 1
 paraules: 59

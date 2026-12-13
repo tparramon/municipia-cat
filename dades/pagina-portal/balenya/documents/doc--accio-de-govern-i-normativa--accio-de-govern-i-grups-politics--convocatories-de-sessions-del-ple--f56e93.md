@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 13 de maig 2024"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+extraordinari+13+de+maig+2024/5b676e83-6b30-46f8-b157-ffaabec02bac"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+extraordinari+13+de+maig+2024/5b676e83-6b30-46f8-b157-ffaabec02bac"
 pagines: 1
 paraules: 293

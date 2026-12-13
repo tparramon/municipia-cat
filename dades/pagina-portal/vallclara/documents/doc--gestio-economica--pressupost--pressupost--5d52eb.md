@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43158"
 titol: "Informes intervenció pressupost-2017"
 url: "https://seu-e.cat/documents/684826/4748114/Informes+intervenci%C3%B3+pressupost-2017/a4c0f83b-916a-4c2a-b204-ede3ca8f183e"
+data: "2017"
 pdf: "https://seu-e.cat/documents/684826/4748114/Informes+intervenci%C3%B3+pressupost-2017/a4c0f83b-916a-4c2a-b204-ede3ca8f183e"
 pagines: 9
 paraules: 2621

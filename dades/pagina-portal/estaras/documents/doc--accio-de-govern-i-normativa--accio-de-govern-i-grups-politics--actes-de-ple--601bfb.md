@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 6/2020 3 de desembre de 2020"
 url: "https://seu-e.cat/documents/1241843/0/ACTA+6.+PE+03.12.2020.pdf/63301649-165f-439d-93e0-86fb75ad5b89"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/ACTA+6.+PE+03.12.2020.pdf/63301649-165f-439d-93e0-86fb75ad5b89"
 pagines: 12
 paraules: 5041

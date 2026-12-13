@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "2019-01-31 Convocatòria Ple"
 url: "http://www.seu-e.cat/documents/5753460/9647815/2019-01-31+Convocat%C3%B2ria.pdf/15d2674f-0985-499b-a49f-c197f36764d5"
+data: "2019-01-31"
 pdf: "http://www.seu-e.cat/documents/5753460/9647815/2019-01-31+Convocat%C3%B2ria.pdf/15d2674f-0985-499b-a49f-c197f36764d5"
 pagines: 1
 paraules: 236

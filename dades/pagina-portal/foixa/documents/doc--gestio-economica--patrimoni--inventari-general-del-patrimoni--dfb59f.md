@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "17068"
 titol: "inventari de bens Ajuntament any 1995"
 url: "https://seu-e.cat/documents/2520178/0/inventari+de+bens+Ajuntament+any+1995/f42c67e3-f910-4b3e-b81d-df2a31dbd943"
+data: "1995"
 pdf: "https://seu-e.cat/documents/2520178/0/inventari+de+bens+Ajuntament+any+1995/f42c67e3-f910-4b3e-b81d-df2a31dbd943"
 pagines: 34
 paraules: 1496

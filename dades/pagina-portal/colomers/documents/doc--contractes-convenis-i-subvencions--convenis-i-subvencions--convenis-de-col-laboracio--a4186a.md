@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17055"
 titol: "2018-09-12 Conveni de col·laboració entre la Generalitat de Catalunya, mitjançant el departament d'ensenyament i l'Ajuntament de Colomers, i l'empresa Restaurant la Llúdriga de Colomers per a la realització d'activitats d'aplicació pràctica relacionades amb el projecte "això sí" de l'institut Francesc Cambó i Batlle."
 url: "https://www.seu-e.cat/documents/5753460/6845817/Acord+Col%C2%B7laboraci%C3%B3.pdf/1c9860e4-8cea-46e7-9ce2-760ac40af1f3"
+data: "2018-09-12"
 pdf: "https://www.seu-e.cat/documents/5753460/6845817/Acord+Col%C2%B7laboraci%C3%B3.pdf/1c9860e4-8cea-46e7-9ce2-760ac40af1f3"
 pagines: 2
 paraules: 701

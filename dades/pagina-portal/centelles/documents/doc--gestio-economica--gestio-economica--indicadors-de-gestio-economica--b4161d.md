@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
 municipi: "08067"
 titol: "Indicadors de gestió econòmica 2015"
 url: "https://seu-e.cat/documents/2691568/6326649/indicadors-gestio-economica-2015.pdf/98334699-4b3d-4bdb-84db-384938ff97e8"
+data: "2015"
 pdf: "https://seu-e.cat/documents/2691568/6326649/indicadors-gestio-economica-2015.pdf/98334699-4b3d-4bdb-84db-384938ff97e8"
 pagines: 4
 paraules: 923

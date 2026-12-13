@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "7.-Convocatòria Ple núm. 7/2017 (25 d'octubre de 2017)"
 url: "https://seu-e.cat/documents/1241843/6653426/201710231419.pdf/26b75381-5cbd-448e-ad85-5e2728ca68d1"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1241843/6653426/201710231419.pdf/26b75381-5cbd-448e-ad85-5e2728ca68d1"
 pagines: 1
 paraules: 208

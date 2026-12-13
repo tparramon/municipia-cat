@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08008"
 titol: "resolucions i decrets 2021"
 url: "https://seu-e.cat/documents/3888710/21935345/resolucions+i+decrets+2021.pdf/5cca9f46-0dc7-4cb5-ac7f-d3c9783561c8"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3888710/21935345/resolucions+i+decrets+2021.pdf/5cca9f46-0dc7-4cb5-ac7f-d3c9783561c8"
 pagines: 7
 paraules: 3459

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/r
 municipi: "08272"
 titol: "REGISTRE D'ACTIVITATS DE TRACTAMENT SORA 2025"
 url: "https://seu-e.cat/documents/5153065/19519539/REGISTRE+D%27ACTIVITATS+DE+TRACTAMENT+SORA+2025/85a073e5-83cc-4321-8609-7566b7e7126c"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/19519539/REGISTRE+D%27ACTIVITATS+DE+TRACTAMENT+SORA+2025/85a073e5-83cc-4321-8609-7566b7e7126c"
 pagines: 30
 paraules: 8835

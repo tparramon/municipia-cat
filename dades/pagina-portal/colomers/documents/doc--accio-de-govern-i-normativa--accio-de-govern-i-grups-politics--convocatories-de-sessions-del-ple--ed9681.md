@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria de Ple, juliol 2017"
 url: "https://www.seu-e.cat/documents/5753460/7785132/convocat%C3%B2ria+ple+juliol+17.pdf/ebe5d5b6-ce12-4721-a57e-ae13de512883"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/7785132/convocat%C3%B2ria+ple+juliol+17.pdf/ebe5d5b6-ce12-4721-a57e-ae13de512883"
 pagines: 1
 paraules: 239

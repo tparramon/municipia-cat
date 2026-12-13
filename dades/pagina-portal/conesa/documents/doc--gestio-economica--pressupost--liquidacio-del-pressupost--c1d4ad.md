@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43046"
 titol: "Liquidació del pressupost de l'exercici 2019"
 url: "https://seu-e.cat/documents/2730530/4571649/Liquidaci%C3%B3+del+pressupost+de+l%27exercici+2019.pdf/40337458-970e-48c8-baf0-ec07a13d364a"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2730530/4571649/Liquidaci%C3%B3+del+pressupost+de+l%27exercici+2019.pdf/40337458-970e-48c8-baf0-ec07a13d364a"
 pagines: 1
 paraules: 480

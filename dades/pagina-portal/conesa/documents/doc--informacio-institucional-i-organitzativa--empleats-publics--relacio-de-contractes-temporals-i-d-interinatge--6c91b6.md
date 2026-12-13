@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "43046"
 titol: "2021 Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/documents/2730530/4571921/2021+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/f9b85326-009a-4b96-a298-672d2d3dfa36"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2730530/4571921/2021+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/f9b85326-009a-4b96-a298-672d2d3dfa36"
 pagines: 1
 paraules: 34

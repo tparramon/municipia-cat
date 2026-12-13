@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08087"
 titol: "nota del TC 19/2016"
 url: "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2016_019/Nota_Informativa_no_19-2016.pdf"
+data: "2016"
 pdf: "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2016_019/Nota_Informativa_no_19-2016.pdf"
 pagines: 3
 paraules: 1460

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17063"
 titol: "ESTAT EXECUCIO DESPESES I INGRESSOS 1 T 2024"
 url: "https://seu-e.cat/documents/2018310/17914614/ESTAT+EXECUCIO+DESPESES+I+INGRESSOS+1+T+2024/02f83a5e-c0e1-4ddc-8d1a-72305af0fe65"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2018310/17914614/ESTAT+EXECUCIO+DESPESES+I+INGRESSOS+1+T+2024/02f83a5e-c0e1-4ddc-8d1a-72305af0fe65"
 pagines: 1
 paraules: 376

@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08067"
 titol: "Rectificació inventari de béns any 2014"
 url: "https://seu-e.cat/documents/2691568/3931978/Inventari+any+2014/f129a071-acaa-4ff0-9e78-546799ff9d17"
+data: "2014"
 pdf: "https://seu-e.cat/documents/2691568/3931978/Inventari+any+2014/f129a071-acaa-4ff0-9e78-546799ff9d17"
 pagines: 3
 paraules: 2862

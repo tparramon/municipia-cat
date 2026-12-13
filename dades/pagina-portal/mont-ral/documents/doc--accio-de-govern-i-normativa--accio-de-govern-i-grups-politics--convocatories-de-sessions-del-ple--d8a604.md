@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "Convocatòria de 'Ple extraordinari 18 de febrer 2020'"
 url: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+de+%27Ple+extraordinari++18+de+febrer+2020%27/b6ae8218-4ff5-49d0-9fc3-d2669848951c"
+data: "2020"
 pdf: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+de+%27Ple+extraordinari++18+de+febrer+2020%27/b6ae8218-4ff5-49d0-9fc3-d2669848951c"
 pagines: 2
 paraules: 178

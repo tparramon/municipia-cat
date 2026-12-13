@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/cost-efectiu-dels-serveis"
 municipi: "08272"
 titol: "COST EFECTIU SERVEIS 2025"
 url: "https://seu-e.cat/documents/5153065/19009534/COST+EFECTIU+SERVEIS+2025/63c4230e-7ff3-4fe5-823b-e0cb32fcebae"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/19009534/COST+EFECTIU+SERVEIS+2025/63c4230e-7ff3-4fe5-823b-e0cb32fcebae"
 pagines: 7
 paraules: 2337

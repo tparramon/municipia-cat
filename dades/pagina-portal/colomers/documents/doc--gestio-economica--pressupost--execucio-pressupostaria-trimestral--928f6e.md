@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17055"
 titol: "3r Trimestre"
 url: "https://www.seu-e.cat/documents/5753460/12765023/3T+Calendari+i+press.+tresoreria+Colomers++2017.pdf/74ef92eb-8342-4b8b-a671-e541181b0605"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/12765023/3T+Calendari+i+press.+tresoreria+Colomers++2017.pdf/74ef92eb-8342-4b8b-a671-e541181b0605"
 pagines: 2
 paraules: 1117

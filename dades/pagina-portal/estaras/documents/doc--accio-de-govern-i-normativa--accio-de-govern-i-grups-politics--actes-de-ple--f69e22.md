@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 7/2019 9 de juliol de 2019"
 url: "https://seu-e.cat/documents/1241843/0/Acta+7+2019-07-09.pdf/cdfa8b80-866e-49fb-8d58-d774a67a25c4"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/0/Acta+7+2019-07-09.pdf/cdfa8b80-866e-49fb-8d58-d774a67a25c4"
 pagines: 6
 paraules: 2492

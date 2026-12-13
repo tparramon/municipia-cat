@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2021"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2021.pdf/0f55f290-cd49-4263-9b55-cb132545cadc"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2021.pdf/0f55f290-cd49-4263-9b55-cb132545cadc"
 pagines: 34
 paraules: 16471

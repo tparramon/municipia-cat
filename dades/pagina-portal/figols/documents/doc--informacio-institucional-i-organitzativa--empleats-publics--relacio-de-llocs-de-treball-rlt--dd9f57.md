@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "08080"
 titol: "Relació de Llocs de Treball"
 url: "https://www.seu-e.cat/documents/1796301/19229548/RLLT+2022.pdf/16579d91-7720-453e-bf62-a89a906cd226"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/1796301/19229548/RLLT+2022.pdf/16579d91-7720-453e-bf62-a89a906cd226"
 pagines: 2
 paraules: 223

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "1.- Convocatòria Ple ordinària 01/2023"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria+PLE+OR+09.02.2023.pdf/30ad98dd-93e3-4ca3-844a-6d82ab994ea2"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria+PLE+OR+09.02.2023.pdf/30ad98dd-93e3-4ca3-844a-6d82ab994ea2"
 pagines: 1
 paraules: 234

@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "43053"
 titol: "Informe morositat 2021"
 url: "https://seu-e.cat/documents/4832351/13116661/Informe+morositat+2021/a6382d68-7ac6-406e-af40-455a669cf67e"
+data: "2021"
 pdf: "https://seu-e.cat/documents/4832351/13116661/Informe+morositat+2021/a6382d68-7ac6-406e-af40-455a669cf67e"
 pagines: 6
 paraules: 1779

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08017"
 titol: "1T 2020"
 url: "https://seu-e.cat/documents/1953261/12855949/1T+2020/4814bb2f-ffb5-4666-ad01-ce3540fdadbe"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12855949/1T+2020/4814bb2f-ffb5-4666-ad01-ce3540fdadbe"
 pagines: 1
 paraules: 494

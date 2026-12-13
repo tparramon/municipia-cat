@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17055"
 titol: "Decret aprovació de factures 4-2016"
 url: "http://www.seu-e.cat/documents/5753460/7108694/Decret+aprovaci%C3%B3+de+factures+4-2016.pdf/497c4ffe-4dcc-42db-85bd-c7c1fec4fb0a"
+data: "2016"
 pdf: "http://www.seu-e.cat/documents/5753460/7108694/Decret+aprovaci%C3%B3+de+factures+4-2016.pdf/497c4ffe-4dcc-42db-85bd-c7c1fec4fb0a"
 pagines: 2
 paraules: 914

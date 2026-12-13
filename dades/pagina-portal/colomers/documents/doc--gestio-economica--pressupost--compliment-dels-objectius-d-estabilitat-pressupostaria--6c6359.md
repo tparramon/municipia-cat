@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "17055"
 titol: "2020"
 url: "https://www.seu-e.cat/documents/5753460/12395671/2020-INFORME+ESTABILITAT+PRESSUPOST+COLOMERS.pdf/90c7ebc3-4451-4ede-810c-e06a830bd10d"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/5753460/12395671/2020-INFORME+ESTABILITAT+PRESSUPOST+COLOMERS.pdf/90c7ebc3-4451-4ede-810c-e06a830bd10d"
 pagines: 3
 paraules: 981

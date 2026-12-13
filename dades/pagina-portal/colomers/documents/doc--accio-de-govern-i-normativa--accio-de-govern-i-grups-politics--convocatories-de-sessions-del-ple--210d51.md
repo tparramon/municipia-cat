@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 21.10.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/2021+21+10+Ple/9c1925e6-5e4d-42d7-8407-089b6af5fe46"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/2021+21+10+Ple/9c1925e6-5e4d-42d7-8407-089b6af5fe46"
 pagines: 1
 paraules: 246

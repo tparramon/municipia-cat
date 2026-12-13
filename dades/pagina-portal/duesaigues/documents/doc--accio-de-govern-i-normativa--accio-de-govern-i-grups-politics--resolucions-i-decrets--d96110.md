@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43053"
 titol: "Decrets 2020"
 url: "https://seu-e.cat/documents/4832351/0/Decrets+2020/3cc665f2-23a8-4a94-a2a0-151997d953ba"
+data: "2020"
 pdf: "https://seu-e.cat/documents/4832351/0/Decrets+2020/3cc665f2-23a8-4a94-a2a0-151997d953ba"
 pagines: 12
 paraules: 3845

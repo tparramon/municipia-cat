@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Ajuntament de Centelles. Decret número 2018/27"
 url: "https://seu-e.cat/documents/2691568/5458560/2017-decret-2018-27.pdf/e1560c0b-07cb-40fc-983b-574ddf39cc8d"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5458560/2017-decret-2018-27.pdf/e1560c0b-07cb-40fc-983b-574ddf39cc8d"
 pagines: 1
 paraules: 307

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets 1 a 31 de desembre de 2020"
 url: "https://www.seu-e.cat/documents/2611557/6185778/DECRETS+DESEMBRE+2020.pdf/ae08218c-48be-4336-b54c-6d34682a7942"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/DECRETS+DESEMBRE+2020.pdf/ae08218c-48be-4336-b54c-6d34682a7942"
 pagines: 2
 paraules: 49

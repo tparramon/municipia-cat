@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 3/2020 21 de juliol de 2020"
 url: "https://seu-e.cat/documents/1241843/0/Acta+3+P.O+21.07.2020.pdf/8ff6c60f-0b7b-430e-babe-5a9e9a2fe432"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/Acta+3+P.O+21.07.2020.pdf/8ff6c60f-0b7b-430e-babe-5a9e9a2fe432"
 pagines: 16
 paraules: 5740

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "08067"
 titol: "Pla Estratègic d’Educació + Cultura (2019-2022)"
 url: "https://www.centelles.cat/viure/educacio/docs/pec-resum-executiu-diagnosi-educativa-i-cultural-de-centelles.pdf"
+data: "2019"
 pdf: "https://www.centelles.cat/viure/educacio/docs/pec-resum-executiu-diagnosi-educativa-i-cultural-de-centelles.pdf"
 pagines: 16
 paraules: 4939

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte decrets 2t 2017"
 url: "https://www.seu-e.cat/documents/2611557/6185778/extracte+decrets+2t+2017.pdf/38b3fdfe-ff9b-4205-baa1-7fb5f5557549"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/extracte+decrets+2t+2017.pdf/38b3fdfe-ff9b-4205-baa1-7fb5f5557549"
 pagines: 1
 paraules: 115

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "6.- Convocatòria Ple extraordinària 6/2021"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria_11112021.pdf/4fc44f6e-7e86-4e30-a8dc-87f841c9f216"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria_11112021.pdf/4fc44f6e-7e86-4e30-a8dc-87f841c9f216"
 pagines: 1
 paraules: 207

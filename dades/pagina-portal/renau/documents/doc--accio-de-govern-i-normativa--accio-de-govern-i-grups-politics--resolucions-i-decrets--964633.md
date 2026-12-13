@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43122"
 titol: "Resolució Decrets d'Alcaldia 2022"
 url: "https://seu-e.cat/documents/2872209/0/Resoluci%C3%B3+Decrets+d%27Alcaldia+2022/d1903597-fe06-44dd-b124-0c84fd87607f"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2872209/0/Resoluci%C3%B3+Decrets+d%27Alcaldia+2022/d1903597-fe06-44dd-b124-0c84fd87607f"
 pagines: 7
 paraules: 1362

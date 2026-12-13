@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17055"
 titol: "4rt. Trimestre"
 url: "https://www.seu-e.cat/documents/5753460/12765062/4T+Calendari+i+press.tresoreria+Colomers+2021/65e576ba-0287-40ee-86a0-d515b8a4d30b"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/12765062/4T+Calendari+i+press.tresoreria+Colomers+2021/65e576ba-0287-40ee-86a0-d515b8a4d30b"
 pagines: 1
 paraules: 419

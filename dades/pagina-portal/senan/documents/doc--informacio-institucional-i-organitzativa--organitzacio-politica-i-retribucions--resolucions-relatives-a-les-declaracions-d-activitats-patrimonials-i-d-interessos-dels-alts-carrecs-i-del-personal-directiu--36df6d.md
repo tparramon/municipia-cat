@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43146"
 titol: "2019-2023 Declaracions activitats dels regidors"
 url: "https://seu-e.cat/documents/2339107/3238424/2019-2023+Declaracions+activitats+dels+regidors.pdf/2b24f297-5636-4d4b-8f3f-d0e46dac9f6d"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2339107/3238424/2019-2023+Declaracions+activitats+dels+regidors.pdf/2b24f297-5636-4d4b-8f3f-d0e46dac9f6d"
 pagines: 6
 paraules: 980

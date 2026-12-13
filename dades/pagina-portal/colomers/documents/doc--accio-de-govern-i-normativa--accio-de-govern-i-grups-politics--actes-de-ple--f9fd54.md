@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2019-03-28 Ple"
 url: "http://www.seu-e.cat/documents/5753460/9647799/Ple.28.03.19.pdf/76e272a6-a11c-452a-996c-ca0308230429"
+data: "2019-03-28"
 pdf: "http://www.seu-e.cat/documents/5753460/9647799/Ple.28.03.19.pdf/76e272a6-a11c-452a-996c-ca0308230429"
 pagines: 25
 paraules: 10837

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2017"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2017.pdf/15215f79-3ca2-4e9d-a14d-1529f31aa817"
+data: "2017"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2017.pdf/15215f79-3ca2-4e9d-a14d-1529f31aa817"
 pagines: 19
 paraules: 9439

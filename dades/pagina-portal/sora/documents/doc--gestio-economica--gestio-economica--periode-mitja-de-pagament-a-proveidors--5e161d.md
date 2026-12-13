@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "INTERESSOS DE DEMORA 1R TRIMESTRE 2026"
 url: "https://seu-e.cat/documents/5153065/19170042/INTERESSOS+DE+DEMORA+1R+TRIMESTRE+2026/fb66891b-e18d-42df-b75e-a7fe1cf9cc80"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/19170042/INTERESSOS+DE+DEMORA+1R+TRIMESTRE+2026/fb66891b-e18d-42df-b75e-a7fe1cf9cc80"
 pagines: 1
 paraules: 87

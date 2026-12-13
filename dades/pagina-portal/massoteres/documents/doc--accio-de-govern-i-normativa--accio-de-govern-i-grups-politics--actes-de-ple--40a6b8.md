@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 9 23.12.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+9+23.12.2020.pdf/bc353abf-eaad-49f0-8f15-2522d51781fa"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+9+23.12.2020.pdf/bc353abf-eaad-49f0-8f15-2522d51781fa"
 pagines: 5
 paraules: 1097

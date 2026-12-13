@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 4t trimestre 2022"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2022.pdf/26f07da2-392b-4cfe-a4f7-066e16fb992d"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2022.pdf/26f07da2-392b-4cfe-a4f7-066e16fb992d"
 pagines: 39
 paraules: 17890
@@ -700,7 +701,8 @@ Precios públicos
 |
 
  
-  
+
+  
 <br><br><br>    <br><br><br><br><br><br><br><br><br><br>||||||
 | 
 <br><br><br>   <br><br><br><br><br><br><br><br>||||||
@@ -708,7 +710,8 @@ Precios públicos
 <br><br><br><br><br><br><br><br>||||||
 |!"#$%&'()*+($%,-,-/,+(01,-<br><br><br><br><br><br><br><br>||||||
 |23  4<br><br><br><br><br><br><br><br>||||||
-|2   4 <br><br><br><br><br><br><br><br><br><br>||||||
+|2  
+ 4 <br><br><br><br><br><br><br><br><br><br>||||||
 |!56,%&0-<br><br><br><br><br><br><br><br>||||||
 |!78,(%&,9'$-:,$/,'0+($%,-+$''(,%&,-<br><br><br><br><br><br><br><br><br>||||||
 |;<=<br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
@@ -731,7 +734,8 @@ I
       
   </sup><br>U <br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
 |<br><br><br><br>< =3 <br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|<br><br><br><br><br><br><br><br>< =<br><br><br><br><br><br><br><br><br><br><br><br>|EABBBCBB|EABBBCBB|EAD"FC7D|EAD"FC7D|EA7BFC@"|
+|<br><br><br><br><br><br><br><br>< =
+<br><br><br><br><br><br><br><br><br><br><br><br>|EABBBCBB|EABBBCBB|EAD"FC7D|EAD"FC7D|EA7BFC@"|
 |<br><br><br><br><br><br><br><br><br><br><br>V
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|5ABBBCBB|5ABBBCBB|!A>F>C>D|!A>F>C@D|E@"C5>|
 |<br><br><br><br><br><br><br><br><br><br><br><br><br><br>2 4
@@ -757,31 +761,37 @@ L 4<br><br><br><br><br><br><br><br><br><br><br><br><br><br>|BCBB|BCBB|BCBB|BCBB|
 |@Ed,?'90%(-R$-[*&P%$R$-:,10c%&(:0:f$+01A<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
 |@Dd,10[:R(%(-&'0+(P%:,1c-&0:$A<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|EA""BAB>@CBB|EA55>AB!7CB@|EAFF>AD7DC!5|EAFFFA"7DC!5|BCBB|
 |@DBd,10[:R(%(-&'0+(P%e,%,'01:,1c-&0:$A<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|EA""BAB>@CBB|EA55>AB!7CB@|EAFF>AD7DC!5|EAFFFA"7DC!5|BCBB|
-|2  4g<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|EA"@"A@@@CBB|EA55@A!77CB@|EAF!!AD5@C"7|EAF!!AD5@C"7|BCBB|
+|2 
+ 4g<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>|EA"@"A@@@CBB|EA55@A!77CB@|EAF!!AD5@C"7|EAF!!AD5@C"7|BCBB|
 |h
 Z
-h  4<br><br><br><br>   <br><br><br><br><br><br><br><br><br><br><br><br>||||||
+
+h  4<br><br><br><br>   <br><br><br><br><br><br><br><br><br><br><br><br>||||||
 |Z
- 4I I <br><br><br><br>     <sup>4</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
+
+ 4I I <br><br><br><br>     <sup>4</sup><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
 |<sup>I  
 i </sup><br>j
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|@A5"BCBB|@A5"BCBB|@5ABEFCF7|@@A!EFCF7|BCBB|
 |@DEd,?'90%(-R$-[*&P%$R$-O09,%+(0-,-&0&01,-A<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
-|k 2<br><br><br><br>     <br><br><br><br><br><br><br><br><br><br><br><br>||||||
+|k 2
+<br><br><br><br>     <br><br><br><br><br><br><br><br><br><br><br><br>||||||
 |k=i4
 Ki= <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>||||||
 |kI 
 <br><br><br><br><br><br><br><br><br><br><br><br><br> <br><br>||||||
 |@D!<sup>d,-$+(,:0:,-R,'+0%&(1,-,-&0&01,-C,%&(:0:,-</sup><br>/l)1(+0-,R/',-0'(01,-O$&'$-$'90%(-R$-/l)1(+$-A<br><br><br><br> <br><br><br><br><br> <br><br><br>||||||
 |km
-JKi<br><br><br><br>      <br> <br><br><br><br><br><br>||||||
+JKi
+<br><br><br><br>      <br> <br><br><br><br><br><br>||||||
 |<sup>k
 
   </sup><br>   K= <br><br><br><br><br><br><br><br><br>||||||
 |<br><br>@!d,10a,9*'(:0:a$+(01A<br>@@<sup>d,,%&,-/l)1(+$-O-$+(,:0:,-R,'+0%&(1,-:,10c%&(:0:</sup><br>1$+01A<br><br><br><br><br><br><br><br><br><br>||||||
 |<br><br><br><br><br><br>k<br><br><br><br><br><br><br><br><br><br><br>||||||
 |<br><br><br><br><br><br><br><br><br>k <br>P<br><br><br><br><br><br><br>||||||
-|@"d,.#$R*%(:0:,-.[*&%$R0-<br>.<br>.<br>@"B<sup>d,.10.[:R(%(-&'0+(P%.e,%,'01.:,.10-.#$R*%(:0:,-</sup><br>[*&P%$R0-<br>�<br>�<br>�<br>2  4�����Z
+|@"d,.#$R*%(:0:,-.[*&%$R0-<br>.<br>.<br>@"B<sup>d,.10.[:R(%(-&'0+(P%.e,%,'01.:,.10-.#$R*%(:0:,-</sup><br>[*&P%$R0-<br>�<br>�<br>�<br>2 
+ 4�����Z
 �i4
 |D!BABBBCBB<br>DB"ABBBCBB|D>EA!>FC!@<br>D55A!>FC!@|5FEA!@5C5@<br>@!DAB>BCF"|@@!A>BDCEE<br>!7FA5B5CDD|@FA5@"CF5<br>@FA5@"CF5|
 

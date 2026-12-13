@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43053"
 titol: "Decrets 2S-2024"
 url: "https://seu-e.cat/documents/4832351/0/Decrets+2S-2024/b41801e1-f5d9-4e30-99c7-617ad61bba88"
+data: "2024"
 pdf: "https://seu-e.cat/documents/4832351/0/Decrets+2S-2024/b41801e1-f5d9-4e30-99c7-617ad61bba88"
 pagines: 13
 paraules: 5235

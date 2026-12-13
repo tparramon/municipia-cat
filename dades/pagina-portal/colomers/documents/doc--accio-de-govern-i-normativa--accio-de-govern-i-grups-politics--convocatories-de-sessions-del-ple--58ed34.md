@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple Extraordinari 22.04.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/2021+22+abril+Ple+Extr/482675df-1028-4e6a-8efa-b25075eb384c"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/2021+22+abril+Ple+Extr/482675df-1028-4e6a-8efa-b25075eb384c"
 pagines: 1
 paraules: 211

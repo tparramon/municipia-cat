@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43158"
 titol: "Retribucions càrrec electes 2019-2023"
 url: "https://seu-e.cat/documents/684826/4742719/Retribucions+c%C3%A0rrec+electes+2019-2023/ca2b3fca-2b5d-44d1-8dc0-49df9968a36d"
+data: "2019"
 pdf: "https://seu-e.cat/documents/684826/4742719/Retribucions+c%C3%A0rrec+electes+2019-2023/ca2b3fca-2b5d-44d1-8dc0-49df9968a36d"
 pagines: 1
 paraules: 110

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2020-03-31 Ple"
 url: "https://www.seu-e.cat/documents/5753460/10679714/Acte+del+Ple+31.03.2020.pdf/84bc2e06-34bc-4405-ac19-4182338bf9f2"
+data: "2020-03-31"
 pdf: "https://www.seu-e.cat/documents/5753460/10679714/Acte+del+Ple+31.03.2020.pdf/84bc2e06-34bc-4405-ac19-4182338bf9f2"
 pagines: 32
 paraules: 13442

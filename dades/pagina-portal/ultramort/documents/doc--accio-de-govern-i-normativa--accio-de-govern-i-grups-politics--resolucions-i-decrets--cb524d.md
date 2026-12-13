@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte decrets 1 de gener a 30 juny 2019"
 url: "https://www.seu-e.cat/documents/2611557/6185778/REL+DEC+1er+i+2n+TRIMESTRE+2019.pdf/8b487feb-f7b5-4218-a3e8-7208bfc5adc0"
+data: "2019"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/REL+DEC+1er+i+2n+TRIMESTRE+2019.pdf/8b487feb-f7b5-4218-a3e8-7208bfc5adc0"
 pagines: 2
 paraules: 429

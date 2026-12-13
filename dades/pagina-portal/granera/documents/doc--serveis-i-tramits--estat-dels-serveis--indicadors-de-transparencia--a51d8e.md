@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08095"
 titol: "Informe dels resultats 2023"
 url: "https://www.sindic.cat/site/unitFiles/9545/Informe%20Transparencia%202022_cat_ok.pdf"
+data: "2023"
 pdf: "https://www.sindic.cat/site/unitFiles/9545/Informe%20Transparencia%202022_cat_ok.pdf"
 pagines: 128
 paraules: 36378

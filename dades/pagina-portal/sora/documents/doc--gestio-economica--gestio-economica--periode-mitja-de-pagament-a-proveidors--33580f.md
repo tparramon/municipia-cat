@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "PAGAMENTS REALITZATS 2N TRIMESTRE 2026"
 url: "https://seu-e.cat/documents/5153065/0/PAGAMENTS+REALITZATS+2N+TRIMESTRE+2026/d8624c1e-e471-4b86-938d-2a6ae0acdc3c"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/0/PAGAMENTS+REALITZATS+2N+TRIMESTRE+2026/d8624c1e-e471-4b86-938d-2a6ae0acdc3c"
 pagines: 1
 paraules: 188

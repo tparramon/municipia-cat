@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "Convocatòria Ple 15.10.2019"
 url: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+Ple+15.10.2019/d5327a28-2e50-4da9-8d76-e18c6599d7ec"
+data: "2019"
 pdf: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+Ple+15.10.2019/d5327a28-2e50-4da9-8d76-e18c6599d7ec"
 pagines: 2
 paraules: 508

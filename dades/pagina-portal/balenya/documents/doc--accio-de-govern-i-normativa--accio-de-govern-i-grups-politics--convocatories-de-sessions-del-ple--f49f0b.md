@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 29 de setembre 2025"
 url: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+29+de+setembre+2025/7f5bed7b-a540-4499-ab36-c50e20e89b62"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+29+de+setembre+2025/7f5bed7b-a540-4499-ab36-c50e20e89b62"
 pagines: 1
 paraules: 305

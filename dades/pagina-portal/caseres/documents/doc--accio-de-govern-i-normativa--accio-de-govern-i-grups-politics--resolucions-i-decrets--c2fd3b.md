@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43041"
 titol: "Decrets 2017"
 url: "https://seu-e.cat/documents/1256129/2723851/Decrets+2017/5b59bf3b-82c5-46b6-8817-64f9ffc2b51d"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1256129/2723851/Decrets+2017/5b59bf3b-82c5-46b6-8817-64f9ffc2b51d"
 pagines: 1
 paraules: 189

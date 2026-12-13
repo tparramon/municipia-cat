@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "2.- Convocatòria Ple núm. 2/2020"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria+ple+-+20201022.pdf/bac3fbff-7562-440a-a963-2394d800c9cf"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria+ple+-+20201022.pdf/bac3fbff-7562-440a-a963-2394d800c9cf"
 pagines: 2
 paraules: 258

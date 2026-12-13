@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "PENDENTS DE PAGAMENT 1R TRIMESTRE 2025"
 url: "https://seu-e.cat/documents/5153065/19169864/PENDENTS+DE+PAGAMENT+1R+TRIMESTRE+2025/eea6073f-fa1c-48ca-b0e5-e68229359015"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/19169864/PENDENTS+DE+PAGAMENT+1R+TRIMESTRE+2025/eea6073f-fa1c-48ca-b0e5-e68229359015"
 pagines: 1
 paraules: 215

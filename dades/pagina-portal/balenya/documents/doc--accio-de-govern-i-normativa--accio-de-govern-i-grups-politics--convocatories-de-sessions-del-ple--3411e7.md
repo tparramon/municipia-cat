@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 7 de març de 2022"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+7+de+mar%C3%A7+de+2022/07d8a107-6e60-4945-ace5-4ced5948f194"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+7+de+mar%C3%A7+de+2022/07d8a107-6e60-4945-ace5-4ced5948f194"
 pagines: 1
 paraules: 306

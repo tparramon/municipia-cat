@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08272"
 titol: "LIQUIDACIÓ DESPESES 2024"
 url: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+DESPESES+2024/ecb6b728-92d2-43a3-b118-e9ed879e4377"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+DESPESES+2024/ecb6b728-92d2-43a3-b118-e9ed879e4377"
 pagines: 3
 paraules: 2306

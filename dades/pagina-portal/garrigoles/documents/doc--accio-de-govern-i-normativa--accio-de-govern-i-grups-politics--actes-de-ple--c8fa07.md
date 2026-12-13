@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Ordinari 15 de desembre de 2021"
 url: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+ORDINARI+15+DESEMBRE+2021+SIG.pdf/26a593f7-31ae-4b55-9c70-b088d670270c"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+ORDINARI+15+DESEMBRE+2021+SIG.pdf/26a593f7-31ae-4b55-9c70-b088d670270c"
 pagines: 3
 paraules: 1209

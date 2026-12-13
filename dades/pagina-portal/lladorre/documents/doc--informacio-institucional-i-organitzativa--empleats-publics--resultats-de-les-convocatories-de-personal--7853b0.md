@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "25123"
 titol: "Personal CALP estiu 2017"
 url: "https://seu-e.cat/documents/2349920/0/Personal+CALP+estiu+2017/8ff9efea-e00d-4f70-b011-1e715ef11fe1"
+data: "2017"
 pdf: "https://seu-e.cat/documents/2349920/0/Personal+CALP+estiu+2017/8ff9efea-e00d-4f70-b011-1e715ef11fe1"
 pagines: 1
 paraules: 152

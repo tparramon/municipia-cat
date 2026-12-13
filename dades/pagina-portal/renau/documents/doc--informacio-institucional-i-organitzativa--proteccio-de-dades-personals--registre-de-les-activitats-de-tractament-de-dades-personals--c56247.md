@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/r
 municipi: "43122"
 titol: "RAT Renau 2026"
 url: "https://seu-e.cat/documents/2872209/0/RAT+Renau+2026/da47c249-d79e-4214-b0bc-301619fd2de6"
+data: "2026"
 pdf: "https://seu-e.cat/documents/2872209/0/RAT+Renau+2026/da47c249-d79e-4214-b0bc-301619fd2de6"
 pagines: 100
 paraules: 22237

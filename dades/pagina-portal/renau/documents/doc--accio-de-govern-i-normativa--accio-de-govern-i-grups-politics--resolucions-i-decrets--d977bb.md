@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43122"
 titol: "PRIMER SEMESTRE 2024 DECRETS I ACORDS"
 url: "https://seu-e.cat/documents/2872209/21006664/PRIMER+SEMESTRE+2024+DECRETS+I+ACORDS/9630ac27-b229-4e87-a279-fe62f8328414"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2872209/21006664/PRIMER+SEMESTRE+2024+DECRETS+I+ACORDS/9630ac27-b229-4e87-a279-fe62f8328414"
 pagines: 4
 paraules: 1168

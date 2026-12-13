@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets de 20 de gener de 2022 a 20 abril de 2022"
 url: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+20+DE+GENER+A+20+ABRIL+2022.pdf/3c4453b1-1fc6-4d9c-823f-50ac4b69c7b1"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+20+DE+GENER+A+20+ABRIL+2022.pdf/3c4453b1-1fc6-4d9c-823f-50ac4b69c7b1"
 pagines: 1
 paraules: 420

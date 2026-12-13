@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "17194"
 titol: "Certificat de l'acord de ple de ratificació de la liquidació del pressupost."
 url: "https://www.seu-e.cat/documents/5594529/13848276/CERT+LIQUID+PRESSUP+2022.pdf/a54c7c84-4c6a-4150-bb5d-efa5a66d1c28"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13848276/CERT+LIQUID+PRESSUP+2022.pdf/a54c7c84-4c6a-4150-bb5d-efa5a66d1c28"
 pagines: 1
 paraules: 100

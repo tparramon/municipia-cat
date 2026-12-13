@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17055"
 titol: "R"
 url: "http://www.seu-e.cat/documents/5753460/7108694/Relaci%C3%B3+de+factures+1-2016.pdf/dd755626-3eaa-4009-8dca-d6c3f6c3de61"
+data: "2016"
 pdf: "http://www.seu-e.cat/documents/5753460/7108694/Relaci%C3%B3+de+factures+1-2016.pdf/dd755626-3eaa-4009-8dca-d6c3f6c3de61"
 pagines: 2
 paraules: 841

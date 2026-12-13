@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "43158"
 titol: "Pla local de Joventut 2021-2024"
 url: "https://seu-e.cat/documents/684826/0/Pla+local+de+Joventut+2021-2024/fdb63ede-d3e6-4bed-8099-b8b9e20e6953"
+data: "2021"
 pdf: "https://seu-e.cat/documents/684826/0/Pla+local+de+Joventut+2021-2024/fdb63ede-d3e6-4bed-8099-b8b9e20e6953"
 pagines: 22
 paraules: 4751

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 30 de setembre 2024"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+30+de+setembre+2024/d23c6cf5-92c1-4fca-bc72-4bc474f2a9c5"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+30+de+setembre+2024/d23c6cf5-92c1-4fca-bc72-4bc474f2a9c5"
 pagines: 1
 paraules: 319

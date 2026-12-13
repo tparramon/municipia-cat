@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08272"
 titol: "ESTATUTS DEL CONSORCI DE LA VALL DEL GES, ORÍS I BISAURA DEL 2015"
 url: "https://seu-e.cat/documents/5153065/19371675/ESTATUTS+DEL+CONSORCI+DE+LA+VALL+DEL+GES%2C+OR%C3%8DS+I+BISAURA+DEL+2015/ade81b3e-feba-492e-9a03-6ac9e80667da"
+data: "2015"
 pdf: "https://seu-e.cat/documents/5153065/19371675/ESTATUTS+DEL+CONSORCI+DE+LA+VALL+DEL+GES%2C+OR%C3%8DS+I+BISAURA+DEL+2015/ade81b3e-feba-492e-9a03-6ac9e80667da"
 pagines: 9
 paraules: 4789

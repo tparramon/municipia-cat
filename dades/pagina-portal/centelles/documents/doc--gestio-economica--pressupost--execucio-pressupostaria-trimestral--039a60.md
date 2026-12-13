@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "3r trimestre 2022"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2022.pdf/2a4249c8-7a9f-4545-9b77-ef1c3edd6ad9"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2022.pdf/2a4249c8-7a9f-4545-9b77-ef1c3edd6ad9"
 pagines: 27
 paraules: 10228

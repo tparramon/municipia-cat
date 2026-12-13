@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte decrets 4t 2017"
 url: "https://www.seu-e.cat/documents/2611557/6185778/extracte+decrets+4t+2017.pdf/685e05ab-5a51-43e2-8323-686a7abc2ac5"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/extracte+decrets+4t+2017.pdf/685e05ab-5a51-43e2-8323-686a7abc2ac5"
 pagines: 1
 paraules: 74

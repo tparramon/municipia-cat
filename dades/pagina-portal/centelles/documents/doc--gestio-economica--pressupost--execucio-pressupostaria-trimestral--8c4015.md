@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "4t trimestre 2021"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2021.pdf/5b45af22-e627-4cce-8f94-25727255e3ad"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2021.pdf/5b45af22-e627-4cce-8f94-25727255e3ad"
 pagines: 28
 paraules: 10763

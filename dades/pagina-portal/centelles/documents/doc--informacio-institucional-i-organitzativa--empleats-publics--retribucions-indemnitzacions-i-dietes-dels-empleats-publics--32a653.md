@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "08067"
 titol: "Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives"
 url: "https://seu-e.cat/documents/2691568/7485968/retribucions-carrecs-electes-2023.pdf/2e429ac0-82af-472b-9c47-a693cfcadf56"
+data: "2023"
 pdf: "https://seu-e.cat/documents/2691568/7485968/retribucions-carrecs-electes-2023.pdf/2e429ac0-82af-472b-9c47-a693cfcadf56"
 pagines: 1
 paraules: 258

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "17194"
 titol: "Relació de despeses de publicitat (en format pdf)"
 url: "https://www.seu-e.cat/documents/5594529/13848276/REL+DESPESES+PUBLICITAT+2022+PDF/0fb58ab7-741b-49c7-941b-ef32d090d27e"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13848276/REL+DESPESES+PUBLICITAT+2022+PDF/0fb58ab7-741b-49c7-941b-ef32d090d27e"
 pagines: 1
 paraules: 165

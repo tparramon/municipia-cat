@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08045"
 titol: "Relació de decrets d'alcaldia (2026)"
 url: "https://seu-e.cat/documents/1671857/19632824/Decrets+de+l%271+al+45.xls/ef27cc4e-e351-4d00-9bd2-f1c91e8676e8"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1671857/19632824/Decrets+de+l%271+al+45.xls/ef27cc4e-e351-4d00-9bd2-f1c91e8676e8"
 pagines: 1
 paraules: 3532
@@ -22,27 +23,76 @@ Workbookˇˇˇˇ›MMsoDataStoreˇˇˇˇˇˇˇˇ∞V+Â.›¿/V+Â.›0Q5M€BHU
 
 ˇˇˇˇˇˇˇˇ+∑1Propertiesˇˇˇˇˇˇˇˇˇˇˇˇ…SummaryInformation(
 
-ˇˇˇˇºDocumentSummaryInformation8ˇˇˇˇˇˇˇˇˇˇˇˇêCompObjˇˇˇˇˇˇˇˇˇˇˇˇ&u ZOÕ…·∞¡‚\pN˙ria GÛmez Alcal‡ B∞a¿=úØº=ˇˇÄp∏,8X@ç"∑⁄1»ˇêArial1»ˇêArial1»ˇêArial1»ˇêArial1ˇºCalibri1»ˇêArial1*h6êCalibri Light1,6ºCalibri16ºCalibri1‹6ºCalibri1‹êCalibri1‹êCalibri1‹<êCalibri1‹>êCalibri1‹?ºCalibri1‹4ºCalibri1‹4êCalibri1‹ ºCalibri1‹
+ˇˇˇˇºDocumentSummaryInformation8ˇˇˇˇˇˇˇˇˇˇˇˇêCompObjˇˇˇˇˇˇˇˇˇˇˇˇ&u ZOÕ…·∞¡‚\pN˙ria GÛmez Alcal‡ B∞a¿=úØº=ˇˇÄp∏,8X@ç"∑⁄1»ˇêArial1»ˇêArial1»ˇêArial1»ˇêArial1ˇºCalibri1»ˇêArial1*h6ê
+Calibri Light1,6ºCalibri16ºCalibri1‹6ºCalibri1‹êCalibri1‹êCalibri1‹<êCalibri1‹>êCalibri1‹?ºCalibri1‹4ºCalibri1‹4êCalibri1‹ ºCalibri1‹
 
-êCalibri1‹êCalibri1‹ºCalibri1‹ êCalibri1‹êCalibri3#,##0\ "¨ ";\-#,##0\ "¨ "=#,##0\ "¨ ";[Red]\-#,##0\ "¨ "?#,##0.00\ "¨ ";\-#,##0.00\ "¨ "I"#,##0.00\ "¨ ";[Red]\-#,##0.00\ "¨ "q*6_-* #,##0\ "¨ "_-;\-* #,##0\ "¨ "_-;_-* "-"\ "¨ "_-;_-@_-,)'_-* #,##0_-;\-* #,##0_-;_-* "-"_-;_-@_-Å,>_-* #,##0.00\ "¨ "_-;\-* #,##0.00\ "¨ "_-;_-* "-"??\ "¨ "_-;_-@_-4+/_-* #,##0.00_-;\-* #,##0.00_-;_-* "-"??_-;_-@_-§"$"#,##0_);\("$"#,##0\)!•"$"#,##0_);[Red]\("$"#,##0\)"¶"$"#,##0.00_);\("$"#,##0.00\)'ß""$"#,##0.00_);[Red]\("$"#,##0.00\)7®2_("$"* #,##0_);_("$"* \(#,##0\);_("$"* "-"_);_(@_).©)_(* #,##0_);_(* \(#,##0\);_(* "-"_);_(@_)?™:_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)6´1_(* #,##0.00_);_(* \(#,##0.00\);_(* "-"??_);_(@_)¨#,##0.00\ "¨ "‡ıˇ ¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ ¿ ‡ıˇ ¥ü ‡ıˇ ¥Ø ‡ıˇ ¥â ‡ıˇ ¥ö ‡ıˇ ¥õ ‡ıˇ ¥™ ‡ıˇ ¥¨ ‡ıˇ ¥Ø ‡ıˇ ¥ñ ‡ıˇ ¥´ ‡ıˇ ¥¨ ‡ıˇ ¥´ ‡ıˇ ¥± ‡ıˇ ¥Ø ‡ıˇ ¥ñ ‡ıˇ ¥´ ‡ıˇ ¥¨ ‡ıˇ ¥π ‡ıˇ ¥™ ‡ıˇ îóóñ ‡ıˇ îfføø∑ ‡ıˇ ‘`¿ ‡ıˇ ‘P¿ ‡
+êCalibri1‹êCalibri1‹ºCalibri1‹ êCalibri1‹êCalibri3#,##0\ "¨ ";\-#,##0\ "¨ "=#,##0\ "¨ ";[Red]\-#,##0\ "¨ "?#,##0.00\ "¨ ";\-#,##0.00\ "¨ "I"#,##0.00\ "¨ ";[Red]\-#,##0.00\ "¨ "q*6_-* #,##0\ "¨ "_-;\-* #,##0\ "¨ "_-;_-* "-"\ "¨ "_-;_-@_-,)'_-* #,##0_-;\-* #,##0_-;_-* "-"_-;_-@_-Å,>_-* #,##0.00\ "¨ "_-;\-* #,##0.00\ "¨ "_-;_-* "-"??\ "¨ "_-;_-@_-4+/_-* #,##0.00_-;\-* #,##0.00_-;_-* "-"??_-;_-@_-§"$"#,##0_);\("$"#,##0\)!•"$"#,##0_);[Red]\("$"#,##0\)"¶"$"#,##0.00_);\("$"#,##0.00\)'ß""$"#,##0.00_);[Red]\("$"#,##0.00\)7®2_("$"* #,##0_);_("$"* \(#,##0\);_("$"* "-"_);_(@_).©)_(* #,##0_);_(* \(#,##0\);_(* "-"_);_(@_)?™:_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)6´1_(* #,##0.00_);_(* \(#,##0.00\);_(* "-"??_);_(@_)¨
+#,##0.00\ "¨ "‡ıˇ ¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ ¿ ‡ıˇ ¥ü ‡ıˇ ¥Ø ‡ıˇ ¥â ‡ıˇ ¥ö ‡ıˇ ¥õ ‡ıˇ ¥™ ‡ıˇ ¥¨ ‡ıˇ ¥Ø ‡ıˇ ¥ñ ‡ıˇ ¥´ ‡ıˇ ¥¨ ‡ıˇ ¥´ ‡ıˇ ¥± ‡ıˇ ¥Ø ‡ıˇ ¥ñ ‡ıˇ ¥´ ‡ıˇ ¥¨ ‡ıˇ ¥π ‡ıˇ ¥™ ‡ıˇ îóóñ ‡ıˇ îfføø∑ ‡ıˇ ‘`¿ ‡ıˇ ‘P¿ ‡
 
-ıˇ Ù¿ ‡ıˇ ¥æ ‡ıˇ ¥µ ‡ıˇ ¥∑ ‡ıˇ ¥≥ ‡ıˇ ¥± ‡ıˇ ¥π ‡ıˇ îóóØ ‡ıˇ ¥≠ ‡´ıˇ ¯¿ ‡©ıˇ ¯¿ ‡™ıˇ ¯¿ ‡®ıˇ ¯¿ ‡ıˇ ¥´ ‡ıˇ úö ‡ ıˇ ¯¿ ‡ıˇ îøøñ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ ıˇ ‘P¿ ‡
+ıˇ Ù¿ ‡ıˇ ¥æ ‡ıˇ ¥µ ‡ıˇ ¥∑ ‡ıˇ ¥≥ ‡ıˇ ¥± ‡ıˇ ¥π ‡ıˇ îóóØ ‡ıˇ ¥≠ ‡´ıˇ ¯¿ ‡©ıˇ ¯¿ ‡™ıˇ ¯¿ ‡®ıˇ ¯¿ ‡
+ıˇ ¥´ ‡ıˇ úö ‡ ıˇ ¯¿ ‡ıˇ îøøñ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ıˇ Ù¿ ‡ ıˇ ‘P¿ ‡
 
-ıˇ ‘ Ä¿ ‡ıˇ ‘a>¿ ‡"x, ‡)0¿ ||@Î»Æ}A}00\);_(*ef;_(@_).}A}00\);_(*ef;_(@_).}A}00\);_(*ef;_(@_).}A}00\);_(*ef;_(@_).}A}00\);_(*ef;_(@_).}A}00\);_(*ef ;_(@_).}A}00\);_(*ÃL;_(@_).}A}00\);_(*ÃL;_(@_).}A}00\);_(*ÃL;_(@_).}A}00\);_(*ÃL;_(@_).}A}00\);_(*ÃL;_(@_).}A}00\);_(*ÃL ;_(@_).}A}00\);_(*23;_(@_).}A}00\);_(*23;_(@_).}A}00\);_(*23;_(@_).}A}00\);_(*23;_(@_).}A} 00\);_(*23;_(@_).}A}!00\);_(*23 ;_(@_).}A}"aˇ00\);_(*∆ÔŒˇ;_(@_).}ë}#˙}ˇ00\);_(*ÚÚÚˇ;_(@_).ˇ"_-;ˇ"??\ ˇ;_-@
+ıˇ ‘ Ä¿ ‡ıˇ ‘a>¿ ‡"x, ‡)0¿ ||@Î»Æ}A}
+00\);_(*ef;_(@_).}A}
+00\);_(*ef;_(@_).}A}
+00\);_(*ef;_(@_).}A}
+00\);_(*ef;_(@_).}A}
+00\);_(*ef;_(@_).}A}
+00\);_(*ef ;_(@_).}A}
+00\);_(*ÃL;_(@_).}A}
+00\);_(*ÃL;_(@_).}A}
+00\);_(*ÃL;_(@_).}A}
+00\);_(*ÃL;_(@_).}A}
+00\);_(*ÃL;_(@_).}A}
+00\);_(*ÃL ;_(@_).}A}
+00\);_(*23;_(@_).}A}
+00\);_(*23;_(@_).}A}
+00\);_(*23;_(@_).}A}
+00\);_(*23;_(@_).}A} 
+00\);_(*23;_(@_).}A}!
+00\);_(*23 ;_(@_).}A}"
+aˇ00\);_(*∆ÔŒˇ;_(@_).}ë}#
+˙}ˇ00\);_(*ÚÚÚˇ;_(@_).ˇ"_-;ˇ"??\ ˇ;_-@
 
-ˇ}ë}$00\);_(*•••ˇ;_(@_).???ˇ"_-;???ˇ"??\ ???ˇ;_-@
+ˇ}ë}$
+00\);_(*•••ˇ;_(@_).???ˇ"_-;???ˇ"??\ ???ˇ;_-@
 
-???ˇ}A}%˙}ˇ00\);_(*ˇÄˇ;_(@_).}A}(00\);_(*;_(@_).}A})00\);_(*;_(@_).}A}*00\);_(*;_(@_).}A}+00\);_(*;_(@_).}A},00\);_(*;_(@_).}A}-00\);_(* ;_(@_).}ë}.??vˇ00\);_(*ˇÃôˇ;_(@_).ˇ"_-;ˇ"??\ ˇ;_-@
+???ˇ}A}%
+˙}ˇ00\);_(*ˇÄˇ;_(@_).}A}(
+00\);_(*;_(@_).}A})
+00\);_(*;_(@_).}A}*
+00\);_(*;_(@_).}A}+
+00\);_(*;_(@_).}A},
+00\);_(*;_(@_).}A}-
+00\);_(* ;_(@_).}ë}.
+??vˇ00\);_(*ˇÃôˇ;_(@_).ˇ"_-;ˇ"??\ ˇ;_-@
 
-ˇ}A}/úˇ00\);_(*ˇ«Œˇ;_(@_).}A}4úWˇ00\);_(*ˇÎúˇ;_(@_).}x}5ˇˇÃˇ00\);_(*≤≤≤ˇˇÎúˇ;_(≤≤≤ˇˇ"_ ≤≤≤ˇˇ"?
+ˇ}A}/
+úˇ00\);_(*ˇ«Œˇ;_(@_).}A}4
+úWˇ00\);_(*ˇÎúˇ;_(@_).}x}5ˇˇÃˇ00\);_(*≤≤≤ˇˇÎúˇ;_(≤≤≤ˇˇ"_ ≤≤≤ˇˇ"?
 
-≤≤≤ˇˇ;_}ë}7???ˇ00\);_(*ÚÚÚˇ;_(???ˇ"_ ???ˇ"?
+≤≤≤ˇˇ;_}ë}7
+???ˇ00\);_(*ÚÚÚˇ;_(???ˇ"_ ???ˇ"?
 
 ???ˇ;_-@
 
-???ˇ}-}8ˇˇ00\);_(*}-}9ˇ00\);_(*}-}:00\);_(*}A}&00\);_(*;_(}A};00\);_(*ˇ?;_(}A}<00\);_(*23;_(}-}'00\);_(*}U}=00\);_(*;_("_ ì20% - …nfasis1íOíˇ20% - …nfasis1efŸ·Úˇˇ%ì20% - …nfasis2íOí"ˇ20% - …nfasis2ef¸‰÷ˇˇ%ì20% - …nfasis3íOí&ˇ20% - …nfasis3efÌÌÌˇˇ%ì20% - …nfasis4íOí*ˇ20% - …nfasis4efˇÚÃˇˇ%ì20% - …nfasis5íOí.ˇ20% - …nfasis5ef›Î˜ˇˇ%ì20% - …nfasis6íOí2ˇ20% - …nfasis6 ef‚Ô⁄ˇˇ%ì40% - …nfasis1íOíˇ40% - …nfasis1ÃL¥∆Áˇˇ%ì40% - …nfasis2íOí#ˇ40% - …nfasis2ÃL¯À≠ˇˇ%ì40% - …nfasis3íOí'ˇ40% - …nfasis3ÃL€€€ˇˇ%ì40% - …nfasis4íOí+ˇ40% - …nfasis4ÃLˇÊôˇˇ%ì40% - …nfasis5íOí/ˇ40% - …nfasis5ÃLΩ◊Óˇˇ%ì40% - …nfasis6íOí3ˇ40% - …nfasis6 ÃL∆‡¥ˇˇ%ì60% - …nfasis1íOí ˇ60% - …nfasis123é©€ˇˇ%ì60% - …nfasis2íOí$ˇ60% - …nfasis223Ù∞Ñˇˇ%ì60% - …nfasis3íOí(ˇ60% - …nfasis323………ˇˇ%ì60% - …nfasis4íOí,ˇ60% - …nfasis423ˇŸfˇˇ%ì 60% - …nfasis5íOí0ˇ60% - …nfasis523õ¬Êˇˇ%ì!60% - …nfasis6íOí4ˇ60% - …nfasis6 23©–éˇˇ%ì
+???ˇ}-}8
+ˇˇ00\);_(*}-}9
+ˇ00\);_(*}-}:
+00\);_(*}A}&
+00\);_(*;_(}A};
+00\);_(*ˇ?;_(}A}<
+00\);_(*23;_(}-}'
+00\);_(*}U}=
+00\);_(*;_("_ ì20% - …nfasis1íOíˇ20% - …nfasis1efŸ·Úˇˇ%ì20% - …nfasis2íOí"ˇ20% - …nfasis2ef¸‰÷ˇˇ%ì20% - …nfasis3íOí&ˇ20% - …nfasis3efÌÌÌˇˇ%ì20% - …nfasis4íOí*ˇ20% - …nfasis4efˇÚÃˇˇ%ì20% - …nfasis5íOí.ˇ20% - …nfasis5ef›Î˜ˇˇ%ì20% - …nfasis6íOí2ˇ20% - …nfasis6 ef‚Ô⁄ˇˇ%ì40% - …nfasis1íOíˇ40% - …nfasis1ÃL¥∆Áˇˇ%ì40% - …nfasis2íOí#ˇ40% - …nfasis2ÃL¯À≠ˇˇ%ì40% - …nfasis3íOí'ˇ40% - …nfasis3ÃL€€€ˇˇ%ì40% - …nfasis4íOí+ˇ40% - …nfasis4ÃLˇÊôˇˇ%ì40% - …nfasis5íOí/ˇ40% - …nfasis5ÃLΩ◊Óˇˇ%ì40% - …nfasis6íOí3ˇ40% - …nfasis6 ÃL∆‡¥ˇˇ%ì60% - …nfasis1íOí ˇ60% - …nfasis123é©€ˇˇ%ì60% - …nfasis2íOí$ˇ60% - …nfasis223Ù∞Ñˇˇ%ì60% - …nfasis3íOí(ˇ60% - …nfasis323………ˇˇ%ì60% - …nfasis4íOí,ˇ60% - …nfasis423ˇŸfˇˇ%ì 60% - …nfasis5íOí0ˇ60% - …nfasis523õ¬Êˇˇ%ì!60% - …nfasis6íOí4ˇ60% - …nfasis6 23©–éˇˇ%ì
 
-"Buenoí=íˇBuenoˇ∆ÔŒˇˇaˇ%ì#C·lculoíyíˇC·lculoˇÚÚÚˇˇ˙}ˇ%ˇˇˇˇˇˇ ˇˇì$Celda de comprobaciÛníïíˇCelda de comprobaciÛnˇ•••ˇˇˇˇˇ%ˇ???ˇˇ???ˇˇ???ˇ ˇ???ˇì%Celda vinculadaíSíˇCelda vinculadaˇ˙}ˇ%ˇˇÄˇì&Encabezado 1íMíˇEncabezado 1DTjˇ%Drƒˇì'Encabezado 4í?íˇEncabezado 4DTjˇ%ì(…nfasis1íCíˇ…nfasis1Drƒˇˇˇˇˇ%ì)…nfasis2íCí!ˇ…nfasis2Ì}1ˇˇˇˇˇ%ì*…nfasis3íCí%ˇ…nfasis3•••ˇˇˇˇˇ%ì+…nfasis4íCí)ˇ…nfasis4ˇ¿ˇˇˇˇˇ%ì,…nfasis5íCí-ˇ…nfasis5[õ’ˇˇˇˇˇ%ì-…nfasis6íCí1ˇ…nfasis6 p≠Gˇˇˇˇˇ%ì.EntradaíyíˇEntradaˇˇÃôˇˇ??vˇ%ˇˇˇˇˇˇ ˇˇì/
+"Buenoí=íˇBuenoˇ∆ÔŒˇˇaˇ%ì#C·lculoíyíˇC·lculoˇÚÚÚˇˇ˙}ˇ%ˇˇˇˇˇˇ ˇˇì$Celda de comprobaciÛníïíˇCelda de comprobaciÛnˇ•••ˇˇˇˇˇ%ˇ???ˇˇ???ˇˇ???ˇ ˇ???ˇì%Celda vinculadaíSíˇCelda vinculadaˇ˙}ˇ%ˇˇÄˇì&Encabezado 1íMíˇEncabezado 1DTjˇ%Drƒˇì'Encabezado 4í?íˇEncabezado 4DTjˇ%ì
+(…nfasis1íCíˇ…nfasis1Drƒˇˇˇˇˇ%ì
+)…nfasis2íCí!ˇ…nfasis2Ì}1ˇˇˇˇˇ%ì
+*…nfasis3íCí%ˇ…nfasis3•••ˇˇˇˇˇ%ì
++…nfasis4íCí)ˇ…nfasis4ˇ¿ˇˇˇˇˇ%ì
+,…nfasis5íCí-ˇ…nfasis5[õ’ˇˇˇˇˇ%ì
+-…nfasis6íCí1ˇ…nfasis6 p≠Gˇˇˇˇˇ%ì.EntradaíyíˇEntradaˇˇÃôˇˇ??vˇ%ˇˇˇˇˇˇ ˇˇì/
 
 IncorrectoíGíˇ
 
@@ -54,29 +104,48 @@ Moneda [0]ì4NeutralíAíˇNeutralˇˇÎúˇˇúWˇ%ìÄˇí"íˇNormalì
 
 ˇNotasˇˇˇÃˇˇ≤≤≤ˇˇ≤≤≤ˇˇ≤≤≤ˇ ˇ≤≤≤ˇì6Äˇí*íˇ
 
-Porcentajeì7SalidaíwíˇSalidaˇÚÚÚˇˇ???ˇ%ˇ???ˇˇ???ˇˇ???ˇ ˇ???ˇì8Texto de advertenciaíOíˇTexto de advertenciaˇˇˇ%ì9Texto explicativoíIí5ˇTexto explicativoˇˇ%ì:TÌtuloí3íˇTÌtuloDTjˇ%ì;TÌtulo 2íEíˇTÌtulo 2DTjˇ%ˇ?¢∏·ˇì<TÌtulo 3íEíˇTÌtulo 3DTjˇ%23é©€ˇì
+Porcentajeì7SalidaíwíˇSalidaˇÚÚÚˇˇ???ˇ%ˇ???ˇˇ???ˇˇ???ˇ ˇ???ˇì8Texto de advertenciaíOíˇTexto de advertenciaˇˇˇ%ì9Texto explicativoíIí5ˇTexto explicativoˇˇ%ì:TÌtuloí3íˇTÌtuloDTjˇ%ì
+;TÌtulo 2íEíˇTÌtulo 2DTjˇ%ˇ?¢∏·ˇì
+<TÌtulo 3íEíˇTÌtulo 3DTjˇ%23é©€ˇì
 
 =TotalíMíˇTotalˇ%DrƒˇDrƒˇéXéêTableStyleMedium2PivotStyleLight16`ÖßEDOCUMENTS_TROBATSöö££å""Æ¡¡5Í¸Ç..Nom del document5DEC_ALC_2026/5_ACORD EXPRES PRORROGA CONVENI_11122025'DEC_ALC_2026/4_CONTRACTE MENOR_17122025+DEC_ALC_2026/1_PRORROGA PRESSUPOST_22122025RDEC_ALC_2026/2_ BAIXA REBUT IMPOST SOBRE BENS IMMOBLES R⁄STICS CONSTRUœTS_05012026 DEC_ALC_2026/3_RUTA 4X4_23122025/DEC_ALC_2026/7_DESESTIMENT SOL∑LICITUD_15012026YDEC_ALC_2026/6_INCOACIO DEL PROCEDIMENT DE PROTECCIO DE LA LEGALITAT URBANISTICA_150120261DEC_ALC_2026/11_ACCEPTACIO SUBVENCIO PPI_16012026+DEC_ALC_2026/13_COMPTE GESTIO 2025_20012026SDEC_ALC_2026/12_ACCEPTACIO DE DESPESES I AUTORITZACIO PAGAMENTS 31.12.2025_26012026>DEC_ALC_2026/10_RECONEIXEMENT EXTRAJUDICIAL DE CREDIT_26012026NDEC_ALC_2026/14_ACCEPTACIO DE DESPESES I AUTORITZACIO PAGAMENTS GENER_260120263DEC_ALC_2026/9_ADDENDA CONVENI SAT DIGITAL_27012026CDEC_ALC_2026/8_ENCARREC GESTIO ACTUACIONS SUBVENCIO CAMINS_270120267DEC_ALC_2026/16_RESOLUCIO INCOACIO PROCEDIMENT_21012026vDEC_ALC_2026/17_CONVENI CESSIO US PUNTUAL DE L'ESGLESIA DE SANT MARTI DE CAPOLAT I SANT ANDREU DE LA SERRETA_28012026PDEC_ALC_2026/15_ADHESIO ACORD MARC DE SUBMINISTRAMENT ENERGIA ELECTRICA_280120267DEC_ALC_2026/23_APROVACIO COMISSIO DE SERVEIS _03022026)DEC_ALC_2026/18_DECRET DENEGACIO_03022026LDEC_ALC_2026/21_EXTINCIO CONVENIS SUBMINISTRAMENT D'AIGUA GRATUœTA_05022026ODEC_ALC_2026/19_ACCEPTACIO DE DESPESES I AUTORITZACIO PAGAMENTS FEBRER_170220266DEC_ALC_2026/20_Convocatoria PLE-24/02/2026-1_20022026NDEC_ALC_2026/22_ADHESIO A LA XARXA DE MUNICIPIS DELS EQUIPAMENTS 2030_250220263DEC_ALC_2026/24_LIQUIDACIO PRESSUPOST 2025_03032026:DEC_ALC_2026/25_PLA PRESSUPOSTARI A MITJA TERMINI_10032026ODEC_ALC_2026/26_ACCEPTACIO DE DESPESES I AUTORITZACIO PAGAMENTS MAR« 1_170320262DEC_ALC_2026/28_RESOLUCIO CONTRACTE OBRES_170320265DEC_ALC_2026/29_INICI EXPEDIENT CONTRACTACIO_170320266DEC_ALC_2026/27_ConvocatÚria PLE-24/03/2026-2_20032026ODEC_ALC_2026/30_ACCEPTACIO DE DESPESES I AUTORITZACIO PAGAMENTS MAR« 2_31032026CDEC_ALC_2026/31_AUTORITZACIO 34E CLASSIC VILA DE GIRONELLA_140420262DEC_ALC_2026/32_INCORPORACIO DE ROMANENTS_200420266DEC_ALC_2026/33_ConvocatÚria CEC-28/04/2026-1_14042026KDEC_ALC_2026/34_ASSABENTAT CANVI TITULARITAT LA CANTINA DE LLINARS_150420266DEC_ALC_2026/35_ConvocatÚria PLE-28/04/2026-3_21042026)DEC_ALC_2026/36_ACCEPTACIO AJUTS_24042026KDEC_ALC_2026/37_ACCEPTACIO DESPESES I AUTORITZACIO PAGAMENTS ABRIL_27042026)DEC_ALC_2026/38_BAIXA REBUT IBI _29042026ZDEC_ALC_2026/39_LLICENCIA OBRES INSTAL∑LACIO EXPLOTACIO CRIAN«A AVIRAM AUTOCONSUM_190520268DEC_ALC_2026/40_LLICENCIA OBRES LINIA ELECTRICA_190520266DEC_ALC_2026/41_ConvocatÚria PLE-25/05/2026-4_22052026JDEC_ALC_2026/42_ACCEPTACIO DESPESES I AUTORITZACIO PAGAMENTS MAIG_25052026FDEC_ALC_2026/43_ATORGAMENT LLICENCIA OBRES AMPLIACIO PALLISSA_260520261DEC_ALC_2026/44_ADQUISICIO PALA LLEVANEU_150620268DEC_ALC_2026/45_TARGETA APARCAMENT DISCAPACITAT_26062026ˇ2J-Û.µÛ0µP3S5K7
 
-ccñcñåPK!Èﬁøˇ[Content_Types].xml¨ëÀN√0E˜H¸ÉÂ-Jú≤@%ÈÇ«é«¢|¿»ô$…ÿ≤ßU˚˜L“TB® l,Ÿ3˜û;„rΩµ√òúßJØÚB+$ÎG]•ﬂ7OŸ≠VâÅ<a•òÙ∫æº(7áÄIâöR•{ÊpgL≤=éêrê§“˙8À5v&Ä˝ÄÕuQ‹Îâë8„…C◊Â∂∞X=ÓÂ˘ò$‚ê¥∫?6N¨JCÉ≥¿í‘Ï®˘F…B. π'ı.§+â°ÕY¬T˘∞Ë^e5—5®ﬁ Úå√∞â_œg -Êø;ûâÏ€÷Ylº›é≤é|6^ÃN¡ˇ`ı?Ë”Ã[ˇˇPK!•÷ßÁ¿6_rels/.relsÑèœj√0áÔÖΩÉ—}Q“√%v/•êC/£}·(h"€Î€O«
+ccñcñ
+åPK!Èﬁøˇ[Content_Types].xml¨ëÀN√0E˜H¸ÉÂ-Jú≤@%ÈÇ«é«¢|¿»ô$…ÿ≤ßU˚˜L“TB® l,Ÿ3˜û;„rΩµ√òúßJØÚB+$ÎG]•ﬂ7OŸ≠VâÅ<a•òÙ∫æº(7áÄIâöR•{ÊpgL≤=éêrê§“˙8À5v&Ä˝ÄÕuQ‹Îâë8„…C◊Â∂∞X=ÓÂ˘ò$‚ê¥∫?6N¨JCÉ≥¿í‘Ï®˘F…B. π'ı.§+â°ÕY¬T˘∞Ë^e5—5®ﬁ Úå√∞â_œg -Êø;ûâÏ€÷Ylº›é≤é|6^ÃN¡ˇ`ı?Ë”Ã[ˇˇPK!•÷ßÁ¿6_rels/.relsÑèœj√0áÔÖΩÉ—}Q“√%v/•êC/£}·(h"€Î€O«
 
 ªÑ§Ô˜©=˛Æã˘·îÁ ö™√‚C?Àh·v=øÇ…Ö§ß%[xpÜ£{€µ_ºP—£<Õ1•H∂0ïàŸOºRÆBd—…“JE€4b$ßëq_◊òû‡6L”ıR◊7`Æè®…ˇ≥√0ÃûO¡Ø,ÂEn7îLi‰b°®/„SΩê®e™‘–µ∏˘÷˝ˇˇPK!kyñÉätheme/theme/themeManager.xmlÃM
 
-√ @·}°wêŸ7cª(Eb≤ÀÆªˆCúA«†“ü€◊Â„É7Œﬂ’õKY,úäeÕ.à∑|,ß®⁄H≈,l·«ÊÈx…¥çﬂI»sQ}#’êÖ≠µ› ÷µ+’!Ô,›^π$j=ãGWË”˜)‚EÎ+&
+√ @·}°wêŸ7cª(Eb≤ÀÆªˆCúA«†“ü€◊Â„É7Œﬂ’õK
+Y,ú
+äeÕ.à∑|,ß®⁄H≈,l·«ÊÈx…¥çﬂI»sQ}#’êÖ≠µ› ÷µ+’!Ô,›^π$j=ãGWË”˜)‚EÎ+&
 
-8˝ˇˇPK!Èí∑1€‚theme/theme/theme1.xmlÏYKo7æËXÏ=±$ÎëÎ7Òëí"GJ¢viqóí≤£[ëúz)P -z)–[E—–†ó˛ ⁄ÙGt»ïvIâäe√(“¬`h©oÜgfgfgÔﬁ{QÔsAX\˜ã∑æá„í8®˚è{ù[w|OHe1Æ˚S,¸{;ü~rmÀGÿ˘Xl£∫Jôlolà,#qõ%8ÜﬂFåGH¬%6ÜùÅﬁànî
+8˝ˇˇPK!Èí∑1€‚theme/theme/theme1.xmlÏYKo7æËXÏ=±$ÎëÎ7Òëí"GJ¢viqóí≤£[ëúz)P -z)–[E—
+–†ó˛ ⁄ÙGt»ïvIâäe√(“¬`h©oÜgfgfgÔﬁ{QÔsAX\˜ã∑æá„í8®˚è{ù[w|OHe1Æ˚S,¸{;ü~rmÀGÿ˘Xl£∫Jôlolà,#qõ%8ÜﬂFåGH¬%6ÜùÅﬁànî
 
 ÖÍFÑHÏ{1ä@Ì—hDÿ+äõﬁ-Øº°∫,ï¸ù˘Vm
 
-˚≈R®ÖÂ]µv gr√qQ°≈T4)˜N≠˚¿`»Œz¯ôÙ=äÑÑÍ~Aˇ˘;w7–ˆLà ≤Ü\GˇÕ‰f√qIÔ…É~∂iπ\)Ww3˝@Â2Æ]kW€’Lü†¡Nùr±u÷JÕÚkÄ“Ø›≠Zk≥h·˝õKúw+Íc·5(’_^¬w:M∞¢Ö◊†_Y¬W[çñ≠_ÉR|u _+Ï∂ 5KøÖîƒ„%t°R›lŒOõAFåÓ9·[ïrßVö)œQY§©-F,ñÎƒ]ÑNÔX Q$IÏ…iÇGh±ﬁDîÙ9ÒˆIB&(fñ•Bß∞ ˇ’ß¨øiÔ¢måi≈Xâ•%≈ÕNY˜ÄVﬂÄº}ÛÊ¸˘ÎÛÁøùøxq˛¸óŸﬁZï%∑á‚¿î{ˇ„◊ˇÖ˜◊Ø?º˘M∫ı"^ò¯w?˘Ó˜?>§Núõ‚Ì∑ØﬁΩ~ıˆªØ˛¸È•C˚.G}ﬁ#ﬁ!>Û±Ë‡è˚¸rΩKÖ†€°∫-Cx8E‘Ök`€ÑO8d˛‰ƒ‚⁄˘D«Œ√»0Få;PÌeX∏7â˜Ê|b‚!tÍ⁄ªâbÀ¡ÌIió∏T6Cl—<¶(ñ(¿1ñû˙çç1vúÓ)!ñ]»Ä3¡F“{Jº"NìÙHﬂ
+˚≈R®ÖÂ]µv gr√qQ°≈T4)˜N≠˚¿`»Œz¯ôÙ=äÑÑÍ~Aˇ˘;w7–ˆLà ≤Ü\GˇÕ‰f√qIÔ…É~∂iπ\)Ww3˝@Â2Æ]kW€’Lü†¡Nùr±u÷JÕÚkÄ“Ø›≠Zk≥h·
+˝õKúw+Íc·5(’_^¬w:M∞¢Ö◊†_Y¬W[çñ≠_ÉR|u _+Ï∂ 5KøÖîƒ„%t°R›lŒOõAFåÓ9·[ïrßVö)œQ
+Y§©-F,ñÎƒ]ÑNÔX Q$IÏ…iÇGh±ﬁDîÙ9ÒˆIB&(fñ•Bß∞ ˇ’ß¨øiÔ¢måi≈Xâ•%≈ÕNY˜ÄVﬂÄº}ÛÊ¸˘ÎÛÁøùøxq˛¸óŸﬁZï%∑á‚¿î{ˇ„◊ˇÖ˜◊Ø?º˘M∫ı"^ò¯w?˘Ó˜?>§Núõ‚Ì∑ØﬁΩ~ıˆªØ˛¸È•C˚.G}ﬁ#ﬁ!>Û±Ë‡è˚¸rΩKÖ†€°∫-Cx8E‘Ök`€ÑO8d˛‰ƒ‚⁄
+˘D«Œ√»0Få;
+PÌeX∏7â˜Ê|b‚!tÍ⁄ªâbÀ¡ÌIió∏T6Cl—<¶(ñ(¿1ñû˙çç1vúÓ)!ñ]»Ä3¡F“{Jº"NìÙHﬂ
 
-§\hèD‡ó©ã ∏⁄≤Õ¡Ø¡®Î‘-|j#·∂@‘Aæá©e∆˚h"Q‰RŸC5æèdË"ŸùÚÅâk û0e^{àÖp…q8Ø·Ùáêa‹n?†”»FrI∆.ù˚à1Ÿb„fà¢ƒÖÌí84±üâ1Ñ(Úéôt¡ò}á®käW∫˚ ¡ñª/Nè!πöîÚQøL∏√ó˜1≥‚∑;•#Ñ]YfóGVv›ÂƒçI`Öˆ>∆ù°!∆ﬁ„œ,±lûì~BVŸ√Æ¿zÄÏXU◊1∫(ËqñS‰>V»vq¿V9ò.$û)ä#ƒWi>Øõ6oCïs¶“#:õ¿CM"ƒã”(Gt¡ΩRÎqà¨⁄•ÆÖ;^ß‹Úﬂ:˜‹ó'ç5ÓKê¡óñÅƒn |–6=D≠ÚÄÈ!h0\ÈD,˜Á"™Æj±âSndﬂ¥π†I≤˙ùàƒ6?mOÂﬂi{w√ı4<n≈V ∫d´≥*•Ï-48´pˇ¡∂¶Ö&Ò1ÜJ≤ú≥n∫öõÆ∆ˇﬂw5´ÓÂõ^fU«q”À¯–c‹Ù2≥… ıÙ2y˚ùçöv§=ˇâ÷ˇå•]9•x_Ë êÄßõaï= ≈Ÿh0 ·´*y∞ôÖ8“2gÚs"√nà}•$3’Å&`z§óù∫ûN¢6L'†≈¢öv¶UV ôØ*Ÿ:L¨däÆ÷Ú©^¶^≥Ù$vN@…^ÜÑ±ôMb”A¢6_TF“s_0öÉÑ>Ÿµ∞ÿr∞∏£‘œ]µƒ®e^Å«o⁄Î~•" É9h’á O©´Áﬁ’ŒºNOØ2¶–nœ# ˜Ùñ‚∫ÚxÍti®≠·iãÑn6 m›Ïâäg—©V◊°qY_oÂ.µË)SË˝ ¥rµ;bqU_É‹bn†±ô)hÏù’˝ÍfBfÄí∫?ÇÈ1|çà°û¿‡EÕ@ÚÙÜøJfI∏ê-$¬‘‡:È§Ÿ "sèí®Ó´„gn†±Œ!ö[± ·£%∑iÂc#N∑ùåG#<ê¶€çeÈÙ2|ö+úøjÒ´Éï$õÄªª·ÃÎ” Ñ ƒ*µ¢2‡êxâPL≠9$Ü,Kdy¸-¶Y⁄5_QÈJ◊MB4´(f2O·:ïgtÙUf„jvf0®aíY!Ï™¿öFµ™iV5R+´Ó≈B rF“Ãk¶ïUT’tg1káyX∞Â’äº¡jnb»ifÖOS˜b ›öÁ∫Ö>!´`Ã~é™ªFA0®ÂõY‘„Â4¨rˆl’ÆÛ^@mù"ad˝Í\ÌÇ›≤·‹ØT˘An1jai4Ô1µ•ıKvÛÕ7Îü@ÚhA«;°RhW¬úó#hà∫∫'…“Ü›˘ˇˇPK!—êü∂'theme/theme/_rels/themeManager.xml.relsÑèM
+§\hèD‡ó©ã ∏⁄≤Õ¡Ø¡®Î‘-|j#·∂@‘Aæá©e∆˚h"Q‰RŸC5
+æèdË"ŸùÚÅâk û0e^{àÖp…q8Ø·Ùáêa‹n?†”»FrI∆.ù˚à1Ÿb„fà¢ƒÖÌí84±üâ1Ñ(Úéôt¡ò}á®käW∫˚ ¡ñª/Nè!πöîÚQøL∏√ó˜1≥‚∑;•#Ñ]YfóGVv›ÂƒçI`Öˆ>∆ù°!∆ﬁ„œ,±lûì~BVŸ√Æ¿zÄÏXU◊1∫(ËqñS‰>V»vq¿V9ò.$û)ä#ƒWi>Øõ6oCïs¶“#:õ¿CM"ƒã”(Gt¡ΩRÎqà¨⁄•ÆÖ;^ß‹Úﬂ:˜‹ó'ç5ÓKê¡óñÅƒn |–6=D≠
+ÚÄÈ!h0\ÈD,˜Á"™Æj±âSndﬂ¥π†I≤˙ùàƒ6?mOÂﬂi{w√ı4<n≈V ∫d´≥*•Ï-48´pˇ¡∂¶Ö&Ò1ÜJ≤ú≥n∫öõÆ∆ˇﬂw5´ÓÂõ^fU«q”À¯–c‹Ù2≥… ıÙ2y˚ùçöv§=ˇâ÷ˇå•]9•x_Ë êÄßõaï= ≈Ÿh0 ·´*y∞ôÖ8“2gÚs"√nà}•$3’Å&`z§óù∫ûN¢6L'†≈¢öv¶UV ôØ*Ÿ:L¨däÆ÷Ú©^¶^≥
+Ù$vN@…^ÜÑ±ôMb”A¢6_TF“s_0öÉÑ>Ÿµ∞ÿr∞∏£‘œ]µƒ®e^Å«o⁄Î~•" É9h’á O©´Áﬁ’ŒºNOØ2¶–nœ# ˜Ùñ‚∫ÚxÍti®≠·iãÑn6 m›Ïâäg—©V◊°qY_oÂ.µË)SË˝ ¥rµ;bqU_É‹bn†±ô)hÏù’˝ÍfBfÄí∫?ÇÈ1|çà°û¿
+‡EÕ@ÚÙÜøJfI∏ê-$¬‘‡:È§Ÿ "sèí®Ó´„gn†±Œ!ö[± ·£%∑iÂc#N∑ùåG#<ê¶€çeÈÙ2|ö+úøjÒ´Éï$õÄªª·ÃÎ” Ñ ƒ*µ¢2‡êxâPL≠9$Ü,Kdy¸-¶Y⁄5_QÈJ◊MB4´(f2O·:ïgtÙUf„jvf0®aíY!Ï™¿öFµ™iV5R+´Ó≈B rF“Ãk¶ïUT’tg1káyX∞Â’äº¡jnb»ifÖOS˜b ›öÁ∫Ö>!´`Ã~é™ªFA0®ÂõY‘„Â4¨rˆl’ÆÛ^@mù"ad˝Í\ÌÇ›≤·‹ØT˘An1jai4Ô1µ•ıKvÛÕ7Îü@ÚhA«;°RhW¬úó#hà∫∫'…“Ü›˘ˇˇPK!
+—êü∂'theme/theme/_rels/themeManager.xml.relsÑèM
 
-¬0Ñ˜Çwoo”∫ë&›à–≠‘Ñ‰56?$QÏÌÆ,.áaæôiªóù…c2ﬁ1h™:Èïqö¡m∏Ïé@RNâŸ;d∞`Çéo7ÌgëK(M&$R(.1òr'Jìú–äT˘ÄÆ8£èV‰"£¶A»ª–H˜u}†Òõ|≈$Ωb{’ñPöˇ≥˝8âg/]˛QAsŸÖ(¢∆Ã‡#õ™L [∫∫ƒﬂˇˇPK-!Èﬁøˇ[Content_Types].xmlPK-!•÷ßÁ¿60_rels/.relsPK-!kyñÉätheme/theme/themeManager.xmlPK-!Èí∑1€‚÷theme/theme/theme1.xmlPK-!—êü∂'Â theme/theme/_rels/themeManager.xml.relsPK]‡
+¬0Ñ˜Çwoo”∫ë&›à–≠‘Ñ‰5
+6?$QÏÌ
+Æ,.áaæôiªóù…c2ﬁ1h™:Èïqö¡m∏Ïé@RNâŸ;d∞`Çéo7ÌgëK(M&$R(.1òr'Jìú–äT˘ÄÆ8£èV‰"£¶A»ª–H˜u}†Òõ|≈$Ωb{’ñPöˇ≥˝8âg/]˛QAsŸÖ(¢∆Ã‡#õ™L [∫∫ƒﬂˇˇPK-!Èﬁøˇ[Content_Types].xmlPK-!•÷ßÁ¿60_rels/.relsPK-!kyñÉätheme/theme/themeManager.xmlPK-!Èí∑1€‚÷theme/theme/theme1.xmlPK-!
+—êü∂'Â theme/theme/_rels/themeManager.xml.relsPK]‡
 
 õõåå
 
-ZOÕ….¡F9K]Md¸©Ò“MbP?_*+ÇÄ%Å¡ÉÑ&Ë?'Ë?(?)?°"d,,‡?‡?ú&úU
+ZOÕ….¡F9K]M
+d¸©Ò“MbP?_*+ÇÄ%Å¡ÉÑ&Ë?'Ë?(?)?°"d,,‡?‡?ú&úU
 
 }™Ä}„.ˇ@
 
@@ -100,7 +169,8 @@ ZOÕ….¡F9K]Md¸©Ò“MbP?_*+ÇÄ%Å¡ÉÑ&Ë?'Ë?(?)?°"d,,‡?‡?ú
 
 ?˝
 
-?˝
+?
+˝
 
 ?˝
 
@@ -592,8 +662,10 @@ This value indicates the number of saves or revisions. The application is respon
 
 <ds:datastoreItem ds:itemID="{C7AB6C58-E2B3-488D-8A4D-D81690F9D699}" xmlns:ds="http://schemas.openxmlformats.org/officeDocument/2006/customXml"><ds:schemaRefs><ds:schemaRef ds:uri="http://schemas.microsoft.com/sharepoint/v3/contenttype/forms"/></ds:schemaRefs></ds:datastoreItem>˛ˇ
 
-‡ÖüÚ˘Oh´ë+'≥Ÿ0å8@PlxÑ‰UsuariN˙ria GÛmez Alcal‡@øÖ∆‹@Ä∆hÂ.›˛ˇ
+‡ÖüÚ˘Oh´ë+'≥Ÿ0å8@Pl
+xÑ‰UsuariN˙ria GÛmez Alcal‡@øÖ∆‹@Ä∆hÂ.›˛ˇ
 
-’Õ’ú.ìó+,˘ÆD’Õ’ú.ìó+,˘Æ¿HPX`hpxñ‰DOCUMENTS_TROBATSHojas de c·lculoå(iq}TaxCatchAll!lcf76f155ced4ddcb4097134ff3c332f‰˛ˇ
+’Õ’ú.ìó+,˘ÆD’Õ’ú.ìó+,˘Æ¿HPX`hp
+xñ‰DOCUMENTS_TROBATSHojas de c·lculoå(iq}TaxCatchAll!lcf76f155ced4ddcb4097134ff3c332f‰˛ˇ
 
 ˇˇˇˇ ¿F)'Hoja de c·lculo de Microsoft Excel 2003Biff8Excel.Sheet.8Ù9≤q

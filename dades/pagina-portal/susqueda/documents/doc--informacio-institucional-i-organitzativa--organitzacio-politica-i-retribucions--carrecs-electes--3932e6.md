@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17194"
 titol: "aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament de juny a juliol"
 url: "https://www.seu-e.cat/documents/5594529/16976152/INDEMNITZACIONS+REGIDORS+2023+02.pdf/fd7ef35d-db1f-4921-9a36-92d20cc30f0d"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/16976152/INDEMNITZACIONS+REGIDORS+2023+02.pdf/fd7ef35d-db1f-4921-9a36-92d20cc30f0d"
 pagines: 1
 paraules: 252

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "25094"
 titol: "Execució trimestral 3r trimestre 2021"
 url: "https://seu-e.cat/documents/28399/13006243/Execuci%C3%B3+trimestral+3r+trimestre+2021/1f954fc9-8e22-4bd2-8ff6-964c00e21fe7"
+data: "2021"
 pdf: "https://seu-e.cat/documents/28399/13006243/Execuci%C3%B3+trimestral+3r+trimestre+2021/1f954fc9-8e22-4bd2-8ff6-964c00e21fe7"
 pagines: 2
 paraules: 882

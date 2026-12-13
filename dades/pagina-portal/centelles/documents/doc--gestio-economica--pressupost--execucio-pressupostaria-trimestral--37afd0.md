@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2025"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2025.pdf/048ed788-f332-4212-8564-ff6eec0314f6"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2025.pdf/048ed788-f332-4212-8564-ff6eec0314f6"
 pagines: 46
 paraules: 22836

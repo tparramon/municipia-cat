@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08017"
 titol: "2T 2020"
 url: "https://seu-e.cat/documents/1953261/12855949/2T+2020/e134764d-fa93-4675-848d-ece733e162f7"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12855949/2T+2020/e134764d-fa93-4675-848d-ece733e162f7"
 pagines: 1
 paraules: 498

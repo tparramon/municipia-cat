@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 27 de maig 2024"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+27+de+maig+2024/c1645796-0cd9-4bb4-8f78-f728ee073e7f"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+27+de+maig+2024/c1645796-0cd9-4bb4-8f78-f728ee073e7f"
 pagines: 1
 paraules: 357

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08008"
 titol: "Resolucions i decrets 2023"
 url: "https://seu-e.cat/documents/3888710/21935345/Resolucions+i+decrets+2023.pdf/c9dce3d9-2bd9-45fd-9860-70c734019695"
+data: "2023"
 pdf: "https://seu-e.cat/documents/3888710/21935345/Resolucions+i+decrets+2023.pdf/c9dce3d9-2bd9-45fd-9860-70c734019695"
 pagines: 9
 paraules: 4601

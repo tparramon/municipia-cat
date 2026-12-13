@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 1r trimestre."
 url: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+1R+TRIM+2022/a9abfcb2-f2ad-43e7-b7f4-ffa72e690383"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+1R+TRIM+2022/a9abfcb2-f2ad-43e7-b7f4-ffa72e690383"
 pagines: 2
 paraules: 717

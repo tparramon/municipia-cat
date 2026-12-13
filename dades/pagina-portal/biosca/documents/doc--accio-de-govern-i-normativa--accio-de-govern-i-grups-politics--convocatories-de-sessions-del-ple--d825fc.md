@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25055"
 titol: "Convocatòria de la sessió ordinària del Ple de l'Ajuntament de Biosca - 20201228"
 url: "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+2020.pdf/8c0fcc02-48d0-4223-8e6e-07ea5e7fa77d"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+2020.pdf/8c0fcc02-48d0-4223-8e6e-07ea5e7fa77d"
 pagines: 1
 paraules: 159

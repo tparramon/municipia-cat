@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "25094"
 titol: "Liquidació 2019"
 url: "https://seu-e.cat/documents/28399/11241295/Liquidaci%C3%B3+2019/e759c8e3-7c75-45cf-bf37-eb028dfa72d9"
+data: "2019"
 pdf: "https://seu-e.cat/documents/28399/11241295/Liquidaci%C3%B3+2019/e759c8e3-7c75-45cf-bf37-eb028dfa72d9"
 pagines: 8
 paraules: 2272

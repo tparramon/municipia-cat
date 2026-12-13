@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 29.07.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/2021+29+07+Ple/a584d5b8-d351-4c9b-a366-cb2ddb9f999d"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/2021+29+07+Ple/a584d5b8-d351-4c9b-a366-cb2ddb9f999d"
 pagines: 1
 paraules: 238

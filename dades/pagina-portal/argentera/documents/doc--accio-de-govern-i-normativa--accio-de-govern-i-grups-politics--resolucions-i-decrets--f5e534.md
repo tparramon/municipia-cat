@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43017"
 titol: "Resolucions_i_Decrets_07-2016"
 url: "https://seu-e.cat/documents/3121306/5460185/Resolucions_i_Decrets_07-2016/6cc90fb5-2504-4ff6-a963-4bd87527cf97"
+data: "2016"
 pdf: "https://seu-e.cat/documents/3121306/5460185/Resolucions_i_Decrets_07-2016/6cc90fb5-2504-4ff6-a963-4bd87527cf97"
 pagines: 4
 paraules: 1283

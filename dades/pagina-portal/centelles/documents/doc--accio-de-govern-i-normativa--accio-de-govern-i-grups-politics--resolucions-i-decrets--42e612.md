@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08067"
 titol: "Ple 20.01.2025"
 url: "https://seu-e.cat/documents/2691568/18982763/06.+RELACI%C3%93+decrets+Alcaldia_20240120PM+_Censurado.pdf/706002fa-c3dd-4041-8e7c-249941ba17c5"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2691568/18982763/06.+RELACI%C3%93+decrets+Alcaldia_20240120PM+_Censurado.pdf/706002fa-c3dd-4041-8e7c-249941ba17c5"
 pagines: 3
 paraules: 915

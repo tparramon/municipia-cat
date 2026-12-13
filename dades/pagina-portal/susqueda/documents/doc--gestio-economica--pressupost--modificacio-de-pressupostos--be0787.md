@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "17194"
 titol: "Modificació de crèdit 7/2022"
 url: "https://www.seu-e.cat/documents/5594529/13848276/MODIF+CREDIT+7-2022/d29fdb20-11b2-4959-9dda-8f64e32a5f20"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13848276/MODIF+CREDIT+7-2022/d29fdb20-11b2-4959-9dda-8f64e32a5f20"
 pagines: 2
 paraules: 416

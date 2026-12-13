@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "5.-Convocatòria Ple núm. 5/2017"
 url: "https://seu-e.cat/documents/1241843/6653426/1.-convocat%C3%B2ria+de+Ple+firmada.pdf/0b614119-8dc8-4a07-b981-b88936adca1d"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1241843/6653426/1.-convocat%C3%B2ria+de+Ple+firmada.pdf/0b614119-8dc8-4a07-b981-b88936adca1d"
 pagines: 1
 paraules: 192

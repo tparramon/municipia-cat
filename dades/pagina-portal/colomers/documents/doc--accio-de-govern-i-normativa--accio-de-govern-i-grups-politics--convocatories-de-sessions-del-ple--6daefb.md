@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 01.10.2020"
 url: "https://www.seu-e.cat/documents/5753460/10679686/Convocat%C3%B2ria+ple+01.10.2020.pdf/497e78df-0ea9-4f56-b295-d44bc0c27867"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/5753460/10679686/Convocat%C3%B2ria+ple+01.10.2020.pdf/497e78df-0ea9-4f56-b295-d44bc0c27867"
 pagines: 1
 paraules: 210

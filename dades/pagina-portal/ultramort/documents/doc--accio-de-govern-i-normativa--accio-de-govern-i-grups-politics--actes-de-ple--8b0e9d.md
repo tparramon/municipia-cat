@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "11-2017 Acta Ple 20/11/201"
 url: "https://www.seu-e.cat/documents/2611557/0/11-2017+ACTA+PLE+ORD+20+DE+NOVEMBRE+DE+2017+-+copia.pdf/1c9845cb-14f1-4904-9f9a-f7347ccee8e7"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/2611557/0/11-2017+ACTA+PLE+ORD+20+DE+NOVEMBRE+DE+2017+-+copia.pdf/1c9845cb-14f1-4904-9f9a-f7347ccee8e7"
 pagines: 6
 paraules: 2595

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43122"
 titol: "PRIMER SEMESTRE 2025 DECRETS I ACORDS"
 url: "https://seu-e.cat/documents/2872209/21006664/PRIMER+SEMESTRE+2025+DECRETS+I+ACORDS/118be5f4-3c61-44c0-b92d-e97d5fde511c"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/21006664/PRIMER+SEMESTRE+2025+DECRETS+I+ACORDS/118be5f4-3c61-44c0-b92d-e97d5fde511c"
 pagines: 4
 paraules: 875

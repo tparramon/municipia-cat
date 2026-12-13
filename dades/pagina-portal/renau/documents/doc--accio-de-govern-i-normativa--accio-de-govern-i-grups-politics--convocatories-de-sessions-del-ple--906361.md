@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Abril 2025"
 url: "https://seu-e.cat/documents/2872209/0/Abril+2025/2bf97e12-775f-4be0-9056-6420a85151d4"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/0/Abril+2025/2bf97e12-775f-4be0-9056-6420a85151d4"
 pagines: 19
 paraules: 5003

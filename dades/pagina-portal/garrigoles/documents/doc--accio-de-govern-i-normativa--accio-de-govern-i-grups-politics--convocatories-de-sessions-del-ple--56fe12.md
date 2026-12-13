@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Ordinari 22 de juliol de 2021"
 url: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORDINARI+22+JULIOL/0e5ac8e5-eb19-4749-9d1a-938f8fbfdebb"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORDINARI+22+JULIOL/0e5ac8e5-eb19-4749-9d1a-938f8fbfdebb"
 pagines: 1
 paraules: 241

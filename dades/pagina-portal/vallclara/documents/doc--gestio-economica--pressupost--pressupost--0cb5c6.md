@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43158"
 titol: "bases_execucio_pressupost 2016"
 url: "https://seu-e.cat/documents/684826/4748114/bases_execucio_pressupost+2016.pdf/bb66037b-120b-4c78-822e-698bc70e4a6e"
+data: "2016"
 pdf: "https://seu-e.cat/documents/684826/4748114/bases_execucio_pressupost+2016.pdf/bb66037b-120b-4c78-822e-698bc70e4a6e"
 pagines: 27
 paraules: 12197

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "17055"
 titol: "2019"
 url: "https://www.seu-e.cat/documents/5753460/12395671/2019+INFORME+ESTABILITAT+PRESSUPOST+COLOMERS.pdf/436f3a0a-8b5c-4c1c-821a-d73291fab73d"
+data: "2019"
 pdf: "https://www.seu-e.cat/documents/5753460/12395671/2019+INFORME+ESTABILITAT+PRESSUPOST+COLOMERS.pdf/436f3a0a-8b5c-4c1c-821a-d73291fab73d"
 pagines: 3
 paraules: 920

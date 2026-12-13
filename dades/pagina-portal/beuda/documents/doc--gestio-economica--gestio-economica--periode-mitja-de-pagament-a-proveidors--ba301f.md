@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "17021"
 titol: "INFORME MOROSITAT 4T TRIMESTRE 2025"
 url: "https://seu-e.cat/documents/1775428/20698289/INFORME+MOROSITAT+4T+TRIMESTRE+2025/12341d68-b5e8-4152-b810-420c11f18e61"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1775428/20698289/INFORME+MOROSITAT+4T+TRIMESTRE+2025/12341d68-b5e8-4152-b810-420c11f18e61"
 pagines: 3
 paraules: 644

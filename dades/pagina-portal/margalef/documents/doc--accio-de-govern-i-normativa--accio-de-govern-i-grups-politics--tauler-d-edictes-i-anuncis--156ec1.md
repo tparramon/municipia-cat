@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "43075"
 titol: "Aprovació Compte General 2017"
 url: "https://seu-e.cat/documents/1068919/4989770/Aprovaci%C3%B3+Compte+General+2017/8d99c7e1-1240-4493-bec2-7551ed946819"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1068919/4989770/Aprovaci%C3%B3+Compte+General+2017/8d99c7e1-1240-4493-bec2-7551ed946819"
 pagines: 1
 paraules: 120

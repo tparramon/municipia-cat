@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "17203"
 titol: "Aprovació Inicial Pressupost 2021"
 url: "https://www.seu-e.cat/documents/2611557/10348041/EDICTE+APROV+INICIAL.pdf/eb2d04ce-2565-4916-8941-84eceb2d8596"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2611557/10348041/EDICTE+APROV+INICIAL.pdf/eb2d04ce-2565-4916-8941-84eceb2d8596"
 pagines: 1
 paraules: 241

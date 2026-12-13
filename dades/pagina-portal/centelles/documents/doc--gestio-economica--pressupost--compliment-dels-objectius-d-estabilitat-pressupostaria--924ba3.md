@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Certificat de compliment dels objectius d'estabilitat pressupostària de l'Ajuntament 2021"
 url: "https://seu-e.cat/documents/2691568/5458560/2021-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/d1d65bfd-e6b3-4540-8acb-b31fd524cd60"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2691568/5458560/2021-certificat-compliment-objectiu-estabilitat-pressupostaria-ajuntament.pdf/d1d65bfd-e6b3-4540-8acb-b31fd524cd60"
 pagines: 6
 paraules: 1355

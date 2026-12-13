@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Març 2026"
 url: "https://seu-e.cat/documents/2872209/0/Mar%C3%A7+2026/40e439cb-64b1-4d71-90c8-0f667a9febec"
+data: "2026"
 pdf: "https://seu-e.cat/documents/2872209/0/Mar%C3%A7+2026/40e439cb-64b1-4d71-90c8-0f667a9febec"
 pagines: 13
 paraules: 5371

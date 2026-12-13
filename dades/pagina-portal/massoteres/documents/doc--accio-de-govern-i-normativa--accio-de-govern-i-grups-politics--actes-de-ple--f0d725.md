@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 3 03.03.2021"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+3+03.03.2021.pdf/ca8405c8-8159-4bdd-8801-ebc688167a16"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+3+03.03.2021.pdf/ca8405c8-8159-4bdd-8801-ebc688167a16"
 pagines: 6
 paraules: 1723

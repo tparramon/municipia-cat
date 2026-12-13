@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 19 de desembre 2024"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+extraordinari+19+de+desembre+2024/7a3b92a9-dbd6-4ac7-88b7-6d99322a639b"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+extraordinari+19+de+desembre+2024/7a3b92a9-dbd6-4ac7-88b7-6d99322a639b"
 pagines: 1
 paraules: 283

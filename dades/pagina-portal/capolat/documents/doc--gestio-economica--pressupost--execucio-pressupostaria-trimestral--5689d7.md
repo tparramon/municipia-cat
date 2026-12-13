@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08045"
 titol: "1r trimestre"
 url: "https://seu-e.cat/documents/1671857/19632880/ESTAT+EXECUCI%C3%93+PTO+31.03.2026.pdf/c2d85e48-bdcf-4965-99d3-ac323fe8f744"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1671857/19632880/ESTAT+EXECUCI%C3%93+PTO+31.03.2026.pdf/c2d85e48-bdcf-4965-99d3-ac323fe8f744"
 pagines: 1
 paraules: 378

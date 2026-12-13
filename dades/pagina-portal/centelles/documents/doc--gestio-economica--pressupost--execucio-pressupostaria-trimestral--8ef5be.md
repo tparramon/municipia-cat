@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "1r trimestre 2020"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_1r_trimestre2020.pdf/8ca5b727-7b97-4f18-9f19-4d89fba11827"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_1r_trimestre2020.pdf/8ca5b727-7b97-4f18-9f19-4d89fba11827"
 pagines: 26
 paraules: 10958

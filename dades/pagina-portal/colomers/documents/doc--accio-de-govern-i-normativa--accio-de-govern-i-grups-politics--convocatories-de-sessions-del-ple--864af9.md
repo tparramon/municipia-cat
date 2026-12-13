@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 25.02.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/Convocat%C3%B2ria+ple+febrer+21.pdf/1662470f-53c7-4dd5-b4cb-4b4a18e077dd"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/Convocat%C3%B2ria+ple+febrer+21.pdf/1662470f-53c7-4dd5-b4cb-4b4a18e077dd"
 pagines: 1
 paraules: 270

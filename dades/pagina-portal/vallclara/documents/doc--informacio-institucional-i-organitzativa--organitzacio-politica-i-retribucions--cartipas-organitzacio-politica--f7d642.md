@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43158"
 titol: "CARTIPÀS MUNICIPAL LEGISLATURA 2023 – 2027"
 url: "https://seu-e.cat/documents/684826/4742719/CARTIP%C3%80S+MUNICIPAL+LEGISLATURA+2023+%E2%80%93+2027/2eecb8c6-20c7-427f-b71e-61cfe4e6b354"
+data: "2023"
 pdf: "https://seu-e.cat/documents/684826/4742719/CARTIP%C3%80S+MUNICIPAL+LEGISLATURA+2023+%E2%80%93+2027/2eecb8c6-20c7-427f-b71e-61cfe4e6b354"
 pagines: 1
 paraules: 94

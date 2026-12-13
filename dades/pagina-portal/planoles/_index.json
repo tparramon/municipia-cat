@@ -15,13 +15,13 @@
  "resum": {
   "total": 139,
   "pagines": 135,
-  "pagines_text": 8,
+  "pagines_text": 7,
   "documents": 4,
   "documents_text": 4,
-  "sense_text": 127,
+  "sense_text": 128,
   "errors": 0,
-  "paraules": 20434,
-  "pagines_pdf": 78
+  "paraules": 20420,
+  "pagines_pdf": 77
  },
  "documents": [
   {
@@ -182,12 +182,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis",
    "titol": "Tauler d'edictes i anuncis",
    "data": null,
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2092,7 +2092,7 @@
    "ine": "17134",
    "titol": "Annex de personal 2021",
    "url": "https://seu-e.cat/documents/1982343/12391562/Annex+de+personal+2021/0c2536de-0b16-49ae-a694-00b5d16bc220",
-   "data": null,
+   "data": "2021",
    "pdf": "https://seu-e.cat/documents/1982343/12391562/Annex+de+personal+2021/0c2536de-0b16-49ae-a694-00b5d16bc220",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "paraules": 398,

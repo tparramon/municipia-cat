@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets 1 de setembre a 30 de novembre de 2020"
 url: "https://www.seu-e.cat/documents/2611557/6185778/DEC+01+SETEMBRE+A+30+NOVEMBRE+2020.pdf/6ca95e0f-64a9-451f-bd97-a8ac07b6762b"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/DEC+01+SETEMBRE+A+30+NOVEMBRE+2020.pdf/6ca95e0f-64a9-451f-bd97-a8ac07b6762b"
 pagines: 1
 paraules: 150

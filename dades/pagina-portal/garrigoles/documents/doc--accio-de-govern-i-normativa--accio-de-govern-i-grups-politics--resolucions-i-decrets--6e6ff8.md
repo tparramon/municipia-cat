@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17076"
 titol: "Relació Decrets 9 abril a 26 agost 2021"
 url: "https://www.seu-e.cat/documents/2688100/12381235/1+DECRETS+DES+DE+INICI+GESTOR+EXPEDIENTS+ABRIL+A+AGOST+2021.pdf/91fa120a-69ee-4302-8958-1dfe650ff1f1"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/12381235/1+DECRETS+DES+DE+INICI+GESTOR+EXPEDIENTS+ABRIL+A+AGOST+2021.pdf/91fa120a-69ee-4302-8958-1dfe650ff1f1"
 pagines: 2
 paraules: 532

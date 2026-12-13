@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 24 octubre 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+extraordinari+24+octubre+2022/c1792459-7b42-43bb-913c-18bdda1a55e2"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+extraordinari+24+octubre+2022/c1792459-7b42-43bb-913c-18bdda1a55e2"
 pagines: 1
 paraules: 305

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost/despeses-per-programa"
 municipi: "08067"
 titol: "Aprovat el pressupost municipal per al 2022 (Butlletí d'informació municipal Desembre2021)"
 url: "https://seu-e.cat/documents/2691568/3840097/Pressupost+ajuntament+centelles+2022.pdf/885799d7-159c-4a28-a5cf-edcc504b75e4"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2691568/3840097/Pressupost+ajuntament+centelles+2022.pdf/885799d7-159c-4a28-a5cf-edcc504b75e4"
 pagines: 2
 paraules: 771

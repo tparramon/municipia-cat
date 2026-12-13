@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 1 13.01.2021"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+1+13.01.2021.pdf/2ed79539-8404-47b1-93ad-dffddfba0700"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+1+13.01.2021.pdf/2ed79539-8404-47b1-93ad-dffddfba0700"
 pagines: 3
 paraules: 745

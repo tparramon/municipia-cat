@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43017"
 titol: "Resolucions i Decrets 2019-1"
 url: "https://seu-e.cat/documents/3121306/0/Resolucions+i+Decrets+2019-1/71fbd097-c2fe-441f-9216-2f460c477ff0"
+data: "2019"
 pdf: "https://seu-e.cat/documents/3121306/0/Resolucions+i+Decrets+2019-1/71fbd097-c2fe-441f-9216-2f460c477ff0"
 pagines: 2
 paraules: 602

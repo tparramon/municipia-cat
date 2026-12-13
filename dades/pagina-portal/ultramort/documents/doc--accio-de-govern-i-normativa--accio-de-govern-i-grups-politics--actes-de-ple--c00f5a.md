@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "7-2015 Acta Ple 8/05/2015"
 url: "http://www.seu-e.cat/documents/2611557/6927387/07-2015+ACTA++EXTRAORDI++8+DE+MAIG.pdf/831082ac-b2a0-4f00-af8c-a153b36e7d5c"
+data: "2015-05-08"
 pdf: "http://www.seu-e.cat/documents/2611557/6927387/07-2015+ACTA++EXTRAORDI++8+DE+MAIG.pdf/831082ac-b2a0-4f00-af8c-a153b36e7d5c"
 pagines: 2
 paraules: 534

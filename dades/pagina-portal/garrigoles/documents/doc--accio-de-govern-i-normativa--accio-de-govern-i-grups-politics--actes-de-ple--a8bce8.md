@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Ordinari 9 de desembre de 2020"
 url: "https://www.seu-e.cat/documents/2688100/11652688/ACTA+PLE+ORDINARI+9+DESEMBRE+2020.pdf/b398e44a-aeea-4c14-8da7-e2837ecb5588"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2688100/11652688/ACTA+PLE+ORDINARI+9+DESEMBRE+2020.pdf/b398e44a-aeea-4c14-8da7-e2837ecb5588"
 pagines: 5
 paraules: 1306

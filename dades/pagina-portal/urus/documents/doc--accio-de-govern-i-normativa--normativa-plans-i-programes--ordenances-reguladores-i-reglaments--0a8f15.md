@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17206"
 titol: "ORDENANCES I REGLAMENTS EN VIGOR 2025"
 url: "https://seu-e.cat/documents/1761372/11622564/ORDENANCES+I+REGLAMENTS+EN+VIGOR+2025/d3f6e6d0-d614-4c58-ac9d-230e73812297"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1761372/11622564/ORDENANCES+I+REGLAMENTS+EN+VIGOR+2025/d3f6e6d0-d614-4c58-ac9d-230e73812297"
 pagines: 2
 paraules: 78

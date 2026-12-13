@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "17194"
 titol: "Projecte tècnic"
 url: "https://www.seu-e.cat/documents/5594529/18488934/PROJECTE+AIGUA+POTABLE+MAS+LA+JASSA+2025.pdf/615d4df8-9407-4eed-8d9a-5ca2a58750e6"
+data: "2025"
 pdf: "https://www.seu-e.cat/documents/5594529/18488934/PROJECTE+AIGUA+POTABLE+MAS+LA+JASSA+2025.pdf/615d4df8-9407-4eed-8d9a-5ca2a58750e6"
 pagines: 173
 paraules: 51096

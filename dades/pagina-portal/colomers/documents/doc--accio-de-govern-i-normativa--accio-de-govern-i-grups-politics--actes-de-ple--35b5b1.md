@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2019-06-15 Ple Constitució de l'Ajuntament"
 url: "http://www.seu-e.cat/documents/5753460/9647799/Ple+Constitucio+Ajuntament+15.06.19.pdf/9656b17a-55f5-401a-9fbb-771253cceee5"
+data: "2019-06-15"
 pdf: "http://www.seu-e.cat/documents/5753460/9647799/Ple+Constitucio+Ajuntament+15.06.19.pdf/9656b17a-55f5-401a-9fbb-771253cceee5"
 pagines: 6
 paraules: 1255

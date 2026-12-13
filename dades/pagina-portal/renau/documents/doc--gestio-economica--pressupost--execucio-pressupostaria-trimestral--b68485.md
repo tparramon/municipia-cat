@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43122"
 titol: "Execucions trimestrals. Trimestre 2. Exercici 2022"
 url: "https://seu-e.cat/documents/2872209/14890864/Execucions+trimestrals.+Trimestre+2.+Exercici+2022/93c312c7-d982-48e1-8220-09b015982e17"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2872209/14890864/Execucions+trimestrals.+Trimestre+2.+Exercici+2022/93c312c7-d982-48e1-8220-09b015982e17"
 pagines: 2
 paraules: 1256

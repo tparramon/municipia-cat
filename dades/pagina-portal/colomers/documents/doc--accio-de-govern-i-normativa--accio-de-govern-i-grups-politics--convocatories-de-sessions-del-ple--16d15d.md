@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 02.07.2020"
 url: "https://www.seu-e.cat/documents/5753460/10679686/Convocat%C3%B2ria+Ple+02.07.2020.pdf/0d87496b-fa64-48ae-a7ac-058b581b579c"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/5753460/10679686/Convocat%C3%B2ria+Ple+02.07.2020.pdf/0d87496b-fa64-48ae-a7ac-058b581b579c"
 pagines: 1
 paraules: 271

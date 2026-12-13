@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17055"
 titol: "Llistat de convenis 1r trimestre 2017"
 url: "https://www.seu-e.cat/documents/5753460/6845817/Convenis+1T+2017/7f849ed6-19fb-4321-a0ac-02fd8e023d9b"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/6845817/Convenis+1T+2017/7f849ed6-19fb-4321-a0ac-02fd8e023d9b"
 pagines: 1
 paraules: 148

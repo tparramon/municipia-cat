@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Ordinari 26 de maig de 2021"
 url: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORDINARI+26+DE+MAIG+DE+2021.pdf/10dcffa6-b4ac-4f04-977c-5b97d1928efc"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORDINARI+26+DE+MAIG+DE+2021.pdf/10dcffa6-b4ac-4f04-977c-5b97d1928efc"
 pagines: 1
 paraules: 328

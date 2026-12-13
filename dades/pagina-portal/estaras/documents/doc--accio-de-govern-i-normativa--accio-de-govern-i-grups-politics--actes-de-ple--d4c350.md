@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 1/2021 20 de gener de 2021"
 url: "https://seu-e.cat/documents/1241843/0/ACTA+1+PEU+20.01.2021.pdf/83848057-98ab-4526-8158-d2482b524b1e"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/ACTA+1+PEU+20.01.2021.pdf/83848057-98ab-4526-8158-d2482b524b1e"
 pagines: 2
 paraules: 576

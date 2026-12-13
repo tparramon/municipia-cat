@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43041"
 titol: "Primer trimestre"
 url: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+1+-+Ejercicio+2023.pdf/3a1d9ac7-679f-4149-9214-c9858baeefab"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+1+-+Ejercicio+2023.pdf/3a1d9ac7-679f-4149-9214-c9858baeefab"
 pagines: 1
 paraules: 813

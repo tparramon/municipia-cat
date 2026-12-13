@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 9 de gener 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+9+de+gener+2023/2c3a7528-7cf8-44a7-a43e-20877b6e6bbb"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+9+de+gener+2023/2c3a7528-7cf8-44a7-a43e-20877b6e6bbb"
 pagines: 1
 paraules: 268

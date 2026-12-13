@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 4 26.05.2021"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+4+26.05.2021.pdf/97f81258-b6fe-4559-aa16-9ecc6ccc5607"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+4+26.05.2021.pdf/97f81258-b6fe-4559-aa16-9ecc6ccc5607"
 pagines: 29
 paraules: 10173

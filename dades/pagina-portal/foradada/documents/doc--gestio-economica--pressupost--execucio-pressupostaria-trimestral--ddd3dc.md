@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "25094"
 titol: "Execució trimestral 4rt trimestre 2021"
 url: "https://seu-e.cat/documents/28399/11520814/Execuci%C3%B3+trimestral+4rt+trimestre+2021/d60024c9-0cad-4d95-be7c-8af9283405f4"
+data: "2021"
 pdf: "https://seu-e.cat/documents/28399/11520814/Execuci%C3%B3+trimestral+4rt+trimestre+2021/d60024c9-0cad-4d95-be7c-8af9283405f4"
 pagines: 2
 paraules: 885

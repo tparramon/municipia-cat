@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43158"
 titol: "Liquidació 2022"
 url: "https://seu-e.cat/documents/684826/4748114/Liquidaci%C3%B3+2022/a30d388d-4f16-479d-845f-bd5c36766e40"
+data: "2022"
 pdf: "https://seu-e.cat/documents/684826/4748114/Liquidaci%C3%B3+2022/a30d388d-4f16-479d-845f-bd5c36766e40"
 pagines: 17
 paraules: 4401

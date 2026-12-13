@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 1r trimestre."
 url: "https://www.seu-e.cat/documents/5594529/15834965/EXEC+PRESSUP+1R+TRIM+2023/2a1a043d-bdcc-402f-8821-3464bee46dea"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/15834965/EXEC+PRESSUP+1R+TRIM+2023/2a1a043d-bdcc-402f-8821-3464bee46dea"
 pagines: 1
 paraules: 251

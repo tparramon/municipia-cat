@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "1.- Convocatòria Ple núm. 1/2019"
 url: "https://seu-e.cat/documents/1241843/6653426/1-2019.pdf/08292578-0ab9-4e7b-81ee-19f815c622d4"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/6653426/1-2019.pdf/08292578-0ab9-4e7b-81ee-19f815c622d4"
 pagines: 1
 paraules: 271

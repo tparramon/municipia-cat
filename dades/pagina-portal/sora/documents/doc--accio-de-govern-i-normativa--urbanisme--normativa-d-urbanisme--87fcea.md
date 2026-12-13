@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "08272"
 titol: "REVISIÓ NORMES SUBSIDIÀRIES 18 JULIOL 2001"
 url: "https://seu-e.cat/documents/5153065/18908861/REVISI%C3%93+NORMES+SUBSIDI%C3%80RIES+18+JULIOL+2001/02a755b6-171e-4c42-b38b-dfbf0d58c2f1"
+data: "2001"
 pdf: "https://seu-e.cat/documents/5153065/18908861/REVISI%C3%93+NORMES+SUBSIDI%C3%80RIES+18+JULIOL+2001/02a755b6-171e-4c42-b38b-dfbf0d58c2f1"
 pagines: 73
 paraules: 17109

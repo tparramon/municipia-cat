@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei d'Igualtat 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Igualtat+2020/b3d06bb8-dd0f-4a4d-933d-ba264530eefa"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Igualtat+2020/b3d06bb8-dd0f-4a4d-933d-ba264530eefa"
 pagines: 9
 paraules: 1491

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43122"
 titol: "Informe_Intervencio_2016_Aj._de_Renau"
 url: "https://seu-e.cat/documents/2872209/4629122/Informe_Intervencio_2016_Aj._de_Renau/aa10e9fa-1988-4018-98e1-f55b76688c77"
+data: "1988"
 pdf: "https://seu-e.cat/documents/2872209/4629122/Informe_Intervencio_2016_Aj._de_Renau/aa10e9fa-1988-4018-98e1-f55b76688c77"
 pagines: 2
 paraules: 520

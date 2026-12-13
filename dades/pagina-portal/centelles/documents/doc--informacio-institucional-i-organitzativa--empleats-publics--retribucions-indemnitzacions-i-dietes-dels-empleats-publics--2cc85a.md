@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "08067"
 titol: "Retribucions per assistència al Ple, Junta de govern i comissions informatives"
 url: "https://seu-e.cat/documents/2691568/7485968/retribucions-assistencia-ple-junta-govern-comissions-2016.pdf/8111411f-2593-4599-8b69-c0cb43020f9e"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2691568/7485968/retribucions-assistencia-ple-junta-govern-comissions-2016.pdf/8111411f-2593-4599-8b69-c0cb43020f9e"
 pagines: 1
 paraules: 100

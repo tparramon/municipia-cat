@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 23.12.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/Convocat%C3%B2ria+Ple+desembre+21.pdf/20bdfe4d-d849-4abe-b2da-18b436c64433"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/Convocat%C3%B2ria+Ple+desembre+21.pdf/20bdfe4d-d849-4abe-b2da-18b436c64433"
 pagines: 1
 paraules: 260

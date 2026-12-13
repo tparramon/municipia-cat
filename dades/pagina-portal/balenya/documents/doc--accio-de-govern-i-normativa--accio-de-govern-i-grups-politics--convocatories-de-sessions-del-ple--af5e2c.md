@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 15 d'abril 2024"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+15+d%27abril+2024/ec71feb3-acd7-44cf-a6c8-c46d547da6f2"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+15+d%27abril+2024/ec71feb3-acd7-44cf-a6c8-c46d547da6f2"
 pagines: 1
 paraules: 260

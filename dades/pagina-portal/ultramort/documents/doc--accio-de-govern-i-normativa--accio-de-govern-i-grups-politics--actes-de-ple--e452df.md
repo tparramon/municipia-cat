@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "3-2015 Acta Ple 5/03/2015"
 url: "http://www.seu-e.cat/documents/2611557/6927387/03-2015+ACTA+PLE+ORDINARI++5+DE+MAR%C3%87+DE+2015.pdf/1becdb13-bb9c-451b-a414-6d58f17240d1"
+data: "2015-03-05"
 pdf: "http://www.seu-e.cat/documents/2611557/6927387/03-2015+ACTA+PLE+ORDINARI++5+DE+MAR%C3%87+DE+2015.pdf/1becdb13-bb9c-451b-a414-6d58f17240d1"
 pagines: 3
 paraules: 1101

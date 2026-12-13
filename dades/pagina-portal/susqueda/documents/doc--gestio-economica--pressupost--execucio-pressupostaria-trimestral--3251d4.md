@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 1r trimestre"
 url: "https://www.seu-e.cat/documents/5594529/18300144/EPT+1R+TRIM+2024/7a8a6059-0749-4a06-b248-44412ec10b8e"
+data: "2024"
 pdf: "https://www.seu-e.cat/documents/5594529/18300144/EPT+1R+TRIM+2024/7a8a6059-0749-4a06-b248-44412ec10b8e"
 pagines: 2
 paraules: 715

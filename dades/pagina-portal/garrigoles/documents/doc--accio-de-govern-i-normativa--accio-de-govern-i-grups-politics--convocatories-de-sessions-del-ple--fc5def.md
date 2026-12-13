@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Ordinari 26 de gener de 2022"
 url: "https://www.seu-e.cat/documents/2688100/10987560/DEC+CONV+PLE+ORDINARI+GARRIGOLES+26+GENER+2022.pdf/af8d4a59-1714-43ac-b058-f2c45ed797e3"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/2688100/10987560/DEC+CONV+PLE+ORDINARI+GARRIGOLES+26+GENER+2022.pdf/af8d4a59-1714-43ac-b058-f2c45ed797e3"
 pagines: 1
 paraules: 307

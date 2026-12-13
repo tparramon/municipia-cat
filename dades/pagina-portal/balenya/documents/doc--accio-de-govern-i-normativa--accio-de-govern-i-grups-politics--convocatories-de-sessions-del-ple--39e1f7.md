@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 25 de novembre 2024"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+25+de+novembre+2024/c5b2d72c-f003-4646-9a52-2bd0b7e40621"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+25+de+novembre+2024/c5b2d72c-f003-4646-9a52-2bd0b7e40621"
 pagines: 1
 paraules: 357

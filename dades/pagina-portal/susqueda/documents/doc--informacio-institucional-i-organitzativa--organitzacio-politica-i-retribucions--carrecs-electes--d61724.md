@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17194"
 titol: "aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament"
 url: "http://www.susqueda.cat/media/sites/224/despeses-2021.pdf"
+data: "2021"
 pdf: "http://www.susqueda.cat/media/sites/224/despeses-2021.pdf"
 pagines: 1
 paraules: 202

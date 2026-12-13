@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Ordinari 26 de maig de 2021"
 url: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+SESSIO+ORDINARIA+26+DE+MAIG+DE+2021.pdf/480c5710-86a6-4b0e-a595-39e5805b72d9"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+SESSIO+ORDINARIA+26+DE+MAIG+DE+2021.pdf/480c5710-86a6-4b0e-a595-39e5805b72d9"
 pagines: 16
 paraules: 8411

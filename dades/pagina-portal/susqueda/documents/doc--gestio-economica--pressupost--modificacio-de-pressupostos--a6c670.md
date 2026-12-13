@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "17194"
 titol: "Modificació de crèdit 5/2022"
 url: "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011519.pdf"
+data: "2022"
 pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011519.pdf"
 pagines: 2
 paraules: 465

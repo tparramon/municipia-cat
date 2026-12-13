@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple 03.03.2022"
 url: "https://www.seu-e.cat/documents/5753460/13521111/Convocat%C3%B2ria+Ple+03.03.2022/3cefbe71-cb0d-48e1-b224-f37f445a0ec2"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5753460/13521111/Convocat%C3%B2ria+Ple+03.03.2022/3cefbe71-cb0d-48e1-b224-f37f445a0ec2"
 pagines: 2
 paraules: 300

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 30 de març 2026"
 url: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+30+de+mar%C3%A7+2026/c514d007-9864-4603-b105-efe2327b5e56"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+30+de+mar%C3%A7+2026/c514d007-9864-4603-b105-efe2327b5e56"
 pagines: 1
 paraules: 424

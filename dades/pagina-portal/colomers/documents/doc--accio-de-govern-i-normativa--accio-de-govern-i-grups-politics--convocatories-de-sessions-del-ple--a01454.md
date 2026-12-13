@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "2019-04-02 Convocatòria Ple"
 url: "http://www.seu-e.cat/documents/5753460/9647815/2019-04-02+Convocat%C3%B2ria.pdf/0c63ed5d-43ff-4246-a74c-3b4bf3a3e2de"
+data: "2019-04-02"
 pdf: "http://www.seu-e.cat/documents/5753460/9647815/2019-04-02+Convocat%C3%B2ria.pdf/0c63ed5d-43ff-4246-a74c-3b4bf3a3e2de"
 pagines: 1
 paraules: 151

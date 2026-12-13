@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple Extraordinari 26 d'octubre 2026"
 url: "https://seu-e.cat/documents/1953261/0/Convocat%C3%B2ria+Ple+Extraordinari+26+d%27octubre+2026/d6e11e61-681b-49f8-a9e1-974a08716ee8"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/0/Convocat%C3%B2ria+Ple+Extraordinari+26+d%27octubre+2026/d6e11e61-681b-49f8-a9e1-974a08716ee8"
 pagines: 1
 paraules: 264

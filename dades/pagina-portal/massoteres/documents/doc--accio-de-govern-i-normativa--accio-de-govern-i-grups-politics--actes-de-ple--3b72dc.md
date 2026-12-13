@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 7 06.10.2021"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+7+06.10.2021.pdf/8c88404b-1d94-4186-bbb7-c05f24d32626"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+7+06.10.2021.pdf/8c88404b-1d94-4186-bbb7-c05f24d32626"
 pagines: 13
 paraules: 4754

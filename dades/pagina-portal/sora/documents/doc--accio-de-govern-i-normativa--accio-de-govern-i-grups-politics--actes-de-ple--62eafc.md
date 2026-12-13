@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA ORDINÀRIA 22 JULIOL 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+22+JULIOL+2024/613295e2-f9f0-4577-a94d-edd1064b416f"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+22+JULIOL+2024/613295e2-f9f0-4577-a94d-edd1064b416f"
 pagines: 41
 paraules: 20441

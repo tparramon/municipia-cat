@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08272"
 titol: "DECRET D'ALCADIA-PRESIDÈNCIA NÚM. 47_2025 PEL QUAL S'APROVA LA RELACIÓ DE FACTURES NÚM.2 FEBRER 2025"
 url: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+47_2025+PEL+QUAL+S%27APROVA+LA+RELACI%C3%93+DE+FACTURES+N%C3%9AM.2+FEBRER+2025/d7cb305c-c595-46d4-9baf-3cde1bab3bae"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+47_2025+PEL+QUAL+S%27APROVA+LA+RELACI%C3%93+DE+FACTURES+N%C3%9AM.2+FEBRER+2025/d7cb305c-c595-46d4-9baf-3cde1bab3bae"
 pagines: 7
 paraules: 3296

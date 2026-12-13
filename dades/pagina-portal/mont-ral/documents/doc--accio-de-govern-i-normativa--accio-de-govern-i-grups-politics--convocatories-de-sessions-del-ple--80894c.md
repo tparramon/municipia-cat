@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "2020.08.18 Convocatòria Ple Extraordinari"
 url: "https://seu-e.cat/documents/734735/5036468/2020.08.18+Convocat%C3%B2ria+Ple+Extraordinari/8f2e57e6-507a-4179-8f69-b07bdb575035"
+data: "2020"
 pdf: "https://seu-e.cat/documents/734735/5036468/2020.08.18+Convocat%C3%B2ria+Ple+Extraordinari/8f2e57e6-507a-4179-8f69-b07bdb575035"
 pagines: 2
 paraules: 212

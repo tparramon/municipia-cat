@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2019-06-11 Ple Extraordinari"
 url: "http://www.seu-e.cat/documents/5753460/9647799/PLE+Extraord.+11.06.19.pdf/8eaf8fed-19ec-4040-85a1-60cd42ae6e21"
+data: "2019-06-11"
 pdf: "http://www.seu-e.cat/documents/5753460/9647799/PLE+Extraord.+11.06.19.pdf/8eaf8fed-19ec-4040-85a1-60cd42ae6e21"
 pagines: 1
 paraules: 252

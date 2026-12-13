@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08008"
 titol: "resolucions i decrets 2022"
 url: "https://seu-e.cat/documents/3888710/21935345/resolucions+i+decrets+2022.pdf/b24251a4-b8d0-4662-a632-80d75425db0d"
+data: "2022"
 pdf: "https://seu-e.cat/documents/3888710/21935345/resolucions+i+decrets+2022.pdf/b24251a4-b8d0-4662-a632-80d75425db0d"
 pagines: 7
 paraules: 3736

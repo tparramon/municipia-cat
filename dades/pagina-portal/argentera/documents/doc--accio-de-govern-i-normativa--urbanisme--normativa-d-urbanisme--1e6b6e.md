@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "43017"
 titol: "ARG-2021.66_MP_ETAP_signat"
 url: "https://seu-e.cat/documents/3121306/12854204/ARG-2021.66_MP_ETAP_signat.pdf/2ba60919-b318-4a34-8efa-ac713b663e5a"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3121306/12854204/ARG-2021.66_MP_ETAP_signat.pdf/2ba60919-b318-4a34-8efa-ac713b663e5a"
 pagines: 15
 paraules: 4930

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Extraordinari 30 de desembre de 2020"
 url: "https://www.seu-e.cat/documents/2688100/0/CONVOCAT%C3%92RIA+PLE+30+DESEMBRE+2020%2C+19+hores.pdf/78e0c21e-51c5-4abf-9da4-3a1556ee3b82"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2688100/0/CONVOCAT%C3%92RIA+PLE+30+DESEMBRE+2020%2C+19+hores.pdf/78e0c21e-51c5-4abf-9da4-3a1556ee3b82"
 pagines: 1
 paraules: 228

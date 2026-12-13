@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "25223"
 titol: "PLA LOCAL DE JOVENTUT 2022-2025"
 url: "https://seu-e.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13"
 pagines: 52
 paraules: 21571

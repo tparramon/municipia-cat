@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17055"
 titol: "2021"
 url: "https://www.seu-e.cat/documents/5753460/13852558/Dietes+Assist%C3%A8ncies+Plens+2021.pdf/9a2bccba-93fe-4e8d-b797-091519272f3c"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/13852558/Dietes+Assist%C3%A8ncies+Plens+2021.pdf/9a2bccba-93fe-4e8d-b797-091519272f3c"
 pagines: 5
 paraules: 2270

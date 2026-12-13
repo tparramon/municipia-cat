@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43158"
 titol: "Delegacions atribucions als regidors 2019-2023"
 url: "https://seu-e.cat/documents/684826/4742719/Delegacions+atribucions+als+regidors+2019-2023.pdf/61c845f8-bd40-466a-9ad0-301ee5278ba0"
+data: "2019"
 pdf: "https://seu-e.cat/documents/684826/4742719/Delegacions+atribucions+als+regidors+2019-2023.pdf/61c845f8-bd40-466a-9ad0-301ee5278ba0"
 pagines: 4
 paraules: 1246

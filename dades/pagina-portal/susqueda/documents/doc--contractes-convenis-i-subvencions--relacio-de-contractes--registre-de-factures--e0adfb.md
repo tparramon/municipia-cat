@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-fac
 municipi: "17194"
 titol: "Registre de factures (en format pdf)"
 url: "https://www.seu-e.cat/documents/5594529/13174700/REGISTRE+FACTURES+2021/4facdc17-3c7b-4ebf-8efc-0595674ec6e8"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5594529/13174700/REGISTRE+FACTURES+2021/4facdc17-3c7b-4ebf-8efc-0595674ec6e8"
 pagines: 12
 paraules: 8524

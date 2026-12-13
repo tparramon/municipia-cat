@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/serveis/calendari-dies-inhabils"
 municipi: "43122"
 titol: "Festes generals i locals a Catalunya. Renau 2022"
 url: "https://seu-e.cat/documents/2872209/14890864/Festes+generals+i+locals+a+Catalunya.+Renau+2022/ccd59cfb-a364-4790-ac44-10ebddd2a6f9"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2872209/14890864/Festes+generals+i+locals+a+Catalunya.+Renau+2022/ccd59cfb-a364-4790-ac44-10ebddd2a6f9"
 pagines: 2
 paraules: 565

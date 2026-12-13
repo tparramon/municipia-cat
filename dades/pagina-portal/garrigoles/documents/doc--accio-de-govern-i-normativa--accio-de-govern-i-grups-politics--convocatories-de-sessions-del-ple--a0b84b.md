@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Ordinari 15 de desembre de 2021"
 url: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORDINARI+15+DESEMBRE+2021+sig.pdf/087a0662-cd22-4b48-bb31-4f1de0d8fa70"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORDINARI+15+DESEMBRE+2021+sig.pdf/087a0662-cd22-4b48-bb31-4f1de0d8fa70"
 pagines: 1
 paraules: 263

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "08272"
 titol: "RLT ACTUALITZADA 2025 en Sessió de Ple Extraordinària de 29 d'abril de 2025"
 url: "https://seu-e.cat/documents/5153065/19293395/RLT+ACTUALITZADA+2025+en+Sessi%C3%B3+de+Ple+Extraordin%C3%A0ria+de+29+d%27abril+de+2025/161b1fa7-74b8-4663-9da4-f3112826bf6f"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/19293395/RLT+ACTUALITZADA+2025+en+Sessi%C3%B3+de+Ple+Extraordin%C3%A0ria+de+29+d%27abril+de+2025/161b1fa7-74b8-4663-9da4-f3112826bf6f"
 pagines: 2
 paraules: 514

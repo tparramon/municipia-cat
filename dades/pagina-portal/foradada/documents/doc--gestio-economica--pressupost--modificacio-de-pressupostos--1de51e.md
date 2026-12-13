@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "25094"
 titol: "Modificació pressupostària 02 2021"
 url: "https://seu-e.cat/documents/28399/11520814/Modificaci%C3%B3+pressupost%C3%A0ria+02+2021/3b26bf27-bfbd-4653-bf4f-c65752b49469"
+data: "2021"
 pdf: "https://seu-e.cat/documents/28399/11520814/Modificaci%C3%B3+pressupost%C3%A0ria+02+2021/3b26bf27-bfbd-4653-bf4f-c65752b49469"
 pagines: 1
 paraules: 307

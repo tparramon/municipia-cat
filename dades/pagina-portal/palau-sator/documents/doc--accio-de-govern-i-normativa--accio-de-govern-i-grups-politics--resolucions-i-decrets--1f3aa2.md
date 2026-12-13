@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17121"
 titol: "Relació Decrets de l'Alcaldia 2018"
 url: "https://seu-e.cat/documents/1596898/0/Relaci%C3%B3+Decrets+de+l%27Alcaldia+2018/dd8eacd1-877f-4575-8824-7d180d7ab05d"
+data: "2018"
 pdf: "https://seu-e.cat/documents/1596898/0/Relaci%C3%B3+Decrets+de+l%27Alcaldia+2018/dd8eacd1-877f-4575-8824-7d180d7ab05d"
 pagines: 5
 paraules: 2662

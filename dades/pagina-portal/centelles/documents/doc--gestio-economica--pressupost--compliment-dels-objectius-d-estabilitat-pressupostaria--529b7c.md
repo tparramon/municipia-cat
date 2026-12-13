@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 1r trimestre 2020"
 url: "https://seu-e.cat/documents/2691568/5458560/1trimestre2020-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/8262d47f-3f37-44d8-8bb5-de9ad80b1279"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2691568/5458560/1trimestre2020-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/8262d47f-3f37-44d8-8bb5-de9ad80b1279"
 pagines: 1
 paraules: 400

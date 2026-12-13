@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17084"
 titol: "Cartipàs municipal 2023-2027"
 url: "https://seu-e.cat/documents/2083708/0/Cartip%C3%A0s+municipal+2023-2027/fec9c114-3afe-45df-bf0a-e7601bbfa127"
+data: "2023"
 pdf: "https://seu-e.cat/documents/2083708/0/Cartip%C3%A0s+municipal+2023-2027/fec9c114-3afe-45df-bf0a-e7601bbfa127"
 pagines: 31
 paraules: 7665

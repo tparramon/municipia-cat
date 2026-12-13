@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17194"
 titol: "aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament"
 url: "https://www.seu-e.cat/documents/5594529/14599041/DIETES+REGIDORS+2022.pdf/c9a58fd1-1914-4a53-b4bd-fa186760e087"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/14599041/DIETES+REGIDORS+2022.pdf/c9a58fd1-1914-4a53-b4bd-fa186760e087"
 pagines: 1
 paraules: 236

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 12 de juny 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+12+de+juny+2023/a2cf329a-fb99-4f45-a614-49d23c6eda87"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+extraordinari+12+de+juny+2023/a2cf329a-fb99-4f45-a614-49d23c6eda87"
 pagines: 1
 paraules: 268

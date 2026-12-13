@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA EXTRAORDINÀRIA I URGENT 6 MAIG 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+I+URGENT+6+MAIG+2024/50eb4b2e-9430-440a-a685-1a406c463870"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+I+URGENT+6+MAIG+2024/50eb4b2e-9430-440a-a685-1a406c463870"
 pagines: 3
 paraules: 1166

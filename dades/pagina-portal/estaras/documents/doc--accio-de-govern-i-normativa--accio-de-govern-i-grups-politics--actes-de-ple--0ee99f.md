@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 4/2020 8 de setembre de 2020"
 url: "https://seu-e.cat/documents/1241843/0/ACTA+4+P.E+08.09.2020.pdf/b65f25b1-461c-4f29-b080-89dfac24625d"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/ACTA+4+P.E+08.09.2020.pdf/b65f25b1-461c-4f29-b080-89dfac24625d"
 pagines: 6
 paraules: 2237

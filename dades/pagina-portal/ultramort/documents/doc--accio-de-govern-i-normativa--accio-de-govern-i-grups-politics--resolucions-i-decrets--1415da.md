@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets 1er trimestre de 2021"
 url: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+1ER+TRIMESTRE+2021.pdf/f9fa016c-d1ec-4f8f-9f70-0863f247ac00"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+1ER+TRIMESTRE+2021.pdf/f9fa016c-d1ec-4f8f-9f70-0863f247ac00"
 pagines: 2
 paraules: 195

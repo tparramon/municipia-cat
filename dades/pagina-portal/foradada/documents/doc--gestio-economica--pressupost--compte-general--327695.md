@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "25094"
 titol: "Memòria compte general 2019"
 url: "https://seu-e.cat/documents/28399/11241295/Mem%C3%B2ria+compte+general+2019/d9c49a02-165e-4bfb-83f1-b08cd32ab4f8"
+data: "2019"
 pdf: "https://seu-e.cat/documents/28399/11241295/Mem%C3%B2ria+compte+general+2019/d9c49a02-165e-4bfb-83f1-b08cd32ab4f8"
 pagines: 156
 paraules: 29353

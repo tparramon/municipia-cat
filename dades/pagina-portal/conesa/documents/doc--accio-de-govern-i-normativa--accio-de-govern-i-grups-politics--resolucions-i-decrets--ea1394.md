@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43046"
 titol: "Decrets i resolucions 2018"
 url: "https://seu-e.cat/documents/2730530/5031966/Decrets+i+resolucions+2018/21180c5d-4a97-4d4a-bd17-6ce18fb975da"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2730530/5031966/Decrets+i+resolucions+2018/21180c5d-4a97-4d4a-bd17-6ce18fb975da"
 pagines: 1
 paraules: 220

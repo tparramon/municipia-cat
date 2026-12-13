@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "08095"
 titol: "Informe 09/2025, relatiu a la tramesa de la informació relativa a l’exercici del control intern de les corporacions locals, exercici 2023"
 url: "https://seu-e.cat/documents/3398199/19934917/S%C3%ADndic_Compte_General.pdf/f4d536d7-19f7-49b6-b757-cb471e731c0c"
+data: "2025"
 pdf: "https://seu-e.cat/documents/3398199/19934917/S%C3%ADndic_Compte_General.pdf/f4d536d7-19f7-49b6-b757-cb471e731c0c"
 pagines: 144
 paraules: 45255

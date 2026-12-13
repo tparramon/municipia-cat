@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "25055"
 titol: "Pla local de Joventut 2022-2025"
 url: "https://seu-e.cat/documents/3009626/0/PLJ2022-2025_Biosca.pdf/732d2321-10f9-47ca-afd0-14557059f2c3"
+data: "2022"
 pdf: "https://seu-e.cat/documents/3009626/0/PLJ2022-2025_Biosca.pdf/732d2321-10f9-47ca-afd0-14557059f2c3"
 pagines: 34
 paraules: 13396

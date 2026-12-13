@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43045"
 titol: "TRMIESTRAL 2021"
 url: "https://seu-e.cat/documents/2043266/5035468/TRMIESTRAL+2021/e18d53b5-8486-49f1-9945-1df6dab88856"
+data: "2021"
 pdf: "https://seu-e.cat/documents/2043266/5035468/TRMIESTRAL+2021/e18d53b5-8486-49f1-9945-1df6dab88856"
 pagines: 2
 paraules: 721

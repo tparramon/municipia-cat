@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Juliol 2025"
 url: "https://seu-e.cat/documents/2872209/0/Juliol+2025/12e7e4ad-0dc6-4156-862f-46f8c850ed4b"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/0/Juliol+2025/12e7e4ad-0dc6-4156-862f-46f8c850ed4b"
 pagines: 6
 paraules: 2301

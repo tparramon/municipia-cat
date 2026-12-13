@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA DE PLE ORDINÀRIA 7 D'OCTUBRE 2025"
 url: "https://seu-e.cat/documents/5153065/20207379/ACTA+DE+PLE+ORDIN%C3%80RIA+7+D%27OCTUBRE+2025/80321ecc-0da6-47fc-acc4-d952cd73aaeb"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/20207379/ACTA+DE+PLE+ORDIN%C3%80RIA+7+D%27OCTUBRE+2025/80321ecc-0da6-47fc-acc4-d952cd73aaeb"
 pagines: 24
 paraules: 9841

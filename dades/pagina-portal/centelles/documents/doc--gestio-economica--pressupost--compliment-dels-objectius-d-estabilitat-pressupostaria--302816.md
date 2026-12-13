@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Residència Sant Gabriel. Resolució del president número 1/2018"
 url: "https://seu-e.cat/documents/2691568/5458560/2017-resolucio-president-residencia-sant-gabriel.pdf/dc009403-9bad-45c4-b1e5-a912fc0c9bd3"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5458560/2017-resolucio-president-residencia-sant-gabriel.pdf/dc009403-9bad-45c4-b1e5-a912fc0c9bd3"
 pagines: 1
 paraules: 274

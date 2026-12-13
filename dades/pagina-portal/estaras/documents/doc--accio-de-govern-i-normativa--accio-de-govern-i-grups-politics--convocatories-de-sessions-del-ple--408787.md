@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "2.- Convocatòria Ple núm. 2/2019"
 url: "https://seu-e.cat/documents/1241843/6653426/CVPLE-20190403.pdf/ec4c833f-fdc0-4a80-948c-58baa37c5c8a"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/6653426/CVPLE-20190403.pdf/ec4c833f-fdc0-4a80-948c-58baa37c5c8a"
 pagines: 1
 paraules: 245

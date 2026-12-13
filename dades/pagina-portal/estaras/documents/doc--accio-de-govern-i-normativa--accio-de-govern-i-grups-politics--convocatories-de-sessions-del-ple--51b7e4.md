@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "2.- Convocatòria Ple ordinària 2/2022"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria+PLE+OR+28+04+2022.pdf/ce9b3a83-b622-4258-a2d7-ce62acf80bf8"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria+PLE+OR+28+04+2022.pdf/ce9b3a83-b622-4258-a2d7-ce62acf80bf8"
 pagines: 1
 paraules: 286

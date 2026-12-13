@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatoria Ple extraordinari 22 de maig de 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocatoria+Ple+extraordinari+22+de+maig+de+2023/d1de6d10-eb0f-43f1-bc06-8e4c3dfa6ecb"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocatoria+Ple+extraordinari+22+de+maig+de+2023/d1de6d10-eb0f-43f1-bc06-8e4c3dfa6ecb"
 pagines: 1
 paraules: 268

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43146"
 titol: "Liquidació pressupost 2025"
 url: "https://seu-e.cat/documents/2339107/0/Liquidaci%C3%B3+pressupost+2025/d715dfee-9215-43ae-b9d2-42feb77fce90"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2339107/0/Liquidaci%C3%B3+pressupost+2025/d715dfee-9215-43ae-b9d2-42feb77fce90"
 pagines: 29
 paraules: 850

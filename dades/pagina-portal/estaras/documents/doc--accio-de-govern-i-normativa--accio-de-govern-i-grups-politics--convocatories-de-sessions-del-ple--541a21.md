@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "3.-Convocatòria Ple núm. 3/2017"
 url: "https://seu-e.cat/documents/1241843/6653426/201705041224.pdf/42b6e3b1-e0ad-47d0-87d1-5453cc50515c"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1241843/6653426/201705041224.pdf/42b6e3b1-e0ad-47d0-87d1-5453cc50515c"
 pagines: 1
 paraules: 84

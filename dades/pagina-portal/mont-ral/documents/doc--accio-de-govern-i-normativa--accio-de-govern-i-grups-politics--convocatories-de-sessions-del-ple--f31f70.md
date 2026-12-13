@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "2021.02.02 Convocatòria Ple Extraordinari"
 url: "https://seu-e.cat/documents/734735/0/2021.02.02+Convocat%C3%B2ria+Ple+Extraordinari/b345d4f5-bdbe-4ee3-9352-6e04cffa8ad2"
+data: "2021"
 pdf: "https://seu-e.cat/documents/734735/0/2021.02.02+Convocat%C3%B2ria+Ple+Extraordinari/b345d4f5-bdbe-4ee3-9352-6e04cffa8ad2"
 pagines: 2
 paraules: 309

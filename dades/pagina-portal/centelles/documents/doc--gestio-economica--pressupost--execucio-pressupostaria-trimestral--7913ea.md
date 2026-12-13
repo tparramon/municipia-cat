@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "4t trimestre 2023"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2023.pdf/4633fa56-ea59-4310-a590-53e5580086e7"
+data: "2023"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_4t_trimestre2023.pdf/4633fa56-ea59-4310-a590-53e5580086e7"
 pagines: 36
 paraules: 12206

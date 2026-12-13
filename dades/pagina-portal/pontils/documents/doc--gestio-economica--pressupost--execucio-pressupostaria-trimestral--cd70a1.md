@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43141"
 titol: "2021 Execució pressupostària 4t trimestre"
 url: "https://seu-e.cat/documents/1277457/4538394/2021+Execuci%C3%B3+pressupost%C3%A0ria+4t+trimestre.pdf/a253c6e3-2f03-4640-9dc0-d19f7c08c413"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1277457/4538394/2021+Execuci%C3%B3+pressupost%C3%A0ria+4t+trimestre.pdf/a253c6e3-2f03-4640-9dc0-d19f7c08c413"
 pagines: 2
 paraules: 912

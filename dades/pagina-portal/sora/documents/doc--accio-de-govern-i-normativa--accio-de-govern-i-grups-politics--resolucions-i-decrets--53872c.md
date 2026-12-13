@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08272"
 titol: "DECRET D'ALCADIA-PRESIDÈNCIA NÚM. 24_2025 APROVACIÓ DE FACTURES NÚM. 1 DEL MES DE GENER DE 2025"
 url: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+24_2025+APROVACI%C3%93+DE+FACTURES+N%C3%9AM.+1+DEL+MES+DE+GENER+DE+2025/6ae0f6f1-67c7-4589-95fd-1e6ac8ccc2c7"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+24_2025+APROVACI%C3%93+DE+FACTURES+N%C3%9AM.+1+DEL+MES+DE+GENER+DE+2025/6ae0f6f1-67c7-4589-95fd-1e6ac8ccc2c7"
 pagines: 6
 paraules: 2356

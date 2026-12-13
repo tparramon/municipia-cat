@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08272"
 titol: "ESTAT DE CANVIS DEL PATRIMONI NET 2024"
 url: "https://seu-e.cat/documents/5153065/18711266/ESTAT+DE+CANVIS+DEL+PATRIMONI+NET+2024/28796d08-1d6d-49c6-9080-4bf9bf187728"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18711266/ESTAT+DE+CANVIS+DEL+PATRIMONI+NET+2024/28796d08-1d6d-49c6-9080-4bf9bf187728"
 pagines: 1
 paraules: 199

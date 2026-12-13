@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08017"
 titol: "DECLARACIÓ INTERESSOS CARLES VALLS 2019"
 url: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+INTERESSOS+CARLES+VALLS+2019/0e26f13f-2287-4409-a9d5-3601ca5e0a21"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+INTERESSOS+CARLES+VALLS+2019/0e26f13f-2287-4409-a9d5-3601ca5e0a21"
 pagines: 4
 paraules: 1149

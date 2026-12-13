@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria de Ple extraordinari, eleccions desembre 2017"
 url: "https://www.seu-e.cat/documents/5753460/7785132/Convocat%C3%B2ria+Ple+extraor.+Eleccions.docx.pdf/98ebca05-6c0c-44bb-8d6c-6cd3dd6e2ce1"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/7785132/Convocat%C3%B2ria+Ple+extraor.+Eleccions.docx.pdf/98ebca05-6c0c-44bb-8d6c-6cd3dd6e2ce1"
 pagines: 1
 paraules: 152

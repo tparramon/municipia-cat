@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei Biblioteca 2022"
 url: "https://seu-e.cat/documents/1953261/15486815/Mem%C3%B2ria+servei+Biblioteca+2022/b4250b35-455e-4426-b6f5-7eaef824405a"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/15486815/Mem%C3%B2ria+servei+Biblioteca+2022/b4250b35-455e-4426-b6f5-7eaef824405a"
 pagines: 70
 paraules: 9083

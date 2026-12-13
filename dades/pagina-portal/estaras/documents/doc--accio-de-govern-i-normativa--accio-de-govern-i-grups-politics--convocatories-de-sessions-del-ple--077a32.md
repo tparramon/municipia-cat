@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "1.- Convocatòria Ple núm. 1/2020"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria+ple+-+20200721.pdf/b688fd27-6a91-4ec7-b57b-a1f2c62d84c9"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria+ple+-+20200721.pdf/b688fd27-6a91-4ec7-b57b-a1f2c62d84c9"
 pagines: 1
 paraules: 170

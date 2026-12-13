@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "PENDENTS DE PAGAMENT 1R TRIMESTRE 2026"
 url: "https://seu-e.cat/documents/5153065/19170042/PENDENTS+DE+PAGAMENT+1R+TRIMESTRE+2026/a9487896-4138-4e1b-99f2-1563cc8e6f3f"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/19170042/PENDENTS+DE+PAGAMENT+1R+TRIMESTRE+2026/a9487896-4138-4e1b-99f2-1563cc8e6f3f"
 pagines: 1
 paraules: 202

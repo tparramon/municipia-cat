@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "43112",
+  "nom": "Poboleda",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.poboleda.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-a6535a",
+   "titol": "Ajuntament de Poboleda, empleats públics",
+   "data": "2023-06-07",
+   "url": "https://cido.diba.cat/convenis_collectius/15562112",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

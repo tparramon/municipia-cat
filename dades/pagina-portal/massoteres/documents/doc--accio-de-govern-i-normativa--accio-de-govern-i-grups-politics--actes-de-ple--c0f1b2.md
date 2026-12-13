@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 2 26.02.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+2+26.02.2020.pdf/bad4af06-caa6-4248-8244-9d348d9b19f0"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+2+26.02.2020.pdf/bad4af06-caa6-4248-8244-9d348d9b19f0"
 pagines: 6
 paraules: 2324

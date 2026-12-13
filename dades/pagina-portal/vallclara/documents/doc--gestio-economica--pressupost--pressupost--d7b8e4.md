@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43158"
 titol: "Informe Intervenció Aprov. Pressupost 2018"
 url: "https://seu-e.cat/documents/684826/4748114/Informe+Intervenci%C3%B3+Aprov.+Pressupost+2018/dd256957-cfaf-4a30-a19e-0c2485c2ddb9"
+data: "2018"
 pdf: "https://seu-e.cat/documents/684826/4748114/Informe+Intervenci%C3%B3+Aprov.+Pressupost+2018/dd256957-cfaf-4a30-a19e-0c2485c2ddb9"
 pagines: 10
 paraules: 2212

@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "43039"
 titol: "Acta obertura sobre 2 expte 01-2020"
 url: "https://seu-e.cat/documents/1075995/0/Acta+obertura+sobre+2+expte+01-2020/b3a78f09-a249-41f5-bba2-0f762a837d72"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1075995/0/Acta+obertura+sobre+2+expte+01-2020/b3a78f09-a249-41f5-bba2-0f762a837d72"
 pagines: 1
 paraules: 358

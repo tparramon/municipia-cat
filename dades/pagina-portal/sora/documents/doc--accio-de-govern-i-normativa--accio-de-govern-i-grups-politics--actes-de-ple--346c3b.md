@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA ORDINÀRIA 8 MARÇ 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+8+MAR%C3%87+2024/8e249a7b-e071-4f36-89a2-1d4264c625b7"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+8+MAR%C3%87+2024/8e249a7b-e071-4f36-89a2-1d4264c625b7"
 pagines: 11
 paraules: 5266

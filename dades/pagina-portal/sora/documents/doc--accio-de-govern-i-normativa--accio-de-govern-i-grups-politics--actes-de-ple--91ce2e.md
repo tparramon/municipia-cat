@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA EXTRAORDINÀRIA 15 ABRIL 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+15+ABRIL+2024/913a94cf-b0fb-4894-9872-929ee5fa868f"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+15+ABRIL+2024/913a94cf-b0fb-4894-9872-929ee5fa868f"
 pagines: 4
 paraules: 1650

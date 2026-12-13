@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 4t trimestre 2019"
 url: "https://seu-e.cat/documents/2691568/5458560/4trimestre2019-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/3115d433-5a90-468d-b57b-f45e79c8eaf2"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2691568/5458560/4trimestre2019-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/3115d433-5a90-468d-b57b-f45e79c8eaf2"
 pagines: 1
 paraules: 262

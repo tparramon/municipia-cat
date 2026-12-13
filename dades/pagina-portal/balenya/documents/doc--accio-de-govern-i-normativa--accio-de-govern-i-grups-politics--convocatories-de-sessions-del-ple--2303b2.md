@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 26 de gener 2026"
 url: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+26+de+gener+2026/77c74a5c-7fbf-4764-95c3-31fccc0911de"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+26+de+gener+2026/77c74a5c-7fbf-4764-95c3-31fccc0911de"
 pagines: 1
 paraules: 344

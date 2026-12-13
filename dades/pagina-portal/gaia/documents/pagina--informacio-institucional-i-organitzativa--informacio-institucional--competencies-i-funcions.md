@@ -7,7 +7,7 @@ municipi: "08090"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
 pagines: 1
-paraules: 445
+paraules: 422
 extraccio: "html"
 motor: "3"
 ---
@@ -16,10 +16,6 @@ Les competències de l'Ajuntament de Gaia venen definides principalment a la “
 El Municipi, per a la gestió dels seus interessos i en l’àmbit de les seves competències, pot promoure activitats i prestar els serveis públics que contribueixin a satisfer les necessitats i aspiracions de la comunitat veïnal en els termes previstos a aquest article.
 
 a) Urbanisme: planejament, gestió, execució i disciplina urbanística. Protecció i gestió del Patrimoni Històric. Promoció i gestió de l’habitatge de protecció pública amb criteris de sostenibilitat financera. Conservació i rehabilitació de l’edificació.
-
-h) Informació i promoció de l’activitat turística d’interès i àmbit local.
-
-l) Promoció de l’esport i instal·lacions esportives i d’ocupació del temps lliure.
 
 n) Participar en la vigilància del compliment de la escolaritat obligatòria i cooperar amb les Administracions educatives corresponents en l’obtenció dels solars necessaris per la construcció de nous centres docents. La conservació, manteniment i vigilància dels edificis de titularitat local destinats a centres públics d’educació infantil, d’educació primària o d’educació especial.
 

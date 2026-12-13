@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 5/2020 22 d'octubre de 2020"
 url: "https://seu-e.cat/documents/1241843/0/Acta+5+P.O+22.10.2020.pdf/66320326-361b-482d-b14c-d351c7014a33"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/Acta+5+P.O+22.10.2020.pdf/66320326-361b-482d-b14c-d351c7014a33"
 pagines: 11
 paraules: 3973

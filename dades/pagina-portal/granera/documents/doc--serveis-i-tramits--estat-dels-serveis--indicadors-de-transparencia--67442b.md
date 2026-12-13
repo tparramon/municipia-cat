@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08095"
 titol: "Informe dels resultats 2021"
 url: "https://www.sindic.cat/site/unitFiles/7722/Informe%20Transparencia%20Abril%202021_ok.pdf"
+data: "2021"
 pdf: "https://www.sindic.cat/site/unitFiles/7722/Informe%20Transparencia%20Abril%202021_ok.pdf"
 pagines: 152
 paraules: 43673

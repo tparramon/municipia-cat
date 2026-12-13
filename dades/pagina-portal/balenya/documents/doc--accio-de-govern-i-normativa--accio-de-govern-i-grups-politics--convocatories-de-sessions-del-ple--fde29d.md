@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 30 de novembre de 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+30+de+novembre+de+2023/66d098fa-0bf6-4efe-8f6a-e7e1797a4ff4"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+30+de+novembre+de+2023/66d098fa-0bf6-4efe-8f6a-e7e1797a4ff4"
 pagines: 1
 paraules: 369

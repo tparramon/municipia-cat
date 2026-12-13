@@ -7,7 +7,7 @@ municipi: "08133"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
 pagines: 1
-paraules: 2576
+paraules: 2553
 extraccio: "html"
 motor: "3"
 ---
@@ -28,8 +28,6 @@ Estatut d’Autonomia de Catalunya
 Article 84. Competències locals
 
 - Aquest Estatut garanteix als municipis un nucli de competències pròpies que han d’ésser exercides per aquestes entitats amb plena autonomia, subjecta només a control de constitucionalitat i de legalitat.
-
-- Els governs locals de Catalunya tenen en tot cas competències pròpies sobre les matèries següents, en els termes que determinin les lleis:
 
 L’ordenació i la gestió del territori, l’urbanisme i la disciplina urbanística i la conservació i el manteniment dels béns de domini públic local.
 

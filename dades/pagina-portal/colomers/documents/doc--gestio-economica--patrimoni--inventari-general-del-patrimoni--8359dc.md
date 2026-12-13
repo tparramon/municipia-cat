@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "17055"
 titol: "Inventari Municipal"
 url: "https://www.seu-e.cat/documents/5753460/12896057/INVENTARI+DEFINITIU+SETEMBRE+DE+2021.pdf/cd58fbb3-92fb-45fa-bdb2-1c6f2f67acc9"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/12896057/INVENTARI+DEFINITIU+SETEMBRE+DE+2021.pdf/cd58fbb3-92fb-45fa-bdb2-1c6f2f67acc9"
 pagines: 279
 paraules: 25536

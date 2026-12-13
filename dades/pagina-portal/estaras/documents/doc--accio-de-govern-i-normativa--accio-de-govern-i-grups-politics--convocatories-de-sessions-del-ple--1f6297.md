@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "2.- Convocatòria Ple núm. 2/2018"
 url: "https://seu-e.cat/documents/1241843/6653426/1+-convocat%C3%B2ria+de+Ple+4.06.2018.pdf/63b59403-a025-4015-8de4-fee25b0a1057"
+data: "2018"
 pdf: "https://seu-e.cat/documents/1241843/6653426/1+-convocat%C3%B2ria+de+Ple+4.06.2018.pdf/63b59403-a025-4015-8de4-fee25b0a1057"
 pagines: 2
 paraules: 293

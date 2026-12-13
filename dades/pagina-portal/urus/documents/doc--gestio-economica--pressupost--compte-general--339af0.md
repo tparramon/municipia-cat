@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "17206"
 titol: "INFORME SINDICATURA DE COMPTES 2021"
 url: "https://seu-e.cat/documents/1761372/0/INFORME+SINDICATURA+DE+COMPTES+2021/b32ce49b-75e1-4c0c-bf34-4f1b4655faf1"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1761372/0/INFORME+SINDICATURA+DE+COMPTES+2021/b32ce49b-75e1-4c0c-bf34-4f1b4655faf1"
 pagines: 124
 paraules: 41861

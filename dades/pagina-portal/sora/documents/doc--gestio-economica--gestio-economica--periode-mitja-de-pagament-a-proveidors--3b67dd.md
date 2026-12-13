@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "PMP 1R TRIMESTRE 2025"
 url: "https://seu-e.cat/documents/5153065/19169864/PMP+1R+TRIMESTRE+2025/b2dd88e5-5bea-4387-abd6-58b93314049f"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/19169864/PMP+1R+TRIMESTRE+2025/b2dd88e5-5bea-4387-abd6-58b93314049f"
 pagines: 1
 paraules: 186

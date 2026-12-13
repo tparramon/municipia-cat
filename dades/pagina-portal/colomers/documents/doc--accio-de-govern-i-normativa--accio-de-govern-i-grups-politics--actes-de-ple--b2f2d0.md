@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2019-12-19 Ple"
 url: "https://www.seu-e.cat/documents/5753460/9647799/2019-10-24+Ple/f6999e19-1a20-43bf-8c93-863c13970ed6"
+data: "2019-12-19"
 pdf: "https://www.seu-e.cat/documents/5753460/9647799/2019-10-24+Ple/f6999e19-1a20-43bf-8c93-863c13970ed6"
 pagines: 41
 paraules: 19709

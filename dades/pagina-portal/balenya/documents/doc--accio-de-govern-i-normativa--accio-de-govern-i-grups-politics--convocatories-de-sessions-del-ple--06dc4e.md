@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 28 de març 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+28+de+mar%C3%A7+2022/718cf35e-2ff1-42af-9c3f-b6234da62053"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+28+de+mar%C3%A7+2022/718cf35e-2ff1-42af-9c3f-b6234da62053"
 pagines: 1
 paraules: 362

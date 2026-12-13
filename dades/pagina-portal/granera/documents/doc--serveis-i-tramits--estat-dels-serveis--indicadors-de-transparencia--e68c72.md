@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08095"
 titol: "Resultats infoparticipa 2024"
 url: "https://seu-e.cat/documents/3398199/19714172/Resultats+infoparticipa+2024/84c60e77-12f0-465b-b3bd-80de83dc66ff"
+data: "2024"
 pdf: "https://seu-e.cat/documents/3398199/19714172/Resultats+infoparticipa+2024/84c60e77-12f0-465b-b3bd-80de83dc66ff"
 pagines: 8
 paraules: 1414

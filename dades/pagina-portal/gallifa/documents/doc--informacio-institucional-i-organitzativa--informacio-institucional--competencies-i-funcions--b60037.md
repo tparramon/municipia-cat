@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08087"
 titol: "Articles 7, 25 i 27 LRBRL"
 url: "https://www.boe.es/buscar/pdf/1985/BOE-A-1985-5392-consolidado.pdf"
+data: "1985"
 pdf: "https://www.boe.es/buscar/pdf/1985/BOE-A-1985-5392-consolidado.pdf"
 pagines: 87
 paraules: 50654

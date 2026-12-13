@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17194"
 titol: "Relació de decrets de l'any 2022"
 url: "https://www.seu-e.cat/documents/5594529/13649329/REL+RESOL+ALCALDIA+2022/f064a1e2-ed36-429a-9122-d01e635dc535"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13649329/REL+RESOL+ALCALDIA+2022/f064a1e2-ed36-429a-9122-d01e635dc535"
 pagines: 6
 paraules: 4100

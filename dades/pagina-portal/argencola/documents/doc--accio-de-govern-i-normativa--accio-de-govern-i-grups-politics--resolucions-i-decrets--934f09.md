@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08008"
 titol: "resolucions i decrets 2020"
 url: "https://seu-e.cat/documents/3888710/21935345/resolucions+i+decrets+2020.pdf/d3967fa6-9a6d-43f1-9f5c-5523c37e81eb"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3888710/21935345/resolucions+i+decrets+2020.pdf/d3967fa6-9a6d-43f1-9f5c-5523c37e81eb"
 pagines: 4
 paraules: 1922

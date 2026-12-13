@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 30 de novembre 2026"
 url: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+30+de+novembre+2026/f6a73971-dc36-4091-9e04-b17a83af1e49"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+30+de+novembre+2026/f6a73971-dc36-4091-9e04-b17a83af1e49"
 pagines: 1
 paraules: 363

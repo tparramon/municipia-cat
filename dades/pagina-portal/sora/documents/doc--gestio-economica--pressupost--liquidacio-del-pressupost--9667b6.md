@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08272"
 titol: "LIQUIDACIÓ INGRESSOS 2024"
 url: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+INGRESSOS+2024/38d6d7ff-7d72-43c7-812e-b4b9a92df962"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+INGRESSOS+2024/38d6d7ff-7d72-43c7-812e-b4b9a92df962"
 pagines: 4
 paraules: 1576

@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17121"
 titol: "Certificat acord atorgament subvencions a les activitats afectades restriccions Covid19 exercici 2020"
 url: "https://seu-e.cat/documents/1596898/0/Certificat+acord+atorgament+subvencions+a+les+activitats+afectades+restriccions+Covid19+exercici+2020/19d2636e-5077-49bf-8a67-819adf1f8413"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1596898/0/Certificat+acord+atorgament+subvencions+a+les+activitats+afectades+restriccions+Covid19+exercici+2020/19d2636e-5077-49bf-8a67-819adf1f8413"
 pagines: 2
 paraules: 600

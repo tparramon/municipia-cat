@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei de Joventut 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+de+Joventut+2020.pdf/80bad447-3dce-48a4-8fa4-d3afe7ea2455"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+de+Joventut+2020.pdf/80bad447-3dce-48a4-8fa4-d3afe7ea2455"
 pagines: 10
 paraules: 1535

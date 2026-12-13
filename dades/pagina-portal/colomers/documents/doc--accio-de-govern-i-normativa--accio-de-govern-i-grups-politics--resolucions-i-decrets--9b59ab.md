@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17055"
 titol: "Decret ordre de pagament II 2016"
 url: "http://www.seu-e.cat/documents/5753460/7108694/Decret+Ordre+Pagament+II+2016.pdf/a8f71a64-324c-48c8-bbce-3e0a7664b652"
+data: "2016"
 pdf: "http://www.seu-e.cat/documents/5753460/7108694/Decret+Ordre+Pagament+II+2016.pdf/a8f71a64-324c-48c8-bbce-3e0a7664b652"
 pagines: 1
 paraules: 231

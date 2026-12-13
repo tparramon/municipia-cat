@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 2/2020 30 d'abril de 2020"
 url: "https://seu-e.cat/documents/1241843/0/ACTA+2+P.E+30.04.2020.pdf/c6e93856-9b45-4081-97c4-cf66d287aef4"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/ACTA+2+P.E+30.04.2020.pdf/c6e93856-9b45-4081-97c4-cf66d287aef4"
 pagines: 4
 paraules: 1324

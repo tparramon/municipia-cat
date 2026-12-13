@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08017"
 titol: "Bases execució del pressupost 2026"
 url: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2026/67c16f50-50c2-4aae-9166-fac175fd7097"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2026/67c16f50-50c2-4aae-9166-fac175fd7097"
 pagines: 112
 paraules: 33293

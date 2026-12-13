@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 5 14.10.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+5+14.10.2020.pdf/31b1d1a8-1a8d-42d0-b79e-8de8685273f2"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+5+14.10.2020.pdf/31b1d1a8-1a8d-42d0-b79e-8de8685273f2"
 pagines: 5
 paraules: 1780

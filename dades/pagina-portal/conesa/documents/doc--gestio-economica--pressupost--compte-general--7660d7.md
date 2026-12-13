@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compte-general"
 municipi: "43046"
 titol: "Informe relatiu als comptes generals de les corporacions locals de l'exercici 2022"
 url: "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca.pdf"
+data: "2022"
 pdf: "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca.pdf"
 pagines: 148
 paraules: 44291

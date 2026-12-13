@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08152"
 titol: "Resolucions i decrets 2025"
 url: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2025/08dbb63e-7f90-4b23-8173-95868688471b"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2025/08dbb63e-7f90-4b23-8173-95868688471b"
 pagines: 1
 paraules: 789

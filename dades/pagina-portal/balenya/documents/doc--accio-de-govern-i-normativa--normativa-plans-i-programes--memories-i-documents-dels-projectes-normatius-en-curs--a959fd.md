@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei d'Ocupació Local 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Ocupaci%C3%B3+Local+2020/5c18bb59-a603-4296-8bd3-2cc84110c074"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Ocupaci%C3%B3+Local+2020/5c18bb59-a603-4296-8bd3-2cc84110c074"
 pagines: 13
 paraules: 1729

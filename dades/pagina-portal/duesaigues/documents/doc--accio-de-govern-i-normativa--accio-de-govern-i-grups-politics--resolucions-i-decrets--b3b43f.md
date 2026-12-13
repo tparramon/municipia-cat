@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43053"
 titol: "Decrets 1S-2025"
 url: "https://seu-e.cat/documents/4832351/0/Decrets+1S-2025/1c94256f-a9e1-4f2f-ad98-df7faea6e901"
+data: "2025"
 pdf: "https://seu-e.cat/documents/4832351/0/Decrets+1S-2025/1c94256f-a9e1-4f2f-ad98-df7faea6e901"
 pagines: 14
 paraules: 5361

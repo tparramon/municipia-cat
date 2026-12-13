@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "17194"
 titol: "Resolució de l'alcaldia sobre la liquidació del pressupost."
 url: "https://www.seu-e.cat/documents/5594529/15834965/DECRET_ALCALDIA_LIQUIDACIO+PRESSUPOST+2023/ee089d8e-c104-451e-b5b4-ec1d27006d68"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/15834965/DECRET_ALCALDIA_LIQUIDACIO+PRESSUPOST+2023/ee089d8e-c104-451e-b5b4-ec1d27006d68"
 pagines: 2
 paraules: 467

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43158"
 titol: "Bases Execució Pressupost 2018"
 url: "https://seu-e.cat/documents/684826/4748114/Bases+Execuci%C3%B3+Pressupost+2018/077e094a-7103-4135-9589-f9e41a5eff97"
+data: "2018"
 pdf: "https://seu-e.cat/documents/684826/4748114/Bases+Execuci%C3%B3+Pressupost+2018/077e094a-7103-4135-9589-f9e41a5eff97"
 pagines: 35
 paraules: 12457

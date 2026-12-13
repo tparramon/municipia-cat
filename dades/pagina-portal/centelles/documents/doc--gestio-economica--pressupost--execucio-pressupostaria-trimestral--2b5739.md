@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "1r trimestre 2025"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2025.pdf/5574be07-c613-4448-b217-bb41f014f059"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_1r_trimestre2025.pdf/5574be07-c613-4448-b217-bb41f014f059"
 pagines: 55
 paraules: 53182

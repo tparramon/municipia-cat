@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43046"
 titol: "2019-2023 Declaracions de béns patrimonials dels regidors"
 url: "https://seu-e.cat/documents/2730530/4571921/2019-2023+Declaracions+de+b%C3%A9ns+patrimonials+dels+regidors.pdf/f406cbdb-28cd-48e1-84b4-bc28b4051d3b"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2730530/4571921/2019-2023+Declaracions+de+b%C3%A9ns+patrimonials+dels+regidors.pdf/f406cbdb-28cd-48e1-84b4-bc28b4051d3b"
 pagines: 5
 paraules: 1448

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Informe intervenció amb relació al compliment d'estabilitat pressupostària 2024"
 url: "https://seu-e.cat/documents/2691568/5458560/informe-compliment-estabilitat-pressupostaria-2024.pdf/df2752fc-f136-4375-908e-1899f2be1a16"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2691568/5458560/informe-compliment-estabilitat-pressupostaria-2024.pdf/df2752fc-f136-4375-908e-1899f2be1a16"
 pagines: 7
 paraules: 1529

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43041"
 titol: "Segon trimestre"
 url: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+2+-+Ejercicio+2022.pdf/5b53f5a8-5f3b-42ed-8c11-6dbb0a0b9cb8"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+2+-+Ejercicio+2022.pdf/5b53f5a8-5f3b-42ed-8c11-6dbb0a0b9cb8"
 pagines: 2
 paraules: 1178

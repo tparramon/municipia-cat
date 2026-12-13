@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17055"
 titol: "2018-09-27 Conveni de col·laboració entre la Generalitat de Catalunya, mitjançant el departament d'ensenyament i l'Ajuntament de Colomers, per al projecte AIXÒ SÍ, en el marc de les mesures i suports addicionals d'atenció educactiva a l'alumnat d'educació secundària obligatòria."
 url: "https://www.seu-e.cat/documents/5753460/6845817/Aix%C3%B2+Si.+Institut+Francesc+Camb%C3%B3/13cb631f-3860-470e-b820-fc9e57bcf8f0"
+data: "2018-09-27"
 pdf: "https://www.seu-e.cat/documents/5753460/6845817/Aix%C3%B2+Si.+Institut+Francesc+Camb%C3%B3/13cb631f-3860-470e-b820-fc9e57bcf8f0"
 pagines: 6
 paraules: 2896

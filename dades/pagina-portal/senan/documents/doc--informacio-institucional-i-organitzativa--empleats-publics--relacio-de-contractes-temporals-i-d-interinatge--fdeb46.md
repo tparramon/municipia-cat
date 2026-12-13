@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "43146"
 titol: "2019 Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/documents/2339107/3238424/2019+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/40484614-d4f3-4aef-9309-835b5bf3e37d"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2339107/3238424/2019+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/40484614-d4f3-4aef-9309-835b5bf3e37d"
 pagines: 1
 paraules: 34

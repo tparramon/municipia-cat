@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "1.- Convocatòria Ple extraordinària 1/2022"
 url: "https://seu-e.cat/documents/1241843/6653426/Convocatoria_24022022.pdf/7066d622-b815-4596-b0bf-b89fcae9452e"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1241843/6653426/Convocatoria_24022022.pdf/7066d622-b815-4596-b0bf-b89fcae9452e"
 pagines: 1
 paraules: 205

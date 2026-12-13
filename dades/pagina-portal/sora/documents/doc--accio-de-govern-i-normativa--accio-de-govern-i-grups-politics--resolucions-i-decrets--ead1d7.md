@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08272"
 titol: "DECRET D'ALCADIA-PRESIDÈNCIA NÚM. 22_2025 LIQUIDACIÓ DEL PRESSUPOST 2024"
 url: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+22_2025+LIQUIDACI%C3%93+DEL+PRESSUPOST+2024/2b4e63a3-7aac-443f-9de9-5b8940672bf7"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18598032/DECRET+D%27ALCADIA-PRESID%C3%88NCIA+N%C3%9AM.+22_2025+LIQUIDACI%C3%93+DEL+PRESSUPOST+2024/2b4e63a3-7aac-443f-9de9-5b8940672bf7"
 pagines: 6
 paraules: 1632

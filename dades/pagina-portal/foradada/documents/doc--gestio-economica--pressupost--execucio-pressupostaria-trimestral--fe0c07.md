@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "25094"
 titol: "Execució trimestral 1r trimestre 2021"
 url: "https://seu-e.cat/documents/28399/13006243/Execuci%C3%B3+trimestral+1r+trimestre+2021/cb815c6d-df71-4004-a1bf-f9c6d23903f2"
+data: "2021"
 pdf: "https://seu-e.cat/documents/28399/13006243/Execuci%C3%B3+trimestral+1r+trimestre+2021/cb815c6d-df71-4004-a1bf-f9c6d23903f2"
 pagines: 2
 paraules: 877

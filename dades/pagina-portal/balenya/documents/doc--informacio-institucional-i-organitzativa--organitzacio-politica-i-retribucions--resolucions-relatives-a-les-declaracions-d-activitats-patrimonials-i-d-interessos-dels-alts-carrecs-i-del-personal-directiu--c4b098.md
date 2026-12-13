@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08017"
 titol: "DECLARACIÓ BÉNS CARLES VALLS 2023"
 url: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+B%C3%89NS+CARLES+VALLS+2023/04e1c856-cc02-4268-9f74-3a3027291fbf"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+B%C3%89NS+CARLES+VALLS+2023/04e1c856-cc02-4268-9f74-3a3027291fbf"
 pagines: 4
 paraules: 1095

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08152"
 titol: "Resolucions i decrets 2024"
 url: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2024/dc81f203-c4db-49f5-8dda-aa24dea28be3"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2024/dc81f203-c4db-49f5-8dda-aa24dea28be3"
 pagines: 3
 paraules: 1183

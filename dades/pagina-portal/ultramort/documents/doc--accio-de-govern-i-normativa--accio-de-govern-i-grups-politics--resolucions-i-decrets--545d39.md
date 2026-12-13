@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets de 16 de setembre de 2023 a 15 de novembre de 2023"
 url: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+DE+16+SETEMBRE+A+15+NOVEMBRE+2023.pdf/d0a5addf-1dda-43e3-be1c-bd0f85d98681"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/RELACIO+DECRETS+DE+16+SETEMBRE+A+15+NOVEMBRE+2023.pdf/d0a5addf-1dda-43e3-be1c-bd0f85d98681"
 pagines: 2
 paraules: 607

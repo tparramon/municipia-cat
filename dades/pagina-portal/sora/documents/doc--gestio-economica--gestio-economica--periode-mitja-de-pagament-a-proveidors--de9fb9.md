@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "PMP 1R TRIMESTRE 2026"
 url: "https://seu-e.cat/documents/5153065/19169864/PMP+1R+TRIMESTRE+2026/ce34a94a-b3a9-453c-91e2-44754eafe65d"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/19169864/PMP+1R+TRIMESTRE+2026/ce34a94a-b3a9-453c-91e2-44754eafe65d"
 pagines: 1
 paraules: 189

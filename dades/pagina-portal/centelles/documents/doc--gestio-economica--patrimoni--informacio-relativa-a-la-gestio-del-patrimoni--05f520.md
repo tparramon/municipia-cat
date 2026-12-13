@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08067"
 titol: "Certificat rectificació inventari 2015"
 url: "https://seu-e.cat/documents/2691568/3931978/certificat+inventari+2015.pdf/6c08d51a-d6c9-4fe9-8b2c-d84be9707974"
+data: "2015"
 pdf: "https://seu-e.cat/documents/2691568/3931978/certificat+inventari+2015.pdf/6c08d51a-d6c9-4fe9-8b2c-d84be9707974"
 pagines: 2
 paraules: 505

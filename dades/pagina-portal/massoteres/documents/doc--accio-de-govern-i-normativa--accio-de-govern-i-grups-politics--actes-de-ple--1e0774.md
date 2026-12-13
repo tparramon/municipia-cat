@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 4 23.09.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+4+23.09.2020.pdf/dfb8c175-a81a-4b92-ab71-396f6ecf226b"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+4+23.09.2020.pdf/dfb8c175-a81a-4b92-ab71-396f6ecf226b"
 pagines: 3
 paraules: 654

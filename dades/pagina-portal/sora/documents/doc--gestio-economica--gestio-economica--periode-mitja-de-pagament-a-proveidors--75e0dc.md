@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "PMP 2N TRIMESTRE 2025"
 url: "https://seu-e.cat/documents/5153065/0/PMP+2N+TRIMESTRE+2025/41d07cc4-212c-46b6-b3b9-c6e34e1ded8a"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/0/PMP+2N+TRIMESTRE+2025/41d07cc4-212c-46b6-b3b9-c6e34e1ded8a"
 pagines: 1
 paraules: 183

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "1r trimestre 2016"
 url: "https://seu-e.cat/documents/2691568/3840097/Residencia_1r_trimestre2016.pdf/98ce39fe-ae93-42e1-8de7-0bf78b3b0e0e"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2691568/3840097/Residencia_1r_trimestre2016.pdf/98ce39fe-ae93-42e1-8de7-0bf78b3b0e0e"
 pagines: 22
 paraules: 9496

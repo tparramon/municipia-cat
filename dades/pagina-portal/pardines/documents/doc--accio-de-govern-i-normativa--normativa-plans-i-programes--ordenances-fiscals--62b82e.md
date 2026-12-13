@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17125"
 titol: "TR Ord Fiscals 2023"
 url: "https://seu-e.cat/documents/6124434/0/TR+Ord+Fiscals+2023/872d0736-ec01-4ad5-99f2-cebb107e99cb"
+data: "2023"
 pdf: "https://seu-e.cat/documents/6124434/0/TR+Ord+Fiscals+2023/872d0736-ec01-4ad5-99f2-cebb107e99cb"
 pagines: 100
 paraules: 63528

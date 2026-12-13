@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08272"
 titol: "RELACIÓ DE DECRETS SETEMBRE 2026"
 url: "https://seu-e.cat/documents/5153065/18598032/RELACI%C3%93+DE+DECRETS+SETEMBRE+2026/cedad28a-5413-4faa-8861-f27225c82191"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/18598032/RELACI%C3%93+DE+DECRETS+SETEMBRE+2026/cedad28a-5413-4faa-8861-f27225c82191"
 pagines: 3
 paraules: 1606

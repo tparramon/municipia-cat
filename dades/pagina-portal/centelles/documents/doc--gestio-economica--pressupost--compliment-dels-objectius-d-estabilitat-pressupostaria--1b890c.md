@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 2n trimestre 2019"
 url: "https://seu-e.cat/documents/2691568/5458560/2trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/7a8b0ca3-c541-434a-b6be-10c92e409a60"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2691568/5458560/2trimestre2019-compliment-objectius-estabilitat-pressupostaria.pdf/7a8b0ca3-c541-434a-b6be-10c92e409a60"
 pagines: 1
 paraules: 347

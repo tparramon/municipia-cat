@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43075"
 titol: "Relació decrets 2017"
 url: "https://seu-e.cat/documents/1068919/3390944/Relaci%C3%B3+decrets+2017.pdf/da2258ec-1fcd-41cb-8138-72574233b42f"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1068919/3390944/Relaci%C3%B3+decrets+2017.pdf/da2258ec-1fcd-41cb-8138-72574233b42f"
 pagines: 2
 paraules: 327

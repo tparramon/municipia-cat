@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "13-2014 Acta Ple 2/12/2014"
 url: "http://www.seu-e.cat/documents/2611557/6927387/13-2014+ACTA+PLE+extraORDINARI++2+de+desembre.pdf/f32c4fef-7523-4b0b-8b3e-12a61190d3ec"
+data: "2014-12-02"
 pdf: "http://www.seu-e.cat/documents/2611557/6927387/13-2014+ACTA+PLE+extraORDINARI++2+de+desembre.pdf/f32c4fef-7523-4b0b-8b3e-12a61190d3ec"
 pagines: 2
 paraules: 488

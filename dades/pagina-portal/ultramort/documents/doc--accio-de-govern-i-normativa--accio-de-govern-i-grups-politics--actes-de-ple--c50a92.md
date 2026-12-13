@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "6-2015 Acta Ple 27/04/201"
 url: "http://www.seu-e.cat/documents/2611557/6927387/06-2015+membres+meses+ACTA++EXTRAORDI+27+D%27ABRIL.pdf/d29e352b-c1a0-42c2-82e8-47ceecfaec8f"
+data: "2015"
 pdf: "http://www.seu-e.cat/documents/2611557/6927387/06-2015+membres+meses+ACTA++EXTRAORDI+27+D%27ABRIL.pdf/d29e352b-c1a0-42c2-82e8-47ceecfaec8f"
 pagines: 1
 paraules: 445

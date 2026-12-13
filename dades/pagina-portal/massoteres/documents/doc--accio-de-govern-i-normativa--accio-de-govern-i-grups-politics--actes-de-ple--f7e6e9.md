@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 7 26.11.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+7+26.11..2020.pdf/ce0de585-d70c-4242-96dc-1e3794dfecf1"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+7+26.11..2020.pdf/ce0de585-d70c-4242-96dc-1e3794dfecf1"
 pagines: 9
 paraules: 2548

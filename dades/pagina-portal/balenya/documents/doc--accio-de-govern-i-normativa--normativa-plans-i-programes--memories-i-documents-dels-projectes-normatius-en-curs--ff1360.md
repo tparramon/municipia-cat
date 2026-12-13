@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei d'Acollida 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Acollida+2020/ff4654fd-46fc-4d2b-b0b1-322ab706222b"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Acollida+2020/ff4654fd-46fc-4d2b-b0b1-322ab706222b"
 pagines: 7
 paraules: 1313

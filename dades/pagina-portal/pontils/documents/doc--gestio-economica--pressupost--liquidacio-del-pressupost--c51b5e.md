@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "43141"
 titol: "Liquidació del pressupost de l'exercici 2021"
 url: "https://seu-e.cat/documents/1277457/4538394/Liquidaci%C3%B3+del+pressupost+de+l%27exercici+2021.pdf/0c666f04-48aa-4a59-a885-1559ecc8486e"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1277457/4538394/Liquidaci%C3%B3+del+pressupost+de+l%27exercici+2021.pdf/0c666f04-48aa-4a59-a885-1559ecc8486e"
 pagines: 1
 paraules: 507

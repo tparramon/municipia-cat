@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08067"
 titol: "Certificat rectificació inventari any 2014"
 url: "https://seu-e.cat/documents/2691568/3931978/Certificat+rectificaci%C3%B3+inventari+de+b%C3%A9ns+i+drets+de+l%27Ajuntament+a+31+de+desembre+de+2014.pdf/cd3319f3-5ecf-4ea4-b238-8eba31961d7b"
+data: "2014"
 pdf: "https://seu-e.cat/documents/2691568/3931978/Certificat+rectificaci%C3%B3+inventari+de+b%C3%A9ns+i+drets+de+l%27Ajuntament+a+31+de+desembre+de+2014.pdf/cd3319f3-5ecf-4ea4-b238-8eba31961d7b"
 pagines: 2
 paraules: 451

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43041"
 titol: "Tercer trimestre"
 url: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+3+-+Ejercicio+2022.pdf/bc0e3062-d0ab-4c93-adea-390261be0aa3"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+3+-+Ejercicio+2022.pdf/bc0e3062-d0ab-4c93-adea-390261be0aa3"
 pagines: 2
 paraules: 1181

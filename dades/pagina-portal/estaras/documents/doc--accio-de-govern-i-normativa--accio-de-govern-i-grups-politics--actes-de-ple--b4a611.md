@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 1/2020 27 de febrer de 2020"
 url: "https://seu-e.cat/documents/1241843/0/ACTA+1+P.E+27.02.2020.pdf/9c98b4f4-a4c5-44c1-addc-59146e30e72d"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1241843/0/ACTA+1+P.E+27.02.2020.pdf/9c98b4f4-a4c5-44c1-addc-59146e30e72d"
 pagines: 3
 paraules: 836

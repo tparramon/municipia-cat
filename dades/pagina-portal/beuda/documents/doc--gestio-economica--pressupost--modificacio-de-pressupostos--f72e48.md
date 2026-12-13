@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "17021"
 titol: "Modificació crèdit 2 2025"
 url: "https://seu-e.cat/documents/1775428/19912320/Modificaci%C3%B3+cr%C3%A8dit+2+2025/8204829f-3086-464c-a37a-836e1a8dc5ca"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1775428/19912320/Modificaci%C3%B3+cr%C3%A8dit+2+2025/8204829f-3086-464c-a37a-836e1a8dc5ca"
 pagines: 2
 paraules: 691

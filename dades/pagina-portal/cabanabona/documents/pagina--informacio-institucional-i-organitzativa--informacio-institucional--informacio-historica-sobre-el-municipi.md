@@ -7,12 +7,10 @@ municipi: "25060"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 281
+paraules: 280
 extraccio: "html"
 motor: "3"
 ---
-Història
-
 L’església parroquial de Cabanabona és dedicada a Sant Joan Baptista, és d’origen romànic tot i que fou reformada a fons el 1686. Al centre del poble hi ha el casal dels antics senyor del lloc, edifici probablement del segle XVII amb ornamentació de tipus renaixentista.
 
 Vilamajor (antigament es deia d’Agramunt) perquè durant mols anys va pertànyer a la seva vegueria. Hi destaca una gran torre mestra de planta circular amb aparell menut qu és la resta d’un castell del qual es tenen notícies documentals l’any 1084.

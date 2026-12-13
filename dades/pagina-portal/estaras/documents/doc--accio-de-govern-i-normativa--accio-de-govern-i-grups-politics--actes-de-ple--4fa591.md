@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 10/2019 19 de desembre de 2019"
 url: "https://seu-e.cat/documents/1241843/0/Acta+10-1+P.E+19.12.2020.pdf/14388f3f-9247-466c-8bfa-8f81e7de7777"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/0/Acta+10-1+P.E+19.12.2020.pdf/14388f3f-9247-466c-8bfa-8f81e7de7777"
 pagines: 16
 paraules: 6784

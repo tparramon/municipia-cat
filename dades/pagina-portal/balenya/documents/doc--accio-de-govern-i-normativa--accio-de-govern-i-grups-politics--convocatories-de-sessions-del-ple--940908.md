@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatoria Ple 25 de juliol de 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocatoria+Ple++25+de+juliol+de+2022.pdf/845f0b12-d96f-4b38-96a9-ec68d4d898e2"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocatoria+Ple++25+de+juliol+de+2022.pdf/845f0b12-d96f-4b38-96a9-ec68d4d898e2"
 pagines: 1
 paraules: 379

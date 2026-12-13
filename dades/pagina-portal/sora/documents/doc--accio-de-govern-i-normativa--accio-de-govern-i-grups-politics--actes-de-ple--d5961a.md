@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA EXTRAORDINÀRIA 15 MAIG 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+15+MAIG+2024/7fc091d1-77fe-43d9-a992-859e91f0445d"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+15+MAIG+2024/7fc091d1-77fe-43d9-a992-859e91f0445d"
 pagines: 3
 paraules: 1514

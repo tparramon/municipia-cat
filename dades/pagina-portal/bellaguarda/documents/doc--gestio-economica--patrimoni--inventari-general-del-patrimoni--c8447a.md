@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "25170"
 titol: "INVENTARI MUNICIPAL FINS 2015"
 url: "https://seu-e.cat/documents/29251/0/INVENTARI+MUNICIPAL+FINS+2015.pdf/d6c91896-48c2-48d3-a874-919595df907e"
+data: "2015"
 pdf: "https://seu-e.cat/documents/29251/0/INVENTARI+MUNICIPAL+FINS+2015.pdf/d6c91896-48c2-48d3-a874-919595df907e"
 pagines: 4
 paraules: 687

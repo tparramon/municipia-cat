@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 3r trimestre."
 url: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+3R+TRIM+2022/fd38672e-ec23-4ac2-bf71-9811829d2265"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+3R+TRIM+2022/fd38672e-ec23-4ac2-bf71-9811829d2265"
 pagines: 1
 paraules: 242

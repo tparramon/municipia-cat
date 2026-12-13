@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "3r trimestre 2018"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2018.pdf/8f22856c-f229-4444-9d40-3c0b2efc8f53"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_3r_trimestre2018.pdf/8f22856c-f229-4444-9d40-3c0b2efc8f53"
 pagines: 24
 paraules: 11350

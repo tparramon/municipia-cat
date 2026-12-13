@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Maç 2025"
 url: "https://seu-e.cat/documents/2872209/0/Ma%C3%A7+2025/814aeff2-9965-4ad1-b400-144d44156964"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/0/Ma%C3%A7+2025/814aeff2-9965-4ad1-b400-144d44156964"
 pagines: 11
 paraules: 4016

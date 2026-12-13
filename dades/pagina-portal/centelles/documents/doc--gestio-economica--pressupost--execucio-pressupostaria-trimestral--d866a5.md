@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2020"
 url: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2020.pdf/5a348b58-a7ac-4402-9365-d361cd3fdaed"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Residencia_2n_trimestre2020.pdf/5a348b58-a7ac-4402-9365-d361cd3fdaed"
 pagines: 26
 paraules: 10971

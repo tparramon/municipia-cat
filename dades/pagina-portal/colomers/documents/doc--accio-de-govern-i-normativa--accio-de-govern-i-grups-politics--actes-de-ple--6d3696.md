@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2019-10-19 Ple Extraordinari"
 url: "https://www.seu-e.cat/documents/5753460/9647799/P++PLE+Extraord.Elec+19.10.19.pdf/900d9e79-2818-41b4-af59-2ad9353f0513"
+data: "2019-10-19"
 pdf: "https://www.seu-e.cat/documents/5753460/9647799/P++PLE+Extraord.Elec+19.10.19.pdf/900d9e79-2818-41b4-af59-2ad9353f0513"
 pagines: 1
 paraules: 350

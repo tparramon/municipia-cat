@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 17 de juny 2023"
 url: "https://seu-e.cat/documents/1953261/15885866/Convocat%C3%B2ria+Ple+17+de+juny+2023/90671566-4034-400d-8756-616265796716"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15885866/Convocat%C3%B2ria+Ple+17+de+juny+2023/90671566-4034-400d-8756-616265796716"
 pagines: 1
 paraules: 262

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08272"
 titol: "DECRET ALCALDIA PRESIDÈNCIA 5_2025, RELACIÓ DE FACTURES 12-2024"
 url: "https://seu-e.cat/documents/5153065/18598032/DECRET+ALCALDIA+PRESID%C3%88NCIA+5_2025%2C+RELACI%C3%93+DE+FACTURES+12-2024/a42b2ed7-ca1c-43d5-b92d-c37e19c46bb9"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18598032/DECRET+ALCALDIA+PRESID%C3%88NCIA+5_2025%2C+RELACI%C3%93+DE+FACTURES+12-2024/a42b2ed7-ca1c-43d5-b92d-c37e19c46bb9"
 pagines: 12
 paraules: 6212

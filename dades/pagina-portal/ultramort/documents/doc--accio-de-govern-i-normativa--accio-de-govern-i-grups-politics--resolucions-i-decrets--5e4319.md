@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets 1 octubre a 31 desembre 2019"
 url: "https://www.seu-e.cat/documents/2611557/6185778/EXTRACTE+DECRETS+1+OCTUBRE+A+31+DESEMBRE+2019.pdf/b500525a-897f-4f3a-9c20-dd56c9894f7e"
+data: "2019"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/EXTRACTE+DECRETS+1+OCTUBRE+A+31+DESEMBRE+2019.pdf/b500525a-897f-4f3a-9c20-dd56c9894f7e"
 pagines: 1
 paraules: 281

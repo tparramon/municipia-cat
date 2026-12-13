@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43122"
 titol: "Pressupost 2026"
 url: "https://seu-e.cat/documents/2872209/0/Pressupost+2026.pdf/8231f000-f13a-4d5c-ae25-1527193814be"
+data: "2026"
 pdf: "https://seu-e.cat/documents/2872209/0/Pressupost+2026.pdf/8231f000-f13a-4d5c-ae25-1527193814be"
 pagines: 5
 paraules: 1927

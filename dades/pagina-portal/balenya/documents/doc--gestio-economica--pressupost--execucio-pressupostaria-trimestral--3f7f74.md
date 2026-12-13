@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08017"
 titol: "2T 2021"
 url: "https://seu-e.cat/documents/1953261/12855949/2T+2021/c9e9e741-287e-450e-b445-4d47bb15e332"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1953261/12855949/2T+2021/c9e9e741-287e-450e-b445-4d47bb15e332"
 pagines: 1
 paraules: 501

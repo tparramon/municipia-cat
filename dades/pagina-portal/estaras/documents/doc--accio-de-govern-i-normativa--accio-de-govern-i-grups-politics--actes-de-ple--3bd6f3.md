@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 9/2019 22 d'octubre de 2019"
 url: "https://seu-e.cat/documents/1241843/0/ACTA+9.pdf/993a290f-0835-479e-8784-2ba90f890c71"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/0/ACTA+9.pdf/993a290f-0835-479e-8784-2ba90f890c71"
 pagines: 4
 paraules: 1586

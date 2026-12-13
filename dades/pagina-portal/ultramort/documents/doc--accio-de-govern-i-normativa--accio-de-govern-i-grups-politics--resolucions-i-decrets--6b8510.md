@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets 1 de gener a 31 d'agost de 2020"
 url: "https://www.seu-e.cat/documents/2611557/6185778/DECRETS+1+GENER+A+31+AGOST+2020.pdf/ed8a7b3d-0e0e-46b4-975a-46d79f078320"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/DECRETS+1+GENER+A+31+AGOST+2020.pdf/ed8a7b3d-0e0e-46b4-975a-46d79f078320"
 pagines: 2
 paraules: 706

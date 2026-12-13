@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08272"
 titol: "LIQUIDACIÓ INGRESSOS CLASSIFICACIÓ ECONÒMICA 2024"
 url: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+INGRESSOS+CLASSIFICACI%C3%93+ECON%C3%92MICA++2024/dab1a6a4-b735-428f-9cd3-ce2d64898dc5"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+INGRESSOS+CLASSIFICACI%C3%93+ECON%C3%92MICA++2024/dab1a6a4-b735-428f-9cd3-ce2d64898dc5"
 pagines: 14
 paraules: 4958

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17194"
 titol: "Relació de decrets de l'any 2024"
 url: "https://www.seu-e.cat/documents/5594529/13649329/2024_TRANSPARENCIA_DECRETS/cbd57b50-6c68-471d-a368-9eb85c826c48"
+data: "2024"
 pdf: "https://www.seu-e.cat/documents/5594529/13649329/2024_TRANSPARENCIA_DECRETS/cbd57b50-6c68-471d-a368-9eb85c826c48"
 pagines: 6
 paraules: 3625

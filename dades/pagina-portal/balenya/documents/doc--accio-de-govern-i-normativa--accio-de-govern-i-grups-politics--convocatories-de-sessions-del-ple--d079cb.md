@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 30 de gener 2025"
 url: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+30+de+gener+2025/c573d948-8ced-4bd9-bf07-b81190fb1e1f"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1953261/18561214/Convocat%C3%B2ria+Ple+30+de+gener+2025/c573d948-8ced-4bd9-bf07-b81190fb1e1f"
 pagines: 1
 paraules: 340

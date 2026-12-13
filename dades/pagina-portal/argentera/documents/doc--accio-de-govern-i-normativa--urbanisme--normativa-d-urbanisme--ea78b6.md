@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "43017"
 titol: "ARG-2021.11_MP1_POUM_signat"
 url: "https://seu-e.cat/documents/3121306/12854204/ARG-2021.11_MP1_POUM_signat.pdf/2673653c-52ed-457d-b6f0-77ba539e4135"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3121306/12854204/ARG-2021.11_MP1_POUM_signat.pdf/2673653c-52ed-457d-b6f0-77ba539e4135"
 pagines: 13
 paraules: 3154

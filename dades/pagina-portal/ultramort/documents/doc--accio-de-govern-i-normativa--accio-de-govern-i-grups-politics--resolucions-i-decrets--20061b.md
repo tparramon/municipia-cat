@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets de 17 de juliol de 2023 a 15 de setembre de 2023"
 url: "https://www.seu-e.cat/documents/2611557/15996832/RELACIO+DECRETS+DE+17+JULIOL+A+15+SETEMBRE+2023.pdf/c430d4aa-75c1-4ae0-bc29-68e141156f34"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/2611557/15996832/RELACIO+DECRETS+DE+17+JULIOL+A+15+SETEMBRE+2023.pdf/c430d4aa-75c1-4ae0-bc29-68e141156f34"
 pagines: 1
 paraules: 484

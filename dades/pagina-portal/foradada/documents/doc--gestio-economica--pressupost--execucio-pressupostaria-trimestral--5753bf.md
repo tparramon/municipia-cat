@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "25094"
 titol: "Execució trimestral 3r trimestre 2020"
 url: "https://seu-e.cat/documents/28399/0/Execuci%C3%B3+trimestral+3r+trimestre+2020/3a9ad28c-dfe5-4569-b86b-2444281b9d17"
+data: "2020"
 pdf: "https://seu-e.cat/documents/28399/0/Execuci%C3%B3+trimestral+3r+trimestre+2020/3a9ad28c-dfe5-4569-b86b-2444281b9d17"
 pagines: 2
 paraules: 876

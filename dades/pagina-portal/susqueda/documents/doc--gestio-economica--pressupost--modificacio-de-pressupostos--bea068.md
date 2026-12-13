@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "17194"
 titol: "Modificació de crèdit 1/2021"
 url: "https://www.seu-e.cat/documents/5594529/13215618/MODIFICACIO+CREDIT+1-2021/30b6d454-709c-496f-b856-3ba41a0bc619"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5594529/13215618/MODIFICACIO+CREDIT+1-2021/30b6d454-709c-496f-b856-3ba41a0bc619"
 pagines: 3
 paraules: 802

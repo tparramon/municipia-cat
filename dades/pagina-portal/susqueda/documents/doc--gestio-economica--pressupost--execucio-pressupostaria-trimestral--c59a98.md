@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 4t trimestre."
 url: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+4T+TRIM+2022/15352d12-69de-48b4-8f95-7e6f84b071b2"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+4T+TRIM+2022/15352d12-69de-48b4-8f95-7e6f84b071b2"
 pagines: 3
 paraules: 689

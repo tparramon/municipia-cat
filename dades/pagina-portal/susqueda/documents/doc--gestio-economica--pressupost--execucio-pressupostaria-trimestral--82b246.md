@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 2n trimestre."
 url: "https://www.seu-e.cat/documents/5594529/13215618/EXECUCIO+2N+TRIM+2021/85a33016-240f-4df9-8c4e-3566cf3345c3"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5594529/13215618/EXECUCIO+2N+TRIM+2021/85a33016-240f-4df9-8c4e-3566cf3345c3"
 pagines: 3
 paraules: 832

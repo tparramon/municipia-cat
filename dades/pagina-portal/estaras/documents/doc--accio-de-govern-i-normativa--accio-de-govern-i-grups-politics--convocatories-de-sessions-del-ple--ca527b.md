@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "Convocatòria Ple núm. 2/2017"
 url: "https://seu-e.cat/documents/1241843/6653426/2.-convocat%C3%B2ria+de+Ple.pdf/19658d8f-deb0-4932-a5b3-17788278d78b"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1241843/6653426/2.-convocat%C3%B2ria+de+Ple.pdf/19658d8f-deb0-4932-a5b3-17788278d78b"
 pagines: 1
 paraules: 120

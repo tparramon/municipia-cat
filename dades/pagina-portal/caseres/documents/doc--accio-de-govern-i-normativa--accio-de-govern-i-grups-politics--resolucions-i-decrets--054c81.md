@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43041"
 titol: "Decrets 2019"
 url: "https://seu-e.cat/documents/1256129/14147165/Decrets+2019/7b04f83d-8aa6-4341-9baf-3b9b2d698378"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1256129/14147165/Decrets+2019/7b04f83d-8aa6-4341-9baf-3b9b2d698378"
 pagines: 20
 paraules: 6821

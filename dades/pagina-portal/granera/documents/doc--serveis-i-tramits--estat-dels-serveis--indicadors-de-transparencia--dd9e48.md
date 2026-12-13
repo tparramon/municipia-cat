@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08095"
 titol: "Informe dels resultats 2019"
 url: "https://www.sindic.cat/site/unitFiles/6472/Informe%20transparencia%20juliol%202019_cat_ok_red.pdf"
+data: "2019"
 pdf: "https://www.sindic.cat/site/unitFiles/6472/Informe%20transparencia%20juliol%202019_cat_ok_red.pdf"
 pagines: 64
 paraules: 24657

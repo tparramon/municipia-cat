@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "08152"
 titol: "Relació de contractistes 2017"
 url: "https://seu-e.cat/documents/1993214/8135002/Relaci%C3%B3+de+contractistes+2017/1ace215a-b7b4-4992-b2a2-aff40e950291"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1993214/8135002/Relaci%C3%B3+de+contractistes+2017/1ace215a-b7b4-4992-b2a2-aff40e950291"
 pagines: 2
 paraules: 647

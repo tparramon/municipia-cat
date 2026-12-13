@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 8 16.12.2020"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+8++16.12.2020.pdf/76c56152-1cd0-4821-8d68-bf3575e3f8cd"
+data: "2020"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+8++16.12.2020.pdf/76c56152-1cd0-4821-8d68-bf3575e3f8cd"
 pagines: 3
 paraules: 927

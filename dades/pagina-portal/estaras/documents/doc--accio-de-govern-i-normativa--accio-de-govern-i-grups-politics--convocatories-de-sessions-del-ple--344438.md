@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "3.- Convocatòria Ple núm. 3/2018"
 url: "https://seu-e.cat/documents/1241843/6653426/1.-convocat%C3%B2ria+de+Ple.pdf/858e615e-f5c3-4b4d-8a86-dc0ea558f5b9"
+data: "2018"
 pdf: "https://seu-e.cat/documents/1241843/6653426/1.-convocat%C3%B2ria+de+Ple.pdf/858e615e-f5c3-4b4d-8a86-dc0ea558f5b9"
 pagines: 1
 paraules: 200

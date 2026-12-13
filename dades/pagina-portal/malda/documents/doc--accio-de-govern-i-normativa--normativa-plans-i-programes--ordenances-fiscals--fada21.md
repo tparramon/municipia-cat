@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25130"
 titol: "Ordenances 2024"
 url: "https://seu-e.cat/documents/2997177/16543674/Ordenances+2024/59f9de8e-1bfd-41dc-a266-aa90fc9bdb48"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2997177/16543674/Ordenances+2024/59f9de8e-1bfd-41dc-a266-aa90fc9bdb48"
 pagines: 75
 paraules: 22423

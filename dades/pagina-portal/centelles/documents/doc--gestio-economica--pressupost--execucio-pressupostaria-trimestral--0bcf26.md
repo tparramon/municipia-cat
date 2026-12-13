@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2025"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2025.pdf/1c213e67-d295-450e-9020-7f5165cd1ca2"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2025.pdf/1c213e67-d295-450e-9020-7f5165cd1ca2"
 pagines: 55
 paraules: 53589

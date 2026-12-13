@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "17055"
 titol: "2021"
 url: "https://www.seu-e.cat/documents/5753460/12395671/2021-INFORME+ESTABILITAT+PRESSUPOST+COLOMERS.pdf/b2167c91-b463-463b-bed6-4237886c8dcd"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/12395671/2021-INFORME+ESTABILITAT+PRESSUPOST+COLOMERS.pdf/b2167c91-b463-463b-bed6-4237886c8dcd"
 pagines: 4
 paraules: 971

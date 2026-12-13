@@ -7,13 +7,11 @@ municipi: "08188"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 623
+paraules: 622
 extraccio: "html"
 motor: "3"
 ---
 # Història i cultura
-
-##
 
 Durant la dominació franca, Sagàs formà part del comtat d'Osona. Després de Guifré el Pilós, en temps del comte Oliva, pertanyé al comtat de Berga, el qual s'integrà més tard al de la Cerdanya. L'acta de consagració de la Seu d'Urgell fa esment que l'any 839 ja existia la parròquia de Sagàs, així com també la de Biure, la Quar o Merlès.
 

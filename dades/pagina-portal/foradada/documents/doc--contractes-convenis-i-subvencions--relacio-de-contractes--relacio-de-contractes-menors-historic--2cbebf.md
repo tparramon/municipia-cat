@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-cont
 municipi: "25094"
 titol: "HISTORIC RELACIO CONTRACTES MENORS 2019"
 url: "https://seu-e.cat/documents/28399/0/HISTORIC+RELACIO+CONTRACTES+MENORS+2019/3a362f75-f580-4707-8f2f-d84ec085b734"
+data: "2019"
 pdf: "https://seu-e.cat/documents/28399/0/HISTORIC+RELACIO+CONTRACTES+MENORS+2019/3a362f75-f580-4707-8f2f-d84ec085b734"
 pagines: 2
 paraules: 225

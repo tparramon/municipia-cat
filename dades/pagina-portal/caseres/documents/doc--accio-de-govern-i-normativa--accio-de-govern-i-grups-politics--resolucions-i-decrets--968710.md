@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43041"
 titol: "Resolucions 2017"
 url: "https://seu-e.cat/documents/1256129/2723851/Resolucions+2017/ef29fb14-b632-4b40-a6e9-2c8630f27144"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1256129/2723851/Resolucions+2017/ef29fb14-b632-4b40-a6e9-2c8630f27144"
 pagines: 8
 paraules: 2364

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17076"
 titol: "Convocatòria Ple Ordinari 14 d'octubre de 2021"
 url: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORD+14+OCTUBRE+2021/15cb14b8-f00f-4ddf-95a6-539dfd656171"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/10987560/CONV+PLE+ORD+14+OCTUBRE+2021/15cb14b8-f00f-4ddf-95a6-539dfd656171"
 pagines: 1
 paraules: 267

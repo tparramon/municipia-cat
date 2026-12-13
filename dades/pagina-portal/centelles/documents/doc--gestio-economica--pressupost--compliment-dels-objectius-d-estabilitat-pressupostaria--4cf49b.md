@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 2n trimestre 2016"
 url: "https://seu-e.cat/documents/2691568/3840097/2trimestre2016-compliment-objectius-estabilitat-pressupostaria.pdf/c5fcf167-1530-4a44-a49b-2eaeec490342"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2691568/3840097/2trimestre2016-compliment-objectius-estabilitat-pressupostaria.pdf/c5fcf167-1530-4a44-a49b-2eaeec490342"
 pagines: 3
 paraules: 807

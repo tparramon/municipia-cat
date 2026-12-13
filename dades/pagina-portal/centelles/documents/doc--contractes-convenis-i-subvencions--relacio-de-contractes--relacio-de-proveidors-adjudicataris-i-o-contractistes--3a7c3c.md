@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "08067"
 titol: "Proveïdors Ajuntament de Centelles 2018"
 url: "https://seu-e.cat/documents/2691568/5167760/proveidors-centelles-2018.pdf/1f03f2a9-019d-483c-869d-abcee61e6a6c"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5167760/proveidors-centelles-2018.pdf/1f03f2a9-019d-483c-869d-abcee61e6a6c"
 pagines: 4
 paraules: 1680

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets de 21 d'abril de 2023 a 16 de juliol de 2023"
 url: "https://www.seu-e.cat/documents/2611557/15996832/RELACIO+DECRETS+21+ABRIL+A+16+JULIOL+2023.pdf/4c3acfcb-171a-4fdb-9a89-41f6447b0032"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/2611557/15996832/RELACIO+DECRETS+21+ABRIL+A+16+JULIOL+2023.pdf/4c3acfcb-171a-4fdb-9a89-41f6447b0032"
 pagines: 2
 paraules: 634

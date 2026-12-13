@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17055"
 titol: "2018-03-29 Conveni Unió de Pagesos"
 url: "https://www.seu-e.cat/documents/5753460/6845817/2018-03-29+CONVENI+UNIO+PAGESOS.pdf/c6c57f0c-0d6a-4c0e-9196-a0dc3689f15a"
+data: "2018-03-29"
 pdf: "https://www.seu-e.cat/documents/5753460/6845817/2018-03-29+CONVENI+UNIO+PAGESOS.pdf/c6c57f0c-0d6a-4c0e-9196-a0dc3689f15a"
 pagines: 4
 paraules: 1425

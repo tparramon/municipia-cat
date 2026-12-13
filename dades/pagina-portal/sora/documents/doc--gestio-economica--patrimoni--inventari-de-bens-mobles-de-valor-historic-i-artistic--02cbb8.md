@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i
 municipi: "08272"
 titol: "1.INFORME ANUAL RECTIFICACIÓ INVENTARI CLASSIFICACIÓ 2023-2024-ACTUAL"
 url: "https://seu-e.cat/documents/5153065/19073964/1.INFORME+ANUAL+RECTIFICACI%C3%93+INVENTARI+CLASSIFICACI%C3%93+2023-2024-ACTUAL/ae491d37-a44e-4cd7-ae9c-17d801c74bf3"
+data: "2023"
 pdf: "https://seu-e.cat/documents/5153065/19073964/1.INFORME+ANUAL+RECTIFICACI%C3%93+INVENTARI+CLASSIFICACI%C3%93+2023-2024-ACTUAL/ae491d37-a44e-4cd7-ae9c-17d801c74bf3"
 pagines: 2
 paraules: 1010

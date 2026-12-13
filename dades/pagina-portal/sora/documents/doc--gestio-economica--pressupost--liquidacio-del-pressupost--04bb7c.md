@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08272"
 titol: "LIQUIDACIÓ DESPESES PER BORSA DE VINCULACIÓ 2024"
 url: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+DESPESES+PER+BORSA+DE+VINCULACI%C3%93+2024/62e305c8-452f-4eea-83c5-4d544ee2bf64"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18711266/LIQUIDACI%C3%93+DESPESES+PER+BORSA+DE+VINCULACI%C3%93+2024/62e305c8-452f-4eea-83c5-4d544ee2bf64"
 pagines: 1
 paraules: 464

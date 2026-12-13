@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 4t trimestre 2020"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2020.pdf/ac157e26-cc92-481b-8e6c-efe955651f5a"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_4t_trimestre2020.pdf/ac157e26-cc92-481b-8e6c-efe955651f5a"
 pagines: 34
 paraules: 17923

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 27 de juliol 2026"
 url: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+27+de+juliol+2026/95f5a7bc-cff5-4c64-af1d-b9041763bc61"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1953261/21020263/Convocat%C3%B2ria+Ple+27+de+juliol+2026/95f5a7bc-cff5-4c64-af1d-b9041763bc61"
 pagines: 1
 paraules: 368

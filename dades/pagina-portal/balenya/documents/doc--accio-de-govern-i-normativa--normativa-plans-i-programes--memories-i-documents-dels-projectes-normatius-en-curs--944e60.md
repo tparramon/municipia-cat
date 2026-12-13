@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei Biblioteca 2021"
 url: "https://seu-e.cat/documents/1953261/15186586/Mem%C3%B2ria+servei+Biblioteca+2021/c599e9e0-06dc-4f2f-90d1-ae2f162126bc"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1953261/15186586/Mem%C3%B2ria+servei+Biblioteca+2021/c599e9e0-06dc-4f2f-90d1-ae2f162126bc"
 pagines: 85
 paraules: 13208

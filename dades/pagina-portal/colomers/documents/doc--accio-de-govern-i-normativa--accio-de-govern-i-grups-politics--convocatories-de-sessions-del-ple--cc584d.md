@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria de Ple, desembre 2017"
 url: "https://www.seu-e.cat/documents/5753460/7785132/Convoscat%C3%B2ria+ple+desembre+17.docx.pdf/0324bbdc-eb27-4520-8f04-503d2ef9f50a"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/7785132/Convoscat%C3%B2ria+ple+desembre+17.docx.pdf/0324bbdc-eb27-4520-8f04-503d2ef9f50a"
 pagines: 1
 paraules: 152

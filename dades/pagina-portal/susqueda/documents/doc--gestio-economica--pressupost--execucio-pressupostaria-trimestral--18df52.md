@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 2n trimestre"
 url: "https://www.seu-e.cat/documents/5594529/18300144/EPT+2N+TRIM+2024/751abfd3-9671-463b-aeb7-2421ee499736"
+data: "2024"
 pdf: "https://www.seu-e.cat/documents/5594529/18300144/EPT+2N+TRIM+2024/751abfd3-9671-463b-aeb7-2421ee499736"
 pagines: 2
 paraules: 750

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "2021.05.04 Convocatòria Ple Ordinari"
 url: "https://seu-e.cat/documents/734735/0/2021.05.04+Convocat%C3%B2ria+Ple+Ordinari/faca8b8b-e329-466a-a954-c4ee7f73df68"
+data: "2021"
 pdf: "https://seu-e.cat/documents/734735/0/2021.05.04+Convocat%C3%B2ria+Ple+Ordinari/faca8b8b-e329-466a-a954-c4ee7f73df68"
 pagines: 2
 paraules: 407

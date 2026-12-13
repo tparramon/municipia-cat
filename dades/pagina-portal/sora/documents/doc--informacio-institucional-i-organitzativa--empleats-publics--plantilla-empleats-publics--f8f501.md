@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-emp
 municipi: "08272"
 titol: "PLANTILLA DE TREBALLADORS (Modificació Juliol 2025)"
 url: "https://seu-e.cat/documents/5153065/18580082/PLANTILLA+DE+TREBALLADORS+%28Modificaci%C3%B3+Juliol+2025%29/c85571be-403d-46c7-8e54-36a2106f23ff"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/18580082/PLANTILLA+DE+TREBALLADORS+%28Modificaci%C3%B3+Juliol+2025%29/c85571be-403d-46c7-8e54-36a2106f23ff"
 pagines: 5
 paraules: 1902

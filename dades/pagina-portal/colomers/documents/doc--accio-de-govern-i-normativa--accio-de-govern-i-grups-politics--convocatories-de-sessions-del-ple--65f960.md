@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria de Ple, maig 2018"
 url: "https://www.seu-e.cat/documents/5753460/8828106/convocat%C3%B2ria+ple+maig+18.pdf/92220f21-4a81-407d-9b3a-ef3713e8b78c"
+data: "2018"
 pdf: "https://www.seu-e.cat/documents/5753460/8828106/convocat%C3%B2ria+ple+maig+18.pdf/92220f21-4a81-407d-9b3a-ef3713e8b78c"
 pagines: 1
 paraules: 246

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08017"
 titol: "DECLARACIÓ INTERESSOS CARLES VALLS 2023"
 url: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+INTERESSOS+CARLES+VALLS+2023/625027de-21bf-4e87-a86f-5854435cf9d7"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+INTERESSOS+CARLES+VALLS+2023/625027de-21bf-4e87-a86f-5854435cf9d7"
 pagines: 4
 paraules: 1210

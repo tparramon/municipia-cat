@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA EXTRAORDINÀRIA I URGENT 29 OCTUBRE 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+I+URGENT+29+OCTUBRE+2024/f7a14d66-7eb3-43a8-90b5-824f03b9252e"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+EXTRAORDIN%C3%80RIA+I+URGENT+29+OCTUBRE+2024/f7a14d66-7eb3-43a8-90b5-824f03b9252e"
 pagines: 13
 paraules: 4818

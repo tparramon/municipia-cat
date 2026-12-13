@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "17194"
 titol: "Relació de despeses de publicitat (en format pdf)"
 url: "https://seu-e.cat/documents/5594529/18628129/publicitat+institucional+2025.pdf/82d89a7b-0d25-40f2-ab9f-f245ff2a9c87"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5594529/18628129/publicitat+institucional+2025.pdf/82d89a7b-0d25-40f2-ab9f-f245ff2a9c87"
 pagines: 1
 paraules: 155

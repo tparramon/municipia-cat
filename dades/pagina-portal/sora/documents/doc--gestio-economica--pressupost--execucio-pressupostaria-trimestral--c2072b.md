@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08272"
 titol: "ESTAT D'EXECUCIÓ DE DESPESES PRESSUPOST MUNICIPAL 2026 - MARÇ"
 url: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+DE+DESPESES+PRESSUPOST+MUNICIPAL+2026+-+MAR%C3%87/511c43d7-7e0d-4330-bcfd-f34462d1ab71"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+DE+DESPESES+PRESSUPOST+MUNICIPAL+2026+-+MAR%C3%87/511c43d7-7e0d-4330-bcfd-f34462d1ab71"
 pagines: 4
 paraules: 1602

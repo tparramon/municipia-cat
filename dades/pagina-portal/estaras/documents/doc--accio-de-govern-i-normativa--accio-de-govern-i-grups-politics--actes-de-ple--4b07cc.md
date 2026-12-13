@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25085"
 titol: "Núm: 8/2019 26 de setembre de 2019"
 url: "https://seu-e.cat/documents/1241843/0/ACTA+8.pdf/ec828208-2c1c-40e3-9dd1-820d6bfa2d3b"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1241843/0/ACTA+8.pdf/ec828208-2c1c-40e3-9dd1-820d6bfa2d3b"
 pagines: 19
 paraules: 6982

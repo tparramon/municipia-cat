@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "08152"
 titol: "Cost campanyes institucionals 2017"
 url: "https://seu-e.cat/documents/1993214/8074378/Cost+campanyes+institucionals+2017.pdf/541b3e6f-4793-4249-8832-43acfdc88d6e"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1993214/8074378/Cost+campanyes+institucionals+2017.pdf/541b3e6f-4793-4249-8832-43acfdc88d6e"
 pagines: 1
 paraules: 694

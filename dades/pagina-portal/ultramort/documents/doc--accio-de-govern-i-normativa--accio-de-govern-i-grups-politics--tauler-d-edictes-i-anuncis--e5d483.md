@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "17203"
 titol: "Anunci aprovació inicial Pressupost 2020"
 url: "https://www.seu-e.cat/documents/2611557/10348041/EDICTE_APROV_INICIAL+BOP.pdf/28d1a3e5-a327-4b49-bdef-db96f4b5ef07"
+data: "2020"
 pdf: "https://www.seu-e.cat/documents/2611557/10348041/EDICTE_APROV_INICIAL+BOP.pdf/28d1a3e5-a327-4b49-bdef-db96f4b5ef07"
 pagines: 1
 paraules: 241

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "43046"
 titol: "2022 Relació de contractes temporals i d'interinatge"
 url: "https://seu-e.cat/documents/2730530/4571921/2022+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/2e39a1a6-06aa-478f-9572-ccff93520d98"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2730530/4571921/2022+Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge.pdf/2e39a1a6-06aa-478f-9572-ccff93520d98"
 pagines: 1
 paraules: 34

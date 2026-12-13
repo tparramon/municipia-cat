@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43046"
 titol: "Decrets i resolucions 2016"
 url: "https://seu-e.cat/documents/2730530/5031966/Decrets+i+resolucions+2016/90403c5a-bccd-4aef-a165-b8c743e26981"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2730530/5031966/Decrets+i+resolucions+2016/90403c5a-bccd-4aef-a165-b8c743e26981"
 pagines: 2
 paraules: 766

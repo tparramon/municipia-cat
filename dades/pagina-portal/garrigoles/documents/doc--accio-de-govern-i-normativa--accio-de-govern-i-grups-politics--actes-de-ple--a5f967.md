@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Ordinari 14 d'octubre de 2021"
 url: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+ORDINARI+14+OCTUBRE+2021.pdf/f6258c8d-bcda-4c6d-bc39-503c4f30ac16"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+ORDINARI+14+OCTUBRE+2021.pdf/f6258c8d-bcda-4c6d-bc39-503c4f30ac16"
 pagines: 6
 paraules: 2781

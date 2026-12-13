@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17194"
 titol: "Relació d'indemnitzacions per raó de servei i assistències any 2023"
 url: "https://www.seu-e.cat/documents/5594529/16976152/INDEMNITZACIONS+REGIDORS+2023+01.pdf/d7f4bc71-3ece-4e76-9b44-e4f77286b4bc"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/16976152/INDEMNITZACIONS+REGIDORS+2023+01.pdf/d7f4bc71-3ece-4e76-9b44-e4f77286b4bc"
 pagines: 1
 paraules: 216

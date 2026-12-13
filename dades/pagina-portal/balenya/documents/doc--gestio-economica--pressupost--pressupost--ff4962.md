@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08017"
 titol: "Bases execució del pressupost 2023"
 url: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2023/8da10ebc-e438-4538-aa1a-32ed3d8da43e"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2023/8da10ebc-e438-4538-aa1a-32ed3d8da43e"
 pagines: 58
 paraules: 17388

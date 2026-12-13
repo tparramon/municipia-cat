@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08017"
 titol: "Bases execució del pressupost 2024"
 url: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2024/227fd11f-37d4-46c2-af12-8fa1ae3d5190"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2024/227fd11f-37d4-46c2-af12-8fa1ae3d5190"
 pagines: 113
 paraules: 26869

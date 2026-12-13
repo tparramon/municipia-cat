@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "08067"
 titol: "Retribucions personal funcionari i laboral"
 url: "https://seu-e.cat/documents/2691568/7485968/SOUS+PERSONAL+AJUNTAMENT+2020.pdf/5e3c379b-bc27-4fe4-b79a-69567e98e025"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2691568/7485968/SOUS+PERSONAL+AJUNTAMENT+2020.pdf/5e3c379b-bc27-4fe4-b79a-69567e98e025"
 pagines: 2
 paraules: 483

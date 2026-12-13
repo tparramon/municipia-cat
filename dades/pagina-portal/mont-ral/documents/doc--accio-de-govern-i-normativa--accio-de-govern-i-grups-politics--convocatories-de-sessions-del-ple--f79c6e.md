@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "Convocatòria Ple 29.10.2019"
 url: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+Ple+29.10.2019/6eef0e38-ef61-4c7a-9622-1611e9ac798b"
+data: "2019"
 pdf: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+Ple+29.10.2019/6eef0e38-ef61-4c7a-9622-1611e9ac798b"
 pagines: 2
 paraules: 609

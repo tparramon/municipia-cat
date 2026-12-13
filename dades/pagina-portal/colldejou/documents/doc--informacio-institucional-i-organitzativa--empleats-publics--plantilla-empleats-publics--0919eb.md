@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-emp
 municipi: "43045"
 titol: "plantilla 2016"
 url: "https://seu-e.cat/documents/2043266/0/plantilla+2016/02152a5b-4477-4d35-8dd0-0b30d042be72"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2043266/0/plantilla+2016/02152a5b-4477-4d35-8dd0-0b30d042be72"
 pagines: 1
 paraules: 180

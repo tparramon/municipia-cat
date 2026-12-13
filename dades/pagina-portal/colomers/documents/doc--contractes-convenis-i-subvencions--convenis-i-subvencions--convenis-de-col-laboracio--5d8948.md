@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17055"
 titol: "2019-01-31 Conveni de col·laboració amb el Consell Comarcal per a la prestació del servei de recollida de residus municipals"
 url: "https://www.seu-e.cat/documents/5753460/6845817/Certificat.Aprov.Conveni.Residus.pdf/bcd9e2cb-36fb-45a1-99e3-ff2f862ed973"
+data: "2019-01-31"
 pdf: "https://www.seu-e.cat/documents/5753460/6845817/Certificat.Aprov.Conveni.Residus.pdf/bcd9e2cb-36fb-45a1-99e3-ff2f862ed973"
 pagines: 3
 paraules: 554

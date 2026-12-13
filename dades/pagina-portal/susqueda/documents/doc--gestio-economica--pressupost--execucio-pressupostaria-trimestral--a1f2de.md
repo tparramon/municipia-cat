@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 2n trimestre."
 url: "https://www.seu-e.cat/documents/5594529/15834965/EXEC+PRESSUP+3R+TRIM+2023.pdf/3f47f1f6-b42d-4d54-ba1f-4be2329b02dd"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/5594529/15834965/EXEC+PRESSUP+3R+TRIM+2023.pdf/3f47f1f6-b42d-4d54-ba1f-4be2329b02dd"
 pagines: 2
 paraules: 695

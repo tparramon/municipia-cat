@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08272"
 titol: "ESTAT D'EXECUCIÓ D'INGRESSOS PRESSUPOST MUNICIPAL 2025 29 SETEMBRE"
 url: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+D%27INGRESSOS+PRESSUPOST+MUNICIPAL+2025+29+SETEMBRE/22fd0735-b686-44f9-bd8a-97bd6644b4ff"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5153065/19060186/ESTAT+D%27EXECUCI%C3%93+D%27INGRESSOS+PRESSUPOST+MUNICIPAL+2025+29+SETEMBRE/22fd0735-b686-44f9-bd8a-97bd6644b4ff"
 pagines: 4
 paraules: 1545

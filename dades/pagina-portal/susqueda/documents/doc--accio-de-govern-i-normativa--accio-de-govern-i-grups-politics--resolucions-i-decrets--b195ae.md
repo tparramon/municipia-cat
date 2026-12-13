@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17194"
 titol: "Relació de decrets de l'any 2020"
 url: "http://www.susqueda.cat/media/sites/224/relacio-decrets-2020.pdf"
+data: "2020"
 pdf: "http://www.susqueda.cat/media/sites/224/relacio-decrets-2020.pdf"
 pagines: 5
 paraules: 2916

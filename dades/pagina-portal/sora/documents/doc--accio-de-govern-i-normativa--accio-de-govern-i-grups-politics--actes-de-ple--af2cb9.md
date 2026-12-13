@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA ORDINÀRIA 16 SETEMBRE 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+16+SETEMBRE+2024/e02b6c06-503f-47fa-9c95-25182bb541ea"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+16+SETEMBRE+2024/e02b6c06-503f-47fa-9c95-25182bb541ea"
 pagines: 15
 paraules: 5605

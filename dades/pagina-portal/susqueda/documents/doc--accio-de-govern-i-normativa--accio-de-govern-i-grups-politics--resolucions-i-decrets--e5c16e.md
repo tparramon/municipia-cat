@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17194"
 titol: "Relació de decrets de l'any 2025"
 url: "https://seu-e.cat/documents/5594529/13649329/DECRETS+ANY+2025.pdf/fed9d49b-c34b-476e-9035-17cb0226f688"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5594529/13649329/DECRETS+ANY+2025.pdf/fed9d49b-c34b-476e-9035-17cb0226f688"
 pagines: 7
 paraules: 3812

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 2n trimestre 2020"
 url: "https://seu-e.cat/documents/2691568/5458560/2trimestre2020-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/917a23ca-1220-4bfd-8392-183b91534c0d"
+data: "2020"
 pdf: "https://seu-e.cat/documents/2691568/5458560/2trimestre2020-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/917a23ca-1220-4bfd-8392-183b91534c0d"
 pagines: 1
 paraules: 411

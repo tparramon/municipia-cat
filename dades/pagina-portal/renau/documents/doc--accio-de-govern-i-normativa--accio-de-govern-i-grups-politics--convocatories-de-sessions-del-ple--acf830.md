@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43122"
 titol: "Setembre 2025"
 url: "https://seu-e.cat/documents/2872209/0/Setembre+2025/7418cd08-e1cd-4895-a7a6-6c91af8240f6"
+data: "2025"
 pdf: "https://seu-e.cat/documents/2872209/0/Setembre+2025/7418cd08-e1cd-4895-a7a6-6c91af8240f6"
 pagines: 21
 paraules: 8186

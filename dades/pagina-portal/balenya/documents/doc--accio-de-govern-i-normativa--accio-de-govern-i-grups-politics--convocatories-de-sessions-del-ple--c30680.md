@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 27 de març 2023"
 url: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+27+de+mar%C3%A7+2023/5fdc9e9e-9d7d-434d-ba16-a284f83f6252"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1953261/15238042/Convocat%C3%B2ria+Ple+27+de+mar%C3%A7+2023/5fdc9e9e-9d7d-434d-ba16-a284f83f6252"
 pagines: 1
 paraules: 417

@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "43039"
 titol: "Acta nº 1 Mesa obertura sobre únic expte 02-2020"
 url: "https://seu-e.cat/documents/1075995/0/Acta+n%C2%BA+1+Mesa+obertura+sobre+%C3%BAnic+expte+02-2020/1ab09ed4-dc3a-446d-a162-f86f631d743d"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1075995/0/Acta+n%C2%BA+1+Mesa+obertura+sobre+%C3%BAnic+expte+02-2020/1ab09ed4-dc3a-446d-a162-f86f631d743d"
 pagines: 2
 paraules: 661

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08067"
 titol: "Ple 23.09.2024"
 url: "https://seu-e.cat/documents/2691568/18982763/04.+RELACI%C3%93+DE+DECRETS_+20240923PM_Censurado.pdf/57079868-6f0b-4bdd-890b-90e7a425c0ae"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2691568/18982763/04.+RELACI%C3%93+DE+DECRETS_+20240923PM_Censurado.pdf/57079868-6f0b-4bdd-890b-90e7a425c0ae"
 pagines: 3
 paraules: 844

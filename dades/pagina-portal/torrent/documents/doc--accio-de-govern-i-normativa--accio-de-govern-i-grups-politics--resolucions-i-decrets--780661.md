@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17197"
 titol: "Decrets Alcaldia 1 a 103 de 2020"
 url: "https://seu-e.cat/documents/4857178/0/Decrets+Alcaldia+1+a+103+de+2020/75393092-02de-4487-9c04-0824c3f065fa"
+data: "2020"
 pdf: "https://seu-e.cat/documents/4857178/0/Decrets+Alcaldia+1+a+103+de+2020/75393092-02de-4487-9c04-0824c3f065fa"
 pagines: 2
 paraules: 1385

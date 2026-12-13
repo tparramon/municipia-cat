@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "43073"
 titol: "RELACIO_DE_TERCERS_AJUNTAMENT_DE_LLORAC_2015-2016"
 url: "https://seu-e.cat/documents/1582453/3771197/RELACIO_DE_TERCERS_AJUNTAMENT_DE_LLORAC_2015-2016.pdf/e25bec13-904c-4c99-88a8-41c72ff7ac8f"
+data: "2016"
 pdf: "https://seu-e.cat/documents/1582453/3771197/RELACIO_DE_TERCERS_AJUNTAMENT_DE_LLORAC_2015-2016.pdf/e25bec13-904c-4c99-88a8-41c72ff7ac8f"
 pagines: 5
 paraules: 807

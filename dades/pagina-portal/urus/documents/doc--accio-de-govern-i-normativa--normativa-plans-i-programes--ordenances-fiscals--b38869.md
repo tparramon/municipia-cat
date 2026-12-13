@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17206"
 titol: "OF.10. ORDENANÇA FISCAL REGULADORA DE LA TAXA D'ESCOMBRARIES 2025"
 url: "https://seu-e.cat/documents/1761372/0/OF.10.+ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+D%27ESCOMBRARIES+2025/ad7c139f-4a8c-406d-9b8c-7709c150c1e9"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1761372/0/OF.10.+ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+D%27ESCOMBRARIES+2025/ad7c139f-4a8c-406d-9b8c-7709c150c1e9"
 pagines: 10
 paraules: 3819

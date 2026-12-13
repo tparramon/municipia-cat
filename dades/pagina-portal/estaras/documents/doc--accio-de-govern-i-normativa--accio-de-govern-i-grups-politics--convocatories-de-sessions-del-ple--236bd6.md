@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "Convocatòria Ple Extraordinària 3/2021"
 url: "https://seu-e.cat/documents/1241843/0/Convocat%C3%B2ria++-+20210420.pdf/18e5ec79-3ab3-4911-9d8b-02741f66df01"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocat%C3%B2ria++-+20210420.pdf/18e5ec79-3ab3-4911-9d8b-02741f66df01"
 pagines: 1
 paraules: 156

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43041"
 titol: "Primer trimestre"
 url: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+de+las+Entidades+Locales.+Trimestre+1+-+Ejercicio+2022.pdf/b2751d25-7598-4226-b9cc-5be27ae7d8c6"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+de+las+Entidades+Locales.+Trimestre+1+-+Ejercicio+2022.pdf/b2751d25-7598-4226-b9cc-5be27ae7d8c6"
 pagines: 2
 paraules: 1171

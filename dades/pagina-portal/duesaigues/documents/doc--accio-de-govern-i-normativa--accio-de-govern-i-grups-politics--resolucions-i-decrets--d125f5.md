@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43053"
 titol: "Decrets 2021"
 url: "https://seu-e.cat/documents/4832351/0/Decrets+2021/fded756b-15b0-4072-8308-b5b6b06f1a8e"
+data: "2021"
 pdf: "https://seu-e.cat/documents/4832351/0/Decrets+2021/fded756b-15b0-4072-8308-b5b6b06f1a8e"
 pagines: 14
 paraules: 4768

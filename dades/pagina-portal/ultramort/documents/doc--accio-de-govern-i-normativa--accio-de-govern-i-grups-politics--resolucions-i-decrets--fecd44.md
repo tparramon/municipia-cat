@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte Decrets de 1 de Febrer de 2023 a 20 d'abril de 2023"
 url: "https://www.seu-e.cat/documents/2611557/6185778/2+RELACIO+DECRETS+1+FEBRER+A+20+ABRIL+2023.pdf/d088b59a-489f-4986-9cf2-fb71204e4298"
+data: "2023"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/2+RELACIO+DECRETS+1+FEBRER+A+20+ABRIL+2023.pdf/d088b59a-489f-4986-9cf2-fb71204e4298"
 pagines: 2
 paraules: 462

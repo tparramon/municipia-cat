@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43122"
 titol: "SEGON SEMESTRE 2024 DECRETS I ACORDS"
 url: "https://seu-e.cat/documents/2872209/21006664/SEGON+SEMESTRE+2024+DECRETS+I+ACORDS/c1b80a72-5ba7-4c57-a7d5-04fe46690b49"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2872209/21006664/SEGON+SEMESTRE+2024+DECRETS+I+ACORDS/c1b80a72-5ba7-4c57-a7d5-04fe46690b49"
 pagines: 3
 paraules: 772

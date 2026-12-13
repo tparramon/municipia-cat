@@ -6,6 +6,7 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08095"
 titol: "Informe dels resultats 2018"
 url: "https://www.sindic.cat/site/unitFiles/5526/Informe%20transparencia_17_cat_def_reduit.pdf"
+data: "2018"
 pdf: "https://www.sindic.cat/site/unitFiles/5526/Informe%20transparencia_17_cat_def_reduit.pdf"
 pagines: 68
 paraules: 24392

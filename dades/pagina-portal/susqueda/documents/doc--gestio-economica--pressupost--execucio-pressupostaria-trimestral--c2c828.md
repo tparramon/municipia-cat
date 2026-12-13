@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 2n trimestre."
 url: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+2N+TRIM+2022/9c0fb04d-c809-4fba-885d-76e43d95ca81"
+data: "2022"
 pdf: "https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+2N+TRIM+2022/9c0fb04d-c809-4fba-885d-76e43d95ca81"
 pagines: 2
 paraules: 675

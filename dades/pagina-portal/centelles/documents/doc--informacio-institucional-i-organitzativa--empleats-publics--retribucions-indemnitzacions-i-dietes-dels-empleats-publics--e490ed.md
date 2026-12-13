@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "08067"
 titol: "Retribucions per assistència al Ple, Junta de govern i comissions informatives (a partir de març de 2018)"
 url: "https://seu-e.cat/documents/2691568/7485968/retribucions-alts-carrecs-personal-funcionari-laboral-2018_mar%C3%A72018.pdf/6449ba51-092a-4df9-8d0f-cfb9a3b44a2c"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/7485968/retribucions-alts-carrecs-personal-funcionari-laboral-2018_mar%C3%A72018.pdf/6449ba51-092a-4df9-8d0f-cfb9a3b44a2c"
 pagines: 1
 paraules: 99

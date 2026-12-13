@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08045"
 titol: "2n trimestre"
 url: "https://seu-e.cat/documents/1671857/19632880/ESTAT+EXECUCI%C3%93+PTO+30.06.2026.pdf/9e364898-b05b-4ab2-8e10-f2ae44f0aa44"
+data: "2026"
 pdf: "https://seu-e.cat/documents/1671857/19632880/ESTAT+EXECUCI%C3%93+PTO+30.06.2026.pdf/9e364898-b05b-4ab2-8e10-f2ae44f0aa44"
 pagines: 1
 paraules: 437

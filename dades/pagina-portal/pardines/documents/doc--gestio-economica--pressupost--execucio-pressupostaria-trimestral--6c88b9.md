@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17125"
 titol: "Execució pressupostària 4rt trimestre 2018"
 url: "https://seu-e.cat/documents/6124434/9358163/Execuci%C3%B3+pressupost%C3%A0ria+4rt+trimestre+2018/bd1f5cac-ff27-4759-b391-3cd5208e2078"
+data: "2018"
 pdf: "https://seu-e.cat/documents/6124434/9358163/Execuci%C3%B3+pressupost%C3%A0ria+4rt+trimestre+2018/bd1f5cac-ff27-4759-b391-3cd5208e2078"
 pagines: 2
 paraules: 827

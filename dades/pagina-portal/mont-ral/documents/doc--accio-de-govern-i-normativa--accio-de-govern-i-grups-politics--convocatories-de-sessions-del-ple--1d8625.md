@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43091"
 titol: "Convocatòria de 'Ple extraordinari 7 de gener 2020'"
 url: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+de+%27Ple+extraordinari++7+de+gener+2020%27/bf244173-6789-4325-9ff2-d97c39618398"
+data: "2020"
 pdf: "https://seu-e.cat/documents/734735/0/Convocat%C3%B2ria+de+%27Ple+extraordinari++7+de+gener+2020%27/bf244173-6789-4325-9ff2-d97c39618398"
 pagines: 59
 paraules: 24639

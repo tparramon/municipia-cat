@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 4t trimestre"
 url: "https://seu-e.cat/documents/5594529/20408053/execucio+pressupstaria+trimestral+4t+2025.pdf/1f5799e2-720f-42dc-a35a-c9b2b04ba476"
+data: "2025"
 pdf: "https://seu-e.cat/documents/5594529/20408053/execucio+pressupstaria+trimestral+4t+2025.pdf/1f5799e2-720f-42dc-a35a-c9b2b04ba476"
 pagines: 2
 paraules: 353

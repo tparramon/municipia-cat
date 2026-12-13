@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "Convocatòria Ple Extraordinari 25.03.2021"
 url: "https://www.seu-e.cat/documents/5753460/11393045/2021+25+03+P+Extr/31b1e709-9a16-4ee0-aa4a-03b30b762070"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5753460/11393045/2021+25+03+P+Extr/31b1e709-9a16-4ee0-aa4a-03b30b762070"
 pagines: 1
 paraules: 206

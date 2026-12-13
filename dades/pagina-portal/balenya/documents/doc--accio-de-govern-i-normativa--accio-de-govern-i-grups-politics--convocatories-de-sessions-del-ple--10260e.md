@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 30 de maig 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+30+de+maig+2022/23f7100c-51c0-4b32-a679-b101d1bbcacb"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+30+de+maig+2022/23f7100c-51c0-4b32-a679-b101d1bbcacb"
 pagines: 1
 paraules: 361

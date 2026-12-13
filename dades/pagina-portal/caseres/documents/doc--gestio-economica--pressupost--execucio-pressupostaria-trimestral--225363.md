@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43041"
 titol: "Quart trimestre"
 url: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+4+-+Ejercicio+2022.pdf/4c592ea2-132d-49bc-b791-8fb10e193cfb"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1256129/14147378/Ejecuciones+trimestrales+Trimestre+4+-+Ejercicio+2022.pdf/4c592ea2-132d-49bc-b791-8fb10e193cfb"
 pagines: 1
 paraules: 427

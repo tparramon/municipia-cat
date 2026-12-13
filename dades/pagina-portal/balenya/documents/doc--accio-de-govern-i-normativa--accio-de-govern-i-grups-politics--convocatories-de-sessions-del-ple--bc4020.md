@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 25 de març 2024"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+25+de+mar%C3%A7+2024/dbba8308-a151-4443-9e53-d8fa7a08a1d3"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+25+de+mar%C3%A7+2024/dbba8308-a151-4443-9e53-d8fa7a08a1d3"
 pagines: 1
 paraules: 464

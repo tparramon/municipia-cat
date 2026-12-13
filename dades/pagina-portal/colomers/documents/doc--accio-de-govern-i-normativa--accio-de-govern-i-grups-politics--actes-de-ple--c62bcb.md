@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2019-04-02 Ple Extraordinari"
 url: "https://www.seu-e.cat/documents/5753460/9647799/P++PLE+Extraord.Elec+02.04%2C19.pdf/2814aa23-ae0a-4839-8834-299f38717086"
+data: "2019-04-02"
 pdf: "https://www.seu-e.cat/documents/5753460/9647799/P++PLE+Extraord.Elec+02.04%2C19.pdf/2814aa23-ae0a-4839-8834-299f38717086"
 pagines: 1
 paraules: 351

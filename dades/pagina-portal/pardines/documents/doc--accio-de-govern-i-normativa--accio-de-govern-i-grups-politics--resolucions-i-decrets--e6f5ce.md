@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17125"
 titol: "DECRETS ALCALDIA NOVEMBRE 2018 A FEBRER DE 2019"
 url: "https://seu-e.cat/documents/6124434/9357164/DECRETS+ALCALDIA+NOVEMBRE+2018+A+FEBRER+DE+2019/53d0fad0-3537-497c-ae61-bbec35f0cc8e"
+data: "2018"
 pdf: "https://seu-e.cat/documents/6124434/9357164/DECRETS+ALCALDIA+NOVEMBRE+2018+A+FEBRER+DE+2019/53d0fad0-3537-497c-ae61-bbec35f0cc8e"
 pagines: 1
 paraules: 439

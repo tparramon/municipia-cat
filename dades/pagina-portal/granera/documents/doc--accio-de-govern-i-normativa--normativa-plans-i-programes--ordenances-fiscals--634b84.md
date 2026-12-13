@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08095"
 titol: "Llibre d'Ordenances Fiscals 2025"
 url: "https://seu-e.cat/documents/3398199/19121962/Llibre+d%27Ordenances+Fiscals+2025/f0b9a994-99ee-47f0-b7ce-1761e0849406"
+data: "2025"
 pdf: "https://seu-e.cat/documents/3398199/19121962/Llibre+d%27Ordenances+Fiscals+2025/f0b9a994-99ee-47f0-b7ce-1761e0849406"
 pagines: 135
 paraules: 61767

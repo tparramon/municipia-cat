@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "17194"
 titol: "Certificat de l'acord de ple de ratificació de la liquidació del pressupost."
 url: "https://www.seu-e.cat/documents/5594529/13215618/CERT+PLE+LIQUIDACIO+PRESSUPOST+2021/8879d921-c669-4809-8571-44f9051786a7"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5594529/13215618/CERT+PLE+LIQUIDACIO+PRESSUPOST+2021/8879d921-c669-4809-8571-44f9051786a7"
 pagines: 3
 paraules: 581

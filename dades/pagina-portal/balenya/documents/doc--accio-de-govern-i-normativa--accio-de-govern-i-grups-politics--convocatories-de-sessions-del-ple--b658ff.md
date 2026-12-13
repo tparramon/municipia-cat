@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple extraordinari 12 de maig 2025"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+extraordinari+12+de+maig+2025/f35d1151-df19-43ec-8930-3ec88080a552"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+extraordinari+12+de+maig+2025/f35d1151-df19-43ec-8930-3ec88080a552"
 pagines: 1
 paraules: 280

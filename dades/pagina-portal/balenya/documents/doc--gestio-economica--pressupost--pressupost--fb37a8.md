@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08017"
 titol: "Bases execució del pressupost 2025"
 url: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2025/e5d6ce4c-8777-4d4e-9e85-ad9bcffabcef"
+data: "2025"
 pdf: "https://seu-e.cat/documents/1953261/21224215/Bases+execuci%C3%B3+del+pressupost+2025/e5d6ce4c-8777-4d4e-9e85-ad9bcffabcef"
 pagines: 124
 paraules: 33968

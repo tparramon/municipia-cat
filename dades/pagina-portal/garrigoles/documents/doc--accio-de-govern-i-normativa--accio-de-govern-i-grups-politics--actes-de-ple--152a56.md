@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "cta Ple Extraordinari 18 de febrer de 2021"
 url: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+18+DE+FEBRER+2021+GARRRIGOLES.pdf/0f764270-cf22-4cfb-a70d-1fa7d065e249"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+18+DE+FEBRER+2021+GARRRIGOLES.pdf/0f764270-cf22-4cfb-a70d-1fa7d065e249"
 pagines: 4
 paraules: 1460

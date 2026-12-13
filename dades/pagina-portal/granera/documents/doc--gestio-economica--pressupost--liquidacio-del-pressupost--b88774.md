@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "08095"
 titol: "Liquidació pressupost 2022"
 url: "https://seu-e.cat/documents/3398199/3996944/Liquidaci%C3%B3+pressupost+2022/03d66dfc-9f83-4ca2-b5f2-790cb9498cd2"
+data: "2022"
 pdf: "https://seu-e.cat/documents/3398199/3996944/Liquidaci%C3%B3+pressupost+2022/03d66dfc-9f83-4ca2-b5f2-790cb9498cd2"
 pagines: 2
 paraules: 1918

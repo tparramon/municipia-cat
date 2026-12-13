@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "2020-07-02 Ple"
 url: "https://www.seu-e.cat/documents/5753460/10679714/Acte+del+Ple+02.07.2020/02ceec6c-68f4-4ebe-9c0c-f652edcdbd6f"
+data: "2020-07-02"
 pdf: "https://www.seu-e.cat/documents/5753460/10679714/Acte+del+Ple+02.07.2020/02ceec6c-68f4-4ebe-9c0c-f652edcdbd6f"
 pagines: 44
 paraules: 21377

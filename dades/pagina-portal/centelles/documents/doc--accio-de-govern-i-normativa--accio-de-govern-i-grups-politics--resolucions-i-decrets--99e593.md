@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08067"
 titol: "Ple 24.01.2024"
 url: "https://seu-e.cat/documents/2691568/18982763/00.+Relaci%C3%B3+decrets_20240124pm_Censurado.pdf/1d5b7174-1e4a-4710-b1d1-021181cc7d56"
+data: "2024"
 pdf: "https://seu-e.cat/documents/2691568/18982763/00.+Relaci%C3%B3+decrets_20240124pm_Censurado.pdf/1d5b7174-1e4a-4710-b1d1-021181cc7d56"
 pagines: 4
 paraules: 1857

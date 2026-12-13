@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats
 municipi: "08152"
 titol: "Ajuts atorgats 2017"
 url: "https://seu-e.cat/documents/1993214/8073869/Ajuts+atorgats+2017.pdf/cd8f92d7-1c10-41c3-b511-b8a1bff5a0e1"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1993214/8073869/Ajuts+atorgats+2017.pdf/cd8f92d7-1c10-41c3-b511-b8a1bff5a0e1"
 pagines: 1
 paraules: 99

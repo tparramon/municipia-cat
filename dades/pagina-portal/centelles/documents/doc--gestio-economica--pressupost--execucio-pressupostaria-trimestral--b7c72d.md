@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08067"
 titol: "2n trimestre 2016"
 url: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2016.pdf/e016b82c-1d41-4637-8236-2de506b688e8"
+data: "2016"
 pdf: "https://seu-e.cat/documents/2691568/5458547/Ajuntament_2n_trimestre2016.pdf/e016b82c-1d41-4637-8236-2de506b688e8"
 pagines: 25
 paraules: 13402

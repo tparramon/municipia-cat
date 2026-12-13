@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-
 municipi: "08067"
 titol: "Retribucions càrrecs electes, per assistència al Ple, Junta de govern i comissions informatives (juliol 2019)"
 url: "https://seu-e.cat/documents/2691568/7485968/2019-retribucions-carrecs-electes-assistencia-ple-junta-govern.pdf/66b1b248-20dd-4874-a744-beacba6820a2"
+data: "2019"
 pdf: "https://seu-e.cat/documents/2691568/7485968/2019-retribucions-carrecs-electes-assistencia-ple-junta-govern.pdf/66b1b248-20dd-4874-a744-beacba6820a2"
 pagines: 2
 paraules: 723

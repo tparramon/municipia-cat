@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25132"
 titol: "ACTA 9 22.12.2021"
 url: "https://seu-e.cat/documents/3213997/0/ACTA+9+22.12.2021.pdf/ebabbf24-ca80-432f-8293-24ff3b7d01e0"
+data: "2021"
 pdf: "https://seu-e.cat/documents/3213997/0/ACTA+9+22.12.2021.pdf/ebabbf24-ca80-432f-8293-24ff3b7d01e0"
 pagines: 13
 paraules: 5074

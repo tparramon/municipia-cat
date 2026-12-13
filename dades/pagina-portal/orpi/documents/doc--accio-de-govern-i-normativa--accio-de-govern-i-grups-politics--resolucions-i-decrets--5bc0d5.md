@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08152"
 titol: "Resolucions i decrets 2018"
 url: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2018/896f792f-233e-40e0-8c2a-d4ba93b3bd7e"
+data: "2018"
 pdf: "https://seu-e.cat/documents/1993214/8360493/Resolucions+i+decrets+2018/896f792f-233e-40e0-8c2a-d4ba93b3bd7e"
 pagines: 1
 paraules: 180

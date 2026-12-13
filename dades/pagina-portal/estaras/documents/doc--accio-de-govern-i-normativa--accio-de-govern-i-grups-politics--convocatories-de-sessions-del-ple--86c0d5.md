@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "1.- Convocatòria Ple urgent extraordinària 1/2021"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria.pdf/63ca49af-6ae2-40eb-bc2b-8e8deaacbef3"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria.pdf/63ca49af-6ae2-40eb-bc2b-8e8deaacbef3"
 pagines: 1
 paraules: 98

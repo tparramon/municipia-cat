@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43041"
 titol: "Decrets 2022"
 url: "https://seu-e.cat/documents/1256129/14147165/Decrets+2022/17bad6fd-4a0e-48e1-bef8-075b91cad843"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1256129/14147165/Decrets+2022/17bad6fd-4a0e-48e1-bef8-075b91cad843"
 pagines: 24
 paraules: 9632

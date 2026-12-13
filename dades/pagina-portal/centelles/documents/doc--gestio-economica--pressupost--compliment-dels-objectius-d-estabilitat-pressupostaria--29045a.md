@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 1r trimestre 2018"
 url: "https://seu-e.cat/documents/2691568/5458560/1trimestre2018-compliment-objectius-estabilitat-pressupostaria.pdf/01820cbd-ce66-407f-947f-ef973acaa6a6"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5458560/1trimestre2018-compliment-objectius-estabilitat-pressupostaria.pdf/01820cbd-ce66-407f-947f-ef973acaa6a6"
 pagines: 1
 paraules: 314

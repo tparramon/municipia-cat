@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08017"
 titol: "Memòria servei d'Habitatge 2020"
 url: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Habitatge+2020/9bf5e142-daf4-4b3c-ae88-7e495ff9d9bf"
+data: "2020"
 pdf: "https://seu-e.cat/documents/1953261/12224263/Mem%C3%B2ria+servei+d%27Habitatge+2020/9bf5e142-daf4-4b3c-ae88-7e495ff9d9bf"
 pagines: 3
 paraules: 213

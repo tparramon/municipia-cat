@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "6.-Convocatòria Ple núm. 6/2017"
 url: "https://seu-e.cat/documents/20195/0/1.-convocat%C3%B2ria+de+Ple+frimada.pdf/152564bb-0b01-47d9-b064-732f23dd735a"
+data: "2017"
 pdf: "https://seu-e.cat/documents/20195/0/1.-convocat%C3%B2ria+de+Ple+frimada.pdf/152564bb-0b01-47d9-b064-732f23dd735a"
 pagines: 1
 paraules: 130

@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositiu
 municipi: "25094"
 titol: "TIPUS IMPOSITIUS 2018"
 url: "https://seu-e.cat/documents/28399/0/TIPUS+IMPOSITIUS+2018.pdf/79061297-f1bd-4a27-b141-eb0fad5523d6"
+data: "2018"
 pdf: "https://seu-e.cat/documents/28399/0/TIPUS+IMPOSITIUS+2018.pdf/79061297-f1bd-4a27-b141-eb0fad5523d6"
 pagines: 8
 paraules: 2309

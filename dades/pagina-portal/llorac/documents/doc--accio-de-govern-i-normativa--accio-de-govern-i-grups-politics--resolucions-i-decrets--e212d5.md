@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43073"
 titol: "DECRETS JULIOL-DESEMBRE 2016"
 url: "https://seu-e.cat/documents/1582453/0/DECRETS+JULIOL-DESEMBRE+2016.pdf/cbfa01b9-d299-4497-8d94-5585831e12a4"
+data: "2016"
 pdf: "https://seu-e.cat/documents/1582453/0/DECRETS+JULIOL-DESEMBRE+2016.pdf/cbfa01b9-d299-4497-8d94-5585831e12a4"
 pagines: 1
 paraules: 699

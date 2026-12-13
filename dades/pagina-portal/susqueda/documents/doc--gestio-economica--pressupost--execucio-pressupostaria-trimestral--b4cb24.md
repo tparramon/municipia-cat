@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17194"
 titol: "Execució del 4t trimestre."
 url: "https://www.seu-e.cat/documents/5594529/18300144/INF+EXEC+PRESSUP+4T+TRIM+2024.pdf/9b36fe07-0ccc-4467-9805-68f434931559"
+data: "2024"
 pdf: "https://www.seu-e.cat/documents/5594529/18300144/INF+EXEC+PRESSUP+4T+TRIM+2024.pdf/9b36fe07-0ccc-4467-9805-68f434931559"
 pagines: 3
 paraules: 382

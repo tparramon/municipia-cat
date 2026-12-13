@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "2.- Convocatòria Ple ordinària 2/2021"
 url: "https://seu-e.cat/documents/1241843/0/Convocatoria+-+20210304.pdf/d15b96dc-002f-4409-8a6a-0b3897cbef93"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocatoria+-+20210304.pdf/d15b96dc-002f-4409-8a6a-0b3897cbef93"
 pagines: 2
 paraules: 259

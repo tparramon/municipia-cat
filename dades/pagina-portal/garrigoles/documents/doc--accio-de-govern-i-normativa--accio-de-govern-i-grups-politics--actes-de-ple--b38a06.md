@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "Acta Ple Extraordinari 10 de Novembre de 2021"
 url: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+EXTRAORDINARI+10+NOVEMBRE+2021.pdf/c0c211aa-4b51-4c83-98f3-5484735dd3b2"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/2688100/11652693/ACTA+PLE+EXTRAORDINARI+10+NOVEMBRE+2021.pdf/c0c211aa-4b51-4c83-98f3-5484735dd3b2"
 pagines: 9
 paraules: 5172

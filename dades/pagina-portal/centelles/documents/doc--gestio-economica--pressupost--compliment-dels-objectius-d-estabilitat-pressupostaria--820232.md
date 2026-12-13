@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 4t trimestre 2018 Residència Sant Gabriel"
 url: "https://seu-e.cat/documents/2691568/5458560/4trimestre2018-compliment-objectius-estabilitat-pressupostaria-residencia.pdf/a9266cee-8a5a-4745-b428-31e54a8044dd"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5458560/4trimestre2018-compliment-objectius-estabilitat-pressupostaria-residencia.pdf/a9266cee-8a5a-4745-b428-31e54a8044dd"
 pagines: 28
 paraules: 12480

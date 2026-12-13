@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17194"
 titol: "Relació de convenis aprovats per l'Ajuntament (versió pdf)"
 url: "https://www.seu-e.cat/documents/5594529/13196152/CONVENIS+2021/7a18ee87-b1e5-42af-bc6c-9364205c3b2c"
+data: "2021"
 pdf: "https://www.seu-e.cat/documents/5594529/13196152/CONVENIS+2021/7a18ee87-b1e5-42af-bc6c-9364205c3b2c"
 pagines: 1
 paraules: 935

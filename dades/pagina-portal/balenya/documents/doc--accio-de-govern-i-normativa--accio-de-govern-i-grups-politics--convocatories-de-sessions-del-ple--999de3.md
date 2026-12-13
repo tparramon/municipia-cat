@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 29 de juliol 2024"
 url: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+29+de+juliol+2024/210598ab-a338-46ac-8096-9b5e2c861cdd"
+data: "2024"
 pdf: "https://seu-e.cat/documents/1953261/17264212/Convocat%C3%B2ria+Ple+29+de+juliol+2024/210598ab-a338-46ac-8096-9b5e2c861cdd"
 pagines: 1
 paraules: 339

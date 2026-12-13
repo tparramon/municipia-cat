@@ -6,6 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08272"
 titol: "INTERESSOS DE DEMORA 2N TRIMESTRE 2026"
 url: "https://seu-e.cat/documents/5153065/0/INTERESSOS+DE+DEMORA+2N+TRIMESTRE+2026/d2e0da9c-d151-4c1b-9d9a-a8e7da79879a"
+data: "2026"
 pdf: "https://seu-e.cat/documents/5153065/0/INTERESSOS+DE+DEMORA+2N+TRIMESTRE+2026/d2e0da9c-d151-4c1b-9d9a-a8e7da79879a"
 pagines: 1
 paraules: 87

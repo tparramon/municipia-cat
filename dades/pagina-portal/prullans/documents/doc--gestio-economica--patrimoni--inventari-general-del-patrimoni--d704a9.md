@@ -6,6 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "25179"
 titol: "Segon tom. Inventari de béns de l'Ajuntament de Prullans 2022"
 url: "https://seu-e.cat/documents/2803490/13829560/Segon+tom.+Inventari+de+b%C3%A9ns+de+l%27Ajuntament+de+Prullans+2022/cad5080f-e539-497f-ad61-d09d58f0cecd"
+data: "2022"
 pdf: "https://seu-e.cat/documents/2803490/13829560/Segon+tom.+Inventari+de+b%C3%A9ns+de+l%27Ajuntament+de+Prullans+2022/cad5080f-e539-497f-ad61-d09d58f0cecd"
 pagines: 34
 paraules: 8755

@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pre
 municipi: "08067"
 titol: "Execucions 4t trimestre 2018 Ajuntament"
 url: "https://seu-e.cat/documents/2691568/5458560/4trimestre2018-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/a2e7bcaa-c548-46f4-abe2-bcaeaad11769"
+data: "2018"
 pdf: "https://seu-e.cat/documents/2691568/5458560/4trimestre2018-compliment-objectius-estabilitat-pressupostaria-ajuntament.pdf/a2e7bcaa-c548-46f4-abe2-bcaeaad11769"
 pagines: 35
 paraules: 18096

@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43069"
 titol: "Retribucions càrrecs electes 2023-2027"
 url: "https://seu-e.cat/documents/1196683/0/Retribucions+c%C3%A0rrecs+electes+2023-2027/fbe88259-0952-4053-b4a6-e0ff0fccbc62"
+data: "2023"
 pdf: "https://seu-e.cat/documents/1196683/0/Retribucions+c%C3%A0rrecs+electes+2023-2027/fbe88259-0952-4053-b4a6-e0ff0fccbc62"
 pagines: 1
 paraules: 387

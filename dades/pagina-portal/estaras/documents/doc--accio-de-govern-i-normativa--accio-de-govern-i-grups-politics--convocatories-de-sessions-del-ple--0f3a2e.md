@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25085"
 titol: "Convocatòria Ple extraordinària 5/2021"
 url: "https://seu-e.cat/documents/1241843/0/Convocat%C3%B2ria+p.o+23.09.2021.pdf/050703bd-4f1a-4118-a044-f80134891f64"
+data: "2021"
 pdf: "https://seu-e.cat/documents/1241843/0/Convocat%C3%B2ria+p.o+23.09.2021.pdf/050703bd-4f1a-4118-a044-f80134891f64"
 pagines: 2
 paraules: 288

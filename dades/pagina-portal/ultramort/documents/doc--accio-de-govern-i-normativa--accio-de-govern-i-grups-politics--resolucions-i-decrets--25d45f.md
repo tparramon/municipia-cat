@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17203"
 titol: "Extracte decrets 1 de juliol a 30 de setembre 2019"
 url: "https://www.seu-e.cat/documents/2611557/6185778/EXT+DEC+1+JULIOL+A+30+SETEMBRE+2019.pdf/ca9db416-56c1-4a9f-9f23-2666de7b21e1"
+data: "2019"
 pdf: "https://www.seu-e.cat/documents/2611557/6185778/EXT+DEC+1+JULIOL+A+30+SETEMBRE+2019.pdf/ca9db416-56c1-4a9f-9f23-2666de7b21e1"
 pagines: 1
 paraules: 264

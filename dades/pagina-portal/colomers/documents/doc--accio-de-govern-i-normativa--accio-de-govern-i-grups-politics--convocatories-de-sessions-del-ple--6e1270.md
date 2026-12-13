@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17055"
 titol: "2019-12-19 Convocatòria Ple"
 url: "https://www.seu-e.cat/documents/5753460/9647815/Ple+2019-12-19/723d87fb-77e0-42fe-9efa-913c35d5be19"
+data: "2019-12-19"
 pdf: "https://www.seu-e.cat/documents/5753460/9647815/Ple+2019-12-19/723d87fb-77e0-42fe-9efa-913c35d5be19"
 pagines: 1
 paraules: 240

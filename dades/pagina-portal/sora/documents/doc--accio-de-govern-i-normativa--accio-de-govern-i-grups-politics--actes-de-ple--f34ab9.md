@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "ACTA ORDINÀRIA 20 DESEMBRE 2024"
 url: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+20+DESEMBRE+2024/8c9f4404-0564-42dc-93da-c3eee90e80c8"
+data: "2024"
 pdf: "https://seu-e.cat/documents/5153065/18932153/ACTA+ORDIN%C3%80RIA+20+DESEMBRE+2024/8c9f4404-0564-42dc-93da-c3eee90e80c8"
 pagines: 10
 paraules: 3209

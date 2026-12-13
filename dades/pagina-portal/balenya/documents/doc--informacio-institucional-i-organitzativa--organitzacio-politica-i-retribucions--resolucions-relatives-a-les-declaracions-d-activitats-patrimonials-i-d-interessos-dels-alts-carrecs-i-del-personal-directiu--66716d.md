@@ -6,6 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08017"
 titol: "DECLARACIÓ BÉNS CARLES VALLS 2019"
 url: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+B%C3%89NS+CARLES+VALLS+2019/db7923f8-5895-4742-8b6f-6f8a38b1b802"
+data: "2019"
 pdf: "https://seu-e.cat/documents/1953261/17568078/DECLARACI%C3%93+B%C3%89NS+CARLES+VALLS+2019/db7923f8-5895-4742-8b6f-6f8a38b1b802"
 pagines: 4
 paraules: 1075

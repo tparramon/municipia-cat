@@ -7,7 +7,7 @@ municipi: "08293"
 titol: "Equipaments municipals"
 url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals"
 pagines: 1
-paraules: 523
+paraules: 520
 extraccio: "html"
 motor: "3"
 ---
@@ -86,8 +86,6 @@ Municipi: Vallcebre
 Telèfon: 938227666
 
 Fax: 938827031
-
-a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Web: [http://escolavallcebre.blogspot.com.es/](http://escolavallcebre.blogspot.com.es/)
 

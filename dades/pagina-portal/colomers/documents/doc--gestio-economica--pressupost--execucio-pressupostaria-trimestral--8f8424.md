@@ -6,6 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17055"
 titol: "4rt. Trimestre"
 url: "https://www.seu-e.cat/documents/5753460/12765023/4T+Calendari+i+press.+tresoreria+Colomers++2017.pdf/2004e887-6655-492c-b8f9-f891993b738e"
+data: "2017"
 pdf: "https://www.seu-e.cat/documents/5753460/12765023/4T+Calendari+i+press.+tresoreria+Colomers++2017.pdf/2004e887-6655-492c-b8f9-f891993b738e"
 pagines: 1
 paraules: 405

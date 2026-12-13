@@ -6,6 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "43141"
 titol: "Relació proveïdors 2017"
 url: "https://seu-e.cat/documents/1277457/5137899/Relaci%C3%B3+prove%C3%AFdors+2017/fc82a2a6-f31b-4b21-a4e3-20296eb0d46c"
+data: "2017"
 pdf: "https://seu-e.cat/documents/1277457/5137899/Relaci%C3%B3+prove%C3%AFdors+2017/fc82a2a6-f31b-4b21-a4e3-20296eb0d46c"
 pagines: 3
 paraules: 411

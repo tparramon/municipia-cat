@@ -6,6 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08017"
 titol: "Convocatòria Ple 26 de setembre de 2022"
 url: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+26+de+setembre+de+2022/8ed7fe11-bc29-4d4c-bfea-7f2ba80cbda0"
+data: "2022"
 pdf: "https://seu-e.cat/documents/1953261/13255390/Convocat%C3%B2ria+Ple+26+de+setembre+de+2022/8ed7fe11-bc29-4d4c-bfea-7f2ba80cbda0"
 pagines: 1
 paraules: 335
