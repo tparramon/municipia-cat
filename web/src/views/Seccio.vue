@@ -1,7 +1,7 @@
 <script setup>
 import { computed, onMounted, ref, watch } from 'vue'
 import { RouterLink } from 'vue-router'
-import { formataData, formataNombre } from '@/lib/dades.js'
+import { fontDe, formataData, formataNombre, pdfDe } from '@/lib/dades.js'
 import { documentsDe, documentsDeSeccio, seccioDe, taulaDe } from '@/lib/ooff.js'
 import TaulaDades from '@/components/TaulaDades.vue'
 
@@ -99,7 +99,15 @@ const documentsVisibles = computed(() => documents.value.filter(passaFiltres))
 
 // Quan el tipus té una font oficial més enllà del portal (per exemple el RPUC
 // per al planejament urbanístic), la secció la destaca al capdamunt.
-const rpuc = computed(() => documents.value.find((d) => d.rpuc)?.rpuc ?? null)
+const RPUC_PORTAL = 'https://planejamenturbanisme.territori.gencat.cat/rpucportal/#/consulta/cerca'
+const rpuc = computed(() => {
+  const explicit = documents.value.find((d) => d.rpuc)?.rpuc
+  if (explicit) return explicit
+  // El planejament no el publica l'ajuntament: viu al registre de la
+  // Generalitat. Si tota la secció ve d'allà, s'ha de dir, perquè el lector
+  // sàpiga de qui és el document i on és l'original.
+  return documents.value.some((d) => d.tipus === 'planejament-rpuc') ? RPUC_PORTAL : null
+})
 
 // Els grups es mantenen separats: "Documents de la pàgina oficial" (els que el
 // portal enllaça a mà) i "Text de la pàgina oficial" no son el mateix que les
@@ -113,6 +121,20 @@ const grupsVisibles = computed(() =>
     .filter((grup) => grup.documents.length > 0)
 )
 
+// El recompte del capçal ha de dir les dues coses: quants documents hi ha i
+// quants tenen el text. Una secció pot llistar 180 documents del RPUC i encara
+// no tenir-ne cap de transcrit; dir-ne «0 documents» seria mentir sobre el que
+// es veu a sota.
+const compteSeccio = computed(() => {
+  if (!seccio.value) return ''
+  if (mode.value === 'taula') return seccio.value.n ? `${formataNombre(seccio.value.n)} files` : ''
+  const total = documents.value.length
+  const ambText = seccio.value.n ?? 0
+  if (!total && !ambText) return ''
+  if (total > ambText) return `${formataNombre(total)} documents · ${formataNombre(ambText)} amb text`
+  return `${formataNombre(ambText || total)} documents`
+})
+
 // El que mana és si tenim el text desat, no l'estat: les ordenances fiscals i
 // les NNSS estan `publicada` i també s'han de poder llegir.
 function potObrir(d) {
@@ -120,7 +142,7 @@ function potObrir(d) {
 }
 
 function externUrl(d) {
-  return d.pdf ?? d.url
+  return pdfDe(d) ?? fontDe(d)
 }
 </script>
 
@@ -140,7 +162,7 @@ function externUrl(d) {
       <header class="cap-seccio">
         <h1 class="titular">{{ seccio.nom }}</h1>
         <p class="meta mono">
-          <span v-if="seccio.n">{{ formataNombre(seccio.n) }} {{ mode === 'taula' ? 'files' : 'documents' }}</span>
+          <span v-if="compteSeccio">{{ compteSeccio }}</span>
           <span v-if="seccio.resum?.pagines">{{ formataNombre(seccio.resum.pagines) }} pàgines</span>
           <span v-if="seccio.actualitzat" class="actualitzat">
             actualitzada el {{ formataData(seccio.actualitzat) }}
@@ -148,9 +170,11 @@ function externUrl(d) {
           <a :href="seccio.url" target="_blank" rel="noopener">Secció al portal oficial ↗</a>
         </p>
         <p v-if="rpuc" class="font-rpuc">
-          Expedient al <a :href="rpuc" target="_blank" rel="noopener">Registre de
-          Planejament Urbanístic de Catalunya (RPUC) ↗</a>, amb tots els documents
-          aprovats.
+          Els documents de planejament venen del
+          <a :href="rpuc" target="_blank" rel="noopener">Registre de Planejament
+          Urbanístic de Catalunya (RPUC) ↗</a>, el registre de la Generalitat on
+          l'ajuntament diposita els plans aprovats. Cada document enllaça al seu
+          expedient oficial; el text que llegiu aquí és la transcripció.
         </p>
       </header>
 
@@ -225,9 +249,9 @@ function externUrl(d) {
               </span>
             </RouterLink>
             <a
-              v-if="potObrir(d) && (d.pdf ?? d.url)"
+              v-if="potObrir(d) && externUrl(d)"
               class="doc-pdf mono"
-              :href="d.pdf ?? d.url"
+              :href="externUrl(d)"
               target="_blank"
               rel="noopener"
               :title="`Obre el document oficial de ${d.titol ?? d.id}`"

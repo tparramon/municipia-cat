@@ -4,7 +4,7 @@ import { RouterLink, useRoute } from 'vue-router'
 import { documentPerId, documentsDe, textDe } from '@/lib/ooff.js'
 import { renderitza } from '@/lib/markdown.js'
 import directori from '@dades/municipis.json'
-import { formataNombre } from '@/lib/dades.js'
+import { fontDe, formataNombre, pdfDe } from '@/lib/dades.js'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -314,7 +314,7 @@ async function copiaEnllac() {
 const potNavegar = computed(() => totalPagines.value > 0)
 
 function obrePdf() {
-  const url = doc.value?.pdf ?? doc.value?.url
+  const url = pdfDe(doc.value) ?? fontDe(doc.value)
   if (!url) return
   window.open(`${url}#page=${pagina.value}`, '_blank', 'noopener')
 }
@@ -329,7 +329,7 @@ const textOriginal = computed(() =>
 
 const urlPdf = computed(() => {
   if (!esPdf.value) return null
-  const url = doc.value?.pdf ?? doc.value?.url
+  const url = pdfDe(doc.value) ?? fontDe(doc.value)
   if (!url) return null
   return `/api/pdf?url=${encodeURIComponent(url)}#page=${pagina.value}`
 })
@@ -407,7 +407,7 @@ const metode = computed(() => {
             original per no duplicar el text al repositori.
           </p>
 
-          <p v-else-if="doc.estat === 'dins-anunci' && !doc.url" class="avis">
+          <p v-else-if="doc.estat === 'dins-anunci' && !fontDe(doc)" class="avis">
             El text vigent d'aquesta ordenança és dins de l'anunci {{ doc.dins_de }},
             que no té un enllaç directe al portal.
           </p>
@@ -435,10 +435,10 @@ const metode = computed(() => {
           <footer class="procedencia">
             <h2>D'on surt aquest text</h2>
             <dl>
-              <div v-if="doc.url">
+              <div v-if="fontDe(doc)">
                 <dt>Font oficial</dt>
                 <dd>
-                  <a :href="doc.url" target="_blank" rel="noopener">{{ doc.url }}</a>
+                  <a :href="fontDe(doc)" target="_blank" rel="noopener">{{ fontDe(doc) }}</a>
                 </dd>
               </div>
               <div v-if="doc.estat === 'extret' || doc.estat === 'duplicat'">
@@ -459,9 +459,9 @@ const metode = computed(() => {
                   — el registre oficial on consten els documents aprovats.
                 </dd>
               </div>
-              <div v-if="doc.pdf && doc.pdf !== doc.url">
+              <div v-if="pdfDe(doc) && pdfDe(doc) !== fontDe(doc)">
                 <dt>{{ nomFormat }}</dt>
-                <dd><a :href="doc.pdf" target="_blank" rel="noopener">{{ doc.pdf }}</a></dd>
+                <dd><a :href="pdfDe(doc)" target="_blank" rel="noopener">{{ pdfDe(doc) }}</a></dd>
               </div>
               <div v-if="doc.estat !== 'publicada'">
                 <dt>Transcripció</dt>

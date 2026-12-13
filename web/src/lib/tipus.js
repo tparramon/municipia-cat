@@ -9,6 +9,7 @@
 export const NOMS_TIPUS = {
   'ordenances-fiscals': 'Ordenances fiscals',
   'planejament-urbanistic': 'Planejament urbanístic',
+  'planejament-rpuc': 'Planejament urbanístic (RPUC)',
   'actes-de-ple': 'Actes de Ple',
   plens: 'Plens i sessions',
   'ordenances-reguladores': 'Ordenances reguladores i reglaments',
@@ -46,6 +47,25 @@ export const NOMS_TIPUS = {
 // Nom d'un tipus: el visible si hi és, l'identificador si no.
 export function nomTipus(id, alternatiu = null) {
   return NOMS_TIPUS[id] ?? alternatiu ?? id
+}
+
+// Dins d'un expedient de planejament, l'ordre no és alfabètic: primer el que
+// obliga (les normes), després el que explica (memòria, estudis) i al final el
+// que no té res a cercar (plànols, que són imatges). Serveix per ordenar la
+// llista i per decidir què val la pena transcriure primer.
+const GRUPS_RPUC = [
+  { id: 'normativa', nom: 'Normativa', ordre: 0, prova: /norm(?:es|ativa)|ordenan|articulat|text\s*ref[oò]s|reglament/i },
+  { id: 'memoria', nom: 'Memòria i estudis', ordre: 1, prova: /mem[oò]ria|informe|estudi|avaluaci|sostenibilitat|cat[aà]leg|agenda|programa/i },
+  { id: 'planol', nom: 'Plànols', ordre: 3, prova: /pl[aà]nol|plano|cartograf|ortofoto|imatge|fitxa gr[aà]fica/i },
+]
+
+// Classifica un document del RPUC pel títol. És una heurística i per això és
+// aquí, al costat del nom dels tipus: si un títol nou queda mal classificat,
+// es canvia la regla i es regenera l'índex, sense tocar el corpus.
+export function classificaDocumentRpuc(titol) {
+  const text = String(titol ?? '')
+  const grup = GRUPS_RPUC.find((g) => g.prova.test(text))
+  return grup ? { id: grup.id, nom: grup.nom, ordre: grup.ordre } : { id: 'altre', nom: 'Altres', ordre: 2 }
 }
 
 // El tipus amb més documents d'un repartiment { id: n }. Retorna null si no

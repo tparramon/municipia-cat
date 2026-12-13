@@ -28,7 +28,12 @@ function anysDesDe(iso) {
   return Math.max(anys, 0)
 }
 
-const municipis = Object.entries(resum).map(([ine, r]) => {
+// Un municipi compta com a ingerit quan té alguna cosa del portal de
+// transparència: documents o el text de la pàgina. El planejament del RPUC es
+// desa per a tots els municipis i no els fa "fets".
+const municipis = Object.entries(resum)
+  .filter(([, r]) => (r.amb_dades ?? 0) + (r.amb_pagina ?? 0) > 0)
+  .map(([ine, r]) => {
   const fitxa = directori.municipis.find((m) => m.ine === ine) ?? {}
   const documents = r.documents ?? 0
   const pagines = r.pagines ?? 0
@@ -70,6 +75,10 @@ const municipis = Object.entries(resum).map(([ine, r]) => {
   }
 })
 
+// Planejament urbanístic: ve del RPUC i el tenen tots els municipis, tinguin o
+// no portal. Es compta a part perquè és una altra font, no el portal.
+const ambRpuc = Object.entries(resum).filter(([, r]) => (r.rpuc_documents ?? 0) > 0)
+
 const totalPetits = directori.municipis.filter((m) => (m.poblacio ?? 0) < 10000).length
 
 const sortida = {
@@ -77,6 +86,11 @@ const sortida = {
   total_municipis: directori.municipis.length,
   menys_de_10k: totalPetits,
   ingerits: municipis.length,
+  rpuc: {
+    municipis: ambRpuc.length,
+    expedients: ambRpuc.reduce((n, [, r]) => n + (r.rpuc_expedients ?? 0), 0),
+    documents: ambRpuc.reduce((n, [, r]) => n + (r.rpuc_documents ?? 0), 0),
+  },
   pendents: totalPetits - municipis.filter((m) => (m.poblacio ?? 0) < 10000).length,
   totals: {
     documents: municipis.reduce((n, m) => n + m.documents, 0),

@@ -16,7 +16,7 @@ import { readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { NOMS_TIPUS, tipusDominant } from '../web/src/lib/tipus.js'
+import { NOMS_TIPUS, classificaDocumentRpuc, tipusDominant } from '../web/src/lib/tipus.js'
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
@@ -95,9 +95,57 @@ async function exercicisDe(origen) {
 // ordenanca com a contingut de la pagina (els recull `pagina-portal`) i el
 // resum anual com a fila del dataset obert (a `exercicis/`). Per aixo els
 // resums surten tambe als municipis que no tenen el recull de les 37 posicions.
+// El planejament no s'ordena per data de document sinó per expedient: cada
+// expedient és un pla aprovat (POUM, NNSS, modificació) amb la seva memòria, les
+// seves normes i els seus plànols. Una llista plana de 480 documents sense dir
+// de quin pla són no es pot ni llegir ni cercar. Però els expedients tampoc no
+// poden ser un bloc cadascun (Balenyà en té 16, la majoria d'un sol acord), així
+// que la secció s'agrupa sempre igual a tots els municipis: el que mana, el que
+// hi havia abans i el que decideix la Generalitat. Dins de cada grup mana el que
+// és normativa (el text que obliga) i al final els plànols, que són imatges i no
+// tenen res a cercar.
+function grupsRpuc(index) {
+  const expedients = new Map((index.expedients ?? []).map((e) => [e.codi, e]))
+  const vigent = []
+  const anterior = []
+  const supramunicipal = []
+  for (const doc of index.documents ?? []) {
+    const expedient = expedients.get(doc.expedient) ?? {}
+    if (!expedient.propis) supramunicipal.push(doc)
+    else if (expedient.vigent) vigent.push(doc)
+    else anterior.push(doc)
+  }
+
+  const ordena = (docs) =>
+    docs.slice().sort((a, b) => {
+      const ga = classificaDocumentRpuc(a.titol).ordre - classificaDocumentRpuc(b.titol).ordre
+      if (ga !== 0) return ga
+      if (a.data && b.data && a.data !== b.data) return a.data < b.data ? 1 : -1
+      return String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca', { numeric: true })
+    })
+
+  const grups = []
+  if (vigent.length) {
+    grups.push({ nom: 'Planejament vigent (POUM o NNSS)', documents: ordena(vigent) })
+  }
+  if (anterior.length) {
+    grups.push({ nom: 'Planejament propi anterior (no vigent)', documents: ordena(anterior) })
+  }
+  if (supramunicipal.length) {
+    grups.push({
+      nom: 'Planejament supramunicipal (plans territorials, directors i sectorials)',
+      documents: ordena(supramunicipal),
+    })
+  }
+  return grups
+}
+
 async function grupsDe(tipus, origen, index) {
   const exercicis = await exercicisDe(origen)
   const grups = []
+  if (tipus === 'planejament-rpuc') {
+    return [...grupsRpuc(index), ...(exercicis.length > 0 ? [{ nom: 'Resums per exercici', documents: exercicis }] : [])]
+  }
   if (Array.isArray(index.ooff)) {
     grups.push({ nom: 'Ordenances', documents: index.ooff.map((d) => ({ ...d })) })
     if (index.anuncis?.length) grups.push({ nom: 'Anuncis de modificació', documents: index.anuncis })
@@ -115,26 +163,38 @@ const rutaDe = (doc, origen) => {
   return relative(ARREL, resolve(origen, doc.fitxer)).split(sep).join('/')
 }
 
-const normalitza = (doc, tipus, origen) => ({
-  id: doc.id,
-  tipus: tipus ?? doc.tipus ?? null,
-  ruta: rutaDe(doc, origen),
-  titol: doc.titol ?? null,
-  data: doc.data ?? doc.any ?? null,
-  any: doc.any ?? (doc.data ? Number(String(doc.data).slice(0, 4)) : (doc.exercici ?? null)),
-  estat: doc.estat ?? null,
-  pagines: doc.pagines ?? null,
-  paraules: doc.paraules ?? null,
-  url: doc.url ?? null,
-  pdf: doc.pdf ?? null,
-  format: doc.format ?? (doc.pdf ? 'pdf' : null),
-  extraccio: doc.extraccio ?? null,
-  dins_de: doc.dins_de ?? null,
-  rpuc: doc.rpuc ?? null,
-  rpuc_expedient: doc.rpuc_expedient ?? null,
-  fitxer: doc.fitxer ?? null,
-  extern: Boolean(doc.extern),
-})
+const normalitza = (doc, tipus, origen) => {
+  const net = {
+    id: doc.id,
+    tipus: tipus ?? doc.tipus ?? null,
+    ruta: rutaDe(doc, origen),
+    titol: doc.titol ?? null,
+    data: doc.data ?? doc.any ?? null,
+    any: doc.any ?? (doc.data ? Number(String(doc.data).slice(0, 4)) : (doc.exercici ?? null)),
+    estat: doc.estat ?? null,
+    pagines: doc.pagines ?? null,
+    paraules: doc.paraules ?? null,
+    url: doc.url ?? null,
+    pdf: doc.pdf ?? null,
+    format: doc.format ?? (doc.pdf ? 'pdf' : null),
+    extraccio: doc.extraccio ?? null,
+    dins_de: doc.dins_de ?? null,
+    rpuc: doc.rpuc ?? null,
+    rpuc_expedient: doc.rpuc_expedient ?? null,
+    fitxer: doc.fitxer ?? null,
+    // Codi de l'expedient del RPUC: serveix per reconstruir l'enllaç al visor.
+    expedient: doc.expedient ?? null,
+    extern: Boolean(doc.extern),
+  }
+  // Els buits no es desen: amb el planejament del RPUC són 210.000 documents
+  // més i cada camp nul repetit (ruta, pagines, paraules, dins_de, rpuc…) són
+  // centenars de milers de bytes que el navegador també ha de baixar. Un camp
+  // que no hi és i un de nul es llegeixen igual (`d.pagines ? … : …`).
+  for (const [clau, valor] of Object.entries(net)) {
+    if (valor === null || valor === undefined || valor === '' || valor === false) delete net[clau]
+  }
+  return net
+}
 
 // 1. Descobrir quins tipus te cada municipi.
 const municipis = new Map()
@@ -248,8 +308,21 @@ for (const [ine, dadesMunicipi] of municipis) {
   // Quants documents amb text publica cada tipus. Es la metrica de "que
   // publica mes aquest ajuntament": actes de ple, ordenances, convenis...
   const perTipus = {}
+  // El planejament urbanístic no ve del portal: ve del RPUC de la Generalitat.
+  // Es compta a part perquè no ha de moure les mètriques del portal (cobertura,
+  // manteniment) ni fer que un municipi consti com a ingerit sense tenir-ne res.
+  const rpucDocuments = dadesMunicipi.tipus
+    .filter((t) => t.id === 'planejament-rpuc')
+    .reduce((n, t) => n + (t.resum?.total ?? 0), 0)
+  const rpucExpedients = dadesMunicipi.tipus
+    .filter((t) => t.id === 'planejament-rpuc')
+    .reduce((n, t) => n + (t.resum?.expedients ?? 0), 0)
   for (const tipus of dadesMunicipi.tipus) {
     if (tipus.id === 'pagina-portal' || tipus.taula || tipus.mode === 'taula') continue
+    // El RPUC tampoc no compta a `per_tipus`: la portada diu «què publica més
+    // aquest ajuntament», i el POUM l'aprova ell però el publica la Generalitat.
+    // Barrejar-ho faria que els 947 municipis sortissin amb el mateix dominant.
+    if (tipus.id === 'planejament-rpuc') continue
     const n = tipus.resum?.amb_text ?? tipus.resum?.total ?? 0
     if (n) perTipus[tipus.id] = n
   }
@@ -283,6 +356,10 @@ for (const [ine, dadesMunicipi] of municipis) {
             const documents = []
             for (const doc of grup.documents) {
               const net = normalitza(doc, tipus.id, tipus.origen)
+              // Les dues URL del RPUC es dedueixen de l'id i de l'expedient a
+              // `web/src/lib/dades.js`: desar-les a cada document serien 420.000
+              // cadenes llargues (uns 40 MB) que no diuen res de nou.
+              if (tipus.id === 'planejament-rpuc') delete net.pdf
               if (net.ruta) totalDocs += 1
               documents.push(net)
               if (net.estat === 'extret' || net.estat === 'publicada' || net.extern) nDocuments += 1
@@ -290,6 +367,12 @@ for (const [ine, dadesMunicipi] of municipis) {
             // Del més recent al més antic: una llista de decrets o d'actes
             // que arriba en l'ordre en què el crawler els va trobar no diu
             // de quin any és res. Els que no porten data, al final i per títol.
+            // El planejament ja arriba ordenat per `grupsRpuc` (normativa,
+            // memòria, plànols), que és un ordre millor que la data del PDF.
+            if (tipus.id === 'planejament-rpuc') {
+              grups.push({ nom: grup.nom, documents })
+              continue
+            }
             documents.sort((a, b) => {
               if (a.data && b.data && a.data !== b.data) return a.data < b.data ? 1 : -1
               if (a.data && !b.data) return -1
@@ -328,6 +411,10 @@ for (const [ine, dadesMunicipi] of municipis) {
         }
 
         for (const t of entrades) {
+          // La varietat d'un ajuntament és el que ell publica; el planejament
+          // del RPUC el tenen tots els municipis per igual, així que sumar-lo
+          // només apujaria la xifra de tothom sense dir res de ningú.
+          if (t.id === 'planejament-rpuc') continue
           if ((nDocuments > 0 || nPortal > 0) && t.id) tipusAmbContingut.add(t.id)
         }
         documentsTotals += nDocuments + nPortal
@@ -419,6 +506,8 @@ for (const [ine, dadesMunicipi] of municipis) {
       documents: documentsTotals,
       pagines: paginesTotals,
       tipus: tipusAmbContingut.size,
+      rpuc_documents: rpucDocuments,
+      rpuc_expedients: rpucExpedients,
       // Manteniment del portal: la data mes recent que declara, quantes
       // seccions en declaren una i quantes no s'han tocat des de 2019.
       actualitzat: datesOrdenades.at(-1) ?? null,

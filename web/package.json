@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node ../scripts/indexa-web.mjs && vite",
-    "build": "node ../scripts/indexa-web.mjs && vite build",
+    "build": "node ../scripts/indexa-web.mjs && NODE_OPTIONS=--max-old-space-size=8192 vite build",
     "preview": "vite preview"
   },
   "dependencies": {
