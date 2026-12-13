@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25056",
+  "nom": "Bovera",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://bovera.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/bovera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-9767e4",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament de Bovera i el Centre de Telecomunicacions i Tecnologies de la Informació (CTTI) de la Generalitat de Catalunya relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 27 de maig de 2021 (n. conveni: 13621C101).",
+   "data": "2024-11-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0792/2024_5_0792_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0792/2024_5_0792_0.pdf",
+   "fitxer": "documents/CVL-2024-9767e4.md",
+   "pagines": 2,
+   "paraules": 673,
+   "sha256": "9a6c554edcbdfe42",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-a58101",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Bovera i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE BOVERA).",
+   "data": "2021-05-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1019/2021_5_1019_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1019/2021_5_1019_0.pdf",
+   "fitxer": "documents/CVL-2021-a58101.md",
+   "pagines": 6,
+   "paraules": 2900,
+   "sha256": "83be94664ad60818",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  }
+ ]
+}

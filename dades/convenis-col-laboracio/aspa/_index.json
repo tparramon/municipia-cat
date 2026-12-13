@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25036",
+  "nom": "Aspa",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://aspa.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/aspa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-eb744f",
+   "titol": "Conveni entre els ajuntaments de Soses, Torrefarrera, Aspa, la Portella, Torres de Segre, la Granja d'Escarp, Aitona, Artesa de Lleida, i Vilanova de la Barca i el Consell Comarcal del Segrià d'agrupació d'entitats per al Programa Treball i Formació Joves Extutelats i joves en situació d'alta vulnerabilitat 2025.",
+   "data": "2025-09-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1079/2025_11_1079_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1079/2025_11_1079_0.pdf",
+   "fitxer": "documents/CVL-2025-eb744f.md",
+   "pagines": 5,
+   "paraules": 2829,
+   "sha256": "b991a58611967aa2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2025-3bb735",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament d'Aspa per a la itinerància de l'exposició Tota pedra fa paret. La pedra seca a Catalunya.",
+   "data": "2025-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_1042/2025_5_1042_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_1042/2025_5_1042_1.pdf",
+   "fitxer": "documents/CVL-2025-3bb735.md",
+   "pagines": 3,
+   "paraules": 1383,
+   "sha256": "be8bb0927a46fbae",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}

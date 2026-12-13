@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "08008",
+  "nom": "Argençola",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.argencola.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 58,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-e5be1b",
+   "titol": "Conveni Tipus entre la Diputació de Barcelona i l'Ajuntament d'Argençola per l'execució del projecte global 'Vies Blaves Barcelona': Via Blava Llobregat, Via Blava Anoia i Via Blava Cardener.",
+   "data": "2022-10-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1481/2022_11_1481_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1481/2022_11_1481_0.pdf",
+   "fitxer": "documents/CVL-2022-e5be1b.md",
+   "pagines": 11,
+   "paraules": 4407,
+   "sha256": "316664fee0f02ef1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-23a094",
+   "titol": "Conveni-tipus entre la Diputació de Barcelona i l´Ajuntament d´Argençola sobre l´assumpció de la gestió informatitzada del Padró d´habitants dels ens locals (AGIPH).",
+   "data": "2021-06-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1744/2021_11_1744_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1744/2021_11_1744_0.pdf",
+   "fitxer": "documents/CVL-2021-23a094.md",
+   "pagines": 16,
+   "paraules": 5895,
+   "sha256": "fd23e537ef4b2be6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-64088a",
+   "titol": "Conveni de col·laboració subscrit entre la Diputació de Barcelona, els Ajuntaments d'Argençola, Bellprat, Carme, Capellades, La Llacuna, La Pobla de Claramunt, La Torre de Claramunt, Montmaneu, Orpí, Sant Martí de Tous, Santa Margarida de Montbui, Santa Maria de Miralles i Vilanova del Camí, el Consell Comarcal de l'Anoia i l'Associació de propietaris Forestals Serres Miralles-Orpinell per a la prevenció d'incendis forestals mitjançant el foment de la gestió forestal estratègica.",
+   "data": "2020-10-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1857/2020_11_1857_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1857/2020_11_1857_1.pdf",
+   "fitxer": "documents/CVL-2020-64088a.md",
+   "pagines": 14,
+   "paraules": 5222,
+   "sha256": "0b6b4d502c72161a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2018-b92231",
+   "titol": "Conveni entre la Diputació de Barcelona, l'Ajuntament d'Argençola i l'Agrupació de Defensa Forestal Argençola per al desenvolupament de programes territorials del Pla de suport als municipis en matèria de prevenció d'incendis forestals.",
+   "data": "2018-09-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1145/2018_11_1145_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1145/2018_11_1145_0.pdf",
+   "fitxer": "documents/CVL-2018-b92231.md",
+   "pagines": 17,
+   "paraules": 6847,
+   "sha256": "711772621b929027",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3"
+  }
+ ]
+}

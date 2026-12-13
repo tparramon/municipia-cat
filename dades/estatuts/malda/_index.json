@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25130",
+  "nom": "Maldà",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.malda.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2003-6ff813",
+   "titol": "Estatuts del Patronat de l'Habitatge Tutelat i Centre de Dia de Maldà",
+   "data": "2003-08-16",
+   "url": "https://cido.diba.cat/normativa_local/74745",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_08_20030808_DOGC_20030808_063_063.pdf",
+   "fitxer": "documents/ET-2003-6ff813.md",
+   "pagines": 1,
+   "paraules": 1199,
+   "sha256": "ad0a8430b0f0dee5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

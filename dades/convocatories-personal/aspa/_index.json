@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25036",
+  "nom": "Aspa",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://aspa.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/aspa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-bb381f",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-03-31",
+   "url": "https://cido.diba.cat/oposicions/13488834",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/06/pdfs/BOE-A-2023-430.pdf",
+   "fitxer": "documents/CP-2023-bb381f.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "81128ed45ed7c34c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25036",
+  "nom": "Aspa",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://aspa.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/aspa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CS-2026-704c79",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-08-12",
+   "url": "https://cido.diba.cat/subvencions/22077488",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/153/202615306984.pdf",
+   "fitxer": "documents/CS-2026-704c79.md",
+   "pagines": 11,
+   "paraules": 2968,
+   "sha256": "6ac5f3a27b93f72d",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2022-f6436f",
+   "titol": "Ordenança municipal reguladora de la concessió de subvencions amb caràcter general",
+   "data": "2022-05-24",
+   "url": "https://cido.diba.cat/subvencions/12994960",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25130",
+  "nom": "Maldà",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "http://www.malda.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/malda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2025-dc0359",
+   "titol": "Adjudicació d'un habitatge de protecció oficial en règim d'arrendament",
+   "data": "2025-04-03",
+   "url": "https://cido.diba.cat/subvencions/19218740",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502756.pdf",
+   "fitxer": "documents/CS-2025-dc0359.md",
+   "pagines": 12,
+   "paraules": 3755,
+   "sha256": "c8aaba690ded568a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3"
+  }
+ ]
+}

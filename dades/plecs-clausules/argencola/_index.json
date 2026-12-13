@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "08008",
+  "nom": "Argençola",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.argencola.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2003-a9e558",
+   "titol": "Plecs de clàusules administratives generals aplicables als tipus de contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, d'altres contractes administratius i dels privats",
+   "data": "2003-01-20",
+   "url": "https://cido.diba.cat/contractacio/2058166",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_12_20021228_BOPB_20021228_017_017.pdf",
+   "fitxer": "documents/PC-2003-a9e558.md",
+   "pagines": 1,
+   "paraules": 905,
+   "sha256": "5c3e1151fff21dd4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "PC-2000-bcb781",
+   "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions",
+   "data": "2000-01-06",
+   "url": "https://cido.diba.cat/contractacio/2004205",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2000_01_20000106_BOPB_20000106_017_017.pdf",
+   "fitxer": "documents/PC-2000-bcb781.md",
+   "pagines": 1,
+   "paraules": 1164,
+   "sha256": "e0620f53a6f43a91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

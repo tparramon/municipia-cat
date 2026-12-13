@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25010",
+  "nom": "Alcanó",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://alcano.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-e08cc1",
+   "titol": "Acte d'adhesió de l'Ajuntament d'Alcanó al Conveni de col·laboració, de 19 de desembre de 2024, entre el Consorci Localret i el Departament d'Empresa i Treball de la Generalitat de Catalunya.",
+   "data": "2025-10-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0760/2025_5_0760_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0760/2025_5_0760_0.pdf",
+   "fitxer": "documents/CVL-2025-e08cc1.md",
+   "pagines": 2,
+   "paraules": 916,
+   "sha256": "4a89307288faf6bf",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-5295e1",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament d'Alcanó, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Alcanó en un context de control dels rebrots de la malaltia.",
+   "data": "2020-11-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1195/2020_5_1195_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1195/2020_5_1195_0.pdf",
+   "fitxer": "documents/CVL-2020-5295e1.md",
+   "pagines": 8,
+   "paraules": 4235,
+   "sha256": "5cf3edc54be5a3b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

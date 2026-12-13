@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "25010",
+  "nom": "Alcanó",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://alcano.ddl.net"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-3a95f2",
+   "titol": "1 plaça de Personal de serveis de neteja",
+   "data": "2023-06-01",
+   "url": "https://cido.diba.cat/oposicions/13583130",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/05/pdfs/BOE-A-2023-282.pdf",
+   "fitxer": "documents/CP-2023-3a95f2.md",
+   "pagines": 1,
+   "paraules": 296,
+   "sha256": "afdeaadd04c60a02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-1be623",
+   "titol": "1 plaça d'Agutzil/peó",
+   "data": "2023-06-01",
+   "url": "https://cido.diba.cat/oposicions/13583146",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/05/pdfs/BOE-A-2023-282.pdf",
+   "fitxer": "documents/CP-2023-1be623.md",
+   "pagines": 1,
+   "paraules": 296,
+   "sha256": "afdeaadd04c60a02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-a9ec30",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-06-01",
+   "url": "https://cido.diba.cat/oposicions/13583116",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/05/pdfs/BOE-A-2023-282.pdf",
+   "fitxer": "documents/CP-2023-a9ec30.md",
+   "pagines": 1,
+   "paraules": 296,
+   "sha256": "afdeaadd04c60a02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2018-7ea52c",
+   "titol": "Borsa de treball de places d'Operari de neteja",
+   "data": "2018-06-19",
+   "url": "https://cido.diba.cat/oposicions/7905989",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}
