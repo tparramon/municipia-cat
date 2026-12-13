@@ -21,4 +21,4 @@ Els canals d'accés als serveis de Ciutadilla són:
 
 - Atenció telefònica a través del telèfon: 973303010
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e28388978c96838f878c96a2818b979683868b8e8e83cc818396)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#95f4ffe0fbe1f4f8f0fbe1d5f6fce0e1f4f1fcf9f9f4bbf6f4e1)

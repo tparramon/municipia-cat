@@ -7,17 +7,10 @@ municipi: "17055"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 53
+paraules: 38
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 #### AJUNTAMENT DE COLOMERS
 
 Adreça: Pl. Vila, 1
@@ -30,7 +23,7 @@ Telèfon: 972 768 066
 
 Fax: 972 768 212
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f899928d968c99959d968cb89b979497959d8a8bd69b998c)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c9a8a3bca7bda8a4aca7bd89aaa6a5a6a4acbbbae7aaa8bd)
 
 Horari d’atenció al públic:
 

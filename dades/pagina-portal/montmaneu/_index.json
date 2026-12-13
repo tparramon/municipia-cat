@@ -10,18 +10,18 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
   "total": 137,
   "pagines": 135,
-  "pagines_text": 37,
+  "pagines_text": 38,
   "documents": 2,
   "documents_text": 2,
-  "sense_text": 96,
+  "sense_text": 97,
   "errors": 0,
-  "paraules": 26966,
-  "pagines_pdf": 132
+  "paraules": 27177,
+  "pagines_pdf": 133
  },
  "documents": [
   {
@@ -707,12 +707,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--contractes-programats",
    "titol": "Contractes programats",
    "data": null,
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -876,8 +876,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1382,7 +1382,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
    "titol": "Competències i funcions",
    "data": null,
-   "paraules": 3021,
+   "paraules": 3072,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 0,
+   "paraules": 173,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
   },
   {
    "classe": "pagina",

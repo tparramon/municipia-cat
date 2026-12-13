@@ -27,6 +27,6 @@ Raval, s/n
 
 Tel. 973 530 609
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#325358475c46535f575c46725540535c4b535c575e5e531c56565e1c5c5746)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e4858e918a908589818a90a48396858a9d858a81888885ca808088ca8a8190)
 
 [http://granyanella.ddl.net](http://granyanella.ddl.net/)

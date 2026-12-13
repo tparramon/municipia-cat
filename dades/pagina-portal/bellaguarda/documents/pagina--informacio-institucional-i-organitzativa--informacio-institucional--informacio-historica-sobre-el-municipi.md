@@ -7,17 +7,10 @@ municipi: "25170"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/bellaguarda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 889
+paraules: 858
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 ### Situació i presentació
 
 El terme municipal de Bellaguarda (dit anteriorment la Pobla o Pobleta de Bellaguarda, la Pobla o Pobleta de la Granadella), de 17,14 km2, que el 1937 es canvià el nom per l’actual, és situat al sector meridional de la comarca, al límit amb el Priorat i la Ribera d’Ebre. Limita amb els termes garriguencs dels Torms (N), Juncosa (NE) i la Granadella (NW), i amb els de Margalef (Priorat) i Flix (Ribera d’Ebre) a migdia. Bellaguarda és l’únic nucli de població del municipi. El nom antic de Bellaguarda pot referir-se a alguna torre de vigilància, que dominava el territori.

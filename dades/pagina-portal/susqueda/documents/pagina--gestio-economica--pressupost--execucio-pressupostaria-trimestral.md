@@ -7,7 +7,7 @@ municipi: "17194"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 pagines: 1
-paraules: 100
+paraules: 101
 extraccio: "html"
 motor: "3"
 ---
@@ -50,6 +50,8 @@ motor: "3"
 - [Execució del 2n trimestre.](https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+2N+TRIM+2022/9c0fb04d-c809-4fba-885d-76e43d95ca81)
 
 - [Execució del 1r trimestre.](https://www.seu-e.cat/documents/5594529/13848276/EXECUCIO+PRESSUP+1R+TRIM+2022/a9abfcb2-f2ad-43e7-b7f4-ffa72e690383)
+
+2021
 
 - [Execució del 4t trimestre.](https://www.seu-e.cat/documents/5594529/13215618/EXECUCIO+4T+TRIM+2021/a594e1d6-2285-4841-86ea-7f0d7178ac48)
 

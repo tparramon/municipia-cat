@@ -7,17 +7,10 @@ municipi: "25100"
 titol: "Finestreta Única Empresarial (FUE)"
 url: "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/serveis-i-tramits/tramits/finestreta-unica-empresarial-fue"
 pagines: 1
-paraules: 209
+paraules: 173
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en llei de simplificació 1/15
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 La Finestreta Única Empresarial (FUE) és el punt de referència únic dels emprenedors, empresaris i intermediaris en la seva relació amb l'Administració.
 
 Així doncs és l'espai físic o virtual des d'on podeu fer totes les gestions necessàries per desenvolupar la vostra activitat, amb independència de l'Administració responsable.

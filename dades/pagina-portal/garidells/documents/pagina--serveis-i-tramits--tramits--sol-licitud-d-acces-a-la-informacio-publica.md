@@ -7,19 +7,10 @@ municipi: "43066"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 pagines: 1
-paraules: 863
+paraules: 834
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 72, 73, 74, 75, 76.
-
-- Organització i gestió administrativa
-
-- Gestió dels documents i de la informació
-
-- Accés a la documentació i la informació
-
 L'ajuntament dels Garidells, en compliment a la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern garanteix el dret d’accés a la informació pública en els termes indicats en la normativa que resulta d’aplicació.
 
 [Sol·licitud d'accés a la informació pública](http://actio.dipta.cat/catalegserveis/id/4306660009/servei/AT010_SERVE_00002?origen=seu). Disponible en: Ajuntament dels Garidells

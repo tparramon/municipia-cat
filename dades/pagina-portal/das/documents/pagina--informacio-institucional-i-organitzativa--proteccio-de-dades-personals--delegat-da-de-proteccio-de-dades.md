@@ -7,13 +7,10 @@ municipi: "17061"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/das/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 260
+paraules: 240
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- Article 37.7 del Reglament (UE) 2016/679 (RGPD), i article: 34 de la Llei orgànica 3/2018 (LOPDGDD)
-
 |
  |
 
@@ -73,7 +70,7 @@ Altres:
 |
  |
 
-Si vostè no desitja rebre la nostra informació, poseu-vos en contacte amb nosaltres enviant un correu electrònic a la següent adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#83eaede5ecc3e5ecf1f1e6efefe2f7e0ecedf0f6eff7ecf1f0ade0e2f7).
+Si vostè no desitja rebre la nostra informació, poseu-vos en contacte amb nosaltres enviant un correu electrònic a la següent adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7d14131b123d1b120f0f1811111c091e12130e081109120f0e531e1c09).
 
 Confidencialitat:
 

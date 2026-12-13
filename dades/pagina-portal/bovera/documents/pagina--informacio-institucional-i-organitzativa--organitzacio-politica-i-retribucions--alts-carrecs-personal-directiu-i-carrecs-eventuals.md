@@ -7,23 +7,10 @@ municipi: "25056"
 titol: "Alts càrrecs, personal directiu i càrrecs eventuals"
 url: "https://seu-e.cat/ca/web/bovera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
 pagines: 1
-paraules: 306
+paraules: 280
 extraccio: "html"
 motor: "3"
 ---
-Article 8.
- Apartat 1.
- Punt f, h.
-
-ITA 2017:
- Indicador 1, 4, 7, 8, 37.
-
-Article 31.
-
-- Acció i òrgans de govern
-
-- Cartipàs Municipal
-
 RETRIBUCIONS DELS CÀRRECS DE L'AJUNTAMENT
 
 L'alcalde de l’Ajuntament de Granyena de Segarra, exercirà el seu càrrec en règim de dedicació parcial, és a dir una retribució mensual de 524,34 € amb 12 pagues, corresponent a una dedicació del 50%, i en el seu cas, serà donat d’alta al règim corresponent de la Seguretat Social.

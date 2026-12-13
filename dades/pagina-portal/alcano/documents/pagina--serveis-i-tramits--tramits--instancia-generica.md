@@ -7,15 +7,10 @@ municipi: "25010"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
 pagines: 1
-paraules: 126
+paraules: 102
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Organització i gestió administrativa
-
 Què és i per a què serveix?
 
 És un formulari /document normalitzat per presentar qualsevol demanda, tràmit o comunicat de forma genèrica a l'Ajuntament.

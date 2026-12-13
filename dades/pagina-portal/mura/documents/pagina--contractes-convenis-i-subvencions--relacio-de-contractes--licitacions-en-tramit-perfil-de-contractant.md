@@ -7,17 +7,8 @@ municipi: "08139"
 titol: "Licitacions en tràmit (perfil de contractant)"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
 pagines: 1
-paraules: 26
+paraules: 9
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 51, 52, 65, 67.
-
-Article 43.
-
-- Organització i gestió administrativa
-
-- Contractació administrativa
-
 Si voleu més informació podeu seguir el seguent [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/3007935)

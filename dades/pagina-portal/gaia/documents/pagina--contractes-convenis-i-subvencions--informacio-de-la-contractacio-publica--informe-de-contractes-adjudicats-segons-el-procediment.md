@@ -7,7 +7,7 @@ municipi: "08090"
 titol: "Informe de contractes adjudicats segons el procediment"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment"
 pagines: 1
-paraules: 59
+paraules: 61
 extraccio: "html"
 motor: "3"
 ---
@@ -15,7 +15,11 @@ Quins contractes ha adjudicat aquesta administració?
 
 A sota, et facilitem tota la informació sobre:
 
+-
+
 Quins contractes ha signat aquesta administració.
+
+-
 
 Quins tipus de contractes són (obres, servei, subministraments, etc.).
 

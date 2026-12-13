@@ -7,17 +7,10 @@ municipi: "43066"
 titol: "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius"
 url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius"
 pagines: 1
-paraules: 54
+paraules: 42
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 47.
-
-- Organització i gestió administrativa
-
-- Actuacions juridico-administratives
-
 Enllaç [http://cja.gencat.cat/ca/ambits_actuacio/Dictamens/](http://cja.gencat.cat/ca/ambits_actuacio/Dictamens/)
 
 Font Generalitat de Catalunya

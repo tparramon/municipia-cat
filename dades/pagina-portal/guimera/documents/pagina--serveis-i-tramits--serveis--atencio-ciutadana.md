@@ -7,17 +7,10 @@ municipi: "25109"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 77
+paraules: 62
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 Els canals d'accés als serveis de l'Ajuntament de Guimerà són:
 
 - Accés electrònic a través d'Internet: www.seu-e.cat/web/guimera
@@ -30,4 +23,4 @@ Ctra. de Tàrrega, 26 - 25341 Guimerà (l'Urgell)
 
 - Atenció telefònica a través del telèfon: 973 303 038
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2e4f445b405a4f434b405a6e495b47434b5c4f004d4f5a)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c5a4afb0abb1a4a8a0abb185a2b0aca8a0b7a4eba6a4b1)

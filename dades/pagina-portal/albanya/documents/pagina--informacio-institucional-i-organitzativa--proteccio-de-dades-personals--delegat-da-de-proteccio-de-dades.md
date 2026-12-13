@@ -13,7 +13,7 @@ motor: "3"
 ---
 Nom: Servei d'Assistència i Cooperació als Municipis
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#eb9b99849f8e888882848f8e8f8a8f8e98ab8f8f8c82c5888a9f)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5a2a28352e3f393933353e3f3e3b3e3f291a3e3e3d3374393b2e)
 
 Telèfon: 972.18.52.05
 

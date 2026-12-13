@@ -7,7 +7,7 @@ municipi: "17194"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 232
+paraules: 233
 extraccio: "html"
 motor: "3"
 ---
@@ -58,5 +58,7 @@ A continuació tens disponible diversa documentació del pressupost municipal.
 2022
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2022/22/2022220633.pdf)
+
+2021
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2021/29/20212901018.pdf)

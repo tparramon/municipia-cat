@@ -7,7 +7,7 @@ municipi: "08152"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
 pagines: 1
-paraules: 42
+paraules: 44
 extraccio: "html"
 motor: "3"
 ---
@@ -20,3 +20,5 @@ Plaça Sant Jordi, 4
 08787 Orpí (Can Bou)
 
 Tel. 808 01 39 / Fax. 93 808 01 06
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

@@ -7,19 +7,10 @@ municipi: "08139"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
 pagines: 1
-paraules: 289
+paraules: 232
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 5.2 i 6.1 apartats c) d) i e) de la LTC
-
-- Organització i gestió administrativa
-
-- Gestió dels documents i de la informació
-
-- Regulació del sistema de gestió dels documents i la informació
-
 El Quadre de classificació (QdC) és una estructura jeràrquica i lògica que reflecteix les funcions i activitats de l'administració i que permet identificar i agrupar temàticament els documents.
 
 Com puc entendre el quadre de classificació (QdC)? El QdC s'estructura entorn de 13 funcions que fa l'administració. Per tant, si volem localitzar documentació caldrà identificar en quin àmbit del QdC es troba la informació que busquem. Aquestes 13 funcions són:

@@ -7,20 +7,10 @@ municipi: "08139"
 titol: "Estudis d'impacte ambiental i paisatgístic"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic"
 pagines: 1
-paraules: 356
+paraules: 314
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 12, apartats 4 i 5 de la LTC
-
-ITA 2017:
- Indicador 61.
-
-- Urbanisme, obres i mobilitat
-
-- Planejament urbanístic
-
 ESTUDIS D'IMPACTE I INTEGRACIÓ PAISATGÍSTICA
 
 Els estudis d'impacte i integració paisatgística (EIIP) són documents tècnics destinats a considerar les conseqüències que tenen sobre el paisatge alguns projectes i actuacions -en els casos previstos per la normativa vigent-, i a exposar els criteris adoptats per a la seva integració.

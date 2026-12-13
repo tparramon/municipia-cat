@@ -7,12 +7,10 @@ municipi: "08139"
 titol: "Calendari de conservació i règim d'accés documental"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental"
 pagines: 1
-paraules: 273
+paraules: 262
 extraccio: "html"
 motor: "3"
 ---
-- Regulació del sistema de gestió dels documents i la informació
-
 El Calendari de conservació és l'eina de gestió documental que estableix les regles i temps que es conserven els documents en funció del seu valor.
 
 D'acord amb aquests criteris i calendari, els documents poden ser conservats o eliminats. La conservació pot ser permanent o per un període de temps determinat.

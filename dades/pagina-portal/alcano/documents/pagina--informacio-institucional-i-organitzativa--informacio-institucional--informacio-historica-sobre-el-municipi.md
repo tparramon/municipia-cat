@@ -7,17 +7,10 @@ municipi: "25010"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 317
+paraules: 286
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 ## Petita història d'Alcanó
 
 Alcanó és un dels nou pobles que pertanyen administrativament al Segrià però amb essència, història i paisatge garriguencs. De fet, el seu terme sintetitza dues grans tipologies paisatgístiques de la zona: el secà de bancals d'olivera, turons i turonets, marges de pedra seca i cabanes de volta i les planes que s'obren a l'oest comarcal, que amb l'arribada del reg del Segarra-Garrigues i la corresponent concentració parcel·lària, han anat guanyant terreny.

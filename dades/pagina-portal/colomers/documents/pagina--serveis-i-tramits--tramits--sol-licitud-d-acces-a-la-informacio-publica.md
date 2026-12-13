@@ -7,19 +7,10 @@ municipi: "17055"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 pagines: 1
-paraules: 77
+paraules: 48
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 72, 73, 74, 75, 76.
-
-- Organització i gestió administrativa
-
-- Gestió dels documents i de la informació
-
-- Accés a la documentació i la informació
-
 #### Dades de contacte de l'Ajuntament de Colomers:
 
 Adreça: Pl. Vila, 1
@@ -32,7 +23,7 @@ Telèfon: 972 768 066
 
 Fax: 972 768 212
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f899928d968c99959d968cb89b979497959d8a8bd69b998c)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a9c8c3dcc7ddc8c4ccc7dde9cac6c5c6c4ccdbda87cac8dd)
 
 Horari d’atenció al públic:
 

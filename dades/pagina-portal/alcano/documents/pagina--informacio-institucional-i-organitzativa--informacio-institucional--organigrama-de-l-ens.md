@@ -7,17 +7,10 @@ municipi: "25010"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 pagines: 1
-paraules: 1064
+paraules: 1050
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Organització i gestió administrativa
-
-- Estructura administrativa i organigrama
-
 D’acord amb l’article 21.1 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del Règim Local, així com l’article 53.1 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i del règim local de Catalunya, l’alcalde o alcaldessa presideix la corporació i té atribuïdes les següents funcions:
 
 a) Representar l'ajuntament.

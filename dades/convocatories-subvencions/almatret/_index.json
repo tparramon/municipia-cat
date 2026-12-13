@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25020",
+  "nom": "Almatret",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://almatret.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/almatret/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-8a72d6",
+   "titol": "Ajuts econòmics per a l'autoocupació, per afavorir la instal·lació d'activitats econòmiques i per creació de nous llocs de treball al municipi",
+   "data": "2026-11-18",
+   "url": "https://cido.diba.cat/subvencions/22160211",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/173/202617307584.pdf",
+   "fitxer": "documents/CS-2026-8a72d6.md",
+   "pagines": 9,
+   "paraules": 4588,
+   "sha256": "0335230954b8b9a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2026-8c8d49",
+   "titol": "Subvenció per a la rehabilitació i millora de l'aspecte exterior dels immobles del municipi",
+   "data": "2026-02-24",
+   "url": "https://cido.diba.cat/subvencions/21138515",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/37/20263701392.pdf",
+   "fitxer": "documents/CS-2026-8c8d49.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "7074fed7d81f1be1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

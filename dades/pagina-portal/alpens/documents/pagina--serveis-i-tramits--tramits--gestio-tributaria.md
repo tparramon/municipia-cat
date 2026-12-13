@@ -7,17 +7,10 @@ municipi: "08004"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
 pagines: 1
-paraules: 128
+paraules: 90
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 1,8.1 b) i 11.1) de la LTC
-
-- Recursos econòmics i financers
-
-- Gestió tributària
-
 Per a la realització de tràmits telemàtics podeu fer-ho clicant al següent [enllaç](https://orgt.diba.cat/ca/Home/Index).
 
 Podeu consultar les adreces de la xarxa d'oficines clicant en aquest [enllaç](https://orgt.diba.cat/ca/Informacio/Xarxaofi/XarxaofiLlista?idTramit=f1d464fd-f788-4ee5-93c0-2fc89588e03e).

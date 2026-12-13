@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "17121",
+  "nom": "Palau-sator",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.palau-sator.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2023-4b46c2",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-02-24",
+   "url": "https://cido.diba.cat/oposicions/13464677",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204503.pdf",
+   "fitxer": "documents/CP-2023-4b46c2.md",
+   "pagines": 1,
+   "paraules": 253,
+   "sha256": "808335e4e8c17a0b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-8a0e7e",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2023-02-24",
+   "url": "https://cido.diba.cat/oposicions/13464671",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204503.pdf",
+   "fitxer": "documents/CP-2023-8a0e7e.md",
+   "pagines": 1,
+   "paraules": 253,
+   "sha256": "808335e4e8c17a0b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

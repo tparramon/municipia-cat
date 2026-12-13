@@ -13,4 +13,4 @@ motor: "3"
 ---
 Podeu contactar amb nosltres mitjançant el nostre correu electrònic:
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#debfb4abb0aabfb3bbb0aa9eb8b1acbfbabfbabff0bdbfaa)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3f5e554a514b5e525a514b7f59504d5e5b5e5b5e115c5e4b)

@@ -7,19 +7,10 @@ municipi: "43041"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
 pagines: 1
-paraules: 259
+paraules: 202
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 5.2 i 6.1 apartats c) d) i e) de la LTC
-
-- Organització i gestió administrativa
-
-- Gestió dels documents i de la informació
-
-- Regulació del sistema de gestió dels documents i la informació
-
 El dia 30 de novembre de 2020 s'aprova l’adhesió de l'ajuntament de Caseres al model de Quadre de Classificació Municipal del Departament de Cultura de la Generalitat de Catalunya.
 
 El Model de quadre de classificació d'ajuntaments i consells comarcals (QdCAC) aspira a ser una eina que permeti, als ajuntaments i consells comarcals catalans que l'adoptin, el compliment de l'actual normativa en matèria de gestió documental i transparència.

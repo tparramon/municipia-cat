@@ -10,18 +10,18 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
   "total": 139,
   "pagines": 135,
-  "pagines_text": 8,
+  "pagines_text": 9,
   "documents": 4,
   "documents_text": 3,
-  "sense_text": 122,
+  "sense_text": 126,
   "errors": 1,
-  "paraules": 172027,
-  "pagines_pdf": 456
+  "paraules": 172482,
+  "pagines_pdf": 457
  },
  "documents": [
   {
@@ -167,12 +167,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "titol": "Resolucions i decrets",
    "data": null,
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -707,12 +707,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--contractes-programats",
    "titol": "Contractes programats",
    "data": null,
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -876,8 +876,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1506,8 +1506,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1622,12 +1622,12 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
    "titol": "Delegat/da de Protecció de Dades",
    "data": null,
-   "paraules": 0,
+   "paraules": 265,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
   },
   {
    "classe": "pagina",
@@ -1832,12 +1832,12 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
    "titol": "Indicadors de transparència",
    "data": null,
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1967,7 +1967,7 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 329,
+   "paraules": 556,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

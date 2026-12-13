@@ -7,13 +7,10 @@ municipi: "17055"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 523
+paraules: 503
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- Article 37.7 del Reglament (UE) 2016/679 (RGPD), i article: 34 de la Llei orgànica 3/2018 (LOPDGDD)
-
 Delegat de Protecció de Dades :
 
 Diputació de Girona
@@ -22,7 +19,7 @@ C. Pujada de Sant Martí, 5
 
 17004 Girona
 
-e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a7d7d5c8d3c2c4c4cec8c3c2c3c6c3c2d4e7c3c3c0ce89c4c6d3)
+e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c3b3b1acb7a6a0a0aaaca7a6a7a2a7a6b083a7a7a4aaeda0a2b7)
 
 Telf.: 972143005
 

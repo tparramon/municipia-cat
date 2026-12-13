@@ -7,17 +7,10 @@ municipi: "25123"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 35
+paraules: 20
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 Ajuntament de Lladorre
 
 C/ Major, 5 3a planta
@@ -26,4 +19,4 @@ Telèfon: 973623037
 
 Horari d'atenció al públic: de 9:30 a 14:30h
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cbaaa1bea5bfaaa6aea5bf8ba7a7aaafa4b9b9aee5afafa7e5a5aebf)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#89e8e3fce7fde8e4ece7fdc9e5e5e8ede6fbfbeca7edede5a7e7ecfd)

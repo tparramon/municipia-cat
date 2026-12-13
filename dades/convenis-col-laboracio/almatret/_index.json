@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25020",
+  "nom": "Almatret",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "http://almatret.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/almatret/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 7,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-a0ec30",
+   "titol": "Segona Addenda de pròrroga del Conveni entre els ajuntaments d'Aitona, Seròs, la Granja d'Escarp, Soses, Massalcoreig i Almatret regulador de l'intercanvi de validesa intermunicipal dels abonaments de les piscines municipals per al jovent per al 2023.",
+   "data": "2023-07-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1458/2023_11_1458_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1458/2023_11_1458_0.pdf",
+   "fitxer": "documents/CVL-2023-a0ec30.md",
+   "pagines": 2,
+   "paraules": 879,
+   "sha256": "c07060b511c088c0",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-058f40",
+   "titol": "Addenda de pròrroga del Conveni entre els ajuntaments d'Aitona, Seròs, la Granja d'Escarp, Soses, Massalcoreig i Almatret regulador de l'intercanvi de validesa intermunicipal dels abonaments de les piscines municipals per al jovent per al 2022.",
+   "data": "2022-07-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0884/2022_11_0884_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0884/2022_11_0884_0.pdf",
+   "fitxer": "documents/CVL-2022-058f40.md",
+   "pagines": 2,
+   "paraules": 599,
+   "sha256": "1193a594ec33c132",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-78e29f",
+   "titol": "Conveni interadministratiu entre els ajuntaments d'Aitona, Seròs, la Granja d'Escarp, Soses, Massalcoreig i Almatret per al reconeixement de la validesa dels abonaments a les piscines municipals per al jovent.",
+   "data": "2021-07-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1018/2021_11_1018_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1018/2021_11_1018_0.pdf",
+   "fitxer": "documents/CVL-2021-78e29f.md",
+   "pagines": 3,
+   "paraules": 1230,
+   "sha256": "91079d9409075287",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}

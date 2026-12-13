@@ -7,23 +7,10 @@ municipi: "25123"
 titol: "Alts càrrecs, personal directiu i càrrecs eventuals"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
 pagines: 1
-paraules: 340
+paraules: 314
 extraccio: "html"
 motor: "3"
 ---
-Article 8.
- Apartat 1.
- Punt f, h.
-
-ITA 2017:
- Indicador 1, 4, 7, 8, 37.
-
-Article 31.
-
-- Acció i òrgans de govern
-
-- Cartipàs Municipal
-
 RETRIBUCIONS CÀRRECS ELECTES
 
 Mitjançant acord de Ple de 6 de juliol de 2023 es va acordar el règim de dedicacions, retribucions, assistències i indemnitzacions dels càrrecs electes, que està vigent actualment.

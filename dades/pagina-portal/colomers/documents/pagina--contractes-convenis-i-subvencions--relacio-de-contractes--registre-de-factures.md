@@ -7,17 +7,10 @@ municipi: "17055"
 titol: "Registre de factures"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
 pagines: 1
-paraules: 284
+paraules: 256
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
 Relació de factures 2019:
 
 [-Decret aprovació de factures 1-2019](https://www.seu-e.cat/documents/5753460/10091248/Factures+1-2019.docx/7b4defad-0675-4c83-b0fa-5f65089540c8)

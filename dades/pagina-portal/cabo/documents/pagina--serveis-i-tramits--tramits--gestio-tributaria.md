@@ -23,8 +23,10 @@ OAGRTL - Oficina a la Seu d'Urgell : Passeig Joan Brudieu, 18- telèfon- 973 35 
 
 #### Horari
 
-De dilluns a divendres de 09:00 a 14:00
+De dilluns a divendres de 09:00 a 14:00 
+
 
 Festes locals: 20 de gener (Sant Sebastià) i 7 de juliol (Sant Ot)
+
 
 És [Punt d'Informació Cadastral](http://www.catastro.minhac.es/esp/pic.asp) per autorització de la Direcció General del Cadastre.

@@ -7,8 +7,15 @@ municipi: "43141"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 pagines: 1
-paraules: 4
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
+ITA 2017:
+ Indicador 10.
+
+- Organització i gestió administrativa
+
+- Estructura administrativa i organigrama
+
 - [Descarrega Organigrama 2019-2023](https://seu-e.cat/documents/1277457/9710628/Organigrama+2019-2023/4b664719-15b3-414f-bc4e-fcc6e686ee39)

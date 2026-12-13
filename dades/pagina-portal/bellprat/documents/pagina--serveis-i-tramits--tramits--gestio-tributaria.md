@@ -7,7 +7,7 @@ municipi: "08021"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
 pagines: 1
-paraules: 107
+paraules: 108
 extraccio: "html"
 motor: "3"
 ---
@@ -28,3 +28,5 @@ Presencialment o per telèfon
 Si preferiu fer qualsevol consulta i/o pagament personalment, podeu adreçar-vos a qualsevol oficina de gestió tributària reservant cita prèvia o bé trucar per telèfon al 932 029 802.
 
 Consulteu, si voleu, la [xarxa d'oficines](https://orgt.diba.cat/ca/Informacio/Xarxaofi/XarxaofiLlista)
+
+.

@@ -7,17 +7,10 @@ municipi: "08078"
 titol: "Catàleg i cartes de serveis"
 url: "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
 pagines: 1
-paraules: 37
+paraules: 22
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 Consulta el catàleg de serveis i el catàleg de tràmits de l'Ajuntament de l'Espunyola:
 
 - Catàleg de [SERVEIS](https://www.espunyola.cat/serveis-i-tramits/cataleg-de-serveis/)

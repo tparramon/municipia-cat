@@ -7,17 +7,10 @@ municipi: "25010"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
 pagines: 1
-paraules: 113
+paraules: 75
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 1,8.1 b) i 11.1) de la LTC
-
-- Recursos econòmics i financers
-
-- Gestió tributària
-
 Domiciliació de tributs, taxes i preus públics
 
 Pagament dels tributs, taxes i preus públics a través del compte d'una entitat financera.

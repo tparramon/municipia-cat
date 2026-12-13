@@ -17,4 +17,4 @@ Telèfon: 973650773
 
 Fax: 973650773
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a8c9c2ddc6dcc9c5cdc6dce8c4c4c1c5c1c9c6c986ccccc486c6cddc)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c3a2a9b6adb7a2aea6adb783afafaaaeaaa2ada2eda7a7afedada6b7)

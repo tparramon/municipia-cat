@@ -7,17 +7,10 @@ municipi: "25132"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/massoteres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 245
+paraules: 214
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 ## Descripció del Municipi
 
 [Foto ](http://massoteres.ddl.net/fotos/massoteres//historia/foto1.jpg)

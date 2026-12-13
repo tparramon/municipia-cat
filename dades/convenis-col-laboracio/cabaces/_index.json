@@ -1,0 +1,118 @@
+{
+ "municipi": {
+  "ine": "43035",
+  "nom": "Cabacés",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.cabaces.altanet.org"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/cabaces/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 2,
+  "pagines": 25,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2022-c4aae8",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Cabacés.",
+   "data": "2022-02-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3876/2022_11_3876_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3876/2022_11_3876_0.pdf",
+   "fitxer": "documents/CVL-2022-c4aae8.md",
+   "pagines": 11,
+   "paraules": 5098,
+   "sha256": "a514bbf9e8096726",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2022-ee7bea",
+   "titol": "Conveni marc de col·laboració per a l'assistència tècnica en l'àmbit urbanístic i d'enginyeria entre el Consell Comarcal del Priorat i l'Ajuntament de Cabacés.",
+   "data": "2022-01-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3737/2022_11_3737_0.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3737/2022_11_3737_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3737/2022_11_3737_0.pdf: [Errno 28] No space left on device)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-690b44",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Cabacés i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Burgans).",
+   "data": "2021-09-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1514/2021_5_1514_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1514/2021_5_1514_0.pdf",
+   "fitxer": "documents/CVL-2021-690b44.md",
+   "pagines": 7,
+   "paraules": 2885,
+   "sha256": "2f9dc277de311cc7",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-20e2bb",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Cabacés i el Centre de Telecomunicacions i Tecnologies de la Informació (CTTI) de la Generalitat de Catalunya per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE BURGANS).",
+   "data": "2021-09-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1602/2021_5_1602_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1602/2021_5_1602_0.pdf",
+   "fitxer": "documents/CVL-2021-20e2bb.md",
+   "pagines": 7,
+   "paraules": 2662,
+   "sha256": "804a7f3842fda4bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-8d0a82",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Priorat i l'Ajuntament de Cabacés en matèria de serveis socials, altres programes relatius al benestar social i polítiques d'igualtat.",
+   "data": "2021-04-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4090/2021_11_4090_0.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4090/2021_11_4090_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4090/2021_11_4090_0.pdf: [Errno 28] No space left on device)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

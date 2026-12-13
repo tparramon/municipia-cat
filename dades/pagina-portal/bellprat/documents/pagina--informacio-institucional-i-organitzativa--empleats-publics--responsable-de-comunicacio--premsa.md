@@ -7,7 +7,7 @@ municipi: "08021"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
 pagines: 1
-paraules: 51
+paraules: 55
 extraccio: "html"
 motor: "3"
 ---
@@ -20,6 +20,8 @@ Casa de la Vila s/n 43421 Bellprat
 Telèfon: 977882140
 
 Fax: 977881240
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Adreça web: http://www.bellprat.cat
 

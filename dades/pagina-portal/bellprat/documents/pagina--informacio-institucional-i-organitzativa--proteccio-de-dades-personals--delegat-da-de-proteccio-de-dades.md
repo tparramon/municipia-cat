@@ -7,7 +7,7 @@ municipi: "08021"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 16
+paraules: 20
 extraccio: "html"
 motor: "3"
 ---
@@ -20,3 +20,5 @@ Codi postal: 43421
 Població:Bellprat
 
 Telèfon: 977881240
+
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
