@@ -25,7 +25,7 @@ Telèfon: 972 768 066
 
 Fax: 972 768 212
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c9a8a3bca7bda8a4aca7bd89aaa6a5a6a4acbbbae7aaa8bd)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcddd6c9d2c8ddd1d9d2c8fcdfd3d0d3d1d9cecf92dfddc8)
 
 Horari d’atenció al públic:
 

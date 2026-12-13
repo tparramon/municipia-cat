@@ -8,13 +8,17 @@ titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
 data: "2026-12-13"
 pagines: 1
-paraules: 286
+paraules: 300
 extraccio: "html"
 motor: "3"
 ---
+2025
+
 - [Convocatòria Ple Ordinari 24/07/2025](https://seu-e.cat/documents/5753460/19225622/Convocat%C3%B2ria+Ple+27+juliol+2025/a8f7ba46-8f07-4ad7-8880-6bfdd8910026)
 
 - [Convocatòria Ple Extraordinari 24/04/2025](https://seu-e.cat/documents/5753460/19225622/Convocat%C3%B2ria+ple+extraord+24.04.25.docx/5454b437-8f28-445a-b60e-686e03ebbc78)
+
+2024
 
 - [Convocatòria Ple Ordinari 19/12/2024](https://seu-e.cat/documents/5753460/17032333/Convoc.+Ple+Ordinari+desembre.pdf/f5280d06-313d-4668-b502-100d6bca2b60)
 
@@ -33,6 +37,8 @@ motor: "3"
 - [Convocatòria Ple Extraordinari 11/04/2024](https://www.seu-e.cat/documents/5753460/17032333/Convocat%C3%B2ria+Ple+extraordinari+11+de+maig+de+2024/77147ff3-e969-4ebd-a432-8b23a8cd0f4f)
 
 - [Convocatòria Ple Ordinari 15/02/2024](https://www.seu-e.cat/documents/5753460/17032333/Convocat%C3%B2ria+Ple+15.02.2024.docx/f5439c1b-a4e5-4938-adcb-b80972e489da)
+
+2023:
 
 - [Convocatòria Ple 21/12/2023](https://www.seu-e.cat/documents/5753460/16436694/Convocat%C3%B2ria+Ple+21.12.2023.docx/fd64a828-97f8-4304-9b4f-e4daf7f8cdd2)
 
@@ -55,6 +61,8 @@ motor: "3"
 - [Convocatòria Ple Extraordinari 13/04/2023](https://www.seu-e.cat/documents/5753460/16436694/Convocat%C3%B2ria+Ple+extraordiari+13.04.2023.pdf/643bbf08-82eb-4d24-9a2c-6b983e2d68b1)
 
 - [Convocatòria Ple 23/02/2023](https://www.seu-e.cat/documents/5753460/16436694/Convocat%C3%B2ria+Ple+23.02.2023.pdf/9991d4e0-c64d-4eed-b610-5c7a5b51afdb)
+
+2022:
 
 - [Convocatòria Ple 15/12/2022](https://www.seu-e.cat/documents/5753460/13521111/ple+desembre+22.pdf/cc81a9b8-169f-4e93-a5ce-375104a7f337)
 
@@ -96,23 +104,43 @@ motor: "3"
 
 2019:
 
+-
+
 [2019-12-19 Convocatòria Ple](https://www.seu-e.cat/documents/5753460/9647815/Ple+2019-12-19/723d87fb-77e0-42fe-9efa-913c35d5be19)
+
+-
 
 [2019-10-24 Convocatòria Ple](https://www.seu-e.cat/documents/5753460/9647815/Convocat%C3%B2ria+Ple+24-10-2019/f95f82d8-912a-41f0-8911-122bb3d5315e)
 
+-
+
 [2019-10-19 Ple Convocatòria Ple Extraordinari](https://www.seu-e.cat/documents/5753460/9647815/Convocat%C3%B2ria+Ple+Extraordinari+19-10-2019/edd6365a-7697-4633-967e-ed8853724994)
+
+-
 
 [2019-07-25 Convocatòria Ple](http://www.seu-e.cat/documents/5753460/9647815/20190725convocat%C3%B2ria+Ple/173062df-ab88-4388-bb4c-e2edb11bd782)
 
+-
+
 [2019-07-04 Convocatòria Ple](http://www.seu-e.cat/documents/5753460/9647815/Convocat%C3%B2ria+04-07-2019/60479182-7a64-4e32-809c-4f7cb140ba67)
+
+-
 
 [2019-06-13 Convocatòria Ple](http://www.seu-e.cat/documents/5753460/9647815/2019-06-13+Convocat%C3%B2ria.pdf/04063354-3c8e-4fe8-b672-d9dcadf0a2a6)
 
+-
+
 [2019-04-28 Convocatòria Ple](http://www.seu-e.cat/documents/5753460/9647815/2019-04-28+Convocat%C3%B2ria.pdf/15a9fabb-eeb9-4d73-bfb9-8baf139d5bd3)
+
+-
 
 [2019-04-04 Convocatòria Ple Extraordinari](http://www.seu-e.cat/documents/5753460/7785127/2019-04-04+PLE+EXTRAORDINARI+ABRIL/5fc4550d-693c-4568-83ce-8ba1a13a8be4)
 
+-
+
 [2019-04-02 Convocatòria Ple](http://www.seu-e.cat/documents/5753460/9647815/2019-04-02+Convocat%C3%B2ria.pdf/0c63ed5d-43ff-4246-a74c-3b4bf3a3e2de)
+
+-
 
 [2019-03-28 Convocatòria Ple](http://www.seu-e.cat/documents/5753460/9647815/2019-03-28+Convocat%C3%B2ria.pdf/b407f9a4-901c-4701-ac32-3bb62a149f37)
 

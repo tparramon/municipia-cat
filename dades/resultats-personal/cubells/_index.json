@@ -4,7 +4,8 @@
   "nom": "Cubells",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.cubells.cat"
+  "web": "http://www.cubells.cat",
+  "slug_portal": "cubells"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 2,
   "sense_document": 1,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 2,
   "ocr": 0

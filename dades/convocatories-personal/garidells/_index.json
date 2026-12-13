@@ -4,7 +4,8 @@
   "nom": "Garidells",
   "comarca": "Alt Camp",
   "provincia": "Tarragona",
-  "web": "http://www.elsgaridells.cat"
+  "web": "http://www.elsgaridells.cat",
+  "slug_portal": "garidells"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 2,
   "sense_document": 2,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 3,
   "pagines": 2,
   "ocr": 0

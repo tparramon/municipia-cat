@@ -1,0 +1,1436 @@
+---
+id: "AP-2012-dbd7ec"
+tipus: "actes-de-ple"
+municipi: "25100"
+titol: "Acta del Ple extraordinària del 28 de març de 2012"
+data: "2012-03-28"
+font:
+  url: "https://media.seu-e.cat/acteca/2510010007/2012/40376fb9-0c32-4581-9553-91fba7ee53da/ACTA%20DEL%20PLE%20MUNICIPAL.doc"
+  pdf: "https://media.seu-e.cat/acteca/2510010007/2012/40376fb9-0c32-4581-9553-91fba7ee53da/ACTA%20DEL%20PLE%20MUNICIPAL.doc"
+  format: "doc"
+  finestra: null
+  pagines_text: null
+  pagines: null
+  sha256: "e5cbd01aa6ffec64"
+  extraccio: "doc (textutil)"
+---
+
+ACTA DEL PLE MUNICIPAL
+
+IDENTIFICACIÓ
+
+Número: 3/2012
+
+Caràcter: EXTRAORDINÀRIA
+
+CIRCUMSTÀNCIES DE LLOC I DE TEMPS
+
+Lloc: Gósol, saló de sessions de la Casa Consistorial
+
+Dia: 28 de març de 2012
+
+Hora d’inici: 18:00 hores
+
+Hora de finalització: 18:30 hores
+
+RELACIÓ DE MEMBRES CORPORATIUS
+
+Assistents
+
+Grup municipal CIU
+
+Lluís Campmajò i Puig
+
+Gerard Molins Castella
+
+Joan Marcos Mahón
+
+S’excusa
+
+Enric Castella i Castella
+
+Miquel Fortuna Oliva
+
+SECRETARI-INTERVENTOR PER DELEGACIÓ
+
+Ma. Carme Marcos Mahón
+
+QUÒRUM
+
+Es verifica afirmativament el quòrum d’assistència a l’inici de la sessió i es manté durant el seu transcurs.
+
+CRIDA
+
+Primera
+
+ASSUMPTES:
+
+1.- DONACIÓ DE COMPTE AL PLE DE LA REVISIÓ DEL MINISTERI D’HISENDA I ADMINISTRACIONS PÚBLIQUES, DE LA RELACIÓ CERTIFICADA DE TOTES LES OBLIGACIONS PENDENTS DE PAGAMENT, D’ACORD AMB EL REAL DECRETO-LEY 4/2012, DE 24 DE FEBRERO, POR EL QUE SE DETERMINAN OBLIGACIONES DE INFORMACIÓN Y PROCEDIMIENTOS NECESARIOS PARA ESTABLECER UN MECANISMO DE FINANCIACIÓN PARA EL PAGO A LOS PROVEEDORES DE LAS ENTIDADES LOCALES.
+
+Donació de compte al Ple de la revisió del Ministeri d’Hisenda i Administracions Públiques, de la relació certificada de totes les obligacions pendents de pagament, d’acord amb el Real Decreto-ley 4/2012, de 24 de febrero, por el que se determinan obligaciones de información y procedimientos necesarios para establecer un mecanismo de financiación para el pago a los proveedores de las entidades locales.
+
+MOTIVACIÓ
+
+Atès que en BOE Núm. 48 de data 28 de febrer de 2012, es va procedir a dictar el Reial Decret Llei 4/2012, el qual té com a objectiu: habilitar les condicions necessàries per permetre la cancel·lació per les entitats locals de les seves obligacions pendents de pagament amb els seus proveïdors, derivada de la contractació d’obres, subministres i serveis amb data anterior a 1 de gener de 2012. Vist que l’art. 3 del Reial Decret Llei 4/2012, preveu que els ens locals han de remetre, per via telemàtica i firma electrònica, a l’òrgan competent del Ministeri d’Hisenda i Administracions Públiques, amb data límit del dia 15 de març de 2012, una relació certificada de totes les obligacions pendents de pagament que reuneixin els requisits establerts a l’art.2 del mateix Reial Decret Llei.
+
+Atès que la relació certificada, ha de comprendre també les obligacions pendents de pagament corresponents als organismes autònoms i altres ens dependents que pertanyin íntegrament a les entitats locals incloses en l’inventari d’ens del sector públic local regulats pel Reial Decret 111463/2001, de 2 de novembre, pel que s’aprova el reglament de desenvolupament de la llei 18/2001, de 12 de desembre d’estabilitat pressupostària (modificat per la Disposició Addicional tercera punt 3 del Reial Decret Llei 7/2012, de 9 de març, pel que es crea el Fons per al finançament del pagament a proveïdors).
+
+Vist que el punt segon de l’esmentat art.3 del Reial Decret Llei 4/2012, preveu que la relació certificada s’haurà d’expedir per l’interventor, amb l’obligació d’informar al Ple de la Corporació.
+
+Atès la relació certificada de les obligacions pendents de pagament de l’Ajuntament de Gósol, que s’annexa a la present (ANNEX I).
+
+DISPOSICIÓ
+
+El ple de la corporació acorda:
+
+Únic.- INFORMAR al Ple de l’Ajuntament de Gósol, la relació certificada emesa pel secretari i interventor en totes les obligacions pendents de pagament presentades al Ministeri d’Hisenda i Administracions Públiques, en compliment de l’art.3 del Reial Decret Llei 4/2012, de 24 de febrer, pel que es determina l’obligació d’informar i procediments necessaris per establir un mecanisme de finançament pel pagament als proveïdors dels ens locals.
+
+MESURES
+
+INGRESSOS
+
+Per el Futur s’aposta per un increment anual de les taxes del 1% durant 4 anys, (del 2013 al 2016).
+
+DESPESES
+
+Per el futur s’aposta :
+
+Per reduir les despeses corrents un 1% l’any 2013
+
+Entre l’any 2012 a 2013 amortitzar el lloc de treball laboral per jubilació, que suposarà una reducció del 15% de les despeses de personal
+
+El Servei d’escombraries, el gestió el Consell Comarcal del Berguedà, per el què els ingressos i les despeses queden compensades.
+
+L’Alcalde,
+
+Lluís Campmajó i Puig
+
+ANNEX 1
+
+2007001251
+
+B60037561
+
+RIAL, S.L.
+
+358,60
+
+20/09/2007
+
+137
+
+B64017239
+
+CLIMA BERGA
+
+3202,47
+
+05/09/2007
+
+2008000039
+
+B60037561
+
+RIAL,S.L.
+
+2451,96
+
+23/01/2008
+
+2008000053
+
+B60037561
+
+RIAL, S.L.
+
+523,01
+
+30/01/2008
+
+2007001860
+
+B60037561
+
+RIAL, S.L.
+
+53,24
+
+01/02/2008
+
+200733
+
+39332504C
+
+JOSEP PRATDESABA FARGAS
+
+475,81
+
+13/02/2008
+
+8227
+
+A58910001
+
+COMERCIAL PERALBA
+
+147,00
+
+30/07/2008
+
+9150
+
+A58910001
+
+COMERCIAL PERALBA
+
+19,11
+
+20/08/2008
+
+9639
+
+A58910001
+
+COMERCIAL PERALBA
+
+24,78
+
+29/08/2008
+
+8228
+
+A58910001
+
+COMERCIAL PERALBA
+
+297,01
+
+14/10/2008
+
+2619
+
+A58910001
+
+COMERCIAL PERALBA
+
+154,84
+
+24/03/2009
+
+9000382
+
+B59709923
+
+GRAFIQUES MOLINS
+
+9,35
+
+08/05/2009
+
+5247
+
+A58910001
+
+COMERCIAL PERALBA
+
+622,50
+
+27/05/2009
+
+5880
+
+A58910001
+
+COMERCIAL PERALBA
+
+636,65
+
+09/06/2009
+
+4665
+
+A58910001
+
+COMERCIAL PERALBA
+
+460,71
+
+10/06/2009
+
+6571
+
+A58910001
+
+COMERCIAL PERALBA
+
+421,46
+
+25/06/2009
+
+6570
+
+A58910001
+
+COMERCIAL PERALBA
+
+97,03
+
+25/06/2009
+
+6569
+
+A58910001
+
+COMERCIAL PERALBA
+
+340,38
+
+25/06/2009
+
+143
+
+B64017239
+
+CLIMA BERGA
+
+56,84
+
+02/09/2009
+
+142/2009
+
+39294342S
+
+J.Mª GUITART
+
+535,95
+
+14/09/2009
+
+2009000076
+
+A08561524
+
+CONSTRUCCIONS SOLÀ CARDONA,S.A.
+
+19182,07
+
+15/09/2009
+
+2726
+
+39331757D
+
+FERRETERIA ALFRED GARCIA
+
+112,89
+
+14/09/2009
+
+12355
+
+A58910001
+
+COMERCIAL PERALBA
+
+59,39
+
+28/10/2009
+
+11607
+
+A58910001
+
+COMERCIAL PERALBA
+
+22,84
+
+28/10/2009
+
+11608
+
+A58910001
+
+COMERCIAL PERALBA
+
+354,77
+
+28/10/2009
+
+11606
+
+A58910001
+
+COMERCIAL PERALBA
+
+49,08
+
+28/10/2009
+
+1148
+
+F60518156
+
+INFORBER
+
+278,57
+
+24/11/2009
+
+13163
+
+A58910001
+
+COMERCIAL PERALBA
+
+20,87
+
+01/12/2009
+
+15371
+
+A58910001
+
+COMERCIAL PERALBA
+
+164,21
+
+14/01/2010
+
+4352
+
+A58910001
+
+COMERCIAL PERALBA
+
+97,29
+
+28/04/2010
+
+7841
+
+A58910001
+
+COMERCIAL PERALBA
+
+34,51
+
+13/07/2010
+
+7840
+
+A58910001
+
+COMERCIAL PERALBA
+
+75,63
+
+13/07/2010
+
+6160
+
+F60518156
+
+INFORBER
+
+8,50
+
+28/07/2010
+
+8576
+
+A58910001
+
+COMERCIAL PERALBA
+
+20,26
+
+12/08/2010
+
+62/4270-1
+
+A25026717
+
+EIPSA
+
+18080,36
+
+13/08/2010
+
+63/4270-1
+
+A25026717
+
+EIPSA
+
+16792,23
+
+13/08/2010
+
+526001986
+
+B59159400
+
+FONT ELECTRIC
+
+18,27
+
+20/08/2010
+
+201000150
+
+B61930673
+
+SOCADE
+
+5428,00
+
+08/09/2010
+
+201000151
+
+B61930673
+
+SOCADE
+
+5428,00
+
+08/09/2010
+
+201000152
+
+B61930673
+
+SOCADE
+
+5428,00
+
+08/09/2010
+
+201000153
+
+B61930673
+
+SOCADE
+
+5428,00
+
+08/09/2010
+
+201000154
+
+B61930673
+
+SOCADE
+
+5428,00
+
+08/09/2010
+
+10592
+
+A58910001
+
+COMERCIAL PERALBA
+
+105,41
+
+10/09/2010
+
+69/4270-2
+
+A25026717
+
+EIPSA
+
+26171,79
+
+14/09/2010
+
+70/4270-2
+
+A25026717
+
+EIPSA
+
+15355,60
+
+14/09/2010
+
+79/4270-3
+
+A25026717
+
+EIPSA
+
+10.917,50
+
+04/10/2010
+
+80/4270-3
+
+A25026717
+
+EIPSA
+
+9.829,07
+
+04/10/2010
+
+11885
+
+A58910001
+
+COMERCIAL PERALBA
+
+163,55
+
+08/10/2010
+
+125
+
+B-59722991
+
+CONSTRUCCIONS SERRA
+
+10418,78
+
+21/10/2010
+
+12823
+
+A58910001
+
+COMERCIAL PERALBA
+
+8,44
+
+28/10/2010
+
+12822
+
+A58910001
+
+COMERCIAL PERALBA
+
+74,60
+
+28/10/2010
+
+1105240
+
+A08325482
+
+INGESCO
+
+155,76
+
+19/11/2010
+
+14164
+
+A58910001
+
+COMERCIAL PERALBA
+
+36,29
+
+24/11/2010
+
+143
+
+B-59722991
+
+CONSTRUCCIONS SERRA
+
+5097,94
+
+28/11/2010
+
+A4195
+
+B60397742
+
+FERRETERIA SISTACH
+
+89,43
+
+17/12/2010
+
+1249
+
+F60518156
+
+INFORBER
+
+29,90
+
+23/12/2010
+
+A4401
+
+B60397742
+
+FERRETERIA SISTACH,SL
+
+38,75
+
+04/01/2011
+
+16392
+
+A58910001
+
+COMERCIAL PERALBA
+
+5,79
+
+13/01/2011
+
+2100822
+
+39322652N
+
+PINTURES PERALBA
+
+16,65
+
+17/01/2011
+
+2407
+
+78147074C
+
+HOSTAL TRIUET
+
+63,00
+
+17/01/2011
+
+4614
+
+B60397742
+
+FERRETERIA SISTACH
+
+6,63
+
+18/01/2011
+
+A4195
+
+B60397742
+
+FERRETERIA SISTACH
+
+15,72
+
+27/01/2011
+
+1486
+
+A58910001
+
+COMERCIAL PERALBA
+
+1857,44
+
+28/02/2011
+
+11-139
+
+B63466429
+
+MANSER SABADELL
+
+554,21
+
+08/03/2011
+
+11-185
+
+B63466429
+
+MANSER SABADELL
+
+1163,08
+
+18/03/2011
+
+2889
+
+B25248188
+
+TECNITEL
+
+658,82
+
+21/03/2011
+
+A-684
+
+B63851927
+
+VILA PAPELERIA I OFICINA
+
+148,46
+
+28/03/2011
+
+713
+
+B60397742
+
+FERRETERIA SISTACH
+
+39,95
+
+30/03/2011
+
+2874
+
+A58910001
+
+COMERCIAL PERALBA
+
+239,59
+
+30/03/2011
+
+2875
+
+A58910001
+
+COMERCIAL PERALBA
+
+28,36
+
+30/03/2011
+
+2876
+
+A58910001
+
+COMERCIAL PERALBA
+
+75,58
+
+30/03/2011
+
+2877
+
+A58910001
+
+COMERCIAL PERALBA
+
+28,36
+
+30/03/2011
+
+1100117
+
+39337719Z
+
+IMPREMTA BONET
+
+54,98
+
+07/04/2011
+
+A/1.868
+
+B08702938
+
+BUSCALL
+
+318,47
+
+08/04/2011
+
+1
+
+B25320987
+
+FUSTERIA CAMPMAJOR,SL.
+
+20,77
+
+12/04/2011
+
+11-253
+
+B63466429
+
+MANSER SABADELL
+
+1008,90
+
+19/04/2011
+
+78149015Y
+
+RESTAURANT PUXICA
+
+292,03
+
+11/05/2011
+
+5
+
+41075033T
+
+EX. COLELL
+
+2171,20
+
+12/05/2011
+
+41075726A
+
+HOSTAL FRANCISCO
+
+168,00
+
+28/05/2011
+
+41075726A
+
+HOSTAL FRANCISCO
+
+354,00
+
+22/11/2011
+
+41075726A
+
+HOSTAL FRANCISCO
+
+61,60
+
+22/11/2011
+
+546
+
+F60518156
+
+INFORBER
+
+31,00
+
+30/05/2011
+
+1509
+
+B60397742
+
+FERRETERIA SISTACH
+
+1334,06
+
+31/05/2011
+
+39114283T
+
+CAL VERMELL
+
+20,60
+
+08/06/2011
+
+1087
+
+F60518156
+
+INFORBER
+
+1191,80
+
+08/06/2011
+
+A1685
+
+B60397742
+
+FERRETERIA SISTACH
+
+84,71
+
+16/06/2011
+
+6436
+
+A58910001
+
+COMERCIAL PERALBA
+
+220,46
+
+17/06/2011
+
+6435
+
+A58910001
+
+COMERCIAL PERALBA
+
+16,84
+
+23/06/2011
+
+636
+
+F60518156
+
+INFORBER
+
+380,75
+
+23/06/2011
+
+A1866
+
+B60397742
+
+FERRETERIA SISTACH
+
+75,13
+
+30/06/2011
+
+2011/38
+
+77739413B
+
+FUSTERIA EBENISTERIA JOVIGA
+
+12575,50
+
+23/06/2011
+
+2011/42
+
+77739413B
+
+FUSTERIA EBANISTERIA JOVIGA
+
+674,72
+
+05/07/2011
+
+11701
+
+A59087262
+
+MATERIALS CASSERRES
+
+1244,91
+
+08/07/2011
+
+653
+
+G58009408
+
+FUNDACIÓ TORRE DEL PALAU
+
+64,88
+
+12/07/2011
+
+111000480
+
+A58081431
+
+FOTO LUIGI
+
+223,21
+
+12/07/2011
+
+A2081
+
+B60397742
+
+FERRETERIA SISTACH
+
+284,40
+
+13/07/2011
+
+7836
+
+A58910001
+
+COMERCIAL PERALBA
+
+95,65
+
+15/07/2011
+
+3712
+
+39331757D
+
+FERRETERIA ALFRED GARCIA
+
+153,52
+
+21/07/2011
+
+1/110263
+
+A08798852
+
+PASQUINA
+
+6199,53
+
+22/07/2011
+
+8528
+
+A58910001
+
+COMERCIAL PERALBA
+
+69,35
+
+03/08/2011
+
+31/07/2011
+
+33932813Q
+
+ALBERT CANADELL VILALTA FIRA ARTESANA
+
+123,60
+
+04/08/2011
+
+003/11
+
+43408441N
+
+TEXTIL JOVÉ
+
+258,50
+
+09/08/2011
+
+A2502
+
+B60397742
+
+FERRETERIA SISTACH
+
+59,92
+
+18/08/2011
+
+A-2120
+
+B63851927
+
+VILÀ PAPERERIA I OFICINA
+
+134,77
+
+14/09/2011
+
+10400
+
+A58910001
+
+COMERCIAL PERALBA
+
+22,50
+
+15/09/2011
+
+291
+
+A60063914
+
+SISTACH,SA
+
+96,00
+
+16/09/2011
+
+38162477A
+
+CARNISSERIA GUITART
+
+125,67
+
+29/09/2011
+
+38162477A
+
+CRNISSERIA GITART
+
+54,34
+
+29/09/2011
+
+110404
+
+39337719Z
+
+IMPREMTA BONET
+
+206,50
+
+30/09/2011
+
+11128
+
+A58910001
+
+COMERCIAL PERALBA
+
+186,03
+
+04/10/2011
+
+11129
+
+A58910001
+
+COMERCIAL PERALBA
+
+13,94
+
+04/10/2011
+
+39.511.083
+
+B-59446203
+
+CONSTRUCCIONS BERAVI,SL
+
+8238,57
+
+04/10/2011
+
+10/00195
+
+77744363Q
+
+EDUARD SABARTÉS FERNÁNDEZ
+
+1220,45
+
+05/10/2011
+
+115262364
+
+F20025318
+
+ORONA
+
+551,00
+
+13/10/2011
+
+12645
+
+A-59087262
+
+MATERIALS CASSERRES
+
+1168,27
+
+14/10/2011
+
+A-2607
+
+B63851927
+
+VILÀ PAPERERIA I OFICINA
+
+19,18
+
+02/11/2011
+
+12546
+
+A58910001
+
+COMERCIAL PERALBA
+
+35,99
+
+02/11/2011
+
+12547
+
+A58910001
+
+COMERCIAL PERALBA
+
+9,58
+
+02/11/2011
+
+13
+
+41075033T
+
+EXCAVACIONS COLELL
+
+1557,60
+
+08/11/2011
+
+2121
+
+B60397742
+
+SISTACH,SA
+
+35,00
+
+08/11/2011
+
+13021
+
+A-59087262
+
+MATERIALS CASSERRES
+
+454,28
+
+18/11/2011
+
+13280
+
+A58910001
+
+COMERCIAL PERALBA
+
+181,54
+
+18/11/2011
+
+55
+
+33935366Q
+
+FARMÀCIA JOSEFINA COSTA I FORNOLS
+
+19,03
+
+23/11/2011
+
+A3757
+
+B60397742
+
+FERRETERIA SISTACH
+
+22,50
+
+29/11/2011
+
+2011/2372
+
+B60139805
+
+EDITORIAL ALPINA
+
+419,95
+
+29/11/2011
+
+U/416
+
+B62283742
+
+GRUP MOVISCAT CATALUNYA,SL
+
+1180,00
+
+01/12/2011
+
+3540
+
+J61847539
+
+BOIXADER
+
+2267,96
+
+01/12/2011
+
+A/1047
+
+B60775954
+
+JVC JUBERT I VILÀ COMERCIAL
+
+448,16
+
+14/12/2011
+
+13372
+
+A-59087262
+
+MATERIALS CASSERRES
+
+747,67
+
+16/12/2011
+
+M-1106492
+
+B61734224
+
+PLANA FÀBREGA
+
+156,70
+
+22/12/2011
+
+M-1106491
+
+B61734224
+
+PLANA FÀBREGA
+
+245,09
+
+22/12/2011
+
+14790
+
+A58910001
+
+COMERCIAL PERALBA
+
+17,04
+
+22/12/2011
+
+226463,19
+
+Deliberacions: No se’n produeixen
+
+Votació: Sotmesa a votació la proposta d’acord dalt transcrita, s’aprova per majoria simple dels membres consistorials presents.
+
+DECLARACIÓ DE FE PÚBLICA
+
+Ma. Carme Marcos Mahón, secretari interventor , certifico, d’ordre i amb el vistiplau de l’alcalde, Lluís Campmajó i Puig, que el contingut d’aquesta acta reflecteix el seu contingut, al municipi de la meva funció, en la data de la sessió.
+
+Vist i plau,
+
+L’alcalde,
+
+PAGE
+
+PAGE 1
+
+ACTA DEL PLE 3/2012 de 28 de març .
+
+EMBED MSPhotoEd.3

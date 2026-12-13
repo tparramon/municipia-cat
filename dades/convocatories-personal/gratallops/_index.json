@@ -4,7 +4,8 @@
   "nom": "Gratallops",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.gratallops.altanet.org"
+  "web": "http://www.gratallops.altanet.org",
+  "slug_portal": "gratallops"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 1,
   "sense_document": 3,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 3,
   "pagines": 1,
   "ocr": 0

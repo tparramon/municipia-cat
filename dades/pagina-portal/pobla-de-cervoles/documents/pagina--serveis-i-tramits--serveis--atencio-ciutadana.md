@@ -25,6 +25,6 @@ Horari: dilluns a divendres de 09:00h a 14:00h.
 
 - Atenció telefònica a través del telèfon:
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e889829d869c89858d869ca898878a84898b8d9a9e87848d9bc68b899cd79b9d8a828d8b9cd5b88d9c818b81cdabdbcdaadbcddaaeab87869b9d849c89)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#50313a253e24313d353e2410203f323c31333522263f3c35237e3331246f2325323a3533246d003524393339751363751263756216133f3e23253c2431)
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/lapobladecervoles/indicadors-de-transparencia)

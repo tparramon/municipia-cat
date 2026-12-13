@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-
 data: "2022-11-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 496
+paraules: 503
 extraccio: "html"
 motor: "3"
 ---
@@ -21,17 +21,21 @@ C. Pujada de Sant Martí, 5
 
 17004 Girona
 
-e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c3b3b1acb7a6a0a0aaaca7a6a7a2a7a6b083a7a7a4aaeda0a2b7)
+e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a5d5d7cad1c0c6c6cccac1c0c1c4c1c0d6e5c1c1c2cc8bc6c4d1)
 
 Telf.: 972143005
 
 [Certificat d'Adhesió al Pla d'Assistència en Matèria de Protecció de Dades.](https://www.seu-e.cat/documents/5753460/13520917/Certificat.Ple+assist%C3%A8ncia+protecci%C3%B3+dades.pdf/e5a8b213-2f9d-4d02-8c89-6e98cff674ef)
+
+Definició
 
 Tot i no estar inclòs en les definicions del Reglament general de protecció de dades (RGPD), el delegat de protecció de dades es defineix com la persona que, en col·laboració amb el responsable o amb l'encarregat del tractament, s'encarrega de supervisar de manera independent l'aplicació interna i el compliment de les normes de protecció de dades.
 
 Regulació
 
 Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades i pel qual es deroga la Directiva 95/46/CE.
+
+Funcions
 
 Segons l'article 39 de l'RGPD, les funcions del delegat de protecció de dades són, com a mínim, les següents:
 
@@ -58,5 +62,7 @@ De conformitat amb l'article 37.7 del Reglament (UE 2016/679), de 27 d'abril de 
 Dades de contacte DPD
 
 - Servei Direcció: Pujada de Sant Martí 4-5, 17004 Diputació de Girona
+
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 - Telèfon: 972 18 51 38 / 972 14 30 05

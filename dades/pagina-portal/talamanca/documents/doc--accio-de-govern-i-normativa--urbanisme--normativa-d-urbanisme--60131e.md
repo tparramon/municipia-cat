@@ -1,0 +1,100 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--60131e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+municipi: "08277"
+titol: "Usos_globals_sistemes_generals_i_zones"
+url: "https://seu-e.cat/documents/1607611/6683353/Usos_globals_sistemes_generals_i_zones.pdf/6ddd831a-a150-419e-b352-7ff645235e5f"
+pdf: "https://seu-e.cat/documents/1607611/6683353/Usos_globals_sistemes_generals_i_zones.pdf/6ddd831a-a150-419e-b352-7ff645235e5f"
+pagines: 1
+paraules: 239
+extraccio: "ocr"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+I
+
+"P6
+
+409
+
+af
+
+qsT
+
+tr
+
+as
+
+sal
+
+TXo
+
+SISTEMES Ò GENERALS CLAU SE
+VIARI l DE PROTECCIÓ V 55,364
+DE SERVEIS TÈCNICS T 29,450
+DE PARCS 1 JARDINS URBANS P , 3378
+D' EQUIPAMENTS 1 DOTACIONS OE 3,630
+EDIFICIS A PROTEGIR fen)
+ZONES CLAU SET
+l EN SÒL URBÀ
+TONA CASC ANTIC l AMU. I 5513.
+——
+TONA EIXAMPLE 2 12,451
+SUBZONA UNIFAMILIAR ATLLADA TIPUS A 20 0875 i
+SUBZONA UNIFAMILIAR AILLADA TIPUS B l 2b 11,433
+OO SUBTONA PLURIFAMILIAR AlLLADA TIPUS C 2c I ou —J
+ll EN SÒL URBANITZABLE ll
+ZONA RESIDENCIAL DISPERSA 3 13, 402
+EO oi RESIDENCIAL DISPERSA INTENSITAT 1 3a - o 1352
+Es RESIDENCIAL DISPERSA INTENSITAT Z 3b 12, 050
+
+USOS GLOBALS
+
+HM EN SÒL NO URBANITZABLE
+
+—
+
+SL D' ESPECIAL PROTECCIÓ ECOLÒGIC PAISATGISTICA l 2139539
+Us D' ESPECIAL PROTECCIÓ FORESTAL 6 ir 358050
+. - ———
+: pe D' ESPECIAL PROTECCIÓ AGRICOLA 7 ) 264,B08
+SÒL D'AREES ESTRACTIVES 8 l 66,081
+SÒL DE CAMPING EXISTENT Ll log 3,240
+
+——— — ——— - r—— ——b—————
+
+I Generalitat de Catalunya
+DEeanamant de Politica Territorial
+t Obres Públiques
+Comissió d'Urbanisme de Barcelons
+
+APROVAT DEFINITIVAMENT PER LA
+COMISSIÓ D'URBANISME DE BARCELONA
+
+EN SESSIÓ 1 3 MAIG 1998
+LA SECRETARIA
+
+AJUNTAMENT DE 'TALAMANCA
+
+l: MODIFICACIÓ ÒNORMES Ò—SUBSIDIÀRIES
+
+DE 0PLANEJAMENT —DEL — MUNICIPI
+
+USOS GLOBALS
+SISTEMES GENERALS l ZONES
+
+08-29-8904
+
+APROVACIÓ INICIAL
+i GENER 1336
+APROVACIÓ PROVISIONAL
+
+APROVACIÓ DEFINITIVA
+
+ORDENACIÓ
+
+PLANOL NÚM. O- IO l
+
