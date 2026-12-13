@@ -416,9 +416,10 @@ const metode = computed(() => {
           </p>
 
           <p v-else-if="doc.estat === 'duplicat'" class="avis">
-            Aquest document és exactament el mateix que ja tenim transcrit
-            (<span class="mono">{{ doc.dins_de }}</span>). Aquí enllacem la font
-            original per no duplicar el text al repositori.
+            Aquest document és exactament el mateix que
+            <RouterLink :to="`/municipi/${ine}/document/${doc.dins_de}`" class="mono">{{ doc.dins_de }}</RouterLink>,
+            que ja tenim transcrit. Aquí enllacem la font original per no duplicar el text
+            al repositori.
           </p>
 
           <p v-else-if="doc.estat === 'dins-anunci' && !fontDe(doc)" class="avis">
