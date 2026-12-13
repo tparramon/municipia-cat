@@ -9,10 +9,44 @@ url: "https://seu-e.cat/ca/web/santafedelpenedes/govern-obert-i-transparencia/ge
 data: "2026-11-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 53
+paraules: 274
 extraccio: "html"
 motor: "5"
 ---
+Per tal de garantir el dret de la ciutadania a saber com gestiona els diners l’Administració pública, aquesta té l’obligació legal de donar a conèixer els comptes anuals complets i els informes d’auditoria de comptes corresponents.
+
+Què són els comptes anuals?
+
+Són un conjunt de documents que mostren la situació financera d’una entitat durant un any. Inclouen, com a continguts principals:
+
+-
+
+El resum de béns i deutes de l'entitat.
+
+-
+
+El compte de resultats, que indica les despeses i els ingressos que s’han produït durant l'any.
+
+-
+
+Altres informes com l'estat de canvis en el patrimoni net i l'estat de fluxos d'efectiu.
+
+Aquesta informació ajuda a comprendre com l'entitat ha gestionat els seus recursos i quina és la seva situació financera en general.
+
+Què són els informes d’auditoria de comptes? Qui els fa?
+
+-
+
+Són documents en què un òrgan extern verifica els comptes anuals presentats per una administració pública.
+
+Per tal d’emetre els seus informes, l’òrgan encarregat examina quines despeses i ingressos s’han produït i determina, principalment, si aquestes operacions compleixen amb la llei i si s’han fet amb criteris d’eficàcia.
+
+-
+
+A Catalunya, l’òrgan extern que emet els informes d’auditoria de comptes de tot el sector públic és la Sindicatura de Comptes.
+
+En aquest apartat et facilitem els informes d’auditoria de comptes ​​d’aquesta administració/de l’Ajuntament/de la nostra entitat.
+
 [Auditories de comptes de l'Ajuntament de Santa Fe del Penedès.](https://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=082495000&l=ca_ES) Font: Sindicatura de Comptes de Catalunya.
 
 Normativa La norma que obliga les administracions a publicar els comptes anuals i els informes d’auditoria és l’article 11.1.c de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern.

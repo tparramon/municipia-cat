@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/informacio-
 data: "2026-05-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 35
+paraules: 43
 extraccio: "html"
 motor: "5"
 ---
+Aquest Ajuntament no disposa de responsable de comunicació/premsa.
+
 Aquestes funcions les realitza l'Alcalde.
 
 - Nom i cognoms: Manuel González Fuentes

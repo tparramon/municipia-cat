@@ -9,11 +9,15 @@ url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-
 data: "2019-07-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 466
+paraules: 468
 extraccio: "html"
 motor: "3"
 ---
+####
+
 #### RELACIÓ DELS CONVENIS QUE TÉ VIGENTS L'AJUNTAMENT:
+
+####
 
 #### Conveni entre l’Agència Catalana de l’Aigua i l’Ajuntament de Foradada, per l’aplicació del cànon de l’aigua.
 

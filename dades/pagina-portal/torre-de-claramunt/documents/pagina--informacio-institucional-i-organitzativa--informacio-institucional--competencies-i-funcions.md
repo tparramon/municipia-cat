@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia/i
 data: "2026-01-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 575
+paraules: 708
 extraccio: "html"
 motor: "5"
 ---
@@ -17,13 +17,39 @@ La Llei 7/1985 de 2 d’abril (LRBRL) estableix, en el seu redactat actual, que 
 
 Les funcions de l'Ajuntament són les establertes en la normativa vigent, és a dir, en el Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei municipal i de règim local de Catalunya, per la Llei de Bases de Règim Local 7/1985, modificada per la llei 27/2013, de 27 de desembre, de Racionalització i Sostenibilitat, i per la normativa sectorial.
 
+Les competències de les entitats locals són pròpies o atribuïdes per delegació.
+
+Competències pròpies
+
 Les competències pròpies dels municipis només poden ser determinades per llei i s’exerceixen en règim d’autonomia i sota responsabilitat pròpia, atenent sempre la deguda coordinació en la seva programació i execució amb les altres administracions públiques.
 
 D'acord amb el que estableix l'article 25 de la Llei de bases de règim local, l'Ajuntament exercirà com a competències pròpies, en els termes de la legislació de l'Estat i de les comunitats autònomes, les matèries següents:
 
 - Urbanisme: planejament, gestió, execució i disciplina urbanística, protecció i gestió del patrimoni històric, promoció i gestió de l'habitatge de protecció pública amb criteris de sostenibilitat financera y conservació i rehabilitació de l'edificació.
 
+- Medi ambient urbà: en particular, parcs i jardins públics, gestió dels residus sòlids urbans i protecció contra la contaminació acústica, lumínica i atmosfèrica a les zones urbanes.
+
+- Abastament d'aigua potable a domicili i evacuació i tractament d'aigües residuals.
+
+- Infraestructura viària i altres equipaments de la seva titularitat.
+
 - Avaluació i informació de situacions de necessitat social i atenció immediata a persones en situació o risc d'exclusió social.
+
+- Policia local, protecció civil, prevenció i extinció d'incendis.
+
+- Trànsit, estacionament de vehicles i mobilitat. Transport col·lectiu urbà.
+
+- Informació i promoció de l'activitat turística d'interès i àmbit local.
+
+- Fires, proveïments, mercats, llotges i comerç ambulant.
+
+- Protecció de la salubritat pública.
+
+- Cementiris i activitats funeràries.
+
+- Promoció de l'esport i instal·lacions esportives i d'ocupació del temps lliure.
+
+- Promoció de la cultura i equipaments culturals.
 
 - Participació en la vigilància del compliment de l'escolaritat obligatòria i cooperar amb les administracions educatives corresponents en l'obtenció dels solars necessaris per a la construcció de nous centres docents. La conservació, manteniment i vigilància dels edificis de titularitat local destinats a centres públics d'educació infantil, primària o especial.
 

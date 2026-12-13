@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/informacio
 data: "2024-04-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 34
+paraules: 37
 extraccio: "html"
 motor: "3"
 ---
+ÒRGANS DE GOVERN
+
 El Govern i l'administració municipal correspon a l'Ajuntament, integrat per l'Alcalde i els Regidors.
 
 L'organització municipal s'estructura en:

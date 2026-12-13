@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-
 data: "2022-11-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 454
+paraules: 455
 extraccio: "html"
 motor: "3"
 ---
@@ -26,6 +26,8 @@ e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a5d5d7c
 Telf.: 972143005
 
 [Certificat d'Adhesió al Pla d'Assistència en Matèria de Protecció de Dades.](https://www.seu-e.cat/documents/5753460/13520917/Certificat.Ple+assist%C3%A8ncia+protecci%C3%B3+dades.pdf/e5a8b213-2f9d-4d02-8c89-6e98cff674ef)
+
+Definició
 
 Tot i no estar inclòs en les definicions del Reglament general de protecció de dades (RGPD), el delegat de protecció de dades es defineix com la persona que, en col·laboració amb el responsable o amb l'encarregat del tractament, s'encarrega de supervisar de manera independent l'aplicació interna i el compliment de les normes de protecció de dades.
 

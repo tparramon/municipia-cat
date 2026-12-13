@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/contractes-
 data: "2019-07-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 126
+paraules: 127
 extraccio: "html"
 motor: "3"
 ---
+####
+
 A les poblacions de Foradada, Montsonís, Marcovau i Rubió se’ls hi atorga anualment un ajut de 250€ anuals aproximadament.
 
 Ajut econòmic de 200€ a l'Escola Els Planells per la Setmana Cultural.

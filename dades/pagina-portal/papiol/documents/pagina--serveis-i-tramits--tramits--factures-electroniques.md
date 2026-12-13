@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpapiol/govern-obert-i-transparencia/serveis-i-t
 data: "2016-06-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 264
+paraules: 267
 extraccio: "html"
 motor: "5"
 ---
@@ -35,6 +35,8 @@ Av. Generalitat, 7-9
 
 08754 - El Papiol
 
+Barcelona
+
 Quan es dóna resposta:
 
 Podeu fer un seguiment de la tramitació de la vostra factura a través del mateix portal. Feu clic [aquí ](https://efact.eacat.cat/bustia/?emisorId=354)per accedir-hi.
@@ -48,6 +50,8 @@ Normativa relacionada:
 [Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el sector públic ](https://seu-e.cat/cdn-cgi/l/email-protection#7a120e0e0a4055550d0d0d5418151f541f0955180f09191b08551b190e540a120a45131e4738353f573b57484a4b49574b494d4848)
 
 [Llei 11/2007, de 22 de juny, d'accés electrònic dels ciutadans als serveis públics ](http://www.boe.es/buscar/act.php?id=BOE-A-2007-12352)
+
+Més informació:
 
 [Manuals i portals de factura electrònica per conèixer amb detall la facturació electrònica](http://www.aoc.cat/index.php/Inici/SERVEIS/Relacions-amb-la-ciutadania/e.FACT-Empreses/Mes-informacio)
 

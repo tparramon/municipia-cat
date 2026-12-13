@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/alfaradecarles/govern-obert-i-transparencia/infor
 data: "2026-04-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 42
+paraules: 46
 extraccio: "html"
 motor: "5"
 ---
@@ -24,3 +24,7 @@ C. Nou, 4
 43528 Alfara de Carles
 
 977455005
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

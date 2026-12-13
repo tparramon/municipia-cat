@@ -16,17 +16,17 @@
  "resum": {
   "total": 393,
   "pagines": 135,
-  "pagines_text": 13,
+  "pagines_text": 17,
   "documents": 258,
   "documents_text": 255,
-  "sense_text": 122,
+  "sense_text": 118,
   "errors": 2,
-  "paraules": 2186131,
+  "paraules": 2186522,
   "actualitzat": "2026-12-11",
-  "seccions_amb_data": 13,
-  "seccions_antigues": 4,
+  "seccions_amb_data": 16,
+  "seccions_antigues": 7,
   "actualitzat_propi": "2026-11-26",
-  "seccions_propies_amb_data": 11,
+  "seccions_propies_amb_data": 13,
   "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 6904
  },
@@ -216,12 +216,12 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 0,
+   "paraules": 64,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
   },
   {
    "classe": "pagina",
@@ -264,12 +264,12 @@
    "titol": "Registre d'eliminació de documents",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 0,
+   "paraules": 39,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md"
   },
   {
    "classe": "pagina",
@@ -504,12 +504,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 26,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
   },
   {
    "classe": "pagina",
@@ -1480,7 +1480,7 @@
    "titol": "Competències i funcions",
    "data": "2016-09-07",
    "font_ens": "Propi ens",
-   "paraules": 62,
+   "paraules": 151,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2104,12 +2104,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 173,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
   },
   {
    "classe": "pagina",

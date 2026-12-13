@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/info
 data: "2023-12-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 612
+paraules: 615
 extraccio: "html"
 motor: "3"
 ---
@@ -38,6 +38,8 @@ La Junta de Govern Local és un òrgan d'assistència, format per quatre regidor
 Pel que fa als òrgans complementaris:
 
 Les comissions informatives són òrgans d'estudi, informe i consulta sobre els assumptes que seran sotmesos al Ple, i la Comissió Especial de Comptes és l'encarregada d'emetre informe sobre els comptes anuals de l'Ajuntament d'El Pla del Penedès.
+
+ÒRGANS DE GOVERN
 
 L'Alcaldessa-Presidenta: Sra. Dolors Chacon Molina (ERC)
 
