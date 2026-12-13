@@ -1,0 +1,29 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--a47d26"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+municipi: "25163"
+titol: "RLT 2025"
+url: "https://seu-e.cat/documents/709434/0/RLT+2025/bf712fc2-db18-4706-a075-98f1a0bdb3db"
+data: "2025"
+pdf: "https://seu-e.cat/documents/709434/0/RLT+2025/bf712fc2-db18-4706-a075-98f1a0bdb3db"
+pagines: 1
+paraules: 219
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+**RELACIÓ DE LLOCS DE TREBALL EXERCICI 2025** 
+
+|**LLOC**<br>|**DESCRIPC**|**IÓ DEL LLOC**<br>**NÚM.**<br>**PLACE**||**CLA**|**SSIFICACIÓ**||||<br>**CONDICIONS D**|<br>**'ACCÉS**|**EXPERIÈNCIA / FORMACIÓ**|<br>**RETRIBUCIONS**|**DEPARTAMENT**<br>**'**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**NÚM.**|**DENOMINACIÓ**|**FUNCIONS**<br>**S**|**RÈGIM**|**GRUP**<br>**ESCALA**|**SUBESCALA**|**CATEGORIA/CLASSE**|**SITUACIÓ**|**TITULACIÓ**|**FORMA DE PROVISIÓ**|**SISTEMA D'ACCÉS**|<br>**COMPLEMENTÀRIA**|CD<br>**CE (DESCRIPCIÓ)**<br>**CE: IMPORT**|**DADSCRIPCIÓ**|
+||**SERVEIS INTERNS:**|||||||||||||
+|**1**|Secretari - interventor|Assessorament jurídico-<br>tècnic<br>1|Funcionari estatal|A1<br>Habilitació estatal|Secretaria intervenció|Secretari interventor||Llicenciat/graduat|Concurs|Oposició|Funcionari habilitació estatal|30|SECRETARIA INTERVENCIÓ|
+|**2**|Tècnic administratiu|Tramitació administrativa<br>Secretària i altres<br>1|Funcionari|C1<br>Administració General|Gestió|Administratiu||Batxiller, FP II o equivalent|Concurs|Oposició|Administratiu|21<br>765,21|SECRETARIA|
+|**3**|Tècnic administratiu|Tramitació administrativa<br>Intervenció i altres<br>1|Funcionari|C1<br>Administració General|Gestió|Administratiu||Batxiller, FP II o equivalent|Concurs|Oposició|Administratiu|21<br>765,21|INTERVENCIÓ|
+|**4**|Administratiu|Tramitació administrativa<br>Contractació i altres<br>1|Laboral|C2<br>Administració General|Gestió|Aux. Administratiu||FP I o equivalent|Concurs|Oposició|Auxiliar administratiu|14<br>522,8|SERVEIS GENERALS|
+|**5**|Tècnic|Informes urbanístics i<br>altres<br>1|Funcionari|A1<br>Administració General|Tècnic|Tècnic||Llicenciat/graduat|Concurs|Mèrits|Arquitecte administracio local|26<br>780,05|SERVEIS TÈCNICS<br>(Temps parcial)|
+

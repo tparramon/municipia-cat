@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "08170",
+  "nom": "Prats de Rei",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.pratsderei.cat",
+  "slug_portal": "elspratsderei"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/elspratsderei/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-dee56e",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en l'Alcaldia (BOPB 0)",
+   "data": "2025-07-02",
+   "url": "http://bop.diba.cat/anunci/3789244",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3789244",
+   "fitxer": "documents/CT-2025-dee56e.md",
+   "pagines": 2,
+   "paraules": 674,
+   "sha256": "45c4a2e22dec2a14",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15775670"
+  },
+  {
+   "id": "CT-2025-11f383",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-07-02",
+   "url": "http://bop.diba.cat/anunci/3490888",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3490888",
+   "fitxer": "documents/CT-2025-11f383.md",
+   "pagines": 5,
+   "paraules": 1763,
+   "sha256": "300d8be89b7b036a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15775670"
+  },
+  {
+   "id": "CT-2025-0f2b4d",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació i retribucions (BOPB 0)",
+   "data": "2025-05-07",
+   "url": "http://bop.diba.cat/anunci/3765715",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765715",
+   "fitxer": "documents/CT-2025-0f2b4d.md",
+   "pagines": 2,
+   "paraules": 828,
+   "sha256": "0451a9df380c2b27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15775670"
+  },
+  {
+   "id": "CT-2022-8e0669",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2022-09-19",
+   "url": "http://bop.diba.cat/anunci/3303545",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3303545",
+   "fitxer": "documents/CT-2022-8e0669.md",
+   "pagines": 1,
+   "paraules": 258,
+   "sha256": "5edbd0a1adb674fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13964224"
+  }
+ ]
+}

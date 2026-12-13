@@ -33,7 +33,7 @@ Gran Via de Jaume I, 39
 
 [Com arribar](https://maps.google.com/?q=41.962477,2.8124677)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b6c5d3c4c0d3dfc5d5d3d8c2c4d7dac5f6ced7dad9d5d1dfc4d9d8d798d5d7c2)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b0c3d5c2c6d5d9c3d3d5dec4c2d1dcc3f0c8d1dcdfd3d7d9c2dfded19ed3d1c4)
 
 Horari d'atenció al públic:
 
