@@ -1,0 +1,81 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ae3823"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08026"
+titol: "Convocatòria ple ordinari 8 - Setembre 2026"
+url: "https://seu-e.cat/documents/17164264/0/Convocato%C3%B2ria+ple+ordinari+8+-+Setembre+2026.pdf/c10c32ca-caea-4017-b980-fd98009c1446"
+data: "2026"
+pdf: "https://seu-e.cat/documents/17164264/0/Convocato%C3%B2ria+ple+ordinari+8+-+Setembre+2026.pdf/c10c32ca-caea-4017-b980-fd98009c1446"
+pagines: 1
+paraules: 359
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+Núm.: **2026/103** 
+
+DECRET D'ALCALDIA/ DECRET DE PRESIDENCIA (TD01-011): **DEC_ALC _2026/103_Convocatòria PLE-07/09/2026-8_02092026** 
+
+**SIGNAT** 02/09/2026 13:02 
+
+ALTRES DADES 
+
+Codi per a validació: **0118B-E6A2D-3B3EE Pàgina 1 de 1** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Medina Serrahima, Pere, Alcalde, de Ajuntament del Brull. Signat 02/09/2026 13:00 
+
+2.- Verges Tubau, M. Montserrat, Secretària Interventora, de Ajuntament del Brull. Signat 02/09/2026 13:02 
+
+ESTAT 
+
+
+# **EL BRULL** 
+
+Ajuntament 
+
+## **DECRET D’ALCALDIA** 
+
+En exercici de les competències que la Llei 57/2003, de 16 de desembre de mesures per la modernització del govern local, que modifica la llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim Local (art. 21.c), atribueixen a aquesta alcaldia, 
+
+## **RESOLC** 
+
+**Primer.-** Convocar la sessió ordinària de PLE de l’Ajuntament el dia 07 de setembre de 2026 a les 18:00 hores, a Sala de Plens. 
+
+**Segon.-** Els expedients es podran consultar a la secretaria municipal, l’ordre del dia serà el següent: 
+
+## **ORDRE DEL DIA** 
+
+## **A) PART RESOLUTIVA:** 
+
+|**_Nº_**<br>**_d'Ordre_**|**_Punt d'ordre del dia_**|**_Expedient_**|
+|---|---|---|
+|1|Aprovació del'acta dela sessió anterior||
+|2|Delegació competències del pleal’alcaldeenrelacióa l<br>expedientdecontractació: Projecte executiu d’adequació<br>d’espaismunicipals per a casa consistorial|2026/1379/211|
+|3|Aprovació del Compte General del Pressupost, exercici<br>2025.|2026/1640/76|
+
+
+## **B) PART DE CONTROL:** 
+
+- 4 <u><mark>Coneixement dels decrets</mark></u> i <mark>resolucions</mark> <u><mark>dictades per l'alcalde</mark> de</u> <mark>l'última</mark> <u><mark>sessió</mark> 5</u> <mark>Precs</mark> i <u><mark>preguntes</mark></u> 
+
+**Tercer.-** Que la present convocatòria sigui degudament notificada a tots els membres de la Corporació, procedint-se a la seva publicació al tauler d’Anuncis de l’Ajuntament per a general coneixement. 
+
+El Brull a data de signatura electrónica 
+
+L’alcalde Ho certifico La secretària 
+
+## **Signat electrònicament per qui s’indica.** 
+
+Plaça de l'Ajuntament, s/n.  08559 El Brull.  Tel. 938 840 041.  Fax 938 841 054. <u>brull@elbrull.cat.  www.elbrull.cat.  NIF: P0802600G</u>
+

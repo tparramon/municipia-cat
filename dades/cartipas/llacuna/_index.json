@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08104",
+  "nom": "Llacuna",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.ajuntamentlallacuna.cat",
+  "slug_portal": "lallacuna"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/lallacuna/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2025-ea5e13",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2025-02-17",
+   "url": "http://bop.diba.cat/anunci/3733725",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3733725",
+   "fitxer": "documents/CT-2025-ea5e13.md",
+   "pagines": 2,
+   "paraules": 597,
+   "sha256": "26da79b9026fc7c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15851363"
+  },
+  {
+   "id": "CT-2023-78e628",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Alcaldia, tinències d'Alcaldia i regidories (BOPB 0)",
+   "data": "2023-07-28",
+   "url": "http://bop.diba.cat/anunci/3498935",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3498935",
+   "fitxer": "documents/CT-2023-78e628.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "91c28ca6cb85e00c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15851363"
+  }
+ ]
+}

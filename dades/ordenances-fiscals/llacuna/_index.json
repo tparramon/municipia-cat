@@ -1,0 +1,132 @@
+{
+ "municipi": {
+  "ine": "08104",
+  "nom": "Llacuna",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://www.ajuntamentlallacuna.cat",
+  "slug_portal": "lallacuna"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lallacuna/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 93,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-3efffa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-11",
+   "url": "http://bop.diba.cat/anunci/3695663",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695663",
+   "fitxer": "documents/OF-2024-3efffa.md",
+   "pagines": 5,
+   "paraules": 1994,
+   "sha256": "e8fb6a4ba342c878",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383820"
+  },
+  {
+   "id": "OF-2024-70096f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3717054",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717054",
+   "fitxer": "documents/OF-2024-70096f.md",
+   "pagines": 5,
+   "paraules": 1937,
+   "sha256": "85a16bf2c7f0ac08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383820"
+  },
+  {
+   "id": "OF-2025-a38fa3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-10",
+   "url": "http://bop.diba.cat/anunci/3854483",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3854483",
+   "fitxer": "documents/OF-2025-a38fa3.md",
+   "pagines": 4,
+   "paraules": 1125,
+   "sha256": "053453e54169c453",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592618"
+  },
+  {
+   "id": "OF-2025-05a05e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3882056",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882056",
+   "fitxer": "documents/OF-2025-05a05e.md",
+   "pagines": 75,
+   "paraules": 30449,
+   "sha256": "550c604facbebba0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (75 pàgines). S'ha transcrit el que fa referència a Llacuna (pàg. 1–75); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–75",
+   "pagines_text": 75,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592618"
+  },
+  {
+   "id": "OF-2026-0aeacb",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-11",
+   "url": "http://bop.diba.cat/anunci/4012587",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4012587",
+   "fitxer": "documents/OF-2026-0aeacb.md",
+   "pagines": 4,
+   "paraules": 1125,
+   "sha256": "1f44123cc112f4fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22476140"
+  }
+ ]
+}
