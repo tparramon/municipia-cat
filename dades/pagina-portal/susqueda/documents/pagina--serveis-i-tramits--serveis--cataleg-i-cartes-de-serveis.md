@@ -7,22 +7,11 @@ municipi: "17194"
 titol: "Catàleg i cartes de serveis"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
 pagines: 1
-paraules: 224
+paraules: 206
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
-2025
-
 [Consulta els indicadors de seguiment de la carta de serveis a dia 31/12/2025.](https://seu-e.cat/documents/5594529/16522691/AVALUACI%C3%93+CARTA+DE+SERVEIS+2025.pdf/988297aa-08ca-4066-bffa-1d977e8ce0b0)
-
-2024
 
 [Consulta els indicadors de seguiment de la carta de serveis a dia 31/12/2024.](https://www.seu-e.cat/documents/5594529/16522691/AVALUACIO_CARTA_SERVEIS+2024.pdf/ab81c46e-1aa5-422a-90ad-56c32cb03b37)
 
@@ -49,7 +38,5 @@ L'actual carta regula els següents serveis:
 - Servei d’atenció a les persones: serveis social
 
 [Consulta el document aquí.](https://www.seu-e.cat/documents/5594529/16522691/CARTA+SERVEIS.pdf/b20346b7-4191-4db4-a0af-88b9cb64c09c)
-
-2019
 
 L'Ajuntament de Susqueda ja va fer un primer pas l'any 2019 aprovant al [ple municipal del dia 22 de març de 2019](https://media.seu-e.cat/acteca/1719460009/2019/2e9514fe-587f-4724-8770-5ad66be64fff/ACTA_2_PLE_ORDINARI_PRORROGAT_22.03.2019.pdf) una primera carta de serveis i compromisos davant la ciutadania. Aquest document recollia, de manera clara i concisa, els serveis que es presten des de l'Ajuntament i els compromisos de qualitat.

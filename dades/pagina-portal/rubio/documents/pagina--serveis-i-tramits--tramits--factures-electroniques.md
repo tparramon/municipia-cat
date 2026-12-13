@@ -7,17 +7,10 @@ municipi: "08185"
 titol: "Factures electròniques"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques"
 pagines: 1
-paraules: 496
+paraules: 457
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 1,8.1 b) i 11.1) de la LTC
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
 Lliurament de Factures electròniques
 
 L'EFACT és la plataforma de recepció de factures electròniques que l'Ajuntament de Rubió posa a disposició dels seus preveidors.

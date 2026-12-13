@@ -7,13 +7,11 @@ municipi: "25222"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 pagines: 1
-paraules: 29
+paraules: 27
 extraccio: "html"
 motor: "3"
 ---
 Àngel Villarte Canes
-
-Regidor,
 
 Partit Polític: Convergència i Unió (CiU)
 
@@ -26,5 +24,3 @@ Regidora,
 Partit Polític: Convergència i Unió (CiU)
 
 Antoni Fàbrega Mijana
-
-Regidor,

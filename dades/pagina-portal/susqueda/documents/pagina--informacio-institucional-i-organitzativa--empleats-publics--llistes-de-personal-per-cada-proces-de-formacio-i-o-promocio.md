@@ -7,10 +7,8 @@ municipi: "17194"
 titol: "Llistes de personal per cada procés de formació i/o promoció"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio"
 pagines: 1
-paraules: 34
+paraules: 33
 extraccio: "html"
 motor: "3"
 ---
-2025
-
 En aquests moments l'Ajuntament de Susqueda no té cap procés obert de formació i/o promoció interna. En el moment que se'n obri algun es publicarà en aquest espai juntament amb la llista d'aspirants.

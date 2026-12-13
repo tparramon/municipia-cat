@@ -7,17 +7,10 @@ municipi: "08176"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 799
+paraules: 768
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 Pujalt era l'extrem de la marca o frontera del [comtat de Berga](https://ca.wikipedia.org/wiki/Comtat_de_Berga), que venia de [Portell (Sant Ramon)](https://ca.wikipedia.org/wiki/Portell_(Sant_Ramon)) i [Guspí](https://ca.wikipedia.org/w/index.php?title=Gusp%C3%AD&action=edit&redlink=1) i arribava fins a Pujalt i [Gàver](https://ca.wikipedia.org/wiki/G%C3%A0ver). Aquesta marca es va fundar entre el [1001](https://ca.wikipedia.org/wiki/1001) i el [1035](https://ca.wikipedia.org/wiki/1035) i era propietat directa de la casa comtal de Cerdanya-Berga. Aquesta tenia el castell de Pujalt infeudat als Cervera, igual que el veí castell de Sant Esteve o de [Castellfollit](https://ca.wikipedia.org/wiki/Castellfollit_de_Riubreg%C3%B3s) i els de Gàver i [Estaràs](https://ca.wikipedia.org/wiki/Estar%C3%A0s), que també formaven part d'aquella marca del comtat berguedà. Sota els [Cervera](https://ca.wikipedia.org/wiki/Cervera) hi havia uns tercers senyors, que en tenien la castlania i la defensa directa; eren els cavallers cognomenats Pujalt, els quals tenien també dominis vers [Montmaneu](https://ca.wikipedia.org/wiki/Montmaneu) i [la Panadella](https://ca.wikipedia.org/wiki/La_Panadella) i la castlania de [l'Espelt](https://ca.wikipedia.org/wiki/L%27Espelt) ([Òdena](https://ca.wikipedia.org/wiki/%C3%92dena)). La família Pujalt és coneguda i documentada entre el [1135](https://ca.wikipedia.org/wiki/1135) i el [1310](https://ca.wikipedia.org/wiki/1310).
 
 El [1251](https://ca.wikipedia.org/wiki/1251) el rei [Jaume I](https://ca.wikipedia.org/wiki/Jaume_I), que tenia l'alt domini de Pujalt, com a successor dels antics [comtes de Cerdanya](https://ca.wikipedia.org/wiki/Comtat_de_Cerdanya), va obtenir per permuta de Sibil·la de Cervera, casada amb [Guillem Ramon de Montcada](https://ca.wikipedia.org/wiki/Guillem_Ramon_de_Montcada), el domini que fins aleshores hi havien tingut els Cervera. El rei tingué des d'aleshores el domini directe del castell, com es veu per un privilegi del [1314](https://ca.wikipedia.org/wiki/1314) concedit als habitants de Pujalt.

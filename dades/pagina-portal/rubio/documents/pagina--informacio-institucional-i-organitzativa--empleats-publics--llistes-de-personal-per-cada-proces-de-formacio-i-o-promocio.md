@@ -7,12 +7,8 @@ municipi: "08185"
 titol: "Llistes de personal per cada procés de formació i/o promoció"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio"
 pagines: 1
-paraules: 18
+paraules: 2
 extraccio: "html"
 motor: "3"
 ---
-La informació relativa a aquest apartat es troba en fase d'elaboració de continguts.
-
-Disculpeu les molèsties.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

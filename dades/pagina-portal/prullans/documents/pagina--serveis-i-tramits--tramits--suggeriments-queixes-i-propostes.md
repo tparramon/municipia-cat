@@ -11,4 +11,4 @@ paraules: 2
 extraccio: "html"
 motor: "3"
 ---
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ea8b809f849e8b878f849eaa9a989f86868b8499c48e8e86c4848f9e)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#abcac1dec5dfcac6cec5dfebdbd9dec7c7cac5d885cfcfc785c5cedf)

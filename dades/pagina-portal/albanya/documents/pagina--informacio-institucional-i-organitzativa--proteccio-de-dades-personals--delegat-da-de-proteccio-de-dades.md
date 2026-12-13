@@ -7,14 +7,8 @@ municipi: "17003"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/albanya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 22
+paraules: 4
 extraccio: "html"
 motor: "3"
 ---
-Nom: Servei d'Assistència i Cooperació als Municipis
-
 Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5a2a28352e3f393933353e3f3e3b3e3f291a3e3e3d3374393b2e)
-
-Telèfon: 972.18.52.05
-
-Adreça: Pujada de Sant Martí, 4-5 CP 17004 Girona

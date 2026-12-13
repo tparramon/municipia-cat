@@ -10,18 +10,18 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
   "total": 136,
   "pagines": 135,
-  "pagines_text": 2,
+  "pagines_text": 1,
   "documents": 1,
   "documents_text": 1,
-  "sense_text": 125,
+  "sense_text": 134,
   "errors": 0,
-  "paraules": 22217,
-  "pagines_pdf": 53
+  "paraules": 21851,
+  "pagines_pdf": 52
  },
  "documents": [
   {
@@ -167,12 +167,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "titol": "Resolucions i decrets",
    "data": null,
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -707,12 +707,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--contractes-programats",
    "titol": "Contractes programats",
    "data": null,
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -876,8 +876,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1386,8 +1386,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1476,8 +1476,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1506,8 +1506,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1521,8 +1521,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1832,12 +1832,12 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
    "titol": "Indicadors de transparència",
    "data": null,
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 329,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

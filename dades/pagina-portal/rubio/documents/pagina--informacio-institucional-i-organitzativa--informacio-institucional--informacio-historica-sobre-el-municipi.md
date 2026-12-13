@@ -7,17 +7,10 @@ municipi: "08185"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 1188
+paraules: 1157
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 # Història
 
 ## Un passat prehistòric

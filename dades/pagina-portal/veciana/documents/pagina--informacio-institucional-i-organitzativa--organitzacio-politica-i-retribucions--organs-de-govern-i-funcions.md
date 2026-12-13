@@ -7,12 +7,10 @@ municipi: "08297"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 pagines: 1
-paraules: 76
+paraules: 75
 extraccio: "html"
 motor: "3"
 ---
-Alcaldia
-
 Regidor d'Urbanisme, Cultura, Festes i la resta de responsabilitats no delegades.
 
 Regidor responsable del nucli de Veciana.

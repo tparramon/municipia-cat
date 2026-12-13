@@ -7,7 +7,7 @@ municipi: "17194"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
 pagines: 1
-paraules: 233
+paraules: 230
 extraccio: "html"
 motor: "3"
 ---
@@ -43,11 +43,7 @@ A continuació tens disponible diversa documentació del pressupost municipal.
 
 [Anuncis d'aprovació del pressupost](https://cido.diba.cat/normativa_local/20727945/pressupost-i-plantilla-per-a-lany-2026-ajuntament-de-susqueda)
 
-2025
-
 [Anuncis d'aprovació del pressupost](https://cido.diba.cat/normativa_local/18665019/pressupost-i-plantilla-per-a-lany-2025-ajuntament-de-susqueda)
-
-2024
 
 [Anuncis d'aprovació del pressupost](https://cido.diba.cat/normativa_local/16669914/pressupost-i-plantilla-per-a-lany-2024-ajuntament-de-susqueda)
 
@@ -58,7 +54,5 @@ A continuació tens disponible diversa documentació del pressupost municipal.
 2022
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2022/22/2022220633.pdf)
-
-2021
 
 [Anunci d'aprovació definitiva del pressupost](https://ssl4.ddgi.cat/bopV1/pdf/2021/29/20212901018.pdf)

@@ -15,13 +15,13 @@
  "resum": {
   "total": 141,
   "pagines": 135,
-  "pagines_text": 24,
+  "pagines_text": 22,
   "documents": 6,
   "documents_text": 6,
-  "sense_text": 111,
+  "sense_text": 113,
   "errors": 0,
-  "paraules": 46846,
-  "pagines_pdf": 176
+  "paraules": 46463,
+  "pagines_pdf": 174
  },
  "documents": [
   {
@@ -1382,7 +1382,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
    "titol": "Competències i funcions",
    "data": null,
-   "paraules": 626,
+   "paraules": 441,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1577,7 +1577,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals",
    "titol": "Grups polítics/municipals",
    "data": null,
-   "paraules": 33,
+   "paraules": 26,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1982,12 +1982,12 @@
    "id": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
    "titol": "Gestió tributària",
    "data": null,
-   "paraules": 18,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--gestio-tributaria.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

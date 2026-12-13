@@ -7,17 +7,10 @@ municipi: "08277"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
 pagines: 1
-paraules: 138
+paraules: 107
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 # Comunicació
 
 En aquest apartat trobareu accés directe als butlletins informatius publicats per l'Ajuntament de Talamanca, així com també a les diferents xarxes socials amb presencia institucional. També podeu subscriure-us al butlletí digital, que rebreu cada divendres a les vostres bústies de correu electrònic.

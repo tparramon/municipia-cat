@@ -7,51 +7,10 @@ municipi: "08277"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
 pagines: 1
-paraules: 241
+paraules: 13
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 5.2 i 6.1 apartats c) d) i e) de la LTC
-
-- Organització i gestió administrativa
-
-- Gestió dels documents i de la informació
-
-- Regulació del sistema de gestió dels documents i la informació
-
-El Quadre de classificació (QdC) és una estructura jeràrquica i lògica que reflecteix les funcions i activitats de l'administració i que permet identificar i agrupar temàticament els documents.
-
-Com puc entendre el quadre de classificació (QdC)? El QdC s'estructura entorn de 13 funcions que fa l'administració. Per tant, si volem localitzar documentació caldrà identificar en quin àmbit del QdC es troba la informació que busquem. Aquestes 13 funcions són:
-
-- Acció i òrgans de govern
-
-- Organització i gestió administrativa
-
-- Personal
-
-- Patrimoni
-
-- Recursos econòmics i financers
-
-- Urbanisme, obres i mobilitat
-
-- Sostenibilitat i medi ambient
-
-- Ordenació i promoció de l'activitat econòmica
-
-- Població i eleccions
-
-- Serveis culturals, de l'esport i el lleure
-
-- Serveis per a l'educació
-
-- Serveis per al benestar i la salut
-
-- Seguretat i protecció ciutadana
-
-A tall d'exemple, si busqueu documentació relativa a la contratació, la trobareu a la funció Organització i gestió administrativa. No dubteu a demanar informació al vostre ajuntament si teniu dubtes sobre on trobar la informació.
-
 Entreu en aquest enllaç hi trobareu les dades de Talamanca.
 
 [Quadre de Classificació](https://dadesobertes.diba.cat/datasets/quadres-de-classificacio-documental-dels-arxius-municipals)

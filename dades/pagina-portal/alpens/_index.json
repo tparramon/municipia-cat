@@ -15,13 +15,13 @@
  "resum": {
   "total": 141,
   "pagines": 135,
-  "pagines_text": 9,
+  "pagines_text": 8,
   "documents": 6,
   "documents_text": 6,
-  "sense_text": 126,
+  "sense_text": 127,
   "errors": 0,
-  "paraules": 22314,
-  "pagines_pdf": 81
+  "paraules": 22053,
+  "pagines_pdf": 80
  },
  "documents": [
   {
@@ -1382,7 +1382,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
    "titol": "Competències i funcions",
    "data": null,
-   "paraules": 1192,
+   "paraules": 1104,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

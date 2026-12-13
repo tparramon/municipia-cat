@@ -7,7 +7,7 @@ municipi: "08095"
 titol: "Tipus impositius"
 url: "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius"
 pagines: 1
-paraules: 639
+paraules: 638
 extraccio: "html"
 motor: "3"
 ---
@@ -68,8 +68,6 @@ Deute tributari: 112,00 x 1,6 = 179,20 €
 [Tràmit d’autoliquidació IVTM](https://orgt.diba.cat/ca/TramitsPagaments/AutoliquidacioIVTM/autoliqvehinici?idTramit=abb13f87-8b9c-4b44-97a2-f6dd9e7c0611)
 
 IAE (Impost sobre Activitats Econòmiques)
-
-Normativa
 
 - Articles 78 al 91 del text refós de la Llei reguladora de les Hisendes Locals, aprovat per Reial Decret Legislatiu 2/2004, de 5 de març (TRLRHL).
 

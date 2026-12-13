@@ -7,7 +7,7 @@ municipi: "25109"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 pagines: 1
-paraules: 70
+paraules: 66
 extraccio: "html"
 motor: "3"
 ---
@@ -30,8 +30,6 @@ Josep Roselló Minguell
 Miquel Florensa Roca
 
 Marc Corbella Mota
-
-COMISSIÓ ESPECIAL DE COMPTES
 
 Composició de l’actual Comissió Especial de Comptes de l’Ajuntament de Guimerà.
 

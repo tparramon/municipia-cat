@@ -1,0 +1,16 @@
+---
+id: "pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "gestio-economica/pressupost/pressupost/despeses-classificacio-economica"
+municipi: "25006"
+titol: "Despeses: classificació econòmica"
+url: "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica"
+pagines: 1
+paraules: 11
+extraccio: "html"
+motor: "3"
+---
+[Atenció ciutadana](https://seu-e.cat/ca/web/albages/atencio-ciutadana)
+
+Les diverses formes de contactar amb el teu ajuntament

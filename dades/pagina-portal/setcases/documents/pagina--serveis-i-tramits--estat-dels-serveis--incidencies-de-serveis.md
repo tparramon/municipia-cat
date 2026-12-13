@@ -7,17 +7,10 @@ municipi: "17192"
 titol: "Incidències de serveis"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
 pagines: 1
-paraules: 108
+paraules: 89
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 29.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 #### Incidències dels serveis
 
 Els canals per on l'Ajuntament de Setcases comunicarà les incidències dels serveis municipals seran els següents:
@@ -35,8 +28,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

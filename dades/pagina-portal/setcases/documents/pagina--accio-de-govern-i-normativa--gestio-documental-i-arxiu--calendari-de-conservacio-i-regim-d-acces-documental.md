@@ -7,12 +7,10 @@ municipi: "17192"
 titol: "Calendari de conservació i règim d'accés documental"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental"
 pagines: 1
-paraules: 513
+paraules: 498
 extraccio: "html"
 motor: "3"
 ---
-- Regulació del sistema de gestió dels documents i la informació
-
 #### Què és el calendari de conservació i règim d’accés documental?
 
 De conformitat amb l’art. 7.1 del Decret 13/2008, de 22 de gener, sobre accés, avaluació i tria de documents, tots les documents públics, independentment del suport en què es produeixen, han de ser objecte d’avaluació.
@@ -52,8 +50,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

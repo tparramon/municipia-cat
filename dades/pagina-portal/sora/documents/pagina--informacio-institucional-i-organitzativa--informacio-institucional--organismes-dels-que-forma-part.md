@@ -7,17 +7,10 @@ municipi: "08272"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
 pagines: 1
-paraules: 49
+paraules: 33
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 39.
-
-- Acció i òrgans de govern
-
-- Creació, participació i dissolució d'organismes
-
 INFORMACIÓ ADDICIONAL
 
 - Agrupació de funcions de secretaria des de Novembre de 2025 amb l'Ajuntament de Copons (Anoia)

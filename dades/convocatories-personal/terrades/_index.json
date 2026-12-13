@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17196",
+  "nom": "Terrades",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.terrades.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/terrades/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 23,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CP-2026-13c070",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2026-12-07",
+   "url": "https://cido.diba.cat/oposicions/22561934",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010225.pdf",
+   "fitxer": "documents/CP-2026-13c070.md",
+   "pagines": 20,
+   "paraules": 7587,
+   "sha256": "1becb31ac2dab495",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2024-51effe",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-08-26",
+   "url": "https://cido.diba.cat/oposicions/17967698",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/163/202416307475.pdf",
+   "fitxer": "documents/CP-2024-51effe.md",
+   "pagines": 1,
+   "paraules": 528,
+   "sha256": "1fe4667ad86281b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CP-2023-b06860",
+   "titol": "1 plaça d'Agutzil",
+   "data": "2023-01-09",
+   "url": "https://cido.diba.cat/oposicions/13572024",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304877.pdf",
+   "fitxer": "documents/CP-2023-b06860.md",
+   "pagines": 2,
+   "paraules": 876,
+   "sha256": "6d657af650b43e63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  }
+ ]
+}

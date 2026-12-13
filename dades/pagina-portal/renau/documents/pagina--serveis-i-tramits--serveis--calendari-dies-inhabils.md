@@ -7,15 +7,8 @@ municipi: "43122"
 titol: "Calendari dies inhàbils"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils"
 pagines: 1
-paraules: 46
+paraules: 10
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en Lei 39/15 i 40/15
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 - [Descarrega Festes generals i locals a Catalunya. Renau 2022](https://seu-e.cat/documents/2872209/14890864/Festes+generals+i+locals+a+Catalunya.+Renau+2022/ccd59cfb-a364-4790-ac44-10ebddd2a6f9)

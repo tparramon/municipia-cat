@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17087",
+  "nom": "Juià",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.juia.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/juia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CT-2026-9e8b8d",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2026-11-25",
+   "url": "https://cido.diba.cat/normativa_local/15888078",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/148/202314806408.pdf",
+   "fitxer": "documents/CT-2026-9e8b8d.md",
+   "pagines": 2,
+   "paraules": 925,
+   "sha256": "19b030bc057a007a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2021-78da26",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2021-02-03",
+   "url": "https://cido.diba.cat/normativa_local/9135615",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/151/201915106303.pdf",
+   "fitxer": "documents/CT-2021-78da26.md",
+   "pagines": 2,
+   "paraules": 385,
+   "sha256": "cd02915ba19396cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "CT-2017-62cf5a",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2017-05-09",
+   "url": "https://cido.diba.cat/normativa_local/6150194",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/150/201515007992.pdf",
+   "fitxer": "documents/CT-2017-62cf5a.md",
+   "pagines": 1,
+   "paraules": 298,
+   "sha256": "b29e5a52e85f7b77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

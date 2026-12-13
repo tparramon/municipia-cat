@@ -7,19 +7,10 @@ municipi: "17192"
 titol: "Quadre de classificació documental"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental"
 pagines: 1
-paraules: 257
+paraules: 196
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 5.2 i 6.1 apartats c) d) i e) de la LTC
-
-- Organització i gestió administrativa
-
-- Gestió dels documents i de la informació
-
-- Regulació del sistema de gestió dels documents i la informació
-
 El Quadre de Classificació (QdC) és l’instrument on es fonamenta el sistema de gestió dels documents de l’Ajuntament de Setcases. Ens permet:
 
 - Classificar les agrupacions documentals per identificar, tractar i localitzar un document o un expedient.
@@ -43,8 +34,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

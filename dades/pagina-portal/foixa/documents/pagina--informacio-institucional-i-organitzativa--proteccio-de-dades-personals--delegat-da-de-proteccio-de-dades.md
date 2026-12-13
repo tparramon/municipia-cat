@@ -7,16 +7,10 @@ municipi: "17068"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/foixa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 29
+paraules: 11
 extraccio: "html"
 motor: "3"
 ---
 CONTACTE DEL DELEGAT DE PROTECCIÓ DE DADES
 
-Nom: Servei d'Assistència i Cooperació als Municipis
-
 Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bececcd1cadbddddd7d1dadbdadfdadbcdfedadad9d790dddfca)
-
-Telèfon: 972.18.52.05
-
-Adreça: Pujada de Sant Martí, 4-5 CP 17004 Girona

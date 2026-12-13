@@ -15,13 +15,13 @@
  "resum": {
   "total": 139,
   "pagines": 135,
-  "pagines_text": 10,
+  "pagines_text": 9,
   "documents": 4,
   "documents_text": 3,
-  "sense_text": 125,
+  "sense_text": 126,
   "errors": 1,
-  "paraules": 151080,
-  "pagines_pdf": 276
+  "paraules": 149476,
+  "pagines_pdf": 275
  },
  "documents": [
   {
@@ -512,12 +512,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
    "titol": "Convenis urbanístics",
    "data": null,
-   "paraules": 1,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -932,7 +932,7 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
    "titol": "Inventari general del patrimoni",
    "data": null,
-   "paraules": 611,
+   "paraules": 351,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1457,7 +1457,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
    "titol": "Organigrama de l'ens",
    "data": null,
-   "paraules": 183,
+   "paraules": 52,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1592,7 +1592,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
    "titol": "Òrgans de govern i funcions",
    "data": null,
-   "paraules": 1463,
+   "paraules": 251,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

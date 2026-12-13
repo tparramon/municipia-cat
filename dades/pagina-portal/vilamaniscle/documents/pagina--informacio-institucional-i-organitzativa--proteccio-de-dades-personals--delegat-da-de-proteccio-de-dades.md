@@ -7,14 +7,8 @@ municipi: "17227"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/vilamaniscle/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 22
+paraules: 4
 extraccio: "html"
 motor: "3"
 ---
-Nom: Servei d'Assistència i Cooperació als Municipis
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3444465b405157575d5b50515055505147745050535d1a575540)
-
-Telèfon: 972.18.52.05
-
-Adreça: Pujada de Sant Martí, 4-5 CP 17004 Girona
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8dfdffe2f9e8eeeee4e2e9e8e9ece9e8fecde9e9eae4a3eeecf9)

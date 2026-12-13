@@ -7,15 +7,10 @@ municipi: "08272"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
 pagines: 1
-paraules: 38
+paraules: 14
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Organització i gestió administrativa
-
 ACCÉS INSTÀNCIA GENÈRICA
 
 [INSTÀNCIA GENÈRICA TELEMÀTICA - CLICAR](https://seu-e.cat/ca/web/sora/tramits-i-gestions/-/tramits/tramit/13910544?p_auth=jmd2dHO8)

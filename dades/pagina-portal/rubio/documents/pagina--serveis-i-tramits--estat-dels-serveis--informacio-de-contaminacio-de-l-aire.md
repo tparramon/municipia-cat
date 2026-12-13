@@ -7,18 +7,8 @@ municipi: "08185"
 titol: "Informació de la contaminació de l'aire"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/informacio-de-contaminacio-de-l-aire"
 pagines: 1
-paraules: 42
+paraules: 2
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 12 de la LTC
-
-ITA 2017:
- Indicador 61.
-
-- Sostenibilitat i medi ambient
-
-- Control de la salubritat
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

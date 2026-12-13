@@ -7,7 +7,7 @@ municipi: "08139"
 titol: "Auditories de comptes"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes"
 pagines: 1
-paraules: 258
+paraules: 253
 extraccio: "html"
 motor: "3"
 ---
@@ -17,15 +17,9 @@ Què són els comptes anuals?
 
 Són un conjunt de documents que mostren la situació financera d’una entitat durant un any. Inclouen, com a continguts principals:
 
--
-
 El resum de béns i deutes de l'entitat.
 
--
-
 El compte de resultats, que indica les despeses i els ingressos que s’han produït durant l'any.
-
--
 
 Altres informes com l'estat de canvis en el patrimoni net i l'estat de fluxos d'efectiu.
 
@@ -33,13 +27,9 @@ Aquesta informació ajuda a comprendre com l'entitat ha gestionat els seus recur
 
 Què són els informes d’auditoria de comptes? Qui els fa?
 
--
-
 Són documents en què un òrgan extern verifica els comptes anuals presentats per una administració pública.
 
 Per tal d’emetre els seus informes, l’òrgan encarregat examina quines despeses i ingressos s’han produït i determina, principalment, si aquestes operacions compleixen amb la llei i si s’han fet amb criteris d’eficàcia.
-
--
 
 A Catalunya, l’òrgan extern que emet els informes d’auditoria de comptes de tot el sector públic és la Sindicatura de Comptes.
 

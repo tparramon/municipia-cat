@@ -7,17 +7,10 @@ municipi: "08272"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
 pagines: 1
-paraules: 89
+paraules: 58
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 ACTIVITATS SORA
 
 5 de gener: Cavalcada de Reis

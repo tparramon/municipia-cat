@@ -7,15 +7,8 @@ municipi: "08185"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
 pagines: 1
-paraules: 33
+paraules: 2
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

@@ -7,7 +7,7 @@ municipi: "17055"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 503
+paraules: 497
 extraccio: "html"
 motor: "3"
 ---
@@ -32,8 +32,6 @@ Tot i no estar inclòs en les definicions del Reglament general de protecció de
 Regulació
 
 Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades i pel qual es deroga la Directiva 95/46/CE.
-
-Funcions
 
 Segons l'article 39 de l'RGPD, les funcions del delegat de protecció de dades són, com a mínim, les següents:
 
@@ -60,7 +58,5 @@ De conformitat amb l'article 37.7 del Reglament (UE 2016/679), de 27 d'abril de 
 Dades de contacte DPD
 
 - Servei Direcció: Pujada de Sant Martí 4-5, 17004 Diputació de Girona
-
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 - Telèfon: 972 18 51 38 / 972 14 30 05

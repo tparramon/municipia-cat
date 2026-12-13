@@ -7,12 +7,8 @@ municipi: "08080"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
 pagines: 1
-paraules: 49
+paraules: 23
 extraccio: "html"
 motor: "3"
 ---
 Actualment (14/04/2025) l'Ajuntament de Fígols no té funcionaris habilitats per realitzar les funcions contemplades als articles 12.3 i 27.1 de la Llei 39/2015:
-
-- Realització de còpies autèntiques (quan no es facin per actuació administrativa automatitzada).
-
-- Assistència en l’ús dels mitjans electrònics als interessats no obligats a utilitzar-los.

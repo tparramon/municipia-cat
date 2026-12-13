@@ -7,13 +7,11 @@ municipi: "25218"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/tarres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 pagines: 1
-paraules: 57
+paraules: 52
 extraccio: "html"
 motor: "3"
 ---
 RAMON ARBÓS PALAU
-
-Alcalde President
 
 MARIA TERESA ROYO MARTÍNEZ
 
@@ -23,19 +21,13 @@ MARIA TERESA ROYO MARTÍNEZ
 
 RAMON VALLVERDÚ ARBÓS
 
-Regidor
-
 Àrea: Obres i Urbanisme.
 
 ROSA MARIA ARBÓS PALAU
 
-Regidora
-
 Àrea: Assumpte Socials
 
 ANNA BARDINA MARTIN
-
-Regidora
 
 Àrea: Joventut, Festes i Esports..
 

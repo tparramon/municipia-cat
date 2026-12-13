@@ -7,24 +7,13 @@ municipi: "17192"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 pagines: 1
-paraules: 204
+paraules: 183
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Organització i gestió administrativa
-
-- Estructura administrativa i organigrama
-
 ## ALCALDIA
 
-ALCALDE
-
 JOAN CASADEVALL CASTELLÀ
-
-Alcalde President
 
 Membre d'equip de govern
 
@@ -58,37 +47,37 @@ Secretaria-Intervenció
 
 Secretària-interventora: Lluís Muñoz LLoret
 
-972 13 60 89 | [l](https://seu-e.cat/cdn-cgi/l/email-protection#432931362a39033b222f2c20242a312c2d226d202237)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+972 13 60 89 | [l](https://seu-e.cat/cdn-cgi/l/email-protection#4b21393e22310b332a2724282c223924252a65282a3f)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Atenció Ciutadana / Padró d'Habitants / Registre Civil / Serveis de secretaria
 
 Pilar Palomeras
 
-972 13 60 89 |[info@s](https://seu-e.cat/cdn-cgi/l/email-protection#b9d0d7dfd6f9d4d6d5d5d697dad8cd)etcases.cat
+972 13 60 89 |[info@s](https://seu-e.cat/cdn-cgi/l/email-protection#92fbfcf4fdd2fffdfefefdbcf1f3e6)etcases.cat
 
 Atenció Ciutadana / Padró d'Habitants / Comptabilitat / Subvencions / Àrea cultural
 
 Meritxell Coll
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#cda4a3aba28da0a2a1a1a2e3aeacb9)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#10797e767f507d7f7c7c7f3e737164)@setcses.cat
 
 Àrea d’Urbanisme, Planejament i Habitatge:
 
 Tècnic: Joan Alonso
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#c0a9aea6af80adafacacafeea3a1b4)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#91f8fff7fed1fcfefdfdfebff2f0e5)@setcses.cat
 
 Àrea de Brigada Municipal
 
 Brigada: Ioan Heres / David
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#a4cdcac2cbe4c9cbc8c8cb8ac7c5d0)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#99f0f7fff6d9f4f6f5f5f6b7faf8ed)@setcses.cat
 
 Àrea de Serveis Socials
 
 Tècnica: Marta Ferrando
 
-972 71 58 39 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a2d1c0c3d196e2d0cbd2cdcecec7d18cc1c3d6)
+972 71 58 39 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2d5e4f4c5e196d5f445d424141485e034e4c59)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
 
@@ -99,8 +88,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

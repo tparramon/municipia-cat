@@ -7,7 +7,7 @@ municipi: "08297"
 titol: "Sol·licitud d'accés a la informació pública"
 url: "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
 pagines: 1
-paraules: 749
+paraules: 747
 extraccio: "html"
 motor: "3"
 ---
@@ -63,6 +63,4 @@ Per correu postal
 
 A l'adreça de les oficines municipals: Plaça de Ramon Servitje, s/n 08289 Veciana
 
-Per internet
-
-Per correu electrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#493f2c2a20282728093f2c2a20282728672a283d) o bé completant la instància que s’adjunta a continuació.
+Per correu electrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3a4c5f59535b545b7a4c5f59535b545b14595b4e) o bé completant la instància que s’adjunta a continuació.

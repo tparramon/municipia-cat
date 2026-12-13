@@ -7,7 +7,7 @@ municipi: "17192"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
 pagines: 1
-paraules: 67
+paraules: 63
 extraccio: "html"
 motor: "3"
 ---
@@ -26,8 +26,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

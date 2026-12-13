@@ -10,7 +10,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
   "total": 135,
@@ -18,9 +18,9 @@
   "pagines_text": 108,
   "documents": 0,
   "documents_text": 0,
-  "sense_text": 0,
+  "sense_text": 27,
   "errors": 0,
-  "paraules": 1334,
+  "paraules": 1318,
   "pagines_pdf": 108
  },
  "documents": [
@@ -81,8 +81,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -141,8 +141,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -156,8 +156,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -201,8 +201,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -216,8 +216,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -231,8 +231,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -246,8 +246,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -261,8 +261,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -291,8 +291,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -321,8 +321,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -546,8 +546,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -561,8 +561,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -621,8 +621,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -696,8 +696,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -801,8 +801,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1221,8 +1221,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1311,8 +1311,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1371,8 +1371,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1506,8 +1506,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1521,8 +1521,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1776,8 +1776,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1791,8 +1791,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1806,8 +1806,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1821,8 +1821,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1836,8 +1836,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1851,8 +1851,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1971,8 +1971,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1982,7 +1982,7 @@
    "id": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
    "titol": "Gestió tributària",
    "data": null,
-   "paraules": 36,
+   "paraules": 20,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",

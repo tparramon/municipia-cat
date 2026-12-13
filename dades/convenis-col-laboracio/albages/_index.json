@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "25006",
+  "nom": "Albagés",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://albages.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-06b5b9",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de l'Albagés, per a la implantació del primer cicle de l'educació infantil a l'escola rural Mare de Déu de Montserrat - ZER Vall de l'Aranyó, amb codi 25000146.",
+   "data": "2023-04-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0773/2023_5_0773_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0773/2023_5_0773_0.pdf",
+   "fitxer": "documents/CVL-2023-06b5b9.md",
+   "pagines": 5,
+   "paraules": 2259,
+   "sha256": "9bbc135a7f1ed2be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2020-afd244",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de L'Albagés, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a L'Albagés en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1146/2020_5_1146_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1146/2020_5_1146_0.pdf",
+   "fitxer": "documents/CVL-2020-afd244.md",
+   "pagines": 8,
+   "paraules": 4274,
+   "sha256": "ec8abfe36a462e32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  }
+ ]
+}

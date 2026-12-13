@@ -7,7 +7,7 @@ municipi: "17192"
 titol: "Avaluacions de les polítiques públiques"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques"
 pagines: 1
-paraules: 51
+paraules: 47
 extraccio: "html"
 motor: "3"
 ---
@@ -24,8 +24,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

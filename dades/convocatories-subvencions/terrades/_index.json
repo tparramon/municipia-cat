@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17196",
+  "nom": "Terrades",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.terrades.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/terrades/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-2cad46",
+   "titol": "Subvenció del transport públic",
+   "data": "2026-12-09",
+   "url": "https://cido.diba.cat/subvencions/22165939",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/234/2025234011164.pdf",
+   "fitxer": "documents/CS-2026-2cad46.md",
+   "pagines": 4,
+   "paraules": 1222,
+   "sha256": "6c6e7ae6aba17546",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2026-892949",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-05-19",
+   "url": "https://cido.diba.cat/subvencions/21605459",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/94/20269403986.pdf",
+   "fitxer": "documents/CS-2026-892949.md",
+   "pagines": 4,
+   "paraules": 1014,
+   "sha256": "25c88a8af14b244e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2025-c0c076",
+   "titol": "Subvenció del transport públic",
+   "data": "2025-12-11",
+   "url": "https://cido.diba.cat/subvencions/20756415",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/234/2025234011164.pdf",
+   "fitxer": "documents/CS-2025-c0c076.md",
+   "pagines": 4,
+   "paraules": 1222,
+   "sha256": "6c6e7ae6aba17546",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  }
+ ]
+}

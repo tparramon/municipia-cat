@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "17084",
+  "nom": "Isòvol",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.isovol.cat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/isovol/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2021-76fffc",
+   "titol": "Conveni de cessió gratuïta d'ús de desfibril·ladors i gestió de la seva xarxa a favor de l'Ajuntament d'Isòvol.",
+   "data": "2021-08-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3658/2021_11_3658_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3658/2021_11_3658_0.pdf",
+   "fitxer": "documents/CVL-2021-76fffc.md",
+   "pagines": 9,
+   "paraules": 3755,
+   "sha256": "067f7de7542e4e24",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "25126",
+  "nom": "Llavorsí",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "http://www.llavorsi.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/llavorsi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2022-7a29a4",
+   "titol": "Subvencions en espècie en forma d'un tram mensual d'energia elèctrica gratuïta als habitatges amb veïns dels nuclis agregats",
+   "data": "2022-02-25",
+   "url": "https://cido.diba.cat/subvencions/8031412",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2019-b0eee7",
+   "titol": "II Concurs de cartells del concurs de gossos d'atura de Llavorsí, any 2019",
+   "data": "2019-07-17",
+   "url": "https://cido.diba.cat/subvencions/8800790",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/8800790 (http://llavorsi.ddl.net/fotos/llavorsi//noticies/BASES_CONCURS.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2018-a05fc9",
+   "titol": "I Concurs de cartells del concurs de gossos d'atura de Llavorsí, any 2018",
+   "data": "2018-05-15",
+   "url": "https://cido.diba.cat/subvencions/7813514",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/7813514 (http://llavorsi.ddl.net/fotos/llavorsi//noticies/Bases_Concurs_Cartell_Gossos_d_Atura_2018.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

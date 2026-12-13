@@ -7,7 +7,7 @@ municipi: "25179"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
 pagines: 1
-paraules: 198
+paraules: 196
 extraccio: "html"
 motor: "3"
 ---
@@ -80,8 +80,6 @@ Sistema de provisió: Indefinit
 Grup: C1
 
 Requisits:Graduat escolar/ ESO/ Formació professional/equivalent
-
-Jornada: Parcial
 
 Situació plaça: ocupada
 

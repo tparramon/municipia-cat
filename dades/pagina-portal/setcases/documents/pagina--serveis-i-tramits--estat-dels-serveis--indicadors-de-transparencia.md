@@ -7,7 +7,7 @@ municipi: "17192"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 pagines: 1
-paraules: 63
+paraules: 58
 extraccio: "html"
 motor: "3"
 ---
@@ -16,8 +16,6 @@ motor: "3"
 #### Altres Indicadors de transparència:
 
 - [Informe anual del Síndic de Greuges.](https://www.sindic.cat/ca/page.asp?id=356)
-
--
 
 Avaluació del compliment normatiu en matèria de transparència 2024: EXCEL.
 
@@ -32,8 +30,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

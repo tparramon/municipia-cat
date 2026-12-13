@@ -7,19 +7,10 @@ municipi: "17192"
 titol: "Compte general"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general"
 pagines: 1
-paraules: 429
+paraules: 404
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 43.
-
-- Recursos econòmics i financers
-
-- Gestió del pressupost
-
-- Compte general i liquidació del pressupost
-
 # [SINDICATURA DE COMPTES](https://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=171925000&l=ca_ES)
 
 [Informació dels comptes generals tramitats a la Sindicatura de Comptes de Catalunya:](https://expedients.sindicatura.cat/VerEnteLiferayCG.php?Codigo=171925000&l=ca_ES)
@@ -108,8 +99,6 @@ ITA 2017:
 
 ### TRAMESA DEL COMPTE GENERAL DE LES CORPORACIONS LOCALS - EXERCICI 2022:
 
--
-
 D’acord amb la disposició addicional sisena de la Llei 26/2009, de 23 de desembre, de mesures fiscals, financeres i administratives, es fa publicitat a la seu electrònica de l’Ajuntament de Setcases de l’informe 36/2023, relatiu al seguiment de les recomanacions dels informes del Compte general de les corporacions locals, exercicis 2004-2022.
 
 L’informe s’ha publicat també a la pàgina web de la Sindicatura de Comptes de Catalunya. ([www.sindicatura.cat](https://www.sindicatura.cat/)).
@@ -129,8 +118,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

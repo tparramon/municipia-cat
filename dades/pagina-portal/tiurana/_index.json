@@ -10,7 +10,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
   "total": 135,
@@ -18,9 +18,9 @@
   "pagines_text": 5,
   "documents": 0,
   "documents_text": 0,
-  "sense_text": 120,
+  "sense_text": 130,
   "errors": 0,
-  "paraules": 1146,
+  "paraules": 1074,
   "pagines_pdf": 5
  },
  "documents": [
@@ -167,12 +167,12 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "titol": "Resolucions i decrets",
    "data": null,
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -707,12 +707,12 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--contractes-programats",
    "titol": "Contractes programats",
    "data": null,
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -876,8 +876,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1142,7 +1142,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
    "titol": "Codi de conducta dels alts càrrecs i de bon govern",
    "data": null,
-   "paraules": 44,
+   "paraules": 39,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1371,8 +1371,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1386,8 +1386,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1457,7 +1457,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
    "titol": "Organigrama de l'ens",
    "data": null,
-   "paraules": 29,
+   "paraules": 27,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1476,8 +1476,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1506,8 +1506,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1521,8 +1521,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1532,7 +1532,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": null,
-   "paraules": 88,
+   "paraules": 66,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1592,7 +1592,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
    "titol": "Òrgans de govern i funcions",
    "data": null,
-   "paraules": 31,
+   "paraules": 25,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1832,12 +1832,12 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
    "titol": "Indicadors de transparència",
    "data": null,
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1971,8 +1971,8 @@
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "buida",
-   "motiu": "La pagina del portal no publica cap text propi."
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

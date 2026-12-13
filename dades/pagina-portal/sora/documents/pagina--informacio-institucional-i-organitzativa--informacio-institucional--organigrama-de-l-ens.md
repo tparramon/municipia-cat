@@ -7,19 +7,10 @@ municipi: "08272"
 titol: "Organigrama de l'ens"
 url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
 pagines: 1
-paraules: 1097
+paraules: 1076
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 10.
-
-- Organització i gestió administrativa
-
-- Estructura administrativa i organigrama
-
-- Josep Maria Isern Casaramona – alcalde
-
 Correspon a l’alcalde la direcció política i institucional de l’Ajuntament de Sora, així com la representació màxima de la corporació municipal davant la ciutadania, les administracions públiques, les entitats i qualsevol altre organisme públic o privat. Li correspon impulsar, coordinar i supervisar l’acció de govern municipal, vetllant pel compliment del programa de govern i per la defensa dels interessos generals del municipi.
 
 Exerceix la direcció superior de l’administració municipal i la prefectura del personal, sens perjudici de les competències atribuïdes al Ple i a altres òrgans municipals. També li correspon convocar i presidir les sessions del Ple, dirigir els debats, executar els acords adoptats pels òrgans col·legiats i dictar decrets i resolucions dins l’àmbit de les seves competències.

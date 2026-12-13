@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "17084",
+  "nom": "Isòvol",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.isovol.cat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/isovol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2008-67a142",
+   "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obra pública i Plec de clàusules per a contractes de serveis, subministraments, altres contractes administratius i privats",
+   "data": "2008-11-24",
+   "url": "https://cido.diba.cat/contractacio/2319325",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2008_11_20081124_BOPG_20081124_056_056.pdf",
+   "fitxer": "documents/PC-2008-67a142.md",
+   "pagines": 1,
+   "paraules": 604,
+   "sha256": "09aeca98175cfafb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

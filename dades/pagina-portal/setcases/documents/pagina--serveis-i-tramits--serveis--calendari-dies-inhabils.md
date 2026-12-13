@@ -7,17 +7,10 @@ municipi: "17192"
 titol: "Calendari dies inhàbils"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils"
 pagines: 1
-paraules: 110
+paraules: 70
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en Lei 39/15 i 40/15
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 Els dies 24 i 31 de desembre, l’Ajuntament romandrà tancat per a l’atenció al públic.
 
 Els tràmits es podran continuar fent online a través de la Seu Electrònica de l’Ajuntament de Setcases.
@@ -33,8 +26,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

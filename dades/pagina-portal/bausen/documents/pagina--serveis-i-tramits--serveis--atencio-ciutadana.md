@@ -7,7 +7,7 @@ municipi: "25045"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 96
+paraules: 88
 extraccio: "html"
 motor: "3"
 ---
@@ -32,8 +32,6 @@ Passeig de la llibertat, 16.
 Horari: dde Dilluns a Divendres de 10:00h a 12:00h.
 
 - Atenció telefònica de l'Ajuntament: 973641801
-
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)
 

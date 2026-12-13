@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "25006",
+  "nom": "Albagés",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://albages.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2015-428d88",
+   "titol": "Ordenança municipal de subvencions destinades a l'adquisició de llibres de text adreçada a escolars d'ensenyament primari",
+   "data": "2015-03-17",
+   "url": "https://cido.diba.cat/subvencions/33512",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_10_20091022_BOPL_20091022_031_031.pdf",
+   "fitxer": "documents/CS-2015-428d88.md",
+   "pagines": 1,
+   "paraules": 1048,
+   "sha256": "35c040c22b30ad4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

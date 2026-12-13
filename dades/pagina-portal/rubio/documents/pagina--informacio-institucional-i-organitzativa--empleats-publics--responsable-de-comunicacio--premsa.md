@@ -7,17 +7,10 @@ municipi: "08185"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
 pagines: 1
-paraules: 50
+paraules: 19
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 Sandra Aymerich
 
 Adreça: Plaça de l'Ajuntament, s/n. 08719 Rubió

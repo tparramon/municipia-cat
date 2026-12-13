@@ -7,17 +7,10 @@ municipi: "17192"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
 pagines: 1
-paraules: 102
+paraules: 60
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 1,8.1 b) i 11.1) de la LTC
-
-- Recursos econòmics i financers
-
-- Gestió tributària
-
 #### Consorci Servei Recaptació del Ripollès
 
 C/ Progrés, 22 - 17500 Ripoll
@@ -35,8 +28,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

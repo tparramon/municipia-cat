@@ -15,4 +15,4 @@ L'Ajuntament no disposa de cap tècnic responsable de comunicació/premsa.
 
 La difusió de les informacions municipals es desenvolupa a través de la pàgina web i amb l'emissió de notes de premsa.
 
-Per qualsevol consulta relacionada amb premsa, comunicació i atenció als mitjans us podeu posar en contacte amb l'Alcalde, al telèfon 93 809 00 55. També podeu enviar un correu electrònic a l'adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#91e7f4f2f8f0fff0d1e7f4f2f8f0fff0bff2f0e5).
+Per qualsevol consulta relacionada amb premsa, comunicació i atenció als mitjans us podeu posar en contacte amb l'Alcalde, al telèfon 93 809 00 55. També podeu enviar un correu electrònic a l'adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e29487818b838c83a29487818b838c83cc818396).

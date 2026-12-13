@@ -7,12 +7,8 @@ municipi: "08185"
 titol: "Informe de contractes adjudicats segons el procediment"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment"
 pagines: 1
-paraules: 18
+paraules: 2
 extraccio: "html"
 motor: "3"
 ---
-La informació relativa a aquest apartat es troba en fase d'elaboració de continguts.
-
-Disculpeu les molèsties.
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

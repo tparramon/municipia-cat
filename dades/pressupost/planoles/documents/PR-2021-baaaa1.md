@@ -1,0 +1,40 @@
+---
+id: "PR-2021-baaaa1"
+tipus: "pressupost"
+municipi: "17134"
+titol: "Pressupost i plantilla per a l'any 2020"
+data: "2021-05-24"
+font:
+  url: "https://cido.diba.cat/normativa_local/9426329"
+  pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2019/222/201922209128.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "ab8b7a2b855a37b0"
+  extraccio: "text-natiu"
+---
+
+<!-- pàgina 1 -->
+
+**Pàg. 122** 
+
+**Núm. 222 – 20 de novembre de 2019** 
+
+# núm. 9128 
+
+## **AJUntAment de PLAnOLes** 
+
+_Anunci d’exposició pública del pressupost general i la plantilla de personal per al 2020_ 
+
+aprovat inicialment pel Plenari d’aquest ajuntament, en sessió celebrada el dia 11 de novembre de 2019, el Pressupost General d’aquesta entitat per al 2020, juntament amb les seves bases d’execució, s’exposa al públic a la Secretaria d’aquest ajuntament durant 15 dies hàbils, dins els quals qualsevol persona interessada podrà examinar i presentar-hi en contra i davant del Ple, les reclamacions que estimi convenients tal com disposa l’article 169 del reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprovà el Text refós de la Llei reguladora de les hisendes locals. 
+
+També en la mateixa data, i en compliment d’allò que assenyala l’article 283 del DL 2/2003, de 28 d’abril, pel qual s’aprovà el Text refós de la Llei municipal i de règim local de Catalunya, en concordança amb els articles 25 a 32 del Decret 214/1990, de 30 de juliol, pel qual s’aprovà el reglament del personal al servei de les entitats locals, el plenari ha aprovat la Plantilla que comprèn tots els llocs de treball degudament classificats reservats a funcionaris, personal laboral i personal temporal per l’any 2020, la qual cosa s’exposa al  públic pel termini de 20 dies, a fi i efecte que les persones interessades puguin presentar les al·legacions i reclamacions que estimin pertinents. 
+
+en el cas que no sigui presentada cap reclamació, el Pressupost General i la Plantilla es consideraran definitivament aprovats sense necessitat d’adoptar cap altre acord. en cas contrari el Ple disposarà del termini d’un mes per resoldre-les. 
+
+Planoles, 15 de novembre de 2019 
+
+David Verge Folia alcalde 
+
+**Administració Local** Ajuntaments

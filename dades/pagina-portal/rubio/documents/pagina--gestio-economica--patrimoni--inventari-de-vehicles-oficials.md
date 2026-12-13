@@ -7,18 +7,8 @@ municipi: "08185"
 titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 pagines: 1
-paraules: 46
+paraules: 2
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles 1.1.a), 1.2, 8.1.b) i f), 11.1, 13.1 de la LTC
-
-ITA 2017:
- Indicador 13.
-
-- Patrimoni
-
-- Administració de béns i drets
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

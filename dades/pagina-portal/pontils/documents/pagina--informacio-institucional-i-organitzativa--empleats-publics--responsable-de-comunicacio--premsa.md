@@ -7,15 +7,8 @@ municipi: "43141"
 titol: "Responsable de comunicació/premsa"
 url: "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa"
 pagines: 1
-paraules: 49
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 Aquest Ajuntament no disposa de responsable de comunicació. Aquestes funcions les realitza la Sra. Alcaldessa Sara Janer Ferrando.

@@ -25,4 +25,4 @@ Horari: dilluns a divendres de 09:00h a 15:00h. Dijous de 17:00h a 19:30h
 
 - Atenció telefònica a través del telèfon: 973661762
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#31505b445f45505c545f457142545f4554435055501f525045)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c4a5aeb1aab0a5a9a1aab084b7a1aab0a1b6a5a0a5eaa7a5b0)

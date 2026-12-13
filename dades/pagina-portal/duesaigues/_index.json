@@ -15,13 +15,13 @@
  "resum": {
   "total": 153,
   "pagines": 135,
-  "pagines_text": 14,
+  "pagines_text": 13,
   "documents": 18,
   "documents_text": 18,
-  "sense_text": 121,
+  "sense_text": 122,
   "errors": 0,
-  "paraules": 163492,
-  "pagines_pdf": 467
+  "paraules": 163315,
+  "pagines_pdf": 466
  },
  "documents": [
   {
@@ -1622,7 +1622,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
    "titol": "Delegat/da de Protecció de Dades",
    "data": null,
-   "paraules": 31,
+   "paraules": 27,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

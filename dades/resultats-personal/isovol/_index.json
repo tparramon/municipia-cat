@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17084",
+  "nom": "Isòvol",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.isovol.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/isovol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 28,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-feb0f6",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-05-27",
+   "url": "https://cido.diba.cat/oposicions/19376261",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/84/20258403966.pdf",
+   "fitxer": "documents/RP-2025-feb0f6.md",
+   "pagines": 3,
+   "paraules": 645,
+   "sha256": "b3725a8a7dded0af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-9d42db",
+   "titol": "1 plaça d'Arquitecte",
+   "data": "2024-06-20",
+   "url": "https://cido.diba.cat/oposicions/17358373",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/86/20248603884.pdf",
+   "fitxer": "documents/RP-2024-9d42db.md",
+   "pagines": 20,
+   "paraules": 6665,
+   "sha256": "6fb936996bc8464c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2018-38b779",
+   "titol": "1 plaça de Peó",
+   "data": "2018-11-27",
+   "url": "https://cido.diba.cat/oposicions/8228221",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/215/201821509620.pdf",
+   "fitxer": "documents/RP-2018-38b779.md",
+   "pagines": 5,
+   "paraules": 3192,
+   "sha256": "9bcd8aa9e15205cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3"
+  }
+ ]
+}

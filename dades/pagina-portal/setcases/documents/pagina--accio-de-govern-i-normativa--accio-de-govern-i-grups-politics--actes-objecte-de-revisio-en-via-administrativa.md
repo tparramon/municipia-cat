@@ -7,7 +7,7 @@ municipi: "17192"
 titol: "Actes objecte de revisió en via administrativa"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa"
 pagines: 1
-paraules: 74
+paraules: 70
 extraccio: "html"
 motor: "3"
 ---
@@ -22,8 +22,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

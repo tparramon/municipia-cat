@@ -7,17 +7,10 @@ municipi: "25180"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 267
+paraules: 236
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 Puiggròs és un poble situat al nord de la comarca de Les Garrigues, a la qual pertany, però el seu terme ja té per veïnes les terres del Pla d'Urgell, fins el propi terme en un percentatge molt elevat és regat per les aigües del Canal d'Urgell. Això fa que en el paisatge de Puiggròs el color que predomina sigui el verd.
 
 Al poble s'hi pot arribar per molts indrets. Hi ha nombrosos camins que d'una manera radial s'estenen des de la vila cap a totes bandes. La manera més habitual, però, és arribar per la carretera que uneix Mollerussa i Les Borges Blanques, i que passa per Puiggròs.

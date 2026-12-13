@@ -7,7 +7,7 @@ municipi: "17194"
 titol: "Càrrecs electes"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
 pagines: 1
-paraules: 349
+paraules: 342
 extraccio: "html"
 motor: "3"
 ---
@@ -21,11 +21,7 @@ En la data d'actualització d'aquesta informació, en Rubén encara no ha pres p
 
 DETALL DE LES RETRIBUCIONS DELS REGIDORS
 
-2025
-
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](https://seu-e.cat/documents/5594529/16976152/2025+RETRIBUCIONS+REGIDORS.pdf/a422a269-4b0b-42b3-8433-e3e68078cc3d)
-
-2024
 
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](https://www.seu-e.cat/documents/5594529/16976152/2024_TRANSPARENCIA_INDEMNITZACIONS/778a9234-116c-4167-84db-5656f8f8e837)
 
@@ -39,11 +35,7 @@ DETALL DE LES RETRIBUCIONS DELS REGIDORS
 
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](https://www.seu-e.cat/documents/5594529/14599041/DIETES+REGIDORS+2022.pdf/c9a58fd1-1914-4a53-b4bd-fa186760e087)
 
-2021
-
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](http://www.susqueda.cat/media/sites/224/despeses-2021.pdf)
-
-2020
 
 [Consulta aquí el detall de les indemnitzacions rebudes pels regidors de l'Ajuntament](http://www.susqueda.cat/media/sites/224/retribucions-2020.pdf)
 
@@ -53,11 +45,7 @@ CÀRRECS DE CONFIANÇA
 
 Fins al moment l'Ajuntament de Susqueda no ha disposat de cap càrrec eventual ni de confiança contractat.
 
-2025
-
 Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventual ni de confiança contractat.
-
-2024
 
 Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventual ni de confiança contractat.
 
@@ -68,8 +56,6 @@ Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventua
 2022
 
 Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventual ni de confiança contractat.
-
-2021
 
 Durant aquest any l'Ajuntament de Susqueda no ha disposat de cap càrrec eventual ni de confiança contractat.
 

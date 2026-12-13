@@ -7,13 +7,11 @@ municipi: "43053"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 31
+paraules: 27
 extraccio: "html"
 motor: "3"
 ---
 Nom : Protecció de dades i Transparència
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 977 29 66 99
 

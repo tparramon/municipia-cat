@@ -7,7 +7,7 @@ municipi: "17194"
 titol: "Retribucions, indemnitzacions i dietes dels empleats públics"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
 pagines: 1
-paraules: 67
+paraules: 65
 extraccio: "html"
 motor: "3"
 ---
@@ -15,11 +15,7 @@ motor: "3"
 
 - [Retribucions dels empleats públics (arxiu en pdf)](https://seu-e.cat/documents/5594529/13286188/2026+RETRIBUCIONS+EMPLEATS.pdf/051e9b33-5bc3-49a8-a8e4-ada1072ddebb)
 
-2025
-
 - [Retribucions dels empleats públics (arxiu en pdf)](https://seu-e.cat/documents/5594529/13286188/2025+RETRIBUCIONS+EMPLEATS.pdf/7360a0e3-e81b-45b7-84cb-586ab42e4faa)
-
-2024
 
 - [Retribucions dels empleats públics (arxiu en pdf)](https://www.seu-e.cat/documents/5594529/13286188/2024+RETRIBUCIONS+EMPLEATS+PUBLICS.pdf/f847540a-128c-4df5-bbcb-f524a79ba957)
 

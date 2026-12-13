@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17134",
+  "nom": "Planoles",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.planoles.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/planoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 19,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2025-046cb6",
+   "titol": "1 plaça d'Oficial 1a de manteniment",
+   "data": "2025-02-13",
+   "url": "https://cido.diba.cat/oposicions/18421880",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309034.pdf",
+   "fitxer": "documents/RP-2025-046cb6.md",
+   "pagines": 2,
+   "paraules": 794,
+   "sha256": "76816e70f2fed084",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-9824ba",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2025-01-20",
+   "url": "https://cido.diba.cat/oposicions/18264935",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309034.pdf",
+   "fitxer": "documents/RP-2025-9824ba.md",
+   "pagines": 2,
+   "paraules": 794,
+   "sha256": "76816e70f2fed084",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-34bc1b",
+   "titol": "1 plaça d'Oficial 1a de manteniment",
+   "data": "2021-10-01",
+   "url": "https://cido.diba.cat/oposicions/11897776",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/116/202111605256.pdf",
+   "fitxer": "documents/RP-2021-34bc1b.md",
+   "pagines": 15,
+   "paraules": 5827,
+   "sha256": "1c91aa839dcbdce8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3"
+  }
+ ]
+}

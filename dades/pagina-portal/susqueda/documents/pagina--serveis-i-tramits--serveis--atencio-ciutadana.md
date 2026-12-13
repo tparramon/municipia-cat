@@ -7,17 +7,10 @@ municipi: "17194"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 78
+paraules: 63
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 L''Ajuntament de Susqueda disposa de diversos canals de contacte per atendre al ciutadà, a continuació us els enllacem:
 
 - [Horaris i telèfons](http://www.susqueda.cat/?page_id=192): Plaça de l'Ajuntament, 1 - 17171 Sant Martí Sacalm / 972 190 188 / Horari de registre de documents: De dilluns a divendres d’11 del matÍ a 2 de la tarda.

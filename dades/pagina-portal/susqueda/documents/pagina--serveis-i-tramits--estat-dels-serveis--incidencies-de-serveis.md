@@ -7,17 +7,10 @@ municipi: "17194"
 titol: "Incidències de serveis"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
 pagines: 1
-paraules: 102
+paraules: 87
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 29.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 L'Ajuntament de Susqueda informa de les incidències municipals a través de les següents vies:
 
 - Web municipal: A l'apartat de [notícies destacades](http://www.susqueda.cat/) a la pàgina d'inici.

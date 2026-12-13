@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "17134",
+  "nom": "Planoles",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.planoles.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/planoles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-e9c96a",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-11-05",
+   "url": "https://cido.diba.cat/subvencions/11282604",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/28/2021280854.pdf",
+   "fitxer": "documents/CS-2026-e9c96a.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "4f6593ba8f1a53a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2023-fd70b3",
+   "titol": "Bases per adjudicar, en règim de lloguer assequible, dos habitatges de propietat privada",
+   "data": "2023-09-19",
+   "url": "https://cido.diba.cat/subvencions/16049798",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/181/202318107835.pdf",
+   "fitxer": "documents/CS-2023-fd70b3.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "818d95746e33d4c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2021-7fc6ec",
+   "titol": "Subvencions destinades a la recuperació econòmica del municipi dels efectes de la crisi sanitària ocasionada per la pandèmia de la COVID-19",
+   "data": "2021-03-29",
+   "url": "https://cido.diba.cat/subvencions/11461977",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/55/20215502072.pdf",
+   "fitxer": "documents/CS-2021-7fc6ec.md",
+   "pagines": 15,
+   "paraules": 5311,
+   "sha256": "ea77e13da360dc74",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2018-88faf6",
+   "titol": "Ordenança general de subvencions",
+   "data": "2018-01-02",
+   "url": "https://cido.diba.cat/subvencions/7313341",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/197/201719708556.pdf",
+   "fitxer": "documents/CS-2018-88faf6.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "95c37db64c9a984f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

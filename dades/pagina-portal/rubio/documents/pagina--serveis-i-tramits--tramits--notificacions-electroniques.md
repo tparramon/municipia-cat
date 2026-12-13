@@ -7,17 +7,10 @@ municipi: "08185"
 titol: "Notificacions electròniques"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/tramits/notificacions-electroniques"
 pagines: 1
-paraules: 111
+paraules: 81
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 Notificacions i Comunicacions Electròniques
 
 Per tal d'accedir a les vostres notificacions electròniques, necessiteu disposar d'un certificat electrònic vàlid en el vostre sistema per poder identificar-vos. Per aquesta opció són vàlids tots els certificats electrònics classificats pel Consorci Administració Oberta de Catalunya (AOC).

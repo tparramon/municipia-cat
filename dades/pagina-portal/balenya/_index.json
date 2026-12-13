@@ -15,13 +15,13 @@
  "resum": {
   "total": 393,
   "pagines": 135,
-  "pagines_text": 16,
+  "pagines_text": 15,
   "documents": 258,
   "documents_text": 255,
-  "sense_text": 119,
+  "sense_text": 120,
   "errors": 2,
-  "paraules": 2186471,
-  "pagines_pdf": 6920
+  "paraules": 2186202,
+  "pagines_pdf": 6919
  },
  "documents": [
   {
@@ -617,7 +617,7 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment",
    "titol": "Informe de contractes adjudicats segons el procediment",
    "data": null,
-   "paraules": 65,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -917,7 +917,7 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
    "titol": "Inventari de vehicles oficials",
    "data": null,
-   "paraules": 107,
+   "paraules": 44,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -992,7 +992,7 @@
    "id": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
    "titol": "Informació de les campanyes institucionals",
    "data": null,
-   "paraules": 60,
+   "paraules": 42,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

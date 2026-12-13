@@ -7,17 +7,10 @@ municipi: "43122"
 titol: "Resolucions administratives i judicials rellevants"
 url: "https://seu-e.cat/ca/web/renau/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
 pagines: 1
-paraules: 333
+paraules: 321
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 20.
-
-- Organització i gestió administrativa
-
-- Actuacions juridico-administratives
-
 La GAIP o Comissió de Garantia del Dret d'Accés a la Informació Pública és un òrgan especialitzat i plenament independent, elegit pel Parlament de Catalunya per una majoria d'almenys tres cinquenes parts, encarregat de vetllar pel compliment i les garanties del dret d'accés a la informació pública. És creada per la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern, que la regula en els seus articles 39 a 44.
 
 La principal responsabilitat de la GAIP és atendre reclamacions de la ciutadania contra resolucions administratives relatives a sol·licituds d'accés a la informació pública.

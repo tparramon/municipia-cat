@@ -7,7 +7,7 @@ municipi: "08090"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 pagines: 1
-paraules: 179
+paraules: 171
 extraccio: "html"
 motor: "3"
 ---
@@ -16,7 +16,3 @@ El Portal de la Transparència i Govern Obert és una eina clau per facilitar i 
 Existeixen diferents indicadors per avaluar la transparència d'una administració pública. Un dels més reconeguts és [l'](https://mapainfoparticipa.com)[estudi INFOPARTICIPA](https://mapainfoparticipa.com) elaborat pel Laboratori de Periodisme i Comunicació per la Ciutadania Plural de la UAB (Universitat Autònoma de Barcelona). En aquest informe, de manera anual, s'avaluen les dades de qualitat i la transparència de la comunicació pública local a través del Mapa Infoparticipa.[ ](https://www.infoparticipa.com/index/mapa/)
 
 El grau de compliment es mesura amb un percentatge segons el nombre d'indicadors complerts respecte al total d'indicadors avaluats. S'avalua tant la web municipal com el portal de transparència. L'Ajuntament de Gaia treballa dia a dia per millorar aquests indicadors.
-
-- [Mapa infoparticipa](https://infoparticipa.info/maps)
-
-- [Índex de Maduresa digital](https://www.aoc.cat/blog/2024/revisio-indicadors-imd-2023/)

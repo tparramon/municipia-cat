@@ -7,23 +7,16 @@ municipi: "25179"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 42
+paraules: 27
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 [Ajuntament de Prullans](http://prullans.ddl.net/index.php)
 
 Puig, NÚM. 2, Prullans - 25727
 
 Telèfon: 973 510255
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bbdad1ced5cfdad6ded5cffbcbc9ced7d7dad5c895dfdfd795d5decf)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#34555e415a405559515a40744446415858555a471a5050581a5a5140)
 
 Horari d'atenció al públic de 10 a 14 h de dilluns a divendres

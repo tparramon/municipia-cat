@@ -7,7 +7,7 @@ municipi: "25218"
 titol: "Alts càrrecs, personal directiu i càrrecs eventuals"
 url: "https://seu-e.cat/ca/web/tarres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
 pagines: 1
-paraules: 221
+paraules: 217
 extraccio: "html"
 motor: "3"
 ---
@@ -55,8 +55,6 @@ Lloc de naixement: Lleida
 
 Data naixement: 09/06/1985
 
-Càrrec: REGIDORA
-
 Regidoria: Joventut, Esports i Festes
 
 Altres:
@@ -68,8 +66,6 @@ Noms i cognoms: Rosa Maria Arbós Palau
 Lloc de naixement: Tarrés (Lleida)
 
 Data naixement: 02/12/1943
-
-Càrrec: REGIDORA
 
 Regidoria: Assumptes Socials que inclou l’assistència social, sanitària, relacions socials i afers religiosos
 

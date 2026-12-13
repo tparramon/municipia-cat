@@ -1,0 +1,38 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+municipi: "08242"
+titol: "Organigrama de l'ens"
+url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+pagines: 1
+paraules: 56
+extraccio: "html"
+motor: "3"
+---
+Ramón Costa Calsina
+
+Ignasi Mila Canals
+
+1r Tinent d’alcalde
+
+Regidoria d'organització municipal,Transparència i Atenció a les persones.
+
+Montserrat Soler Roset
+
+2ª Tinent d’alcalde
+
+Regidoria d'Hisenda, Consum i Protecció civil
+
+Marc Costa Canal
+
+Regidoria de Cultura, Comunicació i Esports.
+
+Verònia Hirano Efing
+
+Regidoria de Medi Ambient, Promoció turística i Educació.
+
+Emmanuel Palau Morales
+
+Rodolfo Fernandez- Getino Rodriguez

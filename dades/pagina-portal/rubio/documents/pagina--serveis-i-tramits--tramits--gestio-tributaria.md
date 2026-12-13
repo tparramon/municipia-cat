@@ -7,15 +7,8 @@ municipi: "08185"
 titol: "Gestió tributària"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria"
 pagines: 1
-paraules: 40
+paraules: 2
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en articles (arts. 1,8.1 b) i 11.1) de la LTC
-
-- Recursos econòmics i financers
-
-- Gestió tributària
-
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

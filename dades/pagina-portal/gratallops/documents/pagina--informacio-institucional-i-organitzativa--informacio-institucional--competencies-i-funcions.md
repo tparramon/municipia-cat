@@ -7,7 +7,7 @@ municipi: "43069"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
 pagines: 1
-paraules: 1086
+paraules: 1075
 extraccio: "html"
 motor: "3"
 ---
@@ -18,8 +18,6 @@ a) Dirigir el govern i l'administració municipal.
 b) Representar l'ajuntament.
 
 c) Convocar i presidir les sessions del Ple, llevat dels supòsits previstos en aquesta llei i en la legislació electoral general, de la Junta de Govern Local, i de qualssevol altres òrgans municipals quan així s'estableixi en disposició legal o reglamentària, i decidir-ne els empats amb vot de qualitat.
-
-d) Dirigir, inspeccionar i impulsar els serveis i les obres municipals.
 
 e) Dictar bans.
 

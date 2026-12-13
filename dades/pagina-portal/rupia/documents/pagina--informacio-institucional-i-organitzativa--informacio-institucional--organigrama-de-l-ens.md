@@ -1,0 +1,36 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+municipi: "17153"
+titol: "Organigrama de l'ens"
+url: "https://seu-e.cat/ca/web/rupia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+pagines: 1
+paraules: 58
+extraccio: "html"
+motor: "3"
+---
+EQUIP DE GOVERN
+
+Xabier Olagoitia Urizar (Entesa Ciutadana per Rupià)
+
+Moisès Ferran i Amagat (Entesa Ciutadana per Rupià)
+
+1er Tinent d’Alcalde
+
+Benestar Social, Sanitat i Educació
+
+Daniel Serrano Torró (Entesa Ciutadana per Rupià)
+
+2on Tinent d’Alcalde
+
+Cultura, Comunicació i Noves Tecnologies
+
+Pere Ribot Solés (Entesa Ciutadana per Rupià)
+
+Obres i Serveis
+
+Carol Abadal Argemí (CiU) Independent
+
+Promoció Econòmica

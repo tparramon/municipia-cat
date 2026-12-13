@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08109",
+  "nom": "Lluçà",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "http://www.lluca.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-38c22c",
+   "titol": "Ajuntament de Lluçà, empleats públics",
+   "data": "2023-10-04",
+   "url": "https://cido.diba.cat/convenis_collectius/16126156",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3531742",
+   "fitxer": "documents/CV-2023-38c22c.md",
+   "pagines": 1,
+   "paraules": 254,
+   "sha256": "1eababc29db8d4ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

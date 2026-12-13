@@ -7,22 +7,13 @@ municipi: "25180"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
 pagines: 1
-paraules: 69
+paraules: 46
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 25.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 Els canals d'accés als serveis de l'Ajuntament de Puiggròs són:
 
 - Accés electrònic a través d'Internet: [www.seu.cat/puiggros](http://www.seu.cat/puiggros)
-
-- Atenció presencial a les oficines de l'Ajuntament:
 
 C/Nou, s/n.
 
@@ -30,4 +21,4 @@ Horari: dilluns a divendres de 09:00h a 15:00h.
 
 - Atenció telefònica a través del telèfon: 973 14 08 02
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5c3d362932283d313932281c2c29353b3b2e332f7238383072323928)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#90f1fae5fee4f1fdf5fee4d0e0e5f9f7f7e2ffe3bef4f4fcbefef5e4)

@@ -7,7 +7,7 @@ municipi: "25060"
 titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/cabanabona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 pagines: 1
-paraules: 95
+paraules: 91
 extraccio: "html"
 motor: "3"
 ---
@@ -20,5 +20,3 @@ Dades de contacte del DPD de l'Ajuntament de Cabanabona:
 Adreça: Carrer dels Castells, 6 (baixos), 43800 - Valls
 
 Telèfon: 902 360 842
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)

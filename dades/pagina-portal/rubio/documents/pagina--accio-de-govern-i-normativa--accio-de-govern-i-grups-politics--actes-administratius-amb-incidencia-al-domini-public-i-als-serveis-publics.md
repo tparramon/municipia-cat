@@ -7,12 +7,10 @@ municipi: "08185"
 titol: "Actes administratius amb incidència al domini públic i als serveis públics"
 url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics"
 pagines: 1
-paraules: 19
+paraules: 16
 extraccio: "html"
 motor: "3"
 ---
 L'ajuntament no disposa d'actes administratius amb incidència al domini públic i als serveis públics.
-
-Disculpeu les molèsties.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

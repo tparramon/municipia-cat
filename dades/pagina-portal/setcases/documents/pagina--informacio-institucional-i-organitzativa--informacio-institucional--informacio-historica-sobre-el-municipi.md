@@ -7,17 +7,10 @@ municipi: "17192"
 titol: "Informació històrica sobre el municipi"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi"
 pagines: 1
-paraules: 156
+paraules: 121
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Acció i òrgans de govern
-
-- Comunicació, protocol i relacions externes
-
 [Informació històrica sobre el municipi ](https://setcases.cat/coneix/descobreix-setcases/un-passeig-per-la-historia-de-setcases/) Disponible a: Propi Ens
 
 [Us recomanem que feu un passeig pel poble i descobriu Setcases i la seva història!](https://setcases.cat/coneix/descobreix-setcases/un-passeig-per-la-historia-de-setcases/)
@@ -61,8 +54,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

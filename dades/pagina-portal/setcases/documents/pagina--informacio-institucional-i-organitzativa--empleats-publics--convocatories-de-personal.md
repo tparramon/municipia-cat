@@ -7,7 +7,7 @@ municipi: "17192"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
 pagines: 1
-paraules: 32
+paraules: 28
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

@@ -7,19 +7,15 @@ municipi: "25222"
 titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 pagines: 1
-paraules: 31
+paraules: 25
 extraccio: "html"
 motor: "3"
 ---
-Hi forma part,
-
 ALCALDE PRESIDENT Àngel Villarte Canes
 
 REGIDORA Núria Companys Castro
 
 REGIDOR Antoni Fàbrega Mijana
-
-Hi forma part,
 
 PRESIDENT Àngel Villarte Canes
 

@@ -7,17 +7,10 @@ municipi: "17144"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
 pagines: 1
-paraules: 107
+paraules: 82
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC
-
-- Organització i gestió administrativa
-
-Descripció
-
 Aquesta instància us permet presentar una sol·licitud al vostre ajuntament o bé fer arribar un recurs contra alguna actuació o decisió municipal.
 
 Podeu fer servir aquesta instància quan no existeixi un tràmit específic que s'adapti a la vostra necessitat.

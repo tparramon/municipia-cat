@@ -25,7 +25,7 @@ Plaça de l'Ajuntament, 1. Tírvia, Tírvia - 25595
 
 Telèfon: 973 62 20 73 Fax: 973 62 20 73
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#44252e312a302529212a3004302d36322d256a2020286a2a2130)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#04656e716a706569616a7044706d76726d652a6060682a6a6170)
 
 Horari d'atenció:
 

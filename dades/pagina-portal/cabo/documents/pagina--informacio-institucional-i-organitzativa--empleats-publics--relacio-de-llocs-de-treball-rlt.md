@@ -7,7 +7,7 @@ municipi: "25061"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
 pagines: 1
-paraules: 64
+paraules: 34
 extraccio: "html"
 motor: "3"
 ---
@@ -17,45 +17,15 @@ NP= nombre places; PV= places vacants; PE= places extingir; G =grup.
 
 LABORAL
 
-|
- |
-
 NP
-
-|
- |
 
 PV
 
-|
- |
-
 PE
-
-|
- |
 
 G
 
 Administratiu
-
-|
- |
-
-1
-
-|
- |
-
-1
-
-|
- |
-
-0
-
-|
- |
 
 C
 
@@ -71,23 +41,5 @@ LABORAL
  |
 
 Operari-agutzil (temporal - jornada reduïda)
-
-|
- |
-
-1
-
-|
- |
-
-0
-
-|
- |
-
-0
-
-|
- |
 
 E

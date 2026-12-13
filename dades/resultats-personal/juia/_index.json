@@ -1,0 +1,82 @@
+{
+ "municipi": {
+  "ine": "17087",
+  "nom": "Juià",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.juia.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/juia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 48,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2024-25eea1",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2024-07-10",
+   "url": "https://cido.diba.cat/oposicions/17445758",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/104/202410404480.pdf",
+   "fitxer": "documents/RP-2024-25eea1.md",
+   "pagines": 20,
+   "paraules": 8558,
+   "sha256": "e6e5428593a91594",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2022-392999",
+   "titol": "Borsa de treball de places d'Administratiu",
+   "data": "2022-08-24",
+   "url": "https://cido.diba.cat/oposicions/13758567",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/143/202214306748.pdf",
+   "fitxer": "documents/RP-2022-392999.md",
+   "pagines": 14,
+   "paraules": 6334,
+   "sha256": "9161015fa47b0804",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2021-b7b49a",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2021-11-03",
+   "url": "https://cido.diba.cat/oposicions/11668646",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503541.pdf",
+   "fitxer": "documents/RP-2021-b7b49a.md",
+   "pagines": 14,
+   "paraules": 5901,
+   "sha256": "2884461dc0d63e2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3"
+  }
+ ]
+}

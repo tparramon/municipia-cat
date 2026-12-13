@@ -15,13 +15,13 @@
  "resum": {
   "total": 153,
   "pagines": 135,
-  "pagines_text": 15,
+  "pagines_text": 14,
   "documents": 18,
   "documents_text": 18,
-  "sense_text": 120,
+  "sense_text": 121,
   "errors": 0,
-  "paraules": 159975,
-  "pagines_pdf": 503
+  "paraules": 159800,
+  "pagines_pdf": 502
  },
  "documents": [
   {
@@ -167,7 +167,7 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "titol": "Resolucions i decrets",
    "data": null,
-   "paraules": 16,
+   "paraules": 15,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1457,7 +1457,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
    "titol": "Organigrama de l'ens",
    "data": null,
-   "paraules": 6,
+   "paraules": 5,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

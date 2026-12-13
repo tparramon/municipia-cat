@@ -7,17 +7,10 @@ municipi: "17194"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
 pagines: 1
-paraules: 64
+paraules: 48
 extraccio: "html"
 motor: "3"
 ---
-ITA 2017:
- Indicador 39.
-
-- Acció i òrgans de govern
-
-- Creació, participació i dissolució d'organismes
-
 L'Ajuntament de Susqueda també està adherit als següents organismes:
 
 - [Associació de Turisme de la Selva](https://www.laselvaturisme.com/)

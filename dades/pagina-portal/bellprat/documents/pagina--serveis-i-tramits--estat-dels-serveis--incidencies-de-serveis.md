@@ -7,10 +7,8 @@ municipi: "08021"
 titol: "Incidències de serveis"
 url: "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
 pagines: 1
-paraules: 19
+paraules: 18
 extraccio: "html"
 motor: "3"
 ---
 En cas d'incidències en qualsevol servei de Bellprat es publicaran a la secció de notícies del [web municipal](http://www.bellprat.cat/)
-
-.

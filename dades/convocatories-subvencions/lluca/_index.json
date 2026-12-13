@@ -1,0 +1,100 @@
+{
+ "municipi": {
+  "ine": "08109",
+  "nom": "Lluçà",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "http://www.lluca.cat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/lluca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 39,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CS-2024-dd9781",
+   "titol": "Cessió temporal de l'habitatge \"La Casa del Mestre\" no accessible mitjançant un contracte de lloguer",
+   "data": "2024-11-22",
+   "url": "https://cido.diba.cat/subvencions/17998489",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3666963",
+   "fitxer": "documents/CS-2024-dd9781.md",
+   "pagines": 20,
+   "paraules": 8397,
+   "sha256": "f35450d58bf84bc4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2021-5a2837",
+   "titol": "Beques per a activitats esportives individuals per a infants i adolescents de famílies amb necessitats socioeconòmiques, 2021-2022",
+   "data": "2021-07-14",
+   "url": "https://cido.diba.cat/subvencions/12019711",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3097550",
+   "fitxer": "documents/CS-2021-5a2837.md",
+   "pagines": 11,
+   "paraules": 4448,
+   "sha256": "717006eeb7292b4a",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2018-7e181f",
+   "titol": "Ordenança general de subvencions",
+   "data": "2018-04-05",
+   "url": "https://cido.diba.cat/subvencions/7563096",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018002143.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2018-7e181f.md",
+   "pagines": 1,
+   "paraules": 156,
+   "sha256": "b3bcd6550d6b3e06",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2017-163216",
+   "titol": "Beques per a activitats esportives individuals per a infants i adolescents de famílies amb necessitats socioeconòmiques, 2017-2018",
+   "data": "2017-10-04",
+   "url": "https://cido.diba.cat/subvencions/7293548",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&10/022017018749.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CS-2017-163216.md",
+   "pagines": 7,
+   "paraules": 3347,
+   "sha256": "acd3fae32f1dbe63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3"
+  }
+ ]
+}

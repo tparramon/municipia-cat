@@ -7,20 +7,10 @@ municipi: "17192"
 titol: "Normativa, reglaments i directrius de participació ciutadana"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana"
 pagines: 1
-paraules: 471
+paraules: 424
 extraccio: "html"
 motor: "3"
 ---
-Observacions a la normativa:
- La publicitat d'aquest ítem esdevé una recomanació de publicitat activa per part de la XGOC, basada en article 10.1 a) de la LTC
-
-ITA 2017:
- Indicador 34.
-
-- Acció i òrgans de govern
-
-- Activitat normativa (ordenances i reglaments)
-
 #### Participació ciutadana
 
 Actualment, l'Ajuntament de Setcases està adherit a la Plataforma de Participació Ciutadana de la Diputació de Girona.
@@ -44,8 +34,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

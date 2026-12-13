@@ -7,7 +7,7 @@ municipi: "08004"
 titol: "Competències i funcions"
 url: "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
 pagines: 1
-paraules: 1192
+paraules: 1104
 extraccio: "html"
 motor: "3"
 ---
@@ -73,17 +73,7 @@ Article 25.
 
 2. El Municipi exercirà, en tot cas, competències en els termes de la legislació del Estat i de les Comunitats Autònomes en les següents matèries:
 
-- Seguretat en llocs públics.
-
-- Ordenació del trànsit de vehicles i persones en les vies urbanes.
-
-- Protecció civil, prevenció i extinció d’incendis.
-
-- Ordenació, gestió, execució i disciplina urbanística; promoció i gestió d’habitatges; parcs i jardins, pavimentació de vies públiques urbanes i conservació de camins i vies rurals.
-
 - Patrimoni històrico-artístic.
-
-- Protecció del medi ambient.
 
 - Proveïments, escorxadors, fires, mercats i defensa d’usuaris i consumidors.
 
@@ -91,15 +81,7 @@ Article 25.
 
 - Participació en la gestió de la atenció primària de la salud.
 
-- Cementiris i serveis funeraris.
-
-- Prestació dels serveis socials i de promoció i reinserció social.
-
 - Subministrament d’aigua i enllumenat públic; serveis de neteja viaria, de recollida i tractament de residus, clavegueram i tractament d’aigües residuals.
-
-- Transport públic de viatgers.
-
-- Activitats o instal·lacions culturals i esportives; ocupació del temps lliure; turisme.
 
 - Participar en la programació de l’ensenyament i cooperar amb la Administració educativa en la creació, construcció i sosteniment dels Centres Educatius públics, intervenir en els òrgans de gestió i participar en la vigilància del compliment de la escolaritat obligatòria.
 

@@ -7,7 +7,7 @@ municipi: "17192"
 titol: "Òrgans de contractació"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
 pagines: 1
-paraules: 32
+paraules: 28
 extraccio: "html"
 motor: "3"
 ---
@@ -20,8 +20,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

@@ -7,7 +7,7 @@ municipi: "17192"
 titol: "Consultes més freqüents sobre contractació"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/consultes-mes-frequents-sobre-contractacio"
 pagines: 1
-paraules: 96
+paraules: 92
 extraccio: "html"
 motor: "3"
 ---
@@ -34,8 +34,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

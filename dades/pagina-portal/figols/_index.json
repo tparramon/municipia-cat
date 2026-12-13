@@ -15,13 +15,13 @@
  "resum": {
   "total": 145,
   "pagines": 135,
-  "pagines_text": 19,
+  "pagines_text": 17,
   "documents": 10,
   "documents_text": 9,
-  "sense_text": 116,
+  "sense_text": 118,
   "errors": 1,
-  "paraules": 45854,
-  "pagines_pdf": 129
+  "paraules": 43704,
+  "pagines_pdf": 127
  },
  "documents": [
   {
@@ -197,7 +197,7 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental",
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": null,
-   "paraules": 262,
+   "paraules": 24,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -212,7 +212,7 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
    "titol": "Instruments de descripció documental",
    "data": null,
-   "paraules": 86,
+   "paraules": 17,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -227,7 +227,7 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
    "titol": "Quadre de classificació documental",
    "data": null,
-   "paraules": 234,
+   "paraules": 48,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -332,7 +332,7 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "titol": "Ordenances fiscals",
    "data": null,
-   "paraules": 78,
+   "paraules": 75,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1082,12 +1082,12 @@
    "id": "pagina--gestio-economica--pressupost--pressupost",
    "titol": "Pressupost",
    "data": null,
-   "paraules": 697,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1517,7 +1517,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--registre-de-funcionaris-habilitats",
    "titol": "Registre de funcionaris habilitats",
    "data": null,
-   "paraules": 49,
+   "paraules": 23,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1622,7 +1622,7 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
    "titol": "Delegat/da de Protecció de Dades",
    "data": null,
-   "paraules": 857,
+   "paraules": 99,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1967,12 +1967,12 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 173,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

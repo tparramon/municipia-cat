@@ -7,36 +7,22 @@ municipi: "25123"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
 pagines: 1
-paraules: 33
+paraules: 26
 extraccio: "html"
 motor: "3"
 ---
 Grup municipal AM
 
--
-
 Salvador Tomàs Bosch, president
-
--
 
 Araceli Colomé Abrié
 
--
-
 Roger Colomé Ramos
-
--
 
 Juan Francisco Abrié Roca
 
--
-
 Olga Oma Jiménez
 
--
-
 Emma Rafel Babot
-
--
 
 Miquel Arilla Osuna

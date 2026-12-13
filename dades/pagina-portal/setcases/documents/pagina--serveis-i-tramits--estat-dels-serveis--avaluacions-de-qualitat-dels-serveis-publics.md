@@ -7,18 +7,10 @@ municipi: "17192"
 titol: "Avaluacions de qualitat dels serveis públics"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics"
 pagines: 1
-paraules: 134
+paraules: 113
 extraccio: "html"
 motor: "3"
 ---
-Article 8.
- Apartat 1.
- Punt i.
-
-- Organització i gestió administrativa
-
-- Planificació, control administratiu i transparència
-
 #### Avaluacions de la qualitat dels serveis públics
 
 Actualment, l'Ajuntament de Setcases no disposa d'avaluacions de la gran part dels serveis públics que ofereix.
@@ -48,8 +40,6 @@ Adreça: Pl. Major, 1
 17969 Setcases
 
 (Girona)
-
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: 972 13 60 89
 

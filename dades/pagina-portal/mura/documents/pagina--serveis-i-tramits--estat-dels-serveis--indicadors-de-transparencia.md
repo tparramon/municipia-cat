@@ -7,7 +7,7 @@ municipi: "08139"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/mura/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 pagines: 1
-paraules: 204
+paraules: 202
 extraccio: "html"
 motor: "3"
 ---
@@ -21,10 +21,6 @@ Clica [aquí](https://infoparticipa.info/maps) per conèixer el nivell de compli
 
 També podem avaluar la transparència d'una administració pública a través dels indicadors d'Í[ndex de Maduresa Digital](https://www.aoc.cat/blog/2024/revisio-indicadors-imd-2023/)
 
--
-
 Avaluació externa
-
--
 
 L’informe d’avaluació de la transparència emès pel [Síndic de Greuges de Catalunya](https://www.sindic.cat/ca/page.asp?id=356)
