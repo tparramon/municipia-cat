@@ -52,6 +52,15 @@ const comptesNivell = computed(() => {
 const topDocuments = computed(() => estadistiques.mes_documents.slice(0, 10))
 const maximDocuments = computed(() => topDocuments.value[0]?.documents ?? 0)
 
+// On el portal té la pàgina però no hi ha pujat res. És el forat més clar de
+// transparència, i el podem mesurar perquè no el comptem com a informació.
+const topEnBlanc = computed(() =>
+  (estadistiques.mes_portal_en_blanc ?? [])
+    .filter((m) => (m.pagina_buida ?? 0) > 0)
+    .slice(0, 10)
+)
+const maximEnBlanc = computed(() => topEnBlanc.value[0]?.portal_en_blanc ?? 0)
+
 function amplada(valor, maxim) {
   if (!maxim) return '0%'
   return `${Math.max(2, Math.round((valor / maxim) * 100))}%`
@@ -107,8 +116,15 @@ const seccions = computed(() => {
   const municipisIngerits = estadistiques.municipis ?? []
   const total = municipisIngerits.reduce((n, m) => n + (m.seccions ?? 0), 0)
   const ambDades = municipisIngerits.reduce((n, m) => n + (m.amb_dades ?? 0), 0)
+  const paginaBuida = municipisIngerits.reduce((n, m) => n + (m.pagina_buida ?? 0), 0)
   if (!total) return null
-  return { total, ambDades, percent: decimal.format((ambDades / total) * 100) }
+  return {
+    total,
+    ambDades,
+    paginaBuida,
+    percent: decimal.format((ambDades / total) * 100),
+    percentBuida: decimal.format((paginaBuida / total) * 100),
+  }
 })
 
 function triaNivell(clau) {
@@ -217,7 +233,39 @@ function neteja() {
         <p v-if="seccions" class="visual-peu mono">
           {{ formataNombre(seccions.ambDades) }} de
           {{ formataNombre(seccions.total) }} seccions revisades tenen
-          contingut propi ({{ seccions.percent }}%)
+          contingut propi ({{ seccions.percent }}%). I
+          {{ formataNombre(seccions.paginaBuida) }} ({{ seccions.percentBuida }}%)
+          tenen la pàgina en blanc.
+        </p>
+      </article>
+
+      <article class="visual ample">
+        <h2 class="subtitular">On el portal està en blanc</h2>
+        <p class="visual-nota">
+          Municipis amb més proporció de seccions on la pàgina oficial existeix
+          però no s'hi ha publicat res: només la descripció de plantilla del
+          portal. No ho comptem com a informació transcrita.
+        </p>
+        <ol class="barres" aria-label="Municipis amb més seccions en blanc">
+          <li v-for="(m, i) in topEnBlanc" :key="m.ine">
+            <RouterLink class="barra-fila" :to="`/municipi/${m.ine}`">
+              <span class="barra-posicio mono">{{ i + 1 }}</span>
+              <span class="barra-nom">{{ m.nom }}</span>
+              <span class="barra-pista" aria-hidden="true">
+                <span
+                  class="barra"
+                  :class="'buida'"
+                  :style="{ width: amplada(m.portal_en_blanc, maximEnBlanc) }"
+                ></span>
+              </span>
+              <span class="barra-valor mono">{{ m.portal_en_blanc }}%</span>
+            </RouterLink>
+          </li>
+        </ol>
+        <p class="visual-peu mono">
+          {{ formataNombre(estadistiques.totals.pagina_buida ?? 0) }} seccions amb
+          la pàgina en blanc de
+          {{ formataNombre(estadistiques.totals.seccions ?? 0) }} revisades
         </p>
       </article>
     </section>
@@ -469,6 +517,12 @@ function neteja() {
   min-width: 0;
 }
 
+/* El retrat de les pagines en blanc ocupa tota l'amplada: es una llista
+   llarga i compara municipis entre si. */
+.visual.ample {
+  grid-column: 1 / -1;
+}
+
 .visual .subtitular {
   margin-bottom: 0.35rem;
 }
@@ -534,6 +588,23 @@ function neteja() {
 
 .barres li:first-child .barra {
   background: var(--vermell);
+}
+
+/* Una barra de forat, no de volum: mateixa amplada, una altra textura. */
+.barra.buida {
+  background: repeating-linear-gradient(
+    45deg,
+    var(--rule-strong) 0 3px,
+    transparent 3px 6px
+  );
+}
+
+.barres li:first-child .barra.buida {
+  background: repeating-linear-gradient(
+    45deg,
+    var(--vermell) 0 3px,
+    transparent 3px 6px
+  );
 }
 
 .barra-valor {

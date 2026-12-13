@@ -169,7 +169,9 @@ function portalDe(entrada) {
             ? 'amb-dades'
             : pagina?.pagina?.estat === 'extret'
               ? 'amb-pagina'
-              : deDataset
+              : pagina?.pagina?.estat === 'sense-text'
+                ? 'pagina-buida'
+                : deDataset
         return {
           id: seccio.id,
           nom: seccio.nom,
@@ -191,6 +193,8 @@ function portalDe(entrada) {
       seccions: seccions.length,
       amb_dades: seccions.filter((s) => s.estat === 'amb-dades').length,
       amb_pagina: seccions.filter((s) => s.estat === 'amb-pagina').length,
+      // Pagina oficial que existeix pero esta en blanc: no es informacio.
+      pagina_buida: seccions.filter((s) => s.estat === 'pagina-buida').length,
     },
     families,
   }

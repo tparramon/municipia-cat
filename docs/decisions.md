@@ -139,11 +139,20 @@ marca `duplicat` amb l'id on és.
 el que fa possible transcriure sense por: el mateix PDF pot sortir a la pàgina
 d'ordenances fiscals, a la de pressupostos i a l'API alhora.
 
-## 13. Tres estats de secció, no dos
+## 13. Estats de secció: el que hi ha, el que només és plantilla i el que no hi és
 
 **Decisió.** Una secció pot ser `amb-dades` (documents o taules transcrites),
-`amb-pagina` (només el text que en publica el portal) o `sense-dades` (el portal
-no hi publica res). El recompte de cobertura en diu les tres xifres.
+`amb-pagina` (només el text propi que en publica el portal), `pagina-buida` (la
+pàgina existeix però no hi ha pujat res: només la descripció de plantilla de
+l'AOC) o `sense-dades` (el portal no hi publica res). El recompte de cobertura
+en diu les xifres, i `pagina_buida` no hi suma.
+
+**La quarta.** El portal de l'AOC posa a cada pàgina una descripció fixa
+(`div.indicador-descripcio`) idèntica a tots els ajuntaments que tenen aquella
+secció. Comptar-la com a text de la pàgina feia que 5.984 pàgines en blanc
+semblessin informació transcrita i apujava la cobertura de 72 municipis alhora.
+Una pàgina en blanc és un forat de transparència i s'ha de veure com a tal, no
+dissimular-se amb la plantilla de qui presta el servei.
 
 **Per què.** Dir que una pàgina amb text és "amb dades" inflaria la cobertura;
 dir que no en té amagaria el que sí que hi és. L'agent i la persona han de poder

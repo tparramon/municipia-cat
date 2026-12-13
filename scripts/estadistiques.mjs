@@ -22,6 +22,7 @@ const municipis = Object.entries(resum).map(([ine, r]) => {
   const pagines = r.pagines ?? 0
   const ambDades = r.amb_dades ?? 0
   const ambPagina = r.amb_pagina ?? 0
+  const paginaBuida = r.pagina_buida ?? 0
   const poblacio = fitxa.poblacio ?? null
   return {
     ine,
@@ -33,7 +34,10 @@ const municipis = Object.entries(resum).map(([ine, r]) => {
     seccions: r.seccions ?? 0,
     amb_dades: ambDades,
     amb_pagina: ambPagina,
+    // Una pagina oficial en blanc no es informacio: no compta a la cobertura.
+    pagina_buida: paginaBuida,
     cobertura: r.seccions ? Math.round(((ambDades + ambPagina) / r.seccions) * 100) : 0,
+    portal_en_blanc: r.seccions ? Math.round((paginaBuida / r.seccions) * 100) : 0,
     tipus: r.tipus ?? 0,
     documents_per_mil: poblacio ? Math.round((documents / poblacio) * 1000 * 10) / 10 : null,
     pagines_per_mil: poblacio ? Math.round((pagines / poblacio) * 1000) : null,
@@ -53,6 +57,8 @@ const sortida = {
     documents: municipis.reduce((n, m) => n + m.documents, 0),
     pagines: municipis.reduce((n, m) => n + m.pagines, 0),
     paraules: 0,
+    pagina_buida: municipis.reduce((n, m) => n + m.pagina_buida, 0),
+    seccions: municipis.reduce((n, m) => n + m.seccions, 0),
   },
   // Rànquings: el que publica més i el que publica menys, en absolut i per
   // habitant (que és on es veu l'esforç real d'un ajuntament petit).
@@ -62,6 +68,10 @@ const sortida = {
   mes_per_habitant: [...municipis]
     .filter((m) => m.documents_per_mil !== null)
     .sort((a, b) => b.documents_per_mil - a.documents_per_mil),
+  // On el portal te la pagina pero no hi ha pujat res: es el forat mes clar.
+  mes_portal_en_blanc: [...municipis].sort(
+    (a, b) => b.portal_en_blanc - a.portal_en_blanc || b.pagina_buida - a.pagina_buida
+  ),
   menys_cobertura: [...municipis].sort((a, b) => a.cobertura - b.cobertura),
   municipis,
 }

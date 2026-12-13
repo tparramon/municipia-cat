@@ -123,6 +123,10 @@ async function copia() {
           <p v-if="resum.amb_pagina">
             <strong>{{ resum.amb_pagina }}</strong> més només amb text de la pàgina oficial
           </p>
+          <p v-if="resum.pagina_buida" class="forat">
+            <strong>{{ formataNombre(resum.pagina_buida) }}</strong> amb la pàgina oficial en
+            blanc
+          </p>
           <p>
             <strong>{{ formataNombre(resum.pagines) }}</strong> pàgines transcrites
           </p>
@@ -175,6 +179,7 @@ async function copia() {
                   :class="{
                     'amb-dades': seccio.estat === 'amb-dades',
                     'amb-pagina': seccio.estat === 'amb-pagina',
+                    'pagina-buida': seccio.estat === 'pagina-buida',
                     'sense-text': seccio.estat === 'sense-text',
                   }"
                 >
@@ -193,6 +198,9 @@ async function copia() {
                   </span>
                   <span v-else-if="seccio.estat === 'amb-pagina'" class="seccio-n mono">
                     text
+                  </span>
+                  <span v-else-if="seccio.estat === 'pagina-buida'" class="seccio-n mono buit">
+                    en blanc
                   </span>
                   <span v-else-if="seccio.estat === 'sense-text'" class="seccio-n mono buit">
                     sense text
@@ -421,6 +429,11 @@ async function copia() {
   color: var(--ink-soft);
 }
 
+/* El forat: la pagina oficial hi es pero no hi ha pujat res. */
+.cobertura-xifres p.forat strong {
+  color: var(--vermell);
+}
+
 .cobertura-xifres strong {
   font-family: var(--display);
   font-size: 1.3rem;
@@ -552,6 +565,18 @@ async function copia() {
 
 .amb-pagina .seccio-nom {
   color: var(--ink-soft);
+}
+
+/* La pagina oficial hi es pero no hi ha pujat res. No es informacio: es
+   llegeix com un forat, no com una seccio mes. */
+.pagina-buida .seccio-nom {
+  color: var(--ink-faint);
+  text-decoration: none;
+}
+
+.pagina-buida .seccio-nom:hover {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 .amb-dades .seccio-nom:hover,

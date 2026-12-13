@@ -258,6 +258,12 @@ function externUrl(d) {
             secció. La podeu consultar directament a
             <a :href="seccio.url" target="_blank" rel="noopener">la font oficial ↗</a>.
           </template>
+          <template v-else-if="seccio.estat === 'pagina-buida'">
+            La pàgina d'aquesta secció existeix al portal, però l'ajuntament no
+            hi ha publicat cap document ni cap text: només hi ha la descripció
+            de la plantilla. No comptem com a informació el que encara no hi és.
+            <a :href="seccio.url" target="_blank" rel="noopener">Comprova-ho al portal ↗</a>
+          </template>
           <template v-else>
             Encara no hi ha documents indexats en aquesta secció.
           </template>

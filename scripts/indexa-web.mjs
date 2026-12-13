@@ -255,6 +255,7 @@ for (const [ine, dadesMunicipi] of municipis) {
 
   let seccionsAmbDades = 0
   let seccionsAmbPagina = 0
+  let seccionsPaginaBuida = 0
   let seccionsTotals = 0
   let documentsTotals = 0
   let paginesTotals = 0
@@ -336,22 +337,29 @@ for (const [ine, dadesMunicipi] of municipis) {
           if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
         }
 
-        // Quatre estats: documents transcrits, nomes el text de la pagina, una
-        // seccio amb dataset pero res llegible, o cap dada publicada.
+        // Cinc estats: documents transcrits, nomes el text de la pagina, una
+        // pagina oficial que existeix pero esta en blanc (no hi ha pujat res:
+        // es un forat de transparencia, no informacio), una seccio amb dataset
+        // pero res llegible, o cap dada publicada.
         const teDades =
           nDocuments > 0 ||
           nPortal > 0 ||
           (mode === 'taula' && (resumSeccio?.total ?? 0) > 0)
         const tePagina = pagina?.pagina?.estat === 'extret'
+        // La pagina existeix i respon, pero no hi ha ni text ni documents.
+        const paginaBuida = pagina?.pagina?.estat === 'sense-text'
         const estat = teDades
           ? 'amb-dades'
           : tePagina
             ? 'amb-pagina'
-            : entrades.length > 0
-              ? 'sense-text'
-              : 'sense-dades'
+            : paginaBuida
+              ? 'pagina-buida'
+              : entrades.length > 0
+                ? 'sense-text'
+                : 'sense-dades'
         if (teDades) seccionsAmbDades += 1
         else if (tePagina) seccionsAmbPagina += 1
+        else if (paginaBuida) seccionsPaginaBuida += 1
 
         seccions.push({
           id: seccio.id,
@@ -401,6 +409,7 @@ for (const [ine, dadesMunicipi] of municipis) {
       seccions: seccionsTotals,
       amb_dades: seccionsAmbDades,
       amb_pagina: seccionsAmbPagina,
+      pagina_buida: seccionsPaginaBuida,
       documents: documentsTotals,
       pagines: paginesTotals,
       tipus: tipusAmbContingut.size,
@@ -420,6 +429,7 @@ for (const [ine, dadesMunicipi] of municipis) {
   console.log(
     `${dadesMunicipi.municipi.nom} (${ine}): ${resum.seccions} seccions, ` +
       `${resum.amb_dades} amb documents, ${resum.amb_pagina} amb text de la pàgina, ` +
+      `${resum.pagina_buida} amb la pàgina en blanc, ` +
       `${resum.documents} documents, ${resum.pagines} pàgines`
   )
 }

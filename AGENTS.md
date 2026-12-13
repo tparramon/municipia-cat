@@ -102,12 +102,19 @@ Regles:
 | `modificada` | només consta la modificacio; el text base no apareix enlloc |
 | `no-publicada` | no hi ha cap rastre; consta on s'ha buscat i quan |
 | `extret` | el document s'ha transcrit; el text és al fitxer |
-| `sense-text` | el document oficial no té text llegible (stub, escaneig buit) |
+| `sense-text` | no hi ha text llegible: un document oficial que és un stub o un escaneig buit, o una pàgina del portal que només té la descripció de plantilla de l'AOC |
 | `sense-document` | la fitxa oficial no enllaça cap document |
 | `error` | no s'ha pogut baixar o llegir; el motiu queda desat |
 
 Confondre `modificada` amb `no-publicada` és un error de fons: son coses
 diferents i la segona només es pot afirmar després de buscar.
+
+I una pàgina del portal que només té la descripció de plantilla de l'AOC no és
+`extret`: és `sense-text`. La descripció és la mateixa frase a tots els
+ajuntaments (`div.indicador-descripcio`) i explica què hi hauria d'haver, no què
+hi ha. Comptar-la com a text inflava la cobertura de tots els municipis alhora;
+per això `scripts/neta-pagines-buides.py`, al repositori d'operació, la treu del
+corpus ja desat.
 
 ### Resums per exercici
 
@@ -152,7 +159,8 @@ transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
 `dades/` i genera:
 
 - `index.json` amb l'arbre famílies > blocs > seccions, l'estat de cada secció
-  (`amb-dades`, `sense-text`, `sense-dades`) i l'enllaç al portal oficial.
+  (`amb-dades`, `amb-pagina`, `pagina-buida`, `sense-text`, `sense-dades`) i
+  l'enllaç al portal oficial.
 - `ruta` de cada document: el fitxer `.md` de `dades/` que conté el text. El
   bundle no porta cap fitxer per document; el text el serveix
   `functions/text/[[path]].js` a `/text/<ine>/<id>.md` i el navegador el
