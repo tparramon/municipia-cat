@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/serveis-i-t
 data: "2016-09-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 38
+paraules: 19
 extraccio: "html"
 motor: "3"
 ---
@@ -18,7 +18,3 @@ Els canals d'accés als serveis de l'Ajuntament de Puiggròs són:
 - Accés electrònic a través d'Internet: [www.seu.cat/puiggros](http://www.seu.cat/puiggros)
 
 C/Nou, s/n.
-
-Horari: dilluns a divendres de 09:00h a 15:00h.
-
-- Atenció telefònica a través del telèfon: 973 14 08 02

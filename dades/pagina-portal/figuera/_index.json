@@ -16,15 +16,15 @@
  "resum": {
   "total": 186,
   "pagines": 135,
-  "pagines_text": 27,
+  "pagines_text": 25,
   "documents": 51,
   "documents_text": 50,
-  "sense_text": 108,
+  "sense_text": 110,
   "errors": 1,
-  "paraules": 133644,
+  "paraules": 133557,
   "actualitzat": "2026-12-13",
-  "seccions_amb_data": 27,
-  "seccions_antigues": 1,
+  "seccions_amb_data": 25,
+  "seccions_antigues": 0,
   "actualitzat_propi": "2026-11-12",
   "seccions_propies_amb_data": 12,
   "actualitzat_extern": "2026-12-13",
@@ -680,12 +680,12 @@
    "titol": "Òrgans de contractació",
    "data": "2016-08-03",
    "font_ens": null,
-   "paraules": 55,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1432,12 +1432,12 @@
    "titol": "Tècnics/es de l'ens",
    "data": "2026-04-24",
    "font_ens": null,
-   "paraules": 32,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",

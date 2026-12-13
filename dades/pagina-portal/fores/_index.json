@@ -16,18 +16,18 @@
  "resum": {
   "total": 206,
   "pagines": 135,
-  "pagines_text": 20,
+  "pagines_text": 17,
   "documents": 71,
   "documents_text": 71,
-  "sense_text": 115,
+  "sense_text": 118,
   "errors": 0,
-  "paraules": 197078,
-  "actualitzat": "2026-12-12",
-  "seccions_amb_data": 20,
-  "seccions_antigues": 13,
+  "paraules": 196289,
+  "actualitzat": "2026-12-11",
+  "seccions_amb_data": 17,
+  "seccions_antigues": 11,
   "actualitzat_propi": "2026-06-12",
   "seccions_propies_amb_data": 13,
-  "actualitzat_extern": "2026-12-12",
+  "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 572
  },
  "documents": [
@@ -680,12 +680,12 @@
    "titol": "Òrgans de contractació",
    "data": "2016-09-08",
    "font_ens": null,
-   "paraules": 54,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1288,12 +1288,12 @@
    "titol": "Convocatòries de personal",
    "data": "2026-12-12",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 705,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1432,12 +1432,12 @@
    "titol": "Tècnics/es de l'ens",
    "data": "2016-04-18",
    "font_ens": null,
-   "paraules": 30,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",

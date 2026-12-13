@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/serveis-i-
 data: "2026-06-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 124
+paraules: 118
 extraccio: "html"
 motor: "3"
 ---
@@ -36,5 +36,3 @@ c/ Major, 36
 08242 MANRESA
 
 T:934 729 150
-
-Horari: de 8.30 a 14 h

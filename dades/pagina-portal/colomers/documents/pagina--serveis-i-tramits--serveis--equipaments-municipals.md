@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-t
 data: "2020-01-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 104
+paraules: 87
 extraccio: "html"
 motor: "3"
 ---
@@ -32,5 +32,3 @@ Equipaments públics de l'Ajuntament de Colomers:
 - Plaça de la Vila, 2. Horari d'accés sota demanda.
 
 - Centre cívic
-
-- Plaça Catalunya, 1. Horari de dilluns a divendres de 15 a 18h gestionat pels propis usuaris.

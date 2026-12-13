@@ -16,17 +16,17 @@
  "resum": {
   "total": 136,
   "pagines": 135,
-  "pagines_text": 14,
+  "pagines_text": 12,
   "documents": 1,
   "documents_text": 1,
-  "sense_text": 121,
+  "sense_text": 123,
   "errors": 0,
-  "paraules": 3757,
+  "paraules": 3622,
   "actualitzat": "2026-12-04",
-  "seccions_amb_data": 14,
-  "seccions_antigues": 11,
-  "actualitzat_propi": "2016-06-28",
-  "seccions_propies_amb_data": 8,
+  "seccions_amb_data": 12,
+  "seccions_antigues": 9,
+  "actualitzat_propi": "2016-06-21",
+  "seccions_propies_amb_data": 7,
   "actualitzat_extern": "2026-12-04",
   "pagines_pdf": 6
  },
@@ -1432,12 +1432,12 @@
    "titol": "Tècnics/es de l'ens",
    "data": "2016-04-26",
    "font_ens": null,
-   "paraules": 53,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1992,12 +1992,12 @@
    "titol": "Atenció ciutadana",
    "data": "2016-06-28",
    "font_ens": "Propi ens",
-   "paraules": 82,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--atencio-ciutadana.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/serveis-i-t
 data: "2021-10-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 65
+paraules: 30
 extraccio: "html"
 motor: "3"
 ---
@@ -20,7 +20,3 @@ Accés electrònic a través d'internet: [http://www.regencos.cat/](http://www.r
 Atenció presencial a les oficines de l'Ajuntament:
 
 Cr. Torres Jonama, 2, 17214 Regencós, Girona
-
-Horari: Matins de dilluns a divendres de 09.00 h a 13.00 h i tardes dimarts, dimecres i dijous de 18.00 h a 20.00 h
-
-Atenció telefònica a través del telèfon: 972 611369 - 972 611516

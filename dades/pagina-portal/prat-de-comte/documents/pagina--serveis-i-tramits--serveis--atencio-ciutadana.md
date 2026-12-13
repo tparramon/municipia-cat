@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/pratdecomte/govern-obert-i-transparencia/serveis-
 data: "2022-05-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 47
+paraules: 39
 extraccio: "html"
 motor: "3"
 ---
@@ -20,5 +20,3 @@ Els canals d'accés als serveis de l'Ajuntament de Prat de Comte són:
 - Atenció presencial a les oficines de l'ajuntament: Pl. Església, 3.
 
 - Horari: dilluns a divendres de 12:00h a 15:00h.
-
-- Atenció telefònica a través del telèfon: 977428284

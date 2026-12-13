@@ -16,17 +16,17 @@
  "resum": {
   "total": 411,
   "pagines": 135,
-  "pagines_text": 79,
+  "pagines_text": 76,
   "documents": 276,
   "documents_text": 270,
-  "sense_text": 56,
+  "sense_text": 59,
   "errors": 5,
-  "paraules": 988167,
+  "paraules": 988001,
   "actualitzat": "2026-12-13",
-  "seccions_amb_data": 79,
+  "seccions_amb_data": 76,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-09-23",
-  "seccions_propies_amb_data": 57,
+  "seccions_propies_amb_data": 56,
   "actualitzat_extern": "2026-12-13",
   "pagines_pdf": 2619
  },
@@ -680,12 +680,12 @@
    "titol": "Òrgans de contractació",
    "data": "2025-02-26",
    "font_ens": null,
-   "paraules": 106,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1432,12 +1432,12 @@
    "titol": "Tècnics/es de l'ens",
    "data": "2025-02-03",
    "font_ens": null,
-   "paraules": 32,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1784,12 +1784,12 @@
    "titol": "Agenda i activitats de les associacions",
    "data": "2026-04-10",
    "font_ens": "Propi ens",
-   "paraules": 28,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--agenda-i-activitats-de-les-associacions.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",

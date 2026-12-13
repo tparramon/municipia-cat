@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/accio-de-gov
 data: "2016-04-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 64
+paraules: 39
 extraccio: "html"
 motor: "5"
 ---
 Tots els documents del fons són de titularitat pública i, per tant, estan sotmesos a la normativa d'avaluació, sobre la base de la qual se'n determina la conservació, per raó del valor cultural, informatiu o jurídic, o bé l’eliminació.
-
-La documentació és de lliure accés, seguint els procediments organitzativament establerts, llevat d'algunes sèries que contenen dades considerades sensibles d'especial protecció segons la legislació vigent.

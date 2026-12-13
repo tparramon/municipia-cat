@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/serveis-i-t
 data: "2018-01-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 38
+paraules: 20
 extraccio: "html"
 motor: "3"
 ---
@@ -18,7 +18,3 @@ Els canals d'accés als serveis de l'Ajuntament de Foradada són:
 - Accés electrònic a través d'Internet: [www.seu-e.cat](http://www.seu.cat)[/web/foradada](https://www.seu-e.cat/web/foradada).
 
 C/Plaça Major, 1.
-
-Horari: dilluns a divendres de 09:00h a 14:00h.
-
-- Atenció telefònica a través del telèfon: 973 400 095.

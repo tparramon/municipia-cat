@@ -9,12 +9,13 @@ url: "https://seu-e.cat/ca/web/tora/govern-obert-i-transparencia/contractes-conv
 data: "2016-07-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 69
+paraules: 72
 extraccio: "html"
 motor: "5"
 ---
-| Associació de Joves | 850,00€ |
+|  |  |
 | --- | --- |
+| Associació de Joves | 850,00€ |
 | Club Tir Torà | 50,00€ |
 | Club de Bitlles Torà | 50,00€ |
 | Club Tenni Pàdel Tora | 50,00€ |

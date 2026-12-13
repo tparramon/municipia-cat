@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/serveis-i-tr
 data: "2022-04-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 43
+paraules: 35
 extraccio: "html"
 motor: "3"
 ---
@@ -20,5 +20,3 @@ Els canals d'accés als serveis de l'Ajuntament de Caseres són:
 - Atenció presencial a les oficines: Pl. Espanya, 4.
 
 - Horari: dilluns a divendres de 12:00h a 14:00h.
-
-- Atenció telefònica a través del telèfon: 977431909

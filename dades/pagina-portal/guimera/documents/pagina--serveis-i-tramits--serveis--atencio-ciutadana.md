@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/serveis-i-tr
 data: "2019-10-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 54
+paraules: 44
 extraccio: "html"
 motor: "3"
 ---
@@ -22,5 +22,3 @@ Els canals d'accés als serveis de l'Ajuntament de Guimerà són:
 Ctra. de Tàrrega, 26 - 25341 Guimerà (l'Urgell)
 
 - Horari: dilluns a divendres de 11:00h a 13:00h.
-
-- Atenció telefònica a través del telèfon: 973 303 038
