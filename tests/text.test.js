@@ -59,3 +59,30 @@ test('un text amb articles i llistes no queda en un sol bloc', () => {
   assert.equal(sortida.split('\n\n').filter((b) => b.startsWith('####')).length, 2)
   assert.ok(sortida.includes('\n\n1. Aquest primer.'))
 })
+
+test('una taula que arriba com a text d imatge es reconstrueix', () => {
+  const entrada = [
+    '<!-- Start of picture text -->',
+    'CODI   LLOC DE TREBALL<br>F1  Secretaria-Intervenció<br>F2  Tècnic/a Mitjà (Arquitecte tècnic/a)<br>L15  Netejador/a<br><!-- End of picture text -->',
+  ].join('\n')
+  const sortida = reflueix(entrada)
+  assert.match(sortida, /^\| CODI \| LLOC DE TREBALL \|$/m)
+  assert.match(sortida, /^\| F1 \| Secretaria-Intervenció \|$/m)
+  assert.match(sortida, /^\| L15 \| Netejador\/a \|$/m)
+})
+
+test('una taula de text d imatge amb tres columnes també es reconstrueix', () => {
+  const entrada =
+    'DATA   CONCEPTE   IMPORT<br>12/01/2025  Multa de trànsit  300,00 €<br>03/02/2025  Sancions de circulació  150,00 €'
+  const sortida = reflueix(entrada)
+  assert.match(sortida, /^\| 12\/01\/2025 \| Multa de trànsit \| 300,00 € \|$/m)
+  assert.match(sortida, /^\| 03\/02\/2025 \| Sancions de circulació \| 150,00 € \|$/m)
+})
+
+test('si el text d imatge no és una taula, les paraules no s enganxen', () => {
+  const entrada =
+    '<!-- Start of picture text --><br>Acta de la sessió<br>Hi assisteixen tots els regidors<br><!-- End of picture text -->'
+  const sortida = reflueix(entrada)
+  assert.ok(!/sessióHi/.test(sortida), 'dues línies no poden quedar en una paraula')
+  assert.match(sortida, /Acta de la sessió Hi assisteixen tots els regidors/)
+})

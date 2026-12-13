@@ -27,6 +27,35 @@ const netejaTaula = (bloc) =>
     )
     .join('\n')
 
+// Algunes taules del PDF arriben com a text d'imatge: les files venen
+// separades per `<br>` i les columnes per dos o més espais. Si les files són
+// regulars, es reconstrueixen com a taula de markdown. Si no ho són, com a
+// mínim es respecten els salts: traient-los, les paraules de dues cel·les
+// s'enganxaven («... LLOC DE TREBALLE1F1 Secretaria-Intervenció ...»).
+const SALTS_IMATGE = /<br\s*\/?>/i
+
+function taulaDImatge(bloc) {
+  const net = bloc.replace(/<!--[\s\S]*?-->/g, '').trim()
+  const files = net
+    .split(/<br\s*\/?>/gi)
+    .map((linia) => linia.trim())
+    .filter(Boolean)
+  if (files.length < 2) return null
+
+  const celles = files.map((fila) => fila.split(/\s{2,}/).map((cela) => cela.trim()))
+  const columnes = celles[0].length
+  const regulars = columnes >= 2 && columnes <= 8 && celles.every((f) => f.length === columnes)
+  const curtes = celles.every((f) => f.every((cela) => cela.length <= 80))
+  if (!regulars || !curtes) return null
+
+  const [capcalera, ...resta] = celles
+  return [
+    `| ${capcalera.map((c) => c.replace(/\|/g, '\\|')).join(' | ')} |`,
+    `|${capcalera.map(() => '---').join('|')}|`,
+    ...resta.map((fila) => `| ${fila.map((c) => c.replace(/\|/g, '\\|')).join(' | ')} |`),
+  ].join('\n')
+}
+
 const esItem = (linia) => /^\s*(\d+[.)]|[-*])\s+/.test(String(linia ?? ''))
 
 const semblaPuntTabulat = (bloc) => (bloc.match(/\.{4,}/g) ?? []).length >= 2
@@ -128,9 +157,17 @@ export function reflueix(text) {
   const refluixat = String(text)
     .split(/\n{2,}/)
     .map((bloc) => {
-      const net = bloc.trim()
+      let net = bloc.trim()
       if (!net) return ''
       if (ES_TAULA.test(net)) return netejaTaula(net)
+      if (SALTS_IMATGE.test(net)) {
+        const taula = taulaDImatge(net)
+        if (taula) return taula
+        // Si no és una taula, els salts passen a espais: el que no pot passar
+        // és que dues cel·les s'enganxin en una paraula. La resta del pipeline
+        // (taules de punts, prosa) treballa igual que abans.
+        net = net.replace(/<br\s*\/?>/gi, ' ')
+      }
       if (semblaPuntTabulat(net)) return taulaDePunts(net)
       if (COMENCA_ESTRUCTURA.test(net)) return net
       return uneixLinies(net)
