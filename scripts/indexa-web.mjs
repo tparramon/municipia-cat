@@ -360,6 +360,11 @@ for (const [ine, dadesMunicipi] of municipis) {
         const grups = []
         let mode = null
         let resumSeccio = null
+        // Els totals del municipi són del portal. El planejament del RPUC té el
+        // seu propi agregat (`rpuc_*`): comptar-lo aquí faria que les pàgines
+        // transcrites saltessin d'un mig milió a més d'un milió per un corpus
+        // que no ha publicat l'ajuntament.
+        let resumPortal = null
         let nDocuments = 0
         // El planejament del RPUC compta com a document amb text (ho és), però
         // no pot fer que un municipi consti com a ingerit: el text no l'ha
@@ -370,6 +375,9 @@ for (const [ine, dadesMunicipi] of municipis) {
         for (const tipus of entrades) {
           mode = tipus.taula ? 'taula' : 'documents'
           resumSeccio = { ...(resumSeccio ?? {}), ...tipus.resum }
+          if (tipus.id !== 'planejament-rpuc') {
+            resumPortal = { ...(resumPortal ?? {}), ...tipus.resum }
+          }
           if (tipus.taula) {
             await writeFile(
               resolve(destiMun, 'taules', `${tipus.id}.json`),
@@ -468,8 +476,8 @@ for (const [ine, dadesMunicipi] of municipis) {
           if (t.id === 'planejament-rpuc') continue
           if ((nDocuments > 0 || nPortal > 0) && t.id) tipusAmbContingut.add(t.id)
         }
-        documentsTotals += nDocuments + nPortal
-        paginesTotals += resumSeccio?.pagines ?? 0
+        documentsTotals += nDocuments + nPortal - nDocumentsRpuc
+        paginesTotals += resumPortal?.pagines ?? 0
         for (const doc of pagina?.documents ?? []) {
           if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
         }
