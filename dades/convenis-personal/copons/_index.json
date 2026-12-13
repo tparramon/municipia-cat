@@ -1,0 +1,46 @@
+{
+ "municipi": {
+  "ine": "08071",
+  "nom": "Copons",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://copons.cat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/copons/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-f08d10",
+   "titol": "Ajuntament de Copons, empleats públics",
+   "data": "2025-02-13",
+   "url": "https://cido.diba.cat/convenis_collectius/18918762",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3730377",
+   "fitxer": "documents/CV-2025-f08d10.md",
+   "pagines": 4,
+   "paraules": 2093,
+   "sha256": "7fee68f10ccdf71e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3"
+  }
+ ]
+}
