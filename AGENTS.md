@@ -265,9 +265,22 @@ tipus), `tipus_dominant` (el que en publica més), `actualitzat`,
 `seccions_amb_data`, `seccions_antigues`, `actualitzat_propi` (la data que
 declara l'ajuntament, sense les seccions que s'omplen soles des d'un dataset) i
 `seccions_propies_amb_data`. `scripts/estadistiques.mjs` els
-agrega a `web/src/dades/estadistiques.json` per a la portada. L'informe d'OCR
+agrega a `web/src/dades/estadistiques.json`: el bloc `xifres` porta les xifres
+de capçalera amb els denominadors ja calculats, i la portada (`/`) i
+`/dades` no en divideixen cap. L'informe d'OCR
 pendent, amb una fitxa per municipi, viu a `docs/ocr-pendents.md` i el genera
 `npm run informa:ocr` al repositori d'operació.
+
+### La cerca
+
+L'índex invertit és a nivell de document (terme → documents), sense posicions.
+Perquè «josep maria» no sigui un AND de dues paraules que apareixen en llocs
+diferents, `parellesDe()` indexa les parelles de paraules seguides que comencen
+amb majúscula («josep·maria», «santa·maria»), separades només per espais. El
+client les prova abans que res; si no hi són, cau a la cerca per paraules i ho
+diu. Les variants morfològiques són les de plural (ordenança/ordenances,
+pressupost/pressupostos) i es comproven contra l'índex; no es fa servir cap
+arrel curta. Vegeu les decisions 46 i 47 de `docs/decisions.md`.
 
 Els PDFs oficials no es poden incrustar (`X-Frame-Options: SAMEORIGIN`). Els
 serveix `functions/api/pdf.js` des del nostre origen, amb llista blanca d'hosts
@@ -462,6 +475,9 @@ Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
 2. **Text pla HTTP**, per a un agent sense MCP o per a un cercador:
    `/text/index.json`, `/text/<ine>/index.json`, `/text/<ine>/<id>.md` i
    `/llms.txt`. Cada entrada de catàleg porta `url` (la font oficial) i `fitxer`.
+   Si reps un 403 amb `error code: 1010`, és la protecció anti-bot de
+   `pages.dev` i no el corpus: envia un `User-Agent` identificatiu o llegeix el
+   mateix text a `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
 3. **Els JSON derivats** (`web/src/dades/`), si treballes dins del repositori.
 
 Regles per a un agent que respongui amb aquest corpus:
