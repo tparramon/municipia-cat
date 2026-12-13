@@ -260,6 +260,9 @@ let fora = 0
 for (const m of resumMunicipis) {
   const cataleg = JSON.parse(await readFile(resolve(DESTI, m.ine, 'index.json'), 'utf8'))
   for (const doc of cataleg.documents) {
+    // Els documents compartits surten a centenars de municipis: al sitemap hi
+    // anirien 400 vegades la mateixa pàgina i traurien les altres.
+    if (String(doc.ruta ?? '').includes('/_compartits/')) continue
     if (urls.length >= TOPALL) {
       fora += 1
       continue

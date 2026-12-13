@@ -361,6 +361,11 @@ for (const [ine, dadesMunicipi] of municipis) {
         let mode = null
         let resumSeccio = null
         let nDocuments = 0
+        // El planejament del RPUC compta com a document amb text (ho és), però
+        // no pot fer que un municipi consti com a ingerit: el text no l'ha
+        // publicat l'ajuntament, i si hi comptés, els 947 municipis sortirien
+        // amb cobertura sense haver-los revisat.
+        let nDocumentsRpuc = 0
 
         for (const tipus of entrades) {
           mode = tipus.taula ? 'taula' : 'documents'
@@ -382,7 +387,10 @@ for (const [ine, dadesMunicipi] of municipis) {
               if (tipus.id === 'planejament-rpuc') delete net.pdf
               if (net.ruta) totalDocs += 1
               documents.push(net)
-              if (net.estat === 'extret' || net.estat === 'publicada' || net.extern) nDocuments += 1
+              if (net.estat === 'extret' || net.estat === 'publicada' || net.extern) {
+                nDocuments += 1
+                if (tipus.id === 'planejament-rpuc') nDocumentsRpuc += 1
+              }
             }
             // Del més recent al més antic: una llista de decrets o d'actes
             // que arriba en l'ordre en què el crawler els va trobar no diu
@@ -430,6 +438,29 @@ for (const [ine, dadesMunicipi] of municipis) {
           }
         }
 
+        // Els documents del web municipal: el que l'ajuntament publica a la
+        // seva web i no al portal. Van en un grup propi perque qui consulta
+        // sàpiga on era el document si l'ha d'anar a buscar a la font.
+        if (pagina?.web?.length) {
+          const jaHiEs = new Set(
+            [
+              ...grups.flatMap((g) => g.documents.map((d) => d.url)),
+              ...(pagina.documents ?? []).map((d) => d.url),
+            ].filter(Boolean)
+          )
+          const docsWeb = []
+          for (const doc of pagina.web) {
+            const net = normalitza(doc, 'pagina-web', origenWeb)
+            if (jaHiEs.has(net.url)) continue
+            if (net.ruta) totalDocs += 1
+            docsWeb.push(net)
+            if (net.estat === 'extret' || net.estat === 'duplicat') nPortal += 1
+          }
+          if (docsWeb.length > 0) {
+            grups.push({ nom: 'Documents del web municipal', documents: docsWeb })
+          }
+        }
+
         for (const t of entrades) {
           // La varietat d'un ajuntament és el que ell publica; el planejament
           // del RPUC el tenen tots els municipis per igual, així que sumar-lo
@@ -442,13 +473,16 @@ for (const [ine, dadesMunicipi] of municipis) {
         for (const doc of pagina?.documents ?? []) {
           if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
         }
+        for (const doc of pagina?.web ?? []) {
+          if (doc.estat === 'extret') paginesTotals += doc.pagines ?? 0
+        }
 
         // Cinc estats: documents transcrits, nomes el text de la pagina, una
         // pagina oficial que existeix pero esta en blanc (no hi ha pujat res:
         // es un forat de transparencia, no informacio), una seccio amb dataset
         // pero res llegible, o cap dada publicada.
         const teDades =
-          nDocuments > 0 ||
+          nDocuments - nDocumentsRpuc > 0 ||
           nPortal > 0 ||
           (mode === 'taula' && (resumSeccio?.total ?? 0) > 0)
         const tePagina = pagina?.pagina?.estat === 'extret'

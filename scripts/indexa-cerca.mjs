@@ -63,7 +63,15 @@ for (const municipi of municipis.municipis) {
   const cataleg = JSON.parse(
     await readFile(resolve(TEXT, municipi.ine, 'index.json'), 'utf8')
   )
-  const documents = cataleg.documents.filter((d) => d.estat !== 'no-publicada')
+  // Els documents compartits (plans territorials i directors que afecten
+  // centenars de municipis) no entren a l'índex de cada municipi: el mateix
+  // text de 400 planes pesaria 400 vegades i el navegador es baixaria un fitxer
+  // de desenes de MB per cercar-hi exactament el mateix. Es troben per la cerca
+  // global, i el text s'obre igual des de la fitxa del municipi.
+  const compartit = (d) => String(d.ruta ?? '').includes('/_compartits/')
+  const documents = cataleg.documents.filter(
+    (d) => d.estat !== 'no-publicada' && !compartit(d)
+  )
   const postings = new Map()
 
   for (const [index, doc] of documents.entries()) {
