@@ -16,7 +16,12 @@ import { readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { NOMS_TIPUS, classificaDocumentRpuc, tipusDominant } from '../web/src/lib/tipus.js'
+import {
+  NOMS_TIPUS,
+  classificaDocumentRpuc,
+  esPlanejamentGeneral,
+  tipusDominant,
+} from '../web/src/lib/tipus.js'
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
@@ -111,9 +116,10 @@ function grupsRpuc(index) {
   const supramunicipal = []
   for (const doc of index.documents ?? []) {
     const expedient = expedients.get(doc.expedient) ?? {}
-    if (!expedient.propis) supramunicipal.push(doc)
-    else if (expedient.vigent) vigent.push(doc)
-    else anterior.push(doc)
+    const general = esPlanejamentGeneral(expedient.instrument)
+    if (expedient.vigent && (expedient.propis || general)) vigent.push(doc)
+    else if (expedient.propis) anterior.push(doc)
+    else supramunicipal.push(doc)
   }
 
   const ordena = (docs) =>

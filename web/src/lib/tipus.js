@@ -54,9 +54,30 @@ export function nomTipus(id, alternatiu = null) {
 // que no té res a cercar (plànols, que són imatges). Serveix per ordenar la
 // llista i per decidir què val la pena transcriure primer.
 const GRUPS_RPUC = [
-  { id: 'normativa', nom: 'Normativa', ordre: 0, prova: /norm(?:es|ativa)|ordenan|articulat|text\s*ref[oò]s|reglament/i },
-  { id: 'memoria', nom: 'Memòria i estudis', ordre: 1, prova: /mem[oò]ria|informe|estudi|avaluaci|sostenibilitat|cat[aà]leg|agenda|programa/i },
-  { id: 'planol', nom: 'Plànols', ordre: 3, prova: /pl[aà]nol|plano|cartograf|ortofoto|imatge|fitxa gr[aà]fica/i },
+  {
+    id: 'normativa',
+    nom: 'Normativa',
+    ordre: 0,
+    // «Document unitari» i «DUN» són el text refós d'una modificació: és el
+    // document que conté les normes, encara que el títol no ho digui.
+    prova: /norm(?:es|ativa)|ordenan|articulat|text\s*ref[oò]s|reglament|document unitari|\bdun\b/i,
+  },
+  {
+    id: 'memoria',
+    nom: 'Memòria i estudis',
+    ordre: 1,
+    prova: /mem[oò]ria|informe|estudi|avaluaci|sostenibilitat|cat[aà]leg|agenda|programa/i,
+  },
+  {
+    id: 'planol',
+    nom: 'Plànols',
+    ordre: 3,
+    // Els plànols dels POUM arriben numerats i amb el nom del que dibuixen
+    // («02. Estructura general i orgànica del territori», «03. Qualificació del
+    // sòl»). No tenen capa de text: són imatges.
+    prova:
+      /pl[aà]nol|plano|cartograf|ortofoto|imatge|fitxa gr[aà]fica|estructura general|qualificaci[oó] del s[oò]l|classificaci[oó] del s[oò]l|ordenaci[oó] detallada|divisi[oó] general|zonificaci|r[eè]gim i|planejament vigent|emplaçament|situaci[oó] i emplaçament|gui|proposta de|qualificacions/i,
+  },
 ]
 
 // Classifica un document del RPUC pel títol. És una heurística i per això és
@@ -66,6 +87,18 @@ export function classificaDocumentRpuc(titol) {
   const text = String(titol ?? '')
   const grup = GRUPS_RPUC.find((g) => g.prova.test(text))
   return grup ? { id: grup.id, nom: grup.nom, ordre: grup.ordre } : { id: 'altre', nom: 'Altres', ordre: 2 }
+}
+
+// Un pla plurimunicipal és el planejament general de cada municipi que cobreix
+// (el POUM de Biosca val per Granyena de Segarra i Sant Guim de la Plana; el de
+// Bolvir, per Meranges i Riu de Cerdanya), però el registre el té a nom d'un sol
+// municipi. Aquests compten com a planejament vigent del municipi, no com a
+// supramunicipal: és el que mana allà.
+const PROVA_GENERAL =
+  /ordenaci[oó] urban[ií]stica|normes subsidi[aà]ries|normes de planejament|pla general|text\s*ref[oò]s/i
+
+export function esPlanejamentGeneral(instrument) {
+  return PROVA_GENERAL.test(String(instrument ?? ''))
 }
 
 // El tipus amb més documents d'un repartiment { id: n }. Retorna null si no

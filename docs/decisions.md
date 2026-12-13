@@ -615,3 +615,56 @@ expansions de les files següents no tornin a afegir el que ja hi és.
 **Conseqüències.** Tres files del dataset que apunten a una fitxa de tres
 publicacions donen tres documents, no nou. I el títol que llegeix una persona
 (resum de l'ens) i el text que es transcriu parlen de la mateixa publicació.
+
+## 30. El planejament s'ha de transcriure en dues passades: primer sense OCR, i la cua d'OCR és el resultat
+
+**El problema.** El planejament municipal és el document que més distingeix un
+municipi d'un altre, i és el pitjor digitalitzat: les NNSS dels anys vuitanta i
+noranta són escaneigs. Provant-ho sobre municipis ja ingerits, el resultat va ser
+contundent: a Centelles, 16 expedients propis i vigents i **cap** document amb
+capa de text; a Castellfollit de Riubregós, el mateix. El text natiu que sí que
+hi ha és el dels plans de la Generalitat (pla territorial, PDU), que sumen milers
+de pàgines. Una passada «sense OCR» sobre el planejament propi, doncs, dona molt
+poc text. Però no és feina perduda: és l'única manera barata de **saber quins
+PDFs són escanejats**, i sense això la cua d'OCR és una endevinalla.
+
+**Decisió.** Dues passades, en aquest ordre i sense barrejar-les.
+
+1. **Text natiu** (`rpuc.mjs --tots --docs --propis --prioritari`): baixa el PDF,
+   n'extreu el text amb pymupdf i desa `pagines` sempre, tingui text o no. Un
+   document que en surt amb 0 paraules queda `sense-text` **amb el nombre de
+   pàgines**, que és exactament el que necessita qui faci OCR després.
+2. **OCR**: agafa aquests `sense-text` amb pàgines (els llistats a
+   `docs/ocr-pendents.md`, que genera `npm run informa:ocr` a partir del mateix
+   corpus) i els passa per Tesseract. No cal cap llista feta a mà.
+
+**Per què no OCR directament a tot.** Perquè el 2-3% que té capa de text no
+necessita OCR (és més lent i pitjor que el text natiu), i perquè el volum és
+enorme: 83.597 documents als expedients vigents. Fer-ho tot seria mesos de màquina
+per documents que no aporten res a un cercador.
+
+**Què es transcriu primer, i per què això és la meitat de la feina.** Dins d'un
+expedient de planejament hi ha de tot. Amb `--prioritari` només entren els
+documents que poden contenir el text que obliga o l'explica: **normativa
+(10.162 documents amb el «document unitari» i el «DUN», que són text refós) i
+memòria (7.460)**. Queden fora 48.145 acords d'aprovació, resolucions i
+notificacions, i 17.899 plànols, que són imatges i no tenen res a cercar. La
+classificació viu a `classificaDocumentRpuc()` (`web/src/lib/tipus.js`) perquè és
+la mateixa que ordena la secció a la web: si un títol nou queda mal classificat,
+es canvia la regla i es regenera l'índex.
+
+**El titular de l'expedient no es pot comparar amb `===`.** El registre escriu el
+nom oficial («L'Ametlla de Mar», «Sant Carles de la Ràpita») i el directori el nom
+curt («Ametlla de Mar», «Ràpita»): la comparació literal deixava **142 municipis
+sense cap planejament propi**, i eren justament els que tenen NNSS antigues amb
+article. Es compara normalitzat (sense accents, sense apòstrof, sense article,
+acceptant abreujaments i entitats fusionades). Amb la regla bona, **942 dels 947**
+tenen pla propi vigent; els 5 restants (Canejan, Meranges, Riu de Cerdanya,
+Granyena de Segarra, Sant Guim de la Plana) els cobreix un pla plurimunicipal, que
+compta com a vigent igualment.
+
+**Conseqüències.** La secció de planejament deixa de ser una llista plana de 480
+documents sense cap criteri: s'agrupa igual a tots els municipis (vigent, propi
+anterior, supramunicipal) i dins de cada grup mana la normativa, després la
+memòria i al final els plànols. I el text del planejament, quan arriba, arriba
+amb pàgines: la cua d'OCR no és una llista d'opinions, és el que ha quedat buit.
