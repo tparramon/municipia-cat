@@ -1,0 +1,2169 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--ac972f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08166"
+titol: "clicant aquí"
+url: "https://seu-e.cat/documents/4388303/20048841/Inventari+general+del+patrimoni_any+2025.pdf/dc8d8500-23e1-4928-88da-b140cc6aee8e"
+data: "2025"
+pdf: "https://seu-e.cat/documents/4388303/20048841/Inventari+general+del+patrimoni_any+2025.pdf/dc8d8500-23e1-4928-88da-b140cc6aee8e"
+pagines: 66
+paraules: 20291
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:21 Pàg. 1 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.A**<br>**PARCS I JARDINS**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|1|120103<br>436|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||0|0|
+|||ZONA VERDA AL CANTÓ DEL PONT<br>VELL<br>|||30/11/1980|||||0|0|
+|2|4 372 7<br>120103<br>438|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||4.372,71|4.372,71|
+|||ZONA VERDA EL FIRAL<br>|||21/05/1995|||||0|0|
+|3|17 533 0<br>120103<br>440|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||27.546,39|17.533,01|
+|||PARC XESCO BOIX|||31/12/2012|||||0|10.013,38|
+|**TOTAL S**|**ubepígraf:**|**I.1.A**<br>**PARCS I JARDINS**|||C. Adq.:<br>**0**||**0**<br>Dot.:||V.B.C.:|**31.919,10**||
+||||||||**21.905,72**<br>F.A.:<br>||V.C.|**10.013,38**||
+|4|120102<br>1|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||0|0|
+|||C ABAIX<br>|||31/12/2004|||||0|0|
+|5|233 978 0<br>120102<br>2|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||233.978,00|233.978,00|
+|||PL AJUNTAMENT<br>|||31/12/2004|||||0|0|
+|6|8 537 1<br>120102<br>3|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||9.161,66|8.537,15|
+|||C ANTONI COSTA|||31/12/2002|||||0|624,51|
+|7|120102<br>4|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||0|0|
+|||C ANTONI GAUDÍ|||31/12/2005|||||0|0|
+|8|120102<br>5|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||0|0|
+
+<!-- pàgina 2 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 2 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C BERGA<br>|||31/12/2004|||0|0|
+|9|5 041 9<br>120102<br>6|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||5.041,94|5.041,94|
+|||TRVA CALLISA|||30/11/2002|||0|0,00|
+|10|120102<br>7|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||PL CAPDEVALL|||31/12/2004|||0|0|
+|11|120102<br>8|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C CARREROT|||31/12/2004|||0|0|
+|12|120102<br>9|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||VIA CARRILET|||31/12/2004|||0|0|
+|13|120102<br>10|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||CASES ASLAND|||31/12/2004|||0|0|
+|14|122 057 8<br>120102<br>11|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||122.057,82|122.057,82|
+|||CTRA CASTELLAR DE N'HUG|||31/12/2001|||0|0|
+|15|120102<br>12|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C CERDANYA|||31/12/2004|||0|0|
+|16|120102<br>13|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C CINQUÉ COROMINES|||31/12/2004|||0|0|
+
+<!-- pàgina 3 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 3 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|17|120102<br>14|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||8.745,71|4.040,04|
+|||C COMAFIGUERA|||31/12/2001|||0|4.705,67|
+|18|20 903 6<br>120102<br>15|000||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||32.550,45|20.903,60|
+|||PL COROMINES|||31/12/2004|||0|11.646,85|
+|19|120102<br>16|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||TRVA COROMINES|||31/12/2004|||0|0|
+|20|120102<br>17|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C DOCTOR CISNEROS<br>|||31/12/2004|||0|0|
+|21|14 416 4<br>120102<br>18|800||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||14.416,48|14.416,48|
+|||C ESCORXADOR<br>|||30/11/2002|||0|0|
+|22|71 402 1<br>120102<br>19|600||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||71.402,16|71.402,16|
+|||C ESGLÉSIA<br>|||31/12/2001|||0|0|
+|23|71 270 8<br>120102<br>20|100||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||71.270,81|71.270,81|
+|||PL ESGLÉSIA|||31/12/2001|||0|0|
+|24|120102<br>21|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||BARRI FIRAL I|||31/12/2004|||0|0|
+|25|120102<br>22|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+
+<!-- pàgina 4 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Data obtenció 19/10/2026 18:22 Pàg. 4 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||BARRI FIRAL II<br>|||31/12/2004|||0|0|
+|26|1 523 7<br>120102<br>23|600||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.523,76|1.523,76|
+|||C FONT<br>|||19/07/2001|||0|0|
+|27|113 972 0<br>120102<br>24|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||115.581,84|113.972,02|
+|||PL FORT<br>|||31/12/2004|||0|1.609,82|
+|28|8 081 1<br>120102<br>25|800||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||37.474,66|8.081,18|
+|||TRVA FURRIOLES|||31/12/2004|||0|29.393,48|
+|29|120102<br>26|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C FURRIOLES D'ABAIX|||31/12/2004|||0|0|
+|30|120102<br>27|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C FURRIOLES DE DALT|||31/12/2004|||0|0|
+|31|120102<br>28|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C JUSSÀ|||31/12/2004|||0|0|
+|32|875 6<br>120102<br>29|400<br>C LLOBREGAT||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2004|0 00||1.950,07<br>0|875,64<br>1.074,43|
+|33|2 894 7<br>120102<br>30|800<br>C MIG||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>30/11/2002|0 00||2.894,78<br>0|2.894,78<br>0|
+
+<!-- pàgina 5 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 5 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|34|120102<br>31|PL MOLÍ DE LA VILA||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2004|||89.373,53<br>0|89.373,53<br>0|
+|35|2 775 3<br>120102<br>32|000||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.775,30|2.775,30|
+|||C MOSSÈN CINTO VERDAGUER<br>|||30/11/2002|||0|0|
+|36|64 694 8<br>120102<br>33|800||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||64.694,88|64.694,88|
+|||C NATZARET|||31/12/2002|||0|0|
+|37|120102<br>34|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C NORD<br>|||31/12/2004|||0|0|
+|38|7 982 5<br>120102<br>35|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||7.982,54|7.982,54|
+|||C NOU|||30/11/2002|||0|0|
+|39|120102<br>36|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C PARE RAMON<br>|||31/12/2004|||0|0|
+|40|25 684 8<br>120102<br>37|500||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||46.645,36|25.684,85|
+|||C PAU CASALS|||31/12/2002|||0|20.960,51|
+|41|120102<br>38|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C PERDUT<br>|||31/12/2004|||0|0|
+|42|4 031 1<br>120102<br>39|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||4.031,12|4.031,12|
+
+<!-- pàgina 6 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 6 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||C PONTARRO<br>|||30/11/2002|||0|0|
+|43|83 349 8<br>120102<br>40|700||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||83.349,87|83.349,87|
+|||C PORXOS<br>|||12/08/2004|||0|0|
+|44|2 884 1<br>120102<br>41|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||12.031,07|2.884,14|
+|||C PRIMER COROMINES|||31/12/2004|||0|9.146,93|
+|45|120102<br>42|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C PUJADA DEL CASAL<br>|||31/12/2004|||0|0|
+|46|5 782 9<br>120102<br>43|700||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||15.678,63|5.782,97|
+|||C QUART COROMINES<br>|||31/12/2004|||0|9.895,66|
+|47|10 810 3<br>120102<br>44|000||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||17.230,40|10.810,30|
+|||PL RAMON D'URTX<br>|||31/12/2004|||0|6.420,10|
+|48|19 215 5<br>120102<br>45<br>|000<br>C REGATELL<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>19/07/2001|0 00<br>||19.215,50<br>0|19.215,50<br>0|
+|49|164 873 2<br>120102<br>46|100||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||164.873,21|164.873,21|
+|||CTRA RIPOLL|||19/07/2001|||0|0|
+|50|7 193 3<br>120102<br>47|700||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||9.934,10|7.193,37|
+|||C SALVADOR TORRENTS|||31/12/2004|||0|2.740,73|
+
+<!-- pàgina 7 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 7 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|51|120102<br>48|PDA SANT ANTONI||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>19/07/2001|||1.523,76<br>0|1.523,76<br>0|
+|52|6 284 8<br>120102<br>49|800||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||6.284,88|6.284,88|
+|||PL SANT ISIDRE|||31/12/2002|||0|0|
+|53|120102<br>50|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C SEGON COROMINES|||31/12/2004|||0|0|
+|54|120102<br>51|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C SETÉ COROMINES|||31/12/2004|||0|0|
+|55|120102<br>52|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C SISÉ COROMINES|||31/12/2004|||0|0|
+|56|120102<br>53|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C SOLEDAT|||31/12/2004|||0|0|
+|57|120102<br>54|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C TERCER COROMINES|||31/12/2004|||0|0|
+|58|120102<br>55|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||C TOSES|||31/12/2004|||0|0|
+|59|120102<br>56|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+
+<!-- pàgina 8 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 8 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.B**<br>**PLACES I VIALS URBANS**|||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|||C UNIÓ|||31/12/2004||||||0|0|
+|60|120102<br>57|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00|||0|0|
+|||C VELL<br>|||31/12/2004||||||0|0|
+|61|67 380 3<br>120102<br>58|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00|||67.380,32|67.380,32|
+|||C VERGER|||31/12/2004||||||0|0|
+|62|120102<br>59|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00|||0|0|
+|||C VUITÉ COROMINES|||31/12/2004||||||0|0|
+|63|120102<br>60|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00|||0|0|
+|||C ÀNGEL GUIMERÀ|||31/12/2004||||||0|0|
+|**TOTAL S**|**ubepígraf:**|**I.1.B**<br>**PLACES I VIALS URBANS**|||C. Adq.:<br>**0**|D|ot.:|**0**||V.B.C.:|**1.341.054,61**||
+|||||||F|.A.:<br>|**1.242.835,92**<br>||V.C.|**98.218,69**||
+|64|21 499 5<br>120104<br>565|300||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00|||44.536,54|21.499,53|
+|||CTRA. DE LA POBLA DE LILLET A<br>ST. JAUME DE FRONTANYÀ<br>|||01/01/2018||||||0|23.037,01|
+|65|23 380 8<br>120104<br>568|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00|||49.482,26|23.380,88|
+|||CAMÍ MONESTIR DE STA. MARIA<br>LILLET AL MUNICIPI<br>|||01/01/2018||||||0|26.101,38|
+|66|7 084 3<br>120104<br>575|00||COMPRA|25.455,98||0|00|||56.865,28|7.084,38|
+|||1R. ARRANJ. CTRA. FALGÀS|||17/12/2020||||||0|49.780,90|
+
+<!-- pàgina 9 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 
+
+18:22 
+
+Pàg. 9 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.C**<br>**VIALS NO URBANS**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|67|120104<br>579|||COMPRA|22.919,82|||||25.456,62|797,87|
+|||ÚLTIM TRAM ARANJ. CTRA. FALGÀS<br>|||31/03/2021|||||0|24.658,75|
+|68|7 313 8<br>120104<br>596|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||33.791,97|7.313,84|
+|||CAMI CAL PUJOL|||03/10/2022|||||0|26.478,13|
+|**TOTAL S**|**ubepígraf:**|**I.1.C**<br>**VIALS NO URBANS**|||C. Adq.:<br>**48.375,80**||**0**<br>Dot.:||V.B.C.:|**210.132,67**||
+||||||||**60.076,50**<br>F.A.:<br>||V.C.|**150.056,17**||
+|69|50 248 3<br>120101<br>418|800||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||103.948,48|50.248,38|
+|||SOLAR APARCAMENT<br>|||05/11/1987|||||0|53.700,10|
+|70|33 074 5<br>120105<br>443|500||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||33.074,55|33.074,55|
+|||PASAREL·LA CINEMA LLOBREGAT|||31/12/1999|||||0|0|
+|71|120105<br>444<br>|PONT FÀBRICA CAL COSTA<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/1999||0 00<br>|||0<br>0|0<br>0|
+|72|23 836 6<br>120101<br>445|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||132.540,37|23.836,64|
+|||APARCAMENT DE TERRA|||17/03/2003|||||0|108.703,73|
+|73|120105<br>446|||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0 00|||0|0|
+|||PONT VELL|||31/12/1999|||||0|0|
+|74|120105<br>447|PONT LA PETITA||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/1999||0 00|||0<br>0|0<br>0|
+
+<!-- pàgina 10 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 10 
+
+**LLIBRE** 
+
+## **A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.1**<br>**ÚS PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.1.D**<br>**ALTRES BÉNS D'ÚS PÚBLIC**||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**<br>**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**<br>**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|75|120105<br>450||INSPECCIÓ FÍSICA O<br>INVENTARI|0||||0|0|
+|||CANAL||01/10/2005||||0|0|
+|76|120105<br>451||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||0|0|
+|||CANAL<br>||13/10/2005||||0|0|
+|77|1 033 5<br>120105<br>495|200|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||6.302,59|1.033,52|
+|||FONT DE SANT ISIDRE<br>||01/01/1986||||0|5.269,07|
+|78|3 114 5<br>120105<br>496|100|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||7.576,36|3.114,51|
+|||FONT GROSSA<br>||01/01/1986||||0|4.461,85|
+|79|635 1<br>120105<br>497|800|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET|||635,18|635,18|
+|||FONT XICA<br>||01/01/1986||||0|0,00|
+|80|1 934 8<br>120105<br>498|700|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET|||1.934,87|1.934,87|
+|||FONT DE SANT ROC||01/01/1986||||0|0|
+|81|120105<br>551||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||0|0|
+|||FONT DE CAN TICO||31/12/2014||||0|0|
+|82|120105<br>552||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00|||0|0|
+|||FONT DE CAN TON GRAVAT||31/12/2014||||0|0|
+|**TOTAL S**|**ubepígraf:**|**I.1.D**<br>**ALTRES BÉNS D'ÚS PÚBLIC**||C. Adq.:<br>**0**|**0**<br>Dot.:||V.B.C.:|**286.012,40**||
+||||||**113.877,65**<br>F.A.:||V.C.|**172.134,75**||
+
+<!-- pàgina 11 -->
+
+# **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 11 
+
+|**A**<br>**LLIBRE**||**LIBRO A: BIENES, DERE**|**CHOS Y OBLIGACIONES DEL**|**ENTE LOCAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**EPÍGRAF:**|**I.1**|**ÚS PÚBLIC**|||||||||
+|**SUBEPÍGRAF:**|**I.1.D**|**ALTRES BÉNS D'ÚS PÚBLIC**|||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRIP**|**CIÓ**|**C. COST**|**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|**TOTAL Epígraf:**|**I.1**|**ÚS PÚBLIC**||C. Adq.:<br>**48.375,80**|Dot.:|**0**||V.B.C.:|**1.869.118,78**||
+||||||F.A.:|**1.438.695,79**||V.C.|**430.422,99**||
+
+<!-- pàgina 12 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 12 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|62 748 6<br>110101<br>463|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||104.561,58|62.748,62|
+|||XALET DE CATLLARÀS|||02/01/1958|||0|41.812,96|
+|2|4 422 9<br>110101<br>464|900||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||4.422,99|4.422,99|
+|||REGUGI EXCURSIONISTES<br>|||02/01/1958|||0|0|
+|3|38 902 8<br>110102<br>465|000||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||242.351,77|38.902,80|
+|||CEMENTIRI<br>|||07/03/1903|||0|203.448,97|
+|4|58 923 3<br>110101<br>466|500||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||58.923,35|58.923,35|
+|||MAGATZEM CEMENTIRI|||07/03/1903|||0|0|
+|5|33 731 2<br>110101<br>468|700||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||33.731,27|33.731,27|
+|||CASA DE VALLFOGONA<br>|||21/12/1970|||0|0,00|
+|6|34 688 3<br>110103<br>469|900||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||34.688,39|34.688,39|
+|||MIRADOR ROC DE LA LLUNA<br>|||21/12/1970|||0|0|
+|7|148 279 3<br>110103<br>471|900||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||154.248,81|148.279,39|
+|||CAMP DE FUTBOL|||01/01/1988|||0|5.969,42|
+|8|84 170 5<br>110103<br>472|600||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||100.913,51|84.170,56|
+|||PISTA ESPORTIVA<br>|||31/12/1976|||0|16.742,95|
+|9|399 214 5<br>110103<br>473|800||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||638.455,70|399.214,58|
+
+<!-- pàgina 13 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció Pàg. 13 
+
+19/10/2026 18:22 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.A**<br>**IMMOBLES**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||PISICINA MUNICIPAL<br>|||30/11/1986|||0|239.241,12|
+|10|27 312 5<br>110101<br>474|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||49.757,17|27.312,52|
+|||ESCORXADOR MUNICIPAL<br>|||01/01/1988|||0|22.444,65|
+|11|134 798 8<br>110101<br>475|900||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||274.323,09|134.798,89|
+|||AJUNTAMENT<br>|||02/08/1961|||0|139.524,20|
+|12|42 257 7<br>110101<br>476|900||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||131.350,44|42.257,79|
+|||CENTRE CÍVIC I BIBLIOTECA<br>|||01/01/1988|||0|89.092,65|
+|13|27 803 4<br>110101<br>477|600||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||36.583,61|27.803,46|
+|||GARATGE MUNICIPAL<br>|||01/01/1988|||0|8.780,15|
+|14|59 369 9<br>110101<br>478|600||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||246.793,37|59.369,96|
+|||NOU PAVELLÓ<br>|||01/07/2005|||0|187.423,41|
+|15|308 002 5<br>110101<br>479|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||445.094,08|308.002,54|
+|||RESIDÈNCIA GERIÀTRICA I<br>DISPENSARI MÈDIC<br>|||01/01/1988|||0|137.091,54|
+|16|180 059 2<br>110103<br>480|100||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||233.405,58|180.059,21|
+|||PISTA DE TENNIS<br>|||29/09/1983|||0|53.346,37|
+|17|178 917 1<br>110101<br>481|500||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||349.887,29|178.917,15|
+|||CEIP|||31/12/1977|||0|170.970,14|
+
+<!-- pàgina 14 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 
+
+Pàg. 14 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.A**<br>**IMMOBLES**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|18|110101<br>482|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||||81.532,16|1.831,37|
+|||OFICINA DE TURISME<br>|||01/01/1988|||||0|79.700,79|
+|19|33 878 9<br>110101<br>483|700||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0|00|||54.643,98|33.878,97|
+|||CASAL DEL PENSIONISTA I SALÓ LA<br>FLOR<br>|||01/01/1995|||||0|20.765,01|
+|20|88 972 9<br>110101<br>485|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0|00|||107.565,14|88.972,98|
+|||CASA ICONA|||31/12/1977|||||0|18.592,16|
+|21|100101<br>486|SOLAR CAPELLA SANT ANTONI||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2005|0<br>|00<br>|||0<br>0|0<br>0|
+|22|110101<br>487<br>|CAPELLA SANT ANTONI<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2005|0<br>|00<br>|||0<br>0|0<br>0|
+|23|30 752 2<br>110101<br>494<br>|900<br>CINEMA LLOBREGAT<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>23/06/2009|0<br>|00<br>|||93.042,10<br>0|30.752,29<br>62.289,81|
+|24|22 223 4<br>110101<br>554|800<br>APARCAMENT BARRI COROMINES||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/08/2015|0|00|||107.495,39<br>0|22.223,48<br>85.271,91|
+|**TOTAL S**|**ubepígraf:**|**I.2.A**<br>**IMMOBLES**|||C. Adq.:<br>**0**|Dot.:|**0**||V.B.C.:|**3.583.770,77**||
+|||||||F.A.:<br>|**2.001.262,56**<br>||V.C.|**1.582.508,21**||
+|25|320201<br>462|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0|00|||0|0|
+
+<!-- pàgina 15 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+19/10/2026 18:22 
+
+Pàg. 15 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||DIPÒSIT<br>|||31/12/2014|||0|0|
+|26|4 390 4<br>320201<br>467|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||9.280,97|4.390,44|
+|||DIPÒSIT A POLÍGON 7 PARCEL·LA<br>31|||31/12/2014|||0|4.890,53|
+|27|320201<br>470|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||DIPÓSIT A POLÍGON 7 PARCEL·LA<br>54|||19/06/1997|||0|0|
+|28|320201<br>488|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||DIPÒSIT HORTS DEL SANT|||31/12/2014|||0|0|
+|29|14 980 7<br>320201<br>489|100<br>DIPÒSIT DE VENTAIOLA||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2003|0 00||29.731,16<br>0|14.980,71<br>14.750,45|
+|30|320201<br>492|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||DIPÒSIT A MAS EL TINAR<br>|||31/12/2014|||0|0|
+|31|587 894 8<br>320201<br>501|900||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||698.498,06|587.894,89|
+|||INVERSIONS EN ENLLUMENAT<br>PÚBLIC<br>|||31/12/2003|||0|110.603,17|
+|32|548 652 5<br>320201<br>503|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||895.618,58|548.652,54|
+|||INVERSIONES EN XARXA D'AIGUA|||31/12/2002|||0|346.966,04|
+|33|944 2<br>330108<br>504|300<br>MOBILIARI URBÀ 2001||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2001|0 00||944,23<br>0|944,23<br>0|
+
+<!-- pàgina 16 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 16 
+
+|**LLIBRE**|**A**<br>|**LIBRO A: BIENES, DE**|**RECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**I.2**<br>**SERVEI PÚBLIC**||||||||||
+||**SUBEPÍGRAF:**|**I.2.C**<br>**MOBLES**||||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**<br>|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**<br>||**DOT. AMORT**|**V.C.**|
+|34|646 9<br>330108<br>505|300||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00||646,93|646,93|
+|||MOBILIARI URBÀ 2003<br>|||31/12/2003|||||0|0,00|
+|35|238 3<br>330108<br>506|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00||238,32|238,32|
+|||MOBILIARI URBÀ 2005<br>|||31/12/2005|||||0|0|
+|36|46 074 6<br>330108<br>507|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00||46.074,62|46.074,62|
+|||MOBILIARI URBÀ 2010<br>|||31/12/2010|||||0|0|
+|37|6 084 1<br>330108<br>508|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0||0|00||6.084,10|6.084,10|
+|||MOBILIARI URBÀ 2007<br>|||31/12/2007|||||0|0|
+|38|4 437 7<br>320201<br>583|00<br>XARXA WIFI MUNCIIPAL||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/07/2021||0|00||14.960,96<br>0|4.437,70<br>10.523,26|
+|**TOTAL S**|**ubepígraf:**|**I.2.C**<br>**MOBLES**|||C. Adq.:<br>**0**|D|ot.:|**0**|V.B.C.:|**1.702.077,93**||
+|||||||F|.A.:|**1.214.344,48**|V.C.|**487.733,45**||
+|**TOTAL E**|**pígraf:**|**I.2**<br>**SERVEI PÚBLIC**|||C. Adq.:<br>**0**|D|ot.:|**0**|V.B.C.:|**5.285.848,70**||
+|||||||F|.A.:|**3.215.607,04**|V.C.|**2.070.241,66**||
+
+<!-- pàgina 17 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 17 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**<br>|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|100101<br>339|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TERRENY CASA FALGAS|||31/12/1952|||0|0|
+|2|100101<br>340|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||13.906,04|0|
+|||POLÍGON 7 PARCEL·LA 33|||31/12/1958|||0|13.906,04|
+|3|100101<br>341|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||992,06|0|
+|||TERRENY CEMENTIRI|||31/12/1958|||0|992,06|
+|4|100102<br>342|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.983,96|0|
+|||POLÍGON 1 PARCEL·LA 1|||31/12/1960|||0|1.983,96|
+|5|100102<br>343|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||5,31|0|
+|||TERRENY POLÍGON 1 PARCEL·LA 4|||31/12/2005|||0|5,31|
+|6|100102<br>344|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1,24|0|
+|||TERRENY POLÍGON 1 PARCEL·LA 6|||31/12/2005|||0|1,24|
+|7|100102<br>345|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1,63|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>10|||31/12/2005|||0|1,63|
+|8|100102<br>346|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||6,01|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>55|||31/12/2005|||0|6,01|
+
+<!-- pàgina 18 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 18 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|9|100102<br>347|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||2,97|0|
+|||POLÍGON 1 PARCEL·LA 92|||31/12/2005|||0|2,97|
+|10|100102<br>348|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.489,89|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>134|||31/12/2005|||0|1.489,89|
+|11|100102<br>349|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.530,79|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>143|||21/12/1970|||0|1.530,79|
+|12|100102<br>350|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||923,35|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>146|||21/12/1970|||0|923,35|
+|13|100102<br>351|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||53,28|0|
+|||POLÍGON 1 PARCEL·LA 151|||31/12/2005|||0|53,28|
+|14|100102<br>352|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||30,48|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>155|||31/12/2005|||0|30,48|
+|15|100102<br>353|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||114,25|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>171|||31/12/2005|||0|114,25|
+|16|100102<br>354|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||53,37|0|
+|||TERRENT POLÍGON 1 PARCEL·LA<br>205|||31/12/2005|||0|53,37|
+
+<!-- pàgina 19 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 19 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|17|100102<br>355|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||13,00|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>210|||31/12/2005|||0|13,00|
+|18|100102<br>356|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||4.973,18|0|
+|||POLÍGON 1 PARCEL·LA 232|||21/12/1970|||0|4.973,18|
+|19|100102<br>357|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.970,53|0|
+|||POLÍGON 1 PARCEL·LA 245|||21/12/1970|||0|2.970,53|
+|20|100102<br>358|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||646,23|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>269|||31/12/2005|||0|646,23|
+|21|100102<br>359|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||124,01|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>270|||31/12/2005|||0|124,01|
+|22|100102<br>360|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||46,50|0|
+|||TERRENY POLÍGON 1 PARCEL·LA<br>298|||31/12/2005|||0|46,50|
+|23|100102<br>361|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||7,12|0|
+|||TERRENY POLÍGON 2 PARCEL·LA 3|||09/05/2006|||0|7,12|
+|24|100102<br>362|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2,58|0|
+|||TERRENY POLÍGON 2 PARCEL·LA 4|||09/05/2006|||0|2,58|
+
+<!-- pàgina 20 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 20 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|25|100102<br>363|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||27,46|0|
+|||TERRENY POLÍGON 2 PARCEL·LA 5|||09/05/2006|||0|27,46|
+|26|100102<br>364|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||916,08|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>21|||19/06/1997|||0|916,08|
+|27|100102<br>365|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.029,77|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>25|||19/06/1997|||0|1.029,77|
+|28|100102<br>366|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1,52|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>36|||19/06/1997|||0|1,52|
+|29|100102<br>367|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||63,22|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>38|||31/12/2013|||0|63,22|
+|30|100102<br>368|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||37,83|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>40|||31/12/2013|||0|37,83|
+|31|100102<br>369|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2,67|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>48|||21/12/1970|||0|2,67|
+|32|100102<br>370|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||587,14|0|
+
+<!-- pàgina 21 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 21 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>59|||21/12/1970|||0|587,14|
+|33|100102<br>371|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.114,09|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>62|||21/12/1970|||0|2.114,09|
+|34|100102<br>372|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.085,51|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>65|||21/12/1970|||0|2.085,51|
+|35|100102<br>373|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||370,23|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>76|||19/06/1997|||0|370,23|
+|36|100102<br>374|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||28.657,73|0|
+|||TERRENY POLÍGON 2 PARCEL·LA<br>97|||31/12/2013|||0|28.657,73|
+|37|100102<br>375|TERRENY POLÍGON 3 PARCEL·LA<br>85||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>19/06/1997|0 00<br>||1.797,15<br>0|0<br>1.797,15|
+|38|100102<br>376|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||57,44|0|
+|||TERRENY POLÍGON 3 PARCEL·LA<br>92|||19/06/1997|||0|57,44|
+|39|100102<br>377|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||3,28|0|
+|||POLÍGON 3 PARCEL·LA 112|||19/06/1997|||0|3,28|
+
+<!-- pàgina 22 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 22 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|40|100102<br>378|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||3,17|0|
+|||TERRENY POLÍGON 3 PARCEL·LA<br>120|||19/06/1997|||0|3,17|
+|41|100102<br>379|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||27.847,14|0|
+|||TERRENY POLÍGON 5 PARCEL·LA 4|||21/12/1970|||0|27.847,14|
+|42|100102<br>380|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||771,39|0|
+|||TERRENY POLÍGON 6 PARCEL·LA<br>42|||21/12/1970|||0|771,39|
+|43|100102<br>381|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||26,07|0|
+|||TERRENY POLÍGON 6 PARCEL·LA<br>54|||19/06/1997|||0|26,07|
+|44|100102<br>382|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||7,78|0|
+|||TERRENY POLÍGON 7 PARCEL·LA 2|||18/05/2006|||0|7,78|
+|45|100102<br>383|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||345,87|0|
+|||TERRENY POLÍGON 7 PARCEL·A 8|||19/06/1997|||0|345,87|
+|46|100102<br>384|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.026,50|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>10|||19/06/1997|||0|1.026,50|
+|47|100102<br>385|TERRENY POLÍGON 7 PARCEL·LA<br>17||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>19/06/1997|0 00||333,99<br>0|0<br>333,99|
+
+<!-- pàgina 23 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 23 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|48|100102<br>386|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||21,45|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>26|||19/06/1977|||0|21,45|
+|49|100102<br>387|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||26,47|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>27|||19/06/1997|||0|26,47|
+|50|100102<br>388|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||23.014,07|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>31|||21/12/1970|||0|23.014,07|
+|51|100102<br>389|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||34,83|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>32|||21/12/1970|||0|34,83|
+|52|100102<br>390|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||34.688,39|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>34|||21/12/1970|||0|34.688,39|
+|53|100102<br>391|POLÍGON 7 PARCEL·LA 37||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>21/12/1970|0 00<br>||21.814,25<br>0|0<br>21.814,25|
+|54|100102<br>392|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||22.035,74|0|
+|||POLÍGON 7 PARCEL·LA 38|||21/12/1970|||0|22.035,74|
+|55|100102<br>393|TERRENY POLÍGON 7 PARCEL·LA<br>39||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>21/12/1970|0 00||2.137,56<br>0|0<br>2.137,56|
+
+<!-- pàgina 24 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 24 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**<br>|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|56|100102<br>394|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||24.595,91|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>40|||21/12/1970|||0|24.595,91|
+|57|100102<br>395|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||5.602,35|0|
+|||POLÍGON 7 PARCEL·LA 41|||21/12/1970|||0|5.602,35|
+|58|100102<br>396|POLÍGON 7 PARCEL·LA 42||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>21/12/1970|0 00||3.852,70<br>0|0<br>3.852,70|
+|59|100102<br>397|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.561,17|0|
+|||TERRENY POLÍGON 7 PARCEL·LA<br>43|||21/12/1970|||0|1.561,17|
+|60|100102<br>398|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.856,68|0|
+|||POLÍGON 7 PARCEL·LA 44|||21/12/1970|||0|1.856,68|
+|61|100102<br>399|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||3.402,99|0|
+|||POLÍGON 7 PARCEL·LA 45|||21/12/1970|||0|3.402,99|
+|62|100102<br>400|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.240,91|0|
+|||POLÍGON 7 PARCEL·LA 46|||21/12/1970|||0|2.240,91|
+|63|100102<br>401|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.653,76|0|
+|||POLÍGON 7 PARCEL·LA 49|||21/12/1970|||0|1.653,76|
+
+<!-- pàgina 25 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 25 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|64|100102<br>402|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||1.527,28|0|
+|||POLÍGON 7 PARCEL·LA 50|||21/12/1970|||0|1.527,28|
+|65|100102<br>403|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||30,01|0|
+|||POLÍGON 7 PARCEL·LA 52|||19/06/1997|||0|30,01|
+|66|100102<br>404|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.370,78|0|
+|||POLÍGON 7 PARCEL·LA 54|||19/06/1997|||0|1.370,78|
+|67|100102<br>405|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||323,02|0|
+|||POLÍGON 7 PARCEL·LA 64|||19/06/1997|||0|323,02|
+|68|100102<br>406|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||228,31|0|
+|||POLÍGON 7 PARCEL·LA 67|||19/06/1997|||0|228,31|
+|69|100102<br>407|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||37,52|0|
+|||POLÍGON 8 PARCEL·LA 32|||19/06/1997|||0|37,52|
+|70|100102<br>408|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||7,41|0|
+|||POLÍGON 8 PARCEL·LA 53|||19/06/1977|||0|7,41|
+|71|100102<br>409|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||20,80|0|
+|||POLÍGON 8 PARCEL·LA 55|||19/06/1997|||0|20,80|
+|72|100102<br>410|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||63,70|0|
+
+<!-- pàgina 26 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 26 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||POLÍGON 8 PARCEL·LA 58|||19/06/1997|||0|63,70|
+|73|100102<br>411|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.038,27|0|
+|||POLÍGON 8 PARCEL·LA 61|||19/06/1997|||0|2.038,27|
+|74|100102<br>412|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.664,02|0|
+|||POLÍGON 8 PARCEL·LA 65|||19/06/1977|||0|1.664,02|
+|75|100102<br>413|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.111,17|0|
+|||POLÍGON 8 PARCEL·LA 66|||19/06/1997|||0|1.111,17|
+|76|100102<br>414|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.043,00|0|
+|||POLÍGON 8 PARCEL·LA 67|||19/06/1997|||0|1.043,00|
+|77|100102<br>415|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||135,07|0|
+|||POLÍGON 8 PARCEL·LA 91|||19/06/1997|||0|135,07|
+|78|100102<br>416|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.766,34|0|
+|||POLÍGON 8 PARCEL·LA 113|||19/06/1997|||0|1.766,34|
+|79|100102<br>417|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||129,70|0|
+|||POLÍGON 8 PARCEL·LA 140|||19/06/1997|||0|129,70|
+|80|100101<br>419|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||65.044,92|0|
+|||SOLAR CAMP DE FUTBOL|||31/05/1976|||0|65.044,92|
+
+<!-- pàgina 27 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 27 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|81|100101<br>420|SOLAR PISTA POLIVALENT||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/05/1976|||17.361,52<br>0|0<br>17.361,52|
+|82|100101<br>421|SOLAR PISCINA MUNICIPAL||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>30/11/1986|0 00<br>||16.944,02<br>0|0<br>16.944,02|
+|83|100101<br>422|SOLAR QUE ENVOLTA PISTA||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>26/11/2013|0 00<br>||26.271,71<br>0|0<br>26.271,71|
+|84|100101<br>423|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||55.144,82|0|
+|||SOLAR ESCORXADOR|||01/01/1988|||0|55.144,82|
+|85|100101<br>424|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||66.542,24|0|
+|||SOLAR AJUNTAMENT|||02/08/1961|||0|66.542,24|
+|86|100101<br>425|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||33.050,44|0|
+|||SOLAR CENTRE CÍVIC|||01/01/1988|||0|33.050,44|
+|87|100101<br>426|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||36.583,61|0|
+|||SOLAR GARATGE MUNICIPAL|||01/01/1988|||0|36.583,61|
+|88|100101<br>427|SOLAR NOU PAVELLÓ||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>01/07/2005|0 00<br>||29.455,63<br>0|0<br>29.455,63|
+|89|100101<br>428|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||404.223,84|0|
+
+<!-- pàgina 28 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 28 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||SOLAR RESIDÈNCIA GERIÀTRICA|||01/01/1988|||0|404.223,84|
+|90|100101<br>429|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||148.315,18|0|
+|||SOLAR PISTA DE TENNIS|||29/09/1983|||0|148.315,18|
+|91|100101<br>430|SOLAR CEIP||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>09/07/1977|0 00||161.427,07<br>0|0<br>161.427,07|
+|92|100101<br>431|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.404,36|0|
+|||SOLAR OFICINA DE TURISME|||01/01/1988|||0|2.404,36|
+|93|100101<br>432|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||4.323,32|0|
+|||SOLAR LOCAL DEL<br>PENSIONISTA/LA FLOR|||27/05/1988|||0|4.323,32|
+|94|100101<br>433|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||1.545,77|0|
+|||SOLAR PIS PROFESSORS|||05/05/1987|||0|1.545,77|
+|95|100101<br>434|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||12.447,06|0|
+|||SOLAR C ANTONI GAUDÍ|||20/07/2002|||0|12.447,06|
+|96|100101<br>435|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||58.008,25|0|
+|||SOLAR CASA ICONA|||01/01/1977|||0|58.008,25|
+|97|100101<br>437|SOLAR PRAT I PUIG||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2014|0 00||0<br>0|0<br>0|
+
+<!-- pàgina 29 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Data obtenció 19/10/2026 18:22 Pàg. 29 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|98|100101<br>439|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||0|0|
+|||SOLAR CASES ASLAND|||03/07/1986|||0|0|
+|99|100101<br>441|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||TERRENY PARATGE DE<br>COMAFIGUERA|||17/02/1998|||0|0|
+|100|100102<br>442|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||3,76|0|
+|||TERRENY HORTS DE COLL FARRA|||23/03/1988|||0|3,76|
+|101|100102<br>449|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||2.470,22|0|
+|||POLÍGON 7 PARCEL·LA 60|||31/12/2014|||0|2.470,22|
+|102|100102<br>454|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||39,96|0|
+|||PLA DELS CASCALLS|||31/12/2014|||0|39,96|
+|103|100102<br>455|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||4,13|0|
+|||TERRENY HORT DEL SANT|||31/12/2014|||0|4,13|
+|104|100102<br>457|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||452,05|0|
+|||POLÍGON 7 PARCEL·LA 68|||31/12/2014|||0|452,05|
+|105|100101<br>459|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||93.042,10|0|
+|||TERRENY CINEMA LLOBREGAT|||23/06/2009|||0|93.042,10|
+|106|100102<br>460|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+
+<!-- pàgina 30 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 30 
+
+|**LLIBRE**|**A**<br>|**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.1**<br>**IMMOBLES**||||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|||HORT AL SUD DE LA VILLA<br>|||31/01/2008|||||0|0|
+|107|21 407 18<br>110101<br>461<br>|00<br>CASA FALGAS<br>||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>24/12/1952|0<br>|00<br>|||21.407,18<br>0|21.407,18<br>0|
+|108|724 41<br>110103<br>563|00<br>PARC DE LLOSA DE CATXÚ PATI<br>ESCOLA||COMPRA|2.570,65<br>19/07/2017|0<br>AJUNTAMENT DE<br>DE LILLET|00<br>POBLA|||2.570,65<br>0|724,41<br>1.846,24|
+|**TOTAL S**|**ubepígraf:**||||C. Adq.:<br>**2.570,65**|Dot.:<br>F.A.:|**22.131,59**<br>**0**||V.B.C.:<br>V.C.|**1.494.978,66**<br>**1.517.110,25**||
+|**TOTAL E**|**pígraf:**|**III.1**<br>**IMMOBLES**|||C. Adq.:<br>**2.570,65**|Dot.:<br>F.A.:|**0**<br>**22.131,59**||V.B.C.:<br>V.C.|**1.517.110,25**<br>**1.494.978,66**||
+
+<!-- pàgina 31 -->
+
+# **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 31 
+
+|**A**<br>**LLIBRE**||**LIBRO A: BIENES, DER**|**ECHOS Y OB**|**LIGACIONES DEL E**|**NTE LOCAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**EPÍGRAF:**|**III.2**|**DRETS REALS**||||||||||
+|**SUBEPÍGRAF:**||||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRIPC**<br>|**IÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**<br>||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|158 298 34<br>130103<br>523<br>1|00<br>MILLORES|ALS JARDINS ARTIGAS||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2002|0|00|||172.082,30<br>0|158.298,34<br>13.783,96|
+|**TOTAL Subepígraf:**|||||C. Adq.:<br>**0**|Dot.:|**0**||V.B.C.:|**172.082,30**||
+|||||||F.A.:|**158.298,34**||V.C.|**13.783,96**||
+|**TOTAL Epígraf:**|**III.2**|**DRETS REALS**|||C. Adq.:<br>**0**|Dot.:<br>F.A.:|**0**<br>**158.298,34**||V.B.C.:<br>V.C.|**172.082,30**<br>**13.783,96**||
+
+<!-- pàgina 32 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 32 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|300104<br>61|9||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ORDINADOR PERSONAL|||31/12/2010|AJUNTAMENT||0|0|
+|2|300104<br>62|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MONITOR|||31/12/2010|AJUNTAMENT<br>||0|0|
+|3|300104<br>63|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TECLAT|||31/12/2014|AJUNTAMENT<br>||0|0|
+|4|300102<br>64|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SWITCH|||31/12/2010|AJUNTAMENT||0|0|
+|5|300102<br>65|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SWITCH|||31/12/2010|AJUNTAMENT||0|0|
+|6|300102<br>66|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MÒDEM|||31/12/2010|AJUNTAMENT<br>||0|0|
+|7|300102<br>67|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MÒDEM|||31/12/2010|AJUNTAMENT||0|0|
+|8|340101<br>68|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BAFLES|||31/12/2004|AJUNTAMENT<br>||0|0|
+|9|340101<br>69|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 33 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció Pàg. 
+
+19/10/2026 18:22 33 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||BAFLES|||31/12/2004|AJUNTAMENT<br>||0|0|
+|10|300104<br>70|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ESCÀNER|||31/12/2010|AJUNTAMENT<br>||0|0|
+|11|300104<br>71|3||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||IMPRESSORES|||31/12/2010|AJUNTAMENT<br>||0|0|
+|12|320101<br>72|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||UTILLATGE|||31/12/2014|AJUNTAMENT<br>||0|0|
+|13|320103<br>73|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CENTRAL TELEFÒNICA<br>|||31/12/2014|AJUNTAMENT<br>||0|0|
+|14|6 014 5<br>330102<br>74|700||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||6.014,57|6.014,57|
+|||TAULES<br>|||31/12/2003|AJUNTAMENT||0|0|
+|15|17 977 4<br>330102<br>75|500||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||17.977,45|17.977,45|
+|||ARMARI<br>|||31/12/2003|AJUNTAMENT||0|0|
+|16|3 941 5<br>330102<br>76|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||3.941,52|3.941,52|
+|||CADIRAM<br>|||31/12/2003|AJUNTAMENT<br>||0|0|
+|17|671 6<br>330102<br>77|900<br>1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||671,69|671,69|
+|||TAULELL|||14/02/2007|AJUNTAMENT||0|0|
+
+<!-- pàgina 34 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 34 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|18|330102<br>78|4||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||1.258,52|1.258,52|
+|||BUCS|||31/12/2004|AJUNTAMENT||0|0|
+|19|1 596 6<br>330102<br>79|400||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||1.596,64|1.596,64|
+|||PRESTATGERIA|||31/12/2004|AJUNTAMENT<br>||0|0|
+|20|330102<br>80|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARMARI RACK|||31/12/2014|AJUNTAMENT<br>||0|0|
+|21|330201<br>81|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PROJECTORS DE DIAPOSITIVES|||31/12/2010|AJUNTAMENT<br>||0|0|
+|22|330201<br>82|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ENQUADERNADORA|||31/12/2010|AJUNTAMENT<br>||0|0|
+|23|330201<br>83|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ENQUADERNADORA|||31/12/2010|AJUNTAMENT||0|0|
+|24|330201<br>84|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FOTOCOPIADORA|||31/12/2010|AJUNTAMENT||0|0|
+|25|330201<br>85|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FAX|||31/12/2010|AJUNTAMENT<br>||0|0|
+|26|330201<br>86|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 35 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció Pàg. 
+
+19/10/2026 18:22 35 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||DESTRUCTORA DE PAPER|||31/12/2010|AJUNTAMENT<br>||0|0|
+|27|330201<br>87|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TALLADORES|||31/12/2010|AJUNTAMENT<br>||0|0|
+|28|330202<br>88|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|AJUNTAMENT<br>||0|0|
+|29|330202<br>89|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|AJUNTAMENT<br>||0|0|
+|30|330202<br>90|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|AJUNTAMENT<br>||0|0|
+|31|330202<br>91|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE SO|||31/12/2004|AJUNTAMENT||0|0|
+|32|330102<br>96|200||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CADIRES|||31/12/2014|ESCORXADOR||0|0|
+|33|330102<br>97|23||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULES|||31/12/2014|ESCORXADOR||0|0|
+|34|330102<br>98|11||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PRESTATGERIES|||31/12/2014|ESCORXADOR||0|0|
+
+<!-- pàgina 36 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 36 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|35|330102<br>99|7||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PUPITRE|||31/12/2014|ESCORXADOR||0|0|
+|36|330105<br>100|3||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULA DE PING-PONG|||31/12/2014|ESCORXADOR<br>||0|0|
+|37|330202<br>101|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|ESCORXADOR<br>||0|0|
+|38|330202<br>102|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|ESCORXADOR<br>||0|0|
+|39|340102<br>103|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||ESCENARI|||31/12/2004|||0|0|
+|40|340102<br>104|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||LLUMS DE NADAL|||31/12/2004|||0|0|
+|41|340102<br>105|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||CARPA|||31/12/2004|||0|0|
+|42|340102<br>106|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||CARPA|||31/12/2004|||0|0|
+|43|340102<br>107|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+
+<!-- pàgina 37 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Data obtenció 19/10/2026 18:22 Pàg. 37 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CARPA|||31/12/2004|||0|0|
+|44|340102<br>108|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||CABINES PER A VOTACIONS|||31/12/2004|||0|0|
+|45|330102<br>109|7||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULES|||31/12/2014|SALÓ LA FLOR<br>||0|0|
+|46|330202<br>110|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE MÚSICA|||31/12/2004|SALÓ LA FLOR<br>||0|0|
+|47|330202<br>111|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|SALÓ LA FLOR<br>||0|0|
+|48|330202<br>112|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|SALÓ LA FLOR||0|0|
+|49|330202<br>113|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|SALÓ LA FLOR||0|0|
+|50|330202<br>114|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|SALÓ LA FLOR||0|0|
+|51|330202<br>115|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|SALÓ LA FLOR||0|0|
+
+<!-- pàgina 38 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 38 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|52|340101<br>116|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||INSTAL·LACIÓ DE 47 FOCUS|||31/12/2004|SALÓ LA FLOR||0|0|
+|53|340101<br>117|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MÀQUINA DE FUM|||31/12/2004|SALÓ LA FLOR<br>||0|0|
+|54|300103<br>118|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||GRUP DE DOS BAFLES|||31/12/2010|||0|0|
+|55|330102<br>119|4||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BANCS|||31/12/2014|CAMP DE FUTBOL<br>||0|0|
+|56|330105<br>120|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PORTERIES|||31/12/2004|CAMP DE FUTBOL<br>||0|0|
+|57|340101<br>121|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||INSTAL·LACIÓ DE 4 FOCUS|||31/12/2004|CAMP DE FUTBOL||0|0|
+|58|330102<br>122|7||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BANCS|||31/12/2014|POLIESPORTIU||0|0|
+|59|330105<br>123|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PORTERIES|||31/12/2014|POLIESPORTIU<br>||0|0|
+|60|340101<br>124|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 39 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Data obtenció 19/10/2026 18:22 Pàg. 39 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||INSTAL·LACIÓ DE 12 FOCUS|||31/12/2004|POLIESPORTIU<br>||0|0|
+|61|330202<br>125|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|POLIESPORTIU<br>||0|0|
+|62|330202<br>126|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|PISCINA<br>||0|0|
+|63|330202<br>127|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|PISCINA<br>||0|0|
+|64|330202<br>128|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|PISCINA<br>||0|0|
+|65|330202<br>129|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|PISCINA||0|0|
+|66|300102<br>130|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SWITCH|||31/12/2010|PISCINA||0|0|
+|67|330102<br>131|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BANC|||31/12/2014|PISTA DE TENNIS||0|0|
+|68|340101<br>132|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||INSTAL·LACIÓ DE 8 FOCUS|||31/12/2004|PISTA DE TENNIS||0|0|
+
+<!-- pàgina 40 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 40 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|69|330105<br>133|1<br>CONJUNT DE XARXA||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2014|AJUNTAMENT DE POBLA<br>DE LILLET<br>PISTA DE TENNIS||0<br>0|0<br>0|
+|70|300104<br>134|11||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ORDINADOR PERSONAL|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|71|300104<br>135|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||IMPRESSORA|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|72|300104<br>136|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ORDINADORS PERSONALS|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|73|300102<br>138|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SWITCH|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|74|300102<br>139|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MÒDEM|||31/12/2010|CENTRE CÍVIC||0|0|
+|75|330102<br>140|29||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULES|||31/12/2014|CENTRE CÍVIC||0|0|
+|76|330102<br>141|9||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARMARIS|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|77|330102<br>142|123||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 41 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 41 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||CADIRAM|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|78|330102<br>143|10||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BANC|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|79|330102<br>144|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARXIVADOR|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|80|330102<br>145|10||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PRESTATGERIA|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|81|330102<br>146|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARMARIET|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|82|330102<br>147|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||LLITERES|||31/12/2014|CENTRE CÍVIC||0|0|
+|83|330105<br>148|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PORTERIES|||31/12/2014|CENTRE CÍVIC||0|0|
+|84|330105<br>149|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BANC DE PESES|||31/12/2014|CENTRE CÍVIC||0|0|
+|85|330105<br>150|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BICICLETA ESTÀTICA|||31/12/2014|CENTRE CÍVIC||0|0|
+
+<!-- pàgina 42 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 42 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|86|330105<br>151|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ELÍPTICA|||31/12/2014|CENTRE CÍVIC||0|0|
+|87|330105<br>152|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MÀQUINA PECTORALS|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|88|330105<br>153|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MÀQUINA ELEVACIONS|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|89|330105<br>154|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MÀQUINA DE CAMES|||31/12/2014|CENTRE CÍVIC<br>||0|0|
+|90|330201<br>155|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PROJECTOR DE DIAPOSITIVES|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|91|330201<br>156|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ENQUADERNADORA|||31/12/2010|CENTRE CÍVIC||0|0|
+|92|330201<br>157|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FOTOCOPIADORA|||31/12/2010|CENTRE CÍVIC||0|0|
+|93|330201<br>158|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FAX|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|94|330201<br>159|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 43 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 43 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+### **EPÍGRAF: III.3 MOBLES** 
+
+**SUBEPÍGRAF:** 
+
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|---|---|---|---|---|---|---|---|---|---|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||DESTRUCTORA DE PAPER|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|95|330201<br>160|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TALLADORA|||31/12/2010|CENTRE CÍVIC<br>||0|0|
+|96|330202<br>161|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|97|330202<br>162|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|CENTRE CÍVIC||0|0|
+|98|330202<br>163|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||REPRODUCTOR DE DVD|||31/12/2004|CENTRE CÍVIC||0|0|
+|99|330202<br>164|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||REPRODUCTOR DE DVD|||31/12/2004|CENTRE CÍVIC||0|0|
+|100|330202<br>165|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE SO|||31/12/2004|CENTRE CÍVIC||0|0|
+|101|330202<br>166|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE SO|||31/12/2004|CENTRE CÍVIC||0|0|
+|102|330202<br>167|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE SI|||31/12/2004|CENTRE CÍVIC||0|0|
+
+<!-- pàgina 44 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 44 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|103|330202<br>168|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|104|330202<br>169|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|105|330202<br>170|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE SO|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|106|340101<br>171|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULA DE SO|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|107|340101<br>172|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULA DE SO|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|108|340101<br>173|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUALITZADOR|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|109|340101<br>174|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUALITZADOR|||31/12/2004|CENTRE CÍVIC||0|0|
+|110|340101<br>175|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE DOS BAFLES|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|111|340101<br>176|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 45 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 45 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||EQUIP DE DOS BAFLES|||31/12/2004|CENTRE CÍVIC<br>||0|0|
+|112|300104<br>177|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ORDINADOR PORTÀTIL|||31/12/2010|OFICINA DE TURISME<br>||0|0|
+|113|300104<br>178|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||IMPRESSORA|||31/12/2010|OFICINA DE TURISME<br>||0|0|
+|114|330102<br>179|4||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULES<br>|||31/12/2014|OFICINA DE TURISME<br>||0|0|
+|115|1 0<br>330102<br>180|000<br>5||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||1,00|1,00|
+|||ARMARI|||31/12/2014|OFICINA DE TURISME<br>||0|0|
+|116|330102<br>181|4||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CADIRAM|||31/12/2014|OFICINA DE TURISME||0|0|
+|117|330102<br>182|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PRESTATGERIA|||31/12/2014|OFICINA DE TURISME||0|0|
+|118|330102<br>183|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULELL|||31/12/2014|OFICINA DE TURISME<br>||0|0|
+|119|300104<br>261|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ORDINADOR PERSONAL|||31/12/2014|CASAL DEL PENSIONISTA||0|0|
+
+<!-- pàgina 46 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 46 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|120|300102<br>262|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PUNT D'ACCÉS SENSE FIL|||31/12/2010|CASAL DEL PENSIONISTA<br>||0|0|
+|121|330102<br>263|25||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULA|||31/12/2014|CASAL DEL PENSIONISTA<br>||0|0|
+|122|330102<br>264|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARMARI|||31/12/2014|CASAL DEL PENSIONISTA<br>||0|0|
+|123|330102<br>265|138||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CADIRAM|||31/12/2014|CASAL DEL PENSIONISTA<br>||0|0|
+|124|330102<br>266|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PRESTATGERIA|||31/12/2014|CASAL DEL PENSIONISTA<br>||0|0|
+|125|330202<br>267|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|CASAL DEL PENSIONISTA<br>||0|0|
+|126|330202<br>268|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|CASAL DEL PENSIONISTA||0|0|
+|127|330202<br>269|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||EQUIP DE SO|||31/12/2004|CASAL DEL PENSIONISTA<br>||0|0|
+|128|330202<br>270|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 47 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 47 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||EQUIP DE MÚSICA|||31/12/2004|CASAL DEL PENSIONISTA<br>||0|0|
+|129|330202<br>271|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||REPRODUCTOR DVD|||31/12/2004|CASAL DEL PENSIONISTA<br>||0|0|
+|130|330202<br>272|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||REPRODUCTOR DVD|||31/12/2004|CASAL DEL PENSIONISTA<br>||0|0|
+|131|330202<br>273|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||REPRODUCTOR VHS|||31/12/2014|CASAL DEL PENSIONISTA<br>||0|0|
+|132|330202<br>274|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGORÍFIC|||31/12/2004|CASAL DEL PENSIONISTA<br>||0|0|
+|133|330202<br>275|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|CASAL DEL PENSIONISTA||0|0|
+|134|330105<br>276|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BILLAR|||31/12/2014|CASAL DEL PENSIONISTA||0|0|
+|135|340101<br>277|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||INSTAL·LACIÓ DE 6 BAFLES|||31/12/2004|CASAL DEL PENSIONISTA<br>||0|0|
+|136|340101<br>278|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||VIDEOPROJECTOR|||31/12/2004|CASAL DEL PENSIONISTA||0|0|
+
+<!-- pàgina 48 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 48 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|137|300104<br>279|3||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MONITORS|||31/12/2014|CASA ICONA<br>||0|0|
+|138|300104<br>280|3||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||IMPRESSORES|||31/12/2014|CASA ICONA<br>||0|0|
+|139|330102<br>281|8||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARMARIS|||31/12/2014|CASA ICONA<br>||0|0|
+|140|330102<br>282|10||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULES|||31/12/2014|CASA ICONA<br>||0|0|
+|141|330102<br>283|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BUCS|||31/12/2014|CASA ICONA<br>||0|0|
+|142|330102<br>284|8||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CADIRAM|||31/12/2014|CASA ICONA<br>||0|0|
+|143|330102<br>285|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||GUIXETA DE 6 PORTES|||31/12/2014|CASA ICONA||0|0|
+|144|330102<br>286|4||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARXIVADORS|||31/12/2014|CASA ICONA<br>||0|0|
+|145|320101<br>287|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 49 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 49 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TREPANT|||31/12/2014|CASA ICONA<br>||0|0|
+|146|320101<br>288|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TREPANT|||31/12/2014|CASA ICONA<br>||0|0|
+|147|320101<br>289|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TREPANT|||31/12/2014|CASA ICONA<br>||0|0|
+|148|320101<br>290|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MARTELL ELÈCTRIC|||31/12/2014|CASA ICONA<br>||0|0|
+|149|320101<br>291|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MARTELL ELÈCTRIC|||31/12/2014|CASA ICONA<br>||0|0|
+|150|320101<br>292|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||DESBROSSADORA|||31/12/2013|CASA ICONA<br>||0|0|
+|151|320101<br>293|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||DESBROSSADORA|||31/12/2014|CASA ICONA<br>||0|0|
+|152|320101<br>294|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||DESBROSSADORA|||31/12/2014|CASA ICONA<br>||0|0|
+|153|320101<br>295|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SERRA DE DISC|||31/12/2014|CASA ICONA||0|0|
+
+<!-- pàgina 50 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 50 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|154|320101<br>296|SERRA DE DISC||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2014|AJUNTAMENT DE POBLA<br>DE LILLET<br>CASA ICONA<br>||0<br>0|0<br>0|
+|155|320101<br>297|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SERRA DE DISC|||31/12/2014|CASA ICONA<br>||0|0|
+|156|320101<br>298|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SERRA DE DISC|||31/12/2014|CASA ICONA<br>||0|0|
+|157|320101<br>299|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BUFADOR|||31/12/2014|CASA ICONA<br>||0|0|
+|158|320101<br>300|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MOTOSERRA|||31/12/2014|CASA ICONA<br>||0|0|
+|159|320101<br>301|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MOTOSERRA|||31/12/2014|CASA ICONA<br>||0|0|
+|160|320101<br>302|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TALLAGESPA|||31/12/2014|CASA ICONA||0|0|
+|161|320101<br>303|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CARRETÓ ELEVADOR|||31/12/2014|CASA ICONA<br>||0|0|
+|162|320101<br>304|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 51 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+19/10/2026 18:22 
+
+Pàg. 51 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||MÀQUINA DE SAL|||31/12/2014|CASA ICONA<br>||0|0|
+|163|320101<br>305|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TUPÍS|||31/12/2014|CASA ICONA<br>||0|0|
+|164|320101<br>306|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||GRUPS ELECTRÒGENS|||31/12/2014|CASA ICONA<br>||0|0|
+|165|320101<br>307|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||SOLDADOR|||31/12/2014|CASA ICONA<br>||0|0|
+|166|320101<br>308|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||PULIDORA|||31/12/2014|CASA ICONA<br>||0|0|
+|167|320101<br>309|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BUFADOR|||31/12/2014|CASA ICONA||0|0|
+|168|320101<br>310|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BOMBA D'AIGUA|||31/12/2014|CASA ICONA||0|0|
+|169|320101<br>311|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ASPIRADOR D'AIGUA (GRANOTA)|||31/12/2014|CASA ICONA<br>||0|0|
+|170|320301<br>312|CARRETÓ MANUAL||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>31/12/2014|0 00||0<br>0|0<br>0|
+
+<!-- pàgina 52 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 52 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|171|320301<br>313|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|||0|0|
+|||CARRETÓ MANUAL|||31/12/2014|||0|0|
+|172|320301<br>314|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||CARRETÓ MANUAL|||31/12/2014|||0|0|
+|173|320301<br>315|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||CARRETÓ MANUAL|||31/12/2014|||0|0|
+|174|320301<br>316|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||CARRETÓ MANUAL|||31/12/2014|||0|0|
+|175|320301<br>317|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||SERRA|||31/12/2014|||0|0|
+|176|320301<br>318|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||TRES PICS|||31/12/2014|||0|0|
+|177|320301<br>319|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||10 PALES|||31/12/2014|||0|0|
+|178|320301<br>320|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||QUATRE RAMPINS|||31/12/2014|||0|0|
+|179|320301<br>321|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+
+<!-- pàgina 53 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+19/10/2026 18:22 
+
+Pàg. 53 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||TRES AIXADES|||31/12/2014|||0|0|
+|180|320301<br>322|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||0|0|
+|||MÀQUINA DE SULFATAR|||31/12/2014|||0|0|
+|181|330202<br>323|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||COFRE FRIGORÍFIC|||31/12/2004|CASA ICONA<br>||0|0|
+|182|330202<br>324|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CONDICIONADOR AUTÒNOM D'AIRE|||31/12/2004|CASA ICONA<br>||0|0|
+|183|330202<br>325|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CONDICIONADOR AUTÒNOM D'AIRE|||31/12/2004|CASA ICONA<br>||0|0|
+|184|330202<br>326|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CONDICIONADOR AUTÒNOM D'AIRE|||31/12/2004|CASA ICONA<br>||0|0|
+|185|330202<br>327|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CONDICIONADOR AUTÒNOM D'AIRE|||31/12/2004|CASA ICONA<br>||0|0|
+|186|330202<br>328|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR|||31/12/2004|CASA ICONA<br>||0|0|
+|187|330202<br>329|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MICROONES|||31/12/2004|CASA ICONA||0|0|
+
+<!-- pàgina 54 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 54 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|188|330202<br>330|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CUINA AMB FORN|||31/12/2004|CASA ICONA<br>||0|0|
+|189|300104<br>331|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FOTOCOPIADORA|||31/12/2014|CASA ICONA<br>||0|0|
+|190|340101<br>332|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||INSTAL·LACIÓ DE FOCUS|||31/12/2004|CASA ICONA<br>||0|0|
+|191|320103<br>333|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CONTROL PRESENCIAL|||31/12/2014|CASA ICONA<br>||0|0|
+|192|320103<br>334|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CENTRAL TELFÒNICA<br>|||31/12/2014|CASA ICONA<br>||0|0|
+|193|16 850 0<br>310101<br>336|000||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||16.850,00|16.850,00|
+|||RETROEXCAVADORA BOBCAT<br>NEWHOLLAND  E9379BCM<br>|||19/05/2008|CASA ICONA<br>||0|0|
+|194|8 150 0<br>310101<br>337|00||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||8.150,00|8.150,00|
+|||FORD TRANSIT 1889 BHC|||19/05/2008|CASA ICONA||0|0|
+|195|33 725 4<br>310101<br>338|000<br>DÚMPER AUSA E 2460 BDW||INSPECCIÓ FÍSICA O<br>INVENTARI|0<br>05/02/2007|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET<br>CASA ICONA<br>||33.725,40<br>0|33.725,40<br>0|
+|196|330102<br>524|2||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 55 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció Pàg. 
+
+19/10/2026 18:22 55 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||BANC DE 3 CADIRES|||31/12/2004|CAP<br>||0|0|
+|197|330102<br>525|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BANC DE 2 CADIRES|||31/12/2004|CAP<br>||0|0|
+|198|330102<br>526|25||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CADIRAM|||31/12/2004|CAP<br>||0|0|
+|199|330102<br>527|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||CADIRA DE RODES|||31/12/2004|CAP<br>||0|0|
+|200|330102<br>528|19||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TAULES|||31/12/2004|CAP<br>||0|0|
+|201|330102<br>529|5||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||LLITERES|||31/12/2004|CAP||0|0|
+|202|340201<br>530|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BÀSCULA|||31/12/2004|CAP||0|0|
+|203|340201<br>531|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BÀSCULA|||31/12/2004|CAP||0|0|
+|204|340201<br>532|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BÀSCULA|||31/12/2004|CAP||0|0|
+
+<!-- pàgina 56 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 56 
+
+**LLIBRE** 
+
+**A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|205|340201<br>533|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BÀSCULA|||31/12/2004|CAP||0|0|
+|206|340201<br>534|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BÀSCULA|||31/12/2004|CAP<br>||0|0|
+|207|340201<br>535|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BÀSCULA|||31/12/2004|CAP<br>||0|0|
+|208|330102<br>536|9||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARMARIS|||31/12/2004|CAP<br>||0|0|
+|209|340201<br>537|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ELECTROCARDIOGRAMA|||31/12/2004|CAP<br>||0|0|
+|210|340201<br>538|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TENSIÒMETRE|||31/12/2004|CAP||0|0|
+|211|340201<br>539|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ASPIRÒMETRE|||31/12/2004|CAP||0|0|
+|212|340201<br>540|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||OPTOTIP|||31/12/2005|CAP<br>||0|0|
+|213|340201<br>541|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+
+<!-- pàgina 57 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 57 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|||UTOSCOP|||31/12/2004|CAP<br>||0|0|
+|214|340201<br>542|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TENSIÒMETRE|||31/12/2004|CAP<br>||0|0|
+|215|340201<br>543|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||OFTALCOSP|||31/12/2004|CAP<br>||0|0|
+|216|340201<br>544|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||BOMBONA OXIGEN|||31/12/2004|CAP<br>||0|0|
+|217|330102<br>545|1||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MOBLE MÒBIL|||31/12/2004|CAP<br>||0|0|
+|218|330102<br>546|14||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||ARXIVADORS|||31/12/2004|CAP||0|0|
+|219|330102<br>547|3||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||LLEIXES|||31/12/2004|CAP||0|0|
+|220|330202<br>548|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||MICROONES|||31/12/2004|CAP||0|0|
+|221|330202<br>549|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||FRIGOFÍFIC|||31/12/2004|CAP||0|0|
+
+<!-- pàgina 58 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Pàg. 
+
+19/10/2026 18:22 58 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**<br>**SUBEPÍGRAF:**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|222|330202<br>550|||INSPECCIÓ FÍSICA O<br>INVENTARI|0|AJUNTAMENT DE POBLA<br>DE LILLET||0|0|
+|||TELEVISOR<br>|||31/12/2004|CAP<br>||0|0|
+|223|2 284 6<br>340201<br>555|600||COMPRA|2.899,77|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||2.899,77|2.284,66|
+|||DESFIBRIL·LADOR|||19/07/2016|AJUNTAMENT||0|615,11|
+|224|344 8<br>300104<br>557|500<br>1<br>DISC DUR EXTERN||COMPRA|344,85<br>28/02/2017|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET<br>AJUNTAMENT||344,85<br>0|344,85<br>0|
+|225|447 2<br>300104<br>558|400<br>1||COMPRA|447,24|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||447,24|447,24|
+|||IMPRESSORA ESCANER<br>|||13/03/2017|OFICINA DE TURISME<br>||0|0|
+|226|175 8<br>300103<br>559|100||COMPRA|55,95|0 00||175,81|175,81|
+|||ELEMENTS INFORMÀTICS 2017|||13/03/2017|||0|0|
+|227|5 480 8<br>330108<br>560|900||COMPRA|1.980,89|0 00||5.480,89|5.480,89|
+|||MOBILIARI URBÀ 2017<br>|||14/03/2017|||0|0|
+|228|9 719 6<br>330201<br>561|900||COMPRA|9.719,69|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||9.719,69|9.719,69|
+|||FOTOCOPIADORA MULTIFUNCIÓ|||30/05/2017|AJUNTAMENT||0|0|
+|229|986 8<br>340201<br>562|600||COMPRA|1.385,45|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||1.385,45|986,86|
+|||DESFIBRIL·LADOR (DEA<br>SAMARITAN PAD 350P)<br>|||15/06/2017|RESIDÈNCIA GERIÀTRICA I<br>DISPENSARI MÈDIC<br>||0|398,59|
+|230|3 290 7<br>340201<br>564|00||COMPRA|4.912,60|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||4.912,60|3.290,74|
+|||3 DESFIBRIL·LADORS (DEAS)|||18/12/2017|OFICINA DE TURISME||0|1.621,86|
+
+<!-- pàgina 59 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Data obtenció 19/10/2026 18:22 Pàg. 59 
+
+## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|231|6 587 9<br>330108<br>569|700||COMPRA|7.493,99|0 00||7.493,99|6.587,97|
+|||MOBILIARI URBÀ (INVERSIÓ<br>GNERAL<br>|||20/12/2018|||0|906,02|
+|232|3 689 4<br>330108<br>577|00||COMPRA|5.890,28|0 00||5.890,28|3.689,46|
+|||SENYALITZACIONS VIA PÚBLICA<br>|||28/12/2020|||0|2.200,82|
+|233|2 556 7<br>340102<br>578|300||COMPRA|1.874,29|0 00||2.556,73|2.556,73|
+|||EQUIPAMENT SUPORT D'ACTES|||28/12/2020|||0|0|
+|234|2 993 6<br>300103<br>584|600||COMPRA|2.993,66|0 00||2.993,66|2.993,66|
+|||TAULETES DIGITALS , AURICULARS<br>I ALTRES<br>|||08/10/2021|||0|0|
+|235|2 464 7<br>300104<br>585|00<br>1||COMPRA|2.464,77|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||2.464,77|2.464,77|
+|||EQUIPAMENT TELETREBALL SALA<br>DE PLENS<br>|||04/10/2021|AJUNTAMENT<br>||0|0|
+|236|816 2<br>330108<br>586|00||COMPRA|1.622,61|0 00||1.622,61|816,28|
+|||MOBILIARI URBÀ 2021<br>|||23/12/2021|||0|806,33|
+|237|784 2<br>330108<br>587|400||COMPRA|1.558,90|0 00||1.558,90|784,24|
+|||COMPRA DE JARDINERES|||23/12/2021|||0|774,66|
+|238|1 403 6<br>300104<br>588|000<br>1||COMPRA|1.403,60|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||1.403,60|1.403,60|
+|||COMPRA SAI<br>|||28/12/2021|AJUNTAMENT<br>||0|0|
+|239|1 123 8<br>330108<br>589|400||COMPRA|2.232,45|0 00||2.232,45|1.123,84|
+|||COMPRA DE PAPERERES<br>RECICLATGE|||22/12/2021|||0|1.108,61|
+
+<!-- pàgina 60 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 
+
+Data obtenció 19/10/2026 18:22 Pàg. 60 
+
+## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|240|330108<br>590|||COMPRA|2.976,60|||2.976,60|1.498,47|
+|||COMPRA PAPERES PER VIES<br>PÚBLIQUES<br>|||22/12/2021|||0|1.478,13|
+|241|716 5<br>320301<br>591|900||COMPRA|1.229,65|0 00||1.229,65|716,59|
+|||MATERIAL SENSORIAL PER LA<br>LLAR D'INFANTS<br>|||03/12/2021|||0|513,06|
+|242|1 585 5<br>320301<br>592|700||COMPRA|2.875,19|0 00||2.875,19|1.585,57|
+|||MAT. SENSORIAL LLAR INFANTS<br>|||21/02/2022|||0|1.289,62|
+|243|364 3<br>330102<br>597|700<br>100||COMPRA|1.149,50|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||1.149,50|364,37|
+|||COMPRA DE 100 CADIRES PLÀSTIC|||31/10/2022|AJUNTAMENT||0|785,13|
+|244|268 4<br>330102<br>598|800<br>20||COMPRA|847,00|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||847,00|268,48|
+|||COMPRA DE 20 TAULES<br>PLEGABLES<br>|||31/10/2022|AJUNTAMENT<br>||0|578,52|
+|245|20 411 7<br>310101<br>599|00||COMPRA|50.000,00|0 00||53.622,58|20.411,72|
+|||MAQUINA MULTIÚS AVANT 630|||29/11/2022|||0|33.210,86|
+|246|110 2<br>320301<br>600|600||COMPRA|254,73|0 00||254,73|110,26|
+|||COMPRA MATRIAL PER OATI<br>OBERT ESCOLA LILLET A GÏELL<br>|||21/12/2022|||0|144,47|
+|247|1 677 4<br>300104<br>601|200<br>2||COMPRA|2.226,40|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||2.226,40|1.677,42|
+|||FIREWALL I PROJECTOR<br>|||27/12/2022|AJUNTAMENT<br>||0|548,98|
+|248|3 571 0<br>330108<br>602|800||COMPRA|9.436,79|0 00||9.436,79|3.571,08|
+|||CARTELLERES|||22/12/2022|||0|5.865,71|
+
+<!-- pàgina 61 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 61 
+
+## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.3**<br>**MOBLES**||||||||
+|---|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|||||||||
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|249|330108<br>605|||COMPRA|901,45|||901,45|319,20|
+|||BANCS NEOBARCINO 1800 NAT|||03/03/2023|||0|582,25|
+|250|3 636 4<br>330108<br>606|600||COMPRA|9.970,40|0 00||9.970,40|3.636,46|
+|||LLETES ROTONDA ENTRADA<br>POBLE (CAL ROGER)<br>|||31/01/2023|||0|6.333,94|
+|251|163 2<br>320301<br>607|00||COMPRA|389,57|0 00||389,57|163,29|
+|||MATERIAL EDUCATIU PATI OBERT<br>ESCOLA LILLET A GÜELL<br>|||25/01/2023|||0|226,28|
+|252|416 0<br>320301<br>608|00||COMPRA|997,19|0 00||997,19|416,03|
+|||TAULES PICNIC PEL PATI OBERT<br>DE L'ESCOLA LILLET A GÜELL<br>|||30/01/2023|||0|581,16|
+|253|683 7<br>330108<br>609|200||COMPRA|1.980,66|0 00||1.980,66|683,72|
+|||DOS JOCS DE PAPERERES DE<br>FRACCIÓ<br>|||29/03/2023|||0|1.296,94|
+|254|1 937 0<br>330108<br>610|000||COMPRA|7.471,75|0 00||7.471,75|1.937,00|
+|||LLUMS DE NADAL<br>|||05/12/2023|||0|5.534,75|
+|255|877 9<br>320201<br>611|800||COMPRA|6.461,00|0 00||6.461,00|877,98|
+|||LLUMS ORNAMENTALS|||18/12/2023|||0|5.583,02|
+|256|659 7<br>330102<br>612|000<br>3||COMPRA|3.245,22|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET||3.245,22|659,70|
+|||CARPES<br>|||20/12/2023|AJUNTAMENT<br>||0|2.585,52|
+|257|209 8<br>320301<br>613|100||COMPRA|717,64|0 00||717,64|209,81|
+|||BUFADOR|||15/12/2023|||0|507,83|
+
+<!-- pàgina 62 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 62 
+
+Pàg. 
+
+**LLIBRE** 
+
+**A** 
+
+## **LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**<br>**SUBEPÍGRAF:**|**III.3**<br>**MOBLES**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**CLASS**|**N. BÉ**<br>**IFICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**|**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|258|330202<br>615|||COMPRA|4.095,73|AJUNTAMENT DE POBLA<br>DE LILLET|||4.095,73|576,76|
+|||3 AIRES CONDICIONATS<br>DISPENSARI<br>|||05/08/2024|CAP<br>|||0|3.518,97|
+|259|562 5<br>330105<br>617|00<br>2||COMPRA|3.859,99|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET|||3.859,99|562,59|
+|||VELES OMBREIG PER PISCINA<br>MUNICIPAL<br>|||18/07/2024|PISCINA<br>|||0|3.297,40|
+|260|293 1<br>330105<br>618|00<br>6||COMPRA|1.949,07|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET|||1.949,07|293,15|
+|||SUBMINIST. PARASOL BRUC<br>PISCINA<br>|||01/07/2024|PISCINA<br>|||0|1.655,92|
+|261|3 123 2<br>320201<br>619|00||COMPRA|20.146,50|0 00|||38.962,00|3.123,23|
+|||TANCAT CATLLARÀS PROTECCIÓ<br>GALL FER<br>|||10/09/2024||||0|35.838,77|
+|262|8 6<br>330105<br>639|00<br>3||COMPRA|2.429,81|0 00<br>AJUNTAMENT DE POBLA<br>DE LILLET|||2.429,81|8,65|
+|||PARASOLS DE BRUC PER LA<br>PISCINA MUNICIPAL|||19/12/2025|PISCINA|||0|2.421,16|
+|**TOTAL S**|**ubepígraf:**||||C. Adq.:<br>**184.892,83**|**0**<br>Dot.:||V.B.C.:|**301.820,00**||
+|||||||**179.009,61**<br>F.A.:||V.C.|**122.810,39**||
+|**TOTAL E**|**pígraf:**|**III.3**<br>**MOBLES**|||C. Adq.:<br>**184.892,83**|Dot.:<br>**0**||V.B.C.:|**301.820,00**||
+|||||||F.A.:<br>**179.009,61**||V.C.|**122.810,39**||
+
+<!-- pàgina 63 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 63 
+
+## **LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+||**EPÍGRAF:**|**III.4**<br>**DRETS DE PROPIETAT IMMATERIAL**|||||||
+|---|---|---|---|---|---|---|---|---|
+||**SUBEPÍGRAF:**|**III.4.A**<br>**PROPIETAT INTEL·LECTUAL**|||||||
+|**CLAS**|**N. BÉ**<br>**SIFICACIÓ**|**QUANT.**<br>**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**|**V.B.C.**|**F.A.**|
+|||**DESCRIPCIÓ**<br>**C. COST**||**D- ALTA**|**UBICACIÓ**|**ESPAI**|**DOT. AMORT**|**V.C.**|
+|1|5 964 2<br>400101<br>553|600|INSPECCIÓ FÍSICA O<br>INVENTARI|0|0 00||5.964,26|5.964,26|
+|||HONORARIS REDACCIÓ POUM<br>||10/08/2015|||0|0|
+|2|3 632 5<br>400101<br>566|800|COMPRA|5.082,00|0 00||5.082,00|3.632,58|
+|||MEMÒRIA VALORADA OBRES 3ª<br>FASE PAVELLÓ<br>||08/11/2018|||0|1.449,42|
+|3|1 276 6<br>400101<br>567|200|COMPRA|1.799,81|0 00||1.799,81|1.276,62|
+|||MEMÒRIA VALORADA RENOVACIÓ<br>XARXA AIGUA POTABLE<br>||28/11/2018|||0|523,19|
+|4|4 010 6<br>400101<br>572|500|COMPRA|7.334,16|0 00||7.334,16|4.010,65|
+|||PLA DIRECTOR DE L'AIGUA<br>||14/07/2020|||0|3.323,51|
+|5|1 108 3<br>400101<br>573|700|COMPRA|2.092,92|0 00||2.092,92|1.108,37|
+|||REDACCIÓ PROJ. EXECUTIU<br>MILLORA XARXA AIGUA F1 F2<br>||15/09/2020|||0|984,55|
+|6|512 7<br>400101<br>576|000|COMPRA|1.017,61|0 00||1.017,61|512,70|
+|||COMPRA DE LLIBRES ES CATALÀ<br>||18/12/2020|||0|504,91|
+|7|3 861 4<br>400101<br>582|800|COMPRA|8.465,18|0 00||8.465,18|3.861,48|
+|||REDACCIÓ PROJECTE EXECUTIU<br>ADEQ. CAPT. AIGUA REGATELL 1 I 3<br>||10/06/2021|||0|4.603,70|
+|8|279 8<br>400101<br>595|300|COMPRA|798,60|0 00||798,60|279,83|
+|||MEMÒRIA MILLORA ENLLUM.<br>C.CÍVIC (LED)<br>||01/07/2022|||0|518,77|
+|9|1 918 6<br>400101<br>614|200|COMPRA|9.438,00|0 00||9.438,00|1.918,62|
+|||AVALUACIÓ ESTRUCTURAL DEL<br>CLAUSTRE MONESTIR SANTA||20/12/2023|||0|7.519,38|
+
+<!-- pàgina 64 -->
+
+# **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 64 
+
+|**LLIBRE**|**A**||**LIBRO A: BIENES, DERECHOS Y OB**|**LIGACIONES DEL**|**ENTE LOCAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||**EPÍGRAF:**|**III.4**|**DRETS DE PROPIETAT IMMATERIAL**|||||||||
+||**SUBEPÍGRAF:**|**III.4.A**|**PROPIETAT INTEL·LECTUAL**|||||||||
+|**CLASSI**|**N. BÉ**<br>**FICACIÓ**|**QUANT.**|**C. GESTO**|**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+|||**DESCRIP**<br>|**CIÓ**<br>**C. COST**||**D- ALTA**|**UBICACIÓ**<br>||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|10|1 191 70<br>400101<br>633|00||COMPRA|15.155,86|0|00|||15.155,86|1.191,70|
+|||REDACCI<br>ACT. I MIL|Ó PROJECTE EXECUTIU<br>L. XARXA AIGUA||20/03/2025|||||0|13.964,16|
+|**TOTAL S**|**ubepígraf:**|**III.4.A**|**PROPIETAT INTEL·LECTUAL**||C. Adq.:<br>**51.184,14**|Dot.:|**0**||V.B.C.:|**57.148,40**||
+|||||||F.A.:|**23.756,81**||V.C.|**33.391,59**||
+|**TOTAL E**|**pígraf:**|**III.4**|**DRETS DE PROPIETAT IMMATERIAL**||C. Adq.:<br>**51.184,14**|Dot.:<br>F.A.:|**0**<br>**23.756,81**||V.B.C.:<br>V.C.|**57.148,40**<br>**33.391,59**||
+
+<!-- pàgina 65 -->
+
+# **<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 65 
+
+|**A**<br>**LLIBRE**||**LIBRO A: BIENES, D**|**ERECHOS Y OBLIGACIONES DEL**|**ENTE LOCAL**|||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**EPÍGRAF:**|**III.6**|**CRÈDITS I DRETS  DE CA**|**RACTER PERSONAL**||||||||
+|**SUBEPÍGRAF:**|||||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**||**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**||**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRIPC**<br>|**IÓ**|**C. COST**|**D- ALTA**|**UBICACIÓ**<br>||**ESPAI**||**DOT. AMORT**|**V.C.**|
+|12 000 00<br>600201<br>556<br>1|00<br>1||COMPRA|12.000,00|0|00|||12.000,00|12.000,00|
+||PUNT INF|ORMACIÓ "TOTEM"||02/08/2016|||||0|0|
+|**TOTAL Subepígraf:**||||C. Adq.:<br>**12.000,00**|Dot.:|**0**||V.B.C.:|**12.000,00**||
+||||||F.A.:|**12.000,00**||V.C.|**0**||
+|**TOTAL Epígraf:**|**III.6**|**CRÈDITS I DRETS  DE**|**CARACTER PERSONAL**|C. Adq.:<br>**12.000,00**|Dot.:|**0**||V.B.C.:|**12.000,00**||
+||||||F.A.:|**12.000,00**||V.C.|**0**||
+
+<!-- pàgina 66 -->
+
+**<mark>90-Ajuntament de La Pobla de Lillet</mark>** 
+
+Data obtenció 19/10/2026 18:22 Pàg. 66 
+
+**LLIBRE A LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENTE LOCAL** 
+
+|**EPÍGRAF:**|**III.6**|**CRÈDITS I DRETS  DE CARACTER PERSONAL**|||||||
+|---|---|---|---|---|---|---|---|---|
+|**SUBEPÍGRAF:**|||||||||
+|**N. BÉ**<br>**CLASSIFICACIÓ**|**QUANT.**|**C. GESTO**<br>**T. ADQUISICIÓ**|**COST ADQUI.**|**CENTRE**|**PLANTA**||**V.B.C.**|**F.A.**|
+||**DESCRIP**|**CIÓ**<br>**C. COST**|**D- ALTA**|**UBICACIÓ**|**ESPAI**||**DOT. AMORT**|**V.C.**|
+|**TOTAL LLIBRE:**|**A**|**LIBRO A: BIENES, DERECHOS Y OBLIGACIONES DEL ENT**|C. Adq.:<br>**299.023,**|Dot.:<br>**42**|**0**|V.B.C.:|**9.215.128,43**||
+|||||F.A.:|**5.049.499,18**|V.C.|**4.165.629,25**||
+

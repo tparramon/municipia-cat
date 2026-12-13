@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "17133",
+  "nom": "Planes d'Hostoles",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "http://www.lesplanes.cat",
+  "slug_portal": "lesplanesdhostoles"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 24,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2022-f78b7a",
+   "titol": "Adjudicació d'habitatges, de propietat municipal, en règim de lloguer per a joves al municipi",
+   "data": "2022-11-16",
+   "url": "https://cido.diba.cat/subvencions/13660195",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/132/202213206157.pdf",
+   "fitxer": "documents/CS-2022-f78b7a.md",
+   "pagines": 7,
+   "paraules": 2451,
+   "sha256": "53562a12ffeb3bca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-364541",
+   "titol": "Subvencions en l'àmbit del comerç, dels serveis, l'artesania i la moda afectats econòmicament per la COVID-19",
+   "data": "2020-06-17",
+   "url": "https://cido.diba.cat/subvencions/10120053",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/93/20209302847.pdf",
+   "fitxer": "documents/CS-2020-364541.md",
+   "pagines": 6,
+   "paraules": 2066,
+   "sha256": "2fe2bd89da2b87e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-e4692b",
+   "titol": "Subvencions a les activitats econòmiques del municipi amb motiu de la situació generada per la COVID-19",
+   "data": "2020-06-17",
+   "url": "https://cido.diba.cat/subvencions/10110580",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/91/20209102786.pdf",
+   "fitxer": "documents/CS-2020-e4692b.md",
+   "pagines": 10,
+   "paraules": 3243,
+   "sha256": "2d1bb6b8c8a7c60c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2017-8e8543",
+   "titol": "Subvencions destinades al foment de la col·locació de senyalització dissuasòria i el tancament de les finques confrontants amb els accessos dels gorgs i amb espais d'alta freqüència turística del municipi",
+   "data": "2017-08-07",
+   "url": "https://cido.diba.cat/subvencions/7081468",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/109/201710904643.pdf",
+   "fitxer": "documents/CS-2017-8e8543.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "0bcd0cacc91898db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08166",
+  "nom": "Pobla de Lillet",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.poblalillet.cat",
+  "slug_portal": "lapobladelillet"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 27,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-95765b",
+   "titol": "Ajuntament de la Pobla de Lillet, empleats públics",
+   "data": "2023-05-19",
+   "url": "https://cido.diba.cat/convenis_collectius/15449067",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3440475",
+   "fitxer": "documents/CV-2023-95765b.md",
+   "pagines": 5,
+   "paraules": 1956,
+   "sha256": "bf0c5582fff7d411",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2014-e1e889",
+   "titol": "Ajuntament de la Pobla de Lillet, personal laboral",
+   "data": "2014-12-18",
+   "url": "https://cido.diba.cat/convenis_collectius/1677873",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/062014001462.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
+   "fitxer": "documents/CV-2014-e1e889.md",
+   "pagines": 22,
+   "paraules": 12764,
+   "sha256": "c03aaf7823b0691f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

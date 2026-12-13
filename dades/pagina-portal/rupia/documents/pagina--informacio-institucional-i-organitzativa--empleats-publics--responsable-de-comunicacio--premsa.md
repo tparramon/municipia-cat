@@ -15,6 +15,6 @@ motor: "3"
 ---
 Daniel Serrano Torró
 
-C.[ [email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#53303c3e263d3a3032303a3c132126233a327d303227)
+C.[ [email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e0838f8d958e89838183898fa09295908981ce838194)
 
 T. 972 769 274
