@@ -16,18 +16,18 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 15,
+  "pagines_text": 10,
   "documents": 3,
   "documents_text": 2,
-  "sense_text": 120,
+  "sense_text": 125,
   "errors": 1,
-  "paraules": 7674,
-  "actualitzat": "2026-11-25",
-  "seccions_amb_data": 14,
-  "seccions_antigues": 3,
-  "actualitzat_propi": "2026-02-12",
-  "seccions_propies_amb_data": 11,
-  "actualitzat_extern": "2026-11-25",
+  "paraules": 7580,
+  "actualitzat": "2026-09-16",
+  "seccions_amb_data": 9,
+  "seccions_antigues": 1,
+  "actualitzat_propi": "2025-10-08",
+  "seccions_propies_amb_data": 8,
+  "actualitzat_extern": "2026-09-16",
   "pagines_pdf": 12
  },
  "documents": [
@@ -504,12 +504,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 26,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1224,12 +1224,12 @@
    "titol": "Codi de conducta dels alts càrrecs i de bon govern",
    "data": "2026-11-25",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 24,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1528,12 +1528,12 @@
    "titol": "Informació del terme municipal",
    "data": "2017-12-13",
    "font_ens": "Propi ens",
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1752,12 +1752,12 @@
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
    "data": "2026-02-12",
    "font_ens": "Propi ens",
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1880,12 +1880,12 @@
    "titol": "Xarxes socials",
    "data": "2024-04-25",
    "font_ens": "Propi ens",
-   "paraules": 11,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--xarxes-socials.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

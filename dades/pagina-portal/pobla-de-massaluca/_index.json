@@ -16,18 +16,18 @@
  "resum": {
   "total": 161,
   "pagines": 135,
-  "pagines_text": 29,
+  "pagines_text": 13,
   "documents": 26,
   "documents_text": 25,
-  "sense_text": 106,
+  "sense_text": 122,
   "errors": 1,
-  "paraules": 140766,
-  "actualitzat": "2026-12-13",
-  "seccions_amb_data": 29,
-  "seccions_antigues": 8,
-  "actualitzat_propi": "2026-03-26",
-  "seccions_propies_amb_data": 24,
-  "actualitzat_extern": "2026-12-13",
+  "paraules": 140588,
+  "actualitzat": "2026-12-11",
+  "seccions_amb_data": 13,
+  "seccions_antigues": 3,
+  "actualitzat_propi": "2023-09-14",
+  "seccions_propies_amb_data": 12,
+  "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 399
  },
  "documents": [
@@ -184,12 +184,12 @@
    "titol": "Resolucions i decrets",
    "data": "2024-01-12",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -440,12 +440,12 @@
    "titol": "Estudis d'impacte ambiental i paisatgístic",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 18,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -888,12 +888,12 @@
    "titol": "Cost efectiu dels serveis",
    "data": "2026-12-02",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1000,12 +1000,12 @@
    "titol": "Inventari general del patrimoni",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 19,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1304,12 +1304,12 @@
    "titol": "Llistes de personal per cada procés de formació i/o promoció",
    "data": "2022-05-09",
    "font_ens": "Propi ens",
-   "paraules": 24,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1320,12 +1320,12 @@
    "titol": "Plantilla d'empleats públics",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1384,12 +1384,12 @@
    "titol": "Responsable de comunicació/premsa",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1416,12 +1416,12 @@
    "titol": "Retribucions, indemnitzacions i dietes dels empleats públics",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1528,12 +1528,12 @@
    "titol": "Informació del terme municipal",
    "data": "2026-12-13",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1560,12 +1560,12 @@
    "titol": "Organigrama de l'ens",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1640,12 +1640,12 @@
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1672,12 +1672,12 @@
    "titol": "Cartipàs: organització política",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1704,12 +1704,12 @@
    "titol": "Òrgans de govern i funcions",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1752,12 +1752,12 @@
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
    "data": "2023-12-13",
    "font_ens": "Propi ens",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1768,12 +1768,12 @@
    "titol": "Registre de les activitats de tractament de dades personals",
    "data": "2026-03-26",
    "font_ens": "Propi ens",
-   "paraules": 10,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1864,12 +1864,12 @@
    "titol": "Processos participatius en tràmit",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--processos-participatius-en-tramit.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

@@ -16,18 +16,18 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 16,
+  "pagines_text": 8,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 119,
+  "sense_text": 127,
   "errors": 0,
-  "paraules": 37861,
-  "actualitzat": "2026-12-11",
-  "seccions_amb_data": 16,
+  "paraules": 37757,
+  "actualitzat": "2025-11-06",
+  "seccions_amb_data": 8,
   "seccions_antigues": 0,
-  "actualitzat_propi": "2026-05-26",
-  "seccions_propies_amb_data": 13,
-  "actualitzat_extern": "2026-12-11",
+  "actualitzat_propi": "2025-11-06",
+  "seccions_propies_amb_data": 8,
+  "actualitzat_extern": null,
   "pagines_pdf": 86
  },
  "documents": [
@@ -232,12 +232,12 @@
    "titol": "Instruments de descripció documental",
    "data": "2024-04-23",
    "font_ens": "Propi ens",
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -264,12 +264,12 @@
    "titol": "Registre d'eliminació de documents",
    "data": "2026-09-16",
    "font_ens": "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document",
-   "paraules": 17,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -392,12 +392,12 @@
    "titol": "Plans i programes destacats sobre les polítiques públiques",
    "data": "2026-05-26",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -968,12 +968,12 @@
    "titol": "Inventari de béns mobles de valor històric i artístic",
    "data": "2025-04-07",
    "font_ens": "Propi ens",
-   "paraules": 18,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1320,12 +1320,12 @@
    "titol": "Plantilla d'empleats públics",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 8,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1688,12 +1688,12 @@
    "titol": "Grups polítics/municipals",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 5,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1896,12 +1896,12 @@
    "titol": "Avaluacions de les polítiques públiques",
    "data": "2024-01-24",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-les-politiques-publiques.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1912,12 +1912,12 @@
    "titol": "Avaluacions de qualitat dels serveis públics",
    "data": "2024-01-24",
    "font_ens": "Propi ens",
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-qualitat-dels-serveis-publics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

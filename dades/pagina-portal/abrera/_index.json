@@ -16,18 +16,18 @@
  "resum": {
   "total": 289,
   "pagines": 135,
-  "pagines_text": 31,
+  "pagines_text": 17,
   "documents": 154,
   "documents_text": 146,
-  "sense_text": 104,
+  "sense_text": 118,
   "errors": 3,
-  "paraules": 717217,
-  "actualitzat": "2026-12-13",
-  "seccions_amb_data": 30,
-  "seccions_antigues": 1,
+  "paraules": 717044,
+  "actualitzat": "2026-12-11",
+  "seccions_amb_data": 16,
+  "seccions_antigues": 0,
   "actualitzat_propi": "2026-06-01",
-  "seccions_propies_amb_data": 19,
-  "actualitzat_extern": "2026-12-13",
+  "seccions_propies_amb_data": 10,
+  "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 1919
  },
  "documents": [
@@ -72,12 +72,12 @@
    "titol": "Actes de Ple",
    "data": "2026-12-13",
    "font_ens": "https://presidencia.gencat.cat",
-   "paraules": 10,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -216,12 +216,12 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2021-03-19",
    "font_ens": "Propi ens",
-   "paraules": 8,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -232,12 +232,12 @@
    "titol": "Instruments de descripció documental",
    "data": "2021-03-19",
    "font_ens": "Propi ens",
-   "paraules": 5,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -264,12 +264,12 @@
    "titol": "Registre d'eliminació de documents",
    "data": "2026-09-16",
    "font_ens": "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -408,12 +408,12 @@
    "titol": "Plecs de clàusules generals",
    "data": "2024-06-20",
    "font_ens": "Propi ens",
-   "paraules": 18,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -504,12 +504,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 26,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -536,12 +536,12 @@
    "titol": "Convenis de col·laboració",
    "data": "2024-06-25",
    "font_ens": "Propi ens",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1288,12 +1288,12 @@
    "titol": "Convocatòries de personal",
    "data": "2026-12-12",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1352,12 +1352,12 @@
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1448,12 +1448,12 @@
    "titol": "Agenda d'activitats",
    "data": "2024-06-18",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-d-activitats.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1768,12 +1768,12 @@
    "titol": "Registre de les activitats de tractament de dades personals",
    "data": "2021-02-26",
    "font_ens": "Propi ens",
-   "paraules": 7,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1848,12 +1848,12 @@
    "titol": "Normativa, reglaments i directrius de participació ciutadana",
    "data": "2024-06-20",
    "font_ens": "Propi ens",
-   "paraules": 18,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2136,12 +2136,12 @@
    "titol": "Instància genèrica",
    "data": "2026-02-24",
    "font_ens": "Propi ens",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--instancia-generica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2168,12 +2168,12 @@
    "titol": "Sol·licitud d'accés a la informació pública",
    "data": "2024-06-25",
    "font_ens": "Propi ens",
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

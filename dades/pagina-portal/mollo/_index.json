@@ -16,18 +16,18 @@
  "resum": {
   "total": 145,
   "pagines": 135,
-  "pagines_text": 28,
+  "pagines_text": 15,
   "documents": 10,
   "documents_text": 9,
-  "sense_text": 107,
+  "sense_text": 120,
   "errors": 0,
-  "paraules": 29453,
-  "actualitzat": "2026-12-13",
-  "seccions_amb_data": 27,
-  "seccions_antigues": 8,
+  "paraules": 29194,
+  "actualitzat": "2026-11-25",
+  "seccions_amb_data": 14,
+  "seccions_antigues": 3,
   "actualitzat_propi": "2023-06-27",
-  "seccions_propies_amb_data": 18,
-  "actualitzat_extern": "2026-12-13",
+  "seccions_propies_amb_data": 11,
+  "actualitzat_extern": "2026-11-25",
   "pagines_pdf": 70
  },
  "documents": [
@@ -72,12 +72,12 @@
    "titol": "Actes de Ple",
    "data": "2026-12-13",
    "font_ens": "https://presidencia.gencat.cat",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -200,12 +200,12 @@
    "titol": "Tauler d'edictes i anuncis",
    "data": "2018-12-27",
    "font_ens": "Propi ens",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -504,12 +504,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 26,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -952,12 +952,12 @@
    "titol": "Informació relativa a la gestió del patrimoni",
    "data": "2016-04-15",
    "font_ens": "Propi ens",
-   "paraules": 4,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1000,12 +1000,12 @@
    "titol": "Inventari general del patrimoni",
    "data": "2016-04-15",
    "font_ens": "Propi ens",
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1048,12 +1048,12 @@
    "titol": "Execució pressupostària trimestral",
    "data": "2019-05-24",
    "font_ens": "Propi ens",
-   "paraules": 7,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1288,12 +1288,12 @@
    "titol": "Convocatòries de personal",
    "data": "2026-12-12",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1352,12 +1352,12 @@
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1384,12 +1384,12 @@
    "titol": "Responsable de comunicació/premsa",
    "data": "2020-04-06",
    "font_ens": "Propi ens",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1416,12 +1416,12 @@
    "titol": "Retribucions, indemnitzacions i dietes dels empleats públics",
    "data": "2016-04-15",
    "font_ens": "Propi ens",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1432,12 +1432,12 @@
    "titol": "Tècnics/es de l'ens",
    "data": "2023-06-27",
    "font_ens": null,
-   "paraules": 132,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només té les dades de contacte que el portal repeteix a totes les pàgines: no hi ha res publicat en aquesta secció."
   },
   {
    "classe": "pagina",
@@ -1656,12 +1656,12 @@
    "titol": "Càrrecs electes",
    "data": "2026-12-05",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 5,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1864,12 +1864,12 @@
    "titol": "Processos participatius en tràmit",
    "data": "2020-04-06",
    "font_ens": "Propi ens",
-   "paraules": 10,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--processos-participatius-en-tramit.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

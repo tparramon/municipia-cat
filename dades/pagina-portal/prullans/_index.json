@@ -16,17 +16,17 @@
  "resum": {
   "total": 148,
   "pagines": 135,
-  "pagines_text": 21,
+  "pagines_text": 13,
   "documents": 13,
   "documents_text": 12,
-  "sense_text": 114,
+  "sense_text": 122,
   "errors": 0,
-  "paraules": 85849,
+  "paraules": 85774,
   "actualitzat": "2026-12-11",
-  "seccions_amb_data": 21,
-  "seccions_antigues": 6,
+  "seccions_amb_data": 13,
+  "seccions_antigues": 2,
   "actualitzat_propi": "2025-03-28",
-  "seccions_propies_amb_data": 8,
+  "seccions_propies_amb_data": 3,
   "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 478
  },
@@ -184,12 +184,12 @@
    "titol": "Resolucions i decrets",
    "data": "2023-03-17",
    "font_ens": "Propi ens",
-   "paraules": 22,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -360,12 +360,12 @@
    "titol": "Ordenances fiscals",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1224,12 +1224,12 @@
    "titol": "Codi de conducta dels alts càrrecs i de bon govern",
    "data": "2026-11-25",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1560,12 +1560,12 @@
    "titol": "Organigrama de l'ens",
    "data": "2016-04-21",
    "font_ens": "Propi ens",
-   "paraules": 4,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1656,12 +1656,12 @@
    "titol": "Càrrecs electes",
    "data": "2026-12-05",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2120,12 +2120,12 @@
    "titol": "Gestió tributària",
    "data": "2016-04-21",
    "font_ens": "Propi ens",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--gestio-tributaria.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2136,12 +2136,12 @@
    "titol": "Instància genèrica",
    "data": "2016-04-21",
    "font_ens": "Propi ens",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--instancia-generica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2184,12 +2184,12 @@
    "titol": "Suggeriments, queixes i propostes",
    "data": "2016-04-21",
    "font_ens": "Propi ens",
-   "paraules": 2,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3ac5bd",

@@ -16,18 +16,18 @@
  "resum": {
   "total": 135,
   "pagines": 135,
-  "pagines_text": 10,
+  "pagines_text": 6,
   "documents": 0,
   "documents_text": 0,
-  "sense_text": 125,
+  "sense_text": 129,
   "errors": 0,
-  "paraules": 654,
-  "actualitzat": "2026-12-13",
-  "seccions_amb_data": 10,
+  "paraules": 607,
+  "actualitzat": "2026-05-26",
+  "seccions_amb_data": 6,
   "seccions_antigues": 0,
-  "actualitzat_propi": "2026-11-17",
-  "seccions_propies_amb_data": 8,
-  "actualitzat_extern": "2026-12-13",
+  "actualitzat_propi": "2026-05-26",
+  "seccions_propies_amb_data": 6,
+  "actualitzat_extern": null,
   "pagines_pdf": 0
  },
  "documents": [
@@ -456,12 +456,12 @@
    "titol": "Informació geogràfica d'urbanisme",
    "data": "2026-11-17",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1528,12 +1528,12 @@
    "titol": "Informació del terme municipal",
    "data": "2026-12-13",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1592,12 +1592,12 @@
    "titol": "Organismes dependents o vinculats",
    "data": "2026-11-21",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1848,12 +1848,12 @@
    "titol": "Normativa, reglaments i directrius de participació ciutadana",
    "data": "2026-05-26",
    "font_ens": "Propi ens",
-   "paraules": 18,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

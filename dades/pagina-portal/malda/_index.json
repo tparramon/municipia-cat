@@ -16,17 +16,17 @@
  "resum": {
   "total": 140,
   "pagines": 135,
-  "pagines_text": 11,
+  "pagines_text": 8,
   "documents": 5,
   "documents_text": 4,
-  "sense_text": 124,
+  "sense_text": 127,
   "errors": 1,
-  "paraules": 151351,
+  "paraules": 151331,
   "actualitzat": "2026-12-12",
-  "seccions_amb_data": 11,
+  "seccions_amb_data": 8,
   "seccions_antigues": 3,
   "actualitzat_propi": "2025-12-16",
-  "seccions_propies_amb_data": 7,
+  "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-12-12",
   "pagines_pdf": 269
  },
@@ -360,12 +360,12 @@
    "titol": "Ordenances fiscals",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 7,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -808,12 +808,12 @@
    "titol": "Registre de factures",
    "data": "2019-02-18",
    "font_ens": "Propi ens",
-   "paraules": 8,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1640,12 +1640,12 @@
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": "2019-10-01",
    "font_ens": "Propi ens",
-   "paraules": 5,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

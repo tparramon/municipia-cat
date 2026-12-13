@@ -16,17 +16,17 @@
  "resum": {
   "total": 139,
   "pagines": 135,
-  "pagines_text": 5,
+  "pagines_text": 4,
   "documents": 4,
   "documents_text": 4,
-  "sense_text": 130,
+  "sense_text": 131,
   "errors": 0,
-  "paraules": 868813,
+  "paraules": 868807,
   "actualitzat": "2026-04-21",
-  "seccions_amb_data": 5,
+  "seccions_amb_data": 4,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-04-21",
-  "seccions_propies_amb_data": 4,
+  "seccions_propies_amb_data": 3,
   "actualitzat_extern": null,
   "pagines_pdf": 2647
  },
@@ -344,12 +344,12 @@
    "titol": "Memòries i documents dels projectes normatius en curs",
    "data": "2025-06-02",
    "font_ens": "Propi ens",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

@@ -16,17 +16,17 @@
  "resum": {
   "total": 387,
   "pagines": 135,
-  "pagines_text": 11,
+  "pagines_text": 7,
   "documents": 252,
   "documents_text": 245,
-  "sense_text": 124,
+  "sense_text": 128,
   "errors": 7,
-  "paraules": 409143,
+  "paraules": 409103,
   "actualitzat": "2026-12-13",
-  "seccions_amb_data": 11,
-  "seccions_antigues": 3,
+  "seccions_amb_data": 7,
+  "seccions_antigues": 1,
   "actualitzat_propi": "2026-08-27",
-  "seccions_propies_amb_data": 7,
+  "seccions_propies_amb_data": 4,
   "actualitzat_extern": "2026-12-13",
   "pagines_pdf": 1082
  },
@@ -488,12 +488,12 @@
    "titol": "Planejament urbanístic",
    "data": "2017-02-07",
    "font_ens": "Propi ens",
-   "paraules": 6,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -856,12 +856,12 @@
    "titol": "Relació de proveïdors, adjudicataris i/o contractistes",
    "data": "2020-01-17",
    "font_ens": "Propi ens",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1512,12 +1512,12 @@
    "titol": "Dades generals de l'ens",
    "data": "2026-12-13",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 5,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2184,12 +2184,12 @@
    "titol": "Suggeriments, queixes i propostes",
    "data": "2017-02-07",
    "font_ens": "Propi ens",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6bb941",

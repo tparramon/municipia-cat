@@ -16,17 +16,17 @@
  "resum": {
   "total": 230,
   "pagines": 135,
-  "pagines_text": 6,
+  "pagines_text": 5,
   "documents": 95,
   "documents_text": 94,
-  "sense_text": 129,
+  "sense_text": 130,
   "errors": 1,
-  "paraules": 21878,
+  "paraules": 21875,
   "actualitzat": "2026-11-21",
-  "seccions_amb_data": 6,
+  "seccions_amb_data": 5,
   "seccions_antigues": 3,
   "actualitzat_propi": "2021-06-01",
-  "seccions_propies_amb_data": 4,
+  "seccions_propies_amb_data": 3,
   "actualitzat_extern": "2026-11-21",
   "pagines_pdf": 99
  },
@@ -1560,12 +1560,12 @@
    "titol": "Organigrama de l'ens",
    "data": "2020-11-17",
    "font_ens": "Propi ens",
-   "paraules": 3,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

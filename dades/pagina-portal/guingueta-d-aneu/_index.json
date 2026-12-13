@@ -16,17 +16,17 @@
  "resum": {
   "total": 161,
   "pagines": 135,
-  "pagines_text": 13,
+  "pagines_text": 10,
   "documents": 26,
   "documents_text": 25,
-  "sense_text": 122,
+  "sense_text": 125,
   "errors": 1,
-  "paraules": 27130,
+  "paraules": 27074,
   "actualitzat": "2026-12-12",
-  "seccions_amb_data": 13,
+  "seccions_amb_data": 10,
   "seccions_antigues": 1,
   "actualitzat_propi": "2020-02-26",
-  "seccions_propies_amb_data": 7,
+  "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-12-12",
   "pagines_pdf": 60
  },
@@ -40,12 +40,12 @@
    "titol": "Acords de Junta de Govern",
    "data": "2020-02-20",
    "font_ens": "Propi ens",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -680,12 +680,12 @@
    "titol": "Òrgans de contractació",
    "data": "2020-02-26",
    "font_ens": "Propi ens",
-   "paraules": 20,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1352,12 +1352,12 @@
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 16,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

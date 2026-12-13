@@ -1161,3 +1161,42 @@ baixar a cada passada.
 bytes). La deduplicació és per contingut: dos documents amb el mateix hash i
 textos diferents no existeixen, però si mai n'hi hagués, el segon es marcaria
 com a duplicat i caldria `--forca`.
+
+## 50. Una pàgina d'una frase no és text, i una llista repetida no és plantilla
+
+Dues coses que comptaven com a feina feta i no ho eren, i una reparació que va
+fer mal.
+
+**Una pàgina d'una frase.** El portal deixa publicada una pàgina per secció
+encara que l'ajuntament no hi posi res: queda la frase «Tota la informació, al
+web municipal», o una resposta d'una línia («no disposa de cap responsable de
+comunicació»). Eren `extret` perquè tenien text, i `indexa-web` comptava
+qualsevol `extret` com a `amb-pagina`: 1.487 pàgines de 3.574, el 41%, que
+sumaven cobertura. La reparació anterior (netejar la plantilla) no les tocava
+perquè no són plantilla sinó text propi, curt.
+
+**Decisió.** `MIN_PARAULES_PAGINA = 25` a `portal.py`. Per sota, la pàgina queda
+`sense-text` amb `MOTIU_MINIM` («només té una frase o un enllaç»): existeix, es
+pot anar a veure, però no compta com a contingut. S'aplica a l'ingesta (motor de
+pàgina 6), a la reparació del corpus ja desat (`scripts/neta-pagines-buides.py`,
+a ops) i, com a segona guarda, a `indexa-web.mjs`: ni una dada antiga ni un
+índex editat a mà no poden tornar a inflar la cobertura. Efecte: la cobertura
+mitjana dels 282 municipis ingerits passa del 23,1% al 21,3%, el màxim del 67%
+al 59% (Sora) i els municipis per sobre del 50% de 9 a 3. No és un descens
+gran perquè la majoria d'aquestes pàgines eren en seccions que ja tenien
+documents; el que canvia és que una secció amb només una frase ara diu
+`pagina-buida` i no «amb text de la pàgina».
+
+**I una lliçó.** La neteja de plantilla de la decisió 39 va esborrar 6.149
+línies de 248 fitxers perquè un paràgraf idèntic a tres municipis comptava com a
+plantilla. Entre elles hi havia «- El Ple.» i la taula de tècnics de l'ens: el
+model de l'AOC és el mateix a tots els ajuntaments, però la llista d'òrgans i
+els noms de la gent són contingut. El test `les pagines transcriuen el portal,
+no la plantilla` ho va detectar i el commit es va revertir sencer.
+
+Ara la regla és més estreta i no destructiva: mai no es toca una llista, un
+títol ni una línia curta; de taules, només les que genera l'AOC com a
+descripció de la secció (la del planejament, la del registre de tractament) i
+mai una taula de personal. I una pàgina que, treta la plantilla, encara diu
+alguna cosa seva **no es reescriu**: només es marca buida quan no queda res.
+Si es torna a executar, dona el mateix resultat.

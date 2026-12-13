@@ -48,6 +48,12 @@ function nomDeSeccio(id) {
 // Dins d'una seccio amb dues taules, quina va primer.
 const ORDRE_TAULA = { 'dades-generals': 0, 'dades-administracio': 1 }
 
+// Una pagina del portal que nomes te una frase o un enllac no es contingut:
+// el mateix llindar que `portal.MIN_PARAULES_PAGINA` a l'ingest. Aqui fa de
+// segona guarda, perque la cobertura no pugi per dades que vinguin d'una
+// passada antiga o d'un index editat a ma.
+const MIN_PARAULES_PAGINA = 25
+
 const frontmatter = (text) => {
   const bloc = text.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? ''
   const dades = {}
@@ -563,9 +569,16 @@ for (const [ine, dadesMunicipi] of municipis) {
           nDocuments - nDocumentsRpuc > 0 ||
           nPortal > 0 ||
           (mode === 'taula' && (resumSeccio?.total ?? 0) > 0)
-        const tePagina = pagina?.pagina?.estat === 'extret'
+        const tePagina =
+          pagina?.pagina?.estat === 'extret' &&
+          (pagina.pagina.paraules ?? 0) >= MIN_PARAULES_PAGINA
         // La pagina existeix i respon, pero no hi ha ni text ni documents.
-        const paginaBuida = pagina?.pagina?.estat === 'sense-text'
+        // Una pagina que nomes te una frase tambe compta com a buida: el
+        // text hi es, pero no diu res que es pugui transcriure.
+        const paginaBuida =
+          pagina?.pagina?.estat === 'sense-text' ||
+          (pagina?.pagina?.estat === 'extret' &&
+            (pagina.pagina.paraules ?? 0) < MIN_PARAULES_PAGINA)
         const estat = teDades
           ? 'amb-dades'
           : tePagina

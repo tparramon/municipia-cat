@@ -16,18 +16,18 @@
  "resum": {
   "total": 145,
   "pagines": 135,
-  "pagines_text": 15,
+  "pagines_text": 12,
   "documents": 10,
   "documents_text": 10,
-  "sense_text": 120,
+  "sense_text": 123,
   "errors": 0,
-  "paraules": 82424,
+  "paraules": 82379,
   "actualitzat": "2026-11-25",
-  "seccions_amb_data": 15,
+  "seccions_amb_data": 12,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-11-25",
-  "seccions_propies_amb_data": 14,
-  "actualitzat_extern": "2026-11-03",
+  "seccions_propies_amb_data": 12,
+  "actualitzat_extern": null,
   "pagines_pdf": 238
  },
  "documents": [
@@ -88,12 +88,12 @@
    "titol": "Actes objecte de revisió en via administrativa",
    "data": "2026-03-16",
    "font_ens": "Propi ens",
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-objecte-de-revisio-en-via-administrativa.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -664,12 +664,12 @@
    "titol": "Informe de contractes adjudicats segons el procediment",
    "data": "2026-03-20",
    "font_ens": "Propi ens",
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -808,12 +808,12 @@
    "titol": "Registre de factures",
    "data": "2026-11-03",
    "font_ens": "https://www.aoc.cat/",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

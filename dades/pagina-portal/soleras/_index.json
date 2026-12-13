@@ -16,17 +16,17 @@
  "resum": {
   "total": 148,
   "pagines": 135,
-  "pagines_text": 11,
+  "pagines_text": 8,
   "documents": 13,
   "documents_text": 13,
-  "sense_text": 124,
+  "sense_text": 127,
   "errors": 0,
-  "paraules": 4246,
+  "paraules": 4200,
   "actualitzat": "2026-12-11",
-  "seccions_amb_data": 11,
-  "seccions_antigues": 9,
-  "actualitzat_propi": "2024-06-18",
-  "seccions_propies_amb_data": 9,
+  "seccions_amb_data": 8,
+  "seccions_antigues": 7,
+  "actualitzat_propi": "2016-11-14",
+  "seccions_propies_amb_data": 6,
   "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 13
  },
@@ -200,12 +200,12 @@
    "titol": "Tauler d'edictes i anuncis",
    "data": "2024-06-18",
    "font_ens": "Propi ens",
-   "paraules": 21,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2136,12 +2136,12 @@
    "titol": "Instància genèrica",
    "data": "2016-03-16",
    "font_ens": "Propi ens",
-   "paraules": 11,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--instancia-generica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2184,12 +2184,12 @@
    "titol": "Suggeriments, queixes i propostes",
    "data": "2016-03-11",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a6a61c",

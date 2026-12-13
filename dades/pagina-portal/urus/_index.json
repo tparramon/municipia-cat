@@ -16,17 +16,17 @@
  "resum": {
   "total": 231,
   "pagines": 135,
-  "pagines_text": 19,
+  "pagines_text": 16,
   "documents": 96,
   "documents_text": 89,
-  "sense_text": 116,
+  "sense_text": 119,
   "errors": 7,
-  "paraules": 231943,
+  "paraules": 231841,
   "actualitzat": "2026-12-13",
-  "seccions_amb_data": 19,
-  "seccions_antigues": 9,
+  "seccions_amb_data": 16,
+  "seccions_antigues": 7,
   "actualitzat_propi": "2026-05-18",
-  "seccions_propies_amb_data": 15,
+  "seccions_propies_amb_data": 12,
   "actualitzat_extern": "2026-12-13",
   "pagines_pdf": 625
  },
@@ -184,12 +184,12 @@
    "titol": "Resolucions i decrets",
    "data": "2023-03-20",
    "font_ens": "Propi ens",
-   "paraules": 24,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -216,12 +216,12 @@
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 39,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -264,12 +264,12 @@
    "titol": "Registre d'eliminació de documents",
    "data": "2016-04-19",
    "font_ens": "Propi ens",
-   "paraules": 39,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",

@@ -16,17 +16,17 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 13,
+  "pagines_text": 11,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 122,
+  "sense_text": 124,
   "errors": 0,
-  "paraules": 9564,
+  "paraules": 9533,
   "actualitzat": "2026-12-11",
-  "seccions_amb_data": 13,
-  "seccions_antigues": 8,
-  "actualitzat_propi": "2026-06-04",
-  "seccions_propies_amb_data": 9,
+  "seccions_amb_data": 11,
+  "seccions_antigues": 7,
+  "actualitzat_propi": "2025-10-08",
+  "seccions_propies_amb_data": 7,
   "actualitzat_extern": "2026-11-25",
   "pagines_pdf": 10
  },
@@ -520,12 +520,12 @@
    "titol": "Ajuts atorgats",
    "data": "2016-11-15",
    "font_ens": "Propi ens",
-   "paraules": 19,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1000,12 +1000,12 @@
    "titol": "Inventari general del patrimoni",
    "data": "2026-06-04",
    "font_ens": "Propi ens",
-   "paraules": 12,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

@@ -16,18 +16,18 @@
  "resum": {
   "total": 135,
   "pagines": 135,
-  "pagines_text": 4,
+  "pagines_text": 3,
   "documents": 0,
   "documents_text": 0,
-  "sense_text": 131,
+  "sense_text": 132,
   "errors": 0,
-  "paraules": 1003,
-  "actualitzat": "2026-12-11",
-  "seccions_amb_data": 4,
+  "paraules": 981,
+  "actualitzat": "2017-08-10",
+  "seccions_amb_data": 3,
   "seccions_antigues": 3,
   "actualitzat_propi": "2017-05-29",
   "seccions_propies_amb_data": 1,
-  "actualitzat_extern": "2026-12-11",
+  "actualitzat_extern": null,
   "pagines_pdf": 0
  },
  "documents": [
@@ -1672,12 +1672,12 @@
    "titol": "Cartipàs: organització política",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 22,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

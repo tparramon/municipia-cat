@@ -16,17 +16,17 @@
  "resum": {
   "total": 150,
   "pagines": 135,
-  "pagines_text": 20,
+  "pagines_text": 16,
   "documents": 15,
   "documents_text": 12,
-  "sense_text": 115,
+  "sense_text": 119,
   "errors": 3,
-  "paraules": 155197,
+  "paraules": 155128,
   "actualitzat": "2026-12-11",
-  "seccions_amb_data": 20,
+  "seccions_amb_data": 16,
   "seccions_antigues": 6,
   "actualitzat_propi": "2025-12-17",
-  "seccions_propies_amb_data": 12,
+  "seccions_propies_amb_data": 11,
   "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 374
  },
@@ -504,12 +504,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2024-10-18",
    "font_ens": null,
-   "paraules": 26,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -936,12 +936,12 @@
    "titol": "Període Mitjà de Pagament a Proveïdors (PMP)",
    "data": "2026-12-02",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1000,12 +1000,12 @@
    "titol": "Inventari general del patrimoni",
    "data": "2024-12-05",
    "font_ens": "Propi ens",
-   "paraules": 13,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1352,12 +1352,12 @@
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 16,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

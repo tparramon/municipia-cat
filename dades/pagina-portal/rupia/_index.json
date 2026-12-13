@@ -16,17 +16,17 @@
  "resum": {
   "total": 135,
   "pagines": 135,
-  "pagines_text": 4,
+  "pagines_text": 2,
   "documents": 0,
   "documents_text": 0,
-  "sense_text": 131,
+  "sense_text": 133,
   "errors": 0,
-  "paraules": 201,
+  "paraules": 176,
   "actualitzat": "2016-04-19",
-  "seccions_amb_data": 4,
-  "seccions_antigues": 4,
+  "seccions_amb_data": 2,
+  "seccions_antigues": 2,
   "actualitzat_propi": "2016-04-19",
-  "seccions_propies_amb_data": 3,
+  "seccions_propies_amb_data": 2,
   "actualitzat_extern": null,
   "pagines_pdf": 0
  },
@@ -456,12 +456,12 @@
    "titol": "Informació geogràfica d'urbanisme",
    "data": "2016-02-22",
    "font_ens": null,
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1384,12 +1384,12 @@
    "titol": "Responsable de comunicació/premsa",
    "data": "2016-02-22",
    "font_ens": "Propi ens",
-   "paraules": 10,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

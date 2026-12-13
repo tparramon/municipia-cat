@@ -16,17 +16,17 @@
  "resum": {
   "total": 195,
   "pagines": 135,
-  "pagines_text": 14,
+  "pagines_text": 12,
   "documents": 60,
   "documents_text": 35,
-  "sense_text": 121,
+  "sense_text": 123,
   "errors": 25,
-  "paraules": 33494,
+  "paraules": 33472,
   "actualitzat": "2026-12-11",
-  "seccions_amb_data": 14,
-  "seccions_antigues": 5,
+  "seccions_amb_data": 12,
+  "seccions_antigues": 4,
   "actualitzat_propi": "2026-10-09",
-  "seccions_propies_amb_data": 7,
+  "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-12-11",
   "pagines_pdf": 106
  },
@@ -1768,12 +1768,12 @@
    "titol": "Registre de les activitats de tractament de dades personals",
    "data": "2021-12-21",
    "font_ens": "Propi ens",
-   "paraules": 8,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1864,12 +1864,12 @@
    "titol": "Processos participatius en tràmit",
    "data": "2017-05-18",
    "font_ens": "Propi ens",
-   "paraules": 14,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--processos-participatius-en-tramit.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

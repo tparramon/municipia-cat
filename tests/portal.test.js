@@ -63,3 +63,29 @@ test('les pagines transcriuen el portal, no la plantilla', () => {
   assert.ok(!text.includes('Infoparticipa'), 'no ha de portar la plantilla del portal')
   assert.ok(!text.includes('Darrera actualització'), 'no ha de portar avisos del portal')
 })
+
+// Una pagina d'una frase o d'un enllac no es contingut. El llindar viu a
+// `portal.MIN_PARAULES_PAGINA` (ops) i es repeteix a `indexa-web.mjs`: aquest
+// test vigila que cap index del corpus el trenqui, perque la cobertura no
+// torni a pujar amb punters.
+test('cap pagina curta no compta com a text', async () => {
+  const { readdirSync } = await import('node:fs')
+  // El mateix numero que `MIN_PARAULES_PAGINA`, a portal.py i a indexa-web.mjs.
+  // No s'importa el script: importar-lo el faria correr.
+  const minim = 25
+  const arrel = new URL('../dades/pagina-portal/', import.meta.url)
+  const dolentes = []
+  for (const municipi of readdirSync(arrel)) {
+    let index
+    try {
+      index = JSON.parse(readFileSync(new URL(`${municipi}/_index.json`, arrel), 'utf8'))
+    } catch {
+      continue
+    }
+    for (const doc of index.documents ?? []) {
+      if (doc.classe !== 'pagina' || doc.estat !== 'extret') continue
+      if ((doc.paraules ?? 0) < minim) dolentes.push(`${municipi}/${doc.id}`)
+    }
+  }
+  assert.deepEqual(dolentes.slice(0, 5), [], `${dolentes.length} pagines curtes son extret`)
+})

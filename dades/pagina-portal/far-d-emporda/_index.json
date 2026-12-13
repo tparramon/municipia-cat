@@ -16,18 +16,18 @@
  "resum": {
   "total": 145,
   "pagines": 135,
-  "pagines_text": 5,
+  "pagines_text": 1,
   "documents": 10,
   "documents_text": 7,
-  "sense_text": 130,
+  "sense_text": 134,
   "errors": 3,
-  "paraules": 2941,
-  "actualitzat": "2026-12-11",
-  "seccions_amb_data": 5,
-  "seccions_antigues": 2,
-  "actualitzat_propi": "2019-05-14",
-  "seccions_propies_amb_data": 3,
-  "actualitzat_extern": "2026-12-11",
+  "paraules": 2907,
+  "actualitzat": "2020-07-01",
+  "seccions_amb_data": 1,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
   "pagines_pdf": 12
  },
  "documents": [
@@ -184,12 +184,12 @@
    "titol": "Resolucions i decrets",
    "data": "2019-05-14",
    "font_ens": "Propi ens",
-   "paraules": 10,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1048,12 +1048,12 @@
    "titol": "Execució pressupostària trimestral",
    "data": "2018-07-06",
    "font_ens": "Propi ens",
-   "paraules": 2,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1272,12 +1272,12 @@
    "titol": "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical",
    "data": "2018-07-06",
    "font_ens": "Propi ens",
-   "paraules": 15,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1352,12 +1352,12 @@
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 7,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

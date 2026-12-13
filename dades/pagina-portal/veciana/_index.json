@@ -16,17 +16,17 @@
  "resum": {
   "total": 138,
   "pagines": 135,
-  "pagines_text": 9,
+  "pagines_text": 7,
   "documents": 3,
   "documents_text": 3,
-  "sense_text": 126,
+  "sense_text": 128,
   "errors": 0,
-  "paraules": 4106,
+  "paraules": 4069,
   "actualitzat": "2026-11-25",
-  "seccions_amb_data": 9,
+  "seccions_amb_data": 7,
   "seccions_antigues": 0,
   "actualitzat_propi": "2024-12-19",
-  "seccions_propies_amb_data": 7,
+  "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-11-25",
   "pagines_pdf": 9
  },
@@ -248,12 +248,12 @@
    "titol": "Quadre de classificació documental",
    "data": "2024-12-19",
    "font_ens": "Propi ens",
-   "paraules": 18,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -2136,12 +2136,12 @@
    "titol": "Instància genèrica",
    "data": "2024-12-19",
    "font_ens": "Propi ens",
-   "paraules": 19,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--instancia-generica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",

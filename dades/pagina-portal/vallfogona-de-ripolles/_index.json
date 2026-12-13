@@ -16,17 +16,17 @@
  "resum": {
   "total": 137,
   "pagines": 135,
-  "pagines_text": 5,
+  "pagines_text": 4,
   "documents": 2,
   "documents_text": 2,
-  "sense_text": 130,
+  "sense_text": 131,
   "errors": 0,
-  "paraules": 1592,
+  "paraules": 1583,
   "actualitzat": "2019-05-29",
-  "seccions_amb_data": 5,
+  "seccions_amb_data": 4,
   "seccions_antigues": 0,
   "actualitzat_propi": "2019-05-29",
-  "seccions_propies_amb_data": 3,
+  "seccions_propies_amb_data": 2,
   "actualitzat_extern": null,
   "pagines_pdf": 1
  },
@@ -184,12 +184,12 @@
    "titol": "Resolucions i decrets",
    "data": "2019-05-29",
    "font_ens": "Propi ens",
-   "paraules": 9,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
