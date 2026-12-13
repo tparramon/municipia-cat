@@ -71,6 +71,16 @@ arengades:
     comprovat: "2026-12-13"
     nota: "Node propi al menú del web municipal («Juntes de govern»)."
 
+  # Ordenances fiscals: el Gestiona no en porta cap PDF, pero el web municipal
+  # sí. Son 14 documents amb text natiu, penjats a media/repository.
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-13"
+    nota: "14 PDFs únics (HTTP 200) a media/repository/documents_oficials/ordenances_fiscals/, de l'ordenança general de gestió a les taxes. El Gestiona (766b7de5) no enllaça cap PDF: és Wicket i cal sessió."
+
   # Normativa i ordenances: també al Gestiona.
   - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
     node: "gestiona"
