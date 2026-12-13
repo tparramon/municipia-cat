@@ -282,22 +282,30 @@ for (const [ine, dadesMunicipi] of municipis) {
     if (tipus.seccio) perSeccio.set(tipus.seccio, [...(perSeccio.get(tipus.seccio) ?? []), tipus])
   }
 
-  // Les pagines del portal aporten text propi i documents enllacats a ma. Un
-  // sol tipus (`pagina-portal`) cobreix les 135 seccions, per aixo cada
-  // document declara la seva seccio i aqui es reparteix.
+  // Les pagines escrites per l'ajuntament aporten text propi i documents
+  // enllacats a ma. N'hi ha de dues menes i totes dues cobreixen les 135
+  // seccions: `pagina-portal` (el portal de transparencia de l'AOC) i
+  // `pagina-web` (el web municipal, quan l'ajuntament hi publica el que no
+  // penja al portal). Cada document declara la seva seccio i aqui es
+  // reparteix; el grup diu de quina de les dues webs ve.
+  const origenPagines = resolve(DADES, 'pagina-portal', dadesMunicipi.slug)
+  const origenWeb = resolve(DADES, 'pagina-web', dadesMunicipi.slug)
   const pagines = new Map()
   for (const tipus of dadesMunicipi.tipus) {
-    if (tipus.id !== 'pagina-portal') continue
+    if (tipus.id !== 'pagina-portal' && tipus.id !== 'pagina-web') continue
     for (const doc of tipus.index?.documents ?? []) {
       if (!doc.seccio) continue
-      const entrada = pagines.get(doc.seccio) ?? { pagina: null, documents: [] }
+      const entrada = pagines.get(doc.seccio) ?? {
+        pagina: null,
+        documents: [],
+        web: [],
+      }
       if (doc.classe === 'pagina') entrada.pagina = doc
+      else if (tipus.id === 'pagina-web') entrada.web.push(doc)
       else entrada.documents.push(doc)
       pagines.set(doc.seccio, entrada)
     }
   }
-
-  const origenPagines = resolve(DADES, 'pagina-portal', dadesMunicipi.slug)
 
   let seccionsAmbDades = 0
   let seccionsAmbPagina = 0
@@ -327,7 +335,10 @@ for (const [ine, dadesMunicipi] of municipis) {
     .filter((t) => t.id === 'planejament-rpuc')
     .reduce((n, t) => n + (t.resum?.amb_text ?? 0), 0)
   for (const tipus of dadesMunicipi.tipus) {
-    if (tipus.id === 'pagina-portal' || tipus.taula || tipus.mode === 'taula') continue
+    // Les dues webs de l'ajuntament no son un tipus de document: son el lloc on
+    // son els documents. Ja compten dins de la seva seccio.
+    if (tipus.id === 'pagina-portal' || tipus.id === 'pagina-web') continue
+    if (tipus.taula || tipus.mode === 'taula') continue
     // El RPUC tampoc no compta a `per_tipus`: la portada diu «què publica més
     // aquest ajuntament», i el POUM l'aprova ell però el publica la Generalitat.
     // Barrejar-ho faria que els 947 municipis sortissin amb el mateix dominant.

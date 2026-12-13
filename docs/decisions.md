@@ -668,3 +668,67 @@ documents sense cap criteri: s'agrupa igual a tots els municipis (vigent, propi
 anterior, supramunicipal) i dins de cada grup mana la normativa, després la
 memòria i al final els plànols. I el text del planejament, quan arriba, arriba
 amb pàgines: la cua d'OCR no és una llista d'opinions, és el que ha quedat buit.
+
+## 31. El web municipal és una segona passada, no un rastrejador de webs
+
+**El problema.** A molts ajuntaments el portal de transparència i el web de
+sempre són dues caixes mig buides que juntes fan una de plena. Centelles és el
+cas extrem: la pàgina d'ordenances fiscals del portal és sense-text, el dataset
+només porta el resum anual (2025, 2026, 2027) i els 32 PDFs són a
+`centelles.cat/ajuntament/informacio-oficial/ordenances-municipals`. Amb el
+crawler mirant només el portal, aquell ajuntament no té ordenances.
+
+**Decisió.** Una segona passada sobre les webs municipals (`pagina-web`), que no
+endevina on mirar: llegeix les arengades `metode: crawl-web` del graf de fonts
+del municipi i rastreja la pàgina que declaren. Tres regles la fan segura:
+
+1. **Només la carpeta de la pàgina de l'arengada.** El menú d'una web municipal
+   és a totes les pàgines i enllaca PDFs d'altres seccions. A Centelles, la
+   capçalera porta les quatre guies turístiques: sense aquesta regla, la secció
+   d'ordenances fiscals s'omplia de guies de màgia. I no s'accepten documents
+   d'un altre domini: si un document és en un altre lloc, l'arengada ha
+   d'apuntar a la pàgina que el publica.
+2. **Només la branca, tampoc cap al directori pare.** D'`.../ordenances-municipals`
+   no se surt cap a `informacio-oficial`, perquè el planejament urbanístic
+   d'aquella mateixa web s'atribuiria a les ordenances.
+3. **Si els documents són fora de la carpeta, error i no silenci.** L'arengada
+   no pot quedar-se curta sense que ningú ho sàpiga.
+
+**Alternatives descartades.** (a) Rastrejar el domini sencer i filtrar per
+paraules clau: les webs municipals tenen milers de pàgines i la meitat no són
+documents oficials; el resultat seria soroll amb aire de cobertura. (b) Guardar
+els documents del web dins de `pagina-portal`: es perdria d'on surten, que és
+justament el que fa auditable el corpus. (c) Un adaptador per plataforma
+(WordPress, gestors de diputació): n'hi ha tantes com ajuntaments.
+
+**Conseqüències.** Centelles passa de 3 resums anuals a 32 documents amb text
+(111.792 paraules, 294 pàgines) a la seva secció, en un grup propi, «Documents
+del web municipal», perquè es vegi que no venen del portal. Un municipi sense
+arengada `crawl-web` no es toca: no saber on mirar no és el mateix que no
+haver-hi res.
+
+## 32. El text dels butlletins no és enlloc: el transcrivim nosaltres
+
+**El problema.** Els anuncis del BOP són milers cada any. Si algú ja hagués
+transcrit aquell text, fer-lo nosaltres seria duplicar feina; si no, és l'única
+manera de tenir-lo.
+
+**Decisió.** Comprovat font per font (`docs/fonts-butlletins.md`, 2026-12-13):
+el que hi ha en obert és **l'índex, no el text**. El BOP de Barcelona publica
+l'anunci com una pàgina amb el resum d'una línia i el PDF; el dataset de dades
+obertes de la Diputació són RSS del butlletí del dia segmentats per emissor; el
+CIDO dona la taula de publicacions de cada norma; el DOGC té text complet però
+només de la secció 1 (normativa), no dels anuncis dels ens locals; el BOE té API
+amb text però és normativa de l'Estat i queda fora a posta (decisió 28). Cap
+repositori ni projecte publica el text dels anuncis del BOP.
+
+Per tant: es transcriu el PDF, que és on viu el text, i de l'obert s'aprofita la
+**descoberta** —el CIDO, els datasets de l'AOC i, si cal, el RSS diari del
+BOPB— per no rastrejar el butlletí sencer.
+
+**Conseqüències.** No es repeteix feina de ningú perquè no n'hi ha. I si algun
+dia apareix un corpus aliè, l'adaptador és petit i va on avui es baixa el PDF:
+abans de `extraccio.extreu_url`, mirar si l'anunci ja té text i desar-ne la
+procedència. La idea de publicar nosaltres aquell corpus (per anunci, amb el
+mapa anunci → municipi i la cobertura declarada) queda a
+`docs/fonts-butlletins.md` com a línia de treball, no com a feina feta.

@@ -60,6 +60,7 @@ i el MCP són índexs derivats que es poden reconstruir sempre.
 dades/
   municipis.json              directori dels 947 municipis
   pagina-portal/<municipi>/   text de les 135 pagines + documents enllacats
+  pagina-web/<municipi>/      documents del web municipal (arengades crawl-web)
   <tipus>/<municipi>/         un tipus de document, un municipi
     _municipi.yaml            ine, nom, comarca, seccio del portal, dataset
     _index.json               generat; resum i una entrada per document
@@ -170,6 +171,45 @@ serveix així) o una pàgina HTML que enllaca el PDF (el BOP de Barcelona). Tot
 ho resol `extraccio.documents_de`; no cal cap adaptador per butlletí. El camp
 `font.fitxa` de cada document guarda des de quina fitxa s'hi ha arribat, perquè
 la cadena portal → CIDO → butlletí sigui auditable.
+
+### El web municipal: la segona passada
+
+Molts ajuntaments barregen les dues coses: pengen una part al portal de
+transparència i una altra a la seva web de sempre, i n'hi ha que no pengen res
+al portal. Centelles n'és el cas clar: el portal no té cap PDF d'ordenances
+fiscals, el dataset només porta el resum anual i els 32 PDFs són a
+`centelles.cat/ajuntament/informacio-oficial/ordenances-municipals`.
+
+Això ho cobreix `pagina-web`. No és un rastrejador de webs: és el lector de les
+arengades `metode: crawl-web` del graf de fonts del municipi
+(`dades/portals/<slug>.yaml`). Cada arengada diu una secció del catàleg i la
+pàgina per on començar; el motor baixa aquella pàgina, en treu els documents
+enllaçats i, si l'arengada ho declara, també les pàgines filles
+(`profunditat`, per defecte 1).
+
+Tres regles que fan que això no embruti el corpus:
+
+1. **Només la branca de la pàgina de l'arengada.** D'`.../ordenances-municipals`
+   no se surt; si se sortís cap al directori pare, els PDFs de planejament
+   urbanístic de la mateixa web s'atribuirien a les ordenances fiscals.
+2. **El títol és el de l'enllaç i, si l'enllaç no diu res** («Descarrega»,
+   «PDF»), el nom del fitxer amb els guions convertits en espais. Mai buit, mai
+   «Descarrega».
+3. **Cada document declara la seva `seccio`**, igual que els del portal. La web
+   els ensenya dins de la secció, en un grup propi («Documents del web
+   municipal») perquè es vegi d'on surten. El camp `node` del graf queda al
+   costat de la URL.
+
+Es llança per municipi, i només toca els municipis que tenen arengada:
+
+```bash
+cd ../municipia-cat-ops/ingest
+uv run python -m municipia.cli web 08067            # totes les arengades
+uv run python -m municipia.cli web 08067 --seccio <id> --forca
+```
+
+Un municipi sense arengada `crawl-web` no es toca: no saber on mirar no és el
+mateix que no haver-hi res, i un índex buit ho confondria.
 
 ### Llegibilitat
 
