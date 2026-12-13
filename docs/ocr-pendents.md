@@ -2,8 +2,8 @@
 
 Generat per `npm run informa:ocr` (municipia-cat-ops). No s'edita a mà.
 
-**1673 documents** de **123 municipis** tenen fulls sense
-llegir: **168738 pàgines** en total. La resta del corpus ja té text.
+**2156 documents** de **162 municipis** tenen fulls sense
+llegir: **205841 pàgines** en total. La resta del corpus ja té text.
 
 Només compten els documents on falta mitja part del text o tres fulls: una
 pàgina solta sense llegir sol ser la coberta o un full en blanc.
@@ -58,25 +58,27 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 | Municipi | INE | Docs pendents | Pàgines | Ja amb OCR |
 |---|---|---|---|---|
-| Centelles | 08067 | 113 | 3935 | 70 |
 | Balenyà | 08017 | 36 | 3845 | 19 |
-| Alpens | 08004 | 27 | 3371 | 67 |
+| Centelles | 08067 | 36 | 3829 | 70 |
+| Fígols | 08080 | 24 | 3645 | 17 |
+| Copons | 08071 | 33 | 3616 | 45 |
+| Gaià | 08090 | 27 | 3459 | 25 |
+| Castellar del Riu | 08050 | 19 | 3411 | 23 |
+| Alpens | 08004 | 26 | 3370 | 67 |
+| Gallifa | 08087 | 23 | 3349 | 5 |
+| Pobla de Claramunt | 08165 | 20 | 3344 | 7 |
 | Argençola | 08008 | 24 | 3233 | 2 |
 | Masies de Roda | 08116 | 20 | 3229 | 33 |
 | Prats de Rei | 08170 | 18 | 3164 | 3 |
 | Pobla de Lillet | 08166 | 18 | 3162 | 50 |
+| Espunyola | 08078 | 18 | 3144 | 16 |
 | Llacuna | 08104 | 18 | 3142 | 1 |
-| Fígols | 08080 | 18 | 3097 | 17 |
+| Pla del Penedès | 08164 | 18 | 3121 | 71 |
 | Sobremunt | 08271 | 17 | 3093 | 14 |
 | Marganell | 08242 | 17 | 3092 | 38 |
 | Gisclareny | 08093 | 17 | 3091 | 12 |
 | Sagàs | 08188 | 17 | 3091 | 15 |
 | Bellprat | 08021 | 16 | 3085 | 0 |
-| Castellar del Riu | 08050 | 16 | 3085 | 23 |
-| Copons | 08071 | 16 | 3085 | 45 |
-| Espunyola | 08078 | 16 | 3085 | 16 |
-| Gaià | 08090 | 16 | 3085 | 25 |
-| Gallifa | 08087 | 16 | 3085 | 5 |
 | Malla | 08111 | 16 | 3085 | 8 |
 | Montclar | 08130 | 16 | 3085 | 15 |
 | Montmaneu | 08133 | 16 | 3085 | 2 |
@@ -104,43 +106,80 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 | Talamanca | 08277 | 15 | 2823 | 28 |
 | Rubió | 08185 | 15 | 2816 | 49 |
 | Barcelona | 08019 | 77 | 2706 | 0 |
-| Alella | 08003 | 26 | 1769 | 0 |
+| Alella | 08003 | 17 | 1760 | 0 |
+| Cardedeu | 08046 | 22 | 1741 | 0 |
+| Cardona | 08047 | 24 | 1709 | 0 |
+| Corbera de Llobregat | 08072 | 22 | 1534 | 0 |
+| Cànoves i Samalús | 08042 | 20 | 1521 | 0 |
 | Begues | 08020 | 22 | 1503 | 0 |
+| Castellbell i el Vilar | 08053 | 23 | 1328 | 0 |
 | Caldes de Montbui | 08033 | 19 | 1297 | 0 |
-| Avinyonet del Penedès | 08013 | 18 | 1296 | 0 |
-| Badalona | 08015 | 39 | 1229 | 0 |
+| Avinyonet del Penedès | 08013 | 16 | 1294 | 0 |
+| Badalona | 08015 | 35 | 1225 | 0 |
 | Campins | 08039 | 9 | 1204 | 0 |
+| Fogars de la Selva | 08082 | 11 | 1202 | 0 |
+| Cornellà de Llobregat | 08073 | 17 | 1196 | 0 |
+| Castellet i la Gornal | 08058 | 19 | 1177 | 0 |
 | Berga | 08022 | 50 | 1120 | 0 |
-| Abrera | 08001 | 19 | 991 | 0 |
-| Avià | 08011 | 15 | 963 | 0 |
+| Collsuspina | 08070 | 14 | 1063 | 0 |
+| Castelldefels | 08056 | 12 | 999 | 0 |
+| Abrera | 08001 | 16 | 988 | 0 |
+| Esplugues de Llobregat | 08077 | 17 | 984 | 0 |
+| Collbató | 08069 | 19 | 973 | 0 |
+| Avià | 08011 | 14 | 962 | 0 |
 | Calders | 08034 | 11 | 895 | 0 |
+| Castellnou de Bages | 08062 | 15 | 865 | 0 |
 | Cabanyes | 08027 | 17 | 863 | 0 |
+| Castellgalí | 08061 | 13 | 798 | 0 |
 | Bigues i Riells del Fai | 08023 | 20 | 793 | 0 |
-| Bagà | 08016 | 21 | 759 | 0 |
+| Castellar del Vallès | 08051 | 13 | 789 | 0 |
+| Bagà | 08016 | 19 | 757 | 0 |
+| Castellbisbal | 08054 | 10 | 711 | 0 |
+| Castellolí | 08063 | 16 | 696 | 0 |
+| Castellví de la Marca | 08065 | 7 | 680 | 0 |
+| Castellví de Rosanes | 08066 | 19 | 677 | 0 |
+| Franqueses del Vallès | 08086 | 15 | 671 | 0 |
 | Bruc | 08025 | 15 | 656 | 0 |
-| Avinyó | 08012 | 15 | 610 | 0 |
+| Cervelló | 08068 | 23 | 654 | 0 |
+| Dosrius | 08075 | 16 | 625 | 0 |
+| Fonollosa | 08084 | 4 | 621 | 0 |
+| Avinyó | 08012 | 12 | 607 | 0 |
 | Canovelles | 08041 | 16 | 603 | 0 |
-| Ametlla del Vallès | 08005 | 55 | 602 | 0 |
 | Santa Maria de Palautordera | 08259 | 19 | 588 | 121 |
 | Cabrera de Mar | 08029 | 10 | 565 | 0 |
+| Ametlla del Vallès | 08005 | 17 | 564 | 0 |
+| Font-rubí | 08085 | 13 | 561 | 0 |
 | Calaf | 08031 | 15 | 548 | 0 |
-| Arenys de Munt | 08007 | 21 | 546 | 0 |
+| Arenys de Munt | 08007 | 20 | 545 | 0 |
 | Aguilar de Segarra | 08002 | 11 | 531 | 0 |
 | Calella | 08035 | 11 | 515 | 0 |
+| Casserres | 08049 | 18 | 498 | 0 |
 | Artés | 08010 | 14 | 491 | 0 |
 | Balsareny | 08018 | 12 | 469 | 0 |
 | Calldetenes | 08037 | 20 | 460 | 0 |
 | Cabrera d'Anoia | 08028 | 5 | 458 | 0 |
+| Gavà | 08089 | 7 | 455 | 0 |
+| Estany | 08079 | 20 | 447 | 0 |
 | Caldes d'Estrac | 08032 | 12 | 445 | 0 |
-| Arenys de Mar | 08006 | 8 | 426 | 0 |
+| Cubelles | 08074 | 26 | 443 | 0 |
+| Garriga | 08088 | 18 | 436 | 0 |
+| Arenys de Mar | 08006 | 6 | 424 | 0 |
 | Callús | 08038 | 17 | 412 | 0 |
+| Folgueroles | 08083 | 6 | 399 | 0 |
+| Fogars de Montclús | 08081 | 9 | 380 | 0 |
+| Castellterçol | 08064 | 22 | 373 | 0 |
+| Esparreguera | 08076 | 8 | 371 | 0 |
+| Castellar de n'Hug | 08052 | 11 | 334 | 0 |
 | Capellades | 08044 | 12 | 312 | 0 |
 | Crespià | 17058 | 7 | 308 | 10 |
+| Carme | 08048 | 7 | 305 | 0 |
 | Canyelles | 08043 | 5 | 280 | 0 |
+| Castellfollit del Boix | 08059 | 9 | 274 | 0 |
 | Cabrils | 08030 | 9 | 267 | 0 |
 | Brull | 08026 | 3 | 238 | 0 |
 | Canet de Mar | 08040 | 4 | 238 | 0 |
-| Castellfollit de Riubregós | 08060 | 10 | 161 | 5 |
+| Castell de l'Areny | 08057 | 5 | 226 | 0 |
+| Castellfollit de Riubregós | 08060 | 2 | 153 | 5 |
 | Calonge de Segarra | 08036 | 4 | 122 | 0 |
 | Borredà | 08024 | 3 | 120 | 0 |
 | Argentona | 08009 | 7 | 95 | 0 |
@@ -156,7 +195,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 | Torms | 25224 | 1 | 11 | 11 |
 | Far d'Empordà | 17005 | 1 | 10 | 35 |
 | Mollet de Peralada | 17106 | 1 | 10 | 0 |
-| Peramola | 25165 | 2 | 9 | 20 |
+| Peramola | 25165 | 2 | 9 | 22 |
 | Piles | 43105 | 7 | 9 | 10 |
 | Tallada d'Empordà | 17195 | 1 | 9 | 19 |
 | Senterada | 25202 | 8 | 8 | 24 |
@@ -184,24 +223,6 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ## Detall
 
-### Centelles (08067)
-
-113 documents pendents · 3935 pàgines · 70 ja llegits amb OCR de 924 documents.
-
-- `calendaris-padrons/CF-2026-e9cafa` — Calendari i padrons fiscals per a l'any 2026 · 4/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
-- `calendaris-padrons/CF-2025-bfe788` — Calendari i padrons fiscals per a l'any 2025 · 4/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
-- `calendaris-padrons/CF-2024-03f0c5` — Calendari i padrons fiscals per a l'any 2024 · 4/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
-- `calendaris-padrons/CF-2023-505f83` — Calendari i padrons fiscals per a l'any 2023 · 4/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
-- `calendaris-padrons/CF-2022-756c30` — Calendari i padrons fiscals per a l'any 2022 · 4/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
-- `calendaris-padrons/CF-2021-f5fe87` — Calendari i padrons fiscals per a l'any 2021 · 4/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2020-1012b1` — Calendari i padrons fiscals per a l'any 2020 · 4/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2019-1b1c4b` — Calendari i padrons fiscals per a l'any 2019 · 4/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2018-421d81` — Calendari i padrons fiscals per a l'any 2018 · 4/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2017-ec8830` — Calendari i padrons fiscals per a l'any 2017 · 4/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2016-6881bd` — Calendari i padrons fiscals per a l'any 2016 · 4/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2015-9fafa0` — Calendari i padrons fiscals per a l'any 2015 · 4/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- … i 101 més a `dades/ocr-pendents.json`
-
 ### Balenyà (08017)
 
 36 documents pendents · 3845 pàgines · 19 ja llegits amb OCR de 861 documents.
@@ -220,9 +241,99 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2015-60305d` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
 - … i 24 més a `dades/ocr-pendents.json`
 
+### Centelles (08067)
+
+36 documents pendents · 3829 pàgines · 70 ja llegits amb OCR de 924 documents.
+
+- `calendaris-padrons/CF-2026-e9cafa` — Calendari i padrons fiscals per a l'any 2026 · 4/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2025-bfe788` — Calendari i padrons fiscals per a l'any 2025 · 4/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2024-03f0c5` — Calendari i padrons fiscals per a l'any 2024 · 4/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2023-505f83` — Calendari i padrons fiscals per a l'any 2023 · 4/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2022-756c30` — Calendari i padrons fiscals per a l'any 2022 · 4/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-f5fe87` — Calendari i padrons fiscals per a l'any 2021 · 4/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2020-1012b1` — Calendari i padrons fiscals per a l'any 2020 · 4/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2019-1b1c4b` — Calendari i padrons fiscals per a l'any 2019 · 4/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2018-421d81` — Calendari i padrons fiscals per a l'any 2018 · 4/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2017-ec8830` — Calendari i padrons fiscals per a l'any 2017 · 4/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2016-6881bd` — Calendari i padrons fiscals per a l'any 2016 · 4/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2015-9fafa0` — Calendari i padrons fiscals per a l'any 2015 · 4/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- … i 24 més a `dades/ocr-pendents.json`
+
+### Fígols (08080)
+
+24 documents pendents · 3645 pàgines · 17 ja llegits amb OCR de 435 documents.
+
+- `calendaris-padrons/CF-2026-c7ea75` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2024-9ab418` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2023-1bc464` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2022-f2eb7a` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2021-68476f` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-d3f557` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2020-32b784` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2020-cda8f2` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2018-4d8311` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2017-f18ad0` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2015-f3e46d` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2014-75e68d` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- … i 12 més a `dades/ocr-pendents.json`
+
+### Copons (08071)
+
+33 documents pendents · 3616 pàgines · 45 ja llegits amb OCR de 675 documents.
+
+- `calendaris-padrons/CF-2026-6473a7` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2025-a978a6` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2024-5878dc` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2023-e1e9c9` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2022-ac7369` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-c908d1` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-897d50` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2019-90827f` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-e81873` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2017-7de1de` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-609fa0` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2015-3cbd75` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 21 més a `dades/ocr-pendents.json`
+
+### Gaià (08090)
+
+27 documents pendents · 3459 pàgines · 25 ja llegits amb OCR de 644 documents.
+
+- `calendaris-padrons/CF-2026-3a6b92` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2025-f188b5` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2024-d78c10` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2023-2ef977` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2022-5e5210` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-d8e448` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-c332a4` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2019-1e37ed` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-a26288` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2017-725f30` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-7b1ee4` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2015-8fbf2b` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 15 més a `dades/ocr-pendents.json`
+
+### Castellar del Riu (08050)
+
+19 documents pendents · 3411 pàgines · 23 ja llegits amb OCR de 254 documents.
+
+- `calendaris-padrons/CF-2026-c5c48b` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2025-d7090e` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2024-25f7ec` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2022-3417ec` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2021-9a562c` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-4f7cc8` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-7f5a77` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-eb905a` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-5b571b` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-7a9b03` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-0f9b67` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2014-346152` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 7 més a `dades/ocr-pendents.json`
+
 ### Alpens (08004)
 
-27 documents pendents · 3371 pàgines · 67 ja llegits amb OCR de 351 documents.
+26 documents pendents · 3370 pàgines · 67 ja llegits amb OCR de 351 documents.
 
 - `calendaris-padrons/CF-2026-4dcd21` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2025-f65e50` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -236,7 +347,43 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2017-aab0c4` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - `calendaris-padrons/CF-2016-c71c99` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - `calendaris-padrons/CF-2015-0870ca` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- … i 15 més a `dades/ocr-pendents.json`
+- … i 14 més a `dades/ocr-pendents.json`
+
+### Gallifa (08087)
+
+23 documents pendents · 3349 pàgines · 5 ja llegits amb OCR de 372 documents.
+
+- `calendaris-padrons/CF-2026-42839a` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2024-11b45e` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2024-39f885` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2022-2caae9` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2021-e36273` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-b635c9` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-df94b6` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-3ee06a` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-cfcdb5` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-81c3b7` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2015-ee8475` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2014-82b169` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 11 més a `dades/ocr-pendents.json`
+
+### Pobla de Claramunt (08165)
+
+20 documents pendents · 3344 pàgines · 7 ja llegits amb OCR de 1037 documents.
+
+- `calendaris-padrons/CF-2025-66b3e1` — Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2024-04e730` — Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2023-994f3f` — Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2022-a07da8` — Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2021-1f82a7` — Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2020-02cf10` — Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-7d849f` — Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 4/50 pàg. · https://bop.diba.cat/temp/04_022020005128.pdf
+- `calendaris-padrons/CF-2020-c1431f` — Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/33 pàg. · https://bop.diba.cat/temp/03_022020004477.pdf
+- `calendaris-padrons/CF-2019-5fe0a7` — Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-5dcc2c` — Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2017-b3e76e` — Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-4f7676` — Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 8 més a `dades/ocr-pendents.json`
 
 ### Argençola (08008)
 
@@ -294,7 +441,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Pobla de Lillet (08166)
 
-18 documents pendents · 3162 pàgines · 50 ja llegits amb OCR de 806 documents.
+18 documents pendents · 3162 pàgines · 50 ja llegits amb OCR de 843 documents.
 
 - `calendaris-padrons/CF-2025-66b3e1` — Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
 - `calendaris-padrons/CF-2024-04e730` — Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
@@ -308,6 +455,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2018-5dcc2c` — Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - `calendaris-padrons/CF-2017-b3e76e` — Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - `calendaris-padrons/CF-2016-4f7676` — Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- … i 6 més a `dades/ocr-pendents.json`
+
+### Espunyola (08078)
+
+18 documents pendents · 3144 pàgines · 16 ja llegits amb OCR de 279 documents.
+
+- `calendaris-padrons/CF-2026-7bbef0` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2025-d10a0b` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2024-45d3de` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2023-3fa543` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2022-1a333d` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2021-7dac57` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-55cc94` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2019-63960c` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-a3b215` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2017-43d514` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-695494` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2015-b57233` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - … i 6 més a `dades/ocr-pendents.json`
 
 ### Llacuna (08104)
@@ -328,22 +493,22 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2015-282f54` — Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - … i 6 més a `dades/ocr-pendents.json`
 
-### Fígols (08080)
+### Pla del Penedès (08164)
 
-18 documents pendents · 3097 pàgines · 17 ja llegits amb OCR de 435 documents.
+18 documents pendents · 3121 pàgines · 71 ja llegits amb OCR de 942 documents.
 
-- `calendaris-padrons/CF-2026-c7ea75` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
-- `calendaris-padrons/CF-2024-9ab418` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
-- `calendaris-padrons/CF-2023-1bc464` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
-- `calendaris-padrons/CF-2022-f2eb7a` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
-- `calendaris-padrons/CF-2021-68476f` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
-- `calendaris-padrons/CF-2021-d3f557` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2020-32b784` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2020-cda8f2` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2018-4d8311` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2017-f18ad0` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2015-f3e46d` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- `calendaris-padrons/CF-2014-75e68d` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
+- `calendaris-padrons/CF-2025-66b3e1` — Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
+- `calendaris-padrons/CF-2024-04e730` — Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
+- `calendaris-padrons/CF-2023-994f3f` — Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
+- `calendaris-padrons/CF-2022-a07da8` — Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
+- `calendaris-padrons/CF-2021-1f82a7` — Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
+- `calendaris-padrons/CF-2020-02cf10` — Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2020-c1431f` — Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/33 pàg. · https://bop.diba.cat/temp/03_022020004477.pdf
+- `calendaris-padrons/CF-2019-5fe0a7` — Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2018-5dcc2c` — Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2017-b3e76e` — Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2016-4f7676` — Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
+- `calendaris-padrons/CF-2015-282f54` — Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0) · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - … i 6 més a `dades/ocr-pendents.json`
 
 ### Sobremunt (08271)
@@ -434,96 +599,6 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `calendaris-padrons/CF-2016-b4a51d` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
 - `calendaris-padrons/CF-2016-6e3a4d` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
 - `calendaris-padrons/CF-2015-f2a9e8` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&b5fd34867f894f6541a38143df1dd4dbf7c1501d05ec9fa183361500525fc2a2
-- … i 4 més a `dades/ocr-pendents.json`
-
-### Castellar del Riu (08050)
-
-16 documents pendents · 3085 pàgines · 23 ja llegits amb OCR de 254 documents.
-
-- `calendaris-padrons/CF-2026-c5c48b` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
-- `calendaris-padrons/CF-2025-d7090e` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
-- `calendaris-padrons/CF-2024-25f7ec` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
-- `calendaris-padrons/CF-2022-3417ec` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
-- `calendaris-padrons/CF-2021-9a562c` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
-- `calendaris-padrons/CF-2021-4f7cc8` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2020-7f5a77` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2018-eb905a` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2018-5b571b` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2016-7a9b03` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2016-0f9b67` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2014-346152` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- … i 4 més a `dades/ocr-pendents.json`
-
-### Copons (08071)
-
-16 documents pendents · 3085 pàgines · 45 ja llegits amb OCR de 675 documents.
-
-- `calendaris-padrons/CF-2026-6473a7` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
-- `calendaris-padrons/CF-2025-a978a6` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
-- `calendaris-padrons/CF-2024-5878dc` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
-- `calendaris-padrons/CF-2023-e1e9c9` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
-- `calendaris-padrons/CF-2022-ac7369` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
-- `calendaris-padrons/CF-2021-c908d1` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2020-897d50` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2019-90827f` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2018-e81873` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2017-7de1de` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2016-609fa0` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2015-3cbd75` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- … i 4 més a `dades/ocr-pendents.json`
-
-### Espunyola (08078)
-
-16 documents pendents · 3085 pàgines · 16 ja llegits amb OCR de 279 documents.
-
-- `calendaris-padrons/CF-2026-7bbef0` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
-- `calendaris-padrons/CF-2025-d10a0b` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
-- `calendaris-padrons/CF-2024-45d3de` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
-- `calendaris-padrons/CF-2023-3fa543` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
-- `calendaris-padrons/CF-2022-1a333d` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
-- `calendaris-padrons/CF-2021-7dac57` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2020-55cc94` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2019-63960c` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2018-a3b215` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2017-43d514` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2016-695494` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2015-b57233` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- … i 4 més a `dades/ocr-pendents.json`
-
-### Gaià (08090)
-
-16 documents pendents · 3085 pàgines · 25 ja llegits amb OCR de 644 documents.
-
-- `calendaris-padrons/CF-2026-3a6b92` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
-- `calendaris-padrons/CF-2025-f188b5` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
-- `calendaris-padrons/CF-2024-d78c10` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
-- `calendaris-padrons/CF-2023-2ef977` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
-- `calendaris-padrons/CF-2022-5e5210` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
-- `calendaris-padrons/CF-2021-d8e448` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2020-c332a4` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2019-1e37ed` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2018-a26288` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2017-725f30` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2016-7b1ee4` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2015-8fbf2b` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- … i 4 més a `dades/ocr-pendents.json`
-
-### Gallifa (08087)
-
-16 documents pendents · 3085 pàgines · 5 ja llegits amb OCR de 372 documents.
-
-- `calendaris-padrons/CF-2026-42839a` — Calendari i padrons fiscals per a l'any 2026 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3872372
-- `calendaris-padrons/CF-2024-11b45e` — Calendari i padrons fiscals per a l'any 2025 · 2/334 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3710750
-- `calendaris-padrons/CF-2024-39f885` — Calendari i padrons fiscals per a l'any 2024 · 2/284 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3561744
-- `calendaris-padrons/CF-2022-2caae9` — Calendari i padrons fiscals per a l'any 2023 · 2/264 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3350410
-- `calendaris-padrons/CF-2021-e36273` — Calendari i padrons fiscals per a l'any 2022 · 2/271 pàg. · https://bop.diba.cat/anunci/descarrega-pdf/3160123
-- `calendaris-padrons/CF-2021-b635c9` — Calendari i padrons fiscals per a l'any 2021 · 2/266 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2020-df94b6` — Calendari i padrons fiscals per a l'any 2020 · 2/262 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2018-3ee06a` — Calendari i padrons fiscals per a l'any 2019 · 2/247 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2018-cfcdb5` — Calendari i padrons fiscals per a l'any 2018 · 2/184 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024038.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2016-81c3b7` — Calendari i padrons fiscals per a l'any 2017 · 2/234 pàg. · https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&12/022016021863.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2015-ee8475` — Calendari i padrons fiscals per a l'any 2016 · 2/98 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026769.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
-- `calendaris-padrons/CF-2014-82b169` — Calendari i padrons fiscals per a l'any 2015 · 2/72 pàg. · https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119
 - … i 4 més a `dades/ocr-pendents.json`
 
 ### Malla (08111)
@@ -1014,7 +1089,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Alella (08003)
 
-26 documents pendents · 1769 pàgines · 0 ja llegits amb OCR de 264 documents.
+17 documents pendents · 1760 pàgines · 0 ja llegits amb OCR de 264 documents.
 
 - `planejament-rpuc/RPUC-260983` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=260983&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-281504` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=281504&downloadType=attachment&idioma=ca
@@ -1027,8 +1102,80 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-408806` — Avaluació econòmica i financera dels polígons i sectors. Volum V.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=408806&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-408808` — Informe de sostenibilitat econòmica. Vomun XI.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=408808&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-408805` — Annex complementari. Normatives i estudis sectorials vinculants. Volum III - 2 de 2.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=408805&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-262935` — P7.1. Catàleg de patrimoni, catàleg de masies en SNU, inventari de construccions en SNU i xarxa viària rural.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262935&downloadType=attachment&idioma=ca
-- … i 14 més a `dades/ocr-pendents.json`
+- `planejament-rpuc/RPUC-262900` — Avaluació de la mobilitat generada. Volum IX.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262900&downloadType=attachment&idioma=ca
+- … i 5 més a `dades/ocr-pendents.json`
+
+### Cardedeu (08046)
+
+22 documents pendents · 1741 pàgines · 0 ja llegits amb OCR de 258 documents.
+
+- `planejament-rpuc/RPUC-278437` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278437&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278367` — Estudi d'inundabilitat riera Clavetaires.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278367&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278368` — Estudi d'inundabilitat riera Marital.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278368&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278369` — Estudi d'inundabilitat riera Pla Sector Nord.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278369&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278370` — Estudi d'inundabilitat riera Pla Sector Sud.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278370&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278371` — Estudi d'inundabilitat riera Pla Torrent Lliure.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278371&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278490` — Programa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278490&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278440` — 1.Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278440&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278441` — 2.Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278441&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278457` — 05.1.Catàleg de patrimoni arquitectònic i urbanístic de Cardedeu.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278457&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278458` — 05.2.Catàleg de patrimoni arquitectònic i urbanístic de Cardedeu.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278458&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278459` — 05.3.Catàleg de patrimoni arquitectònic i urbanístic de Cardedeu.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278459&downloadType=attachment&idioma=ca
+- … i 10 més a `dades/ocr-pendents.json`
+
+### Cardona (08047)
+
+24 documents pendents · 1709 pàgines · 0 ja llegits amb OCR de 526 documents.
+
+- `planejament-rpuc/RPUC-269069` — Memòria justificativa de l'ordenació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269069&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269070` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269070&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269067` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269067&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269068` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269068&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269225` — Agenda i estudi econòmic i financer.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269225&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269072` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269072&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269189` — O.6.A. Catàleg de béns_01.PDF · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269189&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269190` — O.6.A. Catàleg de béns_02.PDF · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269190&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269191` — O.6.A. Catàleg de béns_03.PDF · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269191&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269192` — O.6.A. Catàleg de béns_04.PDF · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269192&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269193` — O.6.A. Catàleg de béns_05.PDF · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269193&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269194` — O.6.A. Catàleg de béns_06.PDF · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269194&downloadType=attachment&idioma=ca
+- … i 12 més a `dades/ocr-pendents.json`
+
+### Corbera de Llobregat (08072)
+
+22 documents pendents · 1534 pàgines · 0 ja llegits amb OCR de 296 documents.
+
+- `planejament-rpuc/RPUC-94812` — Memòria Text Refós.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=94812&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-94811` — Memòria Text Refós subsegüent a l'aprovació definitiva.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=94811&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-94887` — Normes Urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=94887&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-593078` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=593078&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-108278` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=108278&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-174500` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=174500&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-174520` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=174520&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-174554` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=174554&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-221626` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221626&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-174560` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=174560&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-174617` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=174617&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-174622` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=174622&downloadType=attachment&idioma=ca
+- … i 10 més a `dades/ocr-pendents.json`
+
+### Cànoves i Samalús (08042)
+
+20 documents pendents · 1521 pàgines · 0 ja llegits amb OCR de 345 documents.
+
+- `planejament-rpuc/RPUC-214785` — Document 1.Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214785&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214786` — Document 2.Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214786&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214774` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214774&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214775` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214775&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214817` — Document 6.Agenda i Avaluació econòmico financera.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214817&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214788` — Document 5. Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214788&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214816` — N.06.Agenda i Avaluació econòmica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214816&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214787` — Document 4.Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214787&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-214773` — Document 7.1.Catàleg de béns a protegir.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=214773&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-219083` — Catàleg de masies i cases rurals en SNU.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=219083&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-259898` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=259898&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-111362` — INFORME AMBIENTAL.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111362&downloadType=attachment&idioma=ca
+- … i 8 més a `dades/ocr-pendents.json`
 
 ### Begues (08020)
 
@@ -1047,6 +1194,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-114773` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114773&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-118722` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=118722&downloadType=attachment&idioma=ca
 - … i 10 més a `dades/ocr-pendents.json`
+
+### Castellbell i el Vilar (08053)
+
+23 documents pendents · 1328 pàgines · 0 ja llegits amb OCR de 397 documents.
+
+- `planejament-rpuc/RPUC-269006` — Document unitari. Text refós.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269006&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269003` — Estudi hidrològic del riu Llobregat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269003&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269004` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269004&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269005` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269005&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269033` — 5. Programa d'actuació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269033&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-269022` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269022&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-135060` — MEMÒRIA JUSTIFICATIVA I INFORME DE LES AL·LEGACIONS PRESENTADES EN LA FASE D'EXPOSICIÓ PÚBLICA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=135060&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-135068` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=135068&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-87987` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=87987&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-88377` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88377&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-94567` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=94567&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-112157` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112157&downloadType=attachment&idioma=ca
+- … i 11 més a `dades/ocr-pendents.json`
 
 ### Caldes de Montbui (08033)
 
@@ -1068,25 +1233,25 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Avinyonet del Penedès (08013)
 
-18 documents pendents · 1296 pàgines · 0 ja llegits amb OCR de 290 documents.
+16 documents pendents · 1294 pàgines · 0 ja llegits amb OCR de 290 documents.
 
 - `planejament-rpuc/RPUC-167742` — Memòria de l'ordenació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167742&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-167743` — Memòria informativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167743&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-167740` — Informe d'avaluació ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167740&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-167810` — Annexes normativa urbanística.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167810&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-167812` — Normativa urbanística.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167812&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-167805` — 7.5.Catàleg de béns a protegir.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167805&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-167806` — 7.6.Catàleg de bens a protegir (2-2).pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167806&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-167745` — Annex. Catàleg de bens a protegitr.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167745&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-175090` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175090&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-175091` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175091&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-180740` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=180740&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-199525` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=199525&downloadType=attachment&idioma=ca
-- … i 6 més a `dades/ocr-pendents.json`
+- `planejament-rpuc/RPUC-247690` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=247690&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-229792` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=229792&downloadType=attachment&idioma=ca
+- … i 4 més a `dades/ocr-pendents.json`
 
 ### Badalona (08015)
 
-39 documents pendents · 1229 pàgines · 0 ja llegits amb OCR de 592 documents.
+35 documents pendents · 1225 pàgines · 0 ja llegits amb OCR de 592 documents.
 
 - `planejament-rpuc/RPUC-280169` — Estudi econòmic i financer.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280169&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-280170` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280170&downloadType=attachment&idioma=ca
@@ -1100,7 +1265,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-209313` — 5.Normativa aprovada 28.06.2010.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=209313&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-153501` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153501&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-154051` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154051&downloadType=attachment&idioma=ca
-- … i 27 més a `dades/ocr-pendents.json`
+- … i 23 més a `dades/ocr-pendents.json`
 
 ### Campins (08039)
 
@@ -1115,6 +1280,58 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-272987` — Normativa urbanística. Fitxes dels béns a protegir.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272987&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-272986` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272986&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-272979` — Catàleg de masies i cases rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=272979&downloadType=attachment&idioma=ca
+
+### Fogars de la Selva (08082)
+
+11 documents pendents · 1202 pàgines · 0 ja llegits amb OCR de 315 documents.
+
+- `planejament-rpuc/RPUC-239224` — Memòria descriptiva i justificativa de l'ordenació (1).pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239224&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239225` — Memòria descriptiva i justificativa de l'ordenació (2).pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239225&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239226` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239226&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239218` — Estudi impacte ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239218&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239219` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239219&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239329` — Agenda i avaluació econòmica i financera.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239329&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239304` — O.06. Estudi de l'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239304&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239305` — O.07. Estudi de l'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239305&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239216` — Catàleg béns protegits.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239216&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-239217` — Catàleg masies i cases rurals en sòl no urbanitzable.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=239217&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-101214` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=101214&downloadType=attachment&idioma=ca
+
+### Cornellà de Llobregat (08073)
+
+17 documents pendents · 1196 pàgines · 0 ja llegits amb OCR de 1294 documents.
+
+- `planejament-rpuc/RPUC-121437` — MEMÒRIA JUSTIFICATIVA DE L'ORDENACIÓ I.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121437&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-121438` — MEMÒRIA JUSTIFICATIVA DE L'ORDENACIÓ II.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121438&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-121439` — MEMÒRIA. MUNICIPIS.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=121439&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122042` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122042&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122327` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-257838` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=257838&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-280217` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280217&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-341567` — Document unitari transcripcions 1.2000 PGM.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341567&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-341568` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341568&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122980` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122980&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-123028` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123028&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157941` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157941&downloadType=attachment&idioma=ca
+- … i 5 més a `dades/ocr-pendents.json`
+
+### Castellet i la Gornal (08058)
+
+19 documents pendents · 1177 pàgines · 0 ja llegits amb OCR de 304 documents.
+
+- `planejament-rpuc/RPUC-234127` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=234127&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-167637` — Memòria descriptiva i justificativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167637&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-167635` — INFORME MEDIAMBIENTAL.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167635&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-167683` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167683&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-167684` — Ordenances de l'edificació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167684&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-167639` — Catàleg de Béns a protegir.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=167639&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175991` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175991&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175993` — 04.1.Sistema d'espais lliures.Equipaments i zones protegides.Catàleg de masies i cases rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175993&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175994` — 04.2.Sistema d'espais lliures.Equipaments i zones protegides.Catàleg de masies i cases rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175994&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175996` — 04.2.Sistema d'espais lliures.Equipaments i zones protegides.Catàleg de masies i cases rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175996&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-198020` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=198020&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-188425` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188425&downloadType=attachment&idioma=ca
+- … i 7 més a `dades/ocr-pendents.json`
 
 ### Berga (08022)
 
@@ -1134,9 +1351,44 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-221693` — 09.Estudi d'ambientalització. Xarxa hidrològica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221693&downloadType=attachment&idioma=ca
 - … i 38 més a `dades/ocr-pendents.json`
 
+### Collsuspina (08070)
+
+14 documents pendents · 1063 pàgines · 0 ja llegits amb OCR de 114 documents.
+
+- `planejament-rpuc/RPUC-150048` — Memòria Informativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=150048&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-150076` — normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=150076&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-113817` — 1_ TEXT REFÒS MODIFICACIÓ PUNTUAL NORMES SUBSIDIÀRIES....pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113817&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-201399` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=201399&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-205496` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=205496&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-218639` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218639&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-261378` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=261378&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-274693` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=274693&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290927` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290927&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-119627` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119627&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-200895` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=200895&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-218267` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218267&downloadType=attachment&idioma=ca
+- … i 2 més a `dades/ocr-pendents.json`
+
+### Castelldefels (08056)
+
+12 documents pendents · 999 pàgines · 0 ja llegits amb OCR de 380 documents.
+
+- `planejament-rpuc/RPUC-122042` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122042&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122212` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122212&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122327` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-257838` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=257838&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-280217` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280217&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-341861` — Memòria (resolució 16.12.1986).pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341861&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-341862` — Memòria (resolució 26.07.1983).pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=341862&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157395` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157395&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-158313` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158313&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-123222` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123222&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-159590` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159590&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-123514` — memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123514&downloadType=attachment&idioma=ca
+
 ### Abrera (08001)
 
-19 documents pendents · 991 pàgines · 0 ja llegits amb OCR de 915 documents.
+16 documents pendents · 988 pàgines · 0 ja llegits amb OCR de 915 documents.
 
 - `planejament-rpuc/RPUC-205340` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=205340&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-205339` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=205339&downloadType=attachment&idioma=ca
@@ -1150,11 +1402,47 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-162816` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=162816&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-163000` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163000&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-206109` — Estudi històric i arqueològic.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=206109&downloadType=attachment&idioma=ca
+- … i 4 més a `dades/ocr-pendents.json`
+
+### Esplugues de Llobregat (08077)
+
+17 documents pendents · 984 pàgines · 0 ja llegits amb OCR de 725 documents.
+
+- `planejament-rpuc/RPUC-122042` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122042&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122093` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122093&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122269` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122269&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122327` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-280217` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=280217&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-353129` — Document unitari transcripcions 1.2000 PGM.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=353129&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-353130` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=353130&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-123028` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123028&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-123199` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=123199&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-160129` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=160129&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-160528` — MEMÒRIA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=160528&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-160525` — INFORME - 1.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=160525&downloadType=attachment&idioma=ca
+- … i 5 més a `dades/ocr-pendents.json`
+
+### Collbató (08069)
+
+19 documents pendents · 973 pàgines · 0 ja llegits amb OCR de 350 documents.
+
+- `planejament-rpuc/RPUC-154700` — MEMÒRIA - ESTUDI ECONÒMIC - ACTUACIONS.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154700&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154710` — NORMES URBANÍSTIQUES.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154710&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-165033` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165033&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-165282` — MEMÒRIA ARTICLES I MODIFICACIONS.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165282&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-165283` — MEMÒRIA I ACTUACIONS.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165283&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-165293` — NORMES URBANÍSTIQUES.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=165293&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-103652` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=103652&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-113564` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113564&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116156` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116156&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-117915` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=117915&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-118547` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=118547&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-120832` — INFORME AMBIENTAL.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=120832&downloadType=attachment&idioma=ca
 - … i 7 més a `dades/ocr-pendents.json`
 
 ### Avià (08011)
 
-15 documents pendents · 963 pàgines · 0 ja llegits amb OCR de 326 documents.
+14 documents pendents · 962 pàgines · 0 ja llegits amb OCR de 326 documents.
 
 - `planejament-rpuc/RPUC-191638` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=191638&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-191642` — Programa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=191642&downloadType=attachment&idioma=ca
@@ -1164,11 +1452,11 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-221276` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221276&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-221277` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221277&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-221356` — Agenda i Avaluació econòmica i financera.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221356&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-221355` — O.04.Catàleg de béns protegits.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221355&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-221281` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221281&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-273400` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=273400&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-269054` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=269054&downloadType=attachment&idioma=ca
-- … i 3 més a `dades/ocr-pendents.json`
+- `planejament-rpuc/RPUC-220414` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220414&downloadType=attachment&idioma=ca
+- … i 2 més a `dades/ocr-pendents.json`
 
 ### Calders (08034)
 
@@ -1185,6 +1473,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-90167` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=90167&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-286415` — Informe de les prescripcions recollides.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286415&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-286417` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=286417&downloadType=attachment&idioma=ca
+
+### Castellnou de Bages (08062)
+
+15 documents pendents · 865 pàgines · 0 ja llegits amb OCR de 246 documents.
+
+- `planejament-rpuc/RPUC-233286` — Memòria d'informació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233286&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-233283` — Memòria d'ordenació. Memòria social. Agenda i avaluació econòmica. Informe de sostenibilitat econòmica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233283&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-233279` — Estudi de riscos geològics.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233279&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-233281` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233281&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-233282` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233282&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-233288` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233288&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-233287` — Estudi d'Avaluació de la Mobilitat Generada a les noves àrees d'urbanització projectades.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233287&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-233280` — Catàleg de béns.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=233280&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-246535` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=246535&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-270563` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270563&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-273388` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=273388&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-297888` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=297888&downloadType=attachment&idioma=ca
+- … i 3 més a `dades/ocr-pendents.json`
 
 ### Cabanyes (08027)
 
@@ -1204,6 +1510,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-188541` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188541&downloadType=attachment&idioma=ca
 - … i 5 més a `dades/ocr-pendents.json`
 
+### Castellgalí (08061)
+
+13 documents pendents · 798 pàgines · 0 ja llegits amb OCR de 329 documents.
+
+- `planejament-rpuc/RPUC-262760` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262760&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-262759` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262759&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-262758` — ISA - Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262758&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-262762` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262762&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-262761` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262761&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-262756` — Catàleg de béns a protegir.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262756&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-262757` — Catàleg de masies i cases rurals susceptibles de reconstrucció o rehabilitació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=262757&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190136` — Memòria d'informació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190136&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190137` — Memòria d'ordenació i Gestió.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190137&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190138` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190138&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190133` — Estudi d'inundabilitat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190133&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190134` — Informe ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190134&downloadType=attachment&idioma=ca
+- … i 1 més a `dades/ocr-pendents.json`
+
 ### Bigues i Riells del Fai (08023)
 
 20 documents pendents · 793 pàgines · 0 ja llegits amb OCR de 195 documents.
@@ -1222,15 +1546,31 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-218769` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=218769&downloadType=attachment&idioma=ca
 - … i 8 més a `dades/ocr-pendents.json`
 
+### Castellar del Vallès (08051)
+
+13 documents pendents · 789 pàgines · 0 ja llegits amb OCR de 361 documents.
+
+- `planejament-rpuc/RPUC-273235` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=273235&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290507` — Certificats informe tràmit informació pública.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290507&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290508` — Informe tràmit d'informació pública.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290508&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290516` — Informe sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290516&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290517` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290517&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290519` — Memòria de la informació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290519&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290518` — Memòria d'ordenació urbanística.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290518&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-290520` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=290520&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-168405` — INFORME AMBIENTAL.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168405&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-168449` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=168449&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-261764` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=261764&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-261763` — Informe ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=261763&downloadType=attachment&idioma=ca
+- … i 1 més a `dades/ocr-pendents.json`
+
 ### Bagà (08016)
 
-21 documents pendents · 759 pàgines · 0 ja llegits amb OCR de 168 documents.
+19 documents pendents · 757 pàgines · 0 ja llegits amb OCR de 168 documents.
 
 - `planejament-rpuc/RPUC-154475` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154475&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-154474` — Memoria Justificativa e Informativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154474&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-154517` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154517&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-154496` — I.11.Obres programades.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154496&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-154495` — I.11.Obres programades b.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154495&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-82177` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=82177&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-86900` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=86900&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-89664` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=89664&downloadType=attachment&idioma=ca
@@ -1238,7 +1578,90 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-92654` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=92654&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-92892` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=92892&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-100403` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=100403&downloadType=attachment&idioma=ca
-- … i 9 més a `dades/ocr-pendents.json`
+- `planejament-rpuc/RPUC-100797` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=100797&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-101313` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=101313&downloadType=attachment&idioma=ca
+- … i 7 més a `dades/ocr-pendents.json`
+
+### Castellbisbal (08054)
+
+10 documents pendents · 711 pàgines · 0 ja llegits amb OCR de 519 documents.
+
+- `planejament-rpuc/RPUC-180229` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=180229&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-180228` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=180228&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-180232` — Normes.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=180232&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-242947` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=242947&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-247727` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=247727&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-325315` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=325315&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-311678` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=311678&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-92695` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=92695&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-95961` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=95961&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-95997` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=95997&downloadType=attachment&idioma=ca
+
+### Castellolí (08063)
+
+16 documents pendents · 696 pàgines · 0 ja llegits amb OCR de 290 documents.
+
+- `planejament-rpuc/RPUC-158779` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158779&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-158803` — Normes Urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158803&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-95263` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=95263&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104178` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104178&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-105737` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=105737&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106144` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106144&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106324` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106324&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106374` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106374&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-108531` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=108531&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110209` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110209&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110901` — Annex normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110901&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110902` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110902&downloadType=attachment&idioma=ca
+- … i 4 més a `dades/ocr-pendents.json`
+
+### Castellví de la Marca (08065)
+
+7 documents pendents · 680 pàgines · 0 ja llegits amb OCR de 253 documents.
+
+- `planejament-rpuc/RPUC-255400` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255400&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-255399` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255399&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-255397` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255397&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-255398` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255398&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-255434` — Agenda i avaluació econòmica i financera.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255434&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-255402` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255402&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-255401` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=255401&downloadType=attachment&idioma=ca
+
+### Castellví de Rosanes (08066)
+
+19 documents pendents · 677 pàgines · 0 ja llegits amb OCR de 419 documents.
+
+- `planejament-rpuc/RPUC-154152` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154152&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154168` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154168&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154165` — O.13.Sòl urbanitzable programat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154165&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154166` — O.14.Sòl urbanitzable programat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154166&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-158571` — Normativa modificació puntual.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158571&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-158572` — Normativa PG.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158572&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-158568` — 13.bis.Sòl urbanitzable programat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158568&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-158569` — 13.Miralles.Sòl urbanitzable programat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=158569&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-105049` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=105049&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-105052` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=105052&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-112229` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112229&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-113350` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113350&downloadType=attachment&idioma=ca
+- … i 7 més a `dades/ocr-pendents.json`
+
+### Franqueses del Vallès (08086)
+
+15 documents pendents · 671 pàgines · 0 ja llegits amb OCR de 184 documents.
+
+- `planejament-rpuc/RPUC-197396` — Memòria, estudi econòmic i modificacions del Text Refós.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=197396&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-197397` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=197397&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-163528` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=163528&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-99254` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=99254&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-99670` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=99670&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-100505` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=100505&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104206` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104206&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-241215` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=241215&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-237184` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=237184&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-264585` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=264585&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-253920` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=253920&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-263878` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=263878&downloadType=attachment&idioma=ca
+- … i 3 més a `dades/ocr-pendents.json`
 
 ### Bruc (08025)
 
@@ -1258,15 +1681,57 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-292101` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=292101&downloadType=attachment&idioma=ca
 - … i 3 més a `dades/ocr-pendents.json`
 
+### Cervelló (08068)
+
+23 documents pendents · 654 pàgines · 0 ja llegits amb OCR de 338 documents.
+
+- `planejament-rpuc/RPUC-173280` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173280&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-173283` — 2.Localització Precatàleg Històric-Artistic.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173283&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-173281` — Precatàleg Patrimoni.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173281&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-164060` — Normativa - text refós de l'aprovació definitiva.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=164060&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-164061` — NORMATIVA CAN ESTEVE.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=164061&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-164062` — NORMATIVA JOSEP JOVÉ.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=164062&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-98273` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98273&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102134` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102134&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102733` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102733&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-103003` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=103003&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-103992` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=103992&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-103995` — P6 Estudi comparatiu vialitat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=103995&downloadType=attachment&idioma=ca
+- … i 11 més a `dades/ocr-pendents.json`
+
+### Dosrius (08075)
+
+16 documents pendents · 625 pàgines · 0 ja llegits amb OCR de 277 documents.
+
+- `planejament-rpuc/RPUC-173403` — MEMÒRIA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173403&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-173445` — NORMES URBANÍSTIQUES.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=173445&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104123` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104123&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104136` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104136&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-109080` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=109080&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-109082` — Qualificacio Actual Segons Les Normes Subsidies.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=109082&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-109225` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=109225&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-114266` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114266&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-119855` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119855&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-184046` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184046&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-194765` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=194765&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175518` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175518&downloadType=attachment&idioma=ca
+- … i 4 més a `dades/ocr-pendents.json`
+
+### Fonollosa (08084)
+
+4 documents pendents · 621 pàgines · 0 ja llegits amb OCR de 186 documents.
+
+- `planejament-rpuc/RPUC-116139` — Estudi d'integració paissatgística.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116139&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-274474` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=274474&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-270524` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270524&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-270519` — Projecte urbanització. Memòria i annexos.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270519&downloadType=attachment&idioma=ca
+
 ### Avinyó (08012)
 
-15 documents pendents · 610 pàgines · 0 ja llegits amb OCR de 297 documents.
+12 documents pendents · 607 pàgines · 0 ja llegits amb OCR de 297 documents.
 
 - `planejament-rpuc/RPUC-247782` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=247782&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-247843` — O.5.01. Programa d'actuació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=247843&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-247844` — O.5.02. Programa d'actuació.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=247844&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-84385` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=84385&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-84388` — 3-Usos globals del sol,segons normes subsidiaries.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=84388&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-87101` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=87101&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-91132` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=91132&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-96069` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=96069&downloadType=attachment&idioma=ca
@@ -1274,7 +1739,9 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-107773` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=107773&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-113914` — INFORME MEDIAMBIENTAL.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113914&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-113938` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113938&downloadType=attachment&idioma=ca
-- … i 3 més a `dades/ocr-pendents.json`
+- `planejament-rpuc/RPUC-113915` — ESTUDI OBRES.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113915&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-91182` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=91182&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-92929` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=92929&downloadType=attachment&idioma=ca
 
 ### Canovelles (08041)
 
@@ -1293,24 +1760,6 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-90042` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=90042&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-98983` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98983&downloadType=attachment&idioma=ca
 - … i 4 més a `dades/ocr-pendents.json`
-
-### Ametlla del Vallès (08005)
-
-55 documents pendents · 602 pàgines · 0 ja llegits amb OCR de 302 documents.
-
-- `planejament-rpuc/RPUC-155943` — MEMÒRIA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155943&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-156045` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=156045&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155945` — I.03 de 2 Incorporacio en la transcripcio text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155945&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155947` — I.03 de 3 Incorporacio a la transcripcio text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155947&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155949` — I.03 de 4 Incorporacio a la transcripcio text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155949&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155951` — I.03 de 5 Correcio d'error grafic text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155951&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155953` — I.03 de 6 Actualitzacio de planejament text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155953&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155956` — I.04 de 1 Actualitzacio de planejament text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155956&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155957` — I.05 de 1 Incorporacio a la transcripcio text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155957&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155960` — I.06 de 1 Ajust en la transcripcio text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155960&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155962` — I.06 de 3 Actualitzacio de planejament aprovat text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155962&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-155964` — I.06 de 4 Incorporacio a la transcripcio text refos 2001.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155964&downloadType=attachment&idioma=ca
-- … i 43 més a `dades/ocr-pendents.json`
 
 ### Santa Maria de Palautordera (08259)
 
@@ -1345,6 +1794,42 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-271888` — O08. Avaluació econòmica.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271888&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-271867` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=271867&downloadType=attachment&idioma=ca
 
+### Ametlla del Vallès (08005)
+
+17 documents pendents · 564 pàgines · 0 ja llegits amb OCR de 302 documents.
+
+- `planejament-rpuc/RPUC-155943` — MEMÒRIA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=155943&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-156045` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=156045&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-82652` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=82652&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-88077` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88077&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149779` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149779&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149787` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149787&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-94798` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=94798&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-150100` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=150100&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-98131` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98131&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-166572` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166572&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-107120` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=107120&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-108148` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=108148&downloadType=attachment&idioma=ca
+- … i 5 més a `dades/ocr-pendents.json`
+
+### Font-rubí (08085)
+
+13 documents pendents · 561 pàgines · 0 ja llegits amb OCR de 250 documents.
+
+- `planejament-rpuc/RPUC-162364` — MEMÒRIA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=162364&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-162375` — NORMATIVA URBANÍSTICA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=162375&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-111312` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=111312&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-187488` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=187488&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-219648` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=219648&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-248970` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=248970&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-204565` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=204565&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-184723` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184723&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-184721` — Estudi mediambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184721&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-184724` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184724&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-256210` — Informe de les al·legacions.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=256210&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-259536` — 04. Incidència de les Normes Subsidiàries de Font Rubí en el sector.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=259536&downloadType=attachment&idioma=ca
+- … i 1 més a `dades/ocr-pendents.json`
+
 ### Calaf (08031)
 
 15 documents pendents · 548 pàgines · 0 ja llegits amb OCR de 154 documents.
@@ -1365,7 +1850,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Arenys de Munt (08007)
 
-21 documents pendents · 546 pàgines · 0 ja llegits amb OCR de 204 documents.
+20 documents pendents · 545 pàgines · 0 ja llegits amb OCR de 204 documents.
 
 - `planejament-rpuc/RPUC-169223` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=169223&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-169247` — Programa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=169247&downloadType=attachment&idioma=ca
@@ -1378,8 +1863,8 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-188056` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=188056&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-146275` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=146275&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-120902` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=120902&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-120906` — 03_Normativa per densitat Zona A1 A2.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=120906&downloadType=attachment&idioma=ca
-- … i 9 més a `dades/ocr-pendents.json`
+- `planejament-rpuc/RPUC-196866` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=196866&downloadType=attachment&idioma=ca
+- … i 8 més a `dades/ocr-pendents.json`
 
 ### Aguilar de Segarra (08002)
 
@@ -1412,6 +1897,24 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-248324` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=248324&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-300343` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=300343&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-668232` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=668232&downloadType=attachment&idioma=ca
+
+### Casserres (08049)
+
+18 documents pendents · 498 pàgines · 0 ja llegits amb OCR de 264 documents.
+
+- `planejament-rpuc/RPUC-149372` — MEMORIA INFORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149372&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149373` — MEMORIA JUSTIFICATIVA1.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149373&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149374` — MEMORIA JUSTIFICATIVA2.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149374&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149391` — INFORME TEXT REFOS.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149391&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149392` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149392&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-89552` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=89552&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-95027` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=95027&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-97098` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97098&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-98391` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98391&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-98585` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98585&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102536` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102536&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-102565` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=102565&downloadType=attachment&idioma=ca
+- … i 6 més a `dades/ocr-pendents.json`
 
 ### Artés (08010)
 
@@ -1476,6 +1979,36 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-270959` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=270959&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-103044` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=103044&downloadType=attachment&idioma=ca
 
+### Gavà (08089)
+
+7 documents pendents · 455 pàgines · 0 ja llegits amb OCR de 332 documents.
+
+- `planejament-rpuc/RPUC-186954` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=186954&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153872` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153872&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154634` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154634&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154635` — 01.Àmbit dels sòls objecte d'estudi.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154635&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122212` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122212&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-154712` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=154712&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-122327` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=122327&downloadType=attachment&idioma=ca
+
+### Estany (08079)
+
+20 documents pendents · 447 pàgines · 0 ja llegits amb OCR de 112 documents.
+
+- `planejament-rpuc/RPUC-159449` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159449&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-159457` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159457&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-88754` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88754&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-91106` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=91106&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-98204` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=98204&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104628` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104628&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-104637` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=104637&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-109995` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=109995&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110062` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110062&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-112735` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112735&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-113896` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113896&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116548` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116548&downloadType=attachment&idioma=ca
+- … i 8 més a `dades/ocr-pendents.json`
+
 ### Caldes d'Estrac (08032)
 
 12 documents pendents · 445 pàgines · 0 ja llegits amb OCR de 268 documents.
@@ -1493,18 +2026,52 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-230062` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=230062&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-309149` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=309149&downloadType=attachment&idioma=ca
 
+### Cubelles (08074)
+
+26 documents pendents · 443 pàgines · 0 ja llegits amb OCR de 274 documents.
+
+- `planejament-rpuc/RPUC-157626` — MEMORIA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157626&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157650` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157650&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157634` — D.1 Programa d'actuacio.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157634&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157635` — F Estudi del sòl urbà.Plànol guia.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157635&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157636` — F.10 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157636&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157637` — F.11 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157637&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157638` — F.12 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157638&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157639` — F.13 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157639&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157640` — F.14 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157640&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157641` — F.15 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157641&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157642` — F.16 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157642&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157643` — F.17 Estudi del sol urba.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157643&downloadType=attachment&idioma=ca
+- … i 14 més a `dades/ocr-pendents.json`
+
+### Garriga (08088)
+
+18 documents pendents · 436 pàgines · 0 ja llegits amb OCR de 192 documents.
+
+- `planejament-rpuc/RPUC-162527` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=162527&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-162545` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=162545&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-107341` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=107341&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-190147` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=190147&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-114276` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114276&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-114286` — Normativa Punt nª 1.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114286&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-114287` — Normativa punt nº 11.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114287&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-114288` — Normativa punt nº 12.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=114288&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-115306` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115306&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116133` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116133&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-145100` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=145100&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-257529` — Document unitari. Memòria i normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=257529&downloadType=attachment&idioma=ca
+- … i 6 més a `dades/ocr-pendents.json`
+
 ### Arenys de Mar (08006)
 
-8 documents pendents · 426 pàgines · 0 ja llegits amb OCR de 320 documents.
+6 documents pendents · 424 pàgines · 0 ja llegits amb OCR de 320 documents.
 
 - `planejament-rpuc/RPUC-391819` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=391819&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-381168` — Memòria social.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=381168&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-252537` — Ampliació de les justificacions relatives a l'informe de la sessió de la CTUB 02.10.2013.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=252537&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-252538` — Memòria ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=252538&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-391823` — Estudi econòmic. Avaluació econòmica. Agenda.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=391823&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-391822` — O.6. Actuacions agenda.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=391822&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-252542` — Estudi d'avaluació de la mobilitat generada.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=252542&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-317330` — O.06. Estudis tipològics.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=317330&downloadType=attachment&idioma=ca
 
 ### Callús (08038)
 
@@ -1523,6 +2090,78 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-179543` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=179543&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-179544` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=179544&downloadType=attachment&idioma=ca
 - … i 5 més a `dades/ocr-pendents.json`
+
+### Folgueroles (08083)
+
+6 documents pendents · 399 pàgines · 0 ja llegits amb OCR de 156 documents.
+
+- `planejament-rpuc/RPUC-225290` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=225290&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-225298` — 13. Estudi d'ombres.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=225298&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-225299` — 14. Estudi d'ombres.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=225299&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-106734` — Pla especial de protecció i millora Text Refòs.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=106734&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-198182` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=198182&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-198181` — Informe ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=198181&downloadType=attachment&idioma=ca
+
+### Fogars de Montclús (08081)
+
+9 documents pendents · 380 pàgines · 0 ja llegits amb OCR de 208 documents.
+
+- `planejament-rpuc/RPUC-157809` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157809&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157816` — normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157816&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-157810` — cataleg.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=157810&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-97320` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=97320&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-184674` — Document unitari_1.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184674&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-184675` — Document unitari_2.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=184675&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-112559` — 1_Situació- Estudi de Detall.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=112559&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-119033` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=119033&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-305944` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=305944&downloadType=attachment&idioma=ca
+
+### Castellterçol (08064)
+
+22 documents pendents · 373 pàgines · 0 ja llegits amb OCR de 176 documents.
+
+- `planejament-rpuc/RPUC-153629` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153629&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153667` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153667&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153638` — 02.6.Estudi tipologies edificatòries.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153638&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153664` — Desenvolupament sol no urbanitzable no programat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153664&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153665` — Desenvolupament sol urbanitzable programat.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153665&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-153663` — 03.9.Sòl urbanitzable programat zonificació i sistemes.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=153663&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-80199` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=80199&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-87019` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=87019&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-88437` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88437&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-88758` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=88758&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-89685` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=89685&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-161769` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=161769&downloadType=attachment&idioma=ca
+- … i 10 més a `dades/ocr-pendents.json`
+
+### Esparreguera (08076)
+
+8 documents pendents · 371 pàgines · 0 ja llegits amb OCR de 453 documents.
+
+- `planejament-rpuc/RPUC-244919` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=244919&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-251198` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=251198&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-251222` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=251222&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-251207` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=251207&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-251185` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=251185&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-246540` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=246540&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-246543` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=246543&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-246610` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=246610&downloadType=attachment&idioma=ca
+
+### Castellar de n'Hug (08052)
+
+11 documents pendents · 334 pàgines · 0 ja llegits amb OCR de 247 documents.
+
+- `planejament-rpuc/RPUC-149855` — Annex Normativa 1.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149855&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149856` — Annex Normativa 2.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149856&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149857` — Annex Normativa 3.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149857&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149858` — Annex normativa 4.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149858&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-149859` — Normes urbanístiques.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149859&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-113429` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=113429&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-120193` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=120193&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-232736` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=232736&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-237830` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=237830&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-118118` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=118118&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-166337` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=166337&downloadType=attachment&idioma=ca
 
 ### Capellades (08044)
 
@@ -1553,6 +2192,18 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `ordenances-reguladores/OR-2009-ddcf26` — Ordenança reguladora de l'activitat d'extracció d'àrids i terres — Aprovació definitiva (BOPG 241) · 28/72 pàg. · https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_12_20091217_BOPG_20091217_060_131.pdf
 - `ordenances-reguladores/OR-2009-727b57` — Ordenança de policia, bon govern i de circulació — Aprovació definitiva (BOPG 241) · 28/72 pàg. · https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2009_12_20091217_BOPG_20091217_060_131.pdf
 
+### Carme (08048)
+
+7 documents pendents · 305 pàgines · 0 ja llegits amb OCR de 215 documents.
+
+- `planejament-rpuc/RPUC-159096` — NORMATIVA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=159096&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-115284` — Dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=115284&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-116031` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=116031&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-117071` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=117071&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-211231` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=211231&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-219788` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=219788&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-238419` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=238419&downloadType=attachment&idioma=ca
+
 ### Canyelles (08043)
 
 5 documents pendents · 280 pàgines · 0 ja llegits amb OCR de 223 documents.
@@ -1562,6 +2213,20 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-220146` — Annex IV.Informe gestions organismes.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220146&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-220147` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220147&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-220145` — Informe de sostenibilitat ambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=220145&downloadType=attachment&idioma=ca
+
+### Castellfollit del Boix (08059)
+
+9 documents pendents · 274 pàgines · 0 ja llegits amb OCR de 233 documents.
+
+- `planejament-rpuc/RPUC-160853` — normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=160853&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-110997` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=110997&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-278318` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=278318&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175594` — Memòria.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175594&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175592` — Estudi_integració_paisatgística.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175592&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-175595` — Normativa.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=175595&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-204620` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=204620&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-204619` — Estudi paisatgístic.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=204619&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-256306` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=256306&downloadType=attachment&idioma=ca
 
 ### Cabrils (08030)
 
@@ -1594,20 +2259,22 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 - `planejament-rpuc/RPUC-240224` — Document unitari. Memòria, normativa urbanística i catàleg de masies i cases rurals.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=240224&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-221515` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=221515&downloadType=attachment&idioma=ca
 
+### Castell de l'Areny (08057)
+
+5 documents pendents · 226 pàgines · 0 ja llegits amb OCR de 99 documents.
+
+- `planejament-rpuc/RPUC-137736` — dun.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=137736&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-521808` — Estudi mediambiental.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=521808&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-521807` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=521807&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-92778` — DUN.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=92778&downloadType=attachment&idioma=ca
+- `planejament-rpuc/RPUC-222431` — Document unitari.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=222431&downloadType=attachment&idioma=ca
+
 ### Castellfollit de Riubregós (08060)
 
-10 documents pendents · 161 pàgines · 5 ja llegits amb OCR de 163 documents.
+2 documents pendents · 153 pàgines · 5 ja llegits amb OCR de 163 documents.
 
 - `planejament-rpuc/RPUC-149828` — MEMORIA DESCRIPTIVA I JURIDICA.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149828&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149827` — CPT-AD_Aprovació definitiva.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149827&downloadType=attachment&idioma=ca
 - `planejament-rpuc/RPUC-149837` — NORMES URBANÍSTIQUES.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149837&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149829` — I.1.Marc territorial.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149829&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149830` — I.2.Estat actual usos del territori.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149830&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149831` — I.3.Topogràfic. Estat actual.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149831&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149835` — Àmbit Suspensió Llicències.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149835&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149832` — 1.Classificació i Qualificació Sòl Urbà.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149832&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149833` — 2.Règim jurídic del sòl. Estructura general i zonificació del sòl no urbanitzablee.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149833&downloadType=attachment&idioma=ca
-- `planejament-rpuc/RPUC-149834` — 3.Infraestructures Sanejament.pdf · cap text · https://planejamenturbanisme.territori.gencat.cat/RPUC-portal/rest/consulta/documents?documentId=149834&downloadType=attachment&idioma=ca
 
 ### Calonge de Segarra (08036)
 
@@ -1738,7 +2405,7 @@ PDF és a `pdf` o `url`: es pot tornar a baixar i passar per Tesseract amb
 
 ### Peramola (25165)
 
-2 documents pendents · 9 pàgines · 20 ja llegits amb OCR de 416 documents.
+2 documents pendents · 9 pàgines · 22 ja llegits amb OCR de 529 documents.
 
 - `convenis-col-laboracio/CVL-2024-5bedf2` — Conveni entre l'Ajuntament de Peramola i el Consell Comarcal de l'Alt Urgell per a implementar la col·laboració directa del Consell Comarcal de l'Alt Urgell en l'exercici de competències per a l'execució de mesures del Pacte d'Estat en matèria de violència de gènere i adhesió al Projecte d'actuacions de la comarca en relació amb les transferències rebudes per l'Ajuntament des de l'Administració de l'Estat, any 2023. · cap text · https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0743/2024_11_0743_0.pdf
 - `convenis-col-laboracio/CVL-2024-e6d584` — Conveni entre l'Ajuntament de Peramola i el Consell Comarcal de l'Alt Urgell per al finançament de l'obra 'Camí d'accés a Peramola'. · cap text · https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1028/2024_11_1028_0.pdf
@@ -1932,7 +2599,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   66 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: la data més recent és 2026-12-13, però 1 de 30 seccions amb data són d'abans del 2019
 - **Abrera** (08001) · https://seu-e.cat/ca/web/abrera/govern-obert-i-transparencia
-  915 documents, 161 amb text, 0 per OCR, **991 pàgines pendents** · planejament-rpuc 161
+  915 documents, 164 amb text, 0 per OCR, **988 pàgines pendents** · planejament-rpuc 164
   portal: cap secció no declara data d'actualització
 - **Àger** (25002) · https://seu-e.cat/ca/web/ager/govern-obert-i-transparencia
   138 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
@@ -2013,7 +2680,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   118 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Alella** (08003) · https://seu-e.cat/ca/web/alella/govern-obert-i-transparencia
-  264 documents, 61 amb text, 0 per OCR, **1769 pàgines pendents** · planejament-rpuc 61
+  264 documents, 70 amb text, 0 per OCR, **1760 pàgines pendents** · planejament-rpuc 70
   portal: cap secció no declara data d'actualització
 - **Alfara de Carles** (43008) · https://seu-e.cat/ca/web/alfaradecarles/govern-obert-i-transparencia
   149 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
@@ -2058,7 +2725,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   434 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Alpens** (08004) · https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia
-  351 documents, 292 amb text, 67 per OCR, **3371 pàgines pendents** · actes-de-ple 113, planejament-rpuc 52, convenis-col-laboracio 39, pressupost 27, calendaris-padrons 22
+  351 documents, 293 amb text, 67 per OCR, **3370 pàgines pendents** · actes-de-ple 113, planejament-rpuc 53, convenis-col-laboracio 39, pressupost 27, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 61 seccions amb data són d'abans del 2019
 - **Alpicat** (25023) · https://seu-e.cat/ca/web/alpicat/govern-obert-i-transparencia
   229 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
@@ -2076,7 +2743,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   281 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Ametlla del Vallès** (08005) · https://seu-e.cat/ca/web/ametlladelvalles/govern-obert-i-transparencia
-  302 documents, 46 amb text, 0 per OCR, **602 pàgines pendents** · planejament-rpuc 46
+  302 documents, 84 amb text, 0 per OCR, **564 pàgines pendents** · planejament-rpuc 84
   portal: cap secció no declara data d'actualització
 - **Ampolla** (43906) · https://seu-e.cat/ca/web/ampolla/govern-obert-i-transparencia
   346 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
@@ -2103,10 +2770,10 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   276 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Arenys de Mar** (08006) · https://seu-e.cat/ca/web/arenysdemar/govern-obert-i-transparencia
-  320 documents, 66 amb text, 0 per OCR, **426 pàgines pendents** · planejament-rpuc 66
+  320 documents, 68 amb text, 0 per OCR, **424 pàgines pendents** · planejament-rpuc 68
   portal: cap secció no declara data d'actualització
 - **Arenys de Munt** (08007) · https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia
-  204 documents, 46 amb text, 0 per OCR, **546 pàgines pendents** · planejament-rpuc 46
+  204 documents, 47 amb text, 0 per OCR, **545 pàgines pendents** · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Argelaguer** (17010) · https://seu-e.cat/ca/web/argelaguer/govern-obert-i-transparencia
   220 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
@@ -2151,25 +2818,25 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   61 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Avià** (08011) · https://seu-e.cat/ca/web/avia/govern-obert-i-transparencia
-  326 documents, 68 amb text, 0 per OCR, **963 pàgines pendents** · planejament-rpuc 68
+  326 documents, 69 amb text, 0 per OCR, **962 pàgines pendents** · planejament-rpuc 69
   portal: cap secció no declara data d'actualització
 - **Avinyó** (08012) · https://seu-e.cat/ca/web/avinyo/govern-obert-i-transparencia
-  297 documents, 53 amb text, 0 per OCR, **610 pàgines pendents** · planejament-rpuc 53
+  297 documents, 56 amb text, 0 per OCR, **607 pàgines pendents** · planejament-rpuc 56
   portal: cap secció no declara data d'actualització
 - **Avinyonet de Puigventós** (17012) · https://seu-e.cat/ca/web/avinyonetdepuigventos/govern-obert-i-transparencia
   252 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Avinyonet del Penedès** (08013) · https://seu-e.cat/ca/web/avinyonetdelpenedes/govern-obert-i-transparencia
-  290 documents, 57 amb text, 0 per OCR, **1296 pàgines pendents** · planejament-rpuc 57
+  290 documents, 59 amb text, 0 per OCR, **1294 pàgines pendents** · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Badalona** (08015) · https://seu-e.cat/ca/web/badalona/govern-obert-i-transparencia
-  592 documents, 100 amb text, 0 per OCR, **1229 pàgines pendents** · planejament-rpuc 100
+  592 documents, 104 amb text, 0 per OCR, **1225 pàgines pendents** · planejament-rpuc 104
   portal: cap secció no declara data d'actualització
 - **Badia del Vallès** (08904) · https://seu-e.cat/ca/web/badiadelvalles/govern-obert-i-transparencia
   163 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Bagà** (08016) · https://seu-e.cat/ca/web/baga/govern-obert-i-transparencia
-  168 documents, 49 amb text, 0 per OCR, **759 pàgines pendents** · planejament-rpuc 49
+  168 documents, 51 amb text, 0 per OCR, **757 pàgines pendents** · planejament-rpuc 51
   portal: cap secció no declara data d'actualització
 - **Baix Pallars** (25039) · https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia
   108 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
@@ -2466,7 +3133,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   210 documents, 46 amb text, 0 per OCR, **603 pàgines pendents** · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Cànoves i Samalús** (08042) · https://seu-e.cat/ca/web/canovesisamalus/govern-obert-i-transparencia
-  345 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
+  345 documents, 54 amb text, 0 per OCR, **1521 pàgines pendents** · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Cantallops** (17041) · https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia
   408 documents, 262 amb text, 57 per OCR · actes-de-ple 132, planejament-rpuc 40, pressupost 27, calendaris-padrons 22, convenis-col-laboracio 11
@@ -2490,13 +3157,13 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   334 documents, 309 amb text, 37 per OCR, **3024 pàgines pendents** · actes-de-ple 99, planejament-rpuc 60, convenis-col-laboracio 25, calendaris-padrons 22, pressupost 22
   portal: la data més recent és 2026-12-13, però 0 de 92 seccions amb data són d'abans del 2019
 - **Cardedeu** (08046) · https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia
-  258 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
+  258 documents, 67 amb text, 0 per OCR, **1741 pàgines pendents** · planejament-rpuc 67
   portal: cap secció no declara data d'actualització
 - **Cardona** (08047) · https://seu-e.cat/ca/web/cardona/govern-obert-i-transparencia
-  526 documents, 65 amb text, 0 per OCR · planejament-rpuc 65
+  526 documents, 76 amb text, 0 per OCR, **1709 pàgines pendents** · planejament-rpuc 76
   portal: cap secció no declara data d'actualització
 - **Carme** (08048) · https://seu-e.cat/ca/web/carme/govern-obert-i-transparencia
-  215 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
+  215 documents, 58 amb text, 0 per OCR, **305 pàgines pendents** · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Caseres** (43041) · https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia
   488 documents, 257 amb text, 17 per OCR, **11 pàgines pendents** · actes-de-ple 154, planejament-rpuc 41, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 6
@@ -2505,13 +3172,13 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   202 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Casserres** (08049) · https://seu-e.cat/ca/web/casserres/govern-obert-i-transparencia
-  264 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
+  264 documents, 55 amb text, 0 per OCR, **498 pàgines pendents** · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Castell d'Aro, Platja d'Aro i s'Agaró** (17048) · https://seu-e.cat/ca/web/castellplatjadaro/govern-obert-i-transparencia
   324 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Castell de l'Areny** (08057) · https://seu-e.cat/ca/web/castelldelareny/govern-obert-i-transparencia
-  99 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  99 documents, 53 amb text, 0 per OCR, **226 pàgines pendents** · planejament-rpuc 53
   portal: la data més recent és 2026-12-13, però 1 de 90 seccions amb data són d'abans del 2019
 - **Castell de Mur** (25904) · https://seu-e.cat/ca/web/castelldemur/govern-obert-i-transparencia
   90 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
@@ -2520,46 +3187,46 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   92 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
   portal: la data més recent és 2026-12-13, però 2 de 35 seccions amb data són d'abans del 2019
 - **Castellar de n'Hug** (08052) · https://seu-e.cat/ca/web/castellardenhug/govern-obert-i-transparencia
-  247 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  247 documents, 58 amb text, 0 per OCR, **334 pàgines pendents** · planejament-rpuc 58
   portal: la data més recent és 2026-12-13, però 2 de 88 seccions amb data són d'abans del 2019
 - **Castellar del Riu** (08050) · https://seu-e.cat/ca/web/castellardelriu/govern-obert-i-transparencia
-  254 documents, 213 amb text, 23 per OCR, **3085 pàgines pendents** · actes-de-ple 60, planejament-rpuc 51, pressupost 27, convenis-col-laboracio 23, calendaris-padrons 22
+  254 documents, 213 amb text, 23 per OCR, **3411 pàgines pendents** · actes-de-ple 60, planejament-rpuc 51, pressupost 27, convenis-col-laboracio 23, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 0 de 84 seccions amb data són d'abans del 2019
 - **Castellar del Vallès** (08051) · https://seu-e.cat/ca/web/castellardelvalles/govern-obert-i-transparencia
-  361 documents, 80 amb text, 0 per OCR · planejament-rpuc 80
+  361 documents, 90 amb text, 0 per OCR, **789 pàgines pendents** · planejament-rpuc 90
   portal: cap secció no declara data d'actualització
 - **Castellbell i el Vilar** (08053) · https://seu-e.cat/ca/web/castellbellielvilar/govern-obert-i-transparencia
-  397 documents, 59 amb text, 0 per OCR · planejament-rpuc 59
+  397 documents, 60 amb text, 0 per OCR, **1328 pàgines pendents** · planejament-rpuc 60
   portal: cap secció no declara data d'actualització
 - **Castellbisbal** (08054) · https://seu-e.cat/ca/web/castellbisbal/govern-obert-i-transparencia
-  519 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
+  519 documents, 64 amb text, 0 per OCR, **711 pàgines pendents** · planejament-rpuc 64
   portal: cap secció no declara data d'actualització
 - **Castellcir** (08055) · https://seu-e.cat/ca/web/castellcir/govern-obert-i-transparencia
-  151 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
+  151 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Castelldans** (25067) · https://seu-e.cat/ca/web/castelldans/govern-obert-i-transparencia
   122 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Castelldefels** (08056) · https://seu-e.cat/ca/web/castelldefels/govern-obert-i-transparencia
-  380 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
+  380 documents, 47 amb text, 0 per OCR, **999 pàgines pendents** · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Castellet i la Gornal** (08058) · https://seu-e.cat/ca/web/castelletilagornal/govern-obert-i-transparencia
-  304 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
+  304 documents, 54 amb text, 0 per OCR, **1177 pàgines pendents** · planejament-rpuc 54
   portal: cap secció no declara data d'actualització
 - **Castellfollit de la Roca** (17046) · https://seu-e.cat/ca/web/castellfollitdelaroca/govern-obert-i-transparencia
   215 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Castellfollit de Riubregós** (08060) · https://seu-e.cat/ca/web/castellfollitderiubregos/govern-obert-i-transparencia
-  163 documents, 144 amb text, 5 per OCR, **161 pàgines pendents** · planejament-rpuc 51, pressupost 25, calendaris-padrons 22, actes-de-ple 17, ordenances-reguladores 11
+  163 documents, 144 amb text, 5 per OCR, **153 pàgines pendents** · planejament-rpuc 51, pressupost 25, calendaris-padrons 22, actes-de-ple 17, ordenances-reguladores 11
   portal: la data més recent és 2026-12-13, però 0 de 99 seccions amb data són d'abans del 2019
 - **Castellfollit del Boix** (08059) · https://seu-e.cat/ca/web/castellfollitdelboix/govern-obert-i-transparencia
-  233 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  233 documents, 53 amb text, 0 per OCR, **274 pàgines pendents** · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Castellgalí** (08061) · https://seu-e.cat/ca/web/castellgali/govern-obert-i-transparencia
-  329 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
+  329 documents, 59 amb text, 0 per OCR, **798 pàgines pendents** · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Castellnou de Bages** (08062) · https://seu-e.cat/ca/web/castellnoudebages/govern-obert-i-transparencia
-  246 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  246 documents, 59 amb text, 0 per OCR, **865 pàgines pendents** · planejament-rpuc 59
   portal: cap secció no declara data d'actualització
 - **Castellnou de Seana** (25068) · https://seu-e.cat/ca/web/castellnoudeseana/govern-obert-i-transparencia
   112 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
@@ -2571,22 +3238,22 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   72 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Castellolí** (08063) · https://seu-e.cat/ca/web/castelloli/govern-obert-i-transparencia
-  290 documents, 56 amb text, 0 per OCR · planejament-rpuc 56
+  290 documents, 57 amb text, 0 per OCR, **696 pàgines pendents** · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Castellserà** (25070) · https://seu-e.cat/ca/web/castellsera/govern-obert-i-transparencia
   103 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Castellterçol** (08064) · https://seu-e.cat/ca/web/castelltercol/govern-obert-i-transparencia
-  176 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
+  176 documents, 42 amb text, 0 per OCR, **373 pàgines pendents** · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Castellvell del Camp** (43042) · https://seu-e.cat/ca/web/castellvelldelcamp/govern-obert-i-transparencia
   189 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Castellví de la Marca** (08065) · https://seu-e.cat/ca/web/castellvidelamarca/govern-obert-i-transparencia
-  253 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
+  253 documents, 58 amb text, 0 per OCR, **680 pàgines pendents** · planejament-rpuc 58
   portal: cap secció no declara data d'actualització
 - **Castellví de Rosanes** (08066) · https://seu-e.cat/ca/web/castellviderosanes/govern-obert-i-transparencia
-  419 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
+  419 documents, 61 amb text, 0 per OCR, **677 pàgines pendents** · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Catllar** (43043) · https://seu-e.cat/ca/web/elcatllar/govern-obert-i-transparencia
   232 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
@@ -2601,7 +3268,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   133 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
   portal: cap secció no declara data d'actualització
 - **Centelles** (08067) · https://seu-e.cat/ca/web/centelles/govern-obert-i-transparencia
-  924 documents, 791 amb text, 70 per OCR, **3935 pàgines pendents** · ordenances-reguladores 203, actes-de-ple 116, convocatories-personal 60, planejament-rpuc 53, convocatories-subvencions 49
+  924 documents, 791 amb text, 70 per OCR, **3829 pàgines pendents** · ordenances-reguladores 203, actes-de-ple 116, convocatories-personal 60, planejament-rpuc 53, convocatories-subvencions 49
   portal: la data més recent és 2026-12-13, però 28 de 69 seccions amb data són d'abans del 2019
 - **Cercs** (08268) · https://seu-e.cat/ca/web/cercs/govern-obert-i-transparencia
   338 documents, 57 amb text, 0 per OCR · planejament-rpuc 57
@@ -2610,7 +3277,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   439 documents, 81 amb text, 0 per OCR · planejament-rpuc 81
   portal: cap secció no declara data d'actualització
 - **Cervelló** (08068) · https://seu-e.cat/ca/web/cervello/govern-obert-i-transparencia
-  338 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
+  338 documents, 46 amb text, 0 per OCR, **654 pàgines pendents** · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Cervera** (25072) · https://seu-e.cat/ca/web/cervera/govern-obert-i-transparencia
   376 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
@@ -2640,13 +3307,13 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   129 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Collbató** (08069) · https://seu-e.cat/ca/web/collbato/govern-obert-i-transparencia
-  350 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
+  350 documents, 53 amb text, 0 per OCR, **973 pàgines pendents** · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Colldejou** (43045) · https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia
   378 documents, 235 amb text, 3 per OCR · actes-de-ple 153, planejament-rpuc 34, pressupost 11, convenis-col-laboracio 9, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 5 de 46 seccions amb data són d'abans del 2019
 - **Collsuspina** (08070) · https://seu-e.cat/ca/web/collsuspina/govern-obert-i-transparencia
-  114 documents, 29 amb text, 0 per OCR · planejament-rpuc 29
+  114 documents, 33 amb text, 0 per OCR, **1063 pàgines pendents** · planejament-rpuc 33
   portal: cap secció no declara data d'actualització
 - **Colomers** (17055) · https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia
   543 documents, 436 amb text, 27 per OCR · actes-de-ple 130, planejament-rpuc 40, pressupost 25, calendaris-padrons 16, ordenances-reguladores 11
@@ -2664,13 +3331,13 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   328 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Copons** (08071) · https://seu-e.cat/ca/web/copons/govern-obert-i-transparencia
-  675 documents, 368 amb text, 45 per OCR, **3085 pàgines pendents** · actes-de-ple 192, planejament-rpuc 57, ordenances-reguladores 27, pressupost 27, calendaris-padrons 23
+  675 documents, 385 amb text, 45 per OCR, **3616 pàgines pendents** · actes-de-ple 192, planejament-rpuc 74, ordenances-reguladores 27, pressupost 27, calendaris-padrons 23
   portal: cap secció no declara data d'actualització
 - **Corbera d'Ebre** (43048) · https://seu-e.cat/ca/web/corberadebre/govern-obert-i-transparencia
   130 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Corbera de Llobregat** (08072) · https://seu-e.cat/ca/web/corberadellobregat/govern-obert-i-transparencia
-  296 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
+  296 documents, 43 amb text, 0 per OCR, **1534 pàgines pendents** · planejament-rpuc 43
   portal: cap secció no declara data d'actualització
 - **Corbins** (25078) · https://seu-e.cat/ca/web/corbins/govern-obert-i-transparencia
   159 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
@@ -2679,7 +3346,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   205 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Cornellà de Llobregat** (08073) · https://seu-e.cat/ca/web/cornella/govern-obert-i-transparencia
-  647 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
+  1294 documents, 286 amb text, 0 per OCR, **1196 pàgines pendents** · planejament-rpuc 143
   portal: cap secció no declara data d'actualització
 - **Cornellà del Terri** (17056) · https://seu-e.cat/ca/web/cornelladelterri/govern-obert-i-transparencia
   282 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
@@ -2697,7 +3364,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   216 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Cubelles** (08074) · https://seu-e.cat/ca/web/cubelles/govern-obert-i-transparencia
-  274 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
+  274 documents, 52 amb text, 0 per OCR, **443 pàgines pendents** · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Cubells** (25079) · https://seu-e.cat/ca/web/cubells/govern-obert-i-transparencia
   258 documents, 178 amb text, 21 per OCR · actes-de-ple 101, planejament-rpuc 36, pressupost 15, calendaris-padrons 13, ordenances-reguladores 6
@@ -2715,7 +3382,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   266 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
   portal: cap secció no declara data d'actualització
 - **Dosrius** (08075) · https://seu-e.cat/ca/web/dosrius/govern-obert-i-transparencia
-  277 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
+  277 documents, 48 amb text, 0 per OCR, **625 pàgines pendents** · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Duesaigües** (43053) · https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia
   301 documents, 202 amb text, 15 per OCR · actes-de-ple 128, planejament-rpuc 34, calendaris-padrons 6
@@ -2724,7 +3391,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   312 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Esparreguera** (08076) · https://seu-e.cat/ca/web/esparreguera/govern-obert-i-transparencia
-  453 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
+  453 documents, 68 amb text, 0 per OCR, **371 pàgines pendents** · planejament-rpuc 68
   portal: cap secció no declara data d'actualització
 - **Espinelves** (17063) · https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia
   330 documents, 272 amb text, 8 per OCR · actes-de-ple 116, planejament-rpuc 54, pressupost 26, ordenances-reguladores 21, calendaris-padrons 17
@@ -2736,7 +3403,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   281 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Esplugues de Llobregat** (08077) · https://seu-e.cat/ca/web/espluguesdellobregat/govern-obert-i-transparencia
-  725 documents, 143 amb text, 0 per OCR · planejament-rpuc 143
+  725 documents, 151 amb text, 0 per OCR, **984 pàgines pendents** · planejament-rpuc 151
   portal: cap secció no declara data d'actualització
 - **Espolla** (17064) · https://seu-e.cat/ca/web/espolla/govern-obert-i-transparencia
   179 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
@@ -2748,7 +3415,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   238 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Espunyola** (08078) · https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia
-  279 documents, 243 amb text, 16 per OCR, **3085 pàgines pendents** · actes-de-ple 84, planejament-rpuc 54, convenis-col-laboracio 29, pressupost 27, calendaris-padrons 22
+  279 documents, 253 amb text, 16 per OCR, **3144 pàgines pendents** · actes-de-ple 84, planejament-rpuc 64, convenis-col-laboracio 29, pressupost 27, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 85 seccions amb data són d'abans del 2019
 - **Esquirol** (08254) · https://seu-e.cat/ca/web/esquirol/govern-obert-i-transparencia
   170 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
@@ -2757,7 +3424,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   175 documents, 119 amb text, 15 per OCR · planejament-rpuc 41, convenis-col-laboracio 23, actes-de-ple 22, pressupost 17, calendaris-padrons 11
   portal: la data més recent és 2026-12-13, però 7 de 35 seccions amb data són d'abans del 2019
 - **Estany** (08079) · https://seu-e.cat/ca/web/estany/govern-obert-i-transparencia
-  112 documents, 28 amb text, 0 per OCR · planejament-rpuc 28
+  112 documents, 28 amb text, 0 per OCR, **447 pàgines pendents** · planejament-rpuc 28
   portal: cap secció no declara data d'actualització
 - **Estaràs** (25085) · https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia
   336 documents, 243 amb text, 53 per OCR · actes-de-ple 116, planejament-rpuc 36, ordenances-reguladores 21, pressupost 17, calendaris-padrons 9
@@ -2787,7 +3454,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   238 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Fígols** (08080) · https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia
-  435 documents, 252 amb text, 17 per OCR, **3097 pàgines pendents** · actes-de-ple 71, planejament-rpuc 57, convenis-col-laboracio 28, pressupost 25, calendaris-padrons 22
+  435 documents, 252 amb text, 17 per OCR, **3645 pàgines pendents** · actes-de-ple 71, planejament-rpuc 57, convenis-col-laboracio 28, pressupost 25, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 84 seccions amb data són d'abans del 2019
 - **Fígols i Alinyà** (25908) · https://seu-e.cat/ca/web/figolsialinya/govern-obert-i-transparencia
   375 documents, 230 amb text, 13 per OCR · actes-de-ple 129, planejament-rpuc 49, convenis-col-laboracio 20, pressupost 16, calendaris-padrons 10
@@ -2799,8 +3466,8 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   519 documents, 39 amb text, 0 per OCR · planejament-rpuc 39
   portal: cap secció no declara data d'actualització
 - **Figuerola del Camp** (43059) · https://seu-e.cat/ca/web/figueroladelcamp/govern-obert-i-transparencia
-  130 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
-  portal: cap secció no declara data d'actualització
+  151 documents, 55 amb text, 3 per OCR · planejament-rpuc 34
+  portal: la data més recent és 2026-12-13, però 13 de 47 seccions amb data són d'abans del 2019
 - **Flaçà** (17067) · https://seu-e.cat/ca/web/flaca/govern-obert-i-transparencia
   93 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
   portal: cap secció no declara data d'actualització
@@ -2811,25 +3478,25 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   82 documents, 39 amb text, 0 per OCR · planejament-rpuc 36
   portal: la data més recent és 2026-12-13, però 11 de 45 seccions amb data són d'abans del 2019
 - **Fogars de la Selva** (08082) · https://seu-e.cat/ca/web/fogarsdelaselva/govern-obert-i-transparencia
-  315 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
+  315 documents, 45 amb text, 0 per OCR, **1202 pàgines pendents** · planejament-rpuc 45
   portal: cap secció no declara data d'actualització
 - **Fogars de Montclús** (08081) · https://seu-e.cat/ca/web/fogarsdemontclus/govern-obert-i-transparencia
-  208 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
+  208 documents, 48 amb text, 0 per OCR, **380 pàgines pendents** · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Foixà** (17068) · https://seu-e.cat/ca/web/foixa/govern-obert-i-transparencia
   420 documents, 241 amb text, 0 per OCR · actes-de-ple 129, planejament-rpuc 40, pressupost 25, calendaris-padrons 21, ordenances-reguladores 10
   portal: la data més recent és 2026-12-13, però 1 de 45 seccions amb data són d'abans del 2019
 - **Folgueroles** (08083) · https://seu-e.cat/ca/web/folgueroles/govern-obert-i-transparencia
-  156 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  156 documents, 62 amb text, 0 per OCR, **399 pàgines pendents** · planejament-rpuc 62
   portal: cap secció no declara data d'actualització
 - **Fondarella** (25093) · https://seu-e.cat/ca/web/fondarella/govern-obert-i-transparencia
   135 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Fonollosa** (08084) · https://seu-e.cat/ca/web/fonollosa/govern-obert-i-transparencia
-  186 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  186 documents, 60 amb text, 0 per OCR, **621 pàgines pendents** · planejament-rpuc 60
   portal: cap secció no declara data d'actualització
 - **Font-rubí** (08085) · https://seu-e.cat/ca/web/font-rubi/govern-obert-i-transparencia
-  250 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
+  250 documents, 57 amb text, 0 per OCR, **561 pàgines pendents** · planejament-rpuc 57
   portal: cap secció no declara data d'actualització
 - **Fontanals de Cerdanya** (17069) · https://seu-e.cat/ca/web/fontanalsdecerdanya/govern-obert-i-transparencia
   636 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
@@ -2856,7 +3523,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   215 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Franqueses del Vallès** (08086) · https://seu-e.cat/ca/web/lesfranquesesdelvalles/govern-obert-i-transparencia
-  184 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
+  184 documents, 47 amb text, 0 per OCR, **671 pàgines pendents** · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Freginals** (43062) · https://seu-e.cat/ca/web/freginals/govern-obert-i-transparencia
   300 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
@@ -2868,13 +3535,13 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   275 documents, 177 amb text, 30 per OCR · actes-de-ple 97, planejament-rpuc 36, pressupost 18, calendaris-padrons 15, ordenances-reguladores 7
   portal: la data més recent és 2026-12-13, però 9 de 39 seccions amb data són d'abans del 2019
 - **Gaià** (08090) · https://seu-e.cat/ca/web/gaia/govern-obert-i-transparencia
-  644 documents, 366 amb text, 25 per OCR, **3085 pàgines pendents** · actes-de-ple 169, planejament-rpuc 57, convenis-col-laboracio 34, pressupost 26, calendaris-padrons 22
+  644 documents, 367 amb text, 25 per OCR, **3459 pàgines pendents** · actes-de-ple 169, planejament-rpuc 58, convenis-col-laboracio 34, pressupost 26, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 0 de 94 seccions amb data són d'abans del 2019
 - **Galera** (43063) · https://seu-e.cat/ca/web/lagalera/govern-obert-i-transparencia
   152 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Gallifa** (08087) · https://seu-e.cat/ca/web/gallifa/govern-obert-i-transparencia
-  372 documents, 243 amb text, 5 per OCR, **3085 pàgines pendents** · actes-de-ple 90, planejament-rpuc 48, pressupost 26, convenis-col-laboracio 24, calendaris-padrons 23
+  372 documents, 250 amb text, 5 per OCR, **3349 pàgines pendents** · actes-de-ple 90, planejament-rpuc 55, pressupost 26, convenis-col-laboracio 24, calendaris-padrons 23
   portal: la data més recent és 2026-12-13, però 0 de 69 seccions amb data són d'abans del 2019
 - **Gandesa** (43064) · https://seu-e.cat/ca/web/gandesa/govern-obert-i-transparencia
   169 documents, 35 amb text, 0 per OCR · planejament-rpuc 35
@@ -2886,7 +3553,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   423 documents, 231 amb text, 12 per OCR · actes-de-ple 137, planejament-rpuc 34, convenis-col-laboracio 13, pressupost 11, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 1 de 44 seccions amb data són d'abans del 2019
 - **Garriga** (08088) · https://seu-e.cat/ca/web/lagarriga/govern-obert-i-transparencia
-  192 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
+  192 documents, 49 amb text, 0 per OCR, **436 pàgines pendents** · planejament-rpuc 49
   portal: cap secció no declara data d'actualització
 - **Garrigàs** (17075) · https://seu-e.cat/ca/web/garrigas/govern-obert-i-transparencia
   188 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
@@ -2898,7 +3565,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   333 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Gavà** (08089) · https://seu-e.cat/ca/web/gava/govern-obert-i-transparencia
-  332 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
+  332 documents, 48 amb text, 0 per OCR, **455 pàgines pendents** · planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Gavet de la Conca** (25098) · https://seu-e.cat/ca/web/gavetdelaconca/govern-obert-i-transparencia
   300 documents, 228 amb text, 21 per OCR · actes-de-ple 135, planejament-rpuc 41, pressupost 18, calendaris-padrons 11, convenis-col-laboracio 8
@@ -3147,7 +3814,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   393 documents, 266 amb text, 18 per OCR · actes-de-ple 139, planejament-rpuc 36, convocatories-personal 31, pressupost 16, calendaris-padrons 14
   portal: la data més recent és 2026-12-13, però 7 de 43 seccions amb data són d'abans del 2019
 - **Malgrat de Mar** (08110) · https://seu-e.cat/ca/web/malgratdemar/govern-obert-i-transparencia
-  317 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
+  317 documents, 67 amb text, 0 per OCR · planejament-rpuc 67
   portal: cap secció no declara data d'actualització
 - **Malla** (08111) · https://seu-e.cat/ca/web/malla/govern-obert-i-transparencia
   379 documents, 271 amb text, 8 per OCR, **3085 pàgines pendents** · actes-de-ple 167, planejament-rpuc 49, calendaris-padrons 22, convenis-col-laboracio 18, ordenances-reguladores 15
@@ -3156,7 +3823,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   323 documents, 74 amb text, 0 per OCR · planejament-rpuc 74
   portal: cap secció no declara data d'actualització
 - **Manresa** (08113) · https://seu-e.cat/ca/web/manresa/govern-obert-i-transparencia
-  707 documents, 104 amb text, 0 per OCR · planejament-rpuc 104
+  707 documents, 121 amb text, 0 per OCR · planejament-rpuc 121
   portal: cap secció no declara data d'actualització
 - **Marçà** (43076) · https://seu-e.cat/ca/web/marca/govern-obert-i-transparencia
   118 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
@@ -3282,7 +3949,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   348 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
   portal: cap secció no declara data d'actualització
 - **Montagut i Oix** (17109) · https://seu-e.cat/ca/web/montagutioix/govern-obert-i-transparencia
-  179 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
+  179 documents, 45 amb text, 0 per OCR · planejament-rpuc 45
   portal: cap secció no declara data d'actualització
 - **Montblanc** (43086) · https://seu-e.cat/ca/web/montblanc/govern-obert-i-transparencia
   297 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
@@ -3324,7 +3991,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   252 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Montmeló** (08135) · https://seu-e.cat/ca/web/montmelo/govern-obert-i-transparencia
-  336 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
+  336 documents, 75 amb text, 0 per OCR · planejament-rpuc 75
   portal: cap secció no declara data d'actualització
 - **Montoliu de Lleida** (25142) · https://seu-e.cat/ca/web/montoliudelleida/govern-obert-i-transparencia
   80 documents, 30 amb text, 0 per OCR · planejament-rpuc 30
@@ -3456,7 +4123,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   197 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Osor** (17116) · https://seu-e.cat/ca/web/osor/govern-obert-i-transparencia
-  139 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
+  139 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Ossó de Sió** (25157) · https://seu-e.cat/ca/web/ossodesio/govern-obert-i-transparencia
   191 documents, 131 amb text, 2 per OCR · actes-de-ple 59, planejament-rpuc 37, pressupost 16, calendaris-padrons 9, convenis-col-laboracio 5
@@ -3486,7 +4153,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   294 documents, 39 amb text, 0 per OCR · planejament-rpuc 39
   portal: cap secció no declara data d'actualització
 - **Palau-solità i Plegamans** (08156) · https://seu-e.cat/ca/web/palau-solitaiplegamans/govern-obert-i-transparencia
-  328 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
+  328 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Pallaresos** (43100) · https://seu-e.cat/ca/web/elspallaresos/govern-obert-i-transparencia
   326 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
@@ -3495,10 +4162,10 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   250 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Palma d'Ebre** (43099) · https://seu-e.cat/ca/web/palmadebre/govern-obert-i-transparencia
-  120 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
-  portal: cap secció no declara data d'actualització
+  255 documents, 172 amb text, 2 per OCR · planejament-rpuc 41
+  portal: la data més recent és 2026-12-13, però 7 de 73 seccions amb data són d'abans del 2019
 - **Palma de Cervelló** (08905) · https://seu-e.cat/ca/web/lapalmadecervello/govern-obert-i-transparencia
-  221 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
+  367 documents, 194 amb text, 38 per OCR · actes-de-ple 146, planejament-rpuc 48
   portal: cap secció no declara data d'actualització
 - **Palol de Revardit** (17123) · https://seu-e.cat/ca/web/palolderevardit/govern-obert-i-transparencia
   240 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
@@ -3513,7 +4180,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   520 documents, 255 amb text, 39 per OCR · actes-de-ple 99, convenis-col-laboracio 39, planejament-rpuc 38, pressupost 27, calendaris-padrons 17
   portal: la data més recent és 2026-12-13, però 3 de 67 seccions amb data són d'abans del 2019
 - **Parets del Vallès** (08159) · https://seu-e.cat/ca/web/paretsdelvalles/govern-obert-i-transparencia
-  312 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
+  312 documents, 75 amb text, 0 per OCR · planejament-rpuc 75
   portal: cap secció no declara data d'actualització
 - **Parlavà** (17126) · https://seu-e.cat/ca/web/parlava/govern-obert-i-transparencia
   222 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
@@ -3546,7 +4213,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   363 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Peramola** (25165) · https://seu-e.cat/ca/web/peramola/govern-obert-i-transparencia
-  416 documents, 270 amb text, 20 per OCR, **9 pàgines pendents** · actes-de-ple 151, planejament-rpuc 48, convenis-col-laboracio 24, pressupost 17, calendaris-padrons 13
+  529 documents, 381 amb text, 22 per OCR, **9 pàgines pendents** · actes-de-ple 151, planejament-rpuc 48, convenis-col-laboracio 24, pressupost 17, calendaris-padrons 13
   portal: la data més recent és 2026-12-13, però 7 de 37 seccions amb data són d'abans del 2019
 - **Perelló** (43104) · https://seu-e.cat/ca/web/elperello/govern-obert-i-transparencia
   231 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
@@ -3558,7 +4225,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   421 documents, 225 amb text, 10 per OCR, **9 pàgines pendents** · actes-de-ple 114, planejament-rpuc 36, pressupost 11, ordenances-reguladores 7, calendaris-padrons 6
   portal: la data més recent és 2026-12-13, però 6 de 63 seccions amb data són d'abans del 2019
 - **Pineda de Mar** (08163) · https://seu-e.cat/ca/web/pinedademar/govern-obert-i-transparencia
-  303 documents, 58 amb text, 0 per OCR · planejament-rpuc 58
+  303 documents, 67 amb text, 0 per OCR · planejament-rpuc 67
   portal: cap secció no declara data d'actualització
 - **Pinell de Brai** (43106) · https://seu-e.cat/ca/web/pinelldebrai/govern-obert-i-transparencia
   195 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
@@ -3576,11 +4243,11 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   170 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Pla del Penedès** (08164) · https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia
-  225 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
-  portal: cap secció no declara data d'actualització
+  942 documents, 607 amb text, 71 per OCR, **3121 pàgines pendents** · actes-de-ple 178, pressupost 160, planejament-rpuc 54, calendaris-padrons 53, ordenances-reguladores 47
+  portal: la data més recent és 2026-12-13, però 0 de 107 seccions amb data són d'abans del 2019
 - **Planes d'Hostoles** (17133) · https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia
-  833 documents, 622 amb text, 16 per OCR · calendaris-padrons 177, pressupost 120, actes-de-ple 115, ordenances-reguladores 83, convenis-col-laboracio 48
-  portal: cap secció no declara data d'actualització
+  1399 documents, 1177 amb text, 56 per OCR · calendaris-padrons 177, pressupost 120, actes-de-ple 115, ordenances-reguladores 83, convenis-col-laboracio 48
+  portal: la data més recent és 2026-12-13, però 5 de 91 seccions amb data són d'abans del 2019
 - **Planoles** (17134) · https://seu-e.cat/ca/web/planoles/govern-obert-i-transparencia
   640 documents, 339 amb text, 16 per OCR · actes-de-ple 165, convenis-col-laboracio 40, planejament-rpuc 38, pressupost 26, ordenances-reguladores 24
   portal: la data més recent és 2026-12-13, però 3 de 44 seccions amb data són d'abans del 2019
@@ -3594,17 +4261,17 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   225 documents, 171 amb text, 3 per OCR · actes-de-ple 88, planejament-rpuc 36, pressupost 18, calendaris-padrons 13, ordenances-reguladores 13
   portal: la data més recent és 2026-12-13, però 10 de 41 seccions amb data són d'abans del 2019
 - **Pobla de Claramunt** (08165) · https://seu-e.cat/ca/web/lapobladeclaramunt/govern-obert-i-transparencia
-  416 documents, 66 amb text, 0 per OCR · planejament-rpuc 66
+  1037 documents, 677 amb text, 7 per OCR, **3344 pàgines pendents** · actes-de-ple 206, pressupost 205, ordenances-reguladores 90, planejament-rpuc 66, calendaris-padrons 62
   portal: cap secció no declara data d'actualització
 - **Pobla de Lillet** (08166) · https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia
-  806 documents, 632 amb text, 50 per OCR, **3162 pàgines pendents** · pressupost 144, actes-de-ple 92, convocatories-personal 77, ordenances-reguladores 74, resultats-personal 64
-  portal: cap secció no declara data d'actualització
+  843 documents, 665 amb text, 50 per OCR, **3162 pàgines pendents** · pressupost 144, actes-de-ple 92, convocatories-personal 77, ordenances-reguladores 74, resultats-personal 64
+  portal: la data més recent és 2026-12-13, però 1 de 79 seccions amb data són d'abans del 2019
 - **Pobla de Mafumet** (43109) · https://seu-e.cat/ca/web/lapoblademafumet/govern-obert-i-transparencia
   165 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Pobla de Massaluca** (43110) · https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia
-  136 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
-  portal: cap secció no declara data d'actualització
+  162 documents, 63 amb text, 1 per OCR · planejament-rpuc 38
+  portal: la data més recent és 2026-12-13, però 11 de 73 seccions amb data són d'abans del 2019
 - **Pobla de Montornès** (43111) · https://seu-e.cat/ca/web/poblademontornes/govern-obert-i-transparencia
   393 documents, 33 amb text, 0 per OCR · planejament-rpuc 33
   portal: cap secció no declara data d'actualització
@@ -3696,7 +4363,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   312 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Preses** (17139) · https://seu-e.cat/ca/web/lespreses/govern-obert-i-transparencia
-  439 documents, 316 amb text, 0 per OCR · actes-de-ple 135, calendaris-padrons 126, planejament-rpuc 42, ordenances-fiscals 9, estatuts 4
+  1117 documents, 617 amb text, 10 per OCR · actes-de-ple 135, calendaris-padrons 126, pressupost 100, convenis-col-laboracio 84, ordenances-reguladores 73
   portal: cap secció no declara data d'actualització
 - **Prullans** (25179) · https://seu-e.cat/ca/web/prullans/govern-obert-i-transparencia
   740 documents, 205 amb text, 26 per OCR · actes-de-ple 100, planejament-rpuc 46, pressupost 17, calendaris-padrons 15, ordenances-reguladores 11
@@ -3726,7 +4393,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   317 documents, 255 amb text, 38 per OCR, **3085 pàgines pendents** · actes-de-ple 135, planejament-rpuc 51, pressupost 24, calendaris-padrons 22, ordenances-reguladores 10
   portal: la data més recent és 2026-12-13, però 0 de 107 seccions amb data són d'abans del 2019
 - **Quar** (08177) · https://seu-e.cat/ca/web/laquar/govern-obert-i-transparencia
-  243 documents, 175 amb text, 14 per OCR, **3081 pàgines pendents** · planejament-rpuc 51, convenis-col-laboracio 26, ordenances-reguladores 25, pressupost 23, calendaris-padrons 22
+  243 documents, 177 amb text, 14 per OCR, **3081 pàgines pendents** · planejament-rpuc 53, convenis-col-laboracio 26, ordenances-reguladores 25, pressupost 23, calendaris-padrons 22
   portal: la data més recent és 2026-12-13, però 1 de 80 seccions amb data són d'abans del 2019
 - **Quart** (17142) · https://seu-e.cat/ca/web/quart/govern-obert-i-transparencia
   172 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
@@ -3738,7 +4405,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   125 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Rabós** (17143) · https://seu-e.cat/ca/web/rabos/govern-obert-i-transparencia
-  229 documents, 111 amb text, 0 per OCR · planejament-rpuc 40, pressupost 25, ordenances-reguladores 24, calendaris-padrons 20, convenis-col-laboracio 2
+  229 documents, 115 amb text, 0 per OCR · planejament-rpuc 44, pressupost 25, ordenances-reguladores 24, calendaris-padrons 20, convenis-col-laboracio 2
   portal: la data més recent és 2026-12-13, però 1 de 32 seccions amb data són d'abans del 2019
 - **Rajadell** (08178) · https://seu-e.cat/ca/web/rajadell/govern-obert-i-transparencia
   244 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
@@ -3816,7 +4483,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   183 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
   portal: cap secció no declara data d'actualització
 - **Riumors** (17151) · https://seu-e.cat/ca/web/riumors/govern-obert-i-transparencia
-  239 documents, 117 amb text, 1 per OCR · planejament-rpuc 40, pressupost 23, calendaris-padrons 18, ordenances-reguladores 15, actes-de-ple 14
+  239 documents, 121 amb text, 1 per OCR · planejament-rpuc 44, pressupost 23, calendaris-padrons 18, ordenances-reguladores 15, actes-de-ple 14
   portal: la data més recent és 2026-12-13, però 2 de 33 seccions amb data són d'abans del 2019
 - **Roca del Vallès** (08181) · https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia
   335 documents, 64 amb text, 0 per OCR · planejament-rpuc 64
@@ -3873,13 +4540,13 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   221 documents, 44 amb text, 0 per OCR · planejament-rpuc 44
   portal: la data més recent és 2026-12-13, però 1 de 35 seccions amb data són d'abans del 2019
 - **Sallent** (08191) · https://seu-e.cat/ca/web/sallent/govern-obert-i-transparencia
-  536 documents, 75 amb text, 0 per OCR · planejament-rpuc 75
+  536 documents, 92 amb text, 0 per OCR · planejament-rpuc 92
   portal: cap secció no declara data d'actualització
 - **Salomó** (43135) · https://seu-e.cat/ca/web/salomo/govern-obert-i-transparencia
   147 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Salou** (43905) · https://seu-e.cat/ca/web/salou/govern-obert-i-transparencia
-  432 documents, 38 amb text, 0 per OCR · planejament-rpuc 38
+  432 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Salt** (17155) · https://seu-e.cat/ca/web/salt/govern-obert-i-transparencia
   240 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
@@ -3927,10 +4594,10 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   250 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Sant Climent Sescebes** (17158) · https://seu-e.cat/ca/web/santclimentsescebes/govern-obert-i-transparencia
-  195 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
+  195 documents, 42 amb text, 0 per OCR · planejament-rpuc 42
   portal: cap secció no declara data d'actualització
 - **Sant Cugat del Vallès** (08205) · https://seu-e.cat/ca/web/santcugatdelvalles/govern-obert-i-transparencia
-  542 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
+  542 documents, 65 amb text, 0 per OCR · planejament-rpuc 65
   portal: cap secció no declara data d'actualització
 - **Sant Cugat Sesgarrigues** (08206) · https://seu-e.cat/ca/web/santcugatsesgarrigues/govern-obert-i-transparencia
   288 documents, 54 amb text, 0 per OCR · planejament-rpuc 54
@@ -4035,7 +4702,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   309 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Sant Llorenç d'Hortons** (08222) · https://seu-e.cat/ca/web/santllorencdhortons/govern-obert-i-transparencia
-  332 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
+  332 documents, 63 amb text, 0 per OCR · planejament-rpuc 63
   portal: cap secció no declara data d'actualització
 - **Sant Llorenç de la Muga** (17171) · https://seu-e.cat/ca/web/santllorencdelamuga/govern-obert-i-transparencia
   815 documents, 639 amb text, 13 per OCR · actes-de-ple 171, planejament-rpuc 40, pressupost 25, calendaris-padrons 18, convocatories-personal 16
@@ -4074,7 +4741,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   415 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Sant Miquel de Campmajor** (17174) · https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia
-  236 documents, 40 amb text, 0 per OCR · planejament-rpuc 38
+  236 documents, 44 amb text, 0 per OCR · planejament-rpuc 42
   portal: la data més recent és 2026-12-13, però 0 de 73 seccions amb data són d'abans del 2019
 - **Sant Miquel de Fluvià** (17175) · https://seu-e.cat/ca/web/santmiqueldefluvia/govern-obert-i-transparencia
   169 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
@@ -4092,7 +4759,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   205 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Sant Pere de Torelló** (08233) · https://seu-e.cat/ca/web/santperedetorello/govern-obert-i-transparencia
-  196 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  196 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Sant Pere de Vilamajor** (08234) · https://seu-e.cat/ca/web/santperedevilamajor/govern-obert-i-transparencia
   254 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
@@ -4215,7 +4882,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   324 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
   portal: cap secció no declara data d'actualització
 - **Santpedor** (08192) · https://seu-e.cat/ca/web/santpedor/govern-obert-i-transparencia
-  482 documents, 77 amb text, 0 per OCR · planejament-rpuc 77
+  482 documents, 94 amb text, 0 per OCR · planejament-rpuc 94
   portal: cap secció no declara data d'actualització
 - **Sarral** (43142) · https://seu-e.cat/ca/web/sarral/govern-obert-i-transparencia
   182 documents, 32 amb text, 0 per OCR · planejament-rpuc 32
@@ -4281,7 +4948,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   145 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Sils** (17193) · https://seu-e.cat/ca/web/sils/govern-obert-i-transparencia
-  283 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
+  283 documents, 37 amb text, 0 per OCR · planejament-rpuc 37
   portal: cap secció no declara data d'actualització
 - **Sitges** (08270) · https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia
   489 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
@@ -4326,7 +4993,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   425 documents, 55 amb text, 0 per OCR · planejament-rpuc 55
   portal: cap secció no declara data d'actualització
 - **Susqueda** (17194) · https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia
-  573 documents, 442 amb text, 33 per OCR · actes-de-ple 120, planejament-rpuc 38, ordenances-reguladores 29, pressupost 26, calendaris-padrons 19
+  573 documents, 446 amb text, 33 per OCR · actes-de-ple 120, planejament-rpuc 42, ordenances-reguladores 29, pressupost 26, calendaris-padrons 19
   portal: la data més recent és 2026-12-13, però 2 de 99 seccions amb data són d'abans del 2019
 - **Tagamanent** (08276) · https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia
   543 documents, 354 amb text, 3 per OCR, **2838 pàgines pendents** · actes-de-ple 171, planejament-rpuc 48, ordenances-reguladores 37, pressupost 25, calendaris-padrons 22
@@ -4398,7 +5065,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   678 documents, 483 amb text, 2 per OCR · actes-de-ple 196, planejament-rpuc 36, ordenances-reguladores 35, convocatories-personal 22, pressupost 16
   portal: la data més recent és 2026-12-13, però 5 de 41 seccions amb data són d'abans del 2019
 - **Tordera** (08284) · https://seu-e.cat/ca/web/tordera/govern-obert-i-transparencia
-  300 documents, 52 amb text, 0 per OCR · planejament-rpuc 52
+  300 documents, 61 amb text, 0 per OCR · planejament-rpuc 61
   portal: cap secció no declara data d'actualització
 - **Torelló** (08285) · https://seu-e.cat/ca/web/torello/govern-obert-i-transparencia
   268 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
@@ -4413,7 +5080,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   183 documents, 47 amb text, 0 per OCR · planejament-rpuc 47
   portal: cap secció no declara data d'actualització
 - **Torre de Claramunt** (08286) · https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia
-  354 documents, 62 amb text, 0 per OCR · planejament-rpuc 62
+  437 documents, 145 amb text, 0 per OCR · actes-de-ple 83, planejament-rpuc 62
   portal: cap secció no declara data d'actualització
 - **Torre de Fontaubella** (43151) · https://seu-e.cat/ca/web/latorredefontaubella/govern-obert-i-transparencia
   341 documents, 196 amb text, 4 per OCR, **4 pàgines pendents** · actes-de-ple 119, planejament-rpuc 34, pressupost 11, calendaris-padrons 6, convenis-col-laboracio 3
@@ -4479,7 +5146,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   485 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Tremp** (25234) · https://seu-e.cat/ca/web/ajuntamentdetremp/govern-obert-i-transparencia
-  195 documents, 49 amb text, 0 per OCR · planejament-rpuc 49
+  195 documents, 50 amb text, 0 per OCR · planejament-rpuc 50
   portal: cap secció no declara data d'actualització
 - **Ullà** (17204) · https://seu-e.cat/ca/web/ulla/govern-obert-i-transparencia
   178 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
@@ -4557,7 +5224,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   219 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Valls** (43161) · https://seu-e.cat/ca/web/valls/govern-obert-i-transparencia
-  320 documents, 80 amb text, 0 per OCR · planejament-rpuc 80
+  320 documents, 81 amb text, 0 per OCR · planejament-rpuc 81
   portal: cap secció no declara data d'actualització
 - **Valls d'Aguilar** (25906) · https://seu-e.cat/ca/web/lesvallsdaguilar/govern-obert-i-transparencia
   241 documents, 93 amb text, 31 per OCR · planejament-rpuc 45
@@ -4590,7 +5257,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   213 documents, 34 amb text, 0 per OCR · planejament-rpuc 34
   portal: cap secció no declara data d'actualització
 - **Vic** (08298) · https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia
-  290 documents, 78 amb text, 0 per OCR · planejament-rpuc 78
+  290 documents, 79 amb text, 0 per OCR · planejament-rpuc 79
   portal: cap secció no declara data d'actualització
 - **Vidrà** (17212) · https://seu-e.cat/ca/web/vidra/govern-obert-i-transparencia
   488 documents, 411 amb text, 12 per OCR · actes-de-ple 189, planejament-rpuc 51, calendaris-padrons 25, pressupost 25, convenis-col-laboracio 12
@@ -4623,7 +5290,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   250 documents, 36 amb text, 0 per OCR · planejament-rpuc 36
   portal: cap secció no declara data d'actualització
 - **Vilada** (08299) · https://seu-e.cat/ca/web/vilada/govern-obert-i-transparencia
-  118 documents, 51 amb text, 0 per OCR · planejament-rpuc 51
+  118 documents, 53 amb text, 0 per OCR · planejament-rpuc 53
   portal: cap secció no declara data d'actualització
 - **Viladamat** (17217) · https://seu-e.cat/ca/web/viladamat/govern-obert-i-transparencia
   165 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
@@ -4656,7 +5323,7 @@ El detall complet és a `dades/<tipus>/<slug>/_index.json`.
   235 documents, 40 amb text, 0 per OCR · planejament-rpuc 40
   portal: cap secció no declara data d'actualització
 - **Vilalba dels Arcs** (43175) · https://seu-e.cat/ca/web/vilalbadelsarcs/govern-obert-i-transparencia
-  156 documents, 41 amb text, 0 per OCR · planejament-rpuc 41
+  156 documents, 46 amb text, 0 per OCR · planejament-rpuc 46
   portal: cap secció no declara data d'actualització
 - **Vilalba Sasserra** (08306) · https://seu-e.cat/ca/web/vilalbasasserra/govern-obert-i-transparencia
   181 documents, 48 amb text, 0 per OCR · planejament-rpuc 48
