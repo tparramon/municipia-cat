@@ -1029,3 +1029,27 @@ qualsevol lector que no passi per `reflueix()` —el MCP, per exemple— veu les
 files com a paràgrafs. Si algun dia molesta, es pot fer la unió al `publica` i
 desar el text pla ja unit, però llavors el fitxer versionat deixa de ser la
 transcripció literal del PDF.
+
+## 45. Una fitxa oficial enllaçada no omple una secció
+
+**El problema.** Els resums anuals d'ordenances fiscals del dataset de l'AOC no
+porten el text: porten la data de publicació, si és vigent i un enllaç a la
+fitxa del CIDO. `indexa-web` els comptava com a documents de la secció, i
+seccions que només tenien aquests enllaços sortien com a `amb-dades`. És la
+mateixa trampa que la plantilla del portal i el peu de contacte: una secció que
+només assenyala on és la informació no és una secció transcrita. Eren 170
+seccions de 170 municipis diferents, gairebé sempre les ordenances fiscals
+d'ajuntaments petits, que així guanyaven un punt de cobertura sense tenir-ne cap
+document.
+
+**Decisió.** Un document `extern` (una fitxa oficial, no un text) es continua
+llistant a la secció —el ciutadà hi ha de poder anar— però no compta per a
+`amb-dades`. El recompte del capçal de la secció ja separa les dues coses
+(«2 documents · 0 amb text»), i el resum del municipi només suma el que té
+text. Per a comptar, un document ha de tenir `estat: extret`, `publicada` o
+`duplicat`, i no ser `extern`.
+
+**Cost de canviar-ho.** La cobertura de 170 municipis baixa (una secció de 135
+cadascun) i la dels municipis petits és la que més ho nota, que és exactament on
+la xifra era més enganyosa. Si algun dia es transcriu el contingut de les fitxes
+del CIDO, aquests documents deixaran de ser `extern` i comptaran sols.

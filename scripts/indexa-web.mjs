@@ -445,7 +445,14 @@ for (const [ine, dadesMunicipi] of municipis) {
               if (tipus.id === 'planejament-rpuc') delete net.pdf
               if (net.ruta) totalDocs += 1
               documents.push(net)
-              if (net.estat === 'extret' || net.estat === 'publicada' || net.extern) {
+              // Una fitxa oficial enllacada no és informació transcrita: es
+              // llista (perquè el ciutadà hi ha d'anar) però no omple la
+              // secció. És el cas dels resums anuals d'ordenances fiscals,
+              // que apunten al CIDO sense portar el text.
+              if (
+                !net.extern &&
+                (net.estat === 'extret' || net.estat === 'publicada' || net.estat === 'duplicat')
+              ) {
                 nDocuments += 1
                 if (tipus.id === 'planejament-rpuc') nDocumentsRpuc += 1
               }

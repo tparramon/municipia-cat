@@ -31,19 +31,19 @@ cada ajuntament, i no per embellir la cobertura.
 
 ## Cobertura (13 de desembre de 2026)
 
-- **277** municipis amb el portal ingerit.
-- **246** tenen alguna pàgina amb text i data; **234** tenen data pròpia.
-- **3.390** seccions amb data, de les quals **2.481** són pròpies.
-- **31** municipis no tenen cap data perquè no tenen cap pàgina amb text: el
+- **281** municipis amb el portal ingerit.
+- **249** tenen alguna pàgina amb text i data; **237** tenen data pròpia.
+- **3.509** seccions amb data, de les quals **2.564** són pròpies.
+- **32** municipis no tenen cap data perquè no tenen cap pàgina amb text: el
   portal els dona buit (Cistella, Fontanilles, Gombrèn, Juià, Madremanya…).
   No és una fallada d'extracció; és el que hi ha.
 - Els documents dels tipus (actes, decrets, contractes, ordenances…) tenen
-  data al **100%** de les 54.564 entrades transcrites. Les 4.300 entrades
+  data al **100%** de les 56.544 entrades transcrites. Les 4.300 entrades
   sense data són del planejament (RPUC), on la data la dona el registre i no
   sempre hi és.
 
-Any de l'última actualització pròpia: 107 municipis el 2026, 30 el 2025, 19 el
-2024, 12 el 2023 i 66 abans del 2023 (24 encara són al 2016). La corba surt de
+Any de l'última actualització pròpia: 109 municipis el 2026, 30 el 2025, 19 el
+2024, 13 el 2023 i 66 abans del 2023 (24 encara són al 2016). La corba surt de
 `manteniment.per_any` d'`estadistiques.json`.
 
 ## Què vol dir «omplert»
@@ -53,8 +53,12 @@ quan la pàgina té text propi (`amb-pagina`). **No** compta quan la pàgina nom
 porta una frase de plantilla, un enllaç a un altre lloc o el peu de contacte que
 el portal repeteix a totes les seccions: aquests casos són `pagina-buida` amb el
 seu `motiu` (vegeu la decisió 39). Amb aquest criteri, cap municipi passa del
-67% i la mitjana és del 23,5%: el 90% de cobertura que ensenyaven alguns
-portals era, en bona part, plantilla.
+67% i la mitjana és del 23,1%: el 90% de cobertura que ensenyaven alguns
+portals era, en bona part, plantilla i enllaços.
+
+Tampoc no compta una fitxa oficial enllacada que no hem transcrit (les
+ordenances fiscals que només apunten al CIDO): es llista a la secció, però no
+omple res (decisió 45). Són 170 seccions, gairebé totes d'ajuntaments petits.
 
 Es pot comprovar al corpus: de les 3.418 pàgines en estat `extret`, cap no és
 només un enllaç ni una referència segons `portal.es_nomes_un_enllac` i
