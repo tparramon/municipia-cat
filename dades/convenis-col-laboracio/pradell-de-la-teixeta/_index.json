@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "43115",
+  "nom": "Pradell de la Teixeta",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "http://www.pradelldelateixeta.cat",
+  "slug_portal": "pradelldelateixeta"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/pradelldelateixeta/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 39,
+  "ocr": 3
+ },
+ "documents": [
+  {
+   "id": "CVL-2021-5b3110",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Pradell de la Teixeta.",
+   "data": "2021-08-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4411/2021_11_4411_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4411/2021_11_4411_0.pdf",
+   "fitxer": "documents/CVL-2021-5b3110.md",
+   "pagines": 11,
+   "paraules": 5053,
+   "sha256": "95a1f3729d0ff2dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2021-ed0714",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Priorat i l'Ajuntament de Pradell de la Teixeta en matèria de serveis socials, altres programes relatius al benestar social i polítiques d'igualtat.",
+   "data": "2021-04-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4103/2021_11_4103_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4103/2021_11_4103_0.pdf",
+   "fitxer": "documents/CVL-2021-ed0714.md",
+   "pagines": 19,
+   "paraules": 8755,
+   "sha256": "99a4696329f9b55f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "19 de 19 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2017-782e1f",
+   "titol": "Conveni marc col·laboració per l'assistència tècnica en l'àmbit urbanístic entre el Consell Comarcal del Priorat i l'Ajuntament de Pradell de la Teixeta.",
+   "data": "2017-09-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0174/2017_11_0174_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0174/2017_11_0174_0.pdf",
+   "fitxer": "documents/CVL-2017-782e1f.md",
+   "pagines": 6,
+   "paraules": 3173,
+   "sha256": "81f93f1972d38e09",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3"
+  },
+  {
+   "id": "CVL-2017-84b3e9",
+   "titol": "Contracte de cessió de comodat fons documental de l'Ajuntament de Pradell de la Teixeta entre el Departament de Cultura de la Generalitat de Catalunya, el Consell Comarcal del Priorat i l'Ajuntament de Pradell de la Teixeta.",
+   "data": "2017-04-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0039/2017_5_0039_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0039/2017_5_0039_0.pdf",
+   "fitxer": "documents/CVL-2017-84b3e9.md",
+   "pagines": 3,
+   "paraules": 1343,
+   "sha256": "4bc41d81c7435003",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  }
+ ]
+}
