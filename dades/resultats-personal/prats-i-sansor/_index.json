@@ -1,0 +1,102 @@
+{
+ "municipi": {
+  "ine": "25175",
+  "nom": "Prats i Sansor",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "http://pratssansor.ddl.net",
+  "slug_portal": "pratsisansor"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/pratsisansor/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2026-215efc",
+   "titol": "2 places de Personal de suport al servei administratiu i al Centre Cívic. Projecte Formatiu Brigada Estiu Jove 2026",
+   "data": "2026-07-06",
+   "url": "https://cido.diba.cat/oposicions/21588659",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/91/20269103770.pdf",
+   "fitxer": "documents/RP-2026-215efc.md",
+   "pagines": 8,
+   "paraules": 3184,
+   "sha256": "48a74951623a971e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2025-25485f",
+   "titol": "1 plaça de Personal de suport del servei de brigada municipal i administració. Brigada Estiu Jove 2025",
+   "data": "2025-07-22",
+   "url": "https://cido.diba.cat/oposicions/19446917",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/91/20259103868.pdf",
+   "fitxer": "documents/RP-2025-25485f.md",
+   "pagines": 8,
+   "paraules": 3203,
+   "sha256": "735498f254426e66",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-fc8c60",
+   "titol": "1 plaça de Personal de suport del servei de brigada municipal i administració. Brigada Jove Estiu 2024",
+   "data": "2024-06-20",
+   "url": "https://cido.diba.cat/oposicions/17413598",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/120/202412005104.pdf",
+   "fitxer": "documents/RP-2024-fc8c60.md",
+   "pagines": 1,
+   "paraules": 158,
+   "sha256": "0752529625cca5c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2024-296cd4",
+   "titol": "1 plaça de Personal de suport al Centre Cívic. Brigada Jove Estiu 2024",
+   "data": "2024-06-20",
+   "url": "https://cido.diba.cat/oposicions/17413607",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/120/202412005104.pdf",
+   "fitxer": "documents/RP-2024-296cd4.md",
+   "pagines": 1,
+   "paraules": 158,
+   "sha256": "0752529625cca5c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}
