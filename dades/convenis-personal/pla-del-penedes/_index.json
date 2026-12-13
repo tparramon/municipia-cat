@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08164",
+  "nom": "Pla del Penedès",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "http://www.elpladelpenedes.cat",
+  "slug_portal": "elpladelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2010-eba753",
+   "titol": "Ajuntament del Pla del Penedès, empleats públics",
+   "data": "2010-04-30",
+   "url": "https://cido.diba.cat/convenis_collectius/15748",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_04_20100430_BOPB_20100430_060_067.pdf",
+   "fitxer": "documents/CV-2010-eba753.md",
+   "pagines": 8,
+   "paraules": 11081,
+   "sha256": "72fdc02e812046af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

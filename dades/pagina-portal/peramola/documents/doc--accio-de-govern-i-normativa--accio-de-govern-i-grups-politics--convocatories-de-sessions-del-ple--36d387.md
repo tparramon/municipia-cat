@@ -1,0 +1,71 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--36d387"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25165"
+titol: "Anunci_PLN-2025-6"
+url: "https://seu-e.cat/documents/1708067/0/Anunci_PLN-2025-6/d2ffe6fe-5730-4d3a-bd8d-28915dbfa863"
+data: "2025-07-28"
+pdf: "https://seu-e.cat/documents/1708067/0/Anunci_PLN-2025-6/d2ffe6fe-5730-4d3a-bd8d-28915dbfa863"
+pagines: 2
+paraules: 259
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+### **Ajuntament de Peramola** 
+
+# ANUNCI 
+
+**Expedient núm. Òrgan col·legiat** PLN/2025/6 El Ple 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+
+**Data i hora:** 
+
+28 / de juliol / 2025 a les 21:30 
+
+## **Lloc:** 
+
+Sala de Plens de l'Ajuntament 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS. 
+
+2.  EXPEDIENT 138/2024: APROVACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE LA DIPUTACIÓ DE LLEIDA I L’AJUNTAMENT DE PERAMOLA, PER AL TRASPÀS DE TITULARITAT DE LA CARRETERA LOCAL LV- 5118B – TRAVESSERA URBANA DE PERAMOLA. 
+
+3.  EXPEDIENT 145/2025: ADHESIÓ, SI ESCAU, AL CONVENI PER AL SERVEI D’ ASSESSORIA JURÍDICA ALS AJUNTAMENTS I AL CONSELL COMARCAL DE L’ALT URGELL. 
+
+4.  EXPEDIENT 147/2025: CONVENIS PER ALS CONSULTORIS LOCALS. 
+
+5.  EXPEDIENT 149/2025: CLUB DE FUTBOL PERAMOLA – SOL·LICITUD DE SUBVENCIÓ TEMPORADA 2024-2025. 
+
+## **B) ACTIVITAT DE CONTROL**
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Peramola** 
+
+
+6.  EXPEDIENT 111/2025: MOCIÓ PRESENTADA PEL GRUP MUNICIPAL COMPROMÍS PER PERAMOLA-CANDIDATURA DE PROGRÈS (CXP-CP) - MOCIÓ PER A LA REALITZACIÓ DE MESURES DELS NIVELLS D’AMONÍAC AL TERME MUNICIPAL DE PERAMOLA. 
+
+7.  EXPEDIENT 119/2025: MOCIÓ PRESENTADA PEL GRUP MUNICIPAL UNITS PEL MUNICIPI – COALICIÓ MUNICIPAL – COMPROMÍS MUNICIPAL (CM) DE SUPORT AL CORRELLENGUA 2025. 
+
+8.  EXPEDIENT 118/2025: MOCIÓ PRESENTADA PEL GRUP MUNICIPAL UNITS PEL MUNICIPI – COALICIÓ MUNICIPAL – COMPROMÍS MUNICIPAL (CM) – MOCIÓ PETICIÓ PER CONVERTIR LA COMISSARIA DE LA VIA LAIETANA DE BARCELONA EN UN CENTRE DE MEMÒRIA HISTÒRICA. 
+
+9.  DONAR COMPTE DELS DECRETS D'ALCALDIA. 
+
+## **C) PRECS I PREGUNTES** 
+
+10.  PRECS I PREGUNTES. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

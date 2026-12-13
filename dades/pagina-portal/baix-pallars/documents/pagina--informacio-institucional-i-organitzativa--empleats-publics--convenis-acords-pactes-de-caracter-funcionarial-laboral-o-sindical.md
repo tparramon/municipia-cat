@@ -1,0 +1,84 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+municipi: "25039"
+titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
+url: "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+data: "2026-12-04"
+font_ens: "https://treball.gencat.cat"
+pagines: 1
+paraules: 309
+extraccio: "html"
+motor: "3"
+---
+- [Descarrega CONVENI CCPS SERVEIS DE VIABILITAT HIVERNAL 11122017](https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+SERVEIS+DE+VIABILITAT+HIVERNAL+11122017/d9201fc7-797f-41a8-9fcf-8488629f909f)
+
+- [Descarrega CONVENI CCPS SERVEIS SOCIALS 01122017](https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+SERVEIS+SOCIALS+01122017/b244d907-6751-4d58-b9aa-0f81daa78b7a)
+
+- [Descarrega CONVENI PROTECTORA ANIMALS 02102018.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+PROTECTORA+ANIMALS+02102018.pdf/f1564044-33f5-44f6-9a5f-3a0b5cf43796)
+
+- [Descarrega conveni col·laboració Consell i Ajuntament](https://seu-e.cat/documents/1578882/8983413/conveni+col%C2%B7laboraci%C3%B3+Consell+i+Ajuntament/7812be6c-cd8d-4438-83c1-9da979c5df64)
+
+- [Descarrega 01 04 003 004 2015 CONVENI ASSOC CULT LA BARGA DE BAEN.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+003+004+2015+CONVENI+ASSOC+CULT+LA+BARGA+DE+BAEN.pdf/eef1f14f-9e54-462c-85fa-c1fc1c1dbd7f)
+
+- [Descarrega 01 04 004 005 2015 CLAUSULA ADDICIONAL GERRI DE LA SAL 2018 05062018.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+004+005+2015+CLAUSULA+ADDICIONAL+GERRI+DE+LA+SAL+2018+05062018.pdf/27ae9556-9b10-4317-a344-cced576119f6)
+
+- [Descarrega 01 04 004 005 2015 CONVENI CATSALUT GERRI DE LA SAL 01102014.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+004+005+2015+CONVENI+CATSALUT+GERRI+DE+LA+SAL+01102014.pdf/3e5f3e4a-b702-43d7-9ec9-7b92a2f3c543)
+
+- [Descarrega 01 04 004 005 2015 CONVENI CATSALUT MONTCORTES 01102014.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+004+005+2015+CONVENI+CATSALUT+MONTCORTES+01102014.pdf/3969eaf3-e5a7-4567-a6c1-cd5348ba0605)
+
+- [Descarrega 01 04 004 005 2015 CONVENI CATSALUT PERAMEA 01102014.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+004+005+2015+CONVENI+CATSALUT+PERAMEA+01102014.pdf/fa4a7b4e-daed-4284-9290-2fd159949438)
+
+- [Descarrega 01 04 004 006 2016 PLA COMARCAL POLITIQUES DONES 2016_2020 18122015.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+004+006+2016+PLA+COMARCAL+POLITIQUES+DONES+2016_2020+18122015.pdf/2ed94b8c-c5e2-49e8-ae7c-434c3fcd1d53)
+
+- [Descarrega 01 04 004 007 2015 ANUNCI CABRA ENSALVATGIDA RNCB 11042018.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+004+007+2015+ANUNCI+CABRA+ENSALVATGIDA+RNCB+11042018.pdf/bf08a76c-7486-4b1f-85ec-c0873f57ece3)
+
+- [Descarrega 01 04 004 007 2016 CONVENI CARNET JOVE 18072016.pdf](https://seu-e.cat/documents/1578882/8983413/01+04+004+007+2016+CONVENI+CARNET+JOVE+18072016.pdf/1d46c2ae-ff38-4ff6-bf77-b28c37340ecf)
+
+- [Descarrega ACORD CONDICIONS EMPLEATS PUBLICS 09032015.pdf](https://seu-e.cat/documents/1578882/8983413/ACORD+CONDICIONS+EMPLEATS+PUBLICS+09032015.pdf/a0364018-a089-4590-8b76-b27677949772)
+
+- [Descarrega ACORD MODIFICAT CONDICIONS EMPLEATS PUBLICS 20062018.pdf](https://seu-e.cat/documents/1578882/8983413/ACORD+MODIFICAT+CONDICIONS+EMPLEATS+PUBLICS+20062018.pdf/6c3319a3-e30b-4a47-b7e7-5305b609d8d6)
+
+- [Descarrega ADDENDA CONVENI CCPS SERVEIS SOCIALS 01122017.pdf](https://seu-e.cat/documents/1578882/8983413/ADDENDA+CONVENI+CCPS+SERVEIS+SOCIALS+01122017.pdf/261153bb-e129-4518-b2c8-eab9d9cd04aa)
+
+- [Descarrega CONVENI CCPS SERVEI VIABILITAT HIVERNAL 2018-2019.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+SERVEI+VIABILITAT+HIVERNAL+2018-2019.pdf/ee3cc2fd-1b7d-4f18-948e-b545a8f6501b)
+
+- [Descarrega CONVENI CCPS SERVEI VIABILITAT HIVERNAL.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+SERVEI+VIABILITAT+HIVERNAL.pdf/9a2e1167-4000-4fff-a3c8-edb6ea6f4dda)
+
+- [Descarrega CONVENI DE GESTIO FORESTAL SIGNAT 27032017.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+DE+GESTIO+FORESTAL+SIGNAT+27032017.pdf/27713611-3d6e-4543-9483-a0deba544f24)
+
+- [Descarrega CONVENI EN MATÈRIA DE SERVEIS SOCIALS I ALTRES 16092016.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+EN+MAT%C3%88RIA+DE+SERVEIS+SOCIALS+I+ALTRES+16092016.pdf/08c8eda0-9c52-40e8-8eab-d70852f26b6b)
+
+- [Descarrega CONVENI MARC INTEROPERABILITAT ADM CATALANES.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+MARC+INTEROPERABILITAT+ADM+CATALANES.pdf/9e5cc292-fd8c-4fa2-bd6f-b91fd79332ff)
+
+- [Descarrega CONVENI PROGRAMA TREBALL I FORMACIÓ SIGNAT PARTS 22022017.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+PROGRAMA+TREBALL+I+FORMACI%C3%93+SIGNAT+PARTS+22022017.pdf/c6cebfc9-919c-4aaa-b889-f7ba7a701fcd)
+
+- [Descarrega CONVENI RUTA TURISTICA ELECTRIFICACIO PALLARS 20122018.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+RUTA+TURISTICA+ELECTRIFICACIO+PALLARS+20122018.pdf/4deadee5-bdd1-4acd-b91e-20104503e344)
+
+- [Descarrega CONVENI SERVEIS SOCIALS.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+SERVEIS+SOCIALS.pdf/32036b04-3006-467f-930f-957b2f56952b)
+
+- [Descarrega CONVENI XARXA CAMINS I SERVEI VIABILITAT HIVERNAL 30122016.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+XARXA+CAMINS+I+SERVEI+VIABILITAT+HIVERNAL+30122016.pdf/3503b081-0862-44e4-9f86-d73ffd166542)
+
+- [Descarrega PLA VIABILITAT HIVERNAL 2017_18 23102017.pdf](https://seu-e.cat/documents/1578882/8983413/PLA+VIABILITAT+HIVERNAL+2017_18+23102017.pdf/4595dab9-5688-4deb-825a-eb77cec74700)
+
+- [Descarrega CONVENI CCPS SERVEIS SOCIALS 07122018.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+SERVEIS+SOCIALS+07122018.pdf/e3c7d0c4-41df-4acc-8e26-baceb6c52f91)
+
+- [Descarrega CONVENI SERVEIS SOCIALS 2019.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+SERVEIS+SOCIALS+2019.pdf/136c371d-9b6e-410c-946d-d59e97aae249)
+
+- [Descarrega CONVENI PLA HIVERNAL 2019_20.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+PLA+HIVERNAL+2019_20.pdf/9a3bf01d-1e88-49b2-9fe9-56ecdb77a49d)
+
+- [Descarrega Conveni Programa Arrelament Ajuntament Baix Pallars-Consell Comarcal Pallars So](https://seu-e.cat/documents/1578882/8983413/Conveni+Programa+Arrelament+Ajuntament+Baix+Pallars-Consell+Comarcal+Pallars+So/f8029ea6-7761-4e44-9e4e-467b72152a86)
+
+- [Descarrega CONVENI GEOPARC FEDER - BAIX PALLARS](https://seu-e.cat/documents/1578882/8983413/CONVENI+GEOPARC+FEDER+-+BAIX+PALLARS/332cf51f-c584-4eec-90d7-af33bf60ddde)
+
+- [Descarrega XARXA CAMINS I PLA HIVERNABILITAT 27082020](https://seu-e.cat/documents/1578882/8983413/XARXA+CAMINS+I+PLA+HIVERNABILITAT+27082020/58c83e02-4bc4-4a9c-80df-5a249cbb3927)
+
+- [Descarrega CONVENI GESTIO FORESTAL](https://seu-e.cat/documents/1578882/8983413/CONVENI+GESTIO+FORESTAL/2edc0316-acc2-48d3-9897-45d4d8d93538)
+
+- [Descarrega CONVENI SERVEIS SOCIALS 2019.pdf](https://seu-e.cat/documents/1578882/8983413/CONVENI+SERVEIS+SOCIALS+2019.pdf/136c371d-9b6e-410c-946d-d59e97aae249)
+
+- [Descarrega CONVENI COOPERACIO MUNICIPAL COVID 20112020](https://seu-e.cat/documents/1578882/8983413/CONVENI+COOPERACIO+MUNICIPAL+COVID+20112020/335f9678-d7c4-448b-9c70-635a9e76cabd)
+
+- [Descarrega CONVENI CCPS XARXA CAMINS I PLA HIVERNAL 2021_24 SIGNAT](https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+XARXA+CAMINS+I+PLA+HIVERNAL+2021_24+SIGNAT/593810f4-1783-42e4-9cdc-6fdce92954f9)

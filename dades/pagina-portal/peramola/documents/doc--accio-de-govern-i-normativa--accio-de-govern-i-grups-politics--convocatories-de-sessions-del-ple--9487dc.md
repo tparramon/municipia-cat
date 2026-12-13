@@ -1,0 +1,93 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9487dc"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25165"
+titol: "25112019SO"
+url: "https://seu-e.cat/documents/1708067/0/25112019SO/fc1233b1-0326-489e-bfbc-296875770cac"
+data: "2019-11-25"
+pdf: "https://seu-e.cat/documents/1708067/0/25112019SO/fc1233b1-0326-489e-bfbc-296875770cac"
+pagines: 2
+paraules: 582
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE PERAMOLA 
+
+# **ANUNCI** 
+
+## **<u>CONVOCATÒRIA DE SESSIÓ</u>** 
+
+D’acord amb el que s’estableix en la normativa vigent, es fa públic que per aquesta Alcaldia s’ha convocat SESSIÓ PÚBLICA a celebrar en la Sala de Sessions de la Casa Consistorial, en l’hora i data indicats i amb subjecció a l’Ordre del Dia que s’expressa: 
+
+|Classe de Sessió :.......................................................................................ORDINÀRIA|
+|---|
+|Data de la Sessió:....................................................................25 de novembre de 2019|
+|Hora de celebració enprimera convocatòria:.........................................................21:30|
+
+
+## **<u>ORDRE DEL DIA</u>** 
+
+**1.- APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS.** 
+
+**2.- APROVACIÓ, SI ESCAU, DE L’ACTUALITZACIÓ DELS IMPORTS DE L’ADDENDA PEL 2019 DEL CONVENI PEL SERVEI D’URBANISME COMARCAL.** 
+
+**3.- APROVACIÓ, SI ESCAU, DEL CONVENI PER A L’EXECUCIÓ DE L’ACTUACIÓ DE IMPULSA ENERGIA. MILLORA DE L’EFICIÈNCIA ENERGÈTICA I GESTIÓ DE L’ENLLUMENAT I EDIFICIS PÚBLICS A L’ALT URGELL.** 
+
+**4.- APROVACIÓ, SI ESCAU, DEL CONVENI PER IMPLEMENTAR LA COLꞏLABORACIÓ DIRECTA DEL CONSELL COMARCAL DE L’ALT URGELL EN L’EXERCICI DE COMPETÈNCIES PER A L’EXECUCIÓ DE MESURES DEL PACTE D’ESTAT EN MATÈRIA DE VIOLÈNCIA DE GÈNERE I ADHESIÓ AL PROJECTE D’ACTUACIONS DE LA COMARCA EN RELACIÓ A LES TRANSFERÈNCIES REBUDES PER L’AJUNTAMENT DES DE L’ADMINISTRACIÓ DE L’ESTAT.** 
+
+**5.- APROVACIÓ, SI S’ESCAU, DE LES APORTACIONS DELS MEMBRES DEL CONSORCI SEGRE RIALB PER A L’ANUALITAT 2020.** 
+
+**6.- ASSOCIACIÓ FESTIVA I CULTURAL DE TRAGÓ – SOLꞏLICITUD SUBVENCIÓ EXTRA “V PREMI GUILLEM DE BELIBASTA”.** 
+
+**7.- RATIFICACIÓ DEL DECRET DE L’ALCALDIA NÚM. 107/2019, DE SOLꞏLICITUD AL DEPARTAMENT DE PRESIDÈNCIA DE SUBVENCIONS DEL PLA ÚNIC D’OBRES I SERVEIS DE CATALUNYA PER AL PERÍODE 2020-2024.** 
+
+**8.- TRANSMISSIÓ LLICÈNCIA MUNICIPAL DE TAXI NÚM. 1 DE L'AJUNTAMENT DE PERAMOLA.** 
+
+**9.- MOCIONS PRESENTADES PEL GRUP MUNICIPAL UNITS PEL MUNICIPI – ACORD MUNICIPAL (UPM-AM).** 
+
+**9.1.- EXPEDIENT 49/2019: MOCIÓ DE SUPORT DE LA LLIBERTAT D'EXPRESSIÓ A INTERNET I CONTRA LA POLÍTICA REPRESSIVA DE L'ESTAT ESPANYOL A LA XARXA.** 
+
+**9.2.- EXPEDIENT 50/2019: MOCIÓ PER AL RECONEIXEMENT FORMAL I EL FOMENT DE L'ASSOCIACIONISME A CATALUNYA.**
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DE PERAMOLA 
+
+# **ANUNCI** 
+
+**10.- MOCIONS PRESENTADES PEL GRUP MUNICIPAL COMPROMÍS PER PERAMOLACANDIDATURA DE PROGRÈS (CXP-CP).** 
+
+**10.1.- EXPEDIENT 48/2019: MOCIÓ A FAVOR DEL RETORN AL DIÀLEG POLÍTIC I L'ENTESA DINS EL MARC LEGAL DE L'ESTATUT I LA CONSTITUCIÓ.** 
+
+**10.2.- EXPEDIENT 51/2019: MOCIÓ PER LA DIFUSIÓ DELS PLENARIS DE L'AJUNTAMENT DE PERAMOLA.** 
+
+**10.3.- EXPEDIENT 52/2019: MOCIÓ CAMINS PÚBLICS.** 
+
+**10.4.- EXPEDIENT 53/2019: MOCIÓ EN RELACIÓ A L’ARQUITECTE MUNICIPAL DE PERAMOLA.** 
+
+**11.- LLICÈNCIES I COMUNICACIONS D’OBRES I D’ACTIVITATS.** 
+
+**11.1.- EXP. 28/2019: VIVEROS DEL SEGRE, SL. POLÍGON 4 PARCELꞏLA 40. PERAMOLA.** 
+
+**11.2.- EXP. 32/2019: JOAN BASTÉ PELAYO. CA L’ASTRER. PERAMOLA. 11.3.- EXP. 39/2019: CARME FORNÉS FIOL. CAL MESTRET. PERAMOLA.** 
+
+**12.- DONAR COMPTE DELS DECRETS DE L’ALCALDIA.** 
+
+**13.- FACTURES I PAGAMENTS.** 
+
+**14.- PRECS I PREGUNTES.** 
+
+La qual cosa es fa pública per a general coneixement. 
+
+Peramola, 20 de novembre de 2019 
+
+L’alcaldessa 
+
+GEMMA ORRIT Firmado digitalmente por GEMMA ORRIT CAPDEVILA - DNI 53395666Q (SIG) Nombre de reconocimiento (DN): c=ES, CAPDEVILA - o=Ajuntament de Peramola, 2.5.4.97=VATES-P2520600D, ou=Treballador públic de nivell alt de signatura, sn=ORRIT CAPDEVILA - DNI DNI 53395666Q 53395666Q, givenName=GEMMA, serialNumber=IDCES-53395666Q, cn=GEMMA ORRIT CAPDEVILA - DNI 53395666Q (SIG) Fecha: 2019.11.20 17:56:45 +01'00' (SIG) 
+
+Gemma Orrit Capdevila
+

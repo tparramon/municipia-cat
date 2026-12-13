@@ -1,0 +1,65 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--15a4fe"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17133"
+titol: "201222 Junta Govern Local"
+url: "https://www.seu-e.cat/documents/1455031/11364829/201222+Junta+Govern+Local/e4389d53-2b9a-43ff-a583-1b029dd65887"
+pdf: "https://www.seu-e.cat/documents/1455031/11364829/201222+Junta+Govern+Local/e4389d53-2b9a-43ff-a583-1b029dd65887"
+pagines: 2
+paraules: 411
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+# **_<mark>JUNTA DE GOVERN LOCAL ORDINÀRIA</mark>_** **_<u><mark>22 de desembre de 2020</mark></u>_** 
+
+A les 21 hores  del dimarts 22 de desembre de 2020, es constitueix en sessió presencial ordinària la Junta de Govern Local de l’Ajuntament de les Planes d’Hostoles, en el despatx de l’Alcaldia de la Casa de la Vila, prèviament  convocats per avui a la mateixa hora i oberta en el fòrum telemàtic a les 8 del matí, restant oberta fins demà a les 12 del migdia. 
+
+Aquesta sessió ordinària es desenvoluparà a l’empara del que estableix l’article 18, en relació a l’article 13, de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, en el sentit que les sessions del òrgans col·legiats es poden efectuar de forma presencial, a distància o mixta, en intervencions successives i amb uns límits temporals marcats pel president. 
+
+La present sessió de la Junta de Govern Local la presideix: 
+
+**El Batlle Eduard Llorà i Cullet** , del grup municipal de JxCat de les Planes d’Hostoles 
+
+Els **regidors** següents: 
+
+|**M. Àngels Serra i Badosa**|**JxCat**|
+|---|---|
+|**Marc Puig i Bosch**|**JxCat**|
+|**Joan Soler i Serarols**|**JxCat**|
+|**Josep Arnau i Arnau**|**JxCat**|
+|**Joaquima Bosch i Rodríguez**|**JxCat**|
+|**Marc Portillo i Sau**|**JxCat**|
+|**Aleix Homs i Monteis**|**JxCat**|
+|**Albert Guàrdia i Guix**|**JxCat**|
+
+
+# Assistits per mi, la **Secretari-Interventor: Isidre Llucià i Sabarich** 
+
+L’objecte d’aquesta sessió ordinària és la de tractar els diversos assumptes ordinaris i de tràmit que han tingut entrada o s’han produït des de la darrera sessió. 
+
+Oberta la sessió per la presidència, una vegada comprovada l’existència de quòrum d’assistència necessari es procedeix a tractar els punts de l’Ordre del dia següent: 
+
+**<u>1. APROVACIÓ DE LES ACTES ANTERIORS</u>** 
+
+**<u>2. SOL·LICITUD DELS PROGRAMES DEL CATÀLEG DE SERVEIS DE DIPSALUT 2021.</u>** 
+
+**<u>3. ADQUISICIÓ D'HABITATGES DESTINATS A POLÍTIQUES SOCIALS</u>** 
+
+**<u>4. REFORMA D'HABITATGES DESTINATS A POLÍTIQUES SOCIALS 5. SOL·LICITUD DE SUBVENCIÓ. ENTITATS.</u>** 
+
+**<u>6. SOL·LICITUD DE SUBVENCIÓ. ENTITATS</u>** 
+
+**<u>7. CONVENI  ENTRE EL CONSELL COMARCAL DE LA GARROTXA I L’AJUNTAMENT DE LES PLANES D’ HOSTOLES PER COL.LABORAR EN EL DESPLEGAMENT UN PROGRAMA INTEGRAL DE REHABILITACIÓ ENERGÈTICA D’HABITATGES AL MUNICIPI.</u>** 
+
+**<u>8. RODATGE GORGS</u>**
+
+<!-- pàgina 2 -->
+
+**<u>9. xxx</u>** 
+
+<u>10.</u> **<u>FACTURES</u>**
+

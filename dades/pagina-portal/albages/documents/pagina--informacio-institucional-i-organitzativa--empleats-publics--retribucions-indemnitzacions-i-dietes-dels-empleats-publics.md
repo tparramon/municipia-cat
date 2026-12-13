@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/informacio-i
 data: "2016-10-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 277
+paraules: 284
 extraccio: "html"
 motor: "3"
 ---
@@ -66,6 +66,8 @@ Sou brut anual (14 pagues): 5.004,16 euros
 Seguretat Social: 1.613,73 euros
 
 TOTAL COST: 6.618,89 EUROS
+
+RETRIBUCIONS, INDEMNITZACIONS I DIETES DELS EMPLEATS PÚBLICS
 
 RETRIBUCIONS
 

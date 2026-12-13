@@ -1,0 +1,75 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2632a0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25165"
+titol: "Anunci_PLE_30092024"
+url: "https://seu-e.cat/documents/1708067/0/Anunci_PLE_30092024/c4185924-0b86-4b1f-83ac-1b5bd8e04292"
+data: "2024-09-30"
+pdf: "https://seu-e.cat/documents/1708067/0/Anunci_PLE_30092024/c4185924-0b86-4b1f-83ac-1b5bd8e04292"
+pagines: 2
+paraules: 245
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+### **Ajuntament de Peramola** 
+
+# ANUNCI 
+
+|**Expedient núm.**<br>PLN/2024/6|**Òrgan col·legiat**<br>El Ple|
+|---|---|
+
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+
+**Data i hora:** 
+
+30 / de setembre / 2024 a les 21:30 
+
+## **Lloc:** 
+
+Sala de Plens de l'Ajuntament 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR. 
+
+2.  EXPEDIENT 190/2024: ASSOCIACIÓ CULTURAL I FESTIVA JOVENT DE PERAMOLA – SOL·LICITUD SUBVENCIÓ FESTA MAJOR 2024. 
+
+3.  EXPEDIENT 194/2024: APROVACIÓ, SI ESCAU, DEL CONVENI PER AL MANTENIMENT DEL PROJECTE “CAMINA PIRINEUS” XARXA DE SENDERS A LA CARTA, L' EINA DEPOSICIONAMENT ECOTURÍSTIC DE L' ALT URGELL. 
+
+4.  EXPEDIENT 228/2024: APROVACIÓ DE L'EXPEDIENT D'ADQUISICIÓ DIRECTA DE BÉ PER SER DESTINAT A MAGATZEM MUNICIPAL, I D'APROVACIÓ DEL PLEC DE CLÀUSULES ADMINISTRATIVES PARTICULARS. 
+
+5.  EXPEDIENT 229/2024: DELEGACIÓ DE FACULTATS BANCÀRIES. 
+
+6.  EXPEDIENT 214/2024: CONCERTACIÓ D’UNA OPERACIÓ DE TRESORERIA, EN LA MODALITAT DE PRÉSTEC A CURT TERMINI. 
+
+7.  APROVACIÓ DE FACTURES. 
+
+## **B) ACTIVITAT DE CONTROL**
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Peramola** 
+
+
+8.  EXPEDIENT 208/2024: MOCIÓ PRESENTADA PEL GRUP MUNICIPAL COMPROMÍS PER PERAMOLA-CANDIDATURA DE PROGRÈS (CXP-CP) SOBRE LA SITUACIÓ DE LES DONES AFGANES. 
+
+9.  EXPEDIENT 209/2024: MOCIÓ PRESENTADA PEL GRUP MUNICIPAL COMPROMÍS PER PERAMOLA-CANDIDATURA DE PROGRÈS (CXP-CP) SOBRE INSTAL·LACIÓ D’ UN PUNT D’AIGUA A “LA PENELLA”. 
+
+10.  DONAR COMPTE DELS DECRETS DE L'ALCALDIA. 
+
+## **C) PRECS I PREGUNTES** 
+
+11.  PRECS I PREGUNTES. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

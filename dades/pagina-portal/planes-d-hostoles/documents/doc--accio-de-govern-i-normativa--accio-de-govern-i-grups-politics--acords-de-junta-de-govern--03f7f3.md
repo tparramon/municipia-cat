@@ -1,0 +1,57 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03f7f3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17133"
+titol: "200707 Junta Govern Local"
+url: "https://www.seu-e.cat/documents/1455031/11364829/200707+Junta+Govern+Local/01c4b61d-4ea2-404b-b137-7f07cfab049a"
+pdf: "https://www.seu-e.cat/documents/1455031/11364829/200707+Junta+Govern+Local/01c4b61d-4ea2-404b-b137-7f07cfab049a"
+pagines: 1
+paraules: 376
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+# **_<mark>JUNTA DE GOVERN LOCAL ORDINÀRIA 7 de juliol  de 2020</mark>_** 
+
+A les 21 hores  del dimarts 7 de juliol de 2020, no es constitueix en sessió presencial ordinària la Junta de Govern Local de l’Ajuntament de les Planes d’Hostoles, i es celebra de forma telemàtica de les sessions del òrgans col·legiats de l’Ajuntament de les Planes d’ Hostoles en virtud del Reial Decret 463/2020 de 14 de març, pel qual es declara l’estat d’alarma per a la gestió de la situació de crisi sanitària ocasionada pel COVID-19 estableix una sèrie de restriccions a la mobilitat de les persones indicant que únicament podran circular per les vies públiques en determinades situacions. 
+
+Aquesta sessió ordinària es desenvoluparà a l’empara del que estableix l’article 18, en relació a l’article 13, de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, en el sentit que les sessions del òrgans col·legiats es poden efectuar de forma presencial, a distància o mixta, en intervencions successives i amb uns límits temporals marcats pel president. 
+
+La present sessió de la Junta de Govern Local la presideix: 
+
+**El Batlle Eduard Llorà i Cullet** , del grup municipal de JxCat de les Planes d’Hostoles 
+
+Els **regidors** següents: 
+
+|**M. Àngels Serra i Badosa**|**JxCat**|
+|---|---|
+|**Marc Puig i Bosch**|**JxCat**|
+|**Joan Soler i Serarols**|**JxCat**|
+|**Josep Arnau i Arnau**|**JxCat**|
+|<br>**Joaquima Bosch i Rodríguez**|**JxCat**|
+|**Marc Portillo i Sau**|**JxCat**|
+|**Aleix Homs i Monteis**|**JxCat**|
+|**Albert Guàrdia i Guix**|**JxCat**|
+
+
+# Assistits per mi, la **Secretari-Interventor: Isidre Llucià i Sabarich** 
+
+L’objecte d’aquesta sessió ordinària és la de tractar els diversos assumptes ordinaris i de tràmit que han tingut entrada o s’han produït des de la darrera sessió. 
+
+Oberta la sessió per la presidència, una vegada comprovada l’existència de quòrum d’assistència necessari es procedeix a tractar els punts de l’Ordre del dia següent: 
+
+**<u>1. APROVACIÓ DE LES ACTES ANTERIORS</u>** 
+
+**<u>2. xxx / FLECA LA CARRETERA</u>** 
+
+**<u>3. COMPENSACIONS CÀRRECS ELECTES</u>** 
+
+**<u>4. SUBVENCIÓ Pm08 PROGRAMA SIGUES TU</u>** 
+
+**<u>5. CONTRACTACIONS VARIES</u>** 
+
+**<u>6. RELACIÓ DE FACTURES</u>**
+

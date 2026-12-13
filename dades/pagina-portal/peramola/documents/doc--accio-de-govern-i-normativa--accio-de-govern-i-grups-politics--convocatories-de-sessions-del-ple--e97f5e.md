@@ -1,0 +1,73 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e97f5e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25165"
+titol: "ANUNCI 25072022SO"
+url: "https://seu-e.cat/documents/1708067/0/ANUNCI+25072022SO/39d6f910-70eb-43ed-8c81-25c88aa02108"
+data: "2022-07-25"
+pdf: "https://seu-e.cat/documents/1708067/0/ANUNCI+25072022SO/39d6f910-70eb-43ed-8c81-25c88aa02108"
+pagines: 2
+paraules: 539
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE PERAMOLA 
+
+# **ANUNCI** 
+
+## **<u>CONVOCATÒRIA DE SESSIÓ</u>** 
+
+D’acord amb el que s’estableix en la normativa vigent, es fa públic que per aquesta Alcaldia s’ha convocat SESSIÓ PÚBLICA a celebrar en la Sala de Sessions de la Casa Consistorial, en l’hora i data indicats i amb subjecció a l’Ordre del Dia que s’expressa: 
+
+Classe de Sessió :.......................................................................................................ORDINÀRIA Data de la Sessió:...........................................................................DILLUNS, 25 de juliol de 2022 Hora de celebració en primera convocatòria:.........................................................................21:30 
+
+## **<u>ORDRE DEL DIA</u>** 
+
+### **1.- APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR.** 
+
+- **2.- RATIFICACIÓ DEL DECRET DE L’ALCALDIA NÚM. 81/2022, APROVACIÓ DEL PROJECTE DE L’OBRA MUNICIPAL ORDINÀRIA TITULADA «PROJECTE BÀSIC I EXECUTIU D’AMPLIACIÓ DE L’ESCOLA DE PERAMOLA».** 
+
+**3.- RATIFICACIÓ DEL DECRET DE L’ALCALDIA NÚM. 82/2022, D’INICI DE L’EXPEDIENT DE CONTRACTACIÓ DE LES OBRES «PROJECTE BÀSIC I EXECUTIU D’AMPLIACIÓ DE L’ESCOLA DE PERAMOLA».** 
+
+**4.- RATIFICACIÓ DEL DECRET DE L’ALCALDIA NÚM. 88/2022, D’ADJUDICACIÓ DEL CONTRACTE MENOR PER A L’EXECUCIÓ DE LES OBRES «PROJECTE BÀSIC I EXECUTIU D’AMPLIACIÓ DE L’ESCOLA DE PERAMOLA».** 
+
+**5.- APROVACIÓ PRÈVIA DEL PROJECTE D’ACTUACIÓ ESPECÍFICA CONSISTENT EN LA “CREACIÓ D’UN CENTRE D’ACOLLIDA I DINAMITZACIÓ DE L’ESCALADA I ELS ESPORTS DE MUNTANYA MITJANA” (EXPEDIENT CTU NÚM: RN: 2022 / 077526 / P).** 
+
+**6.- APROVACIÓ INICIAL DEL PROJECTE DE L’OBRA «CREACIÓN DE UN CENTRO DE ACOGIDA Y DINAMIZACIÓN DE LA ESCALADA Y DEPORTES DE MEDIA MONTAÑA EN PERAMOLA».** 
+
+**7.- APROVACIÓ, SI S’ESCAU, DE L’ADDENDA AL CONVENI DE COLꞏLABORACIÓ ENTRE L’AJUNTAMENT D’OLIANA I L'AJUNTAMENT DE PERAMOLA PER A LES OBRES DE REHABILITACIÓ ESTRUCTURAL DE LA PASSARELꞏLA DE TRÀNSIT RODAT SOBRE EL RIU SEGRE ENTRE ELS TERMES MUNICIPALS DE PERAMOLA I D’OLIANA.** 
+
+**8.- CLUB DE FUTBOL PERAMOLA – SOLꞏLICITUD DE SUBVENCIÓ TEMPORADA 20212022.** 
+
+**9.- BASTONERS I GRUPS DE DANSES DE PERAMOLA – SOLꞏLICITUD DE SUBVENCIÓ PEL PROJECTE: 2022- EXPORTEM EL BALL DE BASTONS A TERRES HONGARESES AMB ELS BASTONERS DE RAJADELL. FESTIVAL INTERNACIONAL SUMMER BUDAFEST.**
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DE PERAMOLA 
+
+# **ANUNCI** 
+
+**10.- APROVACIÓ, SI S’ESCAU, DEL CONVENI DE COLꞏLABORACIÓ ENTRE L’AGÈNCIA DE CIBERSEGURETAT DE CATALUNYA I LES ENTITATS LOCALS QUE S’ADHEREIXIN. 11.- MOCIONS PRESENTADES PEL GRUP MUNICIPAL UNITS PEL MUNICIPI – ACORD MUNICIPAL (UPM-AM).** 
+
+**11.1.-EXPEDIENT 29/2022: MOCIÓ DE SUPORT ALS JUTGES DE PAU.** 
+
+**12.- MOCIONS PRESENTADES PEL GRUP MUNICIPAL COMPROMÍS PER PERAMOLACANDIDATURA DE PROGRÈS (CXP-CP).** 
+
+**12.1.- EXPEDIENT 32/2022: MOCIÓN SOBRE LA PROMOCIÓN ECONÓMICA EN LA ZONA SUR DE L'ALT URGELL AFECTADA POR EL INCENDIO DEL 19 DE JUNIO DE 2022.** 
+
+**13.-DONAR COMPTE DELS DECRETS DE L’ALCALDIA.** 
+
+**14.- FACTURES I PAGAMENTS.** 
+
+### **15.- PRECS I PREGUNTES.** 
+
+La qual cosa es fa pública per a general coneixement. 
+
+Peramola, 20 de juliol de 2022 
+
+L’alcaldessa Firmado digitalmente por GEMMA ORRIT GEMMA ORRIT CAPDEVILA - DNI 53395666Q (SIG) Nombre de reconocimiento (DN): c=ES, o=Ajuntament de Peramola, CAPDEVILA - 2.5.4.97=VATES-P2520600D, ou=Treballador públic de nivell alt de signatura, sn=ORRIT CAPDEVILA - DNI DNI 53395666Q 53395666Q, givenName=GEMMA, serialNumber=IDCES-53395666Q, cn=GEMMA ORRIT CAPDEVILA - DNI (SIG) 53395666Q (SIG) Fecha: 2022.07.20 18:18:15 +02'00' Gemma Orrit Capdevila
+

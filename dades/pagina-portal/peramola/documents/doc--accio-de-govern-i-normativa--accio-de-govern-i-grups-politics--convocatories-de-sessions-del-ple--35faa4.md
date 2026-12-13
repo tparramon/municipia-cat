@@ -1,0 +1,71 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--35faa4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25165"
+titol: "Anunci_ple_26-05-2025-SO"
+url: "https://seu-e.cat/documents/1708067/0/Anunci_ple_26-05-2025-SO/4d9b4b9b-5b6a-437a-a8df-398c8e2f44a0"
+data: "2025-05-26"
+pdf: "https://seu-e.cat/documents/1708067/0/Anunci_ple_26-05-2025-SO/4d9b4b9b-5b6a-437a-a8df-398c8e2f44a0"
+pagines: 2
+paraules: 253
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+### **Ajuntament de Peramola** 
+
+# ANUNCI 
+
+**Expedient núm. Òrgan col·legiat** PLN/2025/4 El Ple 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+
+**Data i hora:** 
+
+26 / de maig / 2025 a les 21:30 
+
+## **Lloc:** 
+
+Sala de Plens de l'Ajuntament 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS. 
+
+2.  EXPEDIENT 94/2025: SOL·LICITUD DE COMPENSACIÓ ECONÒMICA A FAVOR DE L’AJUNTAMENT DE PERAMOLA PERQUÈ ABONI RETRIBUCIONS A DETERMINATS CÀRRECS ELECTES LOCALS, CONVOCATÒRIA DE 2025, I DETERMINACIÓ DE LES PERSONES ELECTES BENEFICIÀRIES DE DITA COMPENSACIÓ. 
+
+3.  EXPEDIENT 100/2024: ASS D'INICIATIVES POPULARS I TURISME DEL MUNICIPI DE PERAMOLA - SOL·LICITUD DE SUBVENCIÓ PER UNA TROBADA GEGANTERA EN EL MARC DE LA FESTA MAJOR. 
+
+4.  EXPEDIENT 103/2024: QUOTA ANUAL DE L’ASSOCIACIÓ PARC GEOLÒGIC I MINER DELS CONTRAFORTS DEL PIRINEU. 
+
+5.  EXPEDIENT 106/2024: CONVENI DE COL·LABORACIÓ AMB LA CAMPANYA DE DISTRIBUCIÓ DE BÚSTIES PER A LA PREVENCIÓ DE VIOLÈNCIES MASCLISTES EN L’AMBIT DEL PROJECTE “TAMBÉ ÉS COSA MEVA”. 
+
+6.  EXPEDIENT 107/2025: APROVACIÓ INICIAL DEL PROJECTE DE L’OBRA «CONSTRUCCIÓ D’UN ACCÉS AL REFUGI DEL “CAPCARRER” DE TRAGÓ».
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Peramola** 
+
+
+7.  FACTURES I PAGAMENTS. 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+8.  EXPEDIENT 95/2025: MOCIÓ PRESENTADA PEL GRUP MUNICIPAL COMPROMÍS PER PERAMOLA-CANDIDATURA DE PROGRÈS (CXP-CP) - MOCIÓ EN DEFENSA DE LA UNIÓ EUROPEA I ELS SEUS VALORS. 
+
+9.  DONAR COMPTE DELS DECRETS DE L'ALCALDIA. 
+
+## **C) PRECS I PREGUNTES** 
+
+10.  PRECS I PREGUNTES. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+
