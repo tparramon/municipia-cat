@@ -174,10 +174,12 @@ Serveixen de plantilla per als altres.
 
 ## Cobertura i límits
 
-- **Cobertura actual.** 947 municipis al directori; 241 tenen `_municipi.yaml` de
-  portal i 130 tenen `_index.json` (2026-12-13). El graf comença amb tres fitxers i creix
-  amb la ingesta. No cal esperar a tenir el portal ingerit per escriure'l: el
-  graf pot dir "base: cataleg" i encara no tenir documents.
+- **Cobertura actual.** 947 municipis al directori; **283** tenen
+  `dades/<tipus>/<municipi>/_municipi.yaml` i **275** tenen `_index.json` de
+  portal (2026-12-13), a més del planejament del RPUC, que és a tots. El graf
+  comença amb sis fitxers i creix amb la ingesta. No cal esperar a tenir el
+  portal ingerit per escriure'l: el graf pot dir «base: catàleg» i encara no
+  tenir documents.
 - **El directori no és el graf.** `urls-municipis.json` té 947 files amb `portal`,
   `web`, `dogc`, `bop` i `extra`, però cap `portal_verificat` a `true` i cap
   `revisat`. És la llavor per omplir nodes, no la resposta.

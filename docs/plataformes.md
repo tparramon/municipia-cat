@@ -44,11 +44,11 @@ de scrapers a escriure és el nombre de files de la taula, no 947.
 
 El cens no s'ha tancat, però la pràctica ja ha respost la pregunta principal:
 
-- **La plataforma de l'AOC (seu-e) cobreix la major part del país.** 263
+- **La plataforma de l'AOC (seu-e) cobreix la major part del país.** Uns 270
   municipis s'han ingerit amb la mateixa canonada —l'API CKAN de dades obertes
   i les 135 pàgines del portal—, sense cap scraper per municipi. El `CODI_ENS`
   és l'única cosa que canvia.
-- **El que no és al portal és a la web municipal.** Set municipis tenen ja graf
+- **El que no és al portal és a la web municipal.** Cinc municipis tenen ja graf
   de fonts propi (`dades/portals/`) amb arengades `dataset`, `enllac-manual`,
   `crawl-web` i `wayback`. Les arengades `crawl-web` són el que cobreix els
   ajuntaments que pengen els PDFs a la seva web de sempre.
