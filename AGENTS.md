@@ -76,7 +76,8 @@ dades/
     ooff/, anuncis/, exercicis/   en el cas de les ordenances fiscals
 ```
 
-Els tipus surten de `ingest/municipia/cataleg.py` (dataset de l'AOC → tipus) i
+Els tipus surten de `ingest/municipia/cataleg.py` (al repositori d'operació:
+dataset de l'AOC → tipus) i
 el nom visible de `NOMS_TIPUS` a `web/src/lib/tipus.js`, que comparteixen
 l'índex, les estadístiques i la web. Els tipus de mode
 `taula` (pressupost, plantilla, càrrecs) no tenen documents: tenen files.
@@ -99,7 +100,7 @@ Regles:
 7. **Un dataset pot alimentar dues seccions**, però només amb filtres declarats
    al catàleg (`TIPUS_PER_SECCIO`): si el filtre no hi és, la taula menteix.
 8. **El motor d'extracció té versió.** `MOTOR` a `ingest/municipia/extraccio.py`
-   s'apuja quan canvia el parser; la sincronització torna a processar el que ja
+   (a ops) s'apuja quan canvia el parser; la sincronització torna a processar el que ja
    tenia text. Si no canvia el resultat, no es toca (estalvia hores de CI).
 
 ### Estats d'una posicio
@@ -348,6 +349,26 @@ node scripts/rpuc.mjs --repara-propis                            # si canvia esM
 document amb el `.md` que ja és al disc, llegint-ne la capçalera per saber
 quantes pàgines i paraules té. Sempre que s'atura i es reprèn el crawler, es
 torna a passar.
+
+### Què cal per fer l'OCR
+
+La segona onada no és Node pur: `scripts/rpuc-ocr.py` (a ops) necessita tres
+coses, i si en falta una el text surt malament o no surt.
+
+- **Tesseract amb català.** `brew install tesseract tesseract-lang` i
+  `tesseract --list-langs | grep cat`. Sense el paquet de llengües el català es
+  llegeix com si fos anglès i els accents es perden.
+- **PyMuPDF al venv de la ingesta.** `rpuc.mjs` crida
+  `ingest/.venv/bin/python`, no el `python3` del sistema: si surt
+  `No module named 'pymupdf'`, és que s'ha cridat el Python equivocat.
+- **Paciència.** 300 dpi i `--psm 3` costen uns 5-6 segons per pàgina; un PDF
+  de 100 pàgines escanejades és uns deu minuts d'un sol worker. Per això
+  existeixen `--max-pagines`, `--limit` i l'ordre per pàgines ascendents.
+
+`--propis` i `--compartits` no poden transcriure el mateix fitxer alhora: si
+`--compartits` deixa un compartit com a `sense-text` mentre l'OCR n'ha escrit el
+text, guanya el buit. Mentre el crawler de compartits treballa, l'OCR va amb
+`--propis`; quan acaba, `--religa` i després la resta amb `--ocr --tots`.
 
 L'índex derivat de la web **no desa cap URL del RPUC**: `pdfDe(doc)` i
 `fontDe(doc)`, a `web/src/lib/dades.js`, les reconstrueixen de l'id

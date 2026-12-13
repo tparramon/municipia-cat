@@ -35,7 +35,7 @@ partit judicial) i, a més, el corpus transcrit:
 | Què | Abast | Xifra |
 |---|---|---|
 | Municipis amb documents del portal de transparència | uns 270 de 947 | uns 50.000 documents · 415.000 pàgines |
-| Municipis amb planejament del RPUC | **947 de 947** | 14.935 expedients · 210.908 documents · 42.921 amb text |
+| Municipis amb planejament del RPUC | **947 de 947** | 14.935 expedients · 210.908 documents · 43.821 amb text |
 | Municipis amb pla propi vigent (NNSS o POUM) | 942 de 947 | els 5 restants els cobreix un pla plurimunicipal |
 | Municipis de menys de 10.000 habitants | 815 | 546 pendents d'ingerir |
 

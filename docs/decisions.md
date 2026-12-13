@@ -732,3 +732,127 @@ abans de `extraccio.extreu_url`, mirar si l'anunci ja té text i desar-ne la
 procedència. La idea de publicar nosaltres aquell corpus (per anunci, amb el
 mapa anunci → municipi i la cobertura declarada) queda a
 `docs/fonts-butlletins.md` com a línia de treball, no com a feina feta.
+
+## 33. Un pla que afecta quatre-cents municipis no es transcriu quatre-centes vegades
+
+**El problema.** El RPUC té 210.908 documents, però no són 210.908 documents
+diferents: els plans de la Generalitat (pla territorial, plans directors, PDU)
+surten a l'expedient de cada municipi que afecten, amb el mateix `documentId`. Si
+cada carpeta de municipi en guardés el text, el mateix pla territorial seria al
+disc 400 vegades, apareixeria 400 vegades a la cerca de cada municipi i 400
+vegades al sitemap. I el pitjor: quan el registre publiqués una versió nova,
+caldria tornar a transcriure el mateix PDF 400 vegades.
+
+**Decisió.** Un document no propi (o d'un expedient plurimunicipal) es transcriu
+**un sol cop** a `dades/planejament-rpuc/_compartits/documents/<id>.md`. L'índex
+de cada municipi hi apunta amb `fitxer: "../_compartits/documents/<id>.md"`, de
+manera que el text es llegeix des de Cadaqués o des de Barcelona sense cap còpia
+al mig. `--religa` és qui fa aquesta lligadura: recorre els 947 índexs i assigna
+cada document al `.md` que ja és al disc.
+
+**Conseqüències.** Dels 210.908 documents del registre n'hi ha **1.481 d'únics**
+(1.461 per transcriure): la resta són el mateix fitxer vist des de municipis
+diferents. Els derivadors ho respecten: `indexa-cerca` i `publica` no posen els
+compartits a l'índex ni al sitemap de cada municipi, perquè es troben per la
+cerca global i el text s'obre des de la fitxa. I `--compartits` i `--ocr
+--propis` no poden treballar el mateix fitxer alhora: el que acaba `sense-text`
+guanyaria el text bo.
+
+## 34. Les URL del RPUC no es desen: es reconstrueixen
+
+**El problema.** Cada document del registre té tres URL (el visor de l'expedient,
+el PDF i el fitxer intern). Posar-les a l'índex derivat són uns 40 MB de JSON que
+repeteixen el mateix patró 210.000 vegades, i el bundle de la web els ha de
+carregar.
+
+**Decisió.** L'índex no desa cap URL del RPUC. L'`id` del document ja és
+`RPUC-<documentId>` i el `codi` de l'expedient ja hi és: `pdfDe(doc)` i
+`fontDe(doc)`, a `web/src/lib/dades.js`, en tornen el PDF i el visor. Són les
+mateixes funcions que fa servir la web, el MCP i les proves, i no hi ha dues
+maneres de construir la URL.
+
+**Conseqüències.** L'índex derivat baixa de mida i el MCP pot citar la font d'un
+POUM com cita la d'una acta. El risc és que el registre canviï el format de la
+URL: llavors es canvia una funció i no 210.000 files. Les proves comproven que
+l'`id` ben format dona les dues URL, i que un document sense expedient no en
+inventa cap.
+
+## 35. El planejament no és cobertura del portal
+
+**El problema.** Quan el RPUC va entrar al corpus, la portada va passar a dir
+«947 municipis ingerits de 947» i 1.155.494 pàgines. Les dues xifres eren
+mentida: cap dels 947 tenia el portal llegit i 740.000 pàgines eren planejament.
+Un municipi no és «ingerit» perquè tingui RPUC, perquè el RPUC el tenen tots.
+
+**Decisió.** `scripts/indexa-web.mjs` separa el portal del planejament:
+`nDocumentsRpuc` es resta de `documentsTotals` i `paginesTotals`, i el resum de
+pàgines surt d'un `resumPortal` que no inclou `planejament-rpuc`. Un municipi
+passa a «amb dades» quan té documents **del portal**. El planejament té el seu
+propi agregat a `estadistiques.json` (`rpuc`: municipis, expedients, documents i
+documents amb text) i la seva targeta a la portada i a `/mcp`.
+
+**Conseqüències.** La portada diu el que és cert (uns 270 municipis de 947, unes
+415.000 pàgines del portal) i el planejament es llegeix com el que és: una capa
+que hi és a tots, no una fita assolida per uns quants. `per_tipus` tampoc no
+barreja els dos mons: una secció de la fitxa és del portal, i el planejament és
+una secció a part.
+
+## 36. L'OCR no torna a demanar metadades: la cua és l'índex
+
+**El problema.** La segona onada havia de saber quins documents són escanejats.
+Tornar a preguntar-ho al registre és lent, i pitjor: el crawler de text i el
+d'OCR podrien escriure el mateix índex alhora i trepitjar-se.
+
+**Decisió.** `node scripts/rpuc.mjs --ocr` no fa cap crida de metadades. Llegeix
+els 947 `_index.json`, agafa els documents `sense-text` **amb pàgines** i per
+sota de `--max-pagines` (120 per defecte), els ordena per pàgines ascendents
+(curts primer, per tenir senyal de seguida), baixa el `pdf` que ja consta a
+l'índex i el passa per `scripts/rpuc-ocr.py`: pymupdf per pàgina, i si en surt
+menys de 20 caràcters, rasteritza a 300 dpi i Tesseract `-l cat --psm 3`. El
+`.md` queda amb `extraccio: "ocr"`.
+
+Tres guardes la fan segura:
+
+1. Si el `.md` de destí ja existeix, se salta (l'OCR no trepitja text ja bo).
+2. Si l'índex ha canviat de `mtime` mentre es feia el document, no es desa: el
+   crawler mana i la propera passada ho repesca.
+3. `--propis` i `--compartits` no toquen el mateix fitxer alhora.
+
+**Conseqüències.** La cua del planejament són **739 documents i 17.786 pàgines**
+(els curts), resumible en tandes amb `--limit` i ampliable amb `--tots`. Un cop
+feta, `--religa` reparteix el text a tots els municipis que hi apunten. El cost
+mesurat és d'uns 5-6 segons per pàgina escanejada, i per això el pla és buidar-la
+de mica en mica i no prometre un dia.
+
+## 37. La cerca global de l'MCP no recorre el planejament
+
+**El problema.** `municipia_cerca_documents` sense `ine` trigava **44 segons**:
+l'agent demanava una paraula i el servidor obria 210.000 documents de
+planejament, que són més que tot el portal.
+
+**Decisió.** Sense `ine`, la cerca es queda al portal. El planejament (que és
+gros i igual a tots) només s'hi inclou quan l'agent diu de quin municipi parla.
+A més, la resposta té un topall de 3.000 fragments amb el camp `truncat`: un
+resultat no pot ser una llista infinita ni una promesa que no es pot complir.
+
+**Conseqüències.** La cerca global passa de 44 s a **1,3 s**, i un agent que vol
+urbanisme fa dues crides (`municipia_cercar` i després la cerca amb `ine`), que
+és exactament l'ordre que descriu `AGENTS.md`. El topall no amaga res: diu que ha
+truncat i per on continuar.
+
+## 38. La marca no porta blau
+
+**El problema.** El primer esbós de la identitat tenia un blau fosc com a color
+de suport. Amb el vermell de la senyera al costat, el conjunt llegia com a
+blaugrana; amb el camp blanc, com un escut d'equip.
+
+**Decisió.** Paleta tancada de cinc colors, tots de la senyera o del paper:
+`#14120F` negre, `#FFCD00` groc, `#DA121A` vermell, `#F7F3EA` crema i `#FFFFFF`
+blanc. **Cap blau**, ni com a gris de suport: si cal un to intermedi, es deriva
+del negre. La senyera és camp groc amb quatre barres vermelles, sempre quatre.
+Tipografia única, Archivo (800 al wordmark, 700 als títols, 400 al text).
+
+**Conseqüències.** Els actius es generen des de `scripts/genera-identitat.mjs` i
+no s'editen a mà; `npm run identitat` els torna a exportar i la CI comprova que
+no quedin desfasats. Les normes d'ús (marge, mides mínimes, fons) són a
+`identitat/README.md`, i qualsevol superfície nova ha de sortir d'aquí.

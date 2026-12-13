@@ -63,7 +63,8 @@ d'alcaldia, acords de junta de govern, convocatòries de ple, ordenances
 fiscals), que Liferay serveix com a PDF sense extensió
 (`seu-e.cat/documents/…`).
 
-Per això hi ha una segona canonada, `ingest/municipia/portal.py`, que baixa les
+Per això hi ha una segona canonada, `ingest/municipia/portal.py` (al repositori
+d'operació), que baixa les
 135 pàgines del catàleg, n'extreu el contingut (`journal-content-article`, sense
 la plantilla del portal) i en transcriu els documents enllaçats amb el mateix
 motor d'extracció (text natiu, mixt o OCR). El resultat viu a
@@ -97,7 +98,7 @@ La classificació dels documents és pel títol (`normativa`, `memòria`, `plàn
 `altre`) i la secció els ensenya en tres grups estables: planejament vigent,
 planejament propi anterior i planejament supramunicipal. Un pla plurimunicipal
 compta com a vigent a tots els municipis que cobreix. El detall de les decisions
-és a `docs/decisions.md` (entrades 25 a 30).
+és a `docs/decisions.md` (entrades 26 i 33 a 37).
 
 Les URL oficials del RPUC no es desen a l'índex derivat: es reconstrueixen de
 l'id del document i del codi de l'expedient (`pdfDe` i `fontDe` a
@@ -106,9 +107,9 @@ repetit.
 
 ## Catàleg
 
-`ingest/cataleg/transparencia.json` és el mapa del portal: 6 famílies, 135
+`cataleg/transparencia.json` és el mapa del portal: 6 famílies, 135
 seccions i les URLs amb `{slug}` per poder-lo fer servir amb qualsevol municipi.
-`ingest/municipia/cataleg.py` hi associa cada dataset amb un tipus de document
+`ingest/municipia/cataleg.py` (a ops) hi associa cada dataset amb un tipus de document
 estable (`actes-de-ple`, `pressupost-despeses`, `carrecs-electes`...), que és el
 nom de la carpeta a `dades/`.
 
@@ -164,7 +165,9 @@ Vegeu `docs/decisions.md` per a les decisions grans i el perquè.
    Puigcerdà) amb arengades `crawl-web`, i la resta de municipis de menys de
    10.000 habitants.
 5. OCR de la cua: els documents que el text natiu no ha pogut llegir
-   (`docs/ocr-pendents.md`), començant pel planejament.
+   (`docs/ocr-pendents.md`). El planejament ja té la segona onada en marxa
+   (`rpuc.mjs --ocr`, amb Tesseract en català); la resta de tipus es buida amb
+   el mateix motor des de la ingesta.
 6. Cerca híbrida entre municipis (text complet i embeddings) i domini propi.
 
 ## Incompatibilitats conegudes de la font
