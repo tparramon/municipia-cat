@@ -269,3 +269,29 @@ sigui per dir "base: cataleg i cap desviació". La ingesta el llegeix abans de
 tornar a buscar i només crawleja el que el graf no resol. El que és `deduit` es
 veu com a pendent, no com a fet. `urls-municipis.json` queda com a llavor del
 directori, no com a graf.
+
+## 19. La cerca és a tot el corpus i mira el text, no només l'índex
+
+**La decisió.** La cerca té dos indexos i dos passos. Un índex per municipi
+(petit, per acotar) i un índex global retallat en porcions per les dues primeres
+lletres del terme (`npm run cerca:global`). El primer pas creua les paraules de
+la consulta i dona els documents candidats; el segon baixa el text dels primers
+resultats i els reordena: primer els que tenen la frase exacta, després els que
+la tenen més vegades, i el fragment ensenya el paràgraf amb la pàgina.
+
+**Per què.** L'índex invertit és de nivell de document i sense freqüències: diu
+on és una paraula, no quantes vegades ni si la frase sencera hi és. Amb aquesta
+informació, «josep maria» retornava sis mil documents on els dos noms apareixen
+per separat (les signatures de les actes) i el fragment ensenyava un tros que no
+hi tenia res a veure. El text és l'única font que pot dir si la frase hi és i en
+quina pàgina.
+
+**Alternatives descartades.** Carregar un índex global d'un sol fitxer (massa
+pes: el corpus sencer són desenes de MB i creix); posar un servei de cerca al
+darrere (trenca la promesa que tot és estàtic i gratuït, i afegeix una peça que
+es pot caure); indexar frases senceres (explota el nombre de termes).
+
+**Conseqüència.** El manifest global (tots els documents del directori) és el
+que fa que la primera cerca a tot el corpus costi una mica més; per això no es
+baixa en entrar a la pàgina sinó quan de debò es busca. Cada desplegament
+reconstrueix els dos indexos: són generats i no es versionen.
