@@ -4,7 +4,8 @@
   "nom": "Capafonts",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.capafonts.cat"
+  "web": "http://www.capafonts.cat",
+  "slug_portal": "capafonts"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 29,
   "amb_text": 11,
   "sense_document": 12,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 6,
   "pagines": 13,
   "ocr": 0

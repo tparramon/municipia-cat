@@ -18,14 +18,14 @@
   "pagines": 135,
   "pagines_text": 19,
   "documents": 55,
-  "documents_text": 51,
+  "documents_text": 54,
   "sense_text": 116,
-  "errors": 4,
-  "paraules": 203792,
+  "errors": 1,
+  "paraules": 216490,
   "actualitzat": "2026-12-13",
   "seccions_amb_data": 47,
   "seccions_antigues": 10,
-  "pagines_pdf": 571
+  "pagines_pdf": 605
  },
  "documents": [
   {
@@ -2811,11 +2811,16 @@
    "titol": "Acta 2-2017",
    "url": "https://seu-e.cat/documents/1044357/4024011/Acta+2-2017/72eecb04-d80f-47a0-94fa-7ea257cf5782",
    "data": "2017-03-31",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1044357/4024011/Acta+2-2017/72eecb04-d80f-47a0-94fa-7ea257cf5782",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "URLError: <urlopen error [Errno 54] Connection reset by peer>"
+   "paraules": 10330,
+   "pagines": 26,
+   "extraccio": "ocr",
+   "sha256": "201d078bfcd319d3cc196fa49e4d69604e9089f0eab8f2d04fc5621a08e121f4",
+   "format": "pdf",
+   "avisos": "26 de 26 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3921e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab938e",
@@ -2825,11 +2830,16 @@
    "titol": "Acta 1-2017",
    "url": "https://seu-e.cat/documents/1044357/0/Acta+1-2017/d3e2254d-00c0-4b1a-80dd-5f7e50ea6856",
    "data": "2017-02-03",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1044357/0/Acta+1-2017/d3e2254d-00c0-4b1a-80dd-5f7e50ea6856",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "URLError: <urlopen error _ssl.c:1018: The handshake operation timed out>"
+   "paraules": 1398,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "c0227f238ff7c2fe4ea153b54df931117b72daab062ee056bc6bd96b63e84516",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab938e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0a567b",
@@ -2839,11 +2849,16 @@
    "titol": "Acta Ple 1-2016.pdf",
    "url": "https://seu-e.cat/documents/1044357/4024011/Acta+Ple+1-2016.pdf/8f578a0a-b978-4924-8c3b-b9b039a0e13f",
    "data": "2016-02-23",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1044357/4024011/Acta+Ple+1-2016.pdf/8f578a0a-b978-4924-8c3b-b9b039a0e13f",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "TimeoutError: The read operation timed out"
+   "paraules": 970,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "54f29b25f1d4513e71a2ba618c2fc92c3f1f9306254d7ed6edd17b7950338d59",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0a567b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--20e09e",

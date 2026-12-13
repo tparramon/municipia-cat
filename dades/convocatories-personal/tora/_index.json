@@ -4,7 +4,8 @@
   "nom": "Torà",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://www.tora.cat"
+  "web": "http://www.tora.cat",
+  "slug_portal": "tora"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/tora/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 63,
   "amb_text": 22,
   "sense_document": 22,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 19,
   "pagines": 137,
   "ocr": 0

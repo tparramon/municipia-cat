@@ -4,7 +4,8 @@
   "nom": "Torms",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "https://www.elstorms.cat"
+  "web": "https://www.elstorms.cat",
+  "slug_portal": "torms"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 12,
   "amb_text": 3,
   "sense_document": 5,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 4,
   "pagines": 3,
   "ocr": 0

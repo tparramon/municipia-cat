@@ -4,7 +4,8 @@
   "nom": "Foradada",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.foradada.cat"
+  "web": "http://www.foradada.cat",
+  "slug_portal": "foradada"
  },
  "font": {
   "datasets": [
@@ -16,10 +17,11 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 165,
-  "amb_text": 164,
+  "amb_text": 165,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 1,
+  "pendent_ocr": 0,
+  "errors": 0,
   "pagines": 1278,
   "ocr": 90
  },
@@ -2549,15 +2551,15 @@
    "titol": "Acta del Ple ordinària del 8 de març de 2012",
    "data": "2012-03-08",
    "url": "https://media.seu-e.cat/acteca/2509460009/2012/942202a0-b637-41b8-9c4e-85967ea0cb9f/04.%2020120308.doc",
-   "pdf": null,
-   "fitxer": null,
+   "pdf": "https://media.seu-e.cat/acteca/2509460009/2012/942202a0-b637-41b8-9c4e-85967ea0cb9f/04.%2020120308.doc",
+   "fitxer": "documents/AP-2012-2b502f.md",
    "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/2509460009/2012/942202a0-b637-41b8-9c4e-85967ea0cb9f/04.%2020120308.doc (https://media.seu-e.cat/acteca/2509460009/2012/942202a0-b637-41b8-9c4e-85967ea0cb9f/04.%2020120308.doc: name 'illegible' is not defined)",
-   "format": "pdf",
+   "paraules": 5300,
+   "sha256": "8d777d34d9f54991",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
    "finestra": null,
    "pagines_text": null,
    "motor": "3"

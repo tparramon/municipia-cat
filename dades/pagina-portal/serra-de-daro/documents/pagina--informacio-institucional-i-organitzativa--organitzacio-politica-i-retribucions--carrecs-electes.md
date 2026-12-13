@@ -27,4 +27,4 @@ Regidors de l'equip de govern:
 
 - Marta Barris Pi, regidora de Benestar Social, joventut, cultura, esport i sanitat; [[email protected]](http://mailto:martacultura@serradedaro.cat)
 
-- Gloria Marull Coll, regidora d'Hisenda, protecció civil i serveis municipals; [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a4c3c8cbd6cdc5e4d7c1d6d6c5c0c1c0c5d6cb8ac7c5d0)
+- Gloria Marull Coll, regidora d'Hisenda, protecció civil i serveis municipals; [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9dfaf1f2eff4fcddeef8efeffcf9f8f9fceff2b3fefce9)

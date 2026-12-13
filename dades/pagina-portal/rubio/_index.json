@@ -4,7 +4,8 @@
   "nom": "Rubió",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "https://www.rubio.cat"
+  "web": "https://www.rubio.cat",
+  "slug_portal": "rubio"
  },
  "font": {
   "plataforma": "seu-e",
@@ -13,18 +14,18 @@
  "revisat": "2026-12-13",
  "motor": "3",
  "resum": {
-  "total": 140,
+  "total": 141,
   "pagines": 135,
-  "pagines_text": 135,
-  "documents": 5,
-  "documents_text": 2,
-  "sense_text": 0,
-  "errors": 3,
-  "paraules": 4404,
-  "pagines_pdf": 139,
+  "pagines_text": 39,
+  "documents": 6,
+  "documents_text": 5,
+  "sense_text": 96,
+  "errors": 1,
+  "paraules": 8752,
   "actualitzat": "2026-12-13",
-  "antigues": 1,
-  "amb_data": 98
+  "seccions_amb_data": 98,
+  "seccions_antigues": 1,
+  "pagines_pdf": 4
  },
  "documents": [
   {
@@ -35,13 +36,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
    "titol": "Acords de Junta de Govern",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -51,13 +52,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
    "titol": "Actes administratius amb incidència al domini públic i als serveis públics",
    "data": "2026-03-05",
-   "paraules": 16,
+   "font_ens": "Propi ens",
+   "paraules": 19,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics.md"
   },
   {
    "classe": "pagina",
@@ -67,13 +68,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "titol": "Actes de Ple",
    "data": "2026-12-13",
-   "paraules": 2,
+   "font_ens": "https://presidencia.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md",
-   "font_ens": "https://presidencia.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -83,13 +84,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-objecte-de-revisio-en-via-administrativa",
    "titol": "Actes objecte de revisió en via administrativa",
    "data": "2026-03-05",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-objecte-de-revisio-en-via-administrativa.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -99,12 +100,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "titol": "Convocatòries de sessions del Ple",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -114,12 +116,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius",
    "titol": "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -129,13 +132,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
    "titol": "Notícies i opinions sobre les actuacions de govern i de l'oposició",
    "data": "2026-03-05",
-   "paraules": 18,
+   "font_ens": "Propi ens",
+   "paraules": 21,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio.md"
   },
   {
    "classe": "pagina",
@@ -145,13 +148,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
    "titol": "Opinions i propostes dels grups municipals",
    "data": "2026-03-05",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -161,13 +164,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants",
    "titol": "Resolucions administratives i judicials rellevants",
    "data": "2026-03-05",
-   "paraules": 11,
+   "font_ens": "Propi ens",
+   "paraules": 14,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants.md"
   },
   {
    "classe": "pagina",
@@ -177,13 +180,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "titol": "Resolucions i decrets",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
   },
   {
    "classe": "pagina",
@@ -193,13 +196,13 @@
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis",
    "titol": "Tauler d'edictes i anuncis",
    "data": "2016-10-03",
+   "font_ens": "Propi ens",
    "paraules": 11,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis.md"
   },
   {
    "classe": "pagina",
@@ -209,13 +212,13 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental",
    "titol": "Calendari de conservació i règim d'accés documental",
    "data": "2025-12-01",
+   "font_ens": "Propi ens",
    "paraules": 63,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental.md"
   },
   {
    "classe": "pagina",
@@ -225,13 +228,13 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
    "titol": "Instruments de descripció documental",
    "data": "2025-06-06",
-   "paraules": 13,
+   "font_ens": "Propi ens",
+   "paraules": 14,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental.md"
   },
   {
    "classe": "pagina",
@@ -241,12 +244,13 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
    "titol": "Quadre de classificació documental",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -256,13 +260,13 @@
    "id": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents",
    "titol": "Registre d'eliminació de documents",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -272,13 +276,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--avaluacio-de-l-aplicacio-de-les-normes",
    "titol": "Avaluació de l'aplicació de les normes",
    "data": "2026-03-05",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--avaluacio-de-l-aplicacio-de-les-normes.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -288,13 +292,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "titol": "Calendari i padrons fiscals",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals.md",
-   "font_ens": "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -304,13 +308,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes",
    "titol": "Directives, instruccions, circulars i respostes a consultes sobre les normes",
    "data": "2025-12-01",
+   "font_ens": "Propi ens",
    "paraules": 16,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes.md"
   },
   {
    "classe": "pagina",
@@ -320,13 +324,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "titol": "Estatuts",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -336,13 +340,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
    "titol": "Memòries i documents dels projectes normatius en curs",
    "data": "2026-04-13",
-   "paraules": 14,
+   "font_ens": "Propi ens",
+   "paraules": 17,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs.md"
   },
   {
    "classe": "pagina",
@@ -352,13 +356,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "titol": "Ordenances fiscals",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -368,13 +372,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "titol": "Ordenances reguladores i reglaments",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -384,13 +388,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
    "titol": "Plans i programes destacats sobre les polítiques públiques",
    "data": "2026-03-05",
-   "paraules": 14,
+   "font_ens": "Propi ens",
+   "paraules": 17,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques.md"
   },
   {
    "classe": "pagina",
@@ -400,13 +404,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals",
    "titol": "Plecs de clàusules generals",
    "data": "2026-12-01",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -416,13 +420,13 @@
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius",
    "titol": "Tipus impositius",
    "data": "2026-11-06",
-   "paraules": 2,
+   "font_ens": "https://municat.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius.md",
-   "font_ens": "https://municat.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -432,13 +436,13 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
    "titol": "Estudis d'impacte ambiental i paisatgístic",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -448,12 +452,13 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme",
    "titol": "Informació geogràfica d'urbanisme",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -463,12 +468,13 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
    "titol": "Normativa d'urbanisme",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -478,12 +484,13 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic",
    "titol": "Planejament urbanístic",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -493,12 +500,13 @@
    "id": "pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme",
    "titol": "Plans territorials d'urbanisme",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -508,12 +516,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
    "titol": "Ajuts atorgats",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -523,12 +532,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
    "titol": "Convenis de col·laboració",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -538,12 +548,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
    "titol": "Convenis urbanístics",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -553,13 +564,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
    "titol": "Convocatòries de subvencions i ajuts",
    "data": "2026-12-12",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -569,12 +580,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--informacio-de-l-execucio-dels-convenis",
    "titol": "Informació de l'execució dels convenis",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--informacio-de-l-execucio-dels-convenis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -584,13 +596,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--retribucio-de-les-persones-directives-beneficiaries-de-subvencions",
    "titol": "Retribució de les persones directives beneficiàries de subvencions",
    "data": "2026-03-31",
-   "paraules": 14,
+   "font_ens": "Propi ens",
+   "paraules": 17,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--retribucio-de-les-persones-directives-beneficiaries-de-subvencions.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--retribucio-de-les-persones-directives-beneficiaries-de-subvencions.md"
   },
   {
    "classe": "pagina",
@@ -600,12 +612,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
    "titol": "Subvencions atorgades",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -615,12 +628,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--consultes-mes-frequents-sobre-contractacio",
    "titol": "Consultes més freqüents sobre contractació",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--consultes-mes-frequents-sobre-contractacio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -630,12 +644,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--criteris-interpretatius-de-contractacio",
    "titol": "Criteris interpretatius de contractació",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--criteris-interpretatius-de-contractacio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -645,13 +660,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment",
    "titol": "Informe de contractes adjudicats segons el procediment",
    "data": "2026-04-13",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment.md"
   },
   {
    "classe": "pagina",
@@ -661,12 +676,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio",
    "titol": "Òrgans de contractació",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -676,13 +692,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--personal-adscrit-pels-concessionaris-i-retribucions",
    "titol": "Personal adscrit pels concessionaris i retribucions",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--personal-adscrit-pels-concessionaris-i-retribucions.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -692,12 +708,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-d-empreses-classificades",
    "titol": "Registre d'empreses classificades",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-d-empreses-classificades.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -707,12 +724,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-de-licitadors",
    "titol": "Registre de licitadors",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-de-licitadors.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -722,13 +740,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
    "titol": "Resolucions de recursos, actes de desistiment, renúncia i resolució de contractes",
    "data": "2025-04-24",
+   "font_ens": "Propi ens",
    "paraules": 17,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes.md"
   },
   {
    "classe": "pagina",
@@ -738,12 +756,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--contractes-programats",
    "titol": "Contractes programats",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--contractes-programats.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -753,13 +772,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
    "titol": "Licitacions en tràmit (perfil de contractant)",
    "data": "2026-10-18",
-   "paraules": 2,
+   "font_ens": "https://contractaciopublica.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant.md",
-   "font_ens": "https://contractaciopublica.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -769,12 +788,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--modificacions-de-contractes",
    "titol": "Modificacions de contractes",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--modificacions-de-contractes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -784,13 +804,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
    "titol": "Registre de factures",
    "data": "2026-11-03",
-   "paraules": 2,
+   "font_ens": "https://www.aoc.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures.md",
-   "font_ens": "https://www.aoc.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -800,12 +820,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics",
    "titol": "Relació de contractes adjudicats (històrics)",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -815,12 +836,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
    "titol": "Relació de contractes menors (històric)",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -830,13 +852,13 @@
    "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
    "titol": "Relació de proveïdors, adjudicataris i/o contractistes",
    "data": "2026-04-13",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes.md"
   },
   {
    "classe": "pagina",
@@ -846,13 +868,13 @@
    "id": "pagina--gestio-economica--gestio-economica--auditories-de-comptes",
    "titol": "Auditories de comptes",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--gestio-economica--auditories-de-comptes.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -862,13 +884,13 @@
    "id": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
    "titol": "Cost efectiu dels serveis",
    "data": "2026-12-02",
-   "paraules": 2,
+   "font_ens": "https://www.hacienda.gob.es",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis.md",
-   "font_ens": "https://www.hacienda.gob.es"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -878,13 +900,13 @@
    "id": "pagina--gestio-economica--gestio-economica--endeutament",
    "titol": "Endeutament",
    "data": "2026-09-16",
-   "paraules": 2,
+   "font_ens": "https://www.hacienda.gob.es",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--gestio-economica--endeutament.md",
-   "font_ens": "https://www.hacienda.gob.es"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -894,13 +916,13 @@
    "id": "pagina--gestio-economica--gestio-economica--indicadors-de-gestio-economica",
    "titol": "Indicadors de gestió econòmica",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--gestio-economica--indicadors-de-gestio-economica.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -910,13 +932,13 @@
    "id": "pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors",
    "titol": "Període Mitjà de Pagament a Proveïdors (PMP)",
    "data": "2026-12-02",
-   "paraules": 32,
+   "font_ens": "https://www.hacienda.gob.es",
+   "paraules": 93,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors.md",
-   "font_ens": "https://www.hacienda.gob.es"
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors.md"
   },
   {
    "classe": "pagina",
@@ -926,13 +948,13 @@
    "id": "pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni",
    "titol": "Informació relativa a la gestió del patrimoni",
    "data": "2025-06-06",
-   "paraules": 13,
+   "font_ens": "Propi ens",
+   "paraules": 14,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni.md"
   },
   {
    "classe": "pagina",
@@ -942,13 +964,13 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
    "titol": "Inventari de béns mobles de valor històric i artístic",
    "data": "2025-06-06",
-   "paraules": 16,
+   "font_ens": "Propi ens",
+   "paraules": 17,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic.md"
   },
   {
    "classe": "pagina",
@@ -958,13 +980,13 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
    "titol": "Inventari de vehicles oficials",
    "data": "2025-05-22",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 61,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials.md"
   },
   {
    "classe": "pagina",
@@ -974,13 +996,13 @@
    "id": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
    "titol": "Inventari general del patrimoni",
    "data": "2025-06-06",
-   "paraules": 9,
+   "font_ens": "Propi ens",
+   "paraules": 10,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni.md"
   },
   {
    "classe": "pagina",
@@ -990,13 +1012,13 @@
    "id": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
    "titol": "Compliment dels objectius d’estabilitat pressupostària",
    "data": "2026-11-05",
-   "paraules": 2,
+   "font_ens": "https://www.hacienda.gob.es",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria.md",
-   "font_ens": "https://www.hacienda.gob.es"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1006,13 +1028,13 @@
    "id": "pagina--gestio-economica--pressupost--compte-general",
    "titol": "Compte general",
    "data": "2025-12-01",
+   "font_ens": "Propi ens",
    "paraules": 14,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--compte-general.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--pressupost--compte-general.md"
   },
   {
    "classe": "pagina",
@@ -1022,13 +1044,13 @@
    "id": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
    "titol": "Execució pressupostària trimestral",
    "data": "2026-04-13",
+   "font_ens": "Propi ens",
    "paraules": 32,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md"
   },
   {
    "classe": "pagina",
@@ -1038,13 +1060,13 @@
    "id": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
    "titol": "Informació de les campanyes institucionals",
    "data": "2025-10-28",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals.md"
   },
   {
    "classe": "pagina",
@@ -1054,13 +1076,13 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
    "titol": "Liquidació del pressupost",
    "data": "2025-07-04",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1070,13 +1092,13 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
    "data": "2026-11-05",
-   "paraules": 2,
+   "font_ens": "https://presidencia.gencat.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica.md",
-   "font_ens": "https://presidencia.gencat.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1086,13 +1108,13 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
    "data": "2026-11-05",
-   "paraules": 2,
+   "font_ens": "https://presidencia.gencat.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa.md",
-   "font_ens": "https://presidencia.gencat.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1102,13 +1124,13 @@
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
    "data": "2026-11-05",
-   "paraules": 2,
+   "font_ens": "https://presidencia.gencat.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica.md",
-   "font_ens": "https://presidencia.gencat.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1118,13 +1140,13 @@
    "id": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "titol": "Modificació de pressupostos",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--modificacio-de-pressupostos.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1134,13 +1156,13 @@
    "id": "pagina--gestio-economica--pressupost--pressupost",
    "titol": "Pressupost",
    "data": "2025-05-22",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 640,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost.md"
   },
   {
    "classe": "pagina",
@@ -1150,13 +1172,13 @@
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
    "data": "2026-11-06",
-   "paraules": 2,
+   "font_ens": "https://presidencia.gencat.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica.md",
-   "font_ens": "https://presidencia.gencat.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1166,13 +1188,13 @@
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
    "data": "2026-11-06",
-   "paraules": 2,
+   "font_ens": "https://presidencia.gencat.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--despeses-per-programa.md",
-   "font_ens": "https://presidencia.gencat.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1182,13 +1204,13 @@
    "id": "pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
    "data": "2026-11-06",
-   "paraules": 2,
+   "font_ens": "https://presidencia.gencat.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica.md",
-   "font_ens": "https://presidencia.gencat.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1198,13 +1220,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
    "titol": "Codi de conducta dels alts càrrecs i de bon govern",
    "data": "2026-11-25",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1214,12 +1236,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--registre-de-grups-d-interes",
    "titol": "Registre de grups d'interès",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--registre-de-grups-d-interes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1229,13 +1252,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--alliberats-sindicals",
    "titol": "Alliberats/ades sindicals",
    "data": "2025-04-16",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--alliberats-sindicals.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1245,13 +1268,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
    "titol": "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical",
    "data": "2026-12-04",
-   "paraules": 2,
+   "font_ens": "https://treball.gencat.cat",
+   "paraules": 42,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical.md",
-   "font_ens": "https://treball.gencat.cat"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical.md"
   },
   {
    "classe": "pagina",
@@ -1261,13 +1284,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "titol": "Convocatòries de personal",
    "data": "2026-12-12",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1277,13 +1300,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
    "titol": "Llistes de personal per cada procés de formació i/o promoció",
    "data": "2025-10-28",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio.md"
   },
   {
    "classe": "pagina",
@@ -1293,13 +1316,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
    "titol": "Plantilla d'empleats públics",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1309,13 +1332,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
    "titol": "Relació de contractes temporals i d'interinatge",
    "data": "2025-10-28",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge.md"
   },
   {
    "classe": "pagina",
@@ -1325,13 +1348,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
    "titol": "Relació de llocs de treball (RLT)",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1341,13 +1364,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
    "titol": "Resolucions sobre el règim d'incompatibilitats dels empleats públics",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1357,13 +1380,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa",
    "titol": "Responsable de comunicació/premsa",
    "data": "2025-04-16",
+   "font_ens": "Propi ens",
    "paraules": 19,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--responsable-de-comunicacio--premsa.md"
   },
   {
    "classe": "pagina",
@@ -1373,13 +1396,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
    "titol": "Resultats de les convocatòries de personal",
    "data": "2026-12-12",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1389,13 +1412,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
    "titol": "Retribucions, indemnitzacions i dietes dels empleats públics",
    "data": "2025-10-28",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics.md"
   },
   {
    "classe": "pagina",
@@ -1405,12 +1428,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens",
    "titol": "Tècnics/es de l'ens",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1420,13 +1444,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-d-activitats",
    "titol": "Agenda d'activitats",
    "data": "2026-04-13",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-d-activitats.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1436,13 +1460,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs",
    "titol": "Agenda institucional dels alts càrrecs",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1452,13 +1476,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
    "titol": "Competències i funcions",
    "data": "2025-05-14",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 650,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
   },
   {
    "classe": "pagina",
@@ -1468,13 +1492,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-estadistiques",
    "titol": "Dades estadístiques",
    "data": "2026-03-05",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-estadistiques.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1484,13 +1508,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens",
    "titol": "Dades generals de l'ens",
    "data": "2026-12-13",
-   "paraules": 2,
+   "font_ens": "https://municat.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens.md",
-   "font_ens": "https://municat.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1500,13 +1524,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal",
    "titol": "Informació del terme municipal",
    "data": "2026-12-13",
-   "paraules": 2,
+   "font_ens": "https://municat.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md",
-   "font_ens": "https://municat.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1516,13 +1540,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi",
    "titol": "Informació històrica sobre el municipi",
    "data": "2025-04-16",
+   "font_ens": "Propi ens",
    "paraules": 1157,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi.md"
   },
   {
    "classe": "pagina",
@@ -1532,13 +1556,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
    "titol": "Organigrama de l'ens",
    "data": "2025-12-01",
+   "font_ens": "Propi ens",
    "paraules": 6,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens.md"
   },
   {
    "classe": "pagina",
@@ -1548,13 +1572,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part",
    "titol": "Organismes dels que forma part",
    "data": "2026-11-17",
-   "paraules": 2,
+   "font_ens": "https://municat.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part.md",
-   "font_ens": "https://municat.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1564,13 +1588,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats",
    "titol": "Organismes dependents o vinculats",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1580,13 +1604,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-que-el-formen",
    "titol": "Organismes que el formen",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-que-el-formen.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1596,13 +1620,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--registre-de-funcionaris-habilitats",
    "titol": "Registre de funcionaris habilitats",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://www.aoc.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--registre-de-funcionaris-habilitats.md",
-   "font_ens": "https://www.aoc.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1612,13 +1636,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "titol": "Alts càrrecs, personal directiu i càrrecs eventuals",
    "data": "2025-05-22",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1628,13 +1652,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes",
    "titol": "Càrrecs electes",
    "data": "2026-12-05",
-   "paraules": 2,
+   "font_ens": "https://municat.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes.md",
-   "font_ens": "https://municat.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1644,13 +1668,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "titol": "Cartipàs: organització política",
    "data": "2026-12-11",
-   "paraules": 2,
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica.md",
-   "font_ens": "https://cido.diba.cat/"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1660,13 +1684,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals",
    "titol": "Grups polítics/municipals",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1676,13 +1700,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
    "titol": "Òrgans de govern i funcions",
    "data": "2025-12-01",
-   "paraules": 22,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1692,13 +1716,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "titol": "Resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu",
    "data": "2025-10-28",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu.md"
   },
   {
    "classe": "pagina",
@@ -1708,13 +1732,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
    "titol": "Delegat/da de Protecció de Dades",
    "data": "2025-04-16",
-   "paraules": 30,
+   "font_ens": "Propi ens",
+   "paraules": 34,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
   },
   {
    "classe": "pagina",
@@ -1724,13 +1748,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
    "titol": "Exercici dels drets relatius a la protecció de dades personals",
    "data": "2025-05-08",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1740,13 +1764,13 @@
    "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
    "titol": "Registre de les activitats de tractament de dades personals",
    "data": "2025-10-28",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals.md"
   },
   {
    "classe": "pagina",
@@ -1756,13 +1780,13 @@
    "id": "pagina--participacio--agenda-i-activitats-de-les-associacions",
    "titol": "Agenda i activitats de les associacions",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--agenda-i-activitats-de-les-associacions.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1772,13 +1796,13 @@
    "id": "pagina--participacio--consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
    "titol": "Consultes més freqüents rebudes per la ciutadania o organitzacions",
    "data": "2026-03-05",
-   "paraules": 6,
+   "font_ens": "Propi ens",
+   "paraules": 37,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--participacio--consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--participacio--consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions.md"
   },
   {
    "classe": "pagina",
@@ -1788,12 +1812,13 @@
    "id": "pagina--participacio--directori-d-associacions-i-entitats",
    "titol": "Directori d'associacions i entitats",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--directori-d-associacions-i-entitats.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1803,13 +1828,13 @@
    "id": "pagina--participacio--espais-de-participacio-ciutadana",
    "titol": "Espais de participació ciutadana",
    "data": "2026-03-05",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--espais-de-participacio-ciutadana.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1819,13 +1844,13 @@
    "id": "pagina--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana",
    "titol": "Normativa, reglaments i directrius de participació ciutadana",
    "data": "2025-12-01",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1835,13 +1860,13 @@
    "id": "pagina--participacio--processos-participatius-en-tramit",
    "titol": "Processos participatius en tràmit",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--processos-participatius-en-tramit.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1851,13 +1876,13 @@
    "id": "pagina--participacio--xarxes-socials",
    "titol": "Xarxes socials",
    "data": "2026-02-26",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--xarxes-socials.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1867,13 +1892,13 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-les-politiques-publiques",
    "titol": "Avaluacions de les polítiques públiques",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-les-politiques-publiques.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1883,13 +1908,13 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-qualitat-dels-serveis-publics",
    "titol": "Avaluacions de qualitat dels serveis públics",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--avaluacions-de-qualitat-dels-serveis-publics.md",
-   "font_ens": "Propi ens"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1899,12 +1924,13 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis",
    "titol": "Incidències de serveis",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1914,12 +1940,13 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-transit",
    "titol": "Incidències de trànsit",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--incidencies-de-transit.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1929,13 +1956,13 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
    "titol": "Indicadors de transparència",
    "data": "2026-03-31",
-   "paraules": 2,
+   "font_ens": "Propi ens",
+   "paraules": 18,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia.md"
   },
   {
    "classe": "pagina",
@@ -1945,12 +1972,13 @@
    "id": "pagina--serveis-i-tramits--estat-dels-serveis--informacio-de-contaminacio-de-l-aire",
    "titol": "Informació de la contaminació de l'aire",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--estat-dels-serveis--informacio-de-contaminacio-de-l-aire.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1960,13 +1988,13 @@
    "id": "pagina--serveis-i-tramits--serveis--atencio-ciutadana",
    "titol": "Atenció ciutadana",
    "data": "2026-12-13",
-   "paraules": 2,
+   "font_ens": "https://municat.gencat.cat",
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--atencio-ciutadana.md",
-   "font_ens": "https://municat.gencat.cat"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1976,12 +2004,13 @@
    "id": "pagina--serveis-i-tramits--serveis--calendari-dies-inhabils",
    "titol": "Calendari dies inhàbils",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--calendari-dies-inhabils.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1991,12 +2020,13 @@
    "id": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
    "titol": "Catàleg i cartes de serveis",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2006,12 +2036,13 @@
    "id": "pagina--serveis-i-tramits--serveis--equipaments-municipals",
    "titol": "Equipaments municipals",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--equipaments-municipals.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2021,12 +2052,13 @@
    "id": "pagina--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments",
    "titol": "Catàleg de tràmits i procediments",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2036,12 +2068,13 @@
    "id": "pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada",
    "titol": "El meu espai personal",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--estat-dels-meus-tramits-carpeta-del-ciutada.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2051,13 +2084,13 @@
    "id": "pagina--serveis-i-tramits--tramits--factures-electroniques",
    "titol": "Factures electròniques",
    "data": "2024-11-14",
-   "paraules": 457,
+   "font_ens": "Propi ens",
+   "paraules": 474,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--factures-electroniques.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--factures-electroniques.md"
   },
   {
    "classe": "pagina",
@@ -2067,7 +2100,8 @@
    "id": "pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue",
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 175,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2082,12 +2116,13 @@
    "id": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
    "titol": "Gestió tributària",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--gestio-tributaria.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2097,12 +2132,13 @@
    "id": "pagina--serveis-i-tramits--tramits--instancia-generica",
    "titol": "Instància genèrica",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--instancia-generica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2112,13 +2148,13 @@
    "id": "pagina--serveis-i-tramits--tramits--notificacions-electroniques",
    "titol": "Notificacions electròniques",
    "data": "2025-12-01",
+   "font_ens": "Propi ens",
    "paraules": 81,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--notificacions-electroniques.md",
-   "font_ens": "Propi ens"
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--notificacions-electroniques.md"
   },
   {
    "classe": "pagina",
@@ -2128,12 +2164,13 @@
    "id": "pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica",
    "titol": "Sol·licitud d'accés a la informació pública",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -2143,12 +2180,13 @@
    "id": "pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes",
    "titol": "Suggeriments, queixes i propostes",
    "data": null,
-   "paraules": 2,
+   "font_ens": null,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--527657",
@@ -2177,11 +2215,16 @@
    "titol": "Calendari i pressupost de Tresoreria",
    "url": "https://seu-e.cat/documents/1215400/5526836/Calendari+i+pressupost+de+Tresoreria/543c8178-a8aa-4f2d-8504-94dc1073181b",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1215400/5526836/Calendari+i+pressupost+de+Tresoreria/543c8178-a8aa-4f2d-8504-94dc1073181b",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "NameError: name 'illegible' is not defined"
+   "paraules": 1219,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "fe9daec78b7adf170a98beef0c49942eb9b6428bd7bd8ce0b87167555d9d3365",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--cf425f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--9c76af",
@@ -2191,11 +2234,16 @@
    "titol": "Deute viu i venciment mensual previst pel pròxim trimestre",
    "url": "https://seu-e.cat/documents/1215400/5526836/Deute+viu+i+venciment+mensual+previst+pel+pr%C3%B2xim+trimestre/5310b1cc-8b8d-445c-8f61-1456ba92d454",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1215400/5526836/Deute+viu+i+venciment+mensual+previst+pel+pr%C3%B2xim+trimestre/5310b1cc-8b8d-445c-8f61-1456ba92d454",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "NameError: name 'illegible' is not defined"
+   "paraules": 785,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "d4145f2c0fb56e36c968ef01bf4625113266b97888986c6bebfa0ba8c1cf767c",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--9c76af.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--61597f",
@@ -2205,11 +2253,30 @@
    "titol": "Perfil de venciment del deute en els pròxims 10 anys",
    "url": "https://seu-e.cat/documents/1215400/5526836/Perfil+de+venciment+del+deute+en+els+pr%C3%B2xims+10+anys/2a6357d2-a61f-467f-992b-3896661ad082",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1215400/5526836/Perfil+de+venciment+del+deute+en+els+pr%C3%B2xims+10+anys/2a6357d2-a61f-467f-992b-3896661ad082",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 703,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "1db3c4f237f60921b64e0e3950371c33e2f0ad0656bd6cc155ce180babc40cae",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--61597f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--7a7d3b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+   "ine": "08185",
+   "titol": "http://portaldogc.gencat.cat/utilsEADOP/PDF/6826/1409717",
+   "url": "http://portaldogc.gencat.cat/utilsEADOP/PDF/6826/1409717.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
    "estat": "error",
    "paraules": 0,
-   "motiu": "NameError: name 'illegible' is not defined"
+   "motiu": "URLError: <urlopen error [Errno 60] Operation timed out>"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--3ba6d3",

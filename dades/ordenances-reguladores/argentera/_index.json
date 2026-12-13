@@ -4,7 +4,8 @@
   "nom": "Argentera",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.argentera.cat"
+  "web": "http://www.argentera.cat",
+  "slug_portal": "argentera"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 15,
   "amb_text": 1,
   "sense_document": 13,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 1,
   "ocr": 0

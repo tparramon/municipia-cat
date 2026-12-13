@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/ultramort/govern-obert-i-transparencia/accio-de-g
 data: "2020-12-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 56
+paraules: 141
 extraccio: "html"
 motor: "3"
 ---
@@ -26,3 +26,8 @@ motor: "3"
 - [Aprovació Inicial Pressupost 2021](https://www.seu-e.cat/documents/2611557/10348041/EDICTE+APROV+INICIAL.pdf/eb2d04ce-2565-4916-8941-84eceb2d8596)
 
 - [Anunci exposició llistes electorals elecions Parlament de Catalunya 2021](https://www.seu-e.cat/documents/2611557/0/ANUNCI+EXPOS+LLISTES+ELECTORALS.pdf/e019169d-afbf-47ea-af31-8e45bab08e64)
+
+| Data publicació efectiva | Títol | Descripció | Enllaç edicte | Paraules clau | Data retirada efectiva | Número expedient | Extern | Codi ens origen | Nom ens origen |
+|---|---|---|---|---|---|---|---|---|---|
+| 04-02-2020 | Comunicat SOREA Mancomunitat Aigua | comunicat Sorea comunicat Mancomunitat Aigua [comunicat Sorea comunicat Mancomunitat Aigua](https://www.seu-e.cat/documents/2611557/0/SOREA+-+Comunicat+Mancomunitat+Foix%C3%A0-Rupia-Parlav%C3%A0-Ultramort-2.pdf/df9ed41c-f867-4b82-a5cc-73035a14f735) |  |  |  |  | No |  |  |
+| 29-01-2020 | INFORMATIU RELATIU A LES ACTUACIONS PER SUBMINISTRAMENT D'AIGUA | Avís Aigua [Avís Aigua](https://www.seu-e.cat/documents/2611557/0/AVIS+AIGUA.PDF/14a2f028-0f61-4520-a1a0-81a3ddb9096a) |  |  |  |  | No |  |  |

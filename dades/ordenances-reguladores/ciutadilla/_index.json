@@ -4,7 +4,8 @@
   "nom": "Ciutadilla",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://ciutadilla.cat"
+  "web": "http://ciutadilla.cat",
+  "slug_portal": "ciutadilla"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 16,
   "amb_text": 5,
   "sense_document": 7,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 4,
   "pagines": 8,
   "ocr": 0

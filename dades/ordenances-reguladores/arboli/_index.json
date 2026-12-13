@@ -4,7 +4,8 @@
   "nom": "Arbolí",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.arboli.altanet.org"
+  "web": "http://www.arboli.altanet.org",
+  "slug_portal": "arboli"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 19,
   "amb_text": 4,
   "sense_document": 10,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 5,
   "pagines": 6,
   "ocr": 0

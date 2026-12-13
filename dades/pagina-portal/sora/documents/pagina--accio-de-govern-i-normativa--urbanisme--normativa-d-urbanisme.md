@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/accio-de-govern
 data: "2026-09-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 182
+paraules: 275
 extraccio: "html"
 motor: "3"
 ---
@@ -34,3 +34,9 @@ NORMES URBANÍSTIQUES D'APLICACIÓ A SORA
 - [Descarrega ZONIFICACIÓ NNSS NUCLI 1](https://seu-e.cat/documents/5153065/18916278/ZONIFICACI%C3%93+NNSS+NUCLI+1/5a59588e-73be-47d0-98fd-c33d4329ce38)
 
 - [Descarrega ZONIFICACIÓ NNSS NUCLI 2 CUSSONS](https://seu-e.cat/documents/5153065/18916278/ZONIFICACI%C3%93+NNSS+NUCLI+2+CUSSONS/f2dde75d-6600-4526-84b6-1b000d0b3a4c)
+
+| Normativa | Data de publicació | Enllaç | Documents | Més informació |
+|---|---|---|---|---|
+| CATÀLEG IDEC | 21-02-2025 | https://catalegs.ide.cat/geonetwork/srv/cat/catalog.search#/metadata/SPADBBU08272E1M_CAT [https://catalegs.ide.cat/geonetwork/srv/cat/catalog.search#/metadata/SPADBBU08272E1M_CAT](https://catalegs.ide.cat/geonetwork/srv/cat/catalog.search#/metadata/SPADBBU08272E1M_CAT) |  | IDEC - Accès al Institut Cartogràfic i Geològic de Catalunya (ICGC) Arxius en format WMS |
+| NORMATIVA APLICABLE I TOTS ELS DOCUMENTS ANNEXES | 21-02-2025 | https://dtes.gencat.cat/rpucportal/#/consulta/llistatResultats [https://dtes.gencat.cat/rpucportal/#/consulta/llistatResultats](https://dtes.gencat.cat/rpucportal/#/consulta/llistatResultats) |  | REGISTRE DE PLANEJAMENT URBANÍSTIC DE CATALUNYA (RPUC) |
+| ACCÉS NORMES SUBSIDIÀRIES I APROVACIONS BOPB | 01-02-2025 | https://cido.diba.cat/normativa_local/8139591/planejament-urbanistic-ajuntament-de-sora [https://cido.diba.cat/normativa_local/8139591/planejament-urbanistic-ajuntament-de-sora](https://cido.diba.cat/normativa_local/8139591/planejament-urbanistic-ajuntament-de-sora) |  | Accés al Cercador d'Informació i Documentació Oficial (CIDO). Aprovacions definitives, informes, sense text íntegre |

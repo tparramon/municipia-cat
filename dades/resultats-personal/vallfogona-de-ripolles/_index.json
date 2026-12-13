@@ -1,0 +1,66 @@
+{
+ "municipi": {
+  "ine": "17170",
+  "nom": "Vallfogona de Ripollès",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.vallfogona.cat",
+  "slug_portal": "vallfogonaderipolles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/vallfogonaderipolles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "RP-2023-6585e3",
+   "titol": "1 plaça de Peó manteniment",
+   "data": "2023-03-27",
+   "url": "https://cido.diba.cat/oposicions/14760758",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010702.pdf",
+   "fitxer": "documents/RP-2023-6585e3.md",
+   "pagines": 1,
+   "paraules": 448,
+   "sha256": "d052b9007c2c78ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-74da35",
+   "titol": "1 plaça de Mestre llar infants, tècnic d'educació infantil",
+   "data": "2023-03-27",
+   "url": "https://cido.diba.cat/oposicions/12670709",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010702.pdf",
+   "fitxer": "documents/RP-2023-74da35.md",
+   "pagines": 1,
+   "paraules": 448,
+   "sha256": "d052b9007c2c78ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  }
+ ]
+}

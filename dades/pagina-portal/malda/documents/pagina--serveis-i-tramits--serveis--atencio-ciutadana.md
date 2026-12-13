@@ -23,4 +23,4 @@ Els canals d'accés als serveis de l'Ajuntament de Maldà són:
 
 - Atenció telefònica a través del telèfon: 973 330 045
 
-- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#85ddddddc5ddddddabe6e4f1)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d1bba4bfa5b0bcb4bfa591bcb0bdb5b0ffb2b0a5)
+- Per correu electrònic a l'adreça: [a](https://seu-e.cat/cdn-cgi/l/email-protection#144c4c4c544c4c4c3a777560)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d9b3acb7adb8b4bcb7ad99b4b8b5bdb8f7bab8ad)

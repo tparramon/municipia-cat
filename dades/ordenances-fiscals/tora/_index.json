@@ -4,7 +4,8 @@
   "nom": "Torà",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://www.tora.cat"
+  "web": "http://www.tora.cat",
+  "slug_portal": "tora"
  },
  "font": {
   "datasets": [
@@ -21,12 +22,91 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 34,
+  "publicacions": 4,
+  "publicacions_text": 4
  },
  "exercicis": [
   2024,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-d66384",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 25, preu públic per l'entrada i visita guiada a la Torre de Vallferosa, article 4 (BOPL 99)",
+   "data": "2024-05-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/99/20249904132.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/99/20249904132.pdf",
+   "fitxer": "documents/OF-2024-d66384.md",
+   "pagines": 2,
+   "paraules": 395,
+   "sha256": "ec7b2eed456fa95d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17464968"
+  },
+  {
+   "id": "OF-2025-f0dd84",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 10, taxa per la prestació del servei de piscines i instal·lacions esportives municipals i OF núm. 18, taxa per l'estada a la llar d'infants El Jardí. Inclou derogació de la OF núm. 14, taxa per distribució d'aigua potable (BOPL 210)",
+   "data": "2025-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521009031.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521009031.pdf",
+   "fitxer": "documents/OF-2025-f0dd84.md",
+   "pagines": 1,
+   "paraules": 319,
+   "sha256": "3c81751ade9fec83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567517"
+  },
+  {
+   "id": "OF-2025-8b4bce",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 10, taxa per la prestació del servei de piscines i instal·lacions esportives municipals i OF núm. 18, taxa per l'estada a la llar d'infants El Jardí. Inclou derogació de la OF núm. 14, taxa per distribució d'aigua potable (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010924.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010924.pdf",
+   "fitxer": "documents/OF-2025-8b4bce.md",
+   "pagines": 12,
+   "paraules": 3170,
+   "sha256": "81eacc81fa0fdbf6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567517"
+  },
+  {
+   "id": "OF-2026-7b212d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes (24, 9, 10 i 21) (BOPL 217)",
+   "data": "2026-11-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/217/202621709580.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/217/202621709580.pdf",
+   "fitxer": "documents/OF-2026-7b212d.md",
+   "pagines": 19,
+   "paraules": 5068,
+   "sha256": "769e2f5782f26249",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22482222"
+  }
+ ]
 }

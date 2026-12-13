@@ -15,10 +15,10 @@ motor: "3"
 [Indicadors de transparència](https://seu-e.cat/ca/web/puigverdagramunt/indicadors-de-transparencia)
 
 | Àrea | Reponsable | Correu-e |
-| ALCALDE | JOAN EROLES SAMARRA | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fb919e8994979e88bb9f928b8e8f9a989294d5989a8f) |
+| ALCALDE | JOAN EROLES SAMARRA | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5c36392e3330392f1c38352c29283d3f3533723f3d28) |
 | PRIMER TINENT D’ALCALDE, REGIDORA DE CULTURA, JOVENTUT, FESTES (COMPARTIDA) I SERVEIS SOCIALS | ROSA MARIA BAELLA PEDROL |  |
 | SEGON TINENT D’ALCALDE, REGIDOR D’HISENDA, ENSENYAMENT, AGRICULTURA I FESTES (COMPARTIDA) | JOSEP BOBET BOIXADERA |  |
-| TERCER TINENT D’ALCALDE, REGIDOR DE RAMADERIA I PROMOCIÓ ECONÒMICA | JAUME ABELLANA RIERA | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#771d16021a12370705121a1e1205071e10045914181a) |
+| TERCER TINENT D’ALCALDE, REGIDOR DE RAMADERIA I PROMOCIÓ ECONÒMICA | JAUME ABELLANA RIERA | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#137972667e76536361767e7a7661637a74603d707c7e) |
 | REGIDORA | MARIA CARME CAPDEVILA MATEU |  |
 
 | Nom | Funcions | Correu-e |

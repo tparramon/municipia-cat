@@ -4,7 +4,8 @@
   "nom": "Nalec",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.nalec.cat"
+  "web": "http://www.nalec.cat",
+  "slug_portal": "nalec"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,16 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 24,
-  "amb_text": 15,
+  "amb_text": 16,
   "sense_document": 8,
   "sense_text": 0,
-  "errors": 1,
-  "pagines": 18,
-  "ocr": 0,
-  "paraules": 10939
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 20,
+  "ocr": 2
  },
  "documents": [
   {
@@ -444,17 +445,17 @@
    "titol": "Pressupost i plantilla per a l'any 2004",
    "data": "2006-02-16",
    "url": "https://cido.diba.cat/normativa_local/200454",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/normativa_local/200454 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/02/20060216/BOPL_20060216_023_023.pdf&5cbcb1ccc6f503e58cf5fac2f81759fe7f344aeaf944ff4ebf2b95828d104225: El servidor ha respost buit: https://dibaaps.diba.cat/vnis/temp/C",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_02_20060216_BOPL_20060216_023_023.pdf",
+   "fitxer": "documents/PR-2006-fe9e43.md",
+   "pagines": 1,
+   "paraules": 1155,
+   "sha256": "e2857531f3818f41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3"
   }
  ]

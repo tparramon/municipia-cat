@@ -4,7 +4,8 @@
   "nom": "Odèn",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://www.oden.cat"
+  "web": "http://www.oden.cat",
+  "slug_portal": "oden"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 6,
   "sense_document": 6,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 6,
   "ocr": 0

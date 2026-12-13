@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/sora/govern-obert-i-transparencia/gestio-economic
 data: "2026-12-02"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 86
+paraules: 142
 extraccio: "html"
 motor: "3"
 ---
@@ -36,3 +36,8 @@ PMP I PENDENTS DE PAGAMENT PER TRIMESTRES
 - [Descarrega INTERESSOS DE DEMORA 2N TRIMESTRE 2026](https://seu-e.cat/documents/5153065/0/INTERESSOS+DE+DEMORA+2N+TRIMESTRE+2026/d2e0da9c-d151-4c1b-9d9a-a8e7da79879a)
 
 - [Descarrega PAGAMENTS REALITZATS 2N TRIMESTRE 2026](https://seu-e.cat/documents/5153065/0/PAGAMENTS+REALITZATS+2N+TRIMESTRE+2026/d8624c1e-e471-4b86-938d-2a6ae0acdc3c)
+
+| Ràtio d'operacions pagades | Import de pagaments realitzats | Ràtio d'operacions pendents de pagament | Import de pagaments pendents | Període mig de pagament | Data d'actualització |
+|---|---|---|---|---|---|
+| 300.0 | 111670.2 | 44.0 | 13267.03 | 27.78 | 07-04-2025 |
+| 184.0 | 134585.8 | 31.0 | 58687.7 | 10.37 | 01-02-2025 |

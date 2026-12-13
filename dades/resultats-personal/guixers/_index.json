@@ -4,7 +4,8 @@
   "nom": "Guixers",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://guixers.ddl.net"
+  "web": "http://guixers.ddl.net",
+  "slug_portal": "guixers"
  },
  "font": {
   "datasets": [
@@ -13,35 +14,18 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/guixers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 2,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 0,
   "ocr": 0
  },
  "documents": [
-  {
-   "id": "RP-2023-4c73f7",
-   "titol": "1 plaça d'Auxiliar administratiu",
-   "data": "2023-04-27",
-   "url": "https://cido.diba.cat/oposicions/13339558",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13339558 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928296&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
-  },
   {
    "id": "RP-2023-50c471",
    "titol": "1 plaça d'Auxiliar administratiu",
@@ -55,6 +39,24 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13339563 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928296&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "RP-2023-4c73f7",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-04-27",
+   "url": "https://cido.diba.cat/oposicions/13339558",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13339558 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928296&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

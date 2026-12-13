@@ -17,13 +17,13 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 24,
-  "amb_text": 23,
+  "amb_text": 24,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 97,
-  "ocr": 17
+  "errors": 0,
+  "pagines": 105,
+  "ocr": 18
  },
  "documents": [
   {
@@ -301,17 +301,17 @@
    "titol": "Conveni entre el Consell Comarcal de l'Alt Urgell i l'Ajuntament del Pont de Bar per a l'execució de l'actuació 'IMPULSA ENERGIA. Millora de l'eficiència energètica i gestió de l'enllumenat i edificis públics a l'Alt Urgell'. Cofinançament local i autorització de terrenys.",
    "data": "2020-01-16",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0372/2020_11_0372_0.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0372/2020_11_0372_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0372/2020_11_0372_0.pdf: HTTP Error 504: Gateway Time-out)",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0372/2020_11_0372_0.pdf",
+   "fitxer": "documents/CVL-2020-95bcc9.md",
+   "pagines": 8,
+   "paraules": 3368,
+   "sha256": "7b6d90072cf6cbef",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3"
   },
   {

@@ -19,6 +19,6 @@ Nom: Josep Canal i Palau
 
 Càrrec: Alcalde
 
-Correu: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#234e5651420d424f40424f474a42634e5651420d404257)
+Correu: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5b362e293a753a37383a373f323a1b362e293a75383a2f)
 
 Telèfon: 663215544

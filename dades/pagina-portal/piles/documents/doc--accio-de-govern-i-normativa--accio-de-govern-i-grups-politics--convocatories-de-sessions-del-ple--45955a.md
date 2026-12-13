@@ -1,0 +1,48 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--45955a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43105"
+titol: "CONVOCATORIA"
+url: "https://seu-e.cat/documents/829069/0/CONVOCATORIA/3c533b71-9648-4483-9bbe-61aa3ba4fc51"
+data: "2017-03-07"
+pdf: "https://seu-e.cat/documents/829069/0/CONVOCATORIA/3c533b71-9648-4483-9bbe-61aa3ba4fc51"
+pagines: 1
+paraules: 159
+extraccio: "docx"
+motor: "3"
+---
+CONVOCATÒRIA SESSIÓ ORDINÀRIA DEL PLE DE L’AJUNTAMENT
+
+DIA 21 DE JUNY DE 2016 – 20.00 HORES
+
+Ordre del dia
+
+APROVACIÓ ACTA EXTRORDINÀRIA 13/10/2015
+
+APROVACIÓ ACTA ORDINÀRIA 15/03/2016
+
+aprovació acta EXTRAORDINÀRIA 13/04/2016
+
+DONAR COMPTE DELS DECRETS D’ALCALDIA.
+
+pROPOSTA D’ACORD PER DONAR DE BAIXA L’ADHESIO AL CONSORCI LOCALRET.
+
+ACORD PLENARI PER TAL DE RETIRAR ELS TRACTAMENTS HONORÍFICS A FRANCISCO FRANCO.
+
+APROVAR LA DISPOSICIÓ ACTUALITZADA PER A LA INSCRIPCIÓ DELS FITXERS DE L'AJUNTAMENT A L'AUTORITAT CATALANA DE PROTECCIÓ DE DADES.
+
+PROPOSTA D’ACORD PER L’APROVACIÓ INICIAL DE LA MODIFICACIÓ PUNTUAL DELES NORMES SUBSIDIÀRIES DE PLANEJAMENT DEL MUNICIPI DE LES PILES.REORDANACIÓ DEL NUCLI URBÀ DE BIURE DE GAIÀ.
+
+DONAR COMPTE DE LA LIQUIDACIÓ PRESSUPOST 2015.
+
+10.proposta d’acord per signar un conveni entre l’ajuntament de les piles i la parròquia de biure.
+
+PRECS I PREGUNTES.
+
+LES PILES, 17 DE JUNY DE 2016
+
+L’ALCALDE
+
+MAGÍ BALCELLS GASOL

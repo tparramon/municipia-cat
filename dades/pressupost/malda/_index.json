@@ -4,7 +4,8 @@
   "nom": "Maldà",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.malda.cat"
+  "web": "http://www.malda.cat",
+  "slug_portal": "malda"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 16,
   "sense_document": 9,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 18,
   "ocr": 0

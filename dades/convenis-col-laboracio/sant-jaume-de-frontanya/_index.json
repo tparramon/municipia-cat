@@ -17,12 +17,13 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 17,
-  "amb_text": 16,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 1,
-  "pagines": 123,
-  "ocr": 10
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 127,
+  "ocr": 11
  },
  "documents": [
   {
@@ -66,17 +67,17 @@
    "titol": "Conveni específic entre els ajuntaments de Bagà i de Sant Jaume de Frontanyà per a la prestació de serveis administratius.",
    "data": "2023-02-22",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2760/2023_11_2760_0.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2760/2023_11_2760_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2760/2023_11_2760_0.pdf: HTTP Error 504: Gateway Time-out)",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2760/2023_11_2760_0.pdf",
+   "fitxer": "documents/CVL-2023-8a7d20.md",
+   "pagines": 4,
+   "paraules": 1279,
+   "sha256": "87c1e864a1b45ae2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3"
   },
   {

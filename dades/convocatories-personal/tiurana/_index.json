@@ -4,7 +4,8 @@
   "nom": "Tiurana",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.tiurana.cat"
+  "web": "http://www.tiurana.cat",
+  "slug_portal": "tiurana"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 9,
   "amb_text": 3,
   "sense_document": 1,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 5,
   "pagines": 15,
   "ocr": 0

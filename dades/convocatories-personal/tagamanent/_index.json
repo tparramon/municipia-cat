@@ -4,7 +4,8 @@
   "nom": "Tagamanent",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.tagamanent.cat"
+  "web": "http://www.tagamanent.cat",
+  "slug_portal": "tagamanent"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 11,
   "sense_document": 5,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 42,
   "ocr": 0

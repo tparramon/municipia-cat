@@ -4,7 +4,8 @@
   "nom": "Viladasens",
   "comarca": "Gironès",
   "provincia": "Girona",
-  "web": "http://www.viladasens.org"
+  "web": "http://www.viladasens.org",
+  "slug_portal": "viladasens"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 13,
   "sense_document": 2,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 37,
   "ocr": 0

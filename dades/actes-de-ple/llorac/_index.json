@@ -4,7 +4,8 @@
   "nom": "Llorac",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.llorac.altanet.org"
+  "web": "http://www.llorac.altanet.org",
+  "slug_portal": "llorac"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,16 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 116,
-  "amb_text": 108,
+  "amb_text": 109,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 8,
-  "pagines": 1845,
-  "ocr": 0,
-  "paraules": 729924
+  "pendent_ocr": 0,
+  "errors": 7,
+  "pagines": 1850,
+  "ocr": 1
  },
  "documents": [
   {
@@ -1164,17 +1165,17 @@
    "titol": "Acta del Ple extraordinària del 22 de novembre de 2017",
    "data": "2017-11-22",
    "url": "https://media.seu-e.cat/acteca/4307330008/2017/98bdf930-1236-4a2c-afb3-38506d39d8bf/ACTA%20SESSI%d3%20EXTRAOR%20%20EL%20DIA%2022%20DE%20NOVEMBRE%20DE%202018.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/4307330008/2017/98bdf930-1236-4a2c-afb3-38506d39d8bf/ACTA%20SESSI%d3%20EXTRAOR%20%20EL%20DIA%2022%20DE%20NOVEMBRE%20DE%202018.pdf (https://media.seu-e.cat/acteca/4307330008/2017/98bdf930-1236-4a2c-afb3-38506d39d8bf/ACTA%20SESSI%d3%20EXTRAOR%20%20EL",
+   "pdf": "https://media.seu-e.cat/acteca/4307330008/2017/98bdf930-1236-4a2c-afb3-38506d39d8bf/ACTA%20SESSI%d3%20EXTRAOR%20%20EL%20DIA%2022%20DE%20NOVEMBRE%20DE%202018.pdf",
+   "fitxer": "documents/AP-2017-569177.md",
+   "pagines": 5,
+   "paraules": 1454,
+   "sha256": "a60791985afe1788",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3"
   },
   {
@@ -1898,24 +1899,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2011-03dd41",
-   "titol": "Acta del Ple extraordinària del 8 de juliol de 2011",
-   "data": "2011-07-08",
-   "url": "https://media.seu-e.cat/acteca/4307330008/2011/11bcb4e7-0e60-4580-9592-b0e4090fadcf/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%208%20DE%20JULIOL%20ORGA.%20AJUNT..….pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/4307330008/2011/11bcb4e7-0e60-4580-9592-b0e4090fadcf/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%208%20DE%20JULIOL%20ORGA.%20AJUNT..….pdf (https://media.seu-e.cat/acteca/4307330008/2011/11bcb4e7-0e60-4580-9592-b0e4090fadcf/ACTA%20DE%20LA%20SESSI%d",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
-  },
-  {
    "id": "AP-2011-221600",
    "titol": "Acta del Ple extraordinària del 8 de juliol de 2011",
    "data": "2011-07-08",
@@ -1931,6 +1914,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2011-03dd41",
+   "titol": "Acta del Ple extraordinària del 8 de juliol de 2011",
+   "data": "2011-07-08",
+   "url": "https://media.seu-e.cat/acteca/4307330008/2011/11bcb4e7-0e60-4580-9592-b0e4090fadcf/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%208%20DE%20JULIOL%20ORGA.%20AJUNT..….pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/4307330008/2011/11bcb4e7-0e60-4580-9592-b0e4090fadcf/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%208%20DE%20JULIOL%20ORGA.%20AJUNT..….pdf (https://media.seu-e.cat/acteca/4307330008/2011/11bcb4e7-0e60-4580-9592-b0e4090fadcf/ACTA%20DE%20LA%20SESSI%d",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3"
   },
   {

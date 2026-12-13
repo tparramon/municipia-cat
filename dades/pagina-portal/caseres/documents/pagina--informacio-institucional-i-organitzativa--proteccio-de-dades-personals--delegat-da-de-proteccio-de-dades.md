@@ -9,14 +9,28 @@ url: "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/informacio-i
 data: "2022-01-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 19
+paraules: 32
 extraccio: "html"
 motor: "3"
 ---
+Nom de l'ens
+
 Diputació de Tarragona
+
+Unitat encarregada
 
 Unitat de Protecció de dades i Transparència
 
+Correu electrònic
+
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+
+Telèfon
+
 977296699
 
+Adreça postal
+
 Carrer Pere Martell, núm. 2. CP 43001 Tarragona
+
+Observacions

@@ -1,0 +1,48 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4bf92f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43105"
+titol: "Convocatòria ple 20171219"
+url: "https://seu-e.cat/documents/829069/8826287/Convocat%C3%B2ria+ple+20171219/cfea7633-c135-442a-a020-f9b59f4a7734"
+data: "2017-12-19"
+pdf: "https://seu-e.cat/documents/829069/8826287/Convocat%C3%B2ria+ple+20171219/cfea7633-c135-442a-a020-f9b59f4a7734"
+pagines: 1
+paraules: 215
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+<u>aj.piles@altanet.org</u> http://www.lespiles.cat Núm. Exp.: 2017-141 
+
+
+**Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
+
+# **<u>CONVOCATÒRIA SESSIÓ ORDINÀRIA DEL PLE DE L’AJUNTAMENT</u>** 
+
+DIA 19 DE DESEMBRE DE 2017 – 20:00 HORES 
+
+<u>ORDRE DEL DIA</u> 
+
+1. APROVACIÓ ACTA ORDINÀRIA 19/ 09/2017 
+
+2. APROVACIÓ ACTA EXTRAORDINÀRIA 24/10/2017 
+
+3. DONAR COMPTE DELS DECRETS D’ALCALDIA. 4. PROPOSTA D’ACORD PER APROVAR EL PROJECTE D’ARRANJAMENT DE L’ESGLÉSIA DE LA MARE DE DÉU DE LA LLET DE SANT GALLARD. 
+
+5. PROPOSTA D’ACORD PER APROVAR EL PROJECTE DE CONSTRUIR UN DIPÒSIT D’AIGUA POTABLE AL NUCLI URBÀ DE BIURE. 
+
+6. PROPOSTA PER APROVAR LA VERIFICACIÓ DE LA MODIFICACIÓ DE NORMES SUBSIDIÀRIES DE PLANEJAMENT DE LES PILES.UNITAT D’ACTUIACIÓ UA1 
+
+7. PROPOSTA D’ACORD PER APROVAR LA DELEGACIÓ AL CONSELL COMARCAL DE LA CONCA DE BARBERÀ LA REDACCIÓ DEL PLA DIRECTOR DEL SERVEI MUNICIPAL D’ABASTAMENT D’AIGUA. 
+
+8. PROPOSTA D’ACORD PER APROVAR UN PROTOCOL DE COL·LABORACIÓ ENTRE LA DIPUTACIÓ DE TARRAGONA I L’AJUNTAMENT DE LES PILES PER IMPULSAR LA CREACIÓ DE LA TAULA DEL GAIÀ. 
+
+9. PRECS I PREGUNTES. 
+
+LES PILES, 15 DE DESEMBRE  DE 2017 
+
+L’ALCALDE MAGÍ BALCELLS GASOL
+

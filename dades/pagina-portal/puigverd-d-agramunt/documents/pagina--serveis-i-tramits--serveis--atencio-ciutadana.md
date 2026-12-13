@@ -23,6 +23,6 @@ Els canals d'accés als serveis de Puigverd d’Agramunt són:
 
 - Atenció telefònica a través del telèfon: 973391068
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#40212a352e34212d252e34003035292736253224212732212d352e346e24242c6e2e2534)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcddd6c9d2c8ddd1d9d2c8fcccc9d5dbcad9ced8dddbceddd1c9d2c892d8d8d092d2d9c8)
 
 [Indicadors de transparència](https://seu-e.cat/ca/web/puigverdagramunt/indicadors-de-transparencia)

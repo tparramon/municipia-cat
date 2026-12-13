@@ -21,4 +21,4 @@ Telèfon: 973623037
 
 Horari d'atenció al públic: de 9:30 a 14:30h
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#64050e110a100509010a1024080805000b1616014a0000084a0a0110)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#89e8e3fce7fde8e4ece7fdc9e5e5e8ede6fbfbeca7edede5a7e7ecfd)

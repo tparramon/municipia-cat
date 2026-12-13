@@ -4,7 +4,8 @@
   "nom": "Tiurana",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.tiurana.cat"
+  "web": "http://www.tiurana.cat",
+  "slug_portal": "tiurana"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 9,
   "amb_text": 5,
   "sense_document": 2,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 7,
   "ocr": 0

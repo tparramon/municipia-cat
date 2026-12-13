@@ -4,7 +4,8 @@
   "nom": "Pinós",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://pinos.ddl.net"
+  "web": "http://pinos.ddl.net",
+  "slug_portal": "pinos"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 2,
   "sense_document": 3,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3,
   "ocr": 0

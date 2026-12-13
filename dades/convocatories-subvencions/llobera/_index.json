@@ -4,7 +4,8 @@
   "nom": "Llobera",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://llobera.cat"
+  "web": "http://llobera.cat",
+  "slug_portal": "llobera"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 0,
   "sense_document": 1,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 0,
   "ocr": 0

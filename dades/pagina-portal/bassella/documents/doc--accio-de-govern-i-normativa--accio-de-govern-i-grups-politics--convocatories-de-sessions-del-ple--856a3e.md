@@ -1,0 +1,73 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--856a3e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25044"
+titol: "PLN-2024-2"
+url: "https://seu-e.cat/documents/1704355/0/PLN-2024-2/095b1e0d-0b9f-4d74-9cc6-2be3ce0b73fc"
+data: "2024-04-15"
+pdf: "https://seu-e.cat/documents/1704355/0/PLN-2024-2/095b1e0d-0b9f-4d74-9cc6-2be3ce0b73fc"
+pagines: 2
+paraules: 244
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+# ANUNCI 
+
+|**Expedient núm.**|**Òrgan col·legiat**|
+|---|---|
+|PLN/2024/2|El Ple|
+
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+**Data i hora:** 
+
+
+15 / d’abril / 2024 a les 19:00 
+
+## **Lloc:** 
+
+Saló de Plens 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  RATIFICACIÓ DE LA CONVOCATÒRIA DE SESSIÓ ORDINÀRIA. 
+
+2.  APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR. 
+
+3.  EXPEDIENT 61/2024: ELECCIONS AL PARLAMENT DE CATALUNYA 2024 - MEMBRES MESES ELECTORALS. 
+
+4.  EXPEDIENT 28/2024: RATIFICACIÓ DEL DECRET DE L'ALCALDIA NÚM. 26/2024 D'ADJUDICACIÓ DEL CONTRACTE D'OBRES "URBANITZACIÓ CARRERS OGERN (FASE 1) PLAÇA JAUME I-PUJADA ESGLÉSIA". 
+
+5.  EXPEDIENT 74/2024: ADHESIÓ, SI ESCAU, A L’ACORD MARC DEL SERVEI D’ ASSESSORAMENT I MEDIACIÓ D’ASSEGURANCES (EXP.2018.07) I A L’ACORD MARC DEL SERVEI D’ASSEGURANCES (EXP 2022.06): RESPONSABILITAT CIVIL I PATRIMONIAL (LOT 2). 
+
+6.  FACTURES I PAGAMENTS. 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+7.  EXPEDIENT 55/2024: DONAR COMPTE DE LA LIQUIDACIÓ DEL PRESSUPOST DE L’ EXERCICI 2023. 
+
+8.  EXPEDIENT 71/2024: DONAR COMPTE DE L’INFORME ANUAL DE L’EXERCICI DE LA FUNCIÓ INTERVENTORA CORRESPONENT A L’EXERCICI 2023.
+
+<!-- pàgina 2 -->
+
+9.  EXPEDIENT 72/2024: DONAR COMPTE DE L’INFORME RESUM ANUAL DEL RESULTAT DEL CONTROL INTERN DE L’EXERCICI 2023. 
+
+10.  EXPEDIENT 73/2024: DONAR COMPTE DEL PLA ANUAL DE CONTROL FINANCER DE L'EXERCICI 2024. 
+
+11.  DONAR COMPTE DELS DECRETS DE L’ALCALDIA. 
+
+## **C) PRECS I PREGUNTES** 
+
+12.  PRECS I PREGUNTES. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

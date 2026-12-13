@@ -4,7 +4,8 @@
   "nom": "Bassella",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://bassella.ddl.net"
+  "web": "http://bassella.ddl.net",
+  "slug_portal": "bassella"
  },
  "font": {
   "datasets": [
@@ -16,10 +17,11 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 160,
-  "amb_text": 159,
+  "amb_text": 160,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 1,
+  "pendent_ocr": 0,
+  "errors": 0,
   "pagines": 1791,
   "ocr": 3
  },
@@ -1789,24 +1791,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2015-2e4b09",
-   "titol": "Acta del Ple extraordinària del 28 de juny de 2015",
-   "data": "2015-06-28",
-   "url": "https://media.seu-e.cat/acteca/2504470005/2015/b0d28d7e-9907-4333-a7d4-ec52ade34f52/150628SE.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2504470005/2015/b0d28d7e-9907-4333-a7d4-ec52ade34f52/150628SE.pdf",
-   "fitxer": "documents/AP-2015-2e4b09.md",
-   "pagines": 2,
-   "paraules": 382,
-   "sha256": "12fe39f470d441ea",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3"
-  },
-  {
    "id": "AP-2015-c0bc11",
    "titol": "Acta del Ple extraordinària del 28 de juny de 2015",
    "data": "2015-06-28",
@@ -1822,6 +1806,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2015-2e4b09",
+   "titol": "Acta del Ple extraordinària del 28 de juny de 2015",
+   "data": "2015-06-28",
+   "url": "https://media.seu-e.cat/acteca/2504470005/2015/b0d28d7e-9907-4333-a7d4-ec52ade34f52/150628SE.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504470005/2015/b0d28d7e-9907-4333-a7d4-ec52ade34f52/150628SE.pdf",
+   "fitxer": "documents/AP-2015-2e4b09.md",
+   "pagines": 2,
+   "paraules": 382,
+   "sha256": "12fe39f470d441ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3"
   },
   {
@@ -2513,15 +2515,15 @@
    "titol": "Acta del Ple ordinària del 1 de febrer de 2012",
    "data": "2012-02-01",
    "url": "https://media.seu-e.cat/acteca/2504470005/2012/5020f191-f119-4a25-8818-73a6abd6e0d8/120201SO.doc",
-   "pdf": null,
-   "fitxer": null,
+   "pdf": "https://media.seu-e.cat/acteca/2504470005/2012/5020f191-f119-4a25-8818-73a6abd6e0d8/120201SO.doc",
+   "fitxer": "documents/AP-2012-74979e.md",
    "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/2504470005/2012/5020f191-f119-4a25-8818-73a6abd6e0d8/120201SO.doc (https://media.seu-e.cat/acteca/2504470005/2012/5020f191-f119-4a25-8818-73a6abd6e0d8/120201SO.doc: name 'illegible' is not defined)",
-   "format": "pdf",
+   "paraules": 1134,
+   "sha256": "89f33d4978b8f2eb",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
    "finestra": null,
    "pagines_text": null,
    "motor": "3"
@@ -2725,24 +2727,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2011-06ee46",
-   "titol": "Acta del Ple ordinària del 26 de gener de 2011",
-   "data": "2011-01-26",
-   "url": "https://media.seu-e.cat/acteca/2504470005/2011/c939d322-11b4-4a3d-be11-dc74cfe99864/100127SO.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2504470005/2011/c939d322-11b4-4a3d-be11-dc74cfe99864/100127SO.pdf",
-   "fitxer": "documents/AP-2011-06ee46.md",
-   "pagines": 8,
-   "paraules": 2996,
-   "sha256": "e5e4f063df9c7675",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 8,
-   "motor": "3"
-  },
-  {
    "id": "AP-2011-96195b",
    "titol": "Acta del Ple ordinària del 26 de gener de 2011",
    "data": "2011-01-26",
@@ -2758,6 +2742,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 21,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2011-06ee46",
+   "titol": "Acta del Ple ordinària del 26 de gener de 2011",
+   "data": "2011-01-26",
+   "url": "https://media.seu-e.cat/acteca/2504470005/2011/c939d322-11b4-4a3d-be11-dc74cfe99864/100127SO.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504470005/2011/c939d322-11b4-4a3d-be11-dc74cfe99864/100127SO.pdf",
+   "fitxer": "documents/AP-2011-06ee46.md",
+   "pagines": 8,
+   "paraules": 2996,
+   "sha256": "e5e4f063df9c7675",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3"
   },
   {

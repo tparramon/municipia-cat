@@ -4,7 +4,8 @@
   "nom": "Vallclara",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.vallclara.cat"
+  "web": "http://www.vallclara.cat",
+  "slug_portal": "vallclara"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 27,
   "amb_text": 11,
   "sense_document": 14,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 11,
   "ocr": 0

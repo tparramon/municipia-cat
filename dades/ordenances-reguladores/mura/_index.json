@@ -4,7 +4,8 @@
   "nom": "Mura",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.mura.cat"
+  "web": "http://www.mura.cat",
+  "slug_portal": "mura"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 23,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 24,
   "ocr": 0

@@ -4,7 +4,8 @@
   "nom": "Llorac",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.llorac.altanet.org"
+  "web": "http://www.llorac.altanet.org",
+  "slug_portal": "llorac"
  },
  "font": {
   "datasets": [
@@ -13,14 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 8,
-  "amb_text": 6,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 2,
-  "pagines": 12,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 16,
   "ocr": 0
  },
  "documents": [
@@ -29,17 +31,17 @@
    "titol": "Ajuts individuals per a les depeses (adquisició de llibres, matrícula, despeses de transports i d'altres) derivades de la realització d'estudis en els nivells d'educació infantil, primària, secundària (obligatòria i voluntària) i universitària, curs 2026-2027",
    "data": "2026-10-02",
    "url": "https://cido.diba.cat/subvencions/22267031",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/22267031 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2010_11_20101110_BOPT_20101110_037_038.pdf",
+   "fitxer": "documents/CS-2026-255f3d.md",
+   "pagines": 2,
+   "paraules": 2091,
+   "sha256": "3bd8c53906843922",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3"
   },
   {
@@ -119,17 +121,17 @@
    "titol": "Ajuts individuals per a les depeses (adquisició de llibres, matrícula, despeses de transports i d'altres) derivades de la realització d'estudis en els nivells d'educació infantil, primària, secundària (obligatòria i voluntària) i universitària, curs 2021-2022",
    "data": "2021-09-22",
    "url": "https://cido.diba.cat/subvencions/12272700",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12272700 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2010_11_20101110_BOPT_20101110_037_038.pdf",
+   "fitxer": "documents/CS-2021-95a15e.md",
+   "pagines": 2,
+   "paraules": 2091,
+   "sha256": "3bd8c53906843922",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3"
   },
   {

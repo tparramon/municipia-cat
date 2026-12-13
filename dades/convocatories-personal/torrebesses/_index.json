@@ -4,7 +4,8 @@
   "nom": "Torrebesses",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.torrebesses.cat"
+  "web": "http://www.torrebesses.cat",
+  "slug_portal": "torrebesses"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 8,
   "sense_document": 6,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 6,
   "pagines": 108,
   "ocr": 1

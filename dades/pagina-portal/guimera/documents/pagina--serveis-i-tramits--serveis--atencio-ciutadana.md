@@ -25,4 +25,4 @@ Ctra. de Tàrrega, 26 - 25341 Guimerà (l'Urgell)
 
 - Atenció telefònica a través del telèfon: 973 303 038
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c5a4afb0abb1a4a8a0abb185a2b0aca8a0b7a4eba6a4b1)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#25444f504b514448404b516542504c484057440b464451)

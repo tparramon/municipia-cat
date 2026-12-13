@@ -4,7 +4,8 @@
   "nom": "Bovera",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "http://bovera.ddl.net"
+  "web": "http://bovera.ddl.net",
+  "slug_portal": "bovera"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 3,
   "sense_document": 3,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 5,
   "ocr": 0

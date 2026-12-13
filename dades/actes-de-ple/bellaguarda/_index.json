@@ -4,7 +4,8 @@
   "nom": "Bellaguarda",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "https://www.bellaguarda.cat"
+  "web": "https://www.bellaguarda.cat",
+  "slug_portal": "bellaguarda"
  },
  "font": {
   "datasets": [
@@ -16,10 +17,11 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 122,
-  "amb_text": 119,
+  "amb_text": 120,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 3,
+  "pendent_ocr": 0,
+  "errors": 2,
   "pagines": 919,
   "ocr": 44
  },
@@ -385,24 +387,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2023-bc5404",
-   "titol": "Acta del Ple extraordinària del 27 de juny de 2023",
-   "data": "2023-06-27",
-   "url": "https://media.seu-e.cat/acteca/2517060009/2023/d5363ae6-edd4-4c2c-add0-a46a15f5d6a1/072023extraordinariadistribucio.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2517060009/2023/d5363ae6-edd4-4c2c-add0-a46a15f5d6a1/072023extraordinariadistribucio.pdf",
-   "fitxer": "documents/AP-2023-bc5404.md",
-   "pagines": 7,
-   "paraules": 1995,
-   "sha256": "057c8c6260a5c6f6",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 7,
-   "motor": "3"
-  },
-  {
    "id": "AP-2023-065e6a",
    "titol": "Acta del Ple extraordinària del 27 de juny de 2023",
    "data": "2023-06-27",
@@ -418,6 +402,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2023-bc5404",
+   "titol": "Acta del Ple extraordinària del 27 de juny de 2023",
+   "data": "2023-06-27",
+   "url": "https://media.seu-e.cat/acteca/2517060009/2023/d5363ae6-edd4-4c2c-add0-a46a15f5d6a1/072023extraordinariadistribucio.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2517060009/2023/d5363ae6-edd4-4c2c-add0-a46a15f5d6a1/072023extraordinariadistribucio.pdf",
+   "fitxer": "documents/AP-2023-bc5404.md",
+   "pagines": 7,
+   "paraules": 1995,
+   "sha256": "057c8c6260a5c6f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3"
   },
   {
@@ -1973,15 +1975,15 @@
    "titol": "Acta del Ple ordinària del 13 de març de 2013",
    "data": "2013-03-13",
    "url": "https://media.seu-e.cat/acteca/2517060009/2013/c7d03a68-ec17-4551-9cf8-c842e37b9dca/ACTA%2013.03.2013.docx",
-   "pdf": null,
-   "fitxer": null,
+   "pdf": "https://media.seu-e.cat/acteca/2517060009/2013/c7d03a68-ec17-4551-9cf8-c842e37b9dca/ACTA%2013.03.2013.docx",
+   "fitxer": "documents/AP-2013-c6fde4.md",
    "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/2517060009/2013/c7d03a68-ec17-4551-9cf8-c842e37b9dca/ACTA%2013.03.2013.docx (https://media.seu-e.cat/acteca/2517060009/2013/c7d03a68-ec17-4551-9cf8-c842e37b9dca/ACTA%2013.03.2013.docx: name 'illegible' is not defined)",
-   "format": "pdf",
+   "paraules": 11374,
+   "sha256": "1b87e28cc38407aa",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
    "finestra": null,
    "pagines_text": null,
    "motor": "3"

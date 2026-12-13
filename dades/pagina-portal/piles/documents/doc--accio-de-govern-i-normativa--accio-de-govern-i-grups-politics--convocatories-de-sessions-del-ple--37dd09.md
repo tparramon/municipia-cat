@@ -1,0 +1,54 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--37dd09"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43105"
+titol: "cONVOATÒRIA 001 2018"
+url: "https://seu-e.cat/documents/829069/8826287/cONVOAT%C3%92RIA+001+2018/b0286887-f801-4ea5-a0e7-bfd9a7235846"
+data: "2018-03-20"
+pdf: "https://seu-e.cat/documents/829069/8826287/cONVOAT%C3%92RIA+001+2018/b0286887-f801-4ea5-a0e7-bfd9a7235846"
+pagines: 1
+paraules: 200
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+<u>aj.piles@altanet.org</u> http://www.lespiles.cat Núm. Exp.: 2017-141 
+
+
+**Ajuntament de Les Piles** c/ Major 23 Bx 43428 Les Piles Telf. Fax: 977881088 
+
+# **<u>CONVOCATÒRIA SESSIÓ ORDINÀRIA DEL PLE DE L’AJUNTAMENT</u>** 
+
+DIA 20 DE MARÇ DE 2018 – 20:00 HORES 
+
+<u>ORDRE DEL DIA</u> 
+
+1. APROVACIÓ ACTA ORDINÀRIA 21 /12/2017 2. DONAR COMPTE DELS DECRETS D’ALCALDIA. 
+
+3. PROPOSTA D’ACORD PER APROVAR LES FESTES LOCALS DE L’ANY 2019. 
+
+4. DONAR COMPTE DE L’APROVACIÓ DEL CONVENI DE COL·LABORACIÓ EN MATERIA DE JOVENTUT ENTRE L’AJUNTAMENT DE LES PILES I EL CONSELL COMARCAL 
+
+5. DONAR COMPTE DE LA LIQUIDACIÓ DE L’EXERCICI  2017. 
+
+6. BASES REGULADORES DEL CONCURS I REQUISITS PER ADJUDICAR LA BARRA DE LA NIT JOVE 2018 DE LES PILES 
+
+7. BASES REGULADORES DEL CONCURS I REQUISITS PER ADJUDICAR LA BARRA DE LA FESTA MAJOR 2018 DE LES PILES. 
+
+8. DONAR COMPTE DEL PLA PRESSUPOSTARI A MIG TERMINI 20182020. 
+
+9. RENUNCIA DE L’ALCALDE MAGÍ BALCELLS GASOL. 
+
+10. PRECS I PREGUNTES. 
+
+## **AFEGIR PUNT MODIFICACIÓ DE CRÈDIT AFEGIR PUNT DONAR COMPTE LIQUIDACIÓ 2018** 
+
+LES PILES, 16 DE MARÇ  DE 2018 
+
+L’ALCALDE MAGÍ BALCELLS GASOL 
+
+1
+

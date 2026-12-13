@@ -23,4 +23,4 @@ Els canals d'accés als serveis de l'Ajuntament de Caseres són:
 
 - Atenció telefònica a través del telèfon: 977431909
 
-- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dcbdb6f2bfbdafb9aeb9af9cbdb0a8bdb2b9a8f2b3aebb)
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#82e3e8ace1e3f1e7f0e7f1c2e3eef6e3ece7f6acedf0e5)

@@ -4,7 +4,8 @@
   "nom": "Llimiana",
   "comarca": "Pallars Jussà",
   "provincia": "Lleida",
-  "web": "http://llimiana.ddl.net"
+  "web": "http://llimiana.ddl.net",
+  "slug_portal": "llimiana"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/llimiana/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 88,
   "amb_text": 86,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 685,
   "ocr": 31
@@ -1339,24 +1341,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2017-7785ca",
-   "titol": "Acta del Ple ordinària del 6 de febrer de 2017",
-   "data": "2017-02-06",
-   "url": "https://media.seu-e.cat/acteca/2512880001/2017/3856f8b9-cf42-4601-800b-6065a7867790/acta%206%20de%20febrer%20de%202017.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2512880001/2017/3856f8b9-cf42-4601-800b-6065a7867790/acta%206%20de%20febrer%20de%202017.pdf",
-   "fitxer": "documents/AP-2017-7785ca.md",
-   "pagines": 14,
-   "paraules": 6135,
-   "sha256": "c05d5f9b49a8a53d",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "14 de 14 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 14,
-   "motor": "3"
-  },
-  {
    "id": "AP-2017-5953ba",
    "titol": "Acta del Ple ordinària del 6 de febrer de 2017",
    "data": "2017-02-06",
@@ -1372,6 +1356,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2017-7785ca",
+   "titol": "Acta del Ple ordinària del 6 de febrer de 2017",
+   "data": "2017-02-06",
+   "url": "https://media.seu-e.cat/acteca/2512880001/2017/3856f8b9-cf42-4601-800b-6065a7867790/acta%206%20de%20febrer%20de%202017.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2512880001/2017/3856f8b9-cf42-4601-800b-6065a7867790/acta%206%20de%20febrer%20de%202017.pdf",
+   "fitxer": "documents/AP-2017-7785ca.md",
+   "pagines": 14,
+   "paraules": 6135,
+   "sha256": "c05d5f9b49a8a53d",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "14 de 14 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
    "motor": "3"
   },
   {

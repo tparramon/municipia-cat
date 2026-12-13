@@ -9,8 +9,19 @@ url: "https://seu-e.cat/ca/web/duesaigues/govern-obert-i-transparencia/informaci
 data: "2026-12-12"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 7
+paraules: 384
 extraccio: "html"
 motor: "3"
 ---
 - [Descarrega Decret llistat prov Aux Adm](https://seu-e.cat/documents/4832351/10986940/Decret+llistat+prov+Aux+Adm/c101f8a0-2345-40be-8858-11a77dca99bb)
+
+| Denominació | Número de places | Data d'inici | Data de fi | Expedient | Documents | Sistema de selecció | Tipus de personal | Grup de titulació | Altres requisits | Matèries | Estat | Data de les proves | Lloc de les proves | Dades de les publicacions | Més informació |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| llista provisional admesos procés estabilització aux adm | 1 |  |  | 4305370005-2023-0000002 | Anunci llistat provisional [Anunci llistat provisional](https://seu-e.cat/documents/4832351/15579773/Anunci+llistat+provisional/8cf86809-e8a6-4a30-ab3f-3ea2c69436ea) | lliure | funcionarial | C2 |  |  |  | 14-04-2023 |  |  | Llistat provisional admesos procés estabilització personal Aux Adm |
+| Bases i convocatòria personal funcionari | 1 |  |  |  | Bases estabilitzacio PF.pdf [Bases estabilitzacio PF.pdf](https://seu-e.cat/documents/4832351/15265147/Bases+estabilitzacio+PF.pdf/55b71db6-d60e-49d1-a134-40b9a01f6de2) | concurs mèrits |  |  |  |  |  |  |  |  |  |
+| Bases i convocatòria personal laboral fix | 3 |  |  |  | Bases estabilització PL.pdf [Bases estabilització PL.pdf](https://seu-e.cat/documents/4832351/15265114/Bases+estabilitzaci%C3%B3+PL.pdf/e3d17edd-d3ba-4086-8aa0-cd3d6384c46e) | concurs mèrits |  |  |  |  |  |  |  |  |  |
+| Anunci baremació Aux Adm | 1 | 21-12-2020 |  |  | Anunci baremació [Anunci baremació](https://seu-e.cat/documents/4832351/10876303/Anunci+baremaci%C3%B3/21ff1386-e14c-4ce2-bbf1-333bf8781f86) | bossa | laboral | C2 |  |  |  |  |  |  |  |
+| Llista definitiva Aux Adm | 1 | 16-12-2020 | 16-12-2020 |  | Llista definitiva Aux [Llista definitiva Aux](https://seu-e.cat/documents/4832351/10986940/Llista+definitiva+Aux/8993173e-6c0f-4164-b714-1e9c1415b411) | borsa treball | laboral | C2 |  |  |  | 16-12-2020 | Duesaigües |  |  |
+| Auxiliar Administratiu | 1 | 19-10-2020 |  |  | Bases Aux Adm [Bases Aux Adm](https://seu-e.cat/documents/4832351/10876303/Bases+Aux+Adm/84a435c1-f0e5-4b1e-84b2-19c32d2d3aaa) | Borsa de treball | Laboral temporal | C2 |  |  |  |  |  |  |  |
+| Conserge piscina 2020 | 1 | 17-06-2020 | 23-06-2020 | 1/2020 | Bases convocatòria conserge Instància [Bases convocatòria conserge](https://seu-e.cat/documents/4832351/10615644/Bases+convocat%C3%B2ria+conserge/61c4fa56-1850-4c87-9cc7-3eb051153350) [Instància](https://seu-e.cat/documents/4832351/10615644/Inst%C3%A0ncia/734f0448-ec61-48cd-a6ca-0caa7fa47e62) | CONCURS DE VALORACIÓ DE MÈRITS, PROCEDIMENT DE MÀXIMA URGÈNCIA | LABORAL TEMPORAL | E/AP |  |  |  | 23-06-2020 |  |  | Convocatòria i Bases del procés selectiu per a la constitució d'una borsa de treball de conserge de l'Ens de Duesaigües - Concurs de valoració de mèrits, procediment de màxima urgència |
+| Conserge Piscina 2017 | 1 | 20-06-2017 | 22-06-2017 | 1/2017 | Bases Conserge Piscina 2017 [Bases Conserge Piscina 2017](https://seu-e.cat/documents/4832351/0/Bases+Conserge+Piscina+2017/98bb0af3-37a5-460b-8811-95c1a33f2b6a) | concurs | Interí | AP |  |  |  | 23-06-2017 | Consell Comarcal Baix Camp |  |  |

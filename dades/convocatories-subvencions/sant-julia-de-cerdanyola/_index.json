@@ -1,0 +1,84 @@
+{
+ "municipi": {
+  "ine": "08903",
+  "nom": "Sant Julià de Cerdanyola",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.santjuliadecerdanyola.cat/",
+  "slug_portal": "santjuliadecerdanyola"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-72d3d9",
+   "titol": "Ajuts individuals de mobilitat adreçats a l'alumnat d'ensenyaments post obligatoris, curs 2026-2027",
+   "data": "2026-09-28",
+   "url": "https://cido.diba.cat/subvencions/22239198",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3993847",
+   "fitxer": "documents/CS-2026-72d3d9.md",
+   "pagines": 1,
+   "paraules": 187,
+   "sha256": "6beec1b80aaa7726",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2026-69a24e",
+   "titol": "Ajuts individuals de mobilitat a alumnes matriculats en ensenyaments postobligatoris de centres públics i/o privats, curs 2025-2026",
+   "data": "2026-02-04",
+   "url": "https://cido.diba.cat/subvencions/21026981",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3894546",
+   "fitxer": "documents/CS-2026-69a24e.md",
+   "pagines": 1,
+   "paraules": 187,
+   "sha256": "aa5e401fea361135",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2025-031e1a",
+   "titol": "Ajuts individuals de mobilitat a alumnes matriculats en ensenyaments post obligatoris de centres públics i/o privats, curs 2024-2025",
+   "data": "2025-04-16",
+   "url": "https://cido.diba.cat/subvencions/19318888",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

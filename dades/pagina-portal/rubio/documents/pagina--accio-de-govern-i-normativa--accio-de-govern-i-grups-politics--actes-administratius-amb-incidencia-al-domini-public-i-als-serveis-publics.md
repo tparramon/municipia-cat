@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/accio-de-gover
 data: "2026-03-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 16
+paraules: 19
 extraccio: "html"
 motor: "3"
 ---
 L'ajuntament no disposa d'actes administratius amb incidència al domini públic i als serveis públics.
+
+Disculpeu les molèsties.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

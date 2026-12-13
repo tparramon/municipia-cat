@@ -4,7 +4,8 @@
   "nom": "Vallclara",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.vallclara.cat"
+  "web": "http://www.vallclara.cat",
+  "slug_portal": "vallclara"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/vallclara/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 14,
   "amb_text": 4,
   "sense_document": 8,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 4,
   "ocr": 0

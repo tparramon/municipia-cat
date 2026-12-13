@@ -4,7 +4,8 @@
   "nom": "Colldejou",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.colldejou.altanet.org"
+  "web": "http://www.colldejou.altanet.org",
+  "slug_portal": "colldejou"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 8,
   "amb_text": 2,
   "sense_document": 3,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 3,
   "pagines": 3,
   "ocr": 0

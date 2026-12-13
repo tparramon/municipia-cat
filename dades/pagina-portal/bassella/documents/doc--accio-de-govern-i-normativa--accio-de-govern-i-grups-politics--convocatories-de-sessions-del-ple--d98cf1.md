@@ -1,0 +1,82 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d98cf1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25044"
+titol: "Ple 22052019SO-Bassella"
+url: "https://seu-e.cat/documents/1704355/0/Ple+22052019SO-Bassella/839b6587-b0aa-42ba-91dd-b1100b3e0e45"
+data: "2019-05-22"
+pdf: "https://seu-e.cat/documents/1704355/0/Ple+22052019SO-Bassella/839b6587-b0aa-42ba-91dd-b1100b3e0e45"
+pagines: 2
+paraules: 614
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE BASSELLA 
+
+# **<u>ANUNCI</u>** 
+
+## **<u>CONVOCATÒRIA  DE SESSIÓ.</u>** 
+
+De conformitat amb el que s’estableix en la normativa vigent, es fa públic que per aquesta Alcaldia s’ha convocat SESSIÓ PÚBLICA a celebrar en la Sala de Sessions de la Casa Consistorial, en l’hora i data assenyalats i amb subjecció a l’Ordre del Dia que s’expressa: 
+
+|Classe de Sessió:.............................................................................................ORDINÀRIA|
+|---|
+|Data de la Sessió:................................................................................22 de maig de 2019|
+|Hora de celebració en primera convocatòria:..............................................................19:00|
+
+
+### **<u>ORDRE DEL DIA</u>** 
+
+**1.- RATIFICACIÓ DE LA CONVOCATÒRIA DE SESSIÓ ORDINÀRIA.** 
+
+**2.- APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS.** 
+
+**3.- APROVACIÓ, SI S’ESCAU, DEL COMPTE GENERAL DE LA CORPORACIÓ CORRESPONENT A L’EXERCICI DE 2018.** 
+
+**4.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL POU DE CAPTACIÓ D’AIGUA POTABLE D’ALTÈS-1 DEL MUNICIPI DE BASSELLA (EXP. NÚM. 3/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**5.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE CONTÉ EL SISTEMA DE DEPURACIÓ AUTÒNOM DE LA CLUA DEL MUNICIPI DE BASSELLA (EXP. NÚM. 7/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**6.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE CONTÉ EL SISTEMA DE DEPURACIÓ AUTÒNOM D’ALTÈS DEL MUNICIPI DE BASSELLA (EXP. NÚM. 8/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**7.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL DIPÒSIT D’AIGUA POTABLE DE PAMPALONA DEL MUNICIPI DE BASSELLA (EXP. NÚM. 10/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**8.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL DIPÒSIT D’AIGUA POTABLE DEL SOLER DEL MUNICIPI DE BASSELLA (EXP. NÚM. 11/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**9.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL DIPÒSIT D’AIGUA POTABLE DE LA CLUA DEL MUNICIPI DE BASSELLA (EXP. NÚM. 12/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**10.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL DIPÒSIT D’AIGUA POTABLE DELS MASOS DEL MUNICIPI DE BASSELLA (EXP. NÚM. 15/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.**
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DE BASSELLA 
+
+**11.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL DIPÒSIT D’AIGUA POTABLE D’ALTÈS DEL MUNICIPI DE BASSELLA (EXP. NÚM. 16/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**12.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL DIPÒSIT D’AIGUA POTABLE DE MIRAMBELL DEL MUNICIPI DE BASSELLA (EXP. NÚM. 17/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**13.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY QUE SUSTENTA EL DIPÒSIT D’AIGUA POTABLE DE TAPIOLES DEL MUNICIPI DE BASSELLA (EXP. NÚM. 20/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**14.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DEL TERRENY ON S’ASSENTA EL CEMENTIRI D’AGUILAR DEL MUNICIPI DE BASSELLA (EXP. NÚM. 23/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**15.- EXPEDIENT D’EXPROPIACIÓ FORÇOSA DE 969 M**<sup>**2**</sup> **DE L'IMMOBLE SITUAT A LA PARCELꞏLA 30 DEL POLÍGON 1, DEL MUNICIPI DE BASSELLA (EXP. NÚM. 24/2018). DETERMINACIÓ DEL JUST PREU, PER MUTU ACORD.** 
+
+**16.- DONAR COMPTE DELS DECRETS DE L’ALCALDIA.** 
+
+**17.- FACTURES I PAGAMENTS.** 
+
+**18.- PRECS I PREGUNTES.** 
+
+Bassella, 16 de maig de 2019 
+
+
+<!-- Start of picture text -->
+L’Alcaldessa,<br> Firmado digitalmente por CRISTINA BARBENS CASALS -<br> )DNI 52304039S (SIG<br> Nombre de reconocimiento (DN): c=ES, o=Ajuntament de<br> Bassella, 2.5.4.97=VATES-P2505300J, ou=Treballador<br> públic de nivell alt de signatura, sn=BARBENS CASALS -<br> DNI 52304039S, givenName=CRISTINA,<br> serialNumber=IDCES-52304039S, cn=CRISTINA BARBENS<br> )CASALS - DNI 52304039S (SIG<br>'Fecha: 2019.05.16 13:09:22 +02'00<br><!-- End of picture text -->
+
+
+Cristina Barbens Casals
+

@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/accio-de-gover
 data: "2025-06-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 13
+paraules: 14
 extraccio: "html"
 motor: "3"
 ---
 [Consulta els instruments de descripció documental en aquest enllaç](http://xam.diba.cat/wiki/fons-ajuntament-de-rubio) (punt 4.5).
+
+.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

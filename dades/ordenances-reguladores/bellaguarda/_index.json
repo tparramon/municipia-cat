@@ -4,7 +4,8 @@
   "nom": "Bellaguarda",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "https://www.bellaguarda.cat"
+  "web": "https://www.bellaguarda.cat",
+  "slug_portal": "bellaguarda"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 4,
   "sense_document": 5,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 6,
   "ocr": 0

@@ -4,7 +4,8 @@
   "nom": "Alins",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://alins.ddl.net"
+  "web": "http://alins.ddl.net",
+  "slug_portal": "alins"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 15,
   "sense_document": 7,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 38,
   "ocr": 0

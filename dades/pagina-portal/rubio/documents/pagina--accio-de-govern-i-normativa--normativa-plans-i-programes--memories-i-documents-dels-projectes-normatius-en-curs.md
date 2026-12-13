@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/accio-de-gover
 data: "2026-04-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 14
+paraules: 17
 extraccio: "html"
 motor: "3"
 ---
 L'ajuntament no disposa de memòries i documents dels projectes normatius en curs.
+
+Disculpeu les molèsties.
 
 [Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

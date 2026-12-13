@@ -4,7 +4,8 @@
   "nom": "Ultramort",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.ultramort.cat"
+  "web": "http://www.ultramort.cat",
+  "slug_portal": "ultramort"
  },
  "font": {
   "datasets": [
@@ -16,12 +17,13 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 6,
-  "amb_text": 5,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 1,
-  "pagines": 45,
-  "ocr": 1
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 50,
+  "ocr": 2
  },
  "documents": [
   {
@@ -47,17 +49,17 @@
    "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament d'Ultramort per a la prestació de serveis d'assistència i assessorament tècnic en matèria de protecció civil.",
    "data": "2023-06-13",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2509/2023_11_2509_0.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2509/2023_11_2509_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2509/2023_11_2509_0.pdf: code=2: cannot fwrite: No space left on device)",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2509/2023_11_2509_0.pdf",
+   "fitxer": "documents/CVL-2023-084106.md",
+   "pagines": 5,
+   "paraules": 2199,
+   "sha256": "b73cfa30e55f7789",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3"
   },
   {

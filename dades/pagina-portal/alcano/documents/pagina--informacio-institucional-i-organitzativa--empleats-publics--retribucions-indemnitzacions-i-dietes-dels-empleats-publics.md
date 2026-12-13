@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/informacio-in
 data: "2017-10-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 33
+paraules: 63
 extraccio: "html"
 motor: "3"
 ---
@@ -19,3 +19,7 @@ motor: "3"
  | TOTAL ANUAL, 4.503,94 EUROS |
 | SERVEI DE MANTENIMENT |
  | TOTAL ANUAL, 13.377,00 EUROS |
+
+| SECRETÀRIA INTERVENTORA ACCIDENTAL | TOTAL ANUAL, 17.661,70 EUROS |
+| SERVEI DE NETEJA | TOTAL ANUAL, 4.503,94 EUROS |
+| SERVEI DE MANTENIMENT | TOTAL ANUAL, 13.377,00 EUROS |

@@ -4,7 +4,8 @@
   "nom": "Llorac",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.llorac.altanet.org"
+  "web": "http://www.llorac.altanet.org",
+  "slug_portal": "llorac"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 4,
   "amb_text": 0,
   "sense_document": 1,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 3,
   "pagines": 0,
   "ocr": 0

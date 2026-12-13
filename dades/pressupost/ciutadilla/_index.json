@@ -4,7 +4,8 @@
   "nom": "Ciutadilla",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://ciutadilla.cat"
+  "web": "http://ciutadilla.cat",
+  "slug_portal": "ciutadilla"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/ciutadilla/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 25,
   "amb_text": 15,
   "sense_document": 9,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 16,
   "ocr": 0

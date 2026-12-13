@@ -4,7 +4,8 @@
   "nom": "Poboleda",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.poboleda.cat"
+  "web": "http://www.poboleda.cat",
+  "slug_portal": "poboleda"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 5,
   "sense_document": 8,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 7,
   "ocr": 0

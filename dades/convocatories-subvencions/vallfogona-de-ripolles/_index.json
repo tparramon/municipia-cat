@@ -1,0 +1,120 @@
+{
+ "municipi": {
+  "ine": "17170",
+  "nom": "Vallfogona de Ripollès",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "http://www.vallfogona.cat",
+  "slug_portal": "vallfogonaderipolles"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/vallfogonaderipolles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-13",
+ "resum": {
+  "total": 5,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2026-5ea193",
+   "titol": "Ajuts destinats a mares, pares o tutors legals d'alumnes per al servei de la llar d'infants, curs escolar 2025-2026",
+   "data": "2026-11-10",
+   "url": "https://cido.diba.cat/subvencions/22048433",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/150/202615007055.pdf",
+   "fitxer": "documents/CS-2026-5ea193.md",
+   "pagines": 3,
+   "paraules": 1771,
+   "sha256": "9cd5cc7947b5039a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2020-e119c7",
+   "titol": "Concurs de fotografia a través d'Instagram, any 2020",
+   "data": "2020-07-22",
+   "url": "https://cido.diba.cat/subvencions/10455686",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2019-3c1c1e",
+   "titol": "Concurs de fotografia a través d'Instagram, any 2019",
+   "data": "2019-07-16",
+   "url": "https://cido.diba.cat/subvencions/9051386",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/9051386 (http://www.vallfogona.cat/media/sites/99/BASES-CONCURS-INSTAGRAM-2019.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2018-5036ee",
+   "titol": "Concurs de fotografia a través d'Instagram, any 2018",
+   "data": "2018-07-19",
+   "url": "https://cido.diba.cat/subvencions/7983312",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/7983312 (http://www.vallfogona.cat/media/sites/99/BASES-CONCURS-INSTAGRAM-1.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  },
+  {
+   "id": "CS-2017-ee5d11",
+   "titol": "Concurs de Fotografia de Vallfogona",
+   "data": "2017-07-10",
+   "url": "https://cido.diba.cat/subvencions/7153998",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/7153998 (http://www.vallfogona.cat/media/sites/99/bases-concurs-fotografia-vallfogona-2017.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3"
+  }
+ ]
+}

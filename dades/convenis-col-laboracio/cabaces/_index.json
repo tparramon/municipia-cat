@@ -4,7 +4,8 @@
   "nom": "Cabacés",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.cabaces.altanet.org"
+  "web": "http://www.cabaces.altanet.org",
+  "slug_portal": "cabaces"
  },
  "font": {
   "datasets": [
@@ -16,12 +17,13 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 5,
-  "amb_text": 3,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 2,
-  "pagines": 25,
-  "ocr": 1
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 53,
+  "ocr": 3
  },
  "documents": [
   {
@@ -47,17 +49,17 @@
    "titol": "Conveni marc de col·laboració per a l'assistència tècnica en l'àmbit urbanístic i d'enginyeria entre el Consell Comarcal del Priorat i l'Ajuntament de Cabacés.",
    "data": "2022-01-19",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3737/2022_11_3737_0.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3737/2022_11_3737_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3737/2022_11_3737_0.pdf: [Errno 28] No space left on device)",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3737/2022_11_3737_0.pdf",
+   "fitxer": "documents/CVL-2022-ee7bea.md",
+   "pagines": 9,
+   "paraules": 3470,
+   "sha256": "0216ef34c4b26210",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 9,
    "motor": "3"
   },
   {
@@ -101,17 +103,17 @@
    "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Priorat i l'Ajuntament de Cabacés en matèria de serveis socials, altres programes relatius al benestar social i polítiques d'igualtat.",
    "data": "2021-04-08",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4090/2021_11_4090_0.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4090/2021_11_4090_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4090/2021_11_4090_0.pdf: [Errno 28] No space left on device)",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4090/2021_11_4090_0.pdf",
+   "fitxer": "documents/CVL-2021-8d0a82.md",
+   "pagines": 19,
+   "paraules": 8630,
+   "sha256": "d16fb8b4995bda89",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "19 de 19 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 19,
    "motor": "3"
   }
  ]

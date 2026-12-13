@@ -4,7 +4,8 @@
   "nom": "Orpí",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://orpi.cat"
+  "web": "http://orpi.cat",
+  "slug_portal": "orpi"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,16 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 15,
   "amb_text": 12,
   "sense_document": 1,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 18,
-  "ocr": 0,
-  "paraules": 8485
+  "ocr": 0
  },
  "documents": [
   {

@@ -1,0 +1,30 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "17174"
+titol: "Convenis de col·laboració"
+url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+pagines: 1
+paraules: 62
+extraccio: "html"
+motor: "3"
+---
+[Indicadors de transparència](https://seu-e.cat/ca/web/santmiqueldecampmajor/indicadors-de-transparencia)
+
+[Atenció ciutadana](https://seu-e.cat/ca/web/santmiqueldecampmajor/atencio-ciutadana)
+
+Els canals d'accés als serveis de l'Ajuntament de Sant Miquel de Campmajor són:
+
+- Accés electrònic a través d'Internet: [www.seu.cat/santmiqueldecampmajor](http://www.seu.cat/santmiqueldecampmajor)
+
+- Atenció presencial a les oficines ubicades a:
+
+Plaça de les Escoles, s/n.
+
+Horari: dilluns a divendres de 10:00h a 14:00h.
+
+- Atenció telefònica a través del telèfon: 972574626
+
+- Per correu electrònic a l'adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b2d3d8c7dcc6d3dfd7dcc6f2c1d3dcc6dfdbc3c7d7ded6d7d1d3dfc2dfd3d8ddc09cd1d3c6)

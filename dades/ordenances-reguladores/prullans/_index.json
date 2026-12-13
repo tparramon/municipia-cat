@@ -4,7 +4,8 @@
   "nom": "Prullans",
   "comarca": "Cerdanya",
   "provincia": "Lleida",
-  "web": "http://prullans.ddl.net"
+  "web": "http://prullans.ddl.net",
+  "slug_portal": "prullans"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 11,
   "sense_document": 5,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 12,
   "ocr": 0

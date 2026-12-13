@@ -4,7 +4,8 @@
   "nom": "Balenyà",
   "comarca": "Osona",
   "provincia": "Barcelona",
-  "web": "http://www.balenya.cat"
+  "web": "http://www.balenya.cat",
+  "slug_portal": "balenya"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/balenya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 61,
   "amb_text": 29,
   "sense_document": 12,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 20,
   "pagines": 126,
   "ocr": 0

@@ -4,7 +4,8 @@
   "nom": "Caseres",
   "comarca": "Terra Alta",
   "provincia": "Tarragona",
-  "web": "http://www.caseres.altanet.org"
+  "web": "http://www.caseres.altanet.org",
+  "slug_portal": "caseres"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 11,
   "sense_document": 15,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 11,
   "ocr": 0

@@ -4,7 +4,8 @@
   "nom": "Peramola",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://peramola.ddl.net"
+  "web": "http://peramola.ddl.net",
+  "slug_portal": "peramola"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 7,
   "sense_document": 3,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 3,
   "pagines": 9,
   "ocr": 0

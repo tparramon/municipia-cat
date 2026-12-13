@@ -4,7 +4,8 @@
   "nom": "Aspa",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://aspa.ddl.net"
+  "web": "http://aspa.ddl.net",
+  "slug_portal": "aspa"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 143,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 3,
   "pagines": 1641,
   "ocr": 4
@@ -241,24 +243,6 @@
    "motor": "3"
   },
   {
-   "id": "AP-2024-21db36",
-   "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
-   "data": "2024-04-15",
-   "url": "https://media.seu-e.cat/acteca/2503650006/2024/20efa77c-a993-4af7-b474-842e06ccf101/20240417_Acta_ACTA%20DEL%20PLE%202024-0002%20[Acta%20ple%20extr.%20urgent%2015.04.2024].pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2503650006/2024/20efa77c-a993-4af7-b474-842e06ccf101/20240417_Acta_ACTA%20DEL%20PLE%202024-0002%20[Acta%20ple%20extr.%20urgent%2015.04.2024].pdf",
-   "fitxer": "documents/AP-2024-21db36.md",
-   "pagines": 6,
-   "paraules": 1968,
-   "sha256": "a330aab14aa86d4d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
-   "motor": "3"
-  },
-  {
    "id": "AP-2024-32e2d7",
    "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
    "data": "2024-04-15",
@@ -274,6 +258,24 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3"
+  },
+  {
+   "id": "AP-2024-21db36",
+   "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
+   "data": "2024-04-15",
+   "url": "https://media.seu-e.cat/acteca/2503650006/2024/20efa77c-a993-4af7-b474-842e06ccf101/20240417_Acta_ACTA%20DEL%20PLE%202024-0002%20[Acta%20ple%20extr.%20urgent%2015.04.2024].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2503650006/2024/20efa77c-a993-4af7-b474-842e06ccf101/20240417_Acta_ACTA%20DEL%20PLE%202024-0002%20[Acta%20ple%20extr.%20urgent%2015.04.2024].pdf",
+   "fitxer": "documents/AP-2024-21db36.md",
+   "pagines": 6,
+   "paraules": 1968,
+   "sha256": "a330aab14aa86d4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3"
   },
   {

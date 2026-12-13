@@ -4,7 +4,8 @@
   "nom": "Estaràs",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://estaras.ddl.net"
+  "web": "http://estaras.ddl.net",
+  "slug_portal": "estaras"
  },
  "font": {
   "datasets": [
@@ -13,40 +14,61 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
-  "total": 2,
-  "amb_text": 0,
-  "sense_document": 1,
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 0,
+  "pagines": 2,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CP-2023-e77d1d",
+   "id": "CP-2023-51fb12",
    "titol": "1 plaça d'Auxiliar administratiu",
    "data": "2023-03-20",
-   "url": "https://cido.diba.cat/oposicions/15108234",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_55_2242",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_55_2242",
+   "fitxer": "documents/CP-2023-51fb12.md",
+   "pagines": 1,
+   "paraules": 331,
+   "sha256": "b1129f309ba6666e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/15108234"
   },
   {
-   "id": "CP-2022-a668b6",
+   "id": "CP-2022-8b71f6",
+   "titol": "1 plaça d'Agutzil — Oferta pública (BOPL 101)",
+   "data": "2022-05-26",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_101_4143",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_101_4143",
+   "fitxer": "documents/CP-2022-8b71f6.md",
+   "pagines": 1,
+   "paraules": 394,
+   "sha256": "a727a62d1b54cfb6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13473289"
+  },
+  {
+   "id": "CP-2022-48553f",
    "titol": "1 plaça d'Agutzil",
    "data": "2022-05-26",
-   "url": "https://cido.diba.cat/oposicions/13473289",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -54,11 +76,12 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/oposicions/13473289 (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>)",
+   "error": "No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929152&type=01&language=ca_ES: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

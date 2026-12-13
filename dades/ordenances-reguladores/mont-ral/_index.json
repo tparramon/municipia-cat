@@ -4,7 +4,8 @@
   "nom": "Mont-ral",
   "comarca": "Alt Camp",
   "provincia": "Tarragona",
-  "web": "http://www.mont-ral.altanet.org"
+  "web": "http://www.mont-ral.altanet.org",
+  "slug_portal": "mont-ral"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/mont-ral/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 16,
   "amb_text": 4,
   "sense_document": 9,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 3,
   "pagines": 4,
   "ocr": 0

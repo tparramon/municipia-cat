@@ -4,7 +4,8 @@
   "nom": "Lladorre",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://ajuntament-lladorre.tavascan.net"
+  "web": "http://ajuntament-lladorre.tavascan.net",
+  "slug_portal": "lladorre"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 3,
   "sense_document": 4,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 54,
   "ocr": 1

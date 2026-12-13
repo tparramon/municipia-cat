@@ -1,0 +1,69 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c70426"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25044"
+titol: "29_05_2024-SO"
+url: "https://seu-e.cat/documents/1704355/0/29_05_2024-SO/28ef44a9-6597-4d9d-9b81-5ddebeb76997"
+data: "2024-05-29"
+pdf: "https://seu-e.cat/documents/1704355/0/29_05_2024-SO/28ef44a9-6597-4d9d-9b81-5ddebeb76997"
+pagines: 2
+paraules: 228
+extraccio: "text-natiu"
+motor: "3"
+---
+<!-- pàgina 1 -->
+
+# ANUNCI 
+
+|**Expedient núm.**|**Òrgan col·legiat**|
+|---|---|
+|PLN/2024/4|El Ple|
+
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+**Data i hora:** 
+
+
+29 / de maig / 2024 a les 19:00 
+
+## **Lloc:** 
+
+Sala de Plens 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS. 
+
+2.  EXPEDIENT 111/2023: APROVACIÓ, SI S’ESCAU, DEL DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL (DUPROCIM) DE BASSELLA. 
+
+3.  EXPEDIENT 44/2024: RATIFICACIÓ, SI ESCAU, DE L’ACORD D’APROVACIÓ D’ APORTACIONS EXTRAORDINÀRIES DELS MEMBRES DEL CONSORCI SEGRE RIALB PER A L’EXERCICI 2024. 
+
+4.  EXPEDIENT 75/2024: RATIFICACIÓ DE LA DISSOLUCIÓ DEL CONSORCI ALT URGELL GESTIÓ DEL MEDI AMBIENT- AUGEMA. 
+
+5.  EXPEDIENT 91/2024: ADHESIÓ A L’ACORD MARC DE SUBMINISTRAMENT DE PAPER AMB DESTINACIÓ ALS ENS LOCALS DE CATALUNYA (Exp. 2023.06.A01) ADJUDICAT PEL CONSORCI CATALÀ PEL DESENVOLUPAMENT LOCAL A L’EMPRESA LYRECO ESPAÑA, SA. 
+
+6.  EXPEDIENT 92/2024: SOL·LICITUD DE COMPENSACIÓ ECONÒMICA A FAVOR DE L’ AJUNTAMENT DE BASSELLA PERQUÈ ABONI RETRIBUCIONS A DETERMINATS CÀRRECS ELECTES LOCALS, CONVOCATÒRIA DE 2024, I DETERMINACIÓ DE LES PERSONES ELECTES BENEFICIÀRIES DE DITA COMPENSACIÓ. 
+
+7.  EXPEDIENT 93/2024: APROVACIÓ DE LA MODIFICACIÓ DEL PRESSUPOST 2/2024. 
+
+8.  APROVACIÓ DE FACTURES.
+
+<!-- pàgina 2 -->
+
+## **B) ACTIVITAT DE CONTROL** 
+
+9.  DONAR COMPTE DELS DECRETS DE L’ ALCALDIA. 
+
+## **C) PRECS I PREGUNTES** 
+
+10.  PRECS I PREGUNTES. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

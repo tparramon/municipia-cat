@@ -4,7 +4,8 @@
   "nom": "Guixers",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://guixers.ddl.net"
+  "web": "http://guixers.ddl.net",
+  "slug_portal": "guixers"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/guixers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 161,
   "amb_text": 159,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 2007,
   "ocr": 24
@@ -2743,12 +2745,12 @@
    "motor": "3"
   },
   {
-   "id": "AP-2011-dae280",
+   "id": "AP-2011-36ebeb",
    "titol": "Acta del Ple ordinària del 25 de febrer de 2011",
    "data": "2011-02-25",
-   "url": "https://media.seu-e.cat/acteca/2511160009/2011/f9272965-9e68-4b9c-aa69-d7de957e3e6e/Acta%202%2025-02-2011.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2511160009/2011/f9272965-9e68-4b9c-aa69-d7de957e3e6e/Acta%202%2025-02-2011.doc",
-   "fitxer": "documents/AP-2011-dae280.md",
+   "url": "https://media.seu-e.cat/acteca/2511160009/2011/6b4f9ca8-8ccf-4cc8-8589-a6b352b67daa/Acta%202%2025-02-2011.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2511160009/2011/6b4f9ca8-8ccf-4cc8-8589-a6b352b67daa/Acta%202%2025-02-2011.doc",
+   "fitxer": "documents/AP-2011-36ebeb.md",
    "pagines": null,
    "paraules": 1408,
    "sha256": "ed677bf143a9629e",
@@ -2761,12 +2763,12 @@
    "motor": "3"
   },
   {
-   "id": "AP-2011-36ebeb",
+   "id": "AP-2011-dae280",
    "titol": "Acta del Ple ordinària del 25 de febrer de 2011",
    "data": "2011-02-25",
-   "url": "https://media.seu-e.cat/acteca/2511160009/2011/6b4f9ca8-8ccf-4cc8-8589-a6b352b67daa/Acta%202%2025-02-2011.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2511160009/2011/6b4f9ca8-8ccf-4cc8-8589-a6b352b67daa/Acta%202%2025-02-2011.doc",
-   "fitxer": "documents/AP-2011-36ebeb.md",
+   "url": "https://media.seu-e.cat/acteca/2511160009/2011/f9272965-9e68-4b9c-aa69-d7de957e3e6e/Acta%202%2025-02-2011.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2511160009/2011/f9272965-9e68-4b9c-aa69-d7de957e3e6e/Acta%202%2025-02-2011.doc",
+   "fitxer": "documents/AP-2011-dae280.md",
    "pagines": null,
    "paraules": 1408,
    "sha256": "ed677bf143a9629e",

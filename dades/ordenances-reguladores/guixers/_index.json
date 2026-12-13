@@ -4,7 +4,8 @@
   "nom": "Guixers",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://guixers.ddl.net"
+  "web": "http://guixers.ddl.net",
+  "slug_portal": "guixers"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/guixers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-13",
  "resum": {
   "total": 20,
   "amb_text": 13,
   "sense_document": 5,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 2,
   "pagines": 16,
   "ocr": 0

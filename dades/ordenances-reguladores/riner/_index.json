@@ -4,7 +4,8 @@
   "nom": "Riner",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://riner.ddl.net"
+  "web": "http://riner.ddl.net",
+  "slug_portal": "riner"
  },
  "font": {
   "datasets": [
@@ -19,6 +20,7 @@
   "amb_text": 7,
   "sense_document": 2,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 1,
   "pagines": 10,
   "ocr": 0

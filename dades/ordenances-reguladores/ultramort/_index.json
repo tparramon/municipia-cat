@@ -4,7 +4,8 @@
   "nom": "Ultramort",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.ultramort.cat"
+  "web": "http://www.ultramort.cat",
+  "slug_portal": "ultramort"
  },
  "font": {
   "datasets": [
@@ -16,11 +17,12 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 8,
-  "amb_text": 7,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
-  "errors": 1,
-  "pagines": 10,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 12,
   "ocr": 0
  },
  "documents": [
@@ -137,17 +139,17 @@
    "titol": "Ordenança reguladora de les mesures per a la minimització de les molèsties causades per les bases o dipòsits d'emmagatzematge de dejeccions ramaderes",
    "data": "2003-12-05",
    "url": "https://cido.diba.cat/normativa_local/87944",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/normativa_local/87944 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_12_20031205_BOPG_20031205_109_110.pdf",
+   "fitxer": "documents/OR-2003-05f600.md",
+   "pagines": 2,
+   "paraules": 1865,
+   "sha256": "f08dfd36b0b0b162",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3"
   },
   {
