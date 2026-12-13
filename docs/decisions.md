@@ -295,3 +295,71 @@ es pot caure); indexar frases senceres (explota el nombre de termes).
 que fa que la primera cerca a tot el corpus costi una mica més; per això no es
 baixa en entrar a la pàgina sinó quan de debò es busca. Cada desplegament
 reconstrueix els dos indexos: són generats i no es versionen.
+
+## 20. El slug del portal no es dedueix del nom; es verifica
+
+**Decisió.** El slug del portal de l'AOC es desa verificat a
+`dades/urls-municipis.json` (`portal`, `portal_slug`, `portal_verificat`) i la
+ingesta el llegeix d'allà. `npm run portals` (a `municipia-cat-ops`) el
+comprova contra `seu-e.cat` i el desa.
+
+**Per què.** El portal no segueix cap regla deduïble del nom: no porta guions
+(«Vilanova de Sau» → `vilanovadesau`, «Sant Llorenç de la Muga» →
+`santllorencdelamuga`), conserva els articles («La Vajol» → `lavajol`, «El Pont
+de Bar» → `elpontdebar`), manté el guió propi d'alguns noms («Puig-reig» →
+`puig-reig`) i, en set casos, el nom no hi té res a veure (`Caldes d'Estrac` →
+`caldetes`, `Sant Cebrià de Vallalta` → `stcebria`, `Palau-solità i Plegamans` →
+`palau-solitaiplegamans`).
+
+Deduir-lo amb el mateix slug que fem servir per als noms de carpeta (amb
+guions) donava 404 i el municipi sencer es comptava com a «sense portal»: 156
+municipis descartats per aquest error. Cap dels 148 ingerits tenia el nom
+compost — el símptoma que ho va destapar.
+
+**Alternatives descartades.** Continuar provant variants del nom a cada
+execució (lentes, i no troben mai els set casos sense relació); canviar el slug
+de les carpetes locals pel del portal (trencaria les rutes de la web i l'històric
+de git per un detall de presentació).
+
+**Conseqüència.** `municipia-cat-ops/scripts/urls-municipis.mjs` no sobreescriu
+un portal verificat; `ingesta.slug()` continua manant en els noms de carpeta i
+`url_portal()` en les URLs. Dels 947 municipis, **944 tenen portal a
+`seu-e.cat`** i **3 tenen portal propi** (Barcelona
+`seuelectronica.ajuntament.barcelona.cat`, Terrassa `seuelectronica.terrassa.cat`
+—amb `aoberta.terrassa.cat/normativa/` com a segona font— i Puigcerdà
+`puigcerda.eadministracio.cat`), desats a `portal_propi` + `extra`. Aquests tres
+necessiten una arengada `crawl-web` al graf de fonts; mentrestant queden a
+`dades/ingesta-errors.json` amb el motiu.
+
+El verificador té tres xarxes: candidats a partir del nom (prefixos d'article,
+primera paraula, sense connectors, amb guions, `ajuntamentde…`), cerca del
+`seu-e.cat/ca/web/…` dins la web municipal, i no esborrar mai un portal que
+encara respon 200. Amb això la comprovació completa dels 947 dona 0 canvis.
+
+## 21. La data d'actualització del portal és una dada, no decoració
+
+**Decisió.** Cada pàgina del portal desa `data` (la que declara el peu de la
+taula, `Actualització: 07/06/2017 | Font: Propi ens`) i `font_ens`. El resum del
+municipi en treu `actualitzat`, `seccions_amb_data` i `seccions_antigues`, i la
+fitxa ensenya quants anys fa que el portal no es toca.
+
+**Per què.** És l'únic senyal de manteniment que dona l'ajuntament. Un portal
+amb 69 seccions datades i 28 sense tocar des de 2019 diu més que qualsevol
+índex de cobertura: pot tenir molta informació i estar abandonat, o poca i
+estar viu. Sense la data, MunicipIA només podia dir «hi ha» o «no hi ha», i
+confonia el forat amb el desert.
+
+**El bug que ho amagava.** `ACTUALITZACIO` és un regex ancorat (`^…$`) pensat
+per treure la línia del text, i es feia servir amb `.search()` sobre l'HTML
+sencer: no podia casar mai. Tots els documents de `pagina-portal` tenien
+`data: null`. Ara es busca amb un regex sense àncores (`ACTUALITZACIO_HTML`) i
+es captura també la font.
+
+**Conseqüència.** `scripts/repara-data-portal.py` (`npm run dates`) omple les
+dates del corpus ja transcrit sense tornar a transcriure res: baixa la pàgina,
+en treu el peu i reescriu la capçalera del `.md`. Respecta les reserves de la
+recopilació (`dades/.reserves`) i escriu l'índex de manera atòmica, perquè pot
+córrer mentre el recol·lector treballa.
+
+`seccions_antigues` compta les pàgines amb data anterior a 2019: és un llindar
+de treball, no una llei. El que importa és la data, no el tall.

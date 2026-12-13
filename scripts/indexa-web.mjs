@@ -174,9 +174,24 @@ const normalitza = (doc, tipus, origen) => ({
 // 1. Descobrir quins tipus te cada municipi.
 const municipis = new Map()
 
+// Els plens son estructura (sessions), no un tipus de document del cataleg: no
+// entren al bucle de tipus, es compten a part mes avall.
+const plens = new Map()
+try {
+  for (const entrada of await readdir(resolve(DADES, 'plens'), { withFileTypes: true })) {
+    if (!entrada.isDirectory()) continue
+    const index = JSON.parse(await readFile(resolve(DADES, 'plens', entrada.name, '_index.json'), 'utf8'))
+    const ine = index.municipi?.ine
+    if (ine) plens.set(ine, index.resum ?? {})
+  }
+} catch {
+  /* encara no hi ha cap municipi amb plens */
+}
+
 for (const entrada of await readdir(DADES, { withFileTypes: true })) {
   if (!entrada.isDirectory()) continue
   const tipus = entrada.name
+  if (tipus === 'plens') continue
   for (const munEntrada of await readdir(resolve(DADES, tipus), { withFileTypes: true })) {
     if (!munEntrada.isDirectory()) continue
     const origen = resolve(DADES, tipus, munEntrada.name)
@@ -257,12 +272,22 @@ for (const [ine, dadesMunicipi] of municipis) {
   let seccionsAmbPagina = 0
   let seccionsPaginaBuida = 0
   let seccionsTotals = 0
+  // Dates d'actualitzacio que declara el portal, una per seccio.
+  const datesPortal = []
   let documentsTotals = 0
   let paginesTotals = 0
   // Quants tipus de document diferents tenen contingut: la "varietat" d'un
   // ajuntament és tan important com el volum, i no és el mateix 500 actes de
   // ple que 20 documents de tipus diferents.
   const tipusAmbContingut = new Set()
+  // Quants documents amb text publica cada tipus. Es la metrica de "que
+  // publica mes aquest ajuntament": actes de ple, ordenances, convenis...
+  const perTipus = {}
+  for (const tipus of dadesMunicipi.tipus) {
+    if (tipus.id === 'pagina-portal' || tipus.taula || tipus.mode === 'taula') continue
+    const n = tipus.resum?.amb_text ?? tipus.resum?.total ?? 0
+    if (n) perTipus[tipus.id] = n
+  }
   const families = []
 
   for (const familia of cataleg.familes) {
@@ -361,12 +386,18 @@ for (const [ine, dadesMunicipi] of municipis) {
         else if (tePagina) seccionsAmbPagina += 1
         else if (paginaBuida) seccionsPaginaBuida += 1
 
+        // Data de la darrera actualitzacio que declara el portal. Es l'unic
+        // senyal de manteniment: una seccio de 2017 diu mes que cap text.
+        const actualitzat = pagina?.pagina?.data ?? null
+        if (actualitzat) datesPortal.push(actualitzat)
+
         seccions.push({
           id: seccio.id,
           slug: slugDe(seccio.id),
           nom: seccio.nom,
           url: seccio.url.replace('{slug}', dadesMunicipi.slug),
           estat,
+          actualitzat,
           mode,
           n: nDocuments + nPortal,
           nPortal,
@@ -396,6 +427,7 @@ for (const [ine, dadesMunicipi] of municipis) {
     })
   }
 
+  const datesOrdenades = datesPortal.sort()
   const sortida = {
     slug: dadesMunicipi.slug,
     municipi: dadesMunicipi.municipi,
@@ -413,6 +445,17 @@ for (const [ine, dadesMunicipi] of municipis) {
       documents: documentsTotals,
       pagines: paginesTotals,
       tipus: tipusAmbContingut.size,
+      // Manteniment del portal: la data mes recent que declara, quantes
+      // seccions en declaren una i quantes no s'han tocat des de 2019.
+      actualitzat: datesOrdenades.at(-1) ?? null,
+      seccions_amb_data: datesOrdenades.length,
+      seccions_antigues: datesOrdenades.filter((d) => d < '2019-01-01').length,
+      // Repartiment per tipus (nomes compten documents amb text).
+      per_tipus: perTipus,
+      // Sessions estandarditzades (plens, juntes de govern) i quants PDFs
+      // seus tenen el text transcrit.
+      sessions: plens.get(ine)?.sessions ?? 0,
+      sessions_amb_documents: plens.get(ine)?.amb_documents ?? 0,
     },
     families,
   }

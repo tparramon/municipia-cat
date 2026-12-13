@@ -214,6 +214,18 @@ const maximDocuments = computed(() => topDocuments.value[0]?.documents ?? 0)
 
 // On el portal té la pàgina però no hi ha pujat res. És el forat més clar de
 // transparència, i el podem mesurar perquè no el comptem com a informació.
+// Què publiquen els ajuntaments: el repartiment del corpus per tipus de
+// document. Respon a «publiquen més actes de ple o ordenances fiscals?».
+const tipus = computed(() => (estadistiques.per_tipus ?? []).slice(0, 8))
+const maximTipus = computed(() => tipus.value[0]?.documents ?? 0)
+
+const manteniment = computed(() => estadistiques.manteniment ?? null)
+const maximManteniment = computed(() =>
+  Math.max(...(manteniment.value?.franges ?? []).map((f) => f.n), 1)
+)
+const alcadaManteniment = (n) =>
+  `${Math.max(4, Math.round((n / maximManteniment.value) * 100))}%`
+
 const topEnBlanc = computed(() =>
   (estadistiques.mes_portal_en_blanc ?? [])
     .filter((m) => (m.pagina_buida ?? 0) > 0)
@@ -396,6 +408,56 @@ function neteja() {
           contingut propi ({{ seccions.percent }}%). I
           {{ formataNombre(seccions.paginaBuida) }} ({{ seccions.percentBuida }}%)
           tenen la pàgina en blanc.
+        </p>
+      </article>
+
+      <article class="visual ample">
+        <h2 class="subtitular">Què publiquen els ajuntaments</h2>
+        <p class="visual-nota">
+          Documents amb text per tipus, sumats als
+          {{ formataNombre(estadistiques.ingerits) }} municipis revisats. La
+          columna de la dreta diu en quants municipis apareix cada tipus.
+        </p>
+        <ol class="barres tipus" aria-label="Documents per tipus">
+          <li v-for="(t, i) in tipus" :key="t.id">
+            <span class="barra-fila">
+              <span class="barra-posicio mono">{{ i + 1 }}</span>
+              <span class="barra-nom">{{ t.nom }}</span>
+              <span class="barra-pista" aria-hidden="true">
+                <span class="barra" :style="{ width: amplada(t.documents, maximTipus) }"></span>
+              </span>
+              <span class="barra-valor mono">{{ formataNombre(t.documents) }}</span>
+            </span>
+            <span class="barra-secundari mono">
+              {{ formataNombre(t.municipis) }} municipis ({{ t.cobertura }}%) ·
+              {{ t.mitjana }} per municipi
+            </span>
+          </li>
+        </ol>
+        <p class="visual-peu mono">
+          Actes de Ple és el tipus que més es publica; les ordenances fiscals hi
+          són gairebé a tots els portals però amb pocs documents cadascun.
+        </p>
+      </article>
+
+      <article v-if="manteniment && manteniment.amb_data > 20" class="visual">
+        <h2 class="subtitular">Portals que no es toquen</h2>
+        <p class="visual-nota">
+          Anys des de la darrera actualització que declara el portal, en els
+          {{ formataNombre(manteniment.amb_data) }} municipis que en declaren una.
+        </p>
+        <ul class="histograma" aria-label="Municipis per anys sense actualitzar el portal">
+          <li v-for="f in manteniment.franges" :key="f.etiqueta">
+            <span class="histograma-xifra mono">{{ formataNombre(f.n) }}</span>
+            <span class="histograma-pista" aria-hidden="true">
+              <span class="histograma-barra" :style="{ height: alcadaManteniment(f.n) }"></span>
+            </span>
+            <span class="histograma-etiqueta mono">{{ f.etiqueta }}</span>
+          </li>
+        </ul>
+        <p class="visual-peu mono">
+          {{ formataNombre(manteniment.sense_data) }} municipis no declaren cap
+          data: no es pot afirmar res del seu manteniment.
         </p>
       </article>
 
@@ -833,6 +895,17 @@ function neteja() {
   height: 100%;
   min-width: 1px;
   background: var(--ink);
+}
+
+.barres.tipus .barra-fila {
+  grid-template-columns: 1.5rem minmax(0, 18rem) minmax(0, 1fr) 5rem;
+}
+
+.barres li .barra-secundari {
+  display: block;
+  margin: 0.1rem 0 0 2.6rem;
+  font-size: 0.68rem;
+  color: var(--ink-faint);
 }
 
 .barres li:first-child .barra {

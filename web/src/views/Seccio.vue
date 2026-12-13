@@ -142,6 +142,9 @@ function externUrl(d) {
         <p class="meta mono">
           <span v-if="seccio.n">{{ formataNombre(seccio.n) }} {{ mode === 'taula' ? 'files' : 'documents' }}</span>
           <span v-if="seccio.resum?.pagines">{{ formataNombre(seccio.resum.pagines) }} pàgines</span>
+          <span v-if="seccio.actualitzat" class="actualitzat">
+            actualitzada el {{ formataData(seccio.actualitzat) }}
+          </span>
           <a :href="seccio.url" target="_blank" rel="noopener">Secció al portal oficial ↗</a>
         </p>
         <p v-if="rpuc" class="font-rpuc">
