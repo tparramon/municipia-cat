@@ -15,7 +15,7 @@
 // (`PARALLEL`): mentre un llegeix fitxers, l'altre tokenitza. Dins d'un municipi
 // l'ordre mana, perquè la posició del document és el número que es desa.
 
-import { readFile, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -68,6 +68,9 @@ async function indexaMunicipi(municipi) {
     termes,
   }
   const json = `${JSON.stringify(sortida)}\n`
+  // Un municipi sense cap document pot no tenir carpeta a `text/`: es crea, i
+  // aixi la cerca d'un municipi buit no fa caure tota la resta.
+  await mkdir(resolve(TEXT, municipi.ine), { recursive: true })
   await writeFile(resolve(TEXT, municipi.ine, 'cerca.json'), json, 'utf8')
   return {
     nom: municipi.nom,
